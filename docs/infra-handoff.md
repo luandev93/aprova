@@ -37,6 +37,8 @@
 - Cloud Logging API
 - Cloud Monitoring API
 - IAM Service Account Credentials API
+- Cloud Resource Manager API (habilitada em 2026-09-01; necessária pro
+  Terraform gerenciar bindings de IAM — não estava na lista original)
 
 Não habilitar outras APIs (Maps, BigQuery, Gemini/AI, Firebase, Cloud SQL
 etc.) sem necessidade arquitetural comprovada.
@@ -60,26 +62,30 @@ Não criar tudo simultaneamente.
 - [x] Cloud Storage verificado no console (nenhum bucket criado ainda,
       intencional).
 
-## Estado — codificado como Terraform neste repositório
+## Estado — aplicado via Terraform em `aprova-33`
 
-Ver [`infra/terraform/`](../infra/terraform/) para os passos 1, 2, 3, 4, 6,
-7 e 8 da ordem operacional, prontos para `terraform plan`/`apply` (ainda
-**não aplicados** — nenhum destes recursos existe de fato em `aprova-33`
-até que alguém com credenciais rode o apply):
+Ver [`infra/terraform/`](../infra/terraform/). Passos 1, 2, 3, 4, 6, 7 e 8
+da ordem operacional foram aplicados em produção em 2026-09-01
+(`terraform apply` rodado no Cloud Shell, autenticado como o dono do
+projeto — sem chave de service account envolvida):
 
-- Service accounts `aprova-runtime` e `aprova-deploy`, least privilege
+- [x] Service accounts `aprova-runtime` e `aprova-deploy`, least privilege
   (nunca Owner/Editor).
-- VPC `aprova-vpc` + subnet `aprova-subnet` (`10.10.0.0/24`,
+- [x] VPC `aprova-vpc` + subnet `aprova-subnet` (`10.10.0.0/24`,
   `us-central1`, Private Google Access ligado).
-- Firewall: apenas tráfego interno da subnet + SSH via IAP
+- [x] Firewall: apenas tráfego interno da subnet + SSH via IAP
   (`35.235.240.0/20`). Sem `0.0.0.0/0 → tcp:5432`, sem SSH público.
-- VM `aprova-db` (`e2-micro`, Ubuntu 22.04 LTS, **sem IP público**),
-  startup script instala apenas Docker.
-- Artifact Registry `aprova` (Docker, `us-central1`).
-- Bucket `aprova-assets-<sufixo>` (uniform access, acesso público
+- [x] VM `aprova-db` (`e2-micro`, Ubuntu 22.04 LTS, **sem IP público**,
+  IP interno `10.10.0.2`), startup script instala apenas Docker.
+- [x] Artifact Registry `aprova` (Docker, `us-central1`).
+- [x] Bucket `aprova-assets-919c4371` (uniform access, acesso público
   bloqueado).
-- Containers do Secret Manager para `DATABASE_URL` e `JWT_SECRET`
-  (sem valores — adicionados fora do Terraform/VCS).
+- [x] Containers do Secret Manager para `DATABASE_URL` e `JWT_SECRET`
+  (sem valores ainda — adicionados fora do Terraform/VCS quando a
+  aplicação precisar deles).
+
+Acesso à VM (sem IP público) é só via IAP:
+`gcloud compute ssh aprova-db --zone=us-central1-a --tunnel-through-iap`.
 
 ## Estado — pendente (fora deste módulo Terraform)
 

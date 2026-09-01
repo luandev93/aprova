@@ -1,5 +1,10 @@
 # APROVA — Terraform (Google Cloud foundation)
 
+**Status: applied to `aprova-33` on 2026-09-01** (via `terraform apply` run
+from Cloud Shell, authenticated as the project owner — no service account
+key involved). This module remains the source of truth; re-running
+`terraform plan` should show no changes unless something drifted.
+
 Codifies steps 1–8 of the operational order defined in
 [`docs/infra-handoff.md`](../../docs/infra-handoff.md):
 
@@ -41,10 +46,14 @@ a running workload worth alerting on.
 ## Prerequisites
 
 - `gcloud auth application-default login` (or a service account key) with
-  permission to manage the `aprova-33` project.
-- The APIs listed in the infra handoff must already be enabled (they are,
-  per section 8) — this module does not enable APIs itself, since enabling
-  them was a deliberate manual step already completed.
+  permission to manage the `aprova-33` project. Cloud Shell already
+  satisfies this if you're logged in as the project owner.
+- The APIs listed in the infra handoff must already be enabled — this
+  module does not enable APIs itself. Note: `terraform apply` also needs
+  the **Cloud Resource Manager API** enabled (`gcloud services enable
+  cloudresourcemanager.googleapis.com --project=aprova-33`) to manage IAM
+  bindings; it wasn't in the original manually-enabled list and had to be
+  turned on mid-apply the first time.
 
 ## Usage
 
