@@ -15,3 +15,15 @@ override.tf.json
 # OS / editor
 .DS_Store
 *.swp
+
+# Go
+apps/api/bin/
+.env
+.env.local
+
+# Node / Next.js
+node_modules/
+apps/web/.next/
+apps/web/out/
+*.tsbuildinfo
+npm-debug.log*

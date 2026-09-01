@@ -1,14 +1,21 @@
 # APROVA
 
-Plataforma SaaS de preparação para concursos. Este repositório, nesta
-etapa, cobre a **fundação de infraestrutura Google Cloud** do projeto —
-não o código da aplicação, que é responsabilidade de outro workstream.
+Plataforma SaaS de preparação para concursos. Monorepo com a fundação de
+infraestrutura Google Cloud e o código da aplicação (backend Go +
+frontend Next.js).
 
 ## Conteúdo
 
+- [`apps/api/`](apps/api/) — backend Go (`chi`, `pgx`/`sqlc`,
+  `golang-migrate`, verificação de Firebase ID token). API pública e CRUD
+  administrativo no mesmo serviço.
+- [`apps/web/`](apps/web/) — frontend Next.js (App Router, TypeScript,
+  Tailwind, PWA), incluindo a seção `/admin`.
 - [`docs/infra-handoff.md`](docs/infra-handoff.md) — estado oficial da
   configuração Google Cloud: o que já foi feito manualmente no Console, o
   que está codificado em Terraform, e o que ainda falta.
+- [`docs/app-handoff.md`](docs/app-handoff.md) — decisões e estado do
+  workstream de aplicação (stack, scaffold, pendências).
 - [`infra/terraform/`](infra/terraform/) — Infrastructure as Code (IAM,
   VPC, firewall, Compute Engine, Artifact Registry, Cloud Storage, Secret
   Manager) para o projeto `aprova-33`, região `us-central1`.
@@ -40,7 +47,7 @@ Always Free como restrição de projeto (não como detalhe posterior).
 
 ## Próximos passos
 
-Ver a seção "Estado — pendente" em `docs/infra-handoff.md` e a ordem
-operacional obrigatória (IAM → VPC → Firewall → Compute Engine →
-PostgreSQL → Artifact Registry → Cloud Storage → Secret Manager → Cloud
-Build → Cloud Run → Monitoring).
+Ver a seção "Estado — pendente" em `docs/infra-handoff.md` (infra) e em
+`docs/app-handoff.md` (aplicação) — ordem operacional obrigatória da infra:
+IAM → VPC → Firewall → Compute Engine → PostgreSQL → Artifact Registry →
+Cloud Storage → Secret Manager → Cloud Build → Cloud Run → Monitoring.
