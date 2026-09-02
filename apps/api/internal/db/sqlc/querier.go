@@ -6,12 +6,42 @@ package sqlc
 
 import (
 	"context"
+
+	"github.com/jackc/pgx/v5/pgtype"
 )
 
 type Querier interface {
+	CreateCourse(ctx context.Context, arg CreateCourseParams) (Course, error)
+	CreatePlan(ctx context.Context, arg CreatePlanParams) (Plan, error)
+	CreateQuestion(ctx context.Context, arg CreateQuestionParams) (Question, error)
+	CreateQuestionOption(ctx context.Context, arg CreateQuestionOptionParams) (QuestionOption, error)
+	CreateSubject(ctx context.Context, arg CreateSubjectParams) (Subject, error)
 	CreateUser(ctx context.Context, arg CreateUserParams) (User, error)
+	DeleteCourse(ctx context.Context, id pgtype.UUID) error
+	DeleteOptionsByQuestion(ctx context.Context, questionID pgtype.UUID) error
+	DeletePlan(ctx context.Context, id pgtype.UUID) error
+	DeleteQuestion(ctx context.Context, id pgtype.UUID) error
+	DeleteSubject(ctx context.Context, id pgtype.UUID) error
+	DeleteSubscription(ctx context.Context, id pgtype.UUID) error
+	GetCourse(ctx context.Context, id pgtype.UUID) (Course, error)
+	GetPlan(ctx context.Context, id pgtype.UUID) (Plan, error)
+	GetQuestion(ctx context.Context, id pgtype.UUID) (Question, error)
+	GetSubject(ctx context.Context, id pgtype.UUID) (Subject, error)
+	GetSubscriptionByUser(ctx context.Context, userID pgtype.UUID) (Subscription, error)
 	GetUserByFirebaseUID(ctx context.Context, firebaseUid string) (User, error)
+	ListCourses(ctx context.Context) ([]Course, error)
+	ListOptionsByQuestion(ctx context.Context, questionID pgtype.UUID) ([]QuestionOption, error)
+	ListPlans(ctx context.Context) ([]Plan, error)
+	ListPublishedCourses(ctx context.Context) ([]Course, error)
+	ListQuestionsBySubject(ctx context.Context, subjectID pgtype.UUID) ([]Question, error)
+	ListSubjectsByCourse(ctx context.Context, courseID pgtype.UUID) ([]Subject, error)
+	ListSubscriptions(ctx context.Context) ([]Subscription, error)
 	ListUsers(ctx context.Context, arg ListUsersParams) ([]User, error)
+	UpdateCourse(ctx context.Context, arg UpdateCourseParams) (Course, error)
+	UpdatePlan(ctx context.Context, arg UpdatePlanParams) (Plan, error)
+	UpdateQuestion(ctx context.Context, arg UpdateQuestionParams) (Question, error)
+	UpdateSubject(ctx context.Context, arg UpdateSubjectParams) (Subject, error)
+	UpsertSubscription(ctx context.Context, arg UpsertSubscriptionParams) (Subscription, error)
 }
 
 var _ Querier = (*Queries)(nil)

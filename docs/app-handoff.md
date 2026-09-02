@@ -19,6 +19,37 @@
 - **CRUD/admin**: mesmo backend Go (repositório genérico via sqlc), seção
   `/admin` no mesmo app Next.js — nunca outra stack ou outro serviço.
 
+## Estado — modelo de domínio (`apps/api`, 2026-09-02)
+
+Primeira modelagem real além do scaffold, com Postgres local (não a VM de
+produção) para validar:
+
+- `db/migrations/000002_domain.up.sql` — `plans`, `subscriptions`
+  (entitlement: 1 assinatura ativa por `user_id`, `status` em
+  `active`/`canceled`/`past_due`), `courses`, `subjects` (disciplinas de um
+  curso), `questions`, `question_options`.
+- CRUD administrativo completo em `internal/httpserver/{courses,subjects,
+  questions,plans,subscriptions}.go`, montado em `/api/admin/*`:
+  - `/api/admin/courses` → `/{courseID}/subjects` → `/{subjectID}/questions`
+    (questão + alternativas sempre escritas juntas, dentro de uma
+    transação — atualizar uma questão substitui todas as alternativas).
+  - `/api/admin/plans`.
+  - `/api/admin/subscriptions` (listagem) e
+    `/api/admin/users/{userID}/subscription` (upsert do entitlement de um
+    usuário).
+  - `/api/courses` (fora de `/admin`) lista só cursos publicados — é o que
+    o app do aluno vai consumir.
+- Autorização real (checar `role` do usuário, não só identidade Firebase
+  verificada) continua pendente — ver seção de pendências.
+- `internal/httpserver/admin_test.go` — testes de integração reais contra
+  Postgres local (curso → disciplina → questão com alternativas, update
+  substituindo alternativas, catálogo publicado, CRUD de planos). Rodam
+  contra `DATABASE_URL` (default `localhost:5432`, credenciais do
+  `docker-compose.yml`); pulam (skip) se não houver Postgres acessível.
+- `apps/api/docker-compose.yml` — Postgres local para dev, **não** o
+  Postgres de produção da VM `aprova-db` (aquele continua fora de
+  automação, ver `infra-handoff.md`).
+
 ## Estado — scaffold inicial (`apps/api`)
 
 - Go module `github.com/luandev93/aprova/apps/api`, `go 1.25`.
@@ -66,13 +97,19 @@
 
 ## Pendências (fora do scaffold)
 
-- [ ] Subir PostgreSQL na VM `aprova-db` (bloqueia dev/integração real).
+- [ ] Subir PostgreSQL na VM `aprova-db` (bloqueia integração real em
+      produção — dev local já funciona via `docker-compose.yml`).
 - [ ] Criar projeto Firebase e preencher `FIREBASE_PROJECT_ID` /
       `NEXT_PUBLIC_FIREBASE_*` reais (hoje só placeholders em
-      `.env.example`).
+      `.env.example`) — bloqueia testar login e `/api/*` de ponta a ponta,
+      inclusive localmente.
+- [ ] Autorização por papel (`role`) nas rotas `/api/admin/*` — hoje
+      qualquer identidade Firebase verificada acessa; falta checar
+      `users.role`.
+- [ ] UI em `apps/web/admin` para os novos recursos (cursos, disciplinas,
+      questões, planos, entitlement) — hoje só existem via API.
 - [ ] Popular `DATABASE_URL` / `JWT_SECRET` no Secret Manager.
 - [ ] Conectar Cloud Build ao repo e criar os serviços Cloud Run
       (dependiam de uma imagem de aplicação — agora existe).
-- [ ] Ícones PWA reais, login social, modelagem de domínio além de `users`
-      (cursos, questões, planos, entitlement).
+- [ ] Ícones PWA reais, login social.
 - [ ] CI (lint + build + testes) para `apps/api` e `apps/web`.

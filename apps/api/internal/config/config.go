@@ -8,11 +8,11 @@ import (
 )
 
 type Config struct {
-	Port                  string
-	DatabaseURL           string
-	FirebaseProjectID     string
+	Port                    string
+	DatabaseURL             string
+	FirebaseProjectID       string
 	FirebaseCredentialsPath string
-	AllowedOrigins        []string
+	AllowedOrigins          []string
 }
 
 func Load() (Config, error) {

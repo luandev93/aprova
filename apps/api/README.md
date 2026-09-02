@@ -24,12 +24,20 @@ db/queries/         queries fonte do sqlc
 
 ## Rodando localmente
 
-Requer PostgreSQL acessível (ex.: via túnel IAP até `aprova-db`) e um
-projeto Firebase configurado.
+Para desenvolvimento, suba um Postgres local (não é o Postgres de produção
+da VM `aprova-db` — aquele continua fora do Terraform, ver
+`docs/infra-handoff.md`):
 
 ```sh
-cp .env.example .env   # editar com valores reais
+docker compose up -d
+```
+
+Também requer um projeto Firebase configurado (`FIREBASE_PROJECT_ID`).
+
+```sh
+cp .env.example .env   # já aponta para o Postgres local do compose acima
 export $(cat .env | xargs)
+make migrate-up
 go run ./cmd/api
 ```
 
@@ -52,6 +60,19 @@ Após editar `db/queries/*.sql` ou `db/migrations/*.sql`:
 
 ```sh
 make sqlc
+```
+
+## Testes
+
+`internal/httpserver/admin_test.go` roda de ponta a ponta contra um
+Postgres real (curso → disciplina → questão + alternativas, planos), sem
+depender do Firebase — pula automaticamente se não achar um Postgres em
+`DATABASE_URL` (ou `localhost:5432` por padrão).
+
+```sh
+docker compose up -d   # ou um Postgres local já rodando
+make migrate-up
+go test ./...
 ```
 
 ## Docker / Cloud Run
