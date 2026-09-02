@@ -16,10 +16,20 @@ src/app/admin/       seção administrativa (gate de sessão; autorização real
                      é responsabilidade da API Go)
 src/app/login/       login com e-mail/senha via Firebase
 src/app/manifest.ts  manifest PWA (rota /manifest.webmanifest)
+src/app/admin/courses/         CRUD de cursos → disciplinas → questões
+src/app/admin/plans/           CRUD de planos
 src/components/      AuthProvider (contexto do usuário Firebase)
+src/components/question-form.tsx  formulário de questão + alternativas (create/edit)
 src/lib/firebase.ts  inicialização do Firebase client SDK
 src/lib/api.ts       fetch autenticado contra a API Go
+src/lib/admin-api.ts  cliente tipado para /api/admin/* (cursos, disciplinas,
+                     questões, planos)
 ```
+
+Sem um projeto Firebase configurado (`.env.local` com placeholders), o
+login não funciona — mas o app não quebra: `AuthProvider` trata falha de
+inicialização do Firebase como "deslogado" e as páginas renderizam
+normalmente (testado com Playwright headless nesta sessão).
 
 ## Rodando localmente
 

@@ -68,6 +68,33 @@ produção) para validar:
   Run.
 - `go build ./...` e `go vet ./...` passam limpos.
 
+## Estado — UI admin (`apps/web`, 2026-09-02)
+
+`src/app/admin/courses` e `src/app/admin/plans` consomem a API acima via
+`src/lib/admin-api.ts` (cliente tipado):
+
+- Cursos: listar/criar/editar/excluir; detalhe de um curso lista e cria
+  disciplinas.
+- Disciplinas: editar/excluir; detalhe lista questões e permite criar.
+- Questões: formulário único (`src/components/question-form.tsx`) reusado
+  para criar e editar, com alternativas dinâmicas (adicionar/remover,
+  marcar qual é a correta) — bate com a semântica da API de substituir
+  todas as alternativas no update.
+- Planos: listar/criar/ativar-desativar/excluir.
+- `npm run lint` e `npm run build` passam limpos.
+- Testado com Playwright headless (sem Firebase real configurado): as
+  páginas renderizam e o gate de `/admin` redireciona corretamente para
+  `/login` quando deslogado. **Não foi possível testar o CRUD de ponta a
+  ponta pela UI** (POST/PUT/DELETE reais) porque isso exige um usuário
+  Firebase autenticado — os testes de integração Go (`admin_test.go`)
+  cobrem a lógica da API contra Postgres real, mas o caminho
+  navegador → login → API ainda não tem cobertura.
+- Corrigido durante essa validação: `AuthProvider` derrubava a aplicação
+  inteira (toda página, não só `/login`) com uma `FirebaseError:
+  auth/invalid-api-key` não capturada sempre que rodava sem projeto
+  Firebase configurado — agora trata a falha de inicialização como
+  "deslogado" em vez de crashar.
+
 ## Estado — scaffold inicial (`apps/web`)
 
 - Next.js 16 (App Router, Turbopack) + TypeScript + Tailwind v4, gerado via
@@ -106,8 +133,10 @@ produção) para validar:
 - [ ] Autorização por papel (`role`) nas rotas `/api/admin/*` — hoje
       qualquer identidade Firebase verificada acessa; falta checar
       `users.role`.
-- [ ] UI em `apps/web/admin` para os novos recursos (cursos, disciplinas,
-      questões, planos, entitlement) — hoje só existem via API.
+- [ ] UI para entitlement (`/api/admin/subscriptions`) — cursos, disciplinas,
+      questões e planos já têm UI em `apps/web/admin`.
+- [ ] Testar o CRUD de ponta a ponta pela UI (não só via API/testes Go) —
+      exige um usuário Firebase real para logar.
 - [ ] Popular `DATABASE_URL` / `JWT_SECRET` no Secret Manager.
 - [ ] Conectar Cloud Build ao repo e criar os serviços Cloud Run
       (dependiam de uma imagem de aplicação — agora existe).
