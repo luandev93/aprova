@@ -20,6 +20,36 @@ frontend Next.js).
   VPC, firewall, Compute Engine, Artifact Registry, Cloud Storage, Secret
   Manager) para o projeto `aprova-33`, região `us-central1`.
 
+## Estado atual
+
+Sem hospedagem ativa e sem link público ainda — a infra GCP tem só IAM,
+VPC, billing e orçamento prontos (feitos manualmente no Console); Compute
+Engine, PostgreSQL de produção, Cloud Build e Cloud Run (onde o app
+rodaria) ainda não foram criados. O que já está implementado e validado
+**localmente**:
+
+- **Modelo de domínio real** (`apps/api`): `plans`, `subscriptions`
+  (entitlement — 1 assinatura ativa por usuário), `courses`, `subjects`,
+  `questions`, `question_options`, com migrations `golang-migrate`.
+- **CRUD administrativo completo**, API + UI: cursos → disciplinas →
+  questões (com alternativas), planos, e upsert de entitlement por
+  usuário — rotas em `/api/admin/*`, telas em `apps/web` (`/admin`).
+- **Catálogo público** (`/api/courses`) já separado do admin, listando só
+  cursos publicados — é o que o app do aluno vai consumir.
+- **Testes de integração Go** (`admin_test.go`) rodando contra Postgres
+  real via `docker-compose.yml` (curso→disciplina→questão, update
+  substituindo alternativas, CRUD de planos).
+- **Autenticação Firebase** no client e verificação de ID token na API;
+  autorização por papel (`role`) e testes de CRUD ponta-a-ponta pelo
+  navegador ainda pendentes (exigem um projeto Firebase real configurado).
+- **PWA instalável** (`apps/web`), com ícones ainda placeholder.
+- `go build`/`go vet` e `npm run lint`/`npm run build` passam limpos nos
+  dois apps.
+
+Detalhe completo e lista de pendências em
+[`docs/app-handoff.md`](docs/app-handoff.md) e
+[`docs/infra-handoff.md`](docs/infra-handoff.md).
+
 ## Arquitetura alvo
 
 ```
