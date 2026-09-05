@@ -87,20 +87,64 @@ projeto — sem chave de service account envolvida):
 Acesso à VM (sem IP público) é só via IAP:
 `gcloud compute ssh aprova-db --zone=us-central1-a --tunnel-through-iap`.
 
-## Estado — pendente (fora deste módulo Terraform)
+## Estado — Cloud Run (código pronto, execução pendente)
 
-- [ ] Subir o container PostgreSQL na VM `aprova-db` e ligar suas
-      credenciais ao Secret Manager (deliberadamente não automatizado —
-      ver `infra/terraform/README.md`).
-- [ ] Conectar Cloud Build ao repositório `luandev93/aprova` (fluxo OAuth
-      manual no Console/`gcloud builds connections`).
-- [ ] Criar o(s) serviço(s) Cloud Run (frontend/API) — depende da imagem
-      da aplicação, que é entregue por outro workstream.
-- [ ] Dashboards/alertas de Monitoring.
+`infra/terraform/cloud_run.tf` já define os dois serviços (`aprova-api`,
+`aprova-web`) e `cloudbuild.yaml` (raiz do repo) já define o pipeline de
+build+push+deploy — nenhum dos dois foi aplicado/executado ainda. Nenhuma
+sessão de Claude Code tem `gcloud`/`terraform` nem credenciais contra
+`aprova-33`; os passos abaixo são manuais, na ordem, feitos por quem tem
+acesso ao projeto (Cloud Shell, como da primeira aplicação):
+
+1. **Subir o PostgreSQL na VM `aprova-db`** (deliberadamente não
+   automatizado — ver `infra/terraform/README.md`):
+   ```sh
+   gcloud compute ssh aprova-db --zone=us-central1-a --tunnel-through-iap
+   # na VM: docker run -d --name aprova-db -p 5432:5432 \
+   #   -e POSTGRES_PASSWORD=<gerar> -e POSTGRES_DB=aprova \
+   #   -v /opt/aprova/pgdata:/var/lib/postgresql/data postgres:16
+   ```
+2. **Popular os secrets reais**:
+   ```sh
+   printf '%s' 'postgresql://postgres:<senha>@10.10.0.2:5432/aprova?sslmode=disable' \
+     | gcloud secrets versions add DATABASE_URL --data-file=-
+   openssl rand -base64 32 | tr -d '\n' \
+     | gcloud secrets versions add JWT_SECRET --data-file=-
+   ```
+3. **Conectar Cloud Build ao GitHub** (interativo, não automatizável):
+   `gcloud builds connections create github aprova-connection --region=us-central1`
+   (completa a autorização OAuth no link que o comando devolve), depois
+   `gcloud builds repositories create aprova-repo --connection=aprova-connection --region=us-central1 --remote-uri=https://github.com/luandev93/aprova.git`.
+4. **Criar o trigger** apontando pro `cloudbuild.yaml` da raiz:
+   ```sh
+   gcloud builds triggers create github \
+     --name=aprova-deploy --region=us-central1 \
+     --repository=projects/aprova-33/locations/us-central1/connections/aprova-connection/repositories/aprova-repo \
+     --branch-pattern='^main$' --build-config=cloudbuild.yaml \
+     --service-account=projects/aprova-33/serviceAccounts/aprova-deploy@aprova-33.iam.gserviceaccount.com
+   ```
+5. **Aplicar o Terraform** (Cloud Shell, como em 2026-09-01) — cria os dois
+   serviços Cloud Run com a imagem placeholder pública definida em
+   `variables.tf` (`api_image`/`web_image`), pra não travar por falta de
+   imagem real:
+   ```sh
+   cd infra/terraform && terraform plan && terraform apply
+   ```
+6. **Disparar o trigger** (push em `main`, ou `gcloud builds triggers run
+   aprova-deploy --branch=main`) — publica a imagem real no Artifact
+   Registry e atualiza os dois serviços Cloud Run via `gcloud run deploy`
+   (o `lifecycle.ignore_changes` no Terraform evita que um `apply` futuro
+   reverta pra imagem placeholder).
+7. **Verificar**: `curl https://<api_url output>/healthz` deve responder;
+   abrir `<web_url output>` no navegador deve carregar o frontend.
+- [ ] Dashboards/alertas de Monitoring — ainda não codificado.
 - [ ] Domínio (ainda não assumido como gratuito).
-- [ ] Estratégia de autenticação (Google/Firebase Auth vs. própria) —
-      decisão da fase de implementação, a infraestrutura permanece
-      compatível com ambas.
+- [ ] **Projeto Firebase real** (`FIREBASE_PROJECT_ID` /
+      `NEXT_PUBLIC_FIREBASE_*`) — separado dos passos acima; sem ele os
+      serviços sobem e o `/healthz` responde, mas login e `/api/*`
+      autenticado não funcionam de ponta a ponta.
+- [ ] Autorização por papel (`role`) nas rotas `/api/admin/*` — ver
+      `docs/app-handoff.md`.
 
 ## Regras de segurança (nunca)
 
