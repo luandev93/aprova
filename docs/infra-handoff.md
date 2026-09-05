@@ -1,6 +1,6 @@
 # APROVA — Infraestrutura Google Cloud (estado oficial)
 
-> Última atualização: 2026-09-01. Este documento é o registro oficial da
+> Última atualização: 2026-09-05. Este documento é o registro oficial da
 > configuração de plataforma Google Cloud do APROVA. Ele cobre apenas
 > infraestrutura — a implementação da aplicação é responsabilidade de outro
 > workstream e não é assumida aqui.
@@ -87,17 +87,55 @@ projeto — sem chave de service account envolvida):
 Acesso à VM (sem IP público) é só via IAP:
 `gcloud compute ssh aprova-db --zone=us-central1-a --tunnel-through-iap`.
 
-## Estado — Cloud Run (código pronto, execução pendente)
+## Estado — Cloud Run (execução em andamento — retomar aqui)
 
 `infra/terraform/cloud_run.tf` já define os dois serviços (`aprova-api`,
 `aprova-web`) e `cloudbuild.yaml` (raiz do repo) já define o pipeline de
-build+push+deploy — nenhum dos dois foi aplicado/executado ainda. Nenhuma
-sessão de Claude Code tem `gcloud`/`terraform` nem credenciais contra
-`aprova-33`; os passos abaixo são manuais, na ordem, feitos por quem tem
-acesso ao projeto (Cloud Shell, como da primeira aplicação):
+build+push+deploy. Nenhuma sessão de Claude Code tem `gcloud`/`terraform`
+nem credenciais contra `aprova-33`; a execução real é feita manualmente
+por quem tem acesso ao projeto, via Cloud Shell (console.cloud.google.com,
+projeto `aprova-33`), com uma sessão de Claude Code guiando comando a
+comando quando útil.
+
+**Progresso confirmado em 2026-09-05** (retome exatamente daqui numa nova
+sessão/chat — cole este documento ou aponte pra ele):
+
+- [x] `gcloud config set project aprova-33` confirmado, `gcloud compute
+  instances list` / `gcloud secrets list` / `gcloud artifacts repositories
+  list` conferidos — tudo bate com o estado documentado acima (VM rodando
+  sem IP público, os 2 secrets existem vazios, o Artifact Registry existe).
+- [x] SSH via IAP na VM funciona: `gcloud compute ssh aprova-db
+  --zone=us-central1-a --tunnel-through-iap`.
+- [x] **Bug real encontrado**: o startup script da VM `aprova-db`
+  (documentado acima como responsável por instalar o Docker
+  automaticamente) **não instalou o Docker** — precisou ser instalado
+  manualmente na VM (`sudo apt-get update && sudo apt-get install -y
+  docker.io && sudo systemctl enable --now docker`). Isso ainda não foi
+  corrigido no Terraform (o startup script de `aprova-db`, em
+  `infra/terraform/*.tf`, precisa ser revisado/testado numa sessão de
+  código — não numa sessão de execução manual). Adicionado à lista de
+  pendências abaixo.
+- [ ] **Próximo passo exato**: dentro da VM (via SSH acima), confirmar/repetir:
+  ```sh
+  PGPASS=$(openssl rand -base64 24 | tr -d '/+=')
+  sudo mkdir -p /opt/aprova/pgdata
+  sudo docker run -d --name aprova-db \
+    --restart unless-stopped \
+    -p 5432:5432 \
+    -e POSTGRES_PASSWORD="$PGPASS" \
+    -e POSTGRES_DB=aprova \
+    -v /opt/aprova/pgdata:/var/lib/postgresql/data \
+    postgres:16
+  sudo docker ps
+  ```
+  Não deixe a senha (`$PGPASS`) aparecer em texto puro fora da própria
+  sessão SSH — ela só precisa ser usada localmente pra montar a
+  `DATABASE_URL` no passo 2 abaixo, na mesma sessão de terminal.
+- [ ] Depois disso, seguir os passos 2-7 abaixo (ainda não iniciados).
 
 1. **Subir o PostgreSQL na VM `aprova-db`** (deliberadamente não
-   automatizado — ver `infra/terraform/README.md`):
+   automatizado — ver `infra/terraform/README.md`) — comando de referência
+   (ver versão exata a rodar agora no bloco "Próximo passo" acima):
    ```sh
    gcloud compute ssh aprova-db --zone=us-central1-a --tunnel-through-iap
    # na VM: docker run -d --name aprova-db -p 5432:5432 \
@@ -137,6 +175,11 @@ acesso ao projeto (Cloud Shell, como da primeira aplicação):
    reverta pra imagem placeholder).
 7. **Verificar**: `curl https://<api_url output>/healthz` deve responder;
    abrir `<web_url output>` no navegador deve carregar o frontend.
+- [ ] **Corrigir o startup script da VM `aprova-db`** — não está
+      instalando o Docker automaticamente como documentado (achado em
+      2026-09-05, contornado manualmente naquela execução, mas o
+      Terraform ainda não reflete o conserto — revisar em
+      `infra/terraform/*.tf` numa sessão de código, não numa de execução).
 - [ ] Dashboards/alertas de Monitoring — ainda não codificado.
 - [ ] Domínio (ainda não assumido como gratuito).
 - [ ] **Projeto Firebase real** (`FIREBASE_PROJECT_ID` /
