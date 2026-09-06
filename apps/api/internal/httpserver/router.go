@@ -20,7 +20,7 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 	r := chi.NewRouter()
 	r.Use(middleware.RequestID); r.Use(middleware.RealIP); r.Use(middleware.Logger); r.Use(middleware.Recoverer)
 	r.Use(cors.Handler(cors.Options{AllowedOrigins: allowedOrigins, AllowedMethods: []string{"GET","POST","PUT","PATCH","DELETE","OPTIONS"}, AllowedHeaders: []string{"Authorization","Content-Type"}, AllowCredentials: true}))
-	r.Get("/healthz", healthHandler(pool))
+	r.Get("/health", healthHandler(pool))
 	r.Route("/api", func(r chi.Router) {
 		r.Use(verifier.Middleware); r.Use(syncUserMiddleware(pool)); r.Get("/me", meHandler)
 		r.Get("/student/modules", studentModulesHandler(pool))
@@ -36,5 +36,5 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 	return r
 }
 
-func healthHandler(pool *pgxpool.Pool) http.HandlerFunc{return func(w http.ResponseWriter,r *http.Request){if err:=pool.Ping(r.Context());err!=nil{w.WriteHeader(http.StatusServiceUnavailable);json.NewEncoder(w).Encode(map[string]string{"status":"degraded","error":err.Error()});return};w.WriteHeader(http.StatusOK);json.NewEncoder(w).Encode(map[string]string{"status":"ok"})}}
+func healthHandler(pool *pgxpool.Pool) http.HandlerFunc{return func(w http.ResponseWriter,r *http.Request){if err:=pool.Ping(r.Context());err!=nil{w.WriteHeader(http.StatusServiceUnavailable);json.NewEncoder(w).Encode(map[string]string{"status":"degraded","error":err.Error()});return};w.Header().Set("Content-Type","application/json");w.WriteHeader(http.StatusOK);json.NewEncoder(w).Encode(map[string]string{"status":"ok"})}}
 func meHandler(w http.ResponseWriter,r *http.Request){user,ok:=auth.UserFromContext(r.Context());if !ok{http.Error(w,"unauthenticated",http.StatusUnauthorized);return};w.Header().Set("Content-Type","application/json");json.NewEncoder(w).Encode(map[string]string{"uid":user.UID,"email":user.Email})}
