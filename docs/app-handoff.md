@@ -64,7 +64,9 @@ levada ao PostgreSQL de produção.
   usuários autorizados.
 - Questão + alternativas são escritas juntas em transação; update de questão
   substitui as alternativas.
-- `/healthz` é público; `/api/*` exige autenticação conforme a rota.
+- `/health` é público; `/api/*` exige autenticação conforme a rota. O caminho
+  `/healthz` é reservado pelo Cloud Run e não pode ser usado como endpoint
+  público do serviço.
 
 ### Autorização administrativa
 
@@ -105,6 +107,8 @@ A aplicação está publicada no Google Cloud:
   e-mail/senha.
 - PostgreSQL de produção roda em `aprova-db` (`10.10.0.2`) em container
   `postgres:16`, sem IP público.
+- O release mais recente validado pelo Cloud Build foi concluído com sucesso,
+  e a revisão da API recebeu 100% do tráfego.
 
 ### Conteúdo inicial
 
