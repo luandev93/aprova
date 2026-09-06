@@ -4,9 +4,8 @@ import { redirect } from "next/navigation";
 
 import { useAuth } from "@/components/auth-provider";
 
-// Admin gate: only checks that a Firebase-authenticated session exists.
-// Role/entitlement checks happen server-side in the Go API, which is the
-// source of truth for who is actually allowed to act on /admin/* data.
+const ADMIN_EMAIL = "luandev93@gmail.com";
+
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   const { user, loading } = useAuth();
 
@@ -16,6 +15,10 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
 
   if (!user) {
     redirect("/login");
+  }
+
+  if (user.email?.trim().toLowerCase() !== ADMIN_EMAIL) {
+    redirect("/");
   }
 
   return (
