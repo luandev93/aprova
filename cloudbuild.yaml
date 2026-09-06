@@ -1,19 +1,17 @@
-# Cloud Build pipeline: build+push both app images, then deploy them to the
-# Cloud Run services created by infra/terraform/cloud_run.tf.
+# VALIDATION pipeline: builds the API and WEB images only.
+# It intentionally does NOT push to Artifact Registry and does NOT deploy to Cloud Run.
+# Production releases must use cloudbuild-release.yaml explicitly.
 
 substitutions:
   _REGION: us-central1
   _REPO: aprova
   _AR_HOST: us-central1-docker.pkg.dev
-  # Passed into apps/web's Docker build so Next.js inlines the real API URL
-  # and Firebase config into the client bundle at build time (NEXT_PUBLIC_*
-  # vars are baked in at build, not read from Cloud Run's runtime env -- see
-  # apps/web/Dockerfile).
   _API_BASE_URL: https://aprova-api-681658596417.us-central1.run.app
-  _FIREBASE_API_KEY: AIzaSyAlStRQNSF7Dn_MrlePoAKDXfZCE0IblpI
+  # Public Firebase client configuration is supplied by the release workflow.
+  _FIREBASE_API_KEY: ''
   _FIREBASE_AUTH_DOMAIN: aprova-33.firebaseapp.com
   _FIREBASE_PROJECT_ID: aprova-33
-  _FIREBASE_APP_ID: 1:681658596417:web:461f3a6f5daf30074d9ac0
+  _FIREBASE_APP_ID: ''
 
 steps:
   - id: build-api
@@ -21,24 +19,15 @@ steps:
     args:
       - build
       - -t
-      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$BUILD_ID
-      - -t
-      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:latest
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:validation-$BUILD_ID
       - apps/api
-
-  - id: push-api
-    name: gcr.io/cloud-builders/docker
-    args: [push, --all-tags, "${_AR_HOST}/$PROJECT_ID/${_REPO}/api"]
-    waitFor: [build-api]
 
   - id: build-web
     name: gcr.io/cloud-builders/docker
     args:
       - build
       - -t
-      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$BUILD_ID
-      - -t
-      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:latest
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:validation-$BUILD_ID
       - --build-arg
       - NEXT_PUBLIC_API_BASE_URL=${_API_BASE_URL}
       - --build-arg
@@ -50,43 +39,7 @@ steps:
       - --build-arg
       - NEXT_PUBLIC_FIREBASE_APP_ID=${_FIREBASE_APP_ID}
       - apps/web
-
-  - id: push-web
-    name: gcr.io/cloud-builders/docker
-    args: [push, --all-tags, "${_AR_HOST}/$PROJECT_ID/${_REPO}/web"]
-    waitFor: [build-web]
-
-  - id: deploy-api
-    name: gcr.io/google.com/cloudsdktool/cloud-sdk
-    entrypoint: gcloud
-    args:
-      - run
-      - deploy
-      - aprova-api
-      - --image=${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$BUILD_ID
-      - --region=${_REGION}
-      - --quiet
-      - --allow-unauthenticated
-    waitFor: [push-api]
-
-  - id: deploy-web
-    name: gcr.io/google.com/cloudsdktool/cloud-sdk
-    entrypoint: gcloud
-    args:
-      - run
-      - deploy
-      - aprova-web
-      - --image=${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$BUILD_ID
-      - --region=${_REGION}
-      - --quiet
-      - --allow-unauthenticated
-    waitFor: [push-web]
-
-images:
-  - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$BUILD_ID
-  - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:latest
-  - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$BUILD_ID
-  - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:latest
+    waitFor: [build-api]
 
 options:
   logging: CLOUD_LOGGING_ONLY
