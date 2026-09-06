@@ -1,0 +1,242 @@
+package httpserver
+
+import (
+    "net/http"
+    "strings"
+    "time"
+
+    "github.com/go-chi/chi/v5"
+    "github.com/google/uuid"
+    "github.com/jackc/pgx/v5"
+    "github.com/jackc/pgx/v5/pgxpool"
+
+    "github.com/luandev93/aprova/apps/api/internal/auth"
+)
+
+type studentDashboardResponse struct {
+    TotalLessons       int     `json:"total_lessons"`
+    CompletedLessons   int     `json:"completed_lessons"`
+    TotalQuestions     int     `json:"total_questions"`
+    AnsweredQuestions  int     `json:"answered_questions"`
+    CorrectAnswers     int     `json:"correct_answers"`
+    ProgressPercent    float64 `json:"progress_percent"`
+    RemainingLessons   int     `json:"remaining_lessons"`
+    RemainingQuestions int     `json:"remaining_questions"`
+    DaysUntilExam      *int    `json:"days_until_exam"`
+    ExamDate           *string `json:"exam_date"`
+    DailyLessonGoal    int     `json:"daily_lesson_goal"`
+    DailyQuestionGoal  int     `json:"daily_question_goal"`
+}
+
+type studentSubjectProgress struct {
+    ID                 uuid.UUID `json:"id"`
+    Title              string    `json:"title"`
+    Position           int32     `json:"position"`
+    TotalLessons       int       `json:"total_lessons"`
+    CompletedLessons   int       `json:"completed_lessons"`
+    RemainingLessons   int       `json:"remaining_lessons"`
+}
+
+type studentPreferences struct {
+    Theme     string `json:"theme"`
+    AvatarURL string `json:"avatar_url"`
+}
+
+func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
+    r := chi.NewRouter()
+
+    r.Get("/dashboard", func(w http.ResponseWriter, req *http.Request) {
+        user, ok := auth.UserFromContext(req.Context())
+        if !ok {
+            writeError(w, http.StatusUnauthorized, "unauthenticated")
+            return
+        }
+
+        var out studentDashboardResponse
+        var examDate *time.Time
+        err := pool.QueryRow(req.Context(), `
+            SELECT
+                COUNT(DISTINCT l.id),
+                COUNT(DISTINCT ulp.lesson_id),
+                COUNT(DISTINCT q.id),
+                COUNT(DISTINCT uqa.id),
+                COUNT(DISTINCT CASE WHEN uqa.is_correct THEN uqa.id END),
+                MAX(m.exam_date)
+            FROM users u
+            JOIN user_modules um ON um.user_id = u.id
+            JOIN modules m ON m.id = um.module_id AND m.is_active = true
+            JOIN courses c ON c.module_id = m.id AND c.is_published = true
+            JOIN subjects s ON s.course_id = c.id
+            JOIN lessons l ON l.subject_id = s.id
+            LEFT JOIN user_lesson_progress ulp
+                ON ulp.user_id = u.id AND ulp.lesson_id = l.id
+            LEFT JOIN lesson_questions lq ON lq.lesson_id = l.id
+            LEFT JOIN questions q ON q.id = lq.question_id
+            LEFT JOIN LATERAL (
+                SELECT id, is_correct
+                FROM user_question_attempts
+                WHERE user_id = u.id AND question_id = q.id
+                ORDER BY answered_at DESC
+                LIMIT 1
+            ) uqa ON true
+            WHERE u.firebase_uid = $1
+        `, user.UID).Scan(
+            &out.TotalLessons,
+            &out.CompletedLessons,
+            &out.TotalQuestions,
+            &out.AnsweredQuestions,
+            &out.CorrectAnswers,
+            &examDate,
+        )
+        if err != nil {
+            writeError(w, http.StatusInternalServerError, "get student dashboard")
+            return
+        }
+
+        out.RemainingLessons = out.TotalLessons - out.CompletedLessons
+        if out.RemainingLessons < 0 { out.RemainingLessons = 0 }
+        out.RemainingQuestions = out.TotalQuestions - out.AnsweredQuestions
+        if out.RemainingQuestions < 0 { out.RemainingQuestions = 0 }
+        if out.TotalLessons > 0 {
+            out.ProgressPercent = float64(out.CompletedLessons) / float64(out.TotalLessons) * 100
+        }
+
+        if examDate != nil {
+            date := examDate.Format("2006-01-02")
+            out.ExamDate = &date
+            days := int(time.Until(time.Date(examDate.Year(), examDate.Month(), examDate.Day(), 23, 59, 59, 0, time.Local)).Hours() / 24)
+            if days < 0 { days = 0 }
+            out.DaysUntilExam = &days
+            divisor := days
+            if divisor < 1 { divisor = 1 }
+            out.DailyLessonGoal = (out.RemainingLessons + divisor - 1) / divisor
+            out.DailyQuestionGoal = (out.RemainingQuestions + divisor - 1) / divisor
+        }
+
+        writeJSON(w, http.StatusOK, out)
+    })
+
+    r.Get("/progress", func(w http.ResponseWriter, req *http.Request) {
+        user, ok := auth.UserFromContext(req.Context())
+        if !ok {
+            writeError(w, http.StatusUnauthorized, "unauthenticated")
+            return
+        }
+        rows, err := pool.Query(req.Context(), `
+            SELECT s.id, s.title, s.position,
+                   COUNT(DISTINCT l.id) AS total_lessons,
+                   COUNT(DISTINCT ulp.lesson_id) AS completed_lessons
+            FROM users u
+            JOIN user_modules um ON um.user_id = u.id
+            JOIN modules m ON m.id = um.module_id AND m.is_active = true
+            JOIN courses c ON c.module_id = m.id AND c.is_published = true
+            JOIN subjects s ON s.course_id = c.id
+            JOIN lessons l ON l.subject_id = s.id
+            LEFT JOIN user_lesson_progress ulp
+              ON ulp.user_id = u.id AND ulp.lesson_id = l.id
+            WHERE u.firebase_uid = $1
+            GROUP BY s.id, s.title, s.position
+            ORDER BY s.position ASC, s.created_at ASC
+        `, user.UID)
+        if err != nil {
+            writeError(w, http.StatusInternalServerError, "get student progress")
+            return
+        }
+        defer rows.Close()
+        out := make([]studentSubjectProgress, 0)
+        for rows.Next() {
+            var item studentSubjectProgress
+            if err := rows.Scan(&item.ID, &item.Title, &item.Position, &item.TotalLessons, &item.CompletedLessons); err != nil {
+                writeError(w, http.StatusInternalServerError, "decode student progress")
+                return
+            }
+            item.RemainingLessons = item.TotalLessons - item.CompletedLessons
+            if item.RemainingLessons < 0 { item.RemainingLessons = 0 }
+            out = append(out, item)
+        }
+        if err := rows.Err(); err != nil {
+            writeError(w, http.StatusInternalServerError, "iterate student progress")
+            return
+        }
+        writeJSON(w, http.StatusOK, out)
+    })
+
+    r.Put("/lessons/{lessonID}/complete", func(w http.ResponseWriter, req *http.Request) {
+        user, ok := auth.UserFromContext(req.Context())
+        if !ok {
+            writeError(w, http.StatusUnauthorized, "unauthenticated")
+            return
+        }
+        lessonID, err := uuid.Parse(chi.URLParam(req, "lessonID"))
+        if err != nil {
+            writeError(w, http.StatusBadRequest, "invalid lesson id")
+            return
+        }
+        var userID uuid.UUID
+        if err := pool.QueryRow(req.Context(), "SELECT id FROM users WHERE firebase_uid = $1", user.UID).Scan(&userID); err != nil {
+            if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "user not found") } else { writeError(w, http.StatusInternalServerError, "get user") }
+            return
+        }
+        var allowed bool
+        if err := pool.QueryRow(req.Context(), `
+            SELECT EXISTS (
+                SELECT 1
+                FROM lessons l
+                JOIN subjects s ON s.id = l.subject_id
+                JOIN courses c ON c.id = s.course_id AND c.is_published = true
+                JOIN user_modules um ON um.module_id = c.module_id
+                WHERE l.id = $1 AND um.user_id = $2
+            )
+        `, lessonID, userID).Scan(&allowed); err != nil || !allowed {
+            writeError(w, http.StatusNotFound, "lesson not accessible")
+            return
+        }
+        _, err = pool.Exec(req.Context(), `
+            INSERT INTO user_lesson_progress (user_id, lesson_id)
+            VALUES ($1, $2)
+            ON CONFLICT (user_id, lesson_id)
+            DO UPDATE SET updated_at = now()
+        `, userID, lessonID)
+        if err != nil { writeError(w, http.StatusInternalServerError, "complete lesson"); return }
+        writeJSON(w, http.StatusOK, map[string]bool{"completed": true})
+    })
+
+    r.Get("/preferences", func(w http.ResponseWriter, req *http.Request) {
+        user, ok := auth.UserFromContext(req.Context())
+        if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
+        var out studentPreferences
+        err := pool.QueryRow(req.Context(), `
+            SELECT up.theme, up.avatar_url
+            FROM users u
+            LEFT JOIN user_preferences up ON up.user_id = u.id
+            WHERE u.firebase_uid = $1
+        `, user.UID).Scan(&out.Theme, &out.AvatarURL)
+        if err == pgx.ErrNoRows {
+            writeJSON(w, http.StatusOK, studentPreferences{Theme: "system"})
+            return
+        }
+        if err != nil { writeError(w, http.StatusInternalServerError, "get preferences"); return }
+        if strings.TrimSpace(out.Theme) == "" { out.Theme = "system" }
+        writeJSON(w, http.StatusOK, out)
+    })
+
+    r.Put("/preferences", func(w http.ResponseWriter, req *http.Request) {
+        user, ok := auth.UserFromContext(req.Context())
+        if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
+        var input studentPreferences
+        if err := decodeJSON(req, &input); err != nil { writeError(w, http.StatusBadRequest, "invalid body"); return }
+        if input.Theme != "system" && input.Theme != "light" && input.Theme != "dark" { writeError(w, http.StatusBadRequest, "invalid theme"); return }
+        var userID uuid.UUID
+        if err := pool.QueryRow(req.Context(), "SELECT id FROM users WHERE firebase_uid = $1", user.UID).Scan(&userID); err != nil { writeError(w, http.StatusInternalServerError, "get user"); return }
+        _, err := pool.Exec(req.Context(), `
+            INSERT INTO user_preferences (user_id, theme, avatar_url, updated_at)
+            VALUES ($1, $2, $3, now())
+            ON CONFLICT (user_id) DO UPDATE
+            SET theme = EXCLUDED.theme, avatar_url = EXCLUDED.avatar_url, updated_at = now()
+        `, userID, input.Theme, input.AvatarURL)
+        if err != nil { writeError(w, http.StatusInternalServerError, "save preferences"); return }
+        writeJSON(w, http.StatusOK, input)
+    })
+
+    return r
+}
