@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { signOut, type User } from "firebase/auth";
 import { usePathname } from "next/navigation";
 import { getFirebaseAuth } from "@/lib/firebase";
-import { BookIcon, ChartIcon, UserIcon, SettingsIcon, MenuIcon, LogOutIcon, TargetIcon } from "@/components/icons";
+import { BookIcon, ChartIcon, ListIcon, UserIcon, SettingsIcon, MenuIcon, LogOutIcon, TargetIcon } from "@/components/icons";
 import { PWAInstall } from "@/components/pwa-install";
 
 const adminEmail = "luandev93@gmail.com";
@@ -14,7 +14,7 @@ const nav = [
   { href: "/perfil", label: "Meu Perfil", icon: UserIcon },
   { href: "/", label: "Página Inicial", icon: ChartIcon },
   { href: "/courses", label: "Cursos", icon: BookIcon },
-  { href: "/materias", label: "Matérias", icon: TargetIcon },
+  { href: "/materias", label: "Matérias", icon: ListIcon },
   { href: "/simulados", label: "Simulados", icon: TargetIcon },
 ];
 
