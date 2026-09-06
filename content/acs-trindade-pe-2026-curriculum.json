@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "course_slug": "acs-trindade-pe-2026",
   "source": {
     "type": "official_edital",
@@ -9,6 +9,43 @@
     "exam_questions": 50,
     "exam_options": 5
   },
+  "complementary_sources": [
+    {
+      "type": "commercial_course_topic_map",
+      "provider": "Estrategia Concursos",
+      "title": "Curso Básico para Agente Comunitário de Saúde",
+      "source_url": "https://www.estrategiaconcursos.com.br/curso/curso-basico-para-agente-comunitario-de-saude/",
+      "current_page_observation": "A página consultada apresenta um curso de 85 horas com trilha de conteúdos específicos para ACS.",
+      "usage_rule": "Usar somente como mapa complementar de cobertura e aprofundamento. O edital de Trindade/PE permanece como fonte principal de prioridade, ordem e incidência.",
+      "topics": [
+        "Doenças transmissíveis e Infecções Sexualmente Transmissíveis — Parte I",
+        "Doenças transmissíveis e Infecções Sexualmente Transmissíveis — Parte II",
+        "Saúde da Mulher",
+        "Saúde da Criança",
+        "Saúde do adulto e idoso",
+        "Calendário de vacinação",
+        "Saúde mental",
+        "Epidemiologia e Sistemas de informação",
+        "Regulamentação da profissão de Agente Comunitário de Saúde",
+        "Constituição Federal de 1988 — artigos 196 a 200",
+        "Lei Federal nº 8.080/90",
+        "Lei Federal nº 8.142/90",
+        "Política Nacional de Atenção Básica — PNAB — Portaria nº 2.436/17",
+        "Política Nacional de Humanização",
+        "Principais doenças transmissíveis",
+        "Financiamento do SUS",
+        "Rede Alyne",
+        "Notificação imediata",
+        "Lista de Doenças e Agravos"
+      ],
+      "integration_model": {
+        "priority_1": "Cobertura explícita do edital de Trindade/PE",
+        "priority_2": "Aprofundamento de tópico do edital por subtemas encontrados no curso complementar",
+        "priority_3": "Conteúdo complementar relevante para ACS, mesmo fora do texto literal do edital, marcado como COMPLEMENTAR",
+        "question_policy": "Questões continuam priorizando oficiais da IGEDUC; conteúdos complementares só geram questões quando houver pertinência e fonte adequada."
+      }
+    }
+  ],
   "question_policy": {
     "priority": [
       "official_igeduc_same_topic",
@@ -89,7 +126,8 @@
         {"position": 17, "title": "Registro de visitas, orientações e acompanhamentos"},
         {"position": 18, "title": "Uso de sistemas de informação para registro e atualização"},
         {"position": 19, "title": "Participação em reuniões e planejamento com a equipe"},
-        {"position": 20, "title": "Atuação integrada com a equipe da unidade"}
+        {"position": 20, "title": "Atuação integrada com a equipe da unidade"
+        }
       ]
     },
     {
