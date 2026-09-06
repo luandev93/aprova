@@ -1,300 +1,182 @@
 # APROVA — Aplicação (estado oficial)
 
 > Última atualização: 2026-09-06. Este documento registra as decisões e o
-> estado do workstream de aplicação (backend + frontend). Infraestrutura
+> estado do workstream de aplicação (backend + frontend). A infraestrutura
 > GCP é coberta separadamente em [`infra-handoff.md`](infra-handoff.md).
 
 ## Decisões fixas
 
 - **Monorepo**: `/apps/api` (Go), `/apps/web` (Next.js), `/infra/terraform`,
   `/docs` no mesmo repositório `luandev93/aprova`.
-- **Backend**: Go, `chi` (router), `pgx/v5` (driver PostgreSQL), `sqlc`
-  (queries tipadas geradas a partir de SQL puro), `golang-migrate` (schema),
-  Firebase Admin SDK só para verificar tokens — **o backend é dono de
-  entitlement/autorização**, não o Firebase.
+- **Backend**: Go, `chi`, `pgx/v5`, `sqlc`, `golang-migrate`. Firebase Admin
+  SDK é usado somente para verificar ID tokens; o backend é dono de
+  entitlement e autorização.
 - **Frontend**: Next.js (App Router) + TypeScript + Tailwind CSS, PWA
   instalável.
 - **Autenticação**: Firebase Authentication no client; a API Go verifica o
   ID token em cada requisição autenticada.
-- **CRUD/admin**: mesmo backend Go (repositório genérico via sqlc), seção
-  `/admin` no mesmo app Next.js — nunca outra stack ou outro serviço.
+- **CRUD/admin**: mesmo backend Go e mesmo app Next.js, com seção `/admin`.
+  Não criar outra stack ou outro serviço para administração.
 
-## Estado — modelo de domínio (`apps/api`, 2026-09-02)
+## Estado — backend e domínio (`apps/api`)
 
-Primeira modelagem real além do scaffold, com Postgres local (não a VM de
-produção) para validar:
+A primeira modelagem real foi validada contra PostgreSQL local e posteriormente
+levada ao PostgreSQL de produção.
 
-- `db/migrations/000002_domain.up.sql` — `plans`, `subscriptions`
-  (entitlement: 1 assinatura ativa por `user_id`, `status` em
-  `active`/`canceled`/`past_due`), `courses`, `subjects` (disciplinas de um
-  curso), `questions`, `question_options`.
-- CRUD administrativo completo em `internal/httpserver/{courses,subjects,
-  questions,plans,subscriptions}.go`, montado em `/api/admin/*`:
-  - `/api/admin/courses` → `/{courseID}/subjects` → `/{subjectID}/questions`
-    (questão + alternativas sempre escritas juntas, dentro de uma
-    transação — atualizar uma questão substitui todas as alternativas).
-  - `/api/admin/plans`.
-  - `/api/admin/subscriptions` (listagem) e
-    `/api/admin/users/{userID}/subscription` (upsert do entitlement de um
-    usuário).
-  - `/api/courses` (fora de `/admin`) lista só cursos publicados — é o que
-    o app do aluno vai consumir.
-- Autorização real (checar `role` do usuário, não só identidade Firebase
-  verificada) continua pendente — ver seção de pendências.
-- `internal/httpserver/admin_test.go` — testes de integração reais contra
-  Postgres local (curso → disciplina → questão com alternativas, update
-  substituindo alternativas, catálogo publicado, CRUD de planos). Rodam
-  contra `DATABASE_URL` (default `localhost:5432`, credenciais do
-  `docker-compose.yml`); pulam (skip) se não houver Postgres acessível.
-- `apps/api/docker-compose.yml` — Postgres local para dev, **não** o
-  Postgres de produção da VM `aprova-db` (aquele continua fora de
-  automação, ver `infra-handoff.md`).
-
-## Estado — scaffold inicial (`apps/api`)
-
-- Go module `github.com/luandev93/aprova/apps/api`, `go 1.25`.
-- `cmd/api` — entrypoint HTTP com shutdown gracioso.
-- `internal/config` — configuração via variáveis de ambiente (nunca
-  arquivos/defaults com segredo).
-- `internal/db` — pool `pgxpool` + código gerado pelo sqlc
-  (`internal/db/sqlc`).
-- `internal/auth` — middleware que verifica Firebase ID token e expõe
-  `User{UID, Email}` no contexto da request.
-- `internal/httpserver` — router `chi`; `/healthz` público, `/api/*`
-  autenticado.
-- `db/migrations` — primeira migration (`users`), formato `golang-migrate`.
-- `db/queries` — queries fonte do sqlc.
-- `Dockerfile` — build multi-stage, imagem final `distroless` para Cloud
-  Run.
+- `plans`, `subscriptions` (entitlement: uma assinatura ativa por usuário),
+  `courses`, `subjects`, `questions`, `question_options`.
+- CRUD administrativo em `/api/admin/*` para cursos, disciplinas, questões,
+  planos e subscriptions/entitlements.
+- `/api/courses` é o catálogo público e retorna somente cursos publicados.
+- Questão + alternativas são escritas juntas em transação; update de questão
+  substitui as alternativas.
+- Testes de integração Go usam PostgreSQL real e cobrem curso → disciplina →
+  questão/alternativas, update de alternativas, catálogo publicado e CRUD de
+  planos.
+- `/healthz` é público; `/api/*` exige autenticação conforme a rota.
 - `go build ./...` e `go vet ./...` passam limpos.
 
-## Estado — UI admin (`apps/web`, 2026-09-02)
+### Autorização administrativa
 
-`src/app/admin/courses` e `src/app/admin/plans` consomem a API acima via
-`src/lib/admin-api.ts` (cliente tipado):
+A autenticação Firebase está funcionando em produção, mas a política de
+administração deve continuar sendo responsabilidade do backend. O gap
+registrado permanece: as rotas administrativas precisam validar explicitamente
+`users.role`, e não somente a existência de um ID token Firebase válido.
 
-- Cursos: listar/criar/editar/excluir; detalhe de um curso lista e cria
-  disciplinas.
-- Disciplinas: editar/excluir; detalhe lista questões e permite criar.
-- Questões: formulário único (`src/components/question-form.tsx`) reusado
-  para criar e editar, com alternativas dinâmicas (adicionar/remover,
-  marcar qual é a correta) — bate com a semântica da API de substituir
-  todas as alternativas no update.
-- Planos: listar/criar/ativar-desativar/excluir.
+## Estado — frontend (`apps/web`)
+
+- Next.js 16, App Router, TypeScript, Tailwind v4, PWA.
+- `src/lib/firebase.ts` inicializa o Firebase client SDK.
+- `src/lib/api.ts` faz requests autenticadas usando o ID token.
+- `/login` usa Firebase Authentication com e-mail/senha.
+- `/admin` possui gate de sessão e as telas administrativas de cursos,
+  disciplinas, questões e planos.
+- Formulário de questões suporta alternativas dinâmicas e marcação da correta.
 - `npm run lint` e `npm run build` passam limpos.
-- Testado com Playwright headless (sem Firebase real configurado): as
-  páginas renderizam e o gate de `/admin` redireciona corretamente para
-  `/login` quando deslogado. **Não foi possível testar o CRUD de ponta a
-  ponta pela UI** (POST/PUT/DELETE reais) porque isso exige um usuário
-  Firebase autenticado — os testes de integração Go (`admin_test.go`)
-  cobrem a lógica da API contra Postgres real, mas o caminho
-  navegador → login → API ainda não tem cobertura.
-- Corrigido durante essa validação: `AuthProvider` derrubava a aplicação
-  inteira (toda página, não só `/login`) com uma `FirebaseError:
-  auth/invalid-api-key` não capturada sempre que rodava sem projeto
-  Firebase configurado — agora trata a falha de inicialização como
-  "deslogado" em vez de crashar.
+- O erro de inicialização por `auth/invalid-api-key` em ambiente sem Firebase
+  configurado foi tratado para manter a aplicação em estado de deslogado em
+  vez de quebrar a página inteira.
 
-## Estado — scaffold inicial (`apps/web`)
+## Estado — produção (2026-09-06)
 
-- Next.js 16 (App Router, Turbopack) + TypeScript + Tailwind v4, gerado via
-  `create-next-app`.
-- `src/lib/firebase.ts` — inicialização do Firebase client SDK.
-- `src/lib/api.ts` — fetch autenticado (anexa o ID token) contra a API Go.
-- `src/components/auth-provider.tsx` — contexto React com o usuário
-  Firebase atual.
-- `/login` — e-mail/senha via Firebase Auth.
-- `/admin` — gate de sessão no layout; autorização real fica na API Go.
-- `src/app/manifest.ts` — manifest PWA (`/manifest.webmanifest`); ícones
-  reais ainda pendentes (usa SVG placeholder).
-- `next.config.ts` com `output: "standalone"` para o `Dockerfile`.
-- `npm run lint` e `npm run build` passam limpos.
+A aplicação está publicada no Google Cloud e os serviços estão ativos:
 
-## Estado — em produção, funcionando de ponta a ponta (2026-09-06)
+- **API**: `https://aprova-api-681658596417.us-central1.run.app`
+- **WEB**: `https://aprova-web-681658596417.us-central1.run.app`
+- **Firebase Authentication** do projeto `aprova-33` está configurado com
+  e-mail/senha; o login real foi validado e `GET /api/me` retorna `200` com
+  token válido.
+- **PostgreSQL de produção** roda em `aprova-db` (`10.10.0.2`) em container
+  `postgres:16`, sem IP público.
+- As migrations oficiais de `000001_init` e `000002_domain` foram aplicadas
+  em produção.
+- O dashboard do estudante está no ar com estado de loading/erro, logout e
+  consumo do catálogo público.
 
-A aplicação está publicada e o fluxo completo (login → API → banco) já foi
-validado ao vivo:
+### Conteúdo inicial validado
 
-- **URLs reais**: API `https://aprova-api-681658596417.us-central1.run.app`,
-  web `https://aprova-web-681658596417.us-central1.run.app` (Cloud Run —
-  ambos também respondem no formato de URL antigo `*-uc.a.run.app`, mesmo
-  serviço, dois aliases; **cuidado com cache do navegador entre os dois**,
-  já causou confusão ao testar: uma aba mostrando o hostname antigo servia
-  HTML/JS cacheado de um deploy anterior enquanto a outra, com o hostname
-  novo, buscava a versão atual — sempre testar com hard refresh ou aba
-  anônima antes de concluir que algo "não atualizou").
-- **Firebase Authentication real** (projeto `aprova-33`, e-mail/senha)
-  funcionando — login autentica e o ID token é aceito pela API
-  (`GET /api/me` → `200`).
-- **PostgreSQL de produção com schema aplicado**: as migrations oficiais
-  (`apps/api/db/migrations/000001_init.up.sql` e `000002_domain.up.sql`)
-  foram aplicadas na VM `aprova-db` via `docker exec ... psql` (não pelo
-  `golang-migrate` — a porta 5432 só é alcançável de dentro da VPC/pela
-  própria VM, sem NAT nem regra de firewall nova pro IAP nessa porta, e
-  não valia a pena criar isso só pra isso). **Pendência leve**: a tabela de
-  controle `schema_migrations` que o `make migrate-up` normalmente cria
-  não existe ainda — se alguém rodar `make migrate-up` de um lugar com
-  acesso à rede da VPC no futuro, ele vai tentar reaplicar as duas
-  migrations do zero e falhar porque as tabelas já existem. Resolver com:
-  ```sql
-  CREATE TABLE IF NOT EXISTS schema_migrations (version bigint not null primary key, dirty boolean not null);
-  DELETE FROM schema_migrations;
-  INSERT INTO schema_migrations (version, dirty) VALUES (2, false);
-  ```
-  (rodar via `docker exec` na VM, mesmo caminho usado pra aplicar as
-  migrations — ver `infra-handoff.md` pro comando SSH/IAP completo).
-- **Dashboard do estudante** (`apps/web/src/components/dashboard.tsx`,
-  `apps/web/src/app/page.tsx`) construído e no ar: mostra "Olá, `{email}`",
-  link `/admin`, botão "Sair", loading visível, erro visível com "Tentar
-  novamente", e cards de curso (`apps/web/src/lib/student-api.ts` chama
-  `GET /api/me` e `GET /api/courses`).
+O banco de produção já possui conteúdo inicial de preparação para ACS,
+incluindo o curso `Preparação ACS — Trindade-PE 2026` e seu conjunto inicial
+ de questões/alternativas utilizado para validação do fluxo de estudo. O
+cadastro e publicação são feitos pelo `/admin/courses`.
 
-### Bug já corrigido (`edca8ba`): lista de cursos vazia não renderizava nem o empty-state
+### Bug corrigido — resposta vazia do catálogo
 
-Com o schema aplicado mas nenhum curso publicado ainda, `GET /api/courses`
-retorna `200`, mas o dashboard mostra a seção "Seus cursos" **totalmente em
-branco** — nem a mensagem "Nenhum curso disponível ainda." nem o grid de
-cards aparecem.
+Foi corrigido o caso em que `GET /api/courses` retornava `null` quando não
+havia cursos publicados, fazendo o dashboard não renderizar nem o empty state.
+A correção mantém a lista como array JSON vazio (`[]`) e evita editar arquivos
+gerados pelo `sqlc` diretamente.
 
-**Causa raiz confirmada** (não é falta de dado, é bug de serialização):
+## Administração de conteúdo
 
-- `apps/api/internal/db/sqlc/courses.sql.go:117`, gerado pelo `sqlc` a
-  partir de `apps/api/db/queries/*.sql` — `ListPublishedCourses` declara
-  `var items []Course` (slice `nil`) e só usa `append` dentro do loop
-  `rows.Next()`. Com zero linhas, `items` permanece `nil`.
-- `apps/api/internal/httpserver/router.go:48` — `writeJSON(w,
-  http.StatusOK, courses)` serializa esse `nil` com `encoding/json`, que
-  produz o literal JSON `null`, não `[]`.
-- `apps/web/src/components/dashboard.tsx` — as duas condições de render
-  são `courses?.length === 0` (mensagem de vazio) e `courses &&
-  courses.length > 0` (grid). Para `courses === null` (resultado de
-  `JSON.parse("null")`), **as duas dão falso** — daí o branco.
+Fluxo oficial:
 
-**Fix recomendado** (backend, mais correto — uma API de listagem nunca
-deveria devolver `null`): em `router.go`, antes do `writeJSON` da linha 48,
-substituir um `courses` nulo por slice vazio:
-```go
-courses, err := q.ListPublishedCourses(r.Context())
-if err != nil {
-    writeError(w, http.StatusInternalServerError, "list courses")
-    return
-}
-if courses == nil {
-    courses = []sqlc.Course{}
-}
-writeJSON(w, http.StatusOK, courses)
-```
-(Não editar `courses.sql.go` diretamente — é gerado pelo `sqlc generate` e
-seria sobrescrito.) Opcionalmente, como defesa extra do lado do frontend,
-em `dashboard.tsx` trocar `setCourses(coursesResult)` por
-`setCourses(coursesResult ?? [])` — não obrigatório se o backend for
-corrigido, mas barato e evita a mesma classe de bug se outro endpoint tiver
-o mesmo padrão no futuro.
+1. `/admin/courses` cria o curso em estado de rascunho.
+2. `/admin/courses/{courseId}` permite editar título, slug, descrição e
+   publicação.
+3. Depois de publicado, o curso passa a aparecer em `GET /api/courses` e na
+   experiência do estudante.
+4. O curso recebe disciplinas.
+5. Cada disciplina recebe questões com explicação e alternativas dinâmicas.
 
-**Deploy**: qualquer uma dessas correções exige rebuild+redeploy da imagem
-correspondente (`api` para o fix de backend, `web` para o de frontend) via
-o pipeline `cloudbuild.yaml` já configurado no trigger `aprova-deploy`
-(branch `claude/aprova-app-structure-build-sjjy5p` — **não existe branch
-`main` neste repositório**, o trigger aponta pra esse branch de trabalho
-mesmo). A confiabilidade do disparo automático do trigger em push ainda não
-foi 100% confirmada (ver nota na seção de Cloud Build do `infra-handoff.md`)
-— validar se o deploy saiu sozinho ou se precisa de
-`gcloud builds triggers run aprova-deploy --branch=claude/aprova-app-structure-build-sjjy5p`
-manual no Cloud Shell.
+Não há atualmente um importador genérico de conteúdo em massa. Para pequenos
+volumes, o cadastro pela UI é o caminho oficial. Para grandes volumes de
+conteúdo estruturado, o próximo desenvolvimento recomendado é um importador
+one-off/JSON que preserve a mesma semântica e as mesmas transações do CRUD.
 
-## Como isso se conecta à infraestrutura já aplicada
+## Estado — integração com infraestrutura e deploy
 
-- `DATABASE_URL` da API aponta para o Postgres rodando em produção na
-  `aprova-db` (`10.10.0.2`, sem IP público, container Docker `postgres:16`)
-  — ver `infra-handoff.md`. Schema já aplicado (ver seção "Estado — em
-  produção" acima). Localmente, continue usando `docker-compose.yml` para
-  desenvolvimento — não há acesso de rede direto de fora da VPC ao Postgres
-  de produção.
-- Os dois `Dockerfile` (`apps/api`, `apps/web`) já publicam pro Artifact
-  Registry `aprova` (`us-central1`) e os serviços Cloud Run (`aprova-api`,
-  `aprova-web`) já estão criados e rodando — ver `infra-handoff.md`.
-- `FIREBASE_PROJECT_ID` / `DATABASE_URL` / `JWT_SECRET` continuam vindo do
-  Secret Manager em produção — nunca comitados.
+- `apps/api/Dockerfile` gera imagem multi-stage com runtime distroless.
+- `apps/web/Dockerfile` gera imagem Next.js standalone.
+- Artifact Registry: `us-central1-docker.pkg.dev/aprova-33/aprova/`.
+- Cloud Run: `aprova-api` e `aprova-web`.
+- Segredos de produção (`DATABASE_URL`, `JWT_SECRET` e configuração sensível)
+  permanecem fora do Git e são fornecidos por Secret Manager/ambiente de
+  produção.
 
-## Estado — admin CRUD confirmado funcional, mas banco vazio de conteúdo real (2026-09-06)
+### Pipelines Cloud Build
 
-Depois do fix da lista de cursos vazia (bug acima, resolvido em outro chat),
-o usuário acessou `/admin/courses` em produção e se deparou com a tela sem
-nenhum curso — **isso não é bug, é ausência de dado**. O fluxo de
-cadastro de conteúdo foi conferido ponta a ponta lendo o código e está
-completo:
+O repositório possui dois arquivos deliberadamente separados:
 
-1. `/admin/courses` → formulário cria curso só com `title`+`slug`
-   (`apps/web/src/app/admin/courses/page.tsx:22-33`) — vem sempre com
-   `description: ""` e `is_published: false` (rascunho).
-2. Clicar no curso criado leva a `/admin/courses/{id}`
-   (`apps/web/src/app/admin/courses/[courseId]/page.tsx`) — formulário
-   completo de edição: título, slug, **descrição** (textarea) e checkbox
-   **"Publicado"**. Só depois de marcar "Publicado" e salvar aqui que o
-   curso aparece em `GET /api/courses` (o endpoint público filtra
-   `is_published = true`) e, portanto, no dashboard do estudante.
-3. Na mesma página, seção "Disciplinas" adiciona quantas quiser
-   (`createSubject`), cada uma leva a
-   `/admin/courses/{id}/subjects/{subjectId}`.
-4. Nessa página de disciplina
-   (`apps/web/src/app/admin/courses/[courseId]/subjects/[subjectId]/page.tsx`),
-   botão "+ nova questão" abre `QuestionForm`
-   (`apps/web/src/components/question-form.tsx`) — enunciado, explicação e
-   alternativas dinâmicas (adicionar/remover, marcar qual é a correta).
+- `cloudbuild.yaml`: **validação** — constrói API e WEB, mas não faz push e
+  não faz deploy.
+- `cloudbuild-release.yaml`: **release de produção** — build + push + deploy
+  dos dois serviços.
 
-**Gap real confirmado**: não existe nenhum mecanismo de importação em
-massa/seed — nem script, nem endpoint de bulk-insert, nem parser de
-arquivo. Cadastrar um curso com muitas disciplinas/questões exige passar
-por esse fluxo manualmente, uma questão de cada vez, pela UI. Se o volume
-de conteúdo a cadastrar for grande, vale considerar nesta próxima sessão:
+O trigger `aprova-deploy` foi **desativado** após a investigação do incidente
+ de acúmulo de builds/revisões. Releases de produção devem ser deliberados e
+executados com `cloudbuild-release.yaml`.
 
-- Um script one-off (Go, rodando contra `DATABASE_URL` direto, ou um novo
-  endpoint `/api/admin/import` que aceita um JSON estruturado) para
-  popular curso → disciplinas → questões → alternativas em lote, evitando
-  centenas de cliques manuais.
-- Se o usuário já tiver conteúdo em outro formato (ex.: JSON/CSV com
-  perguntas prontas) pra importar, um parser específico pra esse formato
-  de entrada é mais direto do que pedir pra ele recadastrar tudo na mão.
-- Qualquer que seja o mecanismo, ele deve gerar os mesmos formatos que
-  `apps/web/src/lib/admin-api.ts` já define (`Course`, `Subject`,
-  `Question`+`QuestionOption`) e respeitar a mesma transação que
-  `createQuestion`/`updateQuestion` já usam no backend (questão +
-  alternativas sempre escritas juntas).
+### Incidente de acúmulo de imagens/revisões
 
-Antes de investir num importador, vale perguntar ao usuário: ele só quer
-cadastrar 1-2 cursos de exemplo pra validar a vitrine (viável manualmente,
-uns minutos pela UI), ou já tem um volume grande de conteúdo pronto pra
-carregar de uma vez (aí sim vale construir importação em lote)?
+Em 2026-09-06 houve uma sequência anormal de builds, causada por combinações
+de execuções manuais e do pipeline anterior que fazia build + push + deploy
+no mesmo fluxo. Isso gerou muitas imagens Docker e revisões de Cloud Run.
 
-## Pendências (fora do scaffold)
+A mitigação foi concluída:
 
-- [ ] **Sem conteúdo real cadastrado ainda** — banco com schema aplicado
-      mas zero cursos/disciplinas/questões; fluxo manual de cadastro
-      confirmado funcional, mas sem mecanismo de importação em massa. Ver
-      "Estado — admin CRUD confirmado funcional" acima antes de decidir se
-      vale construir um importador.
-- [x] ~~Bug: `GET /api/courses` retornando `null` (não `[]`) quando não há
-      cursos publicados~~ — corrigido em `edca8ba Fix empty courses
-      response as JSON array`, deployado (`77a6bc9`/`434c8c6` ajustaram o
-      Cloud Build pra permitir invocação pública do serviço redeployado).
-- [ ] Tabela `schema_migrations` não existe ainda no Postgres de produção
-      (migrations foram aplicadas via `psql` direto, não pelo
-      `golang-migrate`) — ver comando de correção acima.
-- [ ] Autorização por papel (`role`) nas rotas `/api/admin/*` — hoje
-      qualquer identidade Firebase verificada acessa; falta checar
-      `users.role`.
-- [ ] UI para entitlement (`/api/admin/subscriptions`) — cursos, disciplinas,
-      questões e planos já têm UI em `apps/web/admin`.
-- [ ] Testar o CRUD de ponta a ponta pela UI (criar/editar/excluir curso
-      real logado como admin) — login Firebase real já funciona em
-      produção, só falta esse teste específico.
-- [ ] Publicar pelo menos um curso real via `/admin/courses` pra validar o
-      dashboard com dados de verdade (hoje só foi testado vazio).
-- [ ] Confirmar se o trigger `aprova-deploy` do Cloud Build dispara sozinho
-      em todo push pro branch `claude/aprova-app-structure-build-sjjy5p`,
-      ou se ainda precisa de `gcloud builds triggers run` manual — ver nota
-      na seção de Cloud Build do `infra-handoff.md`.
-- [ ] Ícones PWA reais, login social.
-- [ ] CI (lint + build + testes) para `apps/api` e `apps/web`.
-- [ ] Dashboards/alertas de Monitoring, domínio próprio — ver
-      `infra-handoff.md`.
+- revisões antigas do WEB foram removidas, mantendo 5;
+- revisões antigas da API foram removidas, mantendo 5;
+- imagens antigas não necessárias foram removidas;
+- Artifact Registry ficou com 5 versões de `api` e 5 de `web`;
+- política de retenção: manter 5 versões mais recentes;
+- política de exclusão: versões com mais de 1 dia, respeitando a regra de
+  retenção;
+- vulnerability scanning automático do Artifact Analysis foi desativado;
+- o trigger automático foi desativado;
+- o bucket `aprova-33_cloudbuild` recebeu lifecycle de exclusão após 3 dias;
+- Soft Delete do bucket continua em 7 dias.
+
+O tamanho físico reportado do Artifact Registry pode demorar a refletir as
+exclusões anteriores; o estado lógico atual é de 5 versões por pacote.
+
+## Pendências atuais
+
+- [ ] Implementar autorização por papel (`users.role`) nas rotas `/api/admin/*`.
+- [ ] Consolidar a tabela `schema_migrations` no PostgreSQL de produção para
+      que futuras execuções via `golang-migrate` reconheçam o schema atual sem
+      tentar reaplicar migrations já executadas.
+- [ ] Testar CRUD administrativo completo de ponta a ponta em produção com o
+      usuário administrador.
+- [ ] Validar publicação de conteúdo e fluxo do estudante com conteúdo real.
+- [ ] Decidir/construir importação em massa de conteúdo, caso o volume de
+      questões justifique.
+- [ ] Ícones PWA definitivos.
+- [ ] CI dedicado de lint/build/test, se necessário após a separação entre
+      validação manual e release.
+- [ ] Login social, caso entre no escopo do produto.
+- [ ] Monitoramento/alertas e domínio próprio — ver `infra-handoff.md`.
+
+## Regras de desenvolvimento
+
+- Nunca colocar segredos no Git, frontend ou Dockerfiles.
+- Não editar arquivos gerados pelo `sqlc`; corrigir a origem e regenerar.
+- Manter API e WEB no mesmo contrato documentado.
+- Não transformar o Firebase em dono do domínio de assinatura/autorização.
+- Mudanças de produção devem usar o pipeline de release deliberado.
+
+## Referências
+
+- [`infra-handoff.md`](infra-handoff.md) — infraestrutura GCP e estado
+  operacional.
+- [`README.md`](../README.md) — visão geral do repositório e estado resumido.
