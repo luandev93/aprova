@@ -1,83 +1,146 @@
 # APROVA
 
-Plataforma SaaS de preparação para concursos. Monorepo com a fundação de
-infraestrutura Google Cloud e o código da aplicação (backend Go +
-frontend Next.js).
+Plataforma SaaS de preparação para concursos. Monorepo com backend Go, frontend Next.js e infraestrutura Google Cloud, com foco em desenvolvimento enxuto, controle de custos e deploy de produção deliberado.
 
 ## Conteúdo
 
-- [`apps/api/`](apps/api/) — backend Go (`chi`, `pgx`/`sqlc`,
-  `golang-migrate`, verificação de Firebase ID token). API pública e CRUD
-  administrativo no mesmo serviço.
-- [`apps/web/`](apps/web/) — frontend Next.js (App Router, TypeScript,
-  Tailwind, PWA), incluindo a seção `/admin`.
-- [`docs/infra-handoff.md`](docs/infra-handoff.md) — estado oficial da
-  configuração Google Cloud: o que já foi feito manualmente no Console, o
-  que está codificado em Terraform, e o que ainda falta.
-- [`docs/app-handoff.md`](docs/app-handoff.md) — decisões e estado do
-  workstream de aplicação (stack, scaffold, pendências).
-- [`infra/terraform/`](infra/terraform/) — Infrastructure as Code (IAM,
-  VPC, firewall, Compute Engine, Artifact Registry, Cloud Storage, Secret
-  Manager) para o projeto `aprova-33`, região `us-central1`.
+- [`apps/api/`](apps/api/) — backend Go (`chi`, `pgx`/`sqlc`, `golang-migrate`, verificação de Firebase ID token). API pública e operações administrativas no mesmo serviço.
+- [`apps/web/`](apps/web/) — frontend Next.js (App Router, TypeScript, Tailwind, PWA), incluindo a seção `/admin`.
+- [`docs/infra-handoff.md`](docs/infra-handoff.md) — estado e decisões da infraestrutura Google Cloud.
+- [`docs/app-handoff.md`](docs/app-handoff.md) — decisões e estado do workstream de aplicação.
+- [`infra/terraform/`](infra/terraform/) — Infrastructure as Code para o projeto `aprova-33`.
+- [`cloudbuild.yaml`](cloudbuild.yaml) — pipeline de **validação/build**, sem push e sem deploy.
+- [`cloudbuild-release.yaml`](cloudbuild-release.yaml) — pipeline de **release**, com build, push para Artifact Registry e deploy no Cloud Run.
 
 ## Estado atual
 
-Sem hospedagem ativa e sem link público ainda — a infra GCP tem só IAM,
-VPC, billing e orçamento prontos (feitos manualmente no Console); Compute
-Engine, PostgreSQL de produção, Cloud Build e Cloud Run (onde o app
-rodaria) ainda não foram criados. O que já está implementado e validado
-**localmente**:
+O APROVA está hospedado no Google Cloud e com os serviços principais operacionais em `us-central1`.
 
-- **Modelo de domínio real** (`apps/api`): `plans`, `subscriptions`
-  (entitlement — 1 assinatura ativa por usuário), `courses`, `subjects`,
-  `questions`, `question_options`, com migrations `golang-migrate`.
-- **CRUD administrativo completo**, API + UI: cursos → disciplinas →
-  questões (com alternativas), planos, e upsert de entitlement por
-  usuário — rotas em `/api/admin/*`, telas em `apps/web` (`/admin`).
-- **Catálogo público** (`/api/courses`) já separado do admin, listando só
-  cursos publicados — é o que o app do aluno vai consumir.
-- **Testes de integração Go** (`admin_test.go`) rodando contra Postgres
-  real via `docker-compose.yml` (curso→disciplina→questão, update
-  substituindo alternativas, CRUD de planos).
-- **Autenticação Firebase** no client e verificação de ID token na API;
-  autorização por papel (`role`) e testes de CRUD ponta-a-ponta pelo
-  navegador ainda pendentes (exigem um projeto Firebase real configurado).
-- **PWA instalável** (`apps/web`), com ícones ainda placeholder.
-- `go build`/`go vet` e `npm run lint`/`npm run build` passam limpos nos
-  dois apps.
+### Produção
 
-Detalhe completo e lista de pendências em
-[`docs/app-handoff.md`](docs/app-handoff.md) e
-[`docs/infra-handoff.md`](docs/infra-handoff.md).
+- **API:** `aprova-api`  
+  https://aprova-api-681658596417.us-central1.run.app
+- **WEB:** `aprova-web`  
+  https://aprova-web-681658596417.us-central1.run.app
+- **Projeto GCP:** `aprova-33`
+- **Região:** `us-central1`
+- **Banco:** PostgreSQL 16 em Compute Engine (`aprova-db`, `e2-micro`), sem IP público.
 
-## Arquitetura alvo
+### Aplicação
 
+- Modelo de domínio com `plans`, `subscriptions`, `courses`, `subjects`, `questions` e `question_options`.
+- CRUD administrativo de cursos, disciplinas, questões, alternativas e planos.
+- Entitlement por usuário com uma assinatura ativa por usuário.
+- Catálogo público separado do admin em `/api/courses`, consumindo somente cursos publicados.
+- Autenticação Firebase no cliente e verificação de ID token na API.
+- Autorização administrativa por papel (`role`).
+- PWA instalável.
+- Testes de integração Go contra PostgreSQL real via `docker-compose.yml`.
+
+### Infraestrutura
+
+- VPC `aprova-vpc` e subnet `aprova-subnet` (`10.10.0.0/24`).
+- VM `aprova-db` com disco persistente de **30 GB** e sem IP público.
+- **Cloud NAT não utilizado**, preservando o desenho de baixo custo.
+- Artifact Registry em `us-central1`, repositório `aprova`, com pacotes `api` e `web`.
+- Cloud Storage para assets e arquivos de origem dos builds.
+- Secret Manager e IAM provisionados conforme a arquitetura do projeto.
+
+### Controle de versões e custos
+
+O projeto passou por saneamento de uma acumulação anterior de imagens/revisões causada por builds e deploys repetidos.
+
+Estado atual:
+
+- **Cloud Run:** 5 revisões preservadas para `aprova-api` e 5 para `aprova-web`.
+- **Artifact Registry:** 5 versões de `api` e 5 de `web`.
+- Política de limpeza do Artifact Registry:
+  - mantém as **5 versões mais recentes** de cada pacote;
+  - remove versões com mais de **1 dia**, respeitando a retenção das 5 mais recentes.
+- Vulnerability scanning automático do Artifact Analysis está desativado neste projeto.
+- O bucket `gs://aprova-33_cloudbuild` possui lifecycle para exclusão de objetos após **3 dias**.
+- O bucket de assets `gs://aprova-assets-919c4371` foi verificado e estava vazio no momento da auditoria.
+- O Soft Delete dos buckets permanece configurado em **7 dias**.
+
+## CI/CD
+
+### Validação
+
+`cloudbuild.yaml` executa somente a construção das imagens de API e WEB. Ele **não publica imagens no Artifact Registry e não cria revisões no Cloud Run**.
+
+Uso:
+
+```bash
+gcloud builds submit \
+  --project=aprova-33 \
+  --region=us-central1 \
+  --config=cloudbuild.yaml \
+  .
 ```
+
+### Release
+
+`cloudbuild-release.yaml` é reservado para publicação em produção. Ele executa build, push e deploy da API e do WEB.
+
+Uso:
+
+```bash
+gcloud builds submit \
+  --project=aprova-33 \
+  --region=us-central1 \
+  --config=cloudbuild-release.yaml \
+  --substitutions="_FIREBASE_API_KEY=${FIREBASE_API_KEY},_FIREBASE_APP_ID=${FIREBASE_APP_ID}" \
+  .
+```
+
+As configurações públicas do Firebase utilizadas no build do frontend são fornecidas no momento do release, em vez de ficarem duplicadas nos arquivos de pipeline.
+
+### GitHub Trigger
+
+O trigger `aprova-deploy`, associado à branch `claude/aprova-app-structure-build-sjjy5p`, está **desativado**. O objetivo é evitar consumo automático de Cloud Build durante o desenvolvimento e deixar o release de produção explícito.
+
+## Arquitetura
+
+```text
 GitHub (luandev93/aprova)
         │
-        ▼
-   Cloud Build
+        ├── cloudbuild.yaml
+        │       └── validação/build
         │
-        ▼
-Artifact Registry
-        │
-        ▼
-     Cloud Run
-   ├── Frontend
-   └── API
-        │
-        ▼
-PostgreSQL (Compute Engine e2-micro, sem IP público)
+        └── cloudbuild-release.yaml
+                └── build → push → deploy
+                              │
+                              ▼
+                       Artifact Registry
+                              │
+                              ▼
+                          Cloud Run
+                        ┌─────┴─────┐
+                        │           │
+                      WEB          API
+                                    │
+                                    ▼
+                         PostgreSQL / aprova-db
+                         Compute Engine e2-micro
+                         sem IP público
 
-Cloud Storage → assets / documentos
+Cloud Storage → assets / fontes de build
+Firebase Auth → autenticação de usuários
 ```
 
-Decisões fixas: Google Cloud (Oracle descartado), GitHub Pages proibido,
-Always Free como restrição de projeto (não como detalhe posterior).
+## Regras operacionais
+
+1. **Não usar `cloudbuild.yaml` como pipeline de produção.** Ele é somente validação/build.
+2. **Produção somente via `cloudbuild-release.yaml`.**
+3. Não executar múltiplos releases para a mesma alteração sem necessidade.
+4. Preservar a restrição de custo baixo/Always Free sempre que compatível com a arquitetura.
+5. Não reativar automações de deploy sem revisar o fluxo de publicação e retenção.
+6. Alterações de infraestrutura devem ser refletidas nos handoffs e, quando apropriado, em Terraform.
+7. Nunca registrar credenciais ou segredos reais no README ou no repositório.
 
 ## Próximos passos
 
-Ver a seção "Estado — pendente" em `docs/infra-handoff.md` (infra) e em
-`docs/app-handoff.md` (aplicação) — ordem operacional obrigatória da infra:
-IAM → VPC → Firewall → Compute Engine → PostgreSQL → Artifact Registry →
-Cloud Storage → Secret Manager → Cloud Build → Cloud Run → Monitoring.
+- Validar funcionalmente o ambiente de produção: login, frontend, API e persistência no PostgreSQL.
+- Acompanhar o custo real após o saneamento e verificar a redução física do armazenamento do Artifact Registry após a coleta interna.
+- Evoluir o fluxo de CI/CD quando houver necessidade de automação, mantendo separação clara entre validação e release.
+- Manter [`docs/infra-handoff.md`](docs/infra-handoff.md) e [`docs/app-handoff.md`](docs/app-handoff.md) como documentos de continuidade detalhada.
