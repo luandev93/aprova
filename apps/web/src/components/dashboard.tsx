@@ -6,7 +6,10 @@ import { useEffect, useState } from "react";
 import { AppShell } from "@/components/app-shell";
 import { BookIcon, ChartIcon, TargetIcon, TimerIcon } from "@/components/icons";
 import { StudyTimer } from "@/components/study-timer";
-import { getCourses, getDashboard, getSubjectProgress, type Course, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
+import { apiFetch } from "@/lib/api";
+import { getDashboard, getSubjectProgress, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
+
+type StudentModule = { id: string; name: string; slug: string; exam_date: string | null; courses: { id: string; title: string; description: string }[] };
 
 function ProgressRing({ value }: { value: number }) {
   const pct = Math.min(100, Math.max(0, value));
@@ -16,25 +19,37 @@ function ProgressRing({ value }: { value: number }) {
 export function Dashboard({ user }: { user: User }) {
   const [stats, setStats] = useState<DashboardStats | null>(null);
   const [subjects, setSubjects] = useState<SubjectProgress[]>([]);
-  const [courses, setCourses] = useState<Course[]>([]);
+  const [modules, setModules] = useState<StudentModule[]>([]);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    Promise.all([getDashboard(), getSubjectProgress(), getCourses()])
-      .then(([d, p, c]) => { setStats(d); setSubjects(p); setCourses(c ?? []); })
+    Promise.all([
+      getDashboard(),
+      getSubjectProgress(),
+      apiFetch("/api/student/modules").then(async (res) => {
+        if (!res.ok) throw new Error(`request failed: ${res.status}`);
+        return res.json() as Promise<StudentModule[]>;
+      }),
+    ])
+      .then(([d, p, m]) => { setStats(d); setSubjects(p); setModules(m); })
       .catch((err) => setError(String(err)));
   }, []);
 
   return <AppShell user={user}>
     <section className="hero">
       <div className="eyebrow">Página inicial</div>
-      <h1>Seu estudo, em um só lugar.</h1>
-      <p>Prazo da prova, progresso e próximas metas.</p>
+      <h1>Escolha o que estudar.</h1>
+      <p>Entre em um módulo para acessar o curso, as aulas e as questões.</p>
     </section>
 
     {error && <div className="notice" style={{ marginTop: 16 }}>{error}</div>}
 
-    <section className="dashboard-grid" style={{ gridTemplateColumns: "1fr 1fr" }}>
+    <section style={{ marginTop: 20 }}>
+      <div className="panel-title"><h2>Módulos disponíveis</h2><span>{modules.length}</span></div>
+      {modules.length === 0 ? <div className="panel">Nenhum módulo liberado para sua conta.</div> : <div className="course-grid">{modules.map((module) => <Link key={module.id} href={`/modulos/${module.slug}`} className="course-card"><div className="course-icon"><BookIcon size={22}/></div><h3>{module.name}</h3><p>{module.courses.length === 1 ? module.courses[0].title : `${module.courses.length} cursos disponíveis`}</p>{module.exam_date && <div className="stat-help" style={{ marginTop: 10 }}>Prova: {module.exam_date.split("-").reverse().join("/")}</div>}<div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Acessar módulo <span>→</span></div></Link>)}</div>}
+    </section>
+
+    <section className="dashboard-grid">
       <div className="panel" style={{ display: "flex", alignItems: "center", gap: 18 }}>
         <ProgressRing value={stats?.progress_percent ?? 0} />
         <div><div className="stat-label">Progresso</div><div className="stat-value" style={{ marginTop: 2 }}>{stats?.progress_percent.toFixed(0) ?? "—"}%</div><div className="stat-help">{stats?.remaining_lessons ?? 0} aulas restantes.</div></div>
@@ -52,7 +67,7 @@ export function Dashboard({ user }: { user: User }) {
     <section className="grid-stats">
       <article className="stat-card"><span className="stat-label">Aulas</span><div className="stat-value">{stats?.completed_lessons ?? "—"}</div><div className="stat-help">concluídas</div></article>
       <article className="stat-card"><span className="stat-label">Questões</span><div className="stat-value">{stats?.answered_questions ?? "—"}</div><div className="stat-help">{stats?.correct_answers ?? 0} acertos</div></article>
-      <article className="stat-card"><span className="stat-label">Pendências</span><div className="stat-value">{stats?.remaining_lessons ?? "—"}</div><div className="stat-help">aulas</div></article>
+      <article className="stat-card"><span className="stat-label">Aulas pendentes</span><div className="stat-value">{stats?.remaining_lessons ?? "—"}</div><div className="stat-help">para concluir</div></article>
       <article className="stat-card"><span className="stat-label">Aproveitamento</span><div className="stat-value">{stats && stats.answered_questions > 0 ? `${((stats.correct_answers / stats.answered_questions) * 100).toFixed(0)}%` : "—"}</div><div className="stat-help">questões respondidas</div></article>
     </section>
 
@@ -71,17 +86,7 @@ export function Dashboard({ user }: { user: User }) {
     </section>
 
     <section style={{ marginTop: 18 }}>
-      <StudyTimer
-        examDate={stats?.exam_date}
-        daysUntilExam={stats?.days_until_exam}
-        dailyLessonGoal={stats?.daily_lesson_goal}
-        dailyQuestionGoal={stats?.daily_question_goal}
-      />
-    </section>
-
-    <section style={{ marginTop: 24 }}>
-      <div className="panel-title"><h2>Cursos</h2><span>{courses.length} disponível(is)</span></div>
-      {courses.length === 0 ? <div className="notice">Nenhum curso disponível.</div> : <div className="course-grid">{courses.map((c) => <Link key={c.id} href={`/courses/${c.id}`} className="course-card"><div className="course-icon"><ChartIcon size={21}/></div><h3>{c.title}</h3><p>{c.description || "Aulas, questões e progresso."}</p></Link>)}</div>}
+      <StudyTimer examDate={stats?.exam_date} daysUntilExam={stats?.days_until_exam} dailyLessonGoal={stats?.daily_lesson_goal} dailyQuestionGoal={stats?.daily_question_goal} />
     </section>
   </AppShell>;
 }
