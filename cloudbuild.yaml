@@ -66,6 +66,7 @@ steps:
       - --image=${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$SHORT_SHA
       - --region=${_REGION}
       - --quiet
+      - --allow-unauthenticated
     waitFor: [push-api]
 
   - id: deploy-web
@@ -78,6 +79,7 @@ steps:
       - --image=${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$SHORT_SHA
       - --region=${_REGION}
       - --quiet
+      - --allow-unauthenticated
     waitFor: [push-web]
 
 images:
