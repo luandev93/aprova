@@ -45,6 +45,9 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 				writeError(w, http.StatusInternalServerError, "list courses")
 				return
 			}
+			if courses == nil {
+				courses = []sqlc.Course{}
+			}
 			writeJSON(w, http.StatusOK, courses)
 		})
 
