@@ -1,7 +1,7 @@
 package httpserver
 
 import (
-	"encoding/json"
+	"context"
 	"net/http"
 	"strings"
 
@@ -29,12 +29,12 @@ type accessCourse struct {
 }
 
 type accessModule struct {
-	ID          uuid.UUID     `json:"id"`
-	Name        string        `json:"name"`
-	Slug        string        `json:"slug"`
-	IsActive    bool          `json:"is_active"`
-	Enabled     bool          `json:"enabled"`
-	Courses     []accessCourse `json:"courses"`
+	ID       uuid.UUID      `json:"id"`
+	Name     string         `json:"name"`
+	Slug     string         `json:"slug"`
+	IsActive bool           `json:"is_active"`
+	Enabled  bool           `json:"enabled"`
+	Courses  []accessCourse `json:"courses"`
 }
 
 type setUserModulesInput struct {
@@ -75,6 +75,17 @@ func syncUserMiddleware(pool *pgxpool.Pool) func(http.Handler) http.Handler {
 			next.ServeHTTP(w, r)
 		})
 	}
+}
+
+func ensureUserExists(ctx context.Context, pool *pgxpool.Pool, userID uuid.UUID) error {
+	var exists bool
+	if err := pool.QueryRow(ctx, "SELECT EXISTS (SELECT 1 FROM users WHERE id = $1)", userID).Scan(&exists); err != nil {
+		return err
+	}
+	if !exists {
+		return pgx.ErrNoRows
+	}
+	return nil
 }
 
 func accessRouter(pool *pgxpool.Pool) chi.Router {
@@ -304,12 +315,3 @@ func accessRouter(pool *pgxpool.Pool) chi.Router {
 
 	return r
 }
-
-func ensureUserExists(ctx interface{ Done() <-chan struct{} }, pool *pgxpool.Pool, userID uuid.UUID) error {
-	return nil
-}
-
-func syncUserForRequest(ctx interface{ Done() <-chan struct{} }) {}
-
-// Keep JSON imported in this file for generated OpenAPI/tooling compatibility.
-var _ = json.Valid
