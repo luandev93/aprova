@@ -12,11 +12,11 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 
-const CurrentSchemaVersion = 1
+const CurrentSchemaVersion = 2
 
 type Payload struct {
-	SchemaVersion int      `json:"schema_version"`
-	Course        Course   `json:"course"`
+	SchemaVersion int       `json:"schema_version"`
+	Course        Course    `json:"course"`
 	Subjects      []Subject `json:"subjects"`
 }
 
@@ -30,7 +30,15 @@ type Course struct {
 type Subject struct {
 	Title     string     `json:"title"`
 	Position  int32      `json:"position"`
-	Questions []Question `json:"questions"`
+	Questions []Question `json:"questions,omitempty"`
+	Lessons   []Lesson   `json:"lessons,omitempty"`
+}
+
+type Lesson struct {
+	Title           string     `json:"title"`
+	Position        int32      `json:"position"`
+	ContentMarkdown string     `json:"content_markdown"`
+	Questions       []Question `json:"questions"`
 }
 
 type Question struct {
@@ -48,6 +56,7 @@ type Option struct {
 type Stats struct {
 	Courses   int
 	Subjects  int
+	Lessons   int
 	Questions int
 	Options   int
 }
@@ -66,8 +75,8 @@ func Decode(data []byte) (Payload, error) {
 }
 
 func Validate(payload Payload) error {
-	if payload.SchemaVersion != CurrentSchemaVersion {
-		return fmt.Errorf("unsupported schema_version %d (expected %d)", payload.SchemaVersion, CurrentSchemaVersion)
+	if payload.SchemaVersion != 1 && payload.SchemaVersion != CurrentSchemaVersion {
+		return fmt.Errorf("unsupported schema_version %d (expected 1 or %d)", payload.SchemaVersion, CurrentSchemaVersion)
 	}
 	if err := validateRequired("course.title", payload.Course.Title); err != nil {
 		return err
@@ -93,36 +102,79 @@ func Validate(payload Payload) error {
 		}
 		positions[subject.Position] = struct{}{}
 
-		for qi, question := range subject.Questions {
-			qprefix := fmt.Sprintf("%s.questions[%d]", prefix, qi)
-			if err := validateRequired(qprefix+".statement", question.Statement); err != nil {
-				return err
+		if payload.SchemaVersion == 2 {
+			if len(subject.Lessons) == 0 {
+				return fmt.Errorf("%s must contain at least one lesson", prefix)
 			}
-			if len(question.Options) != 5 {
-				return fmt.Errorf("%s.options must contain exactly 5 alternatives (A-E)", qprefix)
-			}
-			optionPositions := make(map[int32]struct{}, 5)
-			correct := 0
-			for oi, option := range question.Options {
-				oprefix := fmt.Sprintf("%s.options[%d]", qprefix, oi)
-				if err := validateRequired(oprefix+".body", option.Body); err != nil {
+			lessonPositions := make(map[int32]struct{}, len(subject.Lessons))
+			for li, lesson := range subject.Lessons {
+				lpref := fmt.Sprintf("%s.lessons[%d]", prefix, li)
+				if err := validateRequired(lpref+".title", lesson.Title); err != nil {
 					return err
 				}
-				if option.Position < 1 || option.Position > 5 {
-					return fmt.Errorf("%s.position must be between 1 and 5", oprefix)
+				if err := validateRequired(lpref+".content_markdown", lesson.ContentMarkdown); err != nil {
+					return err
 				}
-				if _, exists := optionPositions[option.Position]; exists {
-					return fmt.Errorf("duplicate option position %d in %s", option.Position, qprefix)
+				if lesson.Position < 1 {
+					return fmt.Errorf("%s.position must be >= 1", lpref)
 				}
-				optionPositions[option.Position] = struct{}{}
-				if option.IsCorrect {
-					correct++
+				if _, exists := lessonPositions[lesson.Position]; exists {
+					return fmt.Errorf("duplicate lesson position %d in %s", lesson.Position, prefix)
+				}
+				lessonPositions[lesson.Position] = struct{}{}
+				if len(lesson.Questions) == 0 {
+					return fmt.Errorf("%s must contain at least one question", lpref)
+				}
+				for qi, question := range lesson.Questions {
+					if err := validateQuestion(fmt.Sprintf("%s.questions[%d]", lpref, qi), question); err != nil {
+						return err
+					}
 				}
 			}
-			if len(optionPositions) != 5 || correct != 1 {
-				return fmt.Errorf("%s must have positions 1-5 and exactly one correct alternative", qprefix)
+			if len(subject.Questions) > 0 {
+				return fmt.Errorf("%s.questions is only supported by schema_version 1; put questions inside lessons", prefix)
+			}
+		} else {
+			for qi, question := range subject.Questions {
+				if err := validateQuestion(fmt.Sprintf("%s.questions[%d]", prefix, qi), question); err != nil {
+					return err
+				}
+			}
+			if len(subject.Lessons) > 0 {
+				return fmt.Errorf("%s.lessons is not supported by schema_version 1", prefix)
 			}
 		}
+	}
+	return nil
+}
+
+func validateQuestion(prefix string, question Question) error {
+	if err := validateRequired(prefix+".statement", question.Statement); err != nil {
+		return err
+	}
+	if len(question.Options) != 5 {
+		return fmt.Errorf("%s.options must contain exactly 5 alternatives (A-E)", prefix)
+	}
+	optionPositions := make(map[int32]struct{}, 5)
+	correct := 0
+	for oi, option := range question.Options {
+		oprefix := fmt.Sprintf("%s.options[%d]", prefix, oi)
+		if err := validateRequired(oprefix+".body", option.Body); err != nil {
+			return err
+		}
+		if option.Position < 1 || option.Position > 5 {
+			return fmt.Errorf("%s.position must be between 1 and 5", oprefix)
+		}
+		if _, exists := optionPositions[option.Position]; exists {
+			return fmt.Errorf("duplicate option position %d in %s", option.Position, prefix)
+		}
+		optionPositions[option.Position] = struct{}{}
+		if option.IsCorrect {
+			correct++
+		}
+	}
+	if len(optionPositions) != 5 || correct != 1 {
+		return fmt.Errorf("%s must have positions 1-5 and exactly one correct alternative", prefix)
 	}
 	return nil
 }
@@ -135,9 +187,9 @@ func validateRequired(field, value string) error {
 }
 
 // Import replaces the course identified by slug when replace is true. The
-// entire course tree is written in one transaction; any validation or SQL
-// failure rolls the complete import back. Existing children are removed via
-// the courses -> subjects -> questions -> question_options cascade.
+// entire course tree is written in one transaction. Schema v1 keeps the
+// original subject -> questions structure; schema v2 persists explicit
+// lessons and links each question to its lesson.
 func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bool) (Stats, error) {
 	if err := Validate(payload); err != nil {
 		return Stats{}, err
@@ -185,26 +237,26 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 		}
 		stats.Subjects++
 
-		for _, question := range subject.Questions {
-			var questionID uuid.UUID
-			err := tx.QueryRow(ctx, `
-				INSERT INTO questions (subject_id, statement, explanation)
-				VALUES ($1, $2, $3)
-				RETURNING id
-			`, subjectID, question.Statement, question.Explanation).Scan(&questionID)
-			if err != nil {
-				return Stats{}, fmt.Errorf("create question: %w", err)
+		if payload.SchemaVersion == 1 {
+			if err := importQuestions(ctx, tx, subjectID, uuid.Nil, subject.Questions, &stats); err != nil {
+				return Stats{}, err
 			}
-			stats.Questions++
+			continue
+		}
 
-			for _, option := range question.Options {
-				if _, err := tx.Exec(ctx, `
-					INSERT INTO question_options (question_id, body, is_correct, position)
-					VALUES ($1, $2, $3, $4)
-				`, questionID, option.Body, option.IsCorrect, option.Position); err != nil {
-					return Stats{}, fmt.Errorf("create question option: %w", err)
-				}
-				stats.Options++
+		for _, lesson := range subject.Lessons {
+			var lessonID uuid.UUID
+			err := tx.QueryRow(ctx, `
+				INSERT INTO lessons (subject_id, title, content_markdown, position)
+				VALUES ($1, $2, $3, $4)
+				RETURNING id
+			`, subjectID, lesson.Title, lesson.ContentMarkdown, lesson.Position).Scan(&lessonID)
+			if err != nil {
+				return Stats{}, fmt.Errorf("create lesson %q: %w", lesson.Title, err)
+			}
+			stats.Lessons++
+			if err := importQuestions(ctx, tx, subjectID, lessonID, lesson.Questions, &stats); err != nil {
+				return Stats{}, err
 			}
 		}
 	}
@@ -213,4 +265,39 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 		return Stats{}, fmt.Errorf("commit import: %w", err)
 	}
 	return stats, nil
+}
+
+func importQuestions(ctx context.Context, tx pgx.Tx, subjectID, lessonID uuid.UUID, questions []Question, stats *Stats) error {
+	for position, question := range questions {
+		var questionID uuid.UUID
+		err := tx.QueryRow(ctx, `
+			INSERT INTO questions (subject_id, statement, explanation)
+			VALUES ($1, $2, $3)
+			RETURNING id
+		`, subjectID, question.Statement, question.Explanation).Scan(&questionID)
+		if err != nil {
+			return fmt.Errorf("create question: %w", err)
+		}
+		stats.Questions++
+
+		if lessonID != uuid.Nil {
+			if _, err := tx.Exec(ctx, `
+				INSERT INTO lesson_questions (lesson_id, question_id, position)
+				VALUES ($1, $2, $3)
+			`, lessonID, questionID, position+1); err != nil {
+				return fmt.Errorf("link question to lesson: %w", err)
+			}
+		}
+
+		for _, option := range question.Options {
+			if _, err := tx.Exec(ctx, `
+				INSERT INTO question_options (question_id, body, is_correct, position)
+				VALUES ($1, $2, $3, $4)
+			`, questionID, option.Body, option.IsCorrect, option.Position); err != nil {
+				return fmt.Errorf("create question option: %w", err)
+			}
+			stats.Options++
+		}
+	}
+	return nil
 }
