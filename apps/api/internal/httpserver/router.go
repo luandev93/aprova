@@ -51,6 +51,10 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 			writeJSON(w, http.StatusOK, courses)
 		})
 
+		// Student-facing study content for published courses. Answer keys are
+		// deliberately omitted from this surface.
+		r.Mount("/courses", courseStudyRouter(pool))
+
 		// Admin CRUD. Role/entitlement checks are a documented follow-up
 		// (docs/app-handoff.md) — every /api/* route currently only requires
 		// a verified Firebase identity, not a specific role.
