@@ -149,7 +149,7 @@ validado ao vivo:
   novamente", e cards de curso (`apps/web/src/lib/student-api.ts` chama
   `GET /api/me` e `GET /api/courses`).
 
-### Bug confirmado, ainda não corrigido: lista de cursos vazia não renderiza nem o empty-state
+### Bug já corrigido (`edca8ba`): lista de cursos vazia não renderizava nem o empty-state
 
 Com o schema aplicado mas nenhum curso publicado ainda, `GET /api/courses`
 retorna `200`, mas o dashboard mostra a seção "Seus cursos" **totalmente em
@@ -216,11 +216,67 @@ manual no Cloud Shell.
 - `FIREBASE_PROJECT_ID` / `DATABASE_URL` / `JWT_SECRET` continuam vindo do
   Secret Manager em produção — nunca comitados.
 
+## Estado — admin CRUD confirmado funcional, mas banco vazio de conteúdo real (2026-09-06)
+
+Depois do fix da lista de cursos vazia (bug acima, resolvido em outro chat),
+o usuário acessou `/admin/courses` em produção e se deparou com a tela sem
+nenhum curso — **isso não é bug, é ausência de dado**. O fluxo de
+cadastro de conteúdo foi conferido ponta a ponta lendo o código e está
+completo:
+
+1. `/admin/courses` → formulário cria curso só com `title`+`slug`
+   (`apps/web/src/app/admin/courses/page.tsx:22-33`) — vem sempre com
+   `description: ""` e `is_published: false` (rascunho).
+2. Clicar no curso criado leva a `/admin/courses/{id}`
+   (`apps/web/src/app/admin/courses/[courseId]/page.tsx`) — formulário
+   completo de edição: título, slug, **descrição** (textarea) e checkbox
+   **"Publicado"**. Só depois de marcar "Publicado" e salvar aqui que o
+   curso aparece em `GET /api/courses` (o endpoint público filtra
+   `is_published = true`) e, portanto, no dashboard do estudante.
+3. Na mesma página, seção "Disciplinas" adiciona quantas quiser
+   (`createSubject`), cada uma leva a
+   `/admin/courses/{id}/subjects/{subjectId}`.
+4. Nessa página de disciplina
+   (`apps/web/src/app/admin/courses/[courseId]/subjects/[subjectId]/page.tsx`),
+   botão "+ nova questão" abre `QuestionForm`
+   (`apps/web/src/components/question-form.tsx`) — enunciado, explicação e
+   alternativas dinâmicas (adicionar/remover, marcar qual é a correta).
+
+**Gap real confirmado**: não existe nenhum mecanismo de importação em
+massa/seed — nem script, nem endpoint de bulk-insert, nem parser de
+arquivo. Cadastrar um curso com muitas disciplinas/questões exige passar
+por esse fluxo manualmente, uma questão de cada vez, pela UI. Se o volume
+de conteúdo a cadastrar for grande, vale considerar nesta próxima sessão:
+
+- Um script one-off (Go, rodando contra `DATABASE_URL` direto, ou um novo
+  endpoint `/api/admin/import` que aceita um JSON estruturado) para
+  popular curso → disciplinas → questões → alternativas em lote, evitando
+  centenas de cliques manuais.
+- Se o usuário já tiver conteúdo em outro formato (ex.: JSON/CSV com
+  perguntas prontas) pra importar, um parser específico pra esse formato
+  de entrada é mais direto do que pedir pra ele recadastrar tudo na mão.
+- Qualquer que seja o mecanismo, ele deve gerar os mesmos formatos que
+  `apps/web/src/lib/admin-api.ts` já define (`Course`, `Subject`,
+  `Question`+`QuestionOption`) e respeitar a mesma transação que
+  `createQuestion`/`updateQuestion` já usam no backend (questão +
+  alternativas sempre escritas juntas).
+
+Antes de investir num importador, vale perguntar ao usuário: ele só quer
+cadastrar 1-2 cursos de exemplo pra validar a vitrine (viável manualmente,
+uns minutos pela UI), ou já tem um volume grande de conteúdo pronto pra
+carregar de uma vez (aí sim vale construir importação em lote)?
+
 ## Pendências (fora do scaffold)
 
-- [ ] **Bug ativo**: `GET /api/courses` retornando `null` (não `[]`) quando
-      não há cursos publicados, quebrando o empty-state do dashboard — ver
-      "Bug confirmado" acima para causa raiz e fix exato.
+- [ ] **Sem conteúdo real cadastrado ainda** — banco com schema aplicado
+      mas zero cursos/disciplinas/questões; fluxo manual de cadastro
+      confirmado funcional, mas sem mecanismo de importação em massa. Ver
+      "Estado — admin CRUD confirmado funcional" acima antes de decidir se
+      vale construir um importador.
+- [x] ~~Bug: `GET /api/courses` retornando `null` (não `[]`) quando não há
+      cursos publicados~~ — corrigido em `edca8ba Fix empty courses
+      response as JSON array`, deployado (`77a6bc9`/`434c8c6` ajustaram o
+      Cloud Build pra permitir invocação pública do serviço redeployado).
 - [ ] Tabela `schema_migrations` não existe ainda no Postgres de produção
       (migrations foram aplicadas via `psql` direto, não pelo
       `golang-migrate`) — ver comando de correção acima.
