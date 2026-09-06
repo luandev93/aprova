@@ -1,4 +1,4 @@
-.PHONY: run build test sqlc migrate-up migrate-down content-import
+.PHONY: run build test sqlc migrate-up migrate-down content-import content-dry-run
 
 run:
 	go run ./cmd/api
@@ -14,6 +14,9 @@ sqlc:
 
 content-import:
 	go run ./cmd/content-import
+
+content-dry-run:
+	go run ./cmd/content-import -dry-run
 
 migrate-up:
 	migrate -path db/migrations -database "$$DATABASE_URL" up
