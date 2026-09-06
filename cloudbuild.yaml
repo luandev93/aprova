@@ -21,7 +21,7 @@ steps:
     args:
       - build
       - -t
-      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$SHORT_SHA
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$BUILD_ID
       - -t
       - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:latest
       - apps/api
@@ -36,7 +36,7 @@ steps:
     args:
       - build
       - -t
-      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$SHORT_SHA
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$BUILD_ID
       - -t
       - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:latest
       - --build-arg
@@ -63,7 +63,7 @@ steps:
       - run
       - deploy
       - aprova-api
-      - --image=${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$SHORT_SHA
+      - --image=${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$BUILD_ID
       - --region=${_REGION}
       - --quiet
       - --allow-unauthenticated
@@ -76,16 +76,16 @@ steps:
       - run
       - deploy
       - aprova-web
-      - --image=${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$SHORT_SHA
+      - --image=${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$BUILD_ID
       - --region=${_REGION}
       - --quiet
       - --allow-unauthenticated
     waitFor: [push-web]
 
 images:
-  - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$SHORT_SHA
+  - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$BUILD_ID
   - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:latest
-  - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$SHORT_SHA
+  - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$BUILD_ID
   - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:latest
 
 options:
