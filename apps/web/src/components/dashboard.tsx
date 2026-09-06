@@ -7,6 +7,8 @@ import { useEffect, useState } from "react";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { type Course, type Me, getCourses, getMe } from "@/lib/student-api";
 
+const ADMIN_EMAIL = "luandev93@gmail.com";
+
 export function Dashboard({ user }: { user: User }) {
   const [me, setMe] = useState<Me | null>(null);
   const [courses, setCourses] = useState<Course[] | null>(null);
@@ -50,6 +52,8 @@ export function Dashboard({ user }: { user: User }) {
     );
   }
 
+  const isAdmin = user.email?.trim().toLowerCase() === ADMIN_EMAIL;
+
   return (
     <div className="flex flex-1 flex-col">
       <header className="flex items-center justify-between border-b border-black/10 px-8 py-4 dark:border-white/20">
@@ -58,9 +62,11 @@ export function Dashboard({ user }: { user: User }) {
           <p className="text-xs opacity-70">Olá, {me?.email ?? user.email}</p>
         </div>
         <div className="flex items-center gap-4 text-sm">
-          <Link href="/admin" className="underline">
-            Admin
-          </Link>
+          {isAdmin && (
+            <Link href="/admin" className="underline">
+              Admin
+            </Link>
+          )}
           <button
             type="button"
             onClick={() => signOut(getFirebaseAuth())}
