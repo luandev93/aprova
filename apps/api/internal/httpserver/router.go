@@ -42,8 +42,8 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 
 		// Student-facing: only published courses belonging to modules granted
 		// to the authenticated user are visible.
-		r.Get("/courses", func(w http.ResponseWriter, r *http.Request) {
-			user, ok := auth.UserFromContext(r.Context())
+		r.Get("/courses", func(w http.ResponseWriter, req *http.Request) {
+			user, ok := auth.UserFromContext(req.Context())
 			if !ok {
 				http.Error(w, "unauthenticated", http.StatusUnauthorized)
 				return
@@ -59,7 +59,7 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 				UpdatedAt   string    `json:"updated_at"`
 			}
 
-			rows, err := pool.Query(r.Context(), `
+			rows, err := pool.Query(req.Context(), `
 				SELECT c.id, c.title, c.slug, c.description, c.is_published,
 				       c.created_at::text, c.updated_at::text
 				FROM courses c
@@ -95,12 +95,9 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 			writeJSON(w, http.StatusOK, courses)
 		})
 
-		// Student-facing study content for published courses. Answer keys are
-		// deliberately omitted from this surface.
 		r.Mount("/courses", courseStudyRouter(pool))
+		r.Mount("/student", studentExperienceRouter(pool))
 
-		// Admin is a separate security boundary. The Go API enforces that only
-		// the owner account may reach these endpoints.
 		r.Route("/admin", func(r chi.Router) {
 			r.Use(adminOnly)
 			r.Mount("/courses", coursesRouter(pool, q))
