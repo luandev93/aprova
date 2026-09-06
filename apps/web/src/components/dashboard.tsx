@@ -83,7 +83,14 @@ export function Dashboard({ user }: { user: User }) {
       </aside>
     </section>
 
-    <section style={{ marginTop: 18 }}><StudyTimer /></section>
+    <section style={{ marginTop: 18 }}>
+      <StudyTimer
+        examDate={stats?.exam_date}
+        daysUntilExam={stats?.days_until_exam}
+        dailyLessonGoal={stats?.daily_lesson_goal}
+        dailyQuestionGoal={stats?.daily_question_goal}
+      />
+    </section>
 
     <section style={{ marginTop: 24 }}>
       <div className="panel-title"><h2>Meus cursos</h2><span>{courses.length} liberado(s)</span></div>
