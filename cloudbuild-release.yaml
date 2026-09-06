@@ -1,10 +1,5 @@
 # RELEASE pipeline: build+push both app images, then deploy them to Cloud Run.
-# The Firebase substitutions are intentionally supplied at submit time so
-# public client configuration is not duplicated in multiple pipeline files.
-#
-# Example:
-#   gcloud builds submit --config=cloudbuild-release.yaml \
-#     --substitutions=_FIREBASE_API_KEY='...',_API_BASE_URL='...',_FIREBASE_AUTH_DOMAIN='...',_FIREBASE_PROJECT_ID='...',_FIREBASE_APP_ID='...'
+# Firebase substitutions are supplied at submit time.
 
 substitutions:
   _REGION: us-central1
@@ -19,12 +14,22 @@ substitutions:
 steps:
   - id: build-api
     name: gcr.io/cloud-builders/docker
-    args: [build, -t, ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$BUILD_ID, -t, ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:latest, apps/api]
+    args:
+      - build
+      - -t
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$BUILD_ID
+      - -t
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:latest
+      - apps/api
 
   - id: push-api
     name: gcr.io/cloud-builders/docker
-    args: [push, --all-tags, "${_AR_HOST}/$PROJECT_ID/${_REPO}/api"]
-    waitFor: [build-api]
+    args:
+      - push
+      - --all-tags
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api
+    waitFor:
+      - build-api
 
   - id: build-web
     name: gcr.io/cloud-builders/docker
@@ -48,26 +53,40 @@ steps:
 
   - id: push-web
     name: gcr.io/cloud-builders/docker
-    args: [push, --all-tags, "${_AR_HOST}/$PROJECT_ID/${_REPO}/web"]
-    waitFor: [build-web]
+    args:
+      - push
+      - --all-tags
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web
+    waitFor:
+      - build-web
 
   - id: deploy-api
     name: gcr.io/google.com/cloudsdktool/cloud-sdk
     entrypoint: gcloud
-    args: [run, deploy, aprova-api, --image=${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$BUILD_ID, --region=${_REGION}, --quiet, --allow-unauthenticated]
-    waitFor: [push-api]
+    args:
+      - run
+      - deploy
+      - aprova-api
+      - --image=${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$BUILD_ID
+      - --region=${_REGION}
+      - --quiet
+      - --allow-unauthenticated
+    waitFor:
+      - push-api
 
   - id: deploy-web
     name: gcr.io/google.com/cloudsdktool/cloud-sdk
     entrypoint: gcloud
-    args: [run, deploy, aprova-web, --image=${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$BUILD_ID, --region=${_REGION}, --quiet, --allow-unauthenticated]
-    waitFor: [push-web]
-
-images:
-  - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:$BUILD_ID
-  - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:latest
-  - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$BUILD_ID
-  - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:latest
+    args:
+      - run
+      - deploy
+      - aprova-web
+      - --image=${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$BUILD_ID
+      - --region=${_REGION}
+      - --quiet
+      - --allow-unauthenticated
+    waitFor:
+      - push-web
 
 options:
   logging: CLOUD_LOGGING_ONLY
