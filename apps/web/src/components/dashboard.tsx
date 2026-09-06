@@ -17,7 +17,7 @@ export function Dashboard({ user }: { user: User }) {
     Promise.all([getMe(), getCourses()])
       .then(([meResult, coursesResult]) => {
         setMe(meResult);
-        setCourses(coursesResult);
+        setCourses(coursesResult ?? []);
       })
       .catch((err) => setError(String(err)))
       .finally(() => setLoading(false));
@@ -81,14 +81,15 @@ export function Dashboard({ user }: { user: User }) {
         {courses && courses.length > 0 && (
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {courses.map((course) => (
-              <div
+              <Link
                 key={course.id}
-                className="rounded border border-black/10 p-4 dark:border-white/20"
+                href={`/courses/${course.id}`}
+                className="block rounded border border-black/10 p-4 transition hover:bg-black/[0.03] dark:border-white/20 dark:hover:bg-white/[0.03]"
               >
                 <h3 className="font-semibold">{course.title}</h3>
                 <p className="mt-1 text-sm opacity-70">{course.description}</p>
                 <p className="mt-2 text-xs opacity-50">{course.slug}</p>
-              </div>
+              </Link>
             ))}
           </div>
         )}
