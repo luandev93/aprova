@@ -50,6 +50,13 @@ export type StudyCourse = {
   subjects: StudySubject[];
 };
 
+export type StudyAnswer = {
+  correct: boolean;
+  selected_position: number;
+  correct_option_position: number;
+  explanation: string;
+};
+
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await apiFetch(path, init);
   if (!res.ok) {
@@ -63,3 +70,10 @@ export const getMe = () => request<Me>("/api/me");
 export const getCourses = () => request<Course[]>("/api/courses");
 export const getStudyCourse = (courseId: string) =>
   request<StudyCourse>(`/api/courses/${courseId}`);
+
+export const submitStudyAnswer = (courseId: string, questionId: string, optionPosition: number) =>
+  request<StudyAnswer>(`/api/courses/${courseId}/questions/${questionId}/answer`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ option_position: optionPosition }),
+  });
