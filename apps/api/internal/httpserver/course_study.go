@@ -10,11 +10,11 @@ import (
 )
 
 type studyCourseResponse struct {
-	ID          uuid.UUID           `json:"id"`
-	Title       string              `json:"title"`
-	Slug        string              `json:"slug"`
-	Description string              `json:"description"`
-	Subjects    []studySubject      `json:"subjects"`
+	ID          uuid.UUID      `json:"id"`
+	Title       string         `json:"title"`
+	Slug        string         `json:"slug"`
+	Description string         `json:"description"`
+	Subjects    []studySubject `json:"subjects"`
 }
 
 type studySubject struct {
@@ -25,16 +25,16 @@ type studySubject struct {
 }
 
 type studyLesson struct {
-	ID              uuid.UUID      `json:"id"`
-	Title           string         `json:"title"`
-	Position        int32          `json:"position"`
-	ContentMarkdown string         `json:"content_markdown"`
+	ID              uuid.UUID       `json:"id"`
+	Title           string          `json:"title"`
+	Position        int32           `json:"position"`
+	ContentMarkdown string          `json:"content_markdown"`
 	Questions       []studyQuestion `json:"questions"`
 }
 
 type studyQuestion struct {
-	ID        uuid.UUID          `json:"id"`
-	Statement string             `json:"statement"`
+	ID        uuid.UUID             `json:"id"`
+	Statement string                `json:"statement"`
 	Options   []studyQuestionOption `json:"options"`
 }
 
@@ -92,8 +92,8 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 		}
 		defer rows.Close()
 
-		subjects := make(map[uuid.UUID]int)
-		lessons := make(map[uuid.UUID]int)
+		subjectIndex := make(map[uuid.UUID]int)
+		lessonIndex := make(map[uuid.UUID]struct{ subject, lesson int })
 
 		for rows.Next() {
 			var subjectID, lessonID, questionID, optionID uuid.UUID
@@ -110,30 +110,27 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 				return
 			}
 
-			si, ok := subjects[subjectID]
+			si, ok := subjectIndex[subjectID]
 			if !ok {
 				out.Subjects = append(out.Subjects, studySubject{
 					ID: subjectID, Title: subjectTitle, Position: subjectPosition,
 					Lessons: []studyLesson{},
 				})
 				si = len(out.Subjects) - 1
-				subjects[subjectID] = si
+				subjectIndex[subjectID] = si
 			}
 
-			li, ok := lessons[lessonID]
+			li, ok := lessonIndex[lessonID]
 			if !ok {
 				out.Subjects[si].Lessons = append(out.Subjects[si].Lessons, studyLesson{
 					ID: lessonID, Title: lessonTitle, Position: lessonPosition,
 					ContentMarkdown: lessonContent, Questions: []studyQuestion{},
 				})
-				li = len(out.Subjects[si].Lessons) - 1
-				lessons[lessonID] = (si << 32) | li
+				li = struct{ subject, lesson int }{subject: si, lesson: len(out.Subjects[si].Lessons) - 1}
+				lessonIndex[lessonID] = li
 			}
 
-			packed := lessons[lessonID]
-			si = int(packed >> 32)
-			li = int(packed & 0xffffffff)
-			qs := &out.Subjects[si].Lessons[li].Questions
+			qs := &out.Subjects[li.subject].Lessons[li.lesson].Questions
 			qi := -1
 			for i := range *qs {
 				if (*qs)[i].ID == questionID {
@@ -145,7 +142,9 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 				*qs = append(*qs, studyQuestion{ID: questionID, Statement: questionStatement, Options: []studyQuestionOption{}})
 				qi = len(*qs) - 1
 			}
-			(*qs)[qi].Options = append((*qs)[qi].Options, studyQuestionOption{ID: optionID, Body: optionBody, Position: optionPosition})
+			(*qs)[qi].Options = append((*qs)[qi].Options, studyQuestionOption{
+				ID: optionID, Body: optionBody, Position: optionPosition,
+			})
 		}
 
 		if err := rows.Err(); err != nil {
