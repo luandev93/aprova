@@ -27,6 +27,9 @@ func subjectsRouter(pool *pgxpool.Pool, q *sqlc.Queries) chi.Router {
 			writeError(w, http.StatusInternalServerError, "list subjects")
 			return
 		}
+		if subjects == nil {
+			subjects = []sqlc.Subject{}
+		}
 		writeJSON(w, http.StatusOK, subjects)
 	})
 
