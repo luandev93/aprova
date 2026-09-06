@@ -17,6 +17,16 @@
   ID token em cada requisição autenticada.
 - **CRUD/admin**: mesmo backend Go e mesmo app Next.js, com seção `/admin`.
   Não criar outra stack ou outro serviço para administração.
+- **Navegação do aluno**: menu lateral único, presente em todas as telas do
+  aluno, recolhível. Itens: `Meu Perfil`, `Página Inicial`, `Cursos`,
+  `Matérias`, `Simulados`.
+- **Tema**: as opções `Automático`, `Claro` e `Escuro` aparecem somente em
+  `Meu Perfil`; não ficam no menu superior nem ocupam espaço permanente.
+- **Relógio/data**: fica fixo no topo da aplicação e não é duplicado dentro
+  do dashboard.
+- **Design**: remover mensagens de infraestrutura ou estado técnico que não
+  ajudam o aluno (`Sincronização`, `Online`, `PWA instalável`, etc.) das áreas
+  de navegação e rodapé. O dashboard deve priorizar prazo, progresso e ação.
 
 ## Estado — backend e domínio (`apps/api`)
 
@@ -27,21 +37,20 @@ levada ao PostgreSQL de produção.
   `courses`, `subjects`, `questions`, `question_options`.
 - CRUD administrativo em `/api/admin/*` para cursos, disciplinas, questões,
   planos e subscriptions/entitlements.
-- `/api/courses` é o catálogo público e retorna somente cursos publicados.
+- `/api/courses` lista somente cursos publicados e liberados para o módulo do
+  usuário autenticado.
 - Questão + alternativas são escritas juntas em transação; update de questão
   substitui as alternativas.
 - Testes de integração Go usam PostgreSQL real e cobrem curso → disciplina →
   questão/alternativas, update de alternativas, catálogo publicado e CRUD de
   planos.
 - `/healthz` é público; `/api/*` exige autenticação conforme a rota.
-- `go build ./...` e `go vet ./...` passam limpos.
 
 ### Autorização administrativa
 
-A autenticação Firebase está funcionando em produção, mas a política de
-administração deve continuar sendo responsabilidade do backend. O gap
-registrado permanece: as rotas administrativas precisam validar explicitamente
-`users.role`, e não somente a existência de um ID token Firebase válido.
+O middleware `adminOnly` restringe atualmente a área administrativa ao e-mail
+administrador configurado. O próximo endurecimento continua sendo validar o
+papel `users.role` no backend, mantendo a autorização fora do client.
 
 ## Estado — frontend (`apps/web`)
 
@@ -52,10 +61,26 @@ registrado permanece: as rotas administrativas precisam validar explicitamente
 - `/admin` possui gate de sessão e as telas administrativas de cursos,
   disciplinas, questões e planos.
 - Formulário de questões suporta alternativas dinâmicas e marcação da correta.
-- `npm run lint` e `npm run build` passam limpos.
-- O erro de inicialização por `auth/invalid-api-key` em ambiente sem Firebase
-  configurado foi tratado para manter a aplicação em estado de deslogado em
-  vez de quebrar a página inteira.
+- O dashboard mostra progresso, prazo da prova, metas diárias, matérias,
+  cursos e temporizador de foco.
+- O temporizador recebe a data/prazo do módulo e a meta diária calculada a
+  partir do conteúdo restante.
+- `Meu Perfil` concentra foto e preferências de tema.
+- `/materias` lista as matérias disponíveis para o usuário.
+- `/simulados` é a entrada dedicada para simulados; quando não houver nenhum,
+  apresenta estado vazio em vez de conteúdo fictício.
+- A antiga página separada `/metas` foi removida; planejamento relevante fica
+  integrado ao dashboard e ao temporizador.
+- A navegação lateral funciona em desktop (recolhida/expandida) e mobile
+  (aberta sobre o conteúdo pelo botão de menu).
+
+## Identidade visual e assets
+
+- Favicon e ícone Apple passaram a usar o símbolo APROVA definitivo.
+- Manifest PWA usa os ícones APROVA de 192px e 512px.
+- O favicon binário anterior e assets de template não utilizados (`file.svg`,
+  `globe.svg`, `next.svg`, `vercel.svg`, `window.svg`) foram removidos.
+- O monograma exibido na marca segue o elemento aprovado do APROVA.
 
 ## Estado — produção (2026-09-06)
 
@@ -64,55 +89,29 @@ A aplicação está publicada no Google Cloud e os serviços estão ativos:
 - **API**: `https://aprova-api-681658596417.us-central1.run.app`
 - **WEB**: `https://aprova-web-681658596417.us-central1.run.app`
 - **Firebase Authentication** do projeto `aprova-33` está configurado com
-  e-mail/senha; o login real foi validado e `GET /api/me` retorna `200` com
-  token válido.
+  e-mail/senha.
 - **PostgreSQL de produção** roda em `aprova-db` (`10.10.0.2`) em container
   `postgres:16`, sem IP público.
-- As migrations oficiais de `000001_init` e `000002_domain` foram aplicadas
-  em produção.
-- O dashboard do estudante está no ar com estado de loading/erro, logout e
-  consumo do catálogo público.
 
-### Conteúdo inicial validado
+### Conteúdo inicial
 
-O banco de produção já possui conteúdo inicial de preparação para ACS,
-incluindo o curso `Preparação ACS — Trindade-PE 2026` e seu conjunto inicial
- de questões/alternativas utilizado para validação do fluxo de estudo. O
-cadastro e publicação são feitos pelo `/admin/courses`.
+O banco de produção possui conteúdo inicial de preparação para ACS, incluindo
+ o curso `Preparação ACS — Trindade-PE 2026`. A publicação e os vínculos de
+acesso são controlados pelo módulo administrativo.
 
-### Bug corrigido — resposta vazia do catálogo
+### Importador de conteúdo
 
-Foi corrigido o caso em que `GET /api/courses` retornava `null` quando não
-havia cursos publicados, fazendo o dashboard não renderizar nem o empty state.
-A correção mantém a lista como array JSON vazio (`[]`) e evita editar arquivos
-gerados pelo `sqlc` diretamente.
+Existe um importador CLI em `/apps/api/cmd/content-import` para manifests JSON.
+A versão atual do schema é 2 e exige, nessa versão, disciplinas com aulas e
+questões. O importador suporta validação `-dry-run` antes da escrita e não é
+exposto como endpoint público.
 
-## Administração de conteúdo
-
-Fluxo oficial:
-
-1. `/admin/courses` cria o curso em estado de rascunho.
-2. `/admin/courses/{courseId}` permite editar título, slug, descrição e
-   publicação.
-3. Depois de publicado, o curso passa a aparecer em `GET /api/courses` e na
-   experiência do estudante.
-4. O curso recebe disciplinas.
-5. Cada disciplina recebe questões com explicação e alternativas dinâmicas.
-
-Não há atualmente um importador genérico de conteúdo em massa. Para pequenos
-volumes, o cadastro pela UI é o caminho oficial. Para grandes volumes de
-conteúdo estruturado, o próximo desenvolvimento recomendado é um importador
-one-off/JSON que preserve a mesma semântica e as mesmas transações do CRUD.
-
-## Estado — integração com infraestrutura e deploy
+## Integração com infraestrutura e deploy
 
 - `apps/api/Dockerfile` gera imagem multi-stage com runtime distroless.
 - `apps/web/Dockerfile` gera imagem Next.js standalone.
 - Artifact Registry: `us-central1-docker.pkg.dev/aprova-33/aprova/`.
 - Cloud Run: `aprova-api` e `aprova-web`.
-- Segredos de produção (`DATABASE_URL`, `JWT_SECRET` e configuração sensível)
-  permanecem fora do Git e são fornecidos por Secret Manager/ambiente de
-  produção.
 
 ### Pipelines Cloud Build
 
@@ -123,45 +122,19 @@ O repositório possui dois arquivos deliberadamente separados:
 - `cloudbuild-release.yaml`: **release de produção** — build + push + deploy
   dos dois serviços.
 
-O trigger `aprova-deploy` foi **desativado** após a investigação do incidente
- de acúmulo de builds/revisões. Releases de produção devem ser deliberados e
-executados com `cloudbuild-release.yaml`.
-
-### Incidente de acúmulo de imagens/revisões
-
-Em 2026-09-06 houve uma sequência anormal de builds, causada por combinações
-de execuções manuais e do pipeline anterior que fazia build + push + deploy
-no mesmo fluxo. Isso gerou muitas imagens Docker e revisões de Cloud Run.
-
-A mitigação foi concluída:
-
-- revisões antigas do WEB foram removidas, mantendo 5;
-- revisões antigas da API foram removidas, mantendo 5;
-- imagens antigas não necessárias foram removidas;
-- Artifact Registry ficou com 5 versões de `api` e 5 de `web`;
-- política de retenção: manter 5 versões mais recentes;
-- política de exclusão: versões com mais de 1 dia, respeitando a regra de
-  retenção;
-- vulnerability scanning automático do Artifact Analysis foi desativado;
-- o trigger automático foi desativado;
-- o bucket `aprova-33_cloudbuild` recebeu lifecycle de exclusão após 3 dias;
-- Soft Delete do bucket continua em 7 dias.
-
-O tamanho físico reportado do Artifact Registry pode demorar a refletir as
-exclusões anteriores; o estado lógico atual é de 5 versões por pacote.
+O trigger `aprova-deploy` foi desativado após a investigação do incidente de
+acúmulo de builds/revisões. Releases de produção devem ser deliberados.
 
 ## Pendências atuais
 
 - [ ] Implementar autorização por papel (`users.role`) nas rotas `/api/admin/*`.
 - [ ] Consolidar a tabela `schema_migrations` no PostgreSQL de produção para
-      que futuras execuções via `golang-migrate` reconheçam o schema atual sem
-      tentar reaplicar migrations já executadas.
+      que futuras execuções via `golang-migrate` reconheçam o schema atual.
 - [ ] Testar CRUD administrativo completo de ponta a ponta em produção com o
       usuário administrador.
 - [ ] Validar publicação de conteúdo e fluxo do estudante com conteúdo real.
-- [ ] Decidir/construir importação em massa de conteúdo, caso o volume de
-      questões justifique.
-- [ ] Ícones PWA definitivos.
+- [ ] Implementar a tela/fluxo real de execução de simulados quando o domínio
+      de simulados entrar no backend.
 - [ ] CI dedicado de lint/build/test, se necessário após a separação entre
       validação manual e release.
 - [ ] Login social, caso entre no escopo do produto.
@@ -174,9 +147,3 @@ exclusões anteriores; o estado lógico atual é de 5 versões por pacote.
 - Manter API e WEB no mesmo contrato documentado.
 - Não transformar o Firebase em dono do domínio de assinatura/autorização.
 - Mudanças de produção devem usar o pipeline de release deliberado.
-
-## Referências
-
-- [`infra-handoff.md`](infra-handoff.md) — infraestrutura GCP e estado
-  operacional.
-- [`README.md`](../README.md) — visão geral do repositório e estado resumido.
