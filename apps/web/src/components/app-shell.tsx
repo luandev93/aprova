@@ -5,16 +5,16 @@ import { useEffect, useState } from "react";
 import { signOut, type User } from "firebase/auth";
 import { usePathname } from "next/navigation";
 import { getFirebaseAuth } from "@/lib/firebase";
-import { ChartIcon, BookIcon, TargetIcon, UserIcon, SettingsIcon, MenuIcon, LogOutIcon } from "@/components/icons";
+import { BookIcon, ChartIcon, UserIcon, SettingsIcon, MenuIcon, LogOutIcon, TargetIcon } from "@/components/icons";
 import { PWAInstall } from "@/components/pwa-install";
 
 const adminEmail = "luandev93@gmail.com";
 
 const nav = [
-  { href: "/", label: "Início", icon: ChartIcon },
-  { href: "/courses", label: "Estudar", icon: BookIcon },
-  { href: "/metas", label: "Metas", icon: TargetIcon },
-  { href: "/perfil", label: "Perfil", icon: UserIcon },
+  { href: "/perfil", label: "Meu Perfil", icon: UserIcon },
+  { href: "/", label: "Página Inicial", icon: ChartIcon },
+  { href: "/courses", label: "Cursos Disponíveis", icon: BookIcon },
+  { href: "/materias", label: "Matérias Disponíveis", icon: TargetIcon },
 ];
 
 function TopClock() {
@@ -91,15 +91,13 @@ export function AppShell({ user, children }: { user: User; children: React.React
               return <Link key={href} href={href} onClick={() => setMobileOpen(false)} className={active ? "side-link active" : "side-link"} title={collapsed ? label : undefined}><Icon size={20}/><span>{label}</span></Link>;
             })}
           </nav>
-
-          <div className="sidebar-note"><span>Sincronização</span><strong><span className="sync-dot"/> Online</strong><small>Seu progresso acompanha você em qualquer dispositivo.</small></div>
         </aside>
 
         {mobileOpen && <button type="button" className="sidebar-overlay" aria-label="Fechar menu" onClick={() => setMobileOpen(false)} />}
 
         <div className="main-column">
           <main className="page-content">{children}</main>
-          <footer className="footer"><div><strong>APROVA</strong><span>Estudo que transforma.</span></div><div className="footer-meta"><span>Progresso sincronizado</span><span>•</span><span>PWA instalável</span><span>•</span><span>© {new Date().getFullYear()}</span></div></footer>
+          <footer className="footer"><strong>APROVA</strong></footer>
         </div>
       </div>
     </div>
