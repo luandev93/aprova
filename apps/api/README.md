@@ -41,8 +41,9 @@ make migrate-up
 go run ./cmd/api
 ```
 
-`GET /healthz` não exige autenticação (usado pelo Cloud Run). Rotas sob
-`/api/*` exigem `Authorization: Bearer <firebase-id-token>`.
+`GET /health` não exige autenticação. O caminho `/healthz` é reservado pelo
+Cloud Run e não deve ser usado como endpoint público. Rotas sob `/api/*`
+exigem `Authorization: Bearer <firebase-id-token>`.
 
 ## Migrations
 
