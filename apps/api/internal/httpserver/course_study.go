@@ -50,10 +50,10 @@ type studyAnswerInput struct {
 }
 
 type studyAnswerResponse struct {
-	Correct              bool   `json:"correct"`
-	SelectedPosition     int32  `json:"selected_position"`
+	Correct               bool   `json:"correct"`
+	SelectedPosition      int32  `json:"selected_position"`
 	CorrectOptionPosition int32  `json:"correct_option_position"`
-	Explanation          string `json:"explanation"`
+	Explanation           string `json:"explanation"`
 }
 
 // courseStudyRouter serves the student study tree for published courses.
@@ -198,11 +198,12 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			SELECT qo.position, q.explanation
 			FROM courses c
 			JOIN subjects s ON s.course_id = c.id
-			JOIN lesson_questions lq ON lq.question_id = $2
+			JOIN lessons l ON l.subject_id = s.id
+			JOIN lesson_questions lq ON lq.lesson_id = l.id AND lq.question_id = $2
 			JOIN questions q ON q.id = lq.question_id
 			JOIN question_options qo ON qo.question_id = q.id AND qo.is_correct = true
 			WHERE c.id = $1 AND c.is_published = true
-		LIMIT 1
+			LIMIT 1
 		`, courseID, questionID).Scan(&correctPosition, &explanation)
 		if err != nil {
 			if err == pgx.ErrNoRows {
