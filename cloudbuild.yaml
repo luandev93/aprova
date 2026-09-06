@@ -14,6 +14,10 @@ substitutions:
   _REGION: us-central1
   _REPO: aprova
   _AR_HOST: us-central1-docker.pkg.dev
+  # Passed into apps/web's Docker build so Next.js inlines the real API URL
+  # into the client bundle at build time (NEXT_PUBLIC_* vars are baked in at
+  # build, not read from Cloud Run's runtime env -- see apps/web/Dockerfile).
+  _API_URL: https://aprova-api-681658596417.us-central1.run.app
 
 steps:
   - id: build-api
@@ -35,6 +39,8 @@ steps:
     name: gcr.io/cloud-builders/docker
     args:
       - build
+      - --build-arg
+      - NEXT_PUBLIC_API_BASE_URL=${_API_URL}
       - -t
       - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:$SHORT_SHA
       - -t
