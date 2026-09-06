@@ -26,10 +26,15 @@ export function AppShell({ user, children }: { user: User; children: React.React
   return (
     <div className="app-shell">
       <header className="topbar">
-        <Link href="/" className="brand" aria-label="APROVA início"><span className="brand-mark">A</span><span>APROVA</span></Link>
+        <Link href="/" className="brand" aria-label="APROVA início">
+          <span className="brand-mark" aria-hidden="true">A</span>
+          <span>APROVA</span>
+        </Link>
         <div className="topbar-actions">
           <PWAInstall />
-          <button type="button" onClick={cycleTheme} className="icon-action" title={`Tema: ${theme}`} aria-label="Alternar tema"><ThemeIcon size={18}/><span>{theme === "system" ? "Auto" : theme === "dark" ? "Escuro" : "Claro"}</span></button>
+          <button type="button" onClick={cycleTheme} className="icon-action" title={`Tema: ${theme}`} aria-label="Alternar tema">
+            <ThemeIcon size={18}/><span>{theme === "system" ? "Auto" : theme === "dark" ? "Escuro" : "Claro"}</span>
+          </button>
           {isAdmin && <Link href="/admin" className="icon-action" title="Admin"><SettingsIcon size={18}/><span>Admin</span></Link>}
           <button type="button" className="icon-action" title="Sair" onClick={() => signOut(getFirebaseAuth())}><LogOutIcon size={18}/><span>Sair</span></button>
         </div>
@@ -46,11 +51,19 @@ export function AppShell({ user, children }: { user: User; children: React.React
           </nav>
           <div className="sidebar-note"><span>Sincronização</span><strong><span className="sync-dot"/> Online</strong><small>Seu progresso acompanha você em qualquer dispositivo.</small></div>
         </aside>
+
         <div className="main-column">
           <main className="page-content">{children}</main>
-          <footer className="footer"><div><strong>APROVA</strong><span>Estude com direção. Chegue preparado.</span></div><div className="footer-meta"><span>Progresso sincronizado</span><span>•</span><span>Modo PWA</span><span>•</span><span>© {new Date().getFullYear()}</span></div></footer>
+          <footer className="footer"><div><strong>APROVA</strong><span>Estudo que transforma.</span></div><div className="footer-meta"><span>Progresso sincronizado</span><span>•</span><span>PWA instalável</span><span>•</span><span>© {new Date().getFullYear()}</span></div></footer>
         </div>
       </div>
+
+      <nav className="bottom-nav" aria-label="Navegação mobile">
+        {nav.map(({ href, label, icon: Icon }) => {
+          const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
+          return <Link key={href} href={href} className={active ? "bottom-link active" : "bottom-link"}><Icon size={19}/><span>{label}</span></Link>;
+        })}
+      </nav>
     </div>
   );
 }
