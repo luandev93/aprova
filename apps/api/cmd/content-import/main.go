@@ -37,14 +37,24 @@ func main() {
 		log.Fatalf("invalid manifest: %v", err)
 	}
 
-	questionCount, optionCount := 0, 0
+	lessonCount, questionCount, optionCount := 0, 0, 0
 	for _, subject := range payload.Subjects {
-		questionCount += len(subject.Questions)
-		for _, question := range subject.Questions {
-			optionCount += len(question.Options)
+		if payload.SchemaVersion == 1 {
+			questionCount += len(subject.Questions)
+			for _, question := range subject.Questions {
+				optionCount += len(question.Options)
+			}
+			continue
+		}
+		lessonCount += len(subject.Lessons)
+		for _, lesson := range subject.Lessons {
+			questionCount += len(lesson.Questions)
+			for _, question := range lesson.Questions {
+				optionCount += len(question.Options)
+			}
 		}
 	}
-	fmt.Printf("Manifest valid: %d subject(s), %d question(s), %d option(s)\n", len(payload.Subjects), questionCount, optionCount)
+	fmt.Printf("Manifest valid: %d subject(s), %d lesson(s), %d question(s), %d option(s)\n", len(payload.Subjects), lessonCount, questionCount, optionCount)
 
 	if *dryRun {
 		return
@@ -71,6 +81,6 @@ func main() {
 		log.Fatalf("import failed: %v", err)
 	}
 
-	fmt.Printf("Import complete: %d course, %d subject(s), %d question(s), %d option(s)\n",
-		stats.Courses, stats.Subjects, stats.Questions, stats.Options)
+	fmt.Printf("Import complete: %d course, %d subject(s), %d lesson(s), %d question(s), %d option(s)\n",
+		stats.Courses, stats.Subjects, stats.Lessons, stats.Questions, stats.Options)
 }
