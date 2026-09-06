@@ -39,9 +39,8 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 		r.Use(syncUserMiddleware(pool))
 
 		r.Get("/me", meHandler)
+		r.Get("/student/modules", studentModulesHandler(pool))
 
-		// Student-facing: only published courses belonging to modules granted
-		// to the authenticated user are visible.
 		r.Get("/courses", func(w http.ResponseWriter, req *http.Request) {
 			user, ok := auth.UserFromContext(req.Context())
 			if !ok {
