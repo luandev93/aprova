@@ -3,7 +3,6 @@
 # Production releases must use cloudbuild-release.yaml explicitly.
 
 substitutions:
-  _REGION: us-central1
   _REPO: aprova
   _AR_HOST: us-central1-docker.pkg.dev
   _API_BASE_URL: https://aprova-api-681658596417.us-central1.run.app
