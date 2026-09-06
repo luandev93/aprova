@@ -1,6 +1,7 @@
 package httpserver
 
 import (
+	"encoding/json"
 	"net/http"
 
 	"github.com/go-chi/chi/v5"
@@ -42,6 +43,17 @@ type studyQuestionOption struct {
 	ID       uuid.UUID `json:"id"`
 	Body     string    `json:"body"`
 	Position int32     `json:"position"`
+}
+
+type studyAnswerInput struct {
+	OptionPosition int32 `json:"option_position"`
+}
+
+type studyAnswerResponse struct {
+	Correct              bool   `json:"correct"`
+	SelectedPosition     int32  `json:"selected_position"`
+	CorrectOptionPosition int32  `json:"correct_option_position"`
+	Explanation          string `json:"explanation"`
 }
 
 // courseStudyRouter serves the student study tree for published courses.
@@ -156,6 +168,57 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 		}
 
 		writeJSON(w, http.StatusOK, out)
+	})
+
+	r.Post("/{courseID}/questions/{questionID}/answer", func(w http.ResponseWriter, r *http.Request) {
+		courseID, err := uuid.Parse(chi.URLParam(r, "courseID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid course id")
+			return
+		}
+		questionID, err := uuid.Parse(chi.URLParam(r, "questionID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid question id")
+			return
+		}
+
+		var input studyAnswerInput
+		if err := json.NewDecoder(r.Body).Decode(&input); err != nil {
+			writeError(w, http.StatusBadRequest, "invalid body")
+			return
+		}
+		if input.OptionPosition < 1 || input.OptionPosition > 5 {
+			writeError(w, http.StatusBadRequest, "option_position must be between 1 and 5")
+			return
+		}
+
+		var correctPosition int32
+		var explanation string
+		err = pool.QueryRow(r.Context(), `
+			SELECT qo.position, q.explanation
+			FROM courses c
+			JOIN subjects s ON s.course_id = c.id
+			JOIN lesson_questions lq ON lq.question_id = $2
+			JOIN questions q ON q.id = lq.question_id
+			JOIN question_options qo ON qo.question_id = q.id AND qo.is_correct = true
+			WHERE c.id = $1 AND c.is_published = true
+		LIMIT 1
+		`, courseID, questionID).Scan(&correctPosition, &explanation)
+		if err != nil {
+			if err == pgx.ErrNoRows {
+				writeError(w, http.StatusNotFound, "question not found")
+				return
+			}
+			writeError(w, http.StatusInternalServerError, "check answer")
+			return
+		}
+
+		writeJSON(w, http.StatusOK, studyAnswerResponse{
+			Correct:               input.OptionPosition == correctPosition,
+			SelectedPosition:      input.OptionPosition,
+			CorrectOptionPosition: correctPosition,
+			Explanation:           explanation,
+		})
 	})
 
 	return r
