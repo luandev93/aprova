@@ -8,6 +8,8 @@ import (
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
+
+	"github.com/luandev93/aprova/apps/api/internal/auth"
 )
 
 type studyCourseResponse struct {
@@ -56,9 +58,8 @@ type studyAnswerResponse struct {
 	Explanation           string `json:"explanation"`
 }
 
-// courseStudyRouter serves the student study tree for published courses.
-// Correct answers and explanations are intentionally omitted so the public
-// study endpoint cannot leak the answer key before the student submits.
+// courseStudyRouter serves the study tree only when the authenticated user
+// has an active entitlement to the course's module.
 func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 	r := chi.NewRouter()
 
@@ -68,13 +69,21 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			writeError(w, http.StatusBadRequest, "invalid course id")
 			return
 		}
+		user, ok := auth.UserFromContext(r.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
 
 		var out studyCourseResponse
 		if err := pool.QueryRow(r.Context(), `
-			SELECT id, title, slug, description
-			FROM courses
-			WHERE id = $1 AND is_published = true
-		`, courseID).Scan(&out.ID, &out.Title, &out.Slug, &out.Description); err != nil {
+			SELECT c.id, c.title, c.slug, c.description
+			FROM courses c
+			JOIN modules m ON m.id = c.module_id AND m.is_active = true
+			JOIN user_modules um ON um.module_id = m.id
+			JOIN users u ON u.id = um.user_id AND u.firebase_uid = $2
+			WHERE c.id = $1 AND c.is_published = true
+		`, courseID, user.UID).Scan(&out.ID, &out.Title, &out.Slug, &out.Description); err != nil {
 			if err == pgx.ErrNoRows {
 				writeError(w, http.StatusNotFound, "course not found")
 				return
@@ -89,15 +98,19 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			       q.id, q.statement,
 			       qo.id, qo.body, qo.position
 			FROM subjects s
+			JOIN courses c ON c.id = s.course_id
+			JOIN modules m ON m.id = c.module_id AND m.is_active = true
+			JOIN user_modules um ON um.module_id = m.id
+			JOIN users u ON u.id = um.user_id AND u.firebase_uid = $1
 			JOIN lessons l ON l.subject_id = s.id
 			JOIN lesson_questions lq ON lq.lesson_id = l.id
 			JOIN questions q ON q.id = lq.question_id
 			JOIN question_options qo ON qo.question_id = q.id
-			WHERE s.course_id = $1
+			WHERE s.course_id = $2 AND c.is_published = true
 			ORDER BY s.position ASC, s.created_at ASC,
 			         l.position ASC, l.created_at ASC,
 			         lq.position ASC, qo.position ASC
-		`, courseID)
+		`, user.UID, courseID)
 		if err != nil {
 			writeError(w, http.StatusInternalServerError, "list course content")
 			return
@@ -181,6 +194,11 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			writeError(w, http.StatusBadRequest, "invalid question id")
 			return
 		}
+		user, ok := auth.UserFromContext(r.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
 
 		var input studyAnswerInput
 		if err := json.NewDecoder(r.Body).Decode(&input); err != nil {
@@ -197,14 +215,17 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 		err = pool.QueryRow(r.Context(), `
 			SELECT qo.position, q.explanation
 			FROM courses c
+			JOIN modules m ON m.id = c.module_id AND m.is_active = true
+			JOIN user_modules um ON um.module_id = m.id
+			JOIN users u ON u.id = um.user_id AND u.firebase_uid = $1
 			JOIN subjects s ON s.course_id = c.id
 			JOIN lessons l ON l.subject_id = s.id
-			JOIN lesson_questions lq ON lq.lesson_id = l.id AND lq.question_id = $2
+			JOIN lesson_questions lq ON lq.lesson_id = l.id AND lq.question_id = $3
 			JOIN questions q ON q.id = lq.question_id
 			JOIN question_options qo ON qo.question_id = q.id AND qo.is_correct = true
-			WHERE c.id = $1 AND c.is_published = true
+			WHERE c.id = $2 AND c.is_published = true
 			LIMIT 1
-		`, courseID, questionID).Scan(&correctPosition, &explanation)
+		`, user.UID, courseID, questionID).Scan(&correctPosition, &explanation)
 		if err != nil {
 			if err == pgx.ErrNoRows {
 				writeError(w, http.StatusNotFound, "question not found")
