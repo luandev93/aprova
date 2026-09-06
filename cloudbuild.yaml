@@ -89,6 +89,6 @@ images:
   - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:latest
 
 options:
-  logging: CLOUD_LOGGING_ONLY
+  logging: LEGACY
 
 serviceAccount: projects/$PROJECT_ID/serviceAccounts/aprova-deploy@$PROJECT_ID.iam.gserviceaccount.com
