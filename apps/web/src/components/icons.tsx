@@ -7,11 +7,12 @@ function Base({ children, size = 20, ...props }: IconProps & { children: React.R
 }
 
 export const BookIcon = (props: IconProps) => <Base {...props}><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22z"/><path d="M4 5.5V22"/><path d="M8 7h8M8 11h7"/></Base>;
+export const ListIcon = (props: IconProps) => <Base {...props}><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></Base>;
 export const ChartIcon = (props: IconProps) => <Base {...props}><path d="M4 19V5"/><path d="M4 19h17"/><path d="m7 15 3-4 3 2 5-7"/></Base>;
 export const TargetIcon = (props: IconProps) => <Base {...props}><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 2v3M22 12h-3M12 22v-3M2 12h3"/></Base>;
 export const TimerIcon = (props: IconProps) => <Base {...props}><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 3h6M12 2v2"/></Base>;
 export const UserIcon = (props: IconProps) => <Base {...props}><circle cx="12" cy="8" r="3"/><path d="M5 21a7 7 0 0 1 14 0"/></Base>;
-export const SettingsIcon = (props: IconProps) => <Base {...props}><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1.1a2 2 0 1 1-2.8 2.8l-.1-.1M4.6 9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1M15 4.6l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1M9 19.4l-.1.1a2 2 0 1 1-2.8-2.8l-.1-.1M4 12H2M22 12h-2M12 2v2M12 20v2"/></Base>;
+export const SettingsIcon = (props: IconProps) => <Base {...props}><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1.1a2 2 0 1 1-2.8 2.8l-.1-.1M4.6 9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1M15 4.6l.1-.1a2 2 0 1 1 2.8 2.8l-.1-.1M9 19.4l-.1.1a2 2 0 1 1-2.8-2.8l-.1-.1M4 12H2M22 12h-2M12 2v2M12 20v2"/></Base>;
 export const SunIcon = (props: IconProps) => <Base {...props}><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></Base>;
 export const MoonIcon = (props: IconProps) => <Base {...props}><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></Base>;
 export const MonitorIcon = (props: IconProps) => <Base {...props}><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></Base>;
