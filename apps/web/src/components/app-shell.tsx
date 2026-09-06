@@ -13,8 +13,9 @@ const adminEmail = "luandev93@gmail.com";
 const nav = [
   { href: "/perfil", label: "Meu Perfil", icon: UserIcon },
   { href: "/", label: "Página Inicial", icon: ChartIcon },
-  { href: "/courses", label: "Cursos Disponíveis", icon: BookIcon },
-  { href: "/materias", label: "Matérias Disponíveis", icon: TargetIcon },
+  { href: "/courses", label: "Cursos", icon: BookIcon },
+  { href: "/materias", label: "Matérias", icon: TargetIcon },
+  { href: "/simulados", label: "Simulados", icon: TargetIcon },
 ];
 
 function TopClock() {
@@ -97,7 +98,6 @@ export function AppShell({ user, children }: { user: User; children: React.React
 
         <div className="main-column">
           <main className="page-content">{children}</main>
-          <footer className="footer"><strong>APROVA</strong></footer>
         </div>
       </div>
     </div>
