@@ -13,235 +13,45 @@ import (
 )
 
 type studyCourseResponse struct {
-	ID          uuid.UUID      `json:"id"`
-	Title       string         `json:"title"`
-	Slug        string         `json:"slug"`
-	Description string         `json:"description"`
-	Subjects    []studySubject `json:"subjects"`
+	ID uuid.UUID `json:"id"`; Title string `json:"title"`; Slug string `json:"slug"`; Description string `json:"description"`; Subjects []studySubject `json:"subjects"`
 }
+type studySubject struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; Lessons []studyLesson `json:"lessons"` }
+type studyLesson struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; ContentMarkdown string `json:"content_markdown"`; Questions []studyQuestion `json:"questions"` }
+type studyQuestion struct { ID uuid.UUID `json:"id"`; Statement string `json:"statement"`; Options []studyQuestionOption `json:"options"` }
+type studyQuestionOption struct { ID uuid.UUID `json:"id"`; Body string `json:"body"`; Position int32 `json:"position"` }
+type studyAnswerInput struct { OptionPosition int32 `json:"option_position"` }
+type studyAnswerResponse struct { Correct bool `json:"correct"`; SelectedPosition int32 `json:"selected_position"`; CorrectOptionPosition int32 `json:"correct_option_position"`; Explanation string `json:"explanation"` }
 
-type studySubject struct {
-	ID       uuid.UUID     `json:"id"`
-	Title    string        `json:"title"`
-	Position int32         `json:"position"`
-	Lessons  []studyLesson `json:"lessons"`
-}
-
-type studyLesson struct {
-	ID              uuid.UUID       `json:"id"`
-	Title           string          `json:"title"`
-	Position        int32           `json:"position"`
-	ContentMarkdown string          `json:"content_markdown"`
-	Questions       []studyQuestion `json:"questions"`
-}
-
-type studyQuestion struct {
-	ID        uuid.UUID             `json:"id"`
-	Statement string                `json:"statement"`
-	Options   []studyQuestionOption `json:"options"`
-}
-
-type studyQuestionOption struct {
-	ID       uuid.UUID `json:"id"`
-	Body     string    `json:"body"`
-	Position int32     `json:"position"`
-}
-
-type studyAnswerInput struct {
-	OptionPosition int32 `json:"option_position"`
-}
-
-type studyAnswerResponse struct {
-	Correct               bool   `json:"correct"`
-	SelectedPosition      int32  `json:"selected_position"`
-	CorrectOptionPosition int32  `json:"correct_option_position"`
-	Explanation           string `json:"explanation"`
-}
-
-// courseStudyRouter serves the study tree only when the authenticated user
-// has an active entitlement to the course's module.
 func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 	r := chi.NewRouter()
-
 	r.Get("/{courseID}", func(w http.ResponseWriter, r *http.Request) {
-		courseID, err := uuid.Parse(chi.URLParam(r, "courseID"))
-		if err != nil {
-			writeError(w, http.StatusBadRequest, "invalid course id")
-			return
-		}
-		user, ok := auth.UserFromContext(r.Context())
-		if !ok {
-			writeError(w, http.StatusUnauthorized, "unauthenticated")
-			return
-		}
-
+		courseID, err := uuid.Parse(chi.URLParam(r, "courseID")); if err != nil { writeError(w, http.StatusBadRequest, "invalid course id"); return }
+		user, ok := auth.UserFromContext(r.Context()); if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
 		var out studyCourseResponse
-		if err := pool.QueryRow(r.Context(), `
-			SELECT c.id, c.title, c.slug, c.description
-			FROM courses c
-			JOIN modules m ON m.id = c.module_id AND m.is_active = true
-			JOIN user_modules um ON um.module_id = m.id
-			JOIN users u ON u.id = um.user_id AND u.firebase_uid = $2
-			WHERE c.id = $1 AND c.is_published = true
-		`, courseID, user.UID).Scan(&out.ID, &out.Title, &out.Slug, &out.Description); err != nil {
-			if err == pgx.ErrNoRows {
-				writeError(w, http.StatusNotFound, "course not found")
-				return
-			}
-			writeError(w, http.StatusInternalServerError, "get course")
-			return
-		}
-
-		rows, err := pool.Query(r.Context(), `
-			SELECT s.id, s.title, s.position,
-			       l.id, l.title, l.position, l.content_markdown,
-			       q.id, q.statement,
-			       qo.id, qo.body, qo.position
-			FROM subjects s
-			JOIN courses c ON c.id = s.course_id
-			JOIN modules m ON m.id = c.module_id AND m.is_active = true
-			JOIN user_modules um ON um.module_id = m.id
-			JOIN users u ON u.id = um.user_id AND u.firebase_uid = $1
-			JOIN lessons l ON l.subject_id = s.id
-			JOIN lesson_questions lq ON lq.lesson_id = l.id
-			JOIN questions q ON q.id = lq.question_id
-			JOIN question_options qo ON qo.question_id = q.id
-			WHERE s.course_id = $2 AND c.is_published = true
-			ORDER BY s.position ASC, s.created_at ASC,
-			         l.position ASC, l.created_at ASC,
-			         lq.position ASC, qo.position ASC
-		`, user.UID, courseID)
-		if err != nil {
-			writeError(w, http.StatusInternalServerError, "list course content")
-			return
-		}
-		defer rows.Close()
-
-		subjectIndex := make(map[uuid.UUID]int)
-		lessonIndex := make(map[uuid.UUID]struct{ subject, lesson int })
-
+		if err := pool.QueryRow(r.Context(), `SELECT c.id, c.title, c.slug, c.description FROM courses c JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $2 WHERE c.id = $1 AND c.is_published = true`, courseID, user.UID).Scan(&out.ID, &out.Title, &out.Slug, &out.Description); err != nil { if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "course not found"); return }; writeError(w, http.StatusInternalServerError, "get course"); return }
+		rows, err := pool.Query(r.Context(), `SELECT s.id, s.title, s.position, l.id, l.title, l.position, l.content_markdown, q.id, q.statement, qo.id, qo.body, qo.position FROM subjects s JOIN courses c ON c.id = s.course_id JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $1 JOIN lessons l ON l.subject_id = s.id JOIN lesson_questions lq ON lq.lesson_id = l.id JOIN questions q ON q.id = lq.question_id JOIN question_options qo ON qo.question_id = q.id WHERE s.course_id = $2 AND c.is_published = true ORDER BY s.position ASC, s.created_at ASC, l.position ASC, l.created_at ASC, lq.position ASC, qo.position ASC`, user.UID, courseID)
+		if err != nil { writeError(w, http.StatusInternalServerError, "list course content"); return }; defer rows.Close()
+		subjectIndex := make(map[uuid.UUID]int); lessonIndex := make(map[uuid.UUID]struct{ subject, lesson int })
 		for rows.Next() {
-			var subjectID, lessonID, questionID, optionID uuid.UUID
-			var subjectTitle, lessonTitle, lessonContent, questionStatement, optionBody string
-			var subjectPosition, lessonPosition, optionPosition int32
-
-			if err := rows.Scan(
-				&subjectID, &subjectTitle, &subjectPosition,
-				&lessonID, &lessonTitle, &lessonPosition, &lessonContent,
-				&questionID, &questionStatement,
-				&optionID, &optionBody, &optionPosition,
-			); err != nil {
-				writeError(w, http.StatusInternalServerError, "decode course content")
-				return
-			}
-
-			si, ok := subjectIndex[subjectID]
-			if !ok {
-				out.Subjects = append(out.Subjects, studySubject{
-					ID: subjectID, Title: subjectTitle, Position: subjectPosition,
-					Lessons: []studyLesson{},
-				})
-				si = len(out.Subjects) - 1
-				subjectIndex[subjectID] = si
-			}
-
-			li, ok := lessonIndex[lessonID]
-			if !ok {
-				out.Subjects[si].Lessons = append(out.Subjects[si].Lessons, studyLesson{
-					ID: lessonID, Title: lessonTitle, Position: lessonPosition,
-					ContentMarkdown: lessonContent, Questions: []studyQuestion{},
-				})
-				li = struct{ subject, lesson int }{subject: si, lesson: len(out.Subjects[si].Lessons) - 1}
-				lessonIndex[lessonID] = li
-			}
-
-			qs := &out.Subjects[li.subject].Lessons[li.lesson].Questions
-			qi := -1
-			for i := range *qs {
-				if (*qs)[i].ID == questionID {
-					qi = i
-					break
-				}
-			}
-			if qi == -1 {
-				*qs = append(*qs, studyQuestion{ID: questionID, Statement: questionStatement, Options: []studyQuestionOption{}})
-				qi = len(*qs) - 1
-			}
-			(*qs)[qi].Options = append((*qs)[qi].Options, studyQuestionOption{
-				ID: optionID, Body: optionBody, Position: optionPosition,
-			})
+			var subjectID, lessonID, questionID, optionID uuid.UUID; var subjectTitle, lessonTitle, lessonContent, questionStatement, optionBody string; var subjectPosition, lessonPosition, optionPosition int32
+			if err := rows.Scan(&subjectID, &subjectTitle, &subjectPosition, &lessonID, &lessonTitle, &lessonPosition, &lessonContent, &questionID, &questionStatement, &optionID, &optionBody, &optionPosition); err != nil { writeError(w, http.StatusInternalServerError, "decode course content"); return }
+			si, ok := subjectIndex[subjectID]; if !ok { out.Subjects = append(out.Subjects, studySubject{ID: subjectID, Title: subjectTitle, Position: subjectPosition, Lessons: []studyLesson{}}); si = len(out.Subjects)-1; subjectIndex[subjectID] = si }
+			li, ok := lessonIndex[lessonID]; if !ok { out.Subjects[si].Lessons = append(out.Subjects[si].Lessons, studyLesson{ID: lessonID, Title: lessonTitle, Position: lessonPosition, ContentMarkdown: lessonContent, Questions: []studyQuestion{}}); li = struct{subject, lesson int}{si, len(out.Subjects[si].Lessons)-1}; lessonIndex[lessonID] = li }
+			qs := &out.Subjects[li.subject].Lessons[li.lesson].Questions; qi := -1; for i := range *qs { if (*qs)[i].ID == questionID { qi=i; break } }; if qi == -1 { *qs = append(*qs, studyQuestion{ID: questionID, Statement: questionStatement, Options: []studyQuestionOption{}}); qi=len(*qs)-1 }; (*qs)[qi].Options=append((*qs)[qi].Options, studyQuestionOption{ID: optionID, Body: optionBody, Position: optionPosition})
 		}
-
-		if err := rows.Err(); err != nil {
-			writeError(w, http.StatusInternalServerError, "iterate course content")
-			return
-		}
-		if out.Subjects == nil {
-			out.Subjects = []studySubject{}
-		}
-
-		writeJSON(w, http.StatusOK, out)
+		if err := rows.Err(); err != nil { writeError(w, http.StatusInternalServerError, "iterate course content"); return }; if out.Subjects == nil { out.Subjects=[]studySubject{} }; writeJSON(w, http.StatusOK, out)
 	})
 
 	r.Post("/{courseID}/questions/{questionID}/answer", func(w http.ResponseWriter, r *http.Request) {
-		courseID, err := uuid.Parse(chi.URLParam(r, "courseID"))
-		if err != nil {
-			writeError(w, http.StatusBadRequest, "invalid course id")
-			return
-		}
-		questionID, err := uuid.Parse(chi.URLParam(r, "questionID"))
-		if err != nil {
-			writeError(w, http.StatusBadRequest, "invalid question id")
-			return
-		}
-		user, ok := auth.UserFromContext(r.Context())
-		if !ok {
-			writeError(w, http.StatusUnauthorized, "unauthenticated")
-			return
-		}
-
-		var input studyAnswerInput
-		if err := json.NewDecoder(r.Body).Decode(&input); err != nil {
-			writeError(w, http.StatusBadRequest, "invalid body")
-			return
-		}
-		if input.OptionPosition < 1 || input.OptionPosition > 5 {
-			writeError(w, http.StatusBadRequest, "option_position must be between 1 and 5")
-			return
-		}
-
-		var correctPosition int32
-		var explanation string
-		err = pool.QueryRow(r.Context(), `
-			SELECT qo.position, q.explanation
-			FROM courses c
-			JOIN modules m ON m.id = c.module_id AND m.is_active = true
-			JOIN user_modules um ON um.module_id = m.id
-			JOIN users u ON u.id = um.user_id AND u.firebase_uid = $1
-			JOIN subjects s ON s.course_id = c.id
-			JOIN lessons l ON l.subject_id = s.id
-			JOIN lesson_questions lq ON lq.lesson_id = l.id AND lq.question_id = $3
-			JOIN questions q ON q.id = lq.question_id
-			JOIN question_options qo ON qo.question_id = q.id AND qo.is_correct = true
-			WHERE c.id = $2 AND c.is_published = true
-			LIMIT 1
-		`, user.UID, courseID, questionID).Scan(&correctPosition, &explanation)
-		if err != nil {
-			if err == pgx.ErrNoRows {
-				writeError(w, http.StatusNotFound, "question not found")
-				return
-			}
-			writeError(w, http.StatusInternalServerError, "check answer")
-			return
-		}
-
-		writeJSON(w, http.StatusOK, studyAnswerResponse{
-			Correct:               input.OptionPosition == correctPosition,
-			SelectedPosition:      input.OptionPosition,
-			CorrectOptionPosition: correctPosition,
-			Explanation:           explanation,
-		})
+		courseID, err := uuid.Parse(chi.URLParam(r, "courseID")); if err != nil { writeError(w, http.StatusBadRequest, "invalid course id"); return }; questionID, err := uuid.Parse(chi.URLParam(r, "questionID")); if err != nil { writeError(w, http.StatusBadRequest, "invalid question id"); return }; user, ok := auth.UserFromContext(r.Context()); if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
+		var input studyAnswerInput; if err := json.NewDecoder(r.Body).Decode(&input); err != nil { writeError(w, http.StatusBadRequest, "invalid body"); return }; if input.OptionPosition < 1 || input.OptionPosition > 5 { writeError(w, http.StatusBadRequest, "option_position must be between 1 and 5"); return }
+		var userID uuid.UUID; if err := pool.QueryRow(r.Context(), "SELECT id FROM users WHERE firebase_uid = $1", user.UID).Scan(&userID); err != nil { writeError(w, http.StatusInternalServerError, "get user"); return }
+		var correctPosition int32; var explanation string
+		err = pool.QueryRow(r.Context(), `SELECT qo.position, q.explanation FROM courses c JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $1 JOIN subjects s ON s.course_id = c.id JOIN lessons l ON l.subject_id = s.id JOIN lesson_questions lq ON lq.lesson_id = l.id AND lq.question_id = $3 JOIN questions q ON q.id = lq.question_id JOIN question_options qo ON qo.question_id = q.id AND qo.is_correct = true WHERE c.id = $2 AND c.is_published = true LIMIT 1`, user.UID, courseID, questionID).Scan(&correctPosition, &explanation)
+		if err != nil { if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "question not found"); return }; writeError(w, http.StatusInternalServerError, "check answer"); return }
+		correct := input.OptionPosition == correctPosition
+		if _, err := pool.Exec(r.Context(), `INSERT INTO user_question_attempts (user_id, question_id, selected_position, is_correct) VALUES ($1, $2, $3, $4)`, userID, questionID, input.OptionPosition, correct); err != nil { writeError(w, http.StatusInternalServerError, "record answer"); return }
+		writeJSON(w, http.StatusOK, studyAnswerResponse{Correct: correct, SelectedPosition: input.OptionPosition, CorrectOptionPosition: correctPosition, Explanation: explanation})
 	})
-
 	return r
 }
