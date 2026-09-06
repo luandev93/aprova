@@ -41,6 +41,10 @@ type setUserModulesInput struct {
 	ModuleIDs []string `json:"module_ids"`
 }
 
+type setCourseModuleInput struct {
+	ModuleID string `json:"module_id"`
+}
+
 func adminOnly(next http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		user, ok := auth.UserFromContext(r.Context())
@@ -236,13 +240,12 @@ func accessRouter(pool *pgxpool.Pool) chi.Router {
 		}
 		defer tx.Rollback(r.Context())
 
-		var exists bool
-		if err := tx.QueryRow(r.Context(), "SELECT EXISTS (SELECT 1 FROM users WHERE id = $1)", userID).Scan(&exists); err != nil {
+		if err := ensureUserExistsTx(r.Context(), tx, userID); err != nil {
+			if err == pgx.ErrNoRows {
+				writeError(w, http.StatusNotFound, "user not found")
+				return
+			}
 			writeError(w, http.StatusInternalServerError, "check user")
-			return
-		}
-		if !exists {
-			writeError(w, http.StatusNotFound, "user not found")
 			return
 		}
 
@@ -313,5 +316,82 @@ func accessRouter(pool *pgxpool.Pool) chi.Router {
 		writeJSON(w, http.StatusOK, modules)
 	})
 
+	r.Get("/courses/{courseID}/module", func(w http.ResponseWriter, r *http.Request) {
+		courseID, err := uuid.Parse(chi.URLParam(r, "courseID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid course id")
+			return
+		}
+		var moduleID *uuid.UUID
+		var moduleName *string
+		if err := pool.QueryRow(r.Context(), `
+			SELECT m.id, m.name
+			FROM courses c
+			LEFT JOIN modules m ON m.id = c.module_id
+			WHERE c.id = $1
+		`, courseID).Scan(&moduleID, &moduleName); err != nil {
+			if err == pgx.ErrNoRows {
+				writeError(w, http.StatusNotFound, "course not found")
+				return
+			}
+			writeError(w, http.StatusInternalServerError, "get course module")
+			return
+		}
+		writeJSON(w, http.StatusOK, map[string]any{"module_id": moduleID, "module_name": moduleName})
+	})
+
+	r.Put("/courses/{courseID}/module", func(w http.ResponseWriter, r *http.Request) {
+		courseID, err := uuid.Parse(chi.URLParam(r, "courseID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid course id")
+			return
+		}
+		var input setCourseModuleInput
+		if err := decodeJSON(r, &input); err != nil {
+			writeError(w, http.StatusBadRequest, "invalid body")
+			return
+		}
+		moduleID, err := uuid.Parse(input.ModuleID)
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid module id")
+			return
+		}
+		commandTag, err := pool.Exec(r.Context(), `
+			UPDATE courses
+			SET module_id = $2, updated_at = now()
+			WHERE id = $1
+			  AND EXISTS (SELECT 1 FROM modules WHERE id = $2 AND is_active = true)
+		`, courseID, moduleID)
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "assign course module")
+			return
+		}
+		if commandTag.RowsAffected() == 0 {
+			var courseExists bool
+			if err := pool.QueryRow(r.Context(), "SELECT EXISTS (SELECT 1 FROM courses WHERE id = $1)", courseID).Scan(&courseExists); err != nil {
+				writeError(w, http.StatusInternalServerError, "check course")
+				return
+			}
+			if !courseExists {
+				writeError(w, http.StatusNotFound, "course not found")
+				return
+			}
+			writeError(w, http.StatusBadRequest, "active module not found")
+			return
+		}
+		writeJSON(w, http.StatusOK, map[string]any{"ok": true, "module_id": moduleID})
+	})
+
 	return r
+}
+
+func ensureUserExistsTx(ctx context.Context, tx pgx.Tx, userID uuid.UUID) error {
+	var exists bool
+	if err := tx.QueryRow(ctx, "SELECT EXISTS (SELECT 1 FROM users WHERE id = $1)", userID).Scan(&exists); err != nil {
+		return err
+	}
+	if !exists {
+		return pgx.ErrNoRows
+	}
+	return nil
 }
