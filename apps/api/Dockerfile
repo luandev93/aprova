@@ -4,7 +4,7 @@ WORKDIR /src
 COPY go.mod go.sum ./
 COPY vendor ./vendor
 COPY . .
-RUN CGO_ENABLED=0 GOOS=linux go build -mod=vendor -o /out/api ./cmd/api
+RUN CGO_ENABLED=0 GOOS=linux go build -mod=vendor -p=1 -o /out/api ./cmd/api
 
 FROM gcr.io/distroless/static-debian12:nonroot
 COPY --from=build /out/api /api
