@@ -18,32 +18,52 @@
 - **CRUD/admin**: mesmo backend Go e mesmo app Next.js, com seção `/admin`.
   Não criar outra stack ou outro serviço para administração.
 - **Navegação do aluno**: menu lateral único, presente em todas as telas do
-  aluno, recolhível. Itens: `Meu Perfil`, `Página Inicial`, `Cursos`,
-  `Matérias`, `Simulados`.
-- **Tema**: as opções `Automático`, `Claro` e `Escuro` aparecem somente em
-  `Meu Perfil`; não ficam no menu superior nem ocupam espaço permanente.
+  aluno e recolhível. Itens, nesta ordem: `Meu Perfil`, `Página Inicial`,
+  `Cursos`, `Matérias`, `Simulados`.
+- **Tema**: `Automático`, `Claro` e `Escuro` aparecem somente em `Meu Perfil`.
 - **Relógio/data**: fica fixo no topo da aplicação e não é duplicado dentro
   do dashboard.
-- **Design**: remover mensagens de infraestrutura ou estado técnico que não
-  ajudam o aluno (`Sincronização`, `Online`, `PWA instalável`, etc.) das áreas
-  de navegação e rodapé. O dashboard deve priorizar prazo, progresso e ação.
+- **Design**: somente informação útil ao aluno deve ocupar a interface.
+  Indicadores técnicos, mensagens de infraestrutura e slogans decorativos
+  ficam fora da navegação principal.
+
+## Modelo de conteúdo e experiência do aluno
+
+A hierarquia de navegação é deliberadamente simples:
+
+`Módulo → Curso → Aula → Questões`
+
+- **Página Inicial**: apresenta primeiro os **módulos liberados** para o
+  aluno. O aluno escolhe um módulo sem precisar atravessar o catálogo inteiro.
+- **Módulo**: reúne os cursos publicados daquele módulo e mostra a data da
+  prova quando cadastrada.
+- **Curso**: é o conjunto organizado de materiais do módulo. A experiência
+  principal segue o ciclo **aula → questões da aula → correção/explicação**.
+- **Matérias**: permite estudar uma matéria isoladamente, fora da sequência
+  completa do curso, preservando o mesmo ciclo **aula → questões** e o mesmo
+  registro de progresso.
+- **Simulados**: é uma área separada de prova, com filtros por módulo,
+  matéria, dificuldade, quantidade de questões, tempo e modo de execução.
+  Neste momento a interface dos filtros está preparada; o domínio de
+  simulados e sua execução ainda precisam ser implementados no backend.
 
 ## Estado — backend e domínio (`apps/api`)
 
 A primeira modelagem real foi validada contra PostgreSQL local e posteriormente
 levada ao PostgreSQL de produção.
 
-- `plans`, `subscriptions` (entitlement: uma assinatura ativa por usuário),
-  `courses`, `subjects`, `questions`, `question_options`.
+- `plans`, `subscriptions`, `courses`, `subjects`, `questions` e
+  `question_options`.
 - CRUD administrativo em `/api/admin/*` para cursos, disciplinas, questões,
   planos e subscriptions/entitlements.
 - `/api/courses` lista somente cursos publicados e liberados para o módulo do
   usuário autenticado.
+- `/api/student/modules` retorna os módulos liberados e os cursos publicados
+  dentro de cada módulo para a página inicial.
+- `/api/student/subjects/{subjectID}` retorna material isolado da matéria para
+  usuários autorizados.
 - Questão + alternativas são escritas juntas em transação; update de questão
   substitui as alternativas.
-- Testes de integração Go usam PostgreSQL real e cobrem curso → disciplina →
-  questão/alternativas, update de alternativas, catálogo publicado e CRUD de
-  planos.
 - `/healthz` é público; `/api/*` exige autenticação conforme a rota.
 
 ### Autorização administrativa
@@ -55,42 +75,35 @@ papel `users.role` no backend, mantendo a autorização fora do client.
 ## Estado — frontend (`apps/web`)
 
 - Next.js 16, App Router, TypeScript, Tailwind v4, PWA.
-- `src/lib/firebase.ts` inicializa o Firebase client SDK.
-- `src/lib/api.ts` faz requests autenticadas usando o ID token.
-- `/login` usa Firebase Authentication com e-mail/senha.
-- `/admin` possui gate de sessão e as telas administrativas de cursos,
-  disciplinas, questões e planos.
-- Formulário de questões suporta alternativas dinâmicas e marcação da correta.
-- O dashboard mostra progresso, prazo da prova, metas diárias, matérias,
-  cursos e temporizador de foco.
-- O temporizador recebe a data/prazo do módulo e a meta diária calculada a
-  partir do conteúdo restante.
+- `/` agora é a seleção de módulos do aluno.
+- `/modulos/[moduleSlug]` mostra os cursos disponíveis dentro do módulo.
+- `/courses/[courseId]` é a sala de estudo do curso, com aulas e questões.
+- `/materias` mostra matérias acessíveis para estudo isolado.
+- `/materias/[subjectId]` executa o material isolado da matéria com aulas e
+  questões.
+- `/simulados` contém os filtros iniciais do futuro banco de simulados.
 - `Meu Perfil` concentra foto e preferências de tema.
-- `/materias` lista as matérias disponíveis para o usuário.
-- `/simulados` é a entrada dedicada para simulados; quando não houver nenhum,
-  apresenta estado vazio em vez de conteúdo fictício.
-- A antiga página separada `/metas` foi removida; planejamento relevante fica
-  integrado ao dashboard e ao temporizador.
 - A navegação lateral funciona em desktop (recolhida/expandida) e mobile
   (aberta sobre o conteúdo pelo botão de menu).
+- A antiga página `/metas` foi removida; planejamento relevante fica integrado
+  à página inicial e ao foco de estudo.
 
 ## Identidade visual e assets
 
-- Favicon e ícone Apple passaram a usar o símbolo APROVA definitivo.
-- Manifest PWA usa os ícones APROVA de 192px e 512px.
+- Favicon, ícone Apple e ícones PWA usam o símbolo APROVA disponível no projeto.
 - O favicon binário anterior e assets de template não utilizados (`file.svg`,
   `globe.svg`, `next.svg`, `vercel.svg`, `window.svg`) foram removidos.
-- O monograma exibido na marca segue o elemento aprovado do APROVA.
+- O menu superior não contém controles de tema.
 
 ## Estado — produção (2026-09-06)
 
-A aplicação está publicada no Google Cloud e os serviços estão ativos:
+A aplicação está publicada no Google Cloud:
 
 - **API**: `https://aprova-api-681658596417.us-central1.run.app`
 - **WEB**: `https://aprova-web-681658596417.us-central1.run.app`
-- **Firebase Authentication** do projeto `aprova-33` está configurado com
+- Firebase Authentication do projeto `aprova-33` está configurado com
   e-mail/senha.
-- **PostgreSQL de produção** roda em `aprova-db` (`10.10.0.2`) em container
+- PostgreSQL de produção roda em `aprova-db` (`10.10.0.2`) em container
   `postgres:16`, sem IP público.
 
 ### Conteúdo inicial
@@ -112,31 +125,18 @@ exposto como endpoint público.
 - `apps/web/Dockerfile` gera imagem Next.js standalone.
 - Artifact Registry: `us-central1-docker.pkg.dev/aprova-33/aprova/`.
 - Cloud Run: `aprova-api` e `aprova-web`.
-
-### Pipelines Cloud Build
-
-O repositório possui dois arquivos deliberadamente separados:
-
-- `cloudbuild.yaml`: **validação** — constrói API e WEB, mas não faz push e
-  não faz deploy.
-- `cloudbuild-release.yaml`: **release de produção** — build + push + deploy
-  dos dois serviços.
-
-O trigger `aprova-deploy` foi desativado após a investigação do incidente de
-acúmulo de builds/revisões. Releases de produção devem ser deliberados.
+- `cloudbuild.yaml` é validação; `cloudbuild-release.yaml` é release.
+- O trigger automático foi desativado após o incidente de acúmulo de builds.
 
 ## Pendências atuais
 
 - [ ] Implementar autorização por papel (`users.role`) nas rotas `/api/admin/*`.
-- [ ] Consolidar a tabela `schema_migrations` no PostgreSQL de produção para
-      que futuras execuções via `golang-migrate` reconheçam o schema atual.
-- [ ] Testar CRUD administrativo completo de ponta a ponta em produção com o
-      usuário administrador.
-- [ ] Validar publicação de conteúdo e fluxo do estudante com conteúdo real.
-- [ ] Implementar a tela/fluxo real de execução de simulados quando o domínio
-      de simulados entrar no backend.
-- [ ] CI dedicado de lint/build/test, se necessário após a separação entre
-      validação manual e release.
+- [ ] Consolidar a tabela `schema_migrations` no PostgreSQL de produção.
+- [ ] Testar CRUD administrativo completo de ponta a ponta em produção.
+- [ ] Validar publicação e fluxo do estudante com conteúdo real.
+- [ ] Implementar domínio/API/execução real de simulados e conectar os filtros.
+- [ ] Validar os novos fluxos de módulo e matéria isolada antes do próximo release.
+- [ ] CI dedicado de lint/build/test, se necessário.
 - [ ] Login social, caso entre no escopo do produto.
 - [ ] Monitoramento/alertas e domínio próprio — ver `infra-handoff.md`.
 
