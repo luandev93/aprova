@@ -46,6 +46,33 @@ export type Plan = {
   updated_at: string;
 };
 
+export type AccessUser = {
+  id: string;
+  email: string;
+  display_name: string;
+  role: string;
+};
+
+export type AccessCourse = {
+  id: string;
+  title: string;
+  is_published: boolean;
+};
+
+export type AccessModule = {
+  id: string;
+  name: string;
+  slug: string;
+  is_active: boolean;
+  enabled: boolean;
+  courses: AccessCourse[];
+};
+
+export type CourseModule = {
+  module_id: string | null;
+  module_name: string | null;
+};
+
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await apiFetch(path, init);
   if (!res.ok) {
@@ -72,6 +99,17 @@ export const updateCourse = (id: string, input: Omit<Course, "id" | "created_at"
   request<Course>(`/api/admin/courses/${id}`, { ...json(input), method: "PUT" });
 export const deleteCourse = (id: string) =>
   request<void>(`/api/admin/courses/${id}`, { method: "DELETE" });
+
+// Course-module binding
+
+export const getCourseModule = (courseId: string) =>
+  request<CourseModule>(`/api/admin/access/courses/${courseId}/module`);
+export const setCourseModule = (courseId: string, moduleId: string) =>
+  request<{ ok: boolean; module_id: string }>(`/api/admin/access/courses/${courseId}/module`, {
+    ...json({ module_id: moduleId }),
+    method: "PUT",
+  });
+export const listModules = () => request<AccessModule[]>("/api/admin/access/modules");
 
 // Subjects
 
@@ -125,3 +163,14 @@ export const createPlan = (input: Omit<Plan, "id" | "created_at" | "updated_at">
 export const updatePlan = (id: string, input: Omit<Plan, "id" | "created_at" | "updated_at">) =>
   request<Plan>(`/api/admin/plans/${id}`, { ...json(input), method: "PUT" });
 export const deletePlan = (id: string) => request<void>(`/api/admin/plans/${id}`, { method: "DELETE" });
+
+// User/module permissions
+
+export const listAccessUsers = () => request<AccessUser[]>("/api/admin/access/users");
+export const getUserModuleAccess = (userId: string) =>
+  request<AccessModule[]>(`/api/admin/access/users/${userId}/modules`);
+export const setUserModuleAccess = (userId: string, moduleIds: string[]) =>
+  request<{ ok: boolean; module_ids: string[] }>(`/api/admin/access/users/${userId}/modules`, {
+    ...json({ module_ids: moduleIds }),
+    method: "PUT",
+  });
