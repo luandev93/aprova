@@ -1,0 +1,12 @@
+DROP TABLE IF EXISTS question_topics;
+DROP TABLE IF EXISTS lesson_topics;
+DROP INDEX IF EXISTS questions_review_status_idx;
+DROP INDEX IF EXISTS questions_source_id_idx;
+ALTER TABLE questions DROP COLUMN IF EXISTS review_status;
+ALTER TABLE questions DROP COLUMN IF EXISTS difficulty;
+ALTER TABLE questions DROP COLUMN IF EXISTS source_id;
+DROP INDEX IF EXISTS question_sources_identity_idx;
+DROP TABLE IF EXISTS question_sources;
+DROP INDEX IF EXISTS curriculum_topics_parent_id_idx;
+DROP INDEX IF EXISTS curriculum_topics_subject_id_idx;
+DROP TABLE IF EXISTS curriculum_topics;
