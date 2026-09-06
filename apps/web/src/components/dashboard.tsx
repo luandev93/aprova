@@ -1,105 +1,16 @@
 "use client";
 
-import { type User, signOut } from "firebase/auth";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import type { User } from "firebase/auth";
+import { AppShell } from "@/components/app-shell";
+import { BookIcon, ChartIcon, TargetIcon, TimerIcon } from "@/components/icons";
+import { getCourses, getDashboard, getSubjectProgress, type Course, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
 
-import { getFirebaseAuth } from "@/lib/firebase";
-import { type Course, type Me, getCourses, getMe } from "@/lib/student-api";
-
-const ADMIN_EMAIL = "luandev93@gmail.com";
+function Clock() { const [now,setNow]=useState(new Date()); useEffect(()=>{const id=window.setInterval(()=>setNow(new Date()),1000);return()=>window.clearInterval(id)},[]); return <div className="clock-card"><strong>{now.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})}</strong><span>{now.toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long"})}</span></div>; }
 
 export function Dashboard({ user }: { user: User }) {
-  const [me, setMe] = useState<Me | null>(null);
-  const [courses, setCourses] = useState<Course[] | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-
-  function fetchData() {
-    Promise.all([getMe(), getCourses()])
-      .then(([meResult, coursesResult]) => {
-        setMe(meResult);
-        setCourses(coursesResult ?? []);
-      })
-      .catch((err) => setError(String(err)))
-      .finally(() => setLoading(false));
-  }
-
-  useEffect(fetchData, []);
-
-  function retry() {
-    setError(null);
-    setLoading(true);
-    fetchData();
-  }
-
-  if (loading) {
-    return <p className="p-8">Carregando...</p>;
-  }
-
-  if (error) {
-    return (
-      <div className="flex flex-col items-center gap-3 p-8 text-center">
-        <p className="text-sm text-red-600">{error}</p>
-        <button
-          type="button"
-          onClick={retry}
-          className="rounded bg-foreground px-3 py-1 text-background"
-        >
-          Tentar novamente
-        </button>
-      </div>
-    );
-  }
-
-  const isAdmin = user.email?.trim().toLowerCase() === ADMIN_EMAIL;
-
-  return (
-    <div className="flex flex-1 flex-col">
-      <header className="flex items-center justify-between border-b border-black/10 px-8 py-4 dark:border-white/20">
-        <div>
-          <h1 className="text-lg font-semibold">APROVA</h1>
-          <p className="text-xs opacity-70">Olá, {me?.email ?? user.email}</p>
-        </div>
-        <div className="flex items-center gap-4 text-sm">
-          {isAdmin && (
-            <Link href="/admin" className="underline">
-              Admin
-            </Link>
-          )}
-          <button
-            type="button"
-            onClick={() => signOut(getFirebaseAuth())}
-            className="rounded border border-black/10 px-3 py-1 dark:border-white/20"
-          >
-            Sair
-          </button>
-        </div>
-      </header>
-
-      <main className="flex-1 p-8">
-        <h2 className="mb-4 text-base font-semibold">Seus cursos</h2>
-
-        {courses?.length === 0 && (
-          <p className="text-sm opacity-70">Nenhum curso disponível ainda.</p>
-        )}
-
-        {courses && courses.length > 0 && (
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {courses.map((course) => (
-              <Link
-                key={course.id}
-                href={`/courses/${course.id}`}
-                className="block rounded border border-black/10 p-4 transition hover:bg-black/[0.03] dark:border-white/20 dark:hover:bg-white/[0.03]"
-              >
-                <h3 className="font-semibold">{course.title}</h3>
-                <p className="mt-1 text-sm opacity-70">{course.description}</p>
-                <p className="mt-2 text-xs opacity-50">{course.slug}</p>
-              </Link>
-            ))}
-          </div>
-        )}
-      </main>
-    </div>
-  );
+  const [stats,setStats]=useState<DashboardStats|null>(null); const [subjects,setSubjects]=useState<SubjectProgress[]>([]); const [courses,setCourses]=useState<Course[]>([]); const [error,setError]=useState<string|null>(null);
+  useEffect(()=>{Promise.all([getDashboard(),getSubjectProgress(),getCourses()]).then(([d,p,c])=>{setStats(d);setSubjects(p);setCourses(c??[])}).catch(err=>setError(String(err)))},[]);
+  return <AppShell user={user}><section className="hero"><div className="hero-row"><div><div className="eyebrow">Painel do aluno</div><h1>Estude com direção.</h1><p>Seu progresso, seu ritmo e o que falta no edital em um único lugar. O estado acompanha você no PC e no celular.</p></div><Clock/></div></section>{error&&<div className="notice" style={{marginTop:16}}>{error}</div>}<section className="grid-stats"><article className="stat-card"><span className="stat-label">Edital</span><div className="stat-value">{stats?.progress_percent.toFixed(0)??"—"}%</div><div className="stat-help">progresso nas aulas</div></article><article className="stat-card"><span className="stat-label">Questões</span><div className="stat-value">{stats?.answered_questions??"—"}</div><div className="stat-help">{stats?.correct_answers??0} acertos</div></article><article className="stat-card"><span className="stat-label">Pendências</span><div className="stat-value">{stats?.remaining_lessons??"—"}</div><div className="stat-help">aulas para concluir</div></article><article className="stat-card"><span className="stat-label">Prova</span><div className="stat-value">{stats?.days_until_exam==null?"—":`${stats.days_until_exam}d`}</div><div className="stat-help">{stats?.exam_date?new Date(`${stats.exam_date}T12:00:00`).toLocaleDateString("pt-BR"):"data não configurada"}</div></article></section><section className="dashboard-grid"><div className="panel"><div className="panel-title"><h2>Mapa do edital</h2><span>o que falta estudar</span></div><div className="progress-main"><strong>{stats?.progress_percent.toFixed(0)??0}%</strong><span>{stats?.remaining_lessons??0} aulas restantes</span></div><div className="progress-bar"><div className="progress-fill" style={{width:`${Math.min(100,stats?.progress_percent??0)}%`}}/></div>{subjects.map(s=>{const pct=s.total_lessons?s.completed_lessons/s.total_lessons*100:0;return <div className="subject-row" key={s.id}><div className="subject-row-head"><strong>{s.title}</strong><span>{s.completed_lessons}/{s.total_lessons}</span></div><div className="progress-bar"><div className="progress-fill" style={{width:`${pct}%`}}/></div></div>})}</div><aside className="panel"><div className="panel-title"><h2>Meta de hoje</h2><span>ajustada ao prazo</span></div><div className="todo"><div className="todo-icon"><BookIcon size={18}/></div><div><strong>{stats?.daily_lesson_goal??0} aula(s)</strong><div className="stat-help">teoria para manter o ritmo</div></div></div><div className="todo"><div className="todo-icon"><TargetIcon size={18}/></div><div><strong>{stats?.daily_question_goal??0} questão(ões)</strong><div className="stat-help">prática mínima recomendada</div></div></div><div className="todo"><div className="todo-icon"><TimerIcon size={18}/></div><div><strong>Constância</strong><div className="stat-help">avance um pouco todos os dias</div></div></div></aside></section><section style={{marginTop:24}}><div className="panel-title"><h2>Meus cursos</h2><span>{courses.length} liberado(s)</span></div>{courses.length===0?<div className="notice">Nenhum curso liberado para este usuário.</div>:<div className="course-grid">{courses.map(c=><Link key={c.id} href={`/courses/${c.id}`} className="course-card"><div className="course-icon"><BookIcon size={21}/></div><h3>{c.title}</h3><p>{c.description||"Aulas, teoria e questões com progresso sincronizado."}</p></Link>)}</div>}</section><div style={{display:"flex",justifyContent:"flex-end",marginTop:20}}><Link href="/metas" className="btn-primary"><TargetIcon size={17}/> Plano de estudo</Link></div></AppShell>;
 }
