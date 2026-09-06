@@ -5,12 +5,16 @@ import { useRouter } from "next/navigation";
 import { use, useEffect, useState } from "react";
 
 import {
+  type AccessModule,
   type Course,
   type Subject,
   createSubject,
   deleteCourse,
   getCourse,
+  getCourseModule,
+  listModules,
   listSubjects,
+  setCourseModule,
   updateCourse,
 } from "@/lib/admin-api";
 
@@ -20,12 +24,21 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
 
   const [course, setCourse] = useState<Course | null>(null);
   const [subjects, setSubjects] = useState<Subject[] | null>(null);
+  const [modules, setModules] = useState<AccessModule[]>([]);
+  const [moduleId, setModuleId] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [subjectTitle, setSubjectTitle] = useState("");
+  const [saving, setSaving] = useState(false);
 
   function reload() {
-    getCourse(courseId).then(setCourse).catch((err) => setError(String(err)));
-    listSubjects(courseId).then(setSubjects).catch((err) => setError(String(err)));
+    Promise.all([getCourse(courseId), listSubjects(courseId), listModules(), getCourseModule(courseId)])
+      .then(([courseResult, subjectsResult, modulesResult, moduleResult]) => {
+        setCourse(courseResult);
+        setSubjects(subjectsResult ?? []);
+        setModules(modulesResult ?? []);
+        setModuleId(moduleResult.module_id ?? "");
+      })
+      .catch((err) => setError(String(err)));
   }
 
   useEffect(reload, [courseId]);
@@ -33,17 +46,24 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
   async function handleSave(event: React.FormEvent) {
     event.preventDefault();
     if (!course) return;
+    setSaving(true);
     setError(null);
     try {
+      if (!moduleId) {
+        throw new Error("Selecione um módulo antes de salvar o curso.");
+      }
       await updateCourse(courseId, {
         title: course.title,
         slug: course.slug,
         description: course.description,
         is_published: course.is_published,
       });
+      await setCourseModule(courseId, moduleId);
       reload();
     } catch (err) {
       setError(String(err));
+    } finally {
+      setSaving(false);
     }
   }
 
@@ -83,7 +103,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
 
       {error && <p className="text-sm text-red-600">{error}</p>}
 
-      <form onSubmit={handleSave} className="max-w-md space-y-2">
+      <form onSubmit={handleSave} className="max-w-md space-y-3">
         <h2 className="text-base font-semibold">Editar curso</h2>
         <input
           value={course.title}
@@ -103,6 +123,29 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
           className="w-full rounded border border-black/10 px-2 py-1 dark:border-white/20"
           placeholder="Descrição"
         />
+
+        <div className="space-y-1">
+          <label htmlFor="course-module" className="block text-sm font-medium">
+            Módulo
+          </label>
+          <select
+            id="course-module"
+            value={moduleId}
+            onChange={(e) => setModuleId(e.target.value)}
+            className="w-full rounded border border-black/10 bg-transparent px-2 py-1 dark:border-white/20"
+          >
+            <option value="">Selecione o módulo</option>
+            {modules.map((module) => (
+              <option key={module.id} value={module.id}>
+                {module.name}
+              </option>
+            ))}
+          </select>
+          <p className="text-xs opacity-60">
+            O aluno recebe acesso ao curso quando este módulo for liberado para ele.
+          </p>
+        </div>
+
         <label className="flex items-center gap-2 text-sm">
           <input
             type="checkbox"
@@ -112,8 +155,12 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
           Publicado
         </label>
         <div className="flex gap-2">
-          <button type="submit" className="rounded bg-foreground px-3 py-1 text-background">
-            Salvar
+          <button
+            type="submit"
+            disabled={saving}
+            className="rounded bg-foreground px-3 py-1 text-background disabled:opacity-40"
+          >
+            {saving ? "Salvando..." : "Salvar"}
           </button>
           <button
             type="button"
