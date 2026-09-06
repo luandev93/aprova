@@ -11,7 +11,7 @@ export const ChartIcon = (props: IconProps) => <Base {...props}><path d="M4 19V5
 export const TargetIcon = (props: IconProps) => <Base {...props}><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 2v3M22 12h-3M12 22v-3M2 12h3"/></Base>;
 export const TimerIcon = (props: IconProps) => <Base {...props}><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 3h6M12 2v2"/></Base>;
 export const UserIcon = (props: IconProps) => <Base {...props}><circle cx="12" cy="8" r="3"/><path d="M5 21a7 7 0 0 1 14 0"/></Base>;
-export const SettingsIcon = (props: IconProps) => <Base {...props}><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1.1a2 2 0 1 1-2.8 2.8l-.1-.1M4.6 9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1M15 4.6l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1M9 19.4l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1M4 12H2M22 12h-2M12 2v2M12 20v2"/></Base>;
+export const SettingsIcon = (props: IconProps) => <Base {...props}><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1.1a2 2 0 1 1-2.8 2.8l-.1-.1M4.6 9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1M15 4.6l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1M9 19.4l-.1.1a2 2 0 1 1-2.8-2.8l-.1-.1M4 12H2M22 12h-2M12 2v2M12 20v2"/></Base>;
 export const SunIcon = (props: IconProps) => <Base {...props}><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></Base>;
 export const MoonIcon = (props: IconProps) => <Base {...props}><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></Base>;
 export const MonitorIcon = (props: IconProps) => <Base {...props}><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></Base>;
@@ -23,3 +23,6 @@ export const ChevronRightIcon = (props: IconProps) => <Base {...props}><path d="
 export const MenuIcon = (props: IconProps) => <Base {...props}><path d="M4 6h16M4 12h16M4 18h16"/></Base>;
 export const LogOutIcon = (props: IconProps) => <Base {...props}><path d="M10 17l5-5-5-5M15 12H3M21 5v14"/></Base>;
 export const ImageIcon = (props: IconProps) => <Base {...props}><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="m4 17 5-5 3 3 2-2 6 6"/></Base>;
+export const PlayIcon = (props: IconProps) => <Base {...props}><path d="m8 5 11 7-11 7z"/></Base>;
+export const PauseIcon = (props: IconProps) => <Base {...props}><path d="M8 5v14M16 5v14"/></Base>;
+export const RotateIcon = (props: IconProps) => <Base {...props}><path d="M20 11a8 8 0 1 0 2 5"/><path d="M20 5v6h-6"/></Base>;
