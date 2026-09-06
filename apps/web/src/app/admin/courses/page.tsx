@@ -6,15 +6,19 @@ import { useEffect, useState } from "react";
 import { type Course, createCourse, listCourses } from "@/lib/admin-api";
 
 export default function CoursesPage() {
-  const [courses, setCourses] = useState<Course[] | null>(null);
+  const [courses, setCourses] = useState<Course[]>([]);
+  const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [title, setTitle] = useState("");
   const [slug, setSlug] = useState("");
 
   function reload() {
+    setLoading(true);
+    setError(null);
     listCourses()
-      .then(setCourses)
-      .catch((err) => setError(String(err)));
+      .then((result) => setCourses(result ?? []))
+      .catch((err) => setError(String(err)))
+      .finally(() => setLoading(false));
   }
 
   useEffect(reload, []);
@@ -34,7 +38,17 @@ export default function CoursesPage() {
 
   return (
     <div className="space-y-6">
-      <h2 className="text-base font-semibold">Cursos</h2>
+      <div className="flex items-center justify-between gap-4">
+        <h2 className="text-base font-semibold">Cursos</h2>
+        <button
+          type="button"
+          onClick={reload}
+          disabled={loading}
+          className="rounded border border-black/10 px-3 py-1 text-sm dark:border-white/20"
+        >
+          Atualizar
+        </button>
+      </div>
 
       {error && <p className="text-sm text-red-600">{error}</p>}
 
@@ -62,19 +76,25 @@ export default function CoursesPage() {
         </button>
       </form>
 
-      <ul className="divide-y divide-black/10 dark:divide-white/20">
-        {courses?.map((course) => (
-          <li key={course.id} className="py-2">
-            <Link href={`/admin/courses/${course.id}`} className="underline">
-              {course.title}
-            </Link>{" "}
-            <span className="text-xs opacity-70">
-              ({course.slug}, {course.is_published ? "publicado" : "rascunho"})
-            </span>
-          </li>
-        ))}
-        {courses?.length === 0 && <li className="py-2 text-sm opacity-70">Nenhum curso ainda.</li>}
-      </ul>
+      {loading ? (
+        <p className="text-sm opacity-70">Carregando cursos...</p>
+      ) : (
+        <ul className="divide-y divide-black/10 dark:divide-white/20">
+          {courses.map((course) => (
+            <li key={course.id} className="py-3">
+              <Link href={`/admin/courses/${course.id}`} className="font-medium underline">
+                {course.title}
+              </Link>{" "}
+              <span className="text-xs opacity-70">
+                ({course.slug}, {course.is_published ? "publicado" : "rascunho"})
+              </span>
+            </li>
+          ))}
+          {courses.length === 0 && (
+            <li className="py-3 text-sm opacity-70">Nenhum curso cadastrado.</li>
+          )}
+        </ul>
+      )}
     </div>
   );
 }
