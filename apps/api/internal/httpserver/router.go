@@ -9,7 +9,6 @@ import (
 	"github.com/go-chi/chi/v5/middleware"
 	"github.com/go-chi/cors"
 	"github.com/google/uuid"
-	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
 	"github.com/luandev93/aprova/apps/api/internal/auth"
@@ -136,7 +135,3 @@ func meHandler(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("Content-Type", "application/json")
 	json.NewEncoder(w).Encode(map[string]string{"uid": user.UID, "email": user.Email})
 }
-
-// Keep pgx referenced in this file for compatibility with handlers that use
-// the shared package imports during incremental sqlc generation.
-var _ = pgx.ErrNoRows
