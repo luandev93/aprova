@@ -3,7 +3,12 @@
 import Link from "next/link";
 import { use, useEffect, useState } from "react";
 
-import { type StudyCourse, getStudyCourse } from "@/lib/student-api";
+import {
+  type StudyAnswer,
+  type StudyCourse,
+  getStudyCourse,
+  submitStudyAnswer,
+} from "@/lib/student-api";
 
 function MarkdownContent({ content }: { content: string }) {
   return (
@@ -28,8 +33,8 @@ function MarkdownContent({ content }: { content: string }) {
         if (trimmed.split("\n").every((line) => line.trim().startsWith("- "))) {
           return (
             <ul key={index} className="list-inside list-disc space-y-1">
-              {trimmed.split("\n").map((line) => (
-                <li key={line}>{line.trim().slice(2)}</li>
+              {trimmed.split("\n").map((line, lineIndex) => (
+                <li key={`${index}-${lineIndex}`}>{line.trim().slice(2)}</li>
               ))}
             </ul>
           );
@@ -40,6 +45,109 @@ function MarkdownContent({ content }: { content: string }) {
           </p>
         );
       })}
+    </div>
+  );
+}
+
+function QuestionBlock({
+  courseId,
+  question,
+  questionIndex,
+}: {
+  courseId: string;
+  question: StudyCourse["subjects"][number]["lessons"][number]["questions"][number];
+  questionIndex: number;
+}) {
+  const [selected, setSelected] = useState<number | null>(null);
+  const [answer, setAnswer] = useState<StudyAnswer | null>(null);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  async function handleSubmit() {
+    if (selected === null) return;
+    setSubmitting(true);
+    setError(null);
+    try {
+      const result = await submitStudyAnswer(courseId, question.id, selected);
+      setAnswer(result);
+    } catch (err) {
+      setError(String(err));
+    } finally {
+      setSubmitting(false);
+    }
+  }
+
+  return (
+    <div className="space-y-3">
+      <p className="font-medium">
+        {questionIndex + 1}. {question.statement}
+      </p>
+
+      <div className="space-y-2">
+        {question.options.map((option) => {
+          const optionLetter = String.fromCharCode(64 + option.position);
+          const isSelected = selected === option.position;
+          const isCorrect = answer?.correct_option_position === option.position;
+          const isWrongSelection = answer && isSelected && !answer.correct;
+
+          return (
+            <label
+              key={option.id}
+              className={`flex cursor-pointer items-start gap-3 rounded border p-3 text-sm transition ${
+                isCorrect
+                  ? "border-green-600"
+                  : isWrongSelection
+                    ? "border-red-600"
+                    : "border-black/10 dark:border-white/20"
+              } ${answer ? "cursor-default" : "hover:bg-black/[0.03] dark:hover:bg-white/[0.03]"}`}
+            >
+              <input
+                type="radio"
+                name={question.id}
+                value={option.position}
+                checked={isSelected}
+                disabled={answer !== null}
+                onChange={() => setSelected(option.position)}
+                className="mt-1"
+              />
+              <span>
+                {optionLetter}. {option.body}
+              </span>
+            </label>
+          );
+        })}
+      </div>
+
+      {!answer && (
+        <button
+          type="button"
+          disabled={selected === null || submitting}
+          onClick={handleSubmit}
+          className="rounded bg-foreground px-4 py-2 text-sm text-background disabled:cursor-not-allowed disabled:opacity-40"
+        >
+          {submitting ? "Corrigindo..." : "Responder questão"}
+        </button>
+      )}
+
+      {error && <p className="text-sm text-red-600">{error}</p>}
+
+      {answer && (
+        <div
+          className={`rounded border p-4 text-sm ${
+            answer.correct ? "border-green-600" : "border-red-600"
+          }`}
+        >
+          <p className="font-semibold">
+            {answer.correct ? "Correta!" : "Incorreta."}
+          </p>
+          <p className="mt-2 whitespace-pre-wrap leading-6">{answer.explanation}</p>
+          {!answer.correct && (
+            <p className="mt-2 text-xs opacity-70">
+              Alternativa correta: {String.fromCharCode(64 + answer.correct_option_position)}.
+            </p>
+          )}
+        </div>
+      )}
     </div>
   );
 }
@@ -90,7 +198,10 @@ export default function CourseStudyPage({
           </div>
 
           {subject.lessons.map((lesson) => (
-            <article key={lesson.id} className="space-y-6 rounded border border-black/10 p-6 dark:border-white/20">
+            <article
+              key={lesson.id}
+              className="space-y-6 rounded border border-black/10 p-6 dark:border-white/20"
+            >
               <div>
                 <p className="text-xs uppercase tracking-wide opacity-50">Aula {lesson.position}</p>
                 <h3 className="text-xl font-semibold">{lesson.title}</h3>
@@ -101,22 +212,12 @@ export default function CourseStudyPage({
               <div className="space-y-6 border-t border-black/10 pt-6 dark:border-white/20">
                 <h4 className="text-lg font-semibold">Questões da aula</h4>
                 {lesson.questions.map((question, questionIndex) => (
-                  <div key={question.id} className="space-y-3">
-                    <p className="font-medium">
-                      {questionIndex + 1}. {question.statement}
-                    </p>
-                    <div className="space-y-2">
-                      {question.options.map((option) => (
-                        <label
-                          key={option.id}
-                          className="flex cursor-pointer items-start gap-3 rounded border border-black/10 p-3 text-sm hover:bg-black/[0.03] dark:border-white/20 dark:hover:bg-white/[0.03]"
-                        >
-                          <input type="radio" name={question.id} className="mt-1" />
-                          <span>{String.fromCharCode(64 + option.position)}. {option.body}</span>
-                        </label>
-                      ))}
-                    </div>
-                  </div>
+                  <QuestionBlock
+                    key={question.id}
+                    courseId={courseId}
+                    question={question}
+                    questionIndex={questionIndex}
+                  />
                 ))}
               </div>
             </article>
