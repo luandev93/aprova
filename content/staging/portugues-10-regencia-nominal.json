@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic": "Regência nominal",
+    "position": 10,
+    "source_section": "II.F",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [
+    {
+      "question_id": "Q4231878",
+      "year": 2026,
+      "board": "IGEDUC",
+      "organization": "Prefeitura de Salgueiro - PE",
+      "role": "Agente Comunitário de Saúde",
+      "discipline": "Português",
+      "topic_tags": [
+        "Regência nominal",
+        "Preposição"
+      ],
+      "official_answer": "A",
+      "source_url": "https://www.qconcursos.com/questoes-de-concursos/questoes?discipline_ids%5B%5D=1&examining_board_ids%5B%5D=3936&has_professor_commentaries=true",
+      "note": "Referência de padrão; não reproduzir integralmente."
+    }
+  ],
+  "reference_note": "A IGEDUC cobrou diretamente a preposição selecionada pelo nome “aptidão” em prova ACS de 2026.",
+  "complementary_source_map": {
+    "provider": "Estrategia Concursos",
+    "source_url": "https://www.estrategiaconcursos.com.br/curso/curso-basico-para-agente-comunitario-de-saude/",
+    "usage": "Aprofundamento complementar; o edital de Trindade permanece a fonte principal."
+  },
+  "lesson": {
+    "title": "Aula 10 — Regência nominal",
+    "objective": "Dominar regência nominal conforme a norma-padrão e o padrão de prova objetiva.",
+    "content_markdown": "# Aula 10 — Regência nominal\n\n## 1. Conceito\nRegência nominal é a relação entre substantivo, adjetivo ou advérbio e seu complemento, geralmente introduzido por preposição.\n\n## 2. Relações frequentes\nAptidão para, necessidade de, respeito a/por, acesso a, referência a, consciência de, favorável a, compatível com, responsável por e próximo de são combinações recorrentes.\n\n## 3. Regência e crase\nQuando o nome rege 'a' e o complemento admite artigo feminino, ocorre crase: favorável à medida; referência à campanha.\n\n## 4. Sentido e uso\nAlguns nomes admitem mais de uma preposição, às vezes com mudança de nuance. Analise a construção concreta e evite aplicar uma lista mecanicamente.\n\n## 5. Estratégia IGEDUC\nIdentifique o núcleo nominal destacado, recupere a preposição aceita pela norma e elimine combinações artificiais.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-PORT-REGN-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a regência adequada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O servidor demonstrou aptidão para a função.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O servidor demonstrou aptidão com a função.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O servidor demonstrou aptidão na de função.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O servidor demonstrou aptidão sob a função.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O servidor demonstrou aptidão entre a função.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Aptidão rege, entre outras possibilidades, a preposição para.",
+        "topic_tags": [
+          "Regência nominal",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGN-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Complete: “A comunidade tem necessidade ___ informações claras.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "a",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "com",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "de",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "por a",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sob",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Necessidade rege de.",
+        "topic_tags": [
+          "Regência nominal",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGN-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a construção correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Acesso aos serviços.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Acesso nos serviços.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Acesso pelos serviços, no sentido proposto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Acesso sob os serviços.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Acesso entre os serviços.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O nome acesso rege preposição a.",
+        "topic_tags": [
+          "Regência nominal",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGN-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Complete: “A decisão foi favorável ___ campanha.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "a",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "à",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "de",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "com a",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pela",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Favorável rege a; com artigo feminino, ocorre à.",
+        "topic_tags": [
+          "Regência nominal",
+          "Aplicação"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGN-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a regência correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Ele é responsável com o cadastro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Ele é responsável do cadastro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Ele é responsável pelo cadastro.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Ele é responsável ao cadastro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Ele é responsável no cadastro, obrigatoriamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Responsável rege por: responsável pelo cadastro.",
+        "topic_tags": [
+          "Regência nominal",
+          "Aplicação"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGN-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Complete: “O sistema é compatível ___ o equipamento.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "a",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "de",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "com",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "para de",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sob",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Compatível rege com.",
+        "topic_tags": [
+          "Regência nominal",
+          "Aplicação"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGN-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a construção adequada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Consciência da responsabilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Consciência na responsabilidade, somente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Consciência pela de responsabilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Consciência sob responsabilidade, no sentido dado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Consciência à responsabilidade, obrigatoriamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Consciência admite complemento introduzido por de.",
+        "topic_tags": [
+          "Regência nominal",
+          "Aplicação"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGN-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Complete: “O relatório faz referência ___ visitas realizadas.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "as",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "às",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "das",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pelas de",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "com as",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Referência rege a; a + as = às.",
+        "topic_tags": [
+          "Regência nominal",
+          "Análise"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGN-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a frase correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A unidade fica próxima à escola.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A unidade fica próxima com a escola.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A unidade fica próxima pela escola.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A unidade fica próxima sob a escola.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A unidade fica próxima na de escola.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Próximo/próxima rege de ou a em usos consagrados; a construção dada com à é adequada.",
+        "topic_tags": [
+          "Regência nominal",
+          "Análise"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGN-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em “respeito às normas”, a crase decorre de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "regência do nome e artigo feminino plural.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "gênero do verbo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "plural do substantivo apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "posição final do termo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "uma escolha meramente estilística.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Respeito rege a e normas admite artigo as: a + as = às.",
+        "topic_tags": [
+          "Regência nominal",
+          "Análise"
+        ]
+      }
+    ]
+  }
+}
