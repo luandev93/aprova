@@ -12,7 +12,7 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 
-const CurrentSchemaVersion = 2
+const CurrentSchemaVersion = 3
 
 type Payload struct {
 	SchemaVersion int       `json:"schema_version"`
@@ -30,6 +30,7 @@ type Course struct {
 type Subject struct {
 	Title     string     `json:"title"`
 	Position  int32      `json:"position"`
+	Topics    []Topic    `json:"topics,omitempty"`
 	Questions []Question `json:"questions,omitempty"`
 	Lessons   []Lesson   `json:"lessons,omitempty"`
 }
@@ -39,12 +40,37 @@ type Lesson struct {
 	Position        int32      `json:"position"`
 	ContentMarkdown string     `json:"content_markdown"`
 	Questions       []Question `json:"questions"`
+	TopicKeys       []string   `json:"topic_keys,omitempty"`
 }
 
 type Question struct {
 	Statement   string   `json:"statement"`
 	Explanation string   `json:"explanation"`
 	Options     []Option `json:"options"`
+	Source      *Source  `json:"source,omitempty"`
+	Difficulty  string   `json:"difficulty,omitempty"`
+	ReviewStatus string  `json:"review_status,omitempty"`
+	TopicKeys   []string `json:"topic_keys,omitempty"`
+}
+
+type Topic struct {
+	Key       string `json:"key"`
+	ParentKey string `json:"parent_key,omitempty"`
+	Title     string `json:"title"`
+	Position  int32  `json:"position"`
+}
+
+type Source struct {
+	SourceType       string `json:"source_type"`
+	Board            string `json:"board,omitempty"`
+	ExamTitle        string `json:"exam_title,omitempty"`
+	Organization     string `json:"organization,omitempty"`
+	Role             string `json:"role,omitempty"`
+	ExamYear         *int32 `json:"exam_year,omitempty"`
+	QuestionRef      string `json:"question_ref,omitempty"`
+	SourceURL        string `json:"source_url,omitempty"`
+	DefinitiveAnswer string `json:"definitive_answer,omitempty"`
+	Notes            string `json:"notes,omitempty"`
 }
 
 type Option struct {
@@ -59,6 +85,8 @@ type Stats struct {
 	Lessons   int
 	Questions int
 	Options   int
+	Topics    int
+	Sources   int
 }
 
 func Decode(data []byte) (Payload, error) {
@@ -75,8 +103,8 @@ func Decode(data []byte) (Payload, error) {
 }
 
 func Validate(payload Payload) error {
-	if payload.SchemaVersion != 1 && payload.SchemaVersion != CurrentSchemaVersion {
-		return fmt.Errorf("unsupported schema_version %d (expected 1 or %d)", payload.SchemaVersion, CurrentSchemaVersion)
+	if payload.SchemaVersion < 1 || payload.SchemaVersion > CurrentSchemaVersion {
+		return fmt.Errorf("unsupported schema_version %d (expected 1, 2 or %d)", payload.SchemaVersion, CurrentSchemaVersion)
 	}
 	if err := validateRequired("course.title", payload.Course.Title); err != nil {
 		return err
@@ -102,7 +130,38 @@ func Validate(payload Payload) error {
 		}
 		positions[subject.Position] = struct{}{}
 
-		if payload.SchemaVersion == 2 {
+		if payload.SchemaVersion >= 2 {
+			topicKeys := map[string]struct{}{}
+			if payload.SchemaVersion == 3 {
+				if len(subject.Topics) == 0 {
+					return fmt.Errorf("%s must contain at least one topic", prefix)
+				}
+				topicPositions := map[int32]struct{}{}
+				for ti, topic := range subject.Topics {
+					tpref := fmt.Sprintf("%s.topics[%d]", prefix, ti)
+					if err := validateRequired(tpref+".key", topic.Key); err != nil { return err }
+					if err := validateRequired(tpref+".title", topic.Title); err != nil { return err }
+					if topic.Position < 1 { return fmt.Errorf("%s.position must be >= 1", tpref) }
+					if _, ok := topicKeys[topic.Key]; ok { return fmt.Errorf("duplicate topic key %q in %s", topic.Key, prefix) }
+					if _, ok := topicPositions[topic.Position]; ok { return fmt.Errorf("duplicate topic position %d in %s", topic.Position, prefix) }
+					topicKeys[topic.Key], topicPositions[topic.Position] = struct{}{}, struct{}{}
+				}
+				for ti, topic := range subject.Topics {
+					if topic.ParentKey != "" {
+						if _, ok := topicKeys[topic.ParentKey]; !ok { return fmt.Errorf("%s.topics[%d].parent_key references unknown topic %q", prefix, ti, topic.ParentKey) }
+						if topic.ParentKey == topic.Key { return fmt.Errorf("%s.topics[%d] cannot be its own parent", prefix, ti) }
+					}
+				}
+				parents := map[string]string{}
+				for _, topic := range subject.Topics { parents[topic.Key] = topic.ParentKey }
+				for key := range parents {
+					seen := map[string]bool{}
+					for current := key; current != ""; current = parents[current] {
+						if seen[current] { return fmt.Errorf("%s.topics contains a parent cycle involving %q", prefix, current) }
+						seen[current] = true
+					}
+				}
+			}
 			if len(subject.Lessons) == 0 {
 				return fmt.Errorf("%s must contain at least one lesson", prefix)
 			}
@@ -125,9 +184,16 @@ func Validate(payload Payload) error {
 				if len(lesson.Questions) == 0 {
 					return fmt.Errorf("%s must contain at least one question", lpref)
 				}
+				if payload.SchemaVersion == 3 {
+					if err := validateTopicKeys(lpref+".topic_keys", lesson.TopicKeys, topicKeys); err != nil { return err }
+				}
 				for qi, question := range lesson.Questions {
 					if err := validateQuestion(fmt.Sprintf("%s.questions[%d]", lpref, qi), question); err != nil {
 						return err
+					}
+					if payload.SchemaVersion == 3 {
+						qpref := fmt.Sprintf("%s.questions[%d]", lpref, qi)
+						if err := validateV3Question(qpref, question, topicKeys); err != nil { return err }
 					}
 				}
 			}
@@ -146,6 +212,29 @@ func Validate(payload Payload) error {
 		}
 	}
 	return nil
+}
+
+func validateTopicKeys(field string, keys []string, known map[string]struct{}) error {
+	if len(keys) == 0 { return fmt.Errorf("%s must contain at least one topic key", field) }
+	seen := map[string]struct{}{}
+	for _, key := range keys {
+		if _, ok := known[key]; !ok { return fmt.Errorf("%s references unknown topic %q", field, key) }
+		if _, ok := seen[key]; ok { return fmt.Errorf("%s contains duplicate topic %q", field, key) }
+		seen[key] = struct{}{}
+	}
+	return nil
+}
+
+func validateV3Question(prefix string, question Question, topics map[string]struct{}) error {
+	if question.Source == nil { return fmt.Errorf("%s.source is required", prefix) }
+	validSource := map[string]bool{"OFICIAL_IGEDUC":true,"OFICIAL_OUTRA_BANCA":true,"INEDITA_APROVA_VALIDADA":true,"LEGADO_NAO_OFICIAL":true}
+	if !validSource[question.Source.SourceType] { return fmt.Errorf("%s.source.source_type is invalid", prefix) }
+	if question.Source.SourceType != "INEDITA_APROVA_VALIDADA" && strings.TrimSpace(question.Source.QuestionRef) == "" && strings.TrimSpace(question.Source.SourceURL) == "" {
+		return fmt.Errorf("%s.source requires question_ref or source_url", prefix)
+	}
+	if question.Difficulty != "FACIL" && question.Difficulty != "MEDIO" && question.Difficulty != "DIFICIL" { return fmt.Errorf("%s.difficulty is invalid", prefix) }
+	if question.ReviewStatus != "PENDENTE" && question.ReviewStatus != "VALIDADA" && question.ReviewStatus != "BLOQUEADA" { return fmt.Errorf("%s.review_status is invalid", prefix) }
+	return validateTopicKeys(prefix+".topic_keys", question.TopicKeys, topics)
 }
 
 func validateQuestion(prefix string, question Question) error {
@@ -236,9 +325,37 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 			return Stats{}, fmt.Errorf("create subject %q: %w", subject.Title, err)
 		}
 		stats.Subjects++
+		topicIDs := map[string]uuid.UUID{}
+		if payload.SchemaVersion == 3 {
+			pending := append([]Topic(nil), subject.Topics...)
+			for len(pending) > 0 {
+				progress := false
+				next := pending[:0]
+				for _, topic := range pending {
+					var parentID any
+					if topic.ParentKey != "" {
+						id, ok := topicIDs[topic.ParentKey]
+						if !ok { next = append(next, topic); continue }
+						parentID = id
+					}
+					var topicID uuid.UUID
+					if err := tx.QueryRow(ctx, `
+						INSERT INTO curriculum_topics (subject_id, parent_id, title, position)
+						VALUES ($1, $2, $3, $4) RETURNING id
+					`, subjectID, parentID, topic.Title, topic.Position).Scan(&topicID); err != nil {
+						return Stats{}, fmt.Errorf("create topic %q: %w", topic.Title, err)
+					}
+					topicIDs[topic.Key] = topicID
+					stats.Topics++
+					progress = true
+				}
+				if !progress { return Stats{}, fmt.Errorf("topic hierarchy for subject %q contains a cycle", subject.Title) }
+				pending = next
+			}
+		}
 
 		if payload.SchemaVersion == 1 {
-			if err := importQuestions(ctx, tx, subjectID, uuid.Nil, subject.Questions, &stats); err != nil {
+			if err := importQuestions(ctx, tx, payload.SchemaVersion, subjectID, uuid.Nil, nil, subject.Questions, &stats); err != nil {
 				return Stats{}, err
 			}
 			continue
@@ -255,7 +372,14 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 				return Stats{}, fmt.Errorf("create lesson %q: %w", lesson.Title, err)
 			}
 			stats.Lessons++
-			if err := importQuestions(ctx, tx, subjectID, lessonID, lesson.Questions, &stats); err != nil {
+			if payload.SchemaVersion == 3 {
+				for _, key := range lesson.TopicKeys {
+					if _, err := tx.Exec(ctx, `INSERT INTO lesson_topics (lesson_id, topic_id) VALUES ($1, $2)`, lessonID, topicIDs[key]); err != nil {
+						return Stats{}, fmt.Errorf("link lesson to topic %q: %w", key, err)
+					}
+				}
+			}
+			if err := importQuestions(ctx, tx, payload.SchemaVersion, subjectID, lessonID, topicIDs, lesson.Questions, &stats); err != nil {
 				return Stats{}, err
 			}
 		}
@@ -267,14 +391,35 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 	return stats, nil
 }
 
-func importQuestions(ctx context.Context, tx pgx.Tx, subjectID, lessonID uuid.UUID, questions []Question, stats *Stats) error {
+func importQuestions(ctx context.Context, tx pgx.Tx, schemaVersion int, subjectID, lessonID uuid.UUID, topicIDs map[string]uuid.UUID, questions []Question, stats *Stats) error {
 	for position, question := range questions {
 		var questionID uuid.UUID
-		err := tx.QueryRow(ctx, `
-			INSERT INTO questions (subject_id, statement, explanation)
-			VALUES ($1, $2, $3)
-			RETURNING id
-		`, subjectID, question.Statement, question.Explanation).Scan(&questionID)
+		var err error
+		if schemaVersion == 3 {
+			var sourceID uuid.UUID
+			s := question.Source
+			err = tx.QueryRow(ctx, `
+				INSERT INTO question_sources
+					(source_type, board, exam_title, organization, role, exam_year, question_ref, source_url, definitive_answer, notes)
+				VALUES ($1, NULLIF($2,''), NULLIF($3,''), NULLIF($4,''), NULLIF($5,''), $6, NULLIF($7,''), NULLIF($8,''), NULLIF($9,''), NULLIF($10,''))
+				ON CONFLICT (source_type, (COALESCE(question_ref, '')), (COALESCE(source_url, '')))
+				DO UPDATE SET board=EXCLUDED.board, exam_title=EXCLUDED.exam_title, organization=EXCLUDED.organization,
+					role=EXCLUDED.role, exam_year=EXCLUDED.exam_year, definitive_answer=EXCLUDED.definitive_answer, notes=EXCLUDED.notes
+				RETURNING id
+			`, s.SourceType, s.Board, s.ExamTitle, s.Organization, s.Role, s.ExamYear, s.QuestionRef, s.SourceURL, s.DefinitiveAnswer, s.Notes).Scan(&sourceID)
+			if err == nil {
+				stats.Sources++
+				err = tx.QueryRow(ctx, `
+					INSERT INTO questions (subject_id, statement, explanation, source_id, difficulty, review_status)
+					VALUES ($1, $2, $3, $4, $5, $6) RETURNING id
+				`, subjectID, question.Statement, question.Explanation, sourceID, question.Difficulty, question.ReviewStatus).Scan(&questionID)
+			}
+		} else {
+			err = tx.QueryRow(ctx, `
+				INSERT INTO questions (subject_id, statement, explanation)
+				VALUES ($1, $2, $3) RETURNING id
+			`, subjectID, question.Statement, question.Explanation).Scan(&questionID)
+		}
 		if err != nil {
 			return fmt.Errorf("create question: %w", err)
 		}
@@ -286,6 +431,13 @@ func importQuestions(ctx context.Context, tx pgx.Tx, subjectID, lessonID uuid.UU
 				VALUES ($1, $2, $3)
 			`, lessonID, questionID, position+1); err != nil {
 				return fmt.Errorf("link question to lesson: %w", err)
+			}
+		}
+		if schemaVersion == 3 {
+			for _, key := range question.TopicKeys {
+				if _, err := tx.Exec(ctx, `INSERT INTO question_topics (question_id, topic_id) VALUES ($1, $2)`, questionID, topicIDs[key]); err != nil {
+					return fmt.Errorf("link question to topic %q: %w", key, err)
+				}
 			}
 		}
 
