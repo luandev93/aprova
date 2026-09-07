@@ -102,18 +102,21 @@ papel `users.role` no backend, mantendo a autorização fora do client.
 - O edital oficial de Trindade-PE 2026 permanece a fonte de prioridade e ordem.
 - O mapa do Estratégia Concursos é complementar e serve para aprofundamento,
   sem substituir o edital.
-- Cinco tópicos iniciais de Língua Portuguesa estão fechados em staging:
+- Sete tópicos iniciais de Língua Portuguesa estão fechados em staging:
   1. Acentuação gráfica;
   2. Análise e interpretação de textos;
   3. Coerência textual;
   4. Coesão textual;
-  5. Concordância nominal.
+  5. Concordância nominal;
+  6. Concordância verbal;
+  7. Emprego da crase.
 - As questões oficiais IGEDUC são mantidas como referências por ID, banca,
   prova, resposta e fonte; o repositório não reproduz integralmente questões
   de terceiros.
 - O banco autoral complementa a cobertura quando a quantidade/classificação de
   questões oficiais é insuficiente e cada questão autoral recebe tags e
   explicação.
+- O tópico 7 registra evidências IGEDUC de ACS de Capoeiras/PE, Serraria/PB e Jati/CE (2026) e mantém somente metadados das questões oficiais.
 - Os manifests de staging ainda não significam publicação em produção.
 - O importador atual ainda precisa integrar plenamente a taxonomia (`topics`,
   fontes, dificuldade e revisão) antes da importação definitiva.
