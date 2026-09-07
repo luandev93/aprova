@@ -152,9 +152,16 @@ acesso são controlados pelo módulo administrativo.
 ### Importador de conteúdo
 
 Existe um importador CLI em `/apps/api/cmd/content-import` para manifests JSON.
-A versão atual do schema é 2 e exige, nessa versão, disciplinas com aulas e
-questões. O importador suporta validação `-dry-run` antes da escrita e não é
-exposto como endpoint público.
+A versão atual do contrato é 3, mantendo compatibilidade com schemas 1 e 2.
+O schema v3 valida e persiste `curriculum_topics`, `question_sources`,
+`lesson_topics`, `question_topics`, dificuldade e status de revisão. O
+importador continua com `-dry-run` e não é exposto como endpoint público.
+
+A execução contra banco permanece bloqueada: existem duas migrations históricas
+com versão `000007` (`question_bank` e `content_taxonomy`) e não está confirmado
+qual estado foi aplicado em produção. Esse histórico deve ser consolidado antes
+de qualquer importação. Os testes v3 foram adicionados, mas não foram executados
+nesta sessão porque o runtime de trabalho não possui a toolchain Go.
 
 ## Integração com infraestrutura e deploy
 
@@ -171,7 +178,8 @@ exposto como endpoint público.
 - [ ] Consolidar a tabela `schema_migrations` no PostgreSQL de produção.
 - [ ] Testar CRUD administrativo completo de ponta a ponta em produção.
 - [ ] Validar publicação e fluxo do estudante com conteúdo real.
-- [ ] Integrar taxonomia/fontes/dificuldade/revisão no importador e então importar o staging validado.
+- [x] Integrar taxonomia/fontes/dificuldade/revisão no importador, preservando schemas v1/v2.
+- [ ] Consolidar as migrations duplicadas `000007` e executar a suíte Go antes de converter/importar o staging.
 - [ ] Implementar domínio/API/execução real de simulados e conectar os filtros.
 - [ ] Validar os novos fluxos de módulo e matéria isolada antes do próximo release.
 - [ ] CI dedicado de lint/build/test, se necessário.
