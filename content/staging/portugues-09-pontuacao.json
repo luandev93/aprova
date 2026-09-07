@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic": "Pontuação",
+    "position": 9,
+    "source_section": "II.F",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [
+    {
+      "question_id": "Q4231873",
+      "year": 2026,
+      "board": "IGEDUC",
+      "organization": "Prefeitura de Salgueiro - PE",
+      "role": "Agente Comunitário de Saúde",
+      "discipline": "Português",
+      "topic_tags": [
+        "Pontuação",
+        "Vírgula"
+      ],
+      "official_answer": null,
+      "source_url": "https://www.qconcursos.com/questoes-de-concursos/provas/igeduc-2026-prefeitura-de-salgueiro-pe-agente-comunitario-de-saude/questoes",
+      "note": "Incidência e ID confirmados; gabarito não registrado sem confirmação inequívoca."
+    }
+  ],
+  "reference_note": "A evidência ACS recente mostra cobrança objetiva do emprego da vírgula conforme a norma-padrão.",
+  "complementary_source_map": {
+    "provider": "Estrategia Concursos",
+    "source_url": "https://www.estrategiaconcursos.com.br/curso/curso-basico-para-agente-comunitario-de-saude/",
+    "usage": "Aprofundamento complementar; o edital de Trindade permanece a fonte principal."
+  },
+  "lesson": {
+    "title": "Aula 09 — Pontuação",
+    "objective": "Dominar pontuação conforme a norma-padrão e o padrão de prova objetiva.",
+    "content_markdown": "# Aula 09 — Pontuação\n\n## 1. Princípio\nPontuação organiza relações sintáticas e sentidos. A vírgula não representa simplesmente uma pausa respiratória.\n\n## 2. Não separar termos essenciais\nNão separe sujeito e verbo, verbo e complemento, nem nome e complemento. A extensão do sujeito não autoriza vírgula.\n\n## 3. Usos da vírgula\nSepare vocativo, aposto explicativo, adjunto adverbial deslocado, oração adverbial antecipada, elementos enumerados e expressões intercaladas.\n\n## 4. Orações adjetivas\nA restritiva delimita o referente e não recebe vírgulas; a explicativa acrescenta informação e fica isolada. A mudança altera o sentido.\n\n## 5. Coordenação\nEmprega-se vírgula antes de adversativas como 'mas', 'porém' e 'contudo'. Em geral, não se usa antes de 'e', salvo valores especiais ou sujeitos diferentes quando necessário à clareza.\n\n## 6. Dois-pontos, ponto e vírgula e travessão\nDois-pontos anunciam explicação, enumeração ou fala. Ponto e vírgula separa partes extensas ou itens já pontuados. Travessões podem destacar intercalação.\n\n## 7. Estratégia\nLocalize sujeito, verbo e complementos antes de avaliar a vírgula. Depois procure deslocamentos, intercalações e conectivos.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-PORT-PONT-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a frase corretamente pontuada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Os agentes, realizaram as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Os agentes realizaram, as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os agentes realizaram as visitas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Os, agentes realizaram as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os agentes realizaram as, visitas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Não se separa sujeito de verbo nem verbo de complemento.",
+        "topic_tags": [
+          "Pontuação",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-PONT-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a opção com vocativo corretamente isolado.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Moradores participem da campanha.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Moradores, participem da campanha.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Moradores participem, da campanha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Moradores, participem, da campanha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Moradores; participem da campanha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Moradores é vocativo e deve ser isolado por vírgula.",
+        "topic_tags": [
+          "Pontuação",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-PONT-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Qual frase apresenta adjunto adverbial deslocado adequadamente pontuado?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Pela manhã os agentes iniciaram as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Pela manhã, os agentes iniciaram as visitas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Pela, manhã os agentes iniciaram as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Pela manhã os agentes, iniciaram as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Pela manhã; os agentes, iniciaram as visitas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O adjunto adverbial antecipado pode ser separado por vírgula.",
+        "topic_tags": [
+          "Pontuação",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-PONT-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A equipe planejou a ação mas, não a executou.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A equipe planejou a ação, mas não a executou.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "A equipe, planejou a ação mas não a executou.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equipe planejou, a ação mas não a executou.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe planejou a ação mas não, a executou.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A oração adversativa introduzida por mas é precedida de vírgula.",
+        "topic_tags": [
+          "Pontuação",
+          "Aplicação"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-PONT-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em qual frase o aposto explicativo está corretamente isolado?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Ana a coordenadora da unidade organizou a reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Ana, a coordenadora da unidade, organizou a reunião.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Ana a coordenadora, da unidade organizou a reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Ana; a coordenadora da unidade organizou a reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Ana, a coordenadora da unidade organizou, a reunião.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O aposto explicativo fica entre vírgulas.",
+        "topic_tags": [
+          "Pontuação",
+          "Aplicação"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-PONT-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a frase em que a vírgula altera o sentido ao tornar a oração explicativa.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Os usuários que chegaram cedo foram atendidos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Os usuários, que chegaram cedo, foram atendidos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Os usuários chegaram cedo e foram atendidos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Os usuários chegaram, cedo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os usuários foram atendidos cedo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Entre vírgulas, a oração atribui a informação ao conjunto dos usuários.",
+        "topic_tags": [
+          "Pontuação",
+          "Aplicação"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-PONT-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale o emprego correto dos dois-pontos.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A equipe levou: luvas máscaras e formulários.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A equipe levou três itens: luvas, máscaras e formulários.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "A equipe: levou três itens, luvas máscaras e formulários.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equipe levou três: itens luvas, máscaras e formulários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe levou três itens;: luvas, máscaras e formulários.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Os dois-pontos anunciam a enumeração.",
+        "topic_tags": [
+          "Pontuação",
+          "Aplicação"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-PONT-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a pontuação adequada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Se chover a ação será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Se chover, a ação será remarcada.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Se, chover a ação será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se chover a ação, será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se chover; a ação, será remarcada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A oração adverbial condicional antecipada é separada por vírgula.",
+        "topic_tags": [
+          "Pontuação",
+          "Análise"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-PONT-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Qual alternativa evita separação indevida entre sujeito e predicado?",
+        "options": [
+          {
+            "position": 1,
+            "body": "A lista de moradores da microárea, foi atualizada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A lista de moradores da microárea foi atualizada.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "A lista, de moradores da microárea foi atualizada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A lista de moradores, da microárea foi atualizada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A lista de moradores da microárea foi, atualizada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mesmo longo, o sujeito não deve ser separado do verbo.",
+        "topic_tags": [
+          "Pontuação",
+          "Análise"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-PONT-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a frase corretamente pontuada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O resultado, contudo depende de acompanhamento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O resultado contudo, depende de acompanhamento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O resultado, contudo, depende de acompanhamento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O resultado contudo depende, de acompanhamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O resultado; contudo, depende, de acompanhamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A expressão intercalada contudo fica isolada por vírgulas.",
+        "topic_tags": [
+          "Pontuação",
+          "Análise"
+        ]
+      }
+    ]
+  }
+}
