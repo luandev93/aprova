@@ -37,7 +37,7 @@ func main() {
 		log.Fatalf("invalid manifest: %v", err)
 	}
 
-	lessonCount, questionCount, optionCount := 0, 0, 0
+	lessonCount, topicCount, questionCount, optionCount := 0, 0, 0, 0
 	for _, subject := range payload.Subjects {
 		if payload.SchemaVersion == 1 {
 			questionCount += len(subject.Questions)
@@ -47,6 +47,7 @@ func main() {
 			continue
 		}
 		lessonCount += len(subject.Lessons)
+		topicCount += len(subject.Topics)
 		for _, lesson := range subject.Lessons {
 			questionCount += len(lesson.Questions)
 			for _, question := range lesson.Questions {
