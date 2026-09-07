@@ -1,6 +1,6 @@
 # APROVA — Aplicação (estado oficial)
 
-> Última atualização: 2026-09-06. Este documento registra as decisões e o
+> Última atualização: 2026-09-07. Este documento registra as decisões e o
 > estado do workstream de aplicação (backend + frontend). A infraestrutura
 > GCP é coberta separadamente em [`infra-handoff.md`](infra-handoff.md).
 
@@ -97,6 +97,27 @@ papel `users.role` no backend, mantendo a autorização fora do client.
   `globe.svg`, `next.svg`, `vercel.svg`, `window.svg`) foram removidos.
 - O menu superior não contém controles de tema.
 
+## Conteúdo e preparação do curso ACS
+
+- O edital oficial de Trindade-PE 2026 permanece a fonte de prioridade e ordem.
+- O mapa do Estratégia Concursos é complementar e serve para aprofundamento,
+  sem substituir o edital.
+- Cinco tópicos iniciais de Língua Portuguesa estão fechados em staging:
+  1. Acentuação gráfica;
+  2. Análise e interpretação de textos;
+  3. Coerência textual;
+  4. Coesão textual;
+  5. Concordância nominal.
+- As questões oficiais IGEDUC são mantidas como referências por ID, banca,
+  prova, resposta e fonte; o repositório não reproduz integralmente questões
+  de terceiros.
+- O banco autoral complementa a cobertura quando a quantidade/classificação de
+  questões oficiais é insuficiente e cada questão autoral recebe tags e
+  explicação.
+- Os manifests de staging ainda não significam publicação em produção.
+- O importador atual ainda precisa integrar plenamente a taxonomia (`topics`,
+  fontes, dificuldade e revisão) antes da importação definitiva.
+
 ## Estado — produção (2026-09-06)
 
 A aplicação está publicada no Google Cloud:
@@ -109,6 +130,8 @@ A aplicação está publicada no Google Cloud:
   `postgres:16`, sem IP público.
 - O release mais recente validado pelo Cloud Build foi concluído com sucesso,
   e a revisão da API recebeu 100% do tráfego.
+- A correção do endpoint público de saúde está versionada no código como
+  `/health`; o deploy dessa correção ainda está pendente neste workstream.
 
 ### Conteúdo inicial
 
@@ -138,6 +161,7 @@ exposto como endpoint público.
 - [ ] Consolidar a tabela `schema_migrations` no PostgreSQL de produção.
 - [ ] Testar CRUD administrativo completo de ponta a ponta em produção.
 - [ ] Validar publicação e fluxo do estudante com conteúdo real.
+- [ ] Integrar taxonomia/fontes/dificuldade/revisão no importador e então importar o staging validado.
 - [ ] Implementar domínio/API/execução real de simulados e conectar os filtros.
 - [ ] Validar os novos fluxos de módulo e matéria isolada antes do próximo release.
 - [ ] CI dedicado de lint/build/test, se necessário.
