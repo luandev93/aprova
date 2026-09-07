@@ -16,18 +16,36 @@ func validQuestion() Question {
 }
 
 func validPayload() Payload {
+	question := validQuestion()
+	question.Source = &Source{SourceType: "INEDITA_APROVA_VALIDADA"}
+	question.Difficulty = "MEDIO"
+	question.ReviewStatus = "VALIDADA"
+	question.TopicKeys = []string{"topico-1"}
 	return Payload{
 		SchemaVersion: CurrentSchemaVersion,
 		Course: Course{Title: "Curso", Slug: "curso"},
 		Subjects: []Subject{{
 			Title:    "Disciplina",
 			Position: 1,
+			Topics:   []Topic{{Key: "topico-1", Title: "Tópico 1", Position: 1}},
 			Lessons: []Lesson{{
 				Title:           "Aula 1",
 				Position:        1,
 				ContentMarkdown: "# Teoria\n\nConteúdo válido.",
-				Questions:       []Question{validQuestion()},
+				TopicKeys:       []string{"topico-1"},
+				Questions:       []Question{question},
 			}},
+		}},
+	}
+}
+
+func validV2Payload() Payload {
+	return Payload{
+		SchemaVersion: 2,
+		Course: Course{Title: "Curso V2", Slug: "curso-v2"},
+		Subjects: []Subject{{
+			Title: "Disciplina", Position: 1,
+			Lessons: []Lesson{{Title: "Aula", Position: 1, ContentMarkdown: "Teoria", Questions: []Question{validQuestion()}}},
 		}},
 	}
 }
@@ -53,6 +71,12 @@ func TestValidateAcceptsValidPayload(t *testing.T) {
 func TestValidateAcceptsLegacyV1Payload(t *testing.T) {
 	if err := Validate(validV1Payload()); err != nil {
 		t.Fatalf("valid v1 payload rejected: %v", err)
+	}
+}
+
+func TestValidateAcceptsLegacyV2Payload(t *testing.T) {
+	if err := Validate(validV2Payload()); err != nil {
+		t.Fatalf("valid v2 payload rejected: %v", err)
 	}
 }
 
@@ -102,5 +126,42 @@ func TestValidateRejectsLessonWithoutQuestions(t *testing.T) {
 	payload.Subjects[0].Lessons[0].Questions = nil
 	if err := Validate(payload); err == nil {
 		t.Fatal("expected lesson-question validation error")
+	}
+}
+
+func TestValidateV3RejectsUnknownQuestionTopic(t *testing.T) {
+	payload := validPayload()
+	payload.Subjects[0].Lessons[0].Questions[0].TopicKeys = []string{"inexistente"}
+	if err := Validate(payload); err == nil {
+		t.Fatal("expected unknown-topic validation error")
+	}
+}
+
+func TestValidateV3RejectsInvalidDifficulty(t *testing.T) {
+	payload := validPayload()
+	payload.Subjects[0].Lessons[0].Questions[0].Difficulty = "MUITO_FACIL"
+	if err := Validate(payload); err == nil {
+		t.Fatal("expected difficulty validation error")
+	}
+}
+
+func TestValidateV3RejectsMissingSource(t *testing.T) {
+	payload := validPayload()
+	payload.Subjects[0].Lessons[0].Questions[0].Source = nil
+	if err := Validate(payload); err == nil {
+		t.Fatal("expected source validation error")
+	}
+}
+
+func TestValidateV3RejectsTopicCycleAtImportBoundary(t *testing.T) {
+	payload := validPayload()
+	payload.Subjects[0].Topics = []Topic{
+		{Key: "a", ParentKey: "b", Title: "A", Position: 1},
+		{Key: "b", ParentKey: "a", Title: "B", Position: 2},
+	}
+	payload.Subjects[0].Lessons[0].TopicKeys = []string{"a"}
+	payload.Subjects[0].Lessons[0].Questions[0].TopicKeys = []string{"a"}
+	if err := Validate(payload); err == nil {
+		t.Fatal("expected cyclic hierarchy validation error")
 	}
 }
