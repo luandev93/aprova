@@ -157,10 +157,11 @@ O schema v3 valida e persiste `curriculum_topics`, `question_sources`,
 `lesson_topics`, `question_topics`, dificuldade e status de revisão. O
 importador continua com `-dry-run` e não é exposto como endpoint público.
 
-A execução contra banco permanece bloqueada: existem duas migrations históricas
-com versão `000007` (`question_bank` e `content_taxonomy`) e não está confirmado
-qual estado foi aplicado em produção. Esse histórico deve ser consolidado antes
-de qualquer importação. Os testes v3 foram adicionados, mas não foram executados
+A colisão histórica foi corrigida no repositório: `000007_question_bank` foi
+mantida e a taxonomia passou para `000008_content_taxonomy`, tolerando colunas e
+tabelas já existentes. O rollback da 000008 preserva `difficulty`, pertencente à
+000007. A execução contra banco continua bloqueada até conferir o estado real de
+`schema_migrations`. Os testes v3 foram adicionados, mas não foram executados
 nesta sessão porque o runtime de trabalho não possui a toolchain Go.
 
 ## Integração com infraestrutura e deploy
@@ -179,7 +180,8 @@ nesta sessão porque o runtime de trabalho não possui a toolchain Go.
 - [ ] Testar CRUD administrativo completo de ponta a ponta em produção.
 - [ ] Validar publicação e fluxo do estudante com conteúdo real.
 - [x] Integrar taxonomia/fontes/dificuldade/revisão no importador, preservando schemas v1/v2.
-- [ ] Consolidar as migrations duplicadas `000007` e executar a suíte Go antes de converter/importar o staging.
+- [x] Eliminar a numeração duplicada das migrations (`question_bank` = 000007; `content_taxonomy` = 000008).
+- [ ] Conferir `schema_migrations` no banco e executar a suíte Go antes de converter/importar o staging.
 - [ ] Implementar domínio/API/execução real de simulados e conectar os filtros.
 - [ ] Validar os novos fluxos de módulo e matéria isolada antes do próximo release.
 - [ ] CI dedicado de lint/build/test, se necessário.
