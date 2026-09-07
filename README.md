@@ -26,6 +26,13 @@ O APROVA está hospedado no Google Cloud e com os serviços principais operacion
 - **Região:** `us-central1`
 - **Banco:** PostgreSQL 16 em Compute Engine (`aprova-db`, `e2-micro`), sem IP público.
 
+### Conteúdo editorial
+
+- Currículo oficial do curso `acs-trindade-pe-2026` organizado por disciplina e tópico do edital.
+- Sete tópicos de Língua Portuguesa concluídos em `content/staging/`, do tópico 1 (acentuação gráfica) ao tópico 7 (emprego da crase).
+- Questões oficiais são registradas por metadados, fonte e gabarito confirmado, sem reprodução integral; questões autorais possuem cinco alternativas, explicação, dificuldade e tags.
+- O staging não está publicado. A importação definitiva aguarda a evolução do importador para persistir taxonomia, proveniência, dificuldade e status de revisão.
+
 ### Aplicação
 
 - Modelo de domínio com `plans`, `subscriptions`, `courses`, `subjects`, `questions` e `question_options`.
@@ -140,7 +147,20 @@ Firebase Auth → autenticação de usuários
 
 ## Próximos passos
 
+### Conteúdo
+
+- Continuar Língua Portuguesa pelo tópico 8, `Ortografia oficial`, seguindo a ordem do edital.
+- Após Português, priorizar Conhecimentos Profissionais — ACS e Saúde Pública, que somam 30 das 50 questões da prova.
+
+### Aplicação
+
+- Evoluir o `content-import` com compatibilidade para os schemas existentes e suporte integral à taxonomia editorial.
+- Implementar autorização administrativa por `users.role` no backend.
+
+### Infraestrutura
+
 - Validar funcionalmente o ambiente de produção: login, frontend, API e persistência no PostgreSQL.
 - Acompanhar o custo real após o saneamento e verificar a redução física do armazenamento do Artifact Registry após a coleta interna.
 - Evoluir o fluxo de CI/CD quando houver necessidade de automação, mantendo separação clara entre validação e release.
+- Manter o deploy bloqueado até autorização expressa.
 - Manter [`docs/infra-handoff.md`](docs/infra-handoff.md) e [`docs/app-handoff.md`](docs/app-handoff.md) como documentos de continuidade detalhada.
