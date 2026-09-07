@@ -29,7 +29,7 @@ O APROVA está hospedado no Google Cloud e com os serviços principais operacion
 ### Conteúdo editorial
 
 - Currículo oficial do curso `acs-trindade-pe-2026` organizado por disciplina e tópico do edital.
-- Sete tópicos de Língua Portuguesa concluídos em `content/staging/`, do tópico 1 (acentuação gráfica) ao tópico 7 (emprego da crase).
+- Os 14 tópicos de Língua Portuguesa do edital estão concluídos em `content/staging/`, com 14 aulas e um banco inicial de 140 questões autorais.
 - Questões oficiais são registradas por metadados, fonte e gabarito confirmado, sem reprodução integral; questões autorais possuem cinco alternativas, explicação, dificuldade e tags.
 - O staging não está publicado. A importação definitiva aguarda a evolução do importador para persistir taxonomia, proveniência, dificuldade e status de revisão.
 
@@ -149,8 +149,9 @@ Firebase Auth → autenticação de usuários
 
 ### Conteúdo
 
-- Continuar Língua Portuguesa pelo tópico 8, `Ortografia oficial`, seguindo a ordem do edital.
-- Após Português, priorizar Conhecimentos Profissionais — ACS e Saúde Pública, que somam 30 das 50 questões da prova.
+- Língua Portuguesa está concluída em staging.
+- Evoluir agora o importador de conteúdo para a taxonomia completa antes de qualquer publicação.
+- Depois, priorizar Conhecimentos Profissionais — ACS e Saúde Pública, que somam 30 das 50 questões da prova.
 
 ### Aplicação
 
