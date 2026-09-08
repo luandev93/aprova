@@ -50,7 +50,7 @@ O módulo **não é considerado pronto** apenas porque uma disciplina ou um mani
 |---|---:|---|
 | Língua Portuguesa | 10/50 | 14 tópicos, 14 aulas e 140 questões na primeira camada robusta; ampliação do banco ainda prevista |
 | Informática | 10/50 | conteúdo integral ainda pendente |
-| Conhecimentos Profissionais — ACS | 15/50 | 5 de 20 tópicos concluídos, com 5 aulas e 50 questões; prioridade máxima |
+| Conhecimentos Profissionais — ACS | 15/50 | 7 de 20 tópicos concluídos, com 7 aulas e 70 questões; prioridade máxima |
 | Saúde Pública | 15/50 | prioridade máxima; conteúdo integral ainda pendente |
 
 Portanto, o módulo ACS permanece **em desenvolvimento** e não deve ser publicado.
@@ -172,7 +172,7 @@ Firebase Auth → autenticação de usuários
 ### Conteúdo
 
 - Língua Portuguesa possui a primeira camada robusta concluída em staging.
-- Continuar Conhecimentos Profissionais — ACS a partir do tópico 6 (identificação de situações de risco e vulnerabilidade) e depois Saúde Pública; juntas somam 30 das 50 questões da prova.
+- Continuar Conhecimentos Profissionais — ACS a partir do tópico 8 (acompanhamento de gestantes e orientação quanto ao pré-natal) e depois Saúde Pública; juntas somam 30 das 50 questões da prova.
 - Completar Informática e ampliar os bancos de todas as matérias além da camada inicial de dez questões por aula.
 - Fazer revisão editorial cruzada antes de considerar o módulo ACS concluído.
 
