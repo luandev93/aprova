@@ -155,7 +155,7 @@ cobertura suficiente:
   questões oficiais é insuficiente e cada questão autoral recebe tags e
   explicação.
 - O bloco de Português reúne 14 aulas e 140 questões autorais iniciais. Referências oficiais recentes da IGEDUC são registradas por metadados; lacunas de evidência são declaradas, sem inventar IDs ou gabaritos.
-- Conhecimentos Profissionais — ACS possui os 20 de 20 tópicos concluídos em staging, totalizando 20 aulas e 200 questões na primeira camada robusta. A cobertura vai de trabalho territorial, cadastros, risco e ciclos de vida até condições crônicas, busca ativa, educação, vigilância, registros, sistemas de informação, planejamento e atuação integrada. A disciplina está integralmente coberta nesta camada, mas ainda exige ampliação do banco e revisão editorial cruzada antes da publicação. Saúde Pública possui 3 de 15 tópicos concluídos, com 3 aulas e 30 questões: Atenção Primária à Saúde, determinantes sociais da saúde e epidemiologia básica. O próximo tópico exato é Educação em saúde.
+- Conhecimentos Profissionais — ACS possui os 20 de 20 tópicos concluídos em staging, totalizando 20 aulas e 200 questões na primeira camada robusta. A cobertura vai de trabalho territorial, cadastros, risco e ciclos de vida até condições crônicas, busca ativa, educação, vigilância, registros, sistemas de informação, planejamento e atuação integrada. A disciplina está integralmente coberta nesta camada, mas ainda exige ampliação do banco e revisão editorial cruzada antes da publicação. Saúde Pública possui 6 de 15 tópicos concluídos, com 6 aulas e 60 questões: Atenção Primária, determinantes sociais, epidemiologia básica, educação em saúde, humanização e modelos de atenção. O próximo tópico exato é Participação e controle social na saúde.
 - Os manifests de staging ainda não significam publicação em produção.
 - O importador schema v3 integra taxonomia, fontes, dificuldade e revisão.
 - O manifesto de Português foi gerado em `content/generated/acs-trindade-pe-2026-portugues.schema-v3.json`, com 14 tópicos, 14 aulas e 140 questões, e permanece com `is_published: false`.
@@ -227,7 +227,7 @@ primeira camada; o módulo completo ainda não está pronto.
 - [ ] Conferir `schema_migrations` no banco e executar a suíte Go antes de importar o staging.
 - [x] Converter o bloco de Português para manifesto schema v3 não publicado.
 - [x] Completar a primeira camada de Conhecimentos Profissionais — ACS (20/20, 20 aulas, 200 questões).
-- [ ] Completar aulas e bancos de Saúde Pública (3/15) e Informática (0/15).
+- [ ] Completar aulas e bancos de Saúde Pública (6/15) e Informática (0/15).
 - [ ] Ampliar os bancos além da camada inicial de dez questões por aula e fazer revisão editorial cruzada.
 - [ ] Implementar domínio/API/execução real de simulados e conectar os filtros.
 - [ ] Validar os novos fluxos de módulo e matéria isolada antes do próximo release.
