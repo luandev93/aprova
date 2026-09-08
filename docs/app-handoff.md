@@ -228,7 +228,7 @@ primeira camada; o módulo completo ainda não está pronto.
 - [x] Converter o bloco de Português para manifesto schema v3 não publicado.
 - [x] Completar a primeira camada de Conhecimentos Profissionais — ACS (20/20, 20 aulas, 200 questões).
 - [x] Completar a primeira camada de Saúde Pública (15/15, 15 aulas, 150 questões).
-- [ ] Completar aulas e bancos de Informática (6/15); primeira camada concluída; próximo marco: ampliação e revisão cruzada.
+- [x] Completar a primeira camada de Informática (15/15, 15 aulas, 150 questões).\n- [ ] Ampliar o banco de Informática e executar revisão editorial cruzada.
 - [ ] Ampliar os bancos além da camada inicial de dez questões por aula e fazer revisão editorial cruzada.
 - [ ] Implementar domínio/API/execução real de simulados e conectar os filtros.
 - [ ] Validar os novos fluxos de módulo e matéria isolada antes do próximo release.
