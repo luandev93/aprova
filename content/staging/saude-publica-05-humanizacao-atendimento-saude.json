@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Saúde Pública",
+    "topic": "Humanização no atendimento em saúde",
+    "position": 5,
+    "source_section": "II.I",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC atualizada realizada; padrão conceitual identificado, sem anexar ID ou gabarito não confirmado de modo inequívoco.",
+  "normative_references": [
+    {
+      "title": "Política Nacional de Humanização e processo de trabalho",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/politica_nacional_humanizacao_processo_trabalho.pdf"
+    },
+    {
+      "title": "Política Nacional de Humanização da Atenção e Gestão",
+      "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/articulacao-interfederativa/cit/pautas-de-reunioes-e-resumos/2004/marco/3-e-humanizacao.pdf"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 5 — Humanização no atendimento em saúde",
+    "objective": "Dominar humanização no atendimento em saúde no SUS e em situações objetivas de prova.",
+    "content_markdown": "# Aula 5 — Humanização no atendimento em saúde\n\n## 1. Política transversal\nHumanização não é favor, gentileza superficial ou decoração. A Política Nacional de Humanização atravessa atenção e gestão, valorizando usuários, trabalhadores e gestores, autonomia, corresponsabilidade, direitos, vínculo e mudança dos processos de trabalho.\n\n## 2. Acolhimento\nAcolher é receber, escutar, avaliar necessidade e assumir responsabilidade por uma resposta. Não é sala, profissional ou horário específico. Ordem de chegada pode organizar situações equivalentes, mas risco e vulnerabilidade exigem prioridade técnica.\n\n## 3. Escuta qualificada\nInclui atenção, linguagem compreensível, privacidade, perguntas pertinentes e confirmação de entendimento. Ouvir não significa concordar com toda solicitação; significa responder com respeito, justificativa e alternativa segura.\n\n## 4. Clínica ampliada\nConsidera doença, sujeito, contexto, riscos e recursos, articulando profissionais e construindo projeto de cuidado. Não abandona diagnóstico ou protocolo, mas evita reduzir a pessoa a uma lesão ou número.\n\n## 5. Cogestão\nTrabalhadores, gestores e usuários participam da análise e decisão conforme responsabilidades. Colegiados, reuniões e rodas podem ampliar corresponsabilidade. Cogestão não elimina autoridade técnica nem dever legal.\n\n## 6. Ambiência\nÉ o espaço físico, social e relacional que favorece privacidade, conforto, acessibilidade, encontro e trabalho seguro. Pintura bonita sem fluxo digno, sigilo ou condições de trabalho não basta.\n\n## 7. Direitos do usuário\nInformação, identificação dos profissionais, consentimento, acompanhante quando previsto, privacidade e tratamento sem discriminação integram cuidado humanizado. Linguagem técnica sem explicação enfraquece autonomia.\n\n## 8. Trabalho e cuidado\nHumanizar também exige condições adequadas, educação permanente e valorização do trabalhador. Sobrecarga não autoriza violência, mas precisa ser enfrentada na gestão para proteger usuários e equipes.\n\n## 9. Situações difíceis\nConflito, recusa ou sofrimento exigem segurança, limite respeitoso e comunicação. Não se expõe usuário como punição. Incidente deve ser registrado e tratado pelo fluxo, com aprendizagem do processo.\n\n## 10. Prova\nAssocie humanização a acolhimento, clínica ampliada, cogestão, ambiência, direitos e corresponsabilidade. Rejeite “ser bonzinho”, ausência de critérios, obediência irrestrita e prioridade apenas por chegada.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-SP-HUM-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Acolhimento é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "uma sala.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "postura e processo de escuta com resposta.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "triagem burocrática.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "favor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "consulta médica apenas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Acolhimento implica responsabilização.",
+        "topic_tags": [
+          "Humanização no atendimento em saúde",
+          "Acolhimento"
+        ]
+      },
+      {
+        "id": "APROVA-SP-HUM-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Humanização envolve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "só cordialidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "atenção e gestão.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "somente usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "decoração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fim de normas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A PNH é transversal.",
+        "topic_tags": [
+          "Humanização no atendimento em saúde",
+          "Conceito"
+        ]
+      },
+      {
+        "id": "APROVA-SP-HUM-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Prioridade deve considerar:",
+        "options": [
+          {
+            "position": 1,
+            "body": "amizade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "risco e vulnerabilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apenas chegada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "renda.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "insistência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Critério técnico promove segurança e equidade.",
+        "topic_tags": [
+          "Humanização no atendimento em saúde",
+          "Prioridade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-HUM-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Clínica ampliada:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ignora diagnóstico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "integra doença, sujeito e contexto.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dispensa protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é ato isolado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reduz pessoa à doença.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Amplia sem abandonar técnica.",
+        "topic_tags": [
+          "Humanização no atendimento em saúde",
+          "Clínica ampliada"
+        ]
+      },
+      {
+        "id": "APROVA-SP-HUM-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Cogestão significa:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ninguém responde.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "participação com responsabilidades definidas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "votação de diagnóstico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fim da gestão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "decisão secreta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Participação não elimina atribuições.",
+        "topic_tags": [
+          "Humanização no atendimento em saúde",
+          "Cogestão"
+        ]
+      },
+      {
+        "id": "APROVA-SP-HUM-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Ambiência inclui:",
+        "options": [
+          {
+            "position": 1,
+            "body": "pintura apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "espaço físico e relações que protegem cuidado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "luxo obrigatório.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "propaganda.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente silêncio.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ambiência envolve conforto, acesso e relações.",
+        "topic_tags": [
+          "Humanização no atendimento em saúde",
+          "Ambiência"
+        ]
+      },
+      {
+        "id": "APROVA-SP-HUM-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Escuta qualificada:",
+        "options": [
+          {
+            "position": 1,
+            "body": "aceita tudo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "compreende e oferece resposta justificada.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "promete.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "evita perguntas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "expõe.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Escutar não é atender toda demanda.",
+        "topic_tags": [
+          "Humanização no atendimento em saúde",
+          "Escuta"
+        ]
+      },
+      {
+        "id": "APROVA-SP-HUM-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Qual prática viola humanização?",
+        "options": [
+          {
+            "position": 1,
+            "body": "identificar-se.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "discutir caso nominal em corredor.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "explicar conduta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "proteger privacidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "confirmar entendimento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Exposição viola direitos.",
+        "topic_tags": [
+          "Humanização no atendimento em saúde",
+          "Privacidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-HUM-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Valorizar trabalhador:",
+        "options": [
+          {
+            "position": 1,
+            "body": "autoriza agressão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "inclui condições e educação permanente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dispensa qualidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exclui usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "elimina gestão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cuidado e trabalho são indissociáveis.",
+        "topic_tags": [
+          "Humanização no atendimento em saúde",
+          "Trabalho"
+        ]
+      },
+      {
+        "id": "APROVA-SP-HUM-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "A síntese correta é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "gentileza sem processo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "autonomia, direitos, vínculo e corresponsabilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "ausência de limites.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ordem de chegada absoluta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "decisão unilateral sempre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A PNH transforma relações e processos.",
+        "topic_tags": [
+          "Humanização no atendimento em saúde",
+          "Síntese"
+        ]
+      }
+    ]
+  }
+}
