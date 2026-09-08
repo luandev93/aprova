@@ -122,7 +122,7 @@ catalogadas por metadados sem reprodução integral quando houver restrição.
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
 - 48 tópicos numerados;
-- conteúdo novo: 1/33 aulas;
-- Saúde Pública reutilizável: 15/15 aulas existentes;\n- último tópico concluído: Português 1 — Interpretação e análise textual;\n- próximo tópico: Português 2 — Redação oficial;\n- validação do último staging: 10 questões, 5 alternativas por questão, gabarito único, IDs únicos, distribuição 3 fáceis/4 médias/3 difíceis;
+- conteúdo novo: 2/33 aulas;
+- Saúde Pública reutilizável: 15/15 aulas existentes;\n- último tópico concluído: Português 2 — Redação oficial;\n- próximo tópico: Português 3 — Sintaxe;\n- validação do último staging: 10 questões, 5 alternativas por questão, gabarito único, IDs únicos, distribuição 3 fáceis/4 médias/3 difíceis;
 - publicação: bloqueada;
-- deploy: bloqueado.\n\n## Commits deste workstream\n\n- `539c4589383fa73a3f23908f62a0972357c3636f` — currículo oficial de Enfermeiro;\n- `03729d0a1cfe3544bb451e7270ce357d86209dbf` — handoff editorial inicial;\n- `eb65334d42d53d461ccd87f9c1b5d86923103f1f` — guardrails entre branches;\n- `1a1867d4aeb3343d1466486498a33188c2bd03bc` — Português 1, interpretação e análise textual.
+- deploy: bloqueado.\n\n## Commits deste workstream\n\n- `539c4589383fa73a3f23908f62a0972357c3636f` — currículo oficial de Enfermeiro;\n- `03729d0a1cfe3544bb451e7270ce357d86209dbf` — handoff editorial inicial;\n- `eb65334d42d53d461ccd87f9c1b5d86923103f1f` — guardrails entre branches;\n- `1a1867d4aeb3343d1466486498a33188c2bd03bc` — Português 1, interpretação e análise textual;\n- `7da57fc6440f6cac135a56ceec946fd2fa46be53` — atualização do handoff após Português 1;\n- `f6c7b9278b3459083abf6d0a5465b41c2a561e75` — Português 2, redação oficial.
