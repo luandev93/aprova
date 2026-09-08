@@ -22,6 +22,11 @@ function TopClock() {
   const [now, setNow] = useState<Date | null>(null);
 
   useEffect(() => {
+    // The server can't know the client's clock, so `now` starts null and is
+    // set here — a deliberate second render, not the derived-state pattern
+    // this lint rule otherwise catches, and the only way to avoid a
+    // hydration mismatch on a value the server can't produce.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setNow(new Date());
     const id = window.setInterval(() => setNow(new Date()), 1000);
     return () => window.clearInterval(id);
@@ -42,13 +47,23 @@ export function AppShell({ user, children }: { user: User; children: React.React
   const isAdmin = (user.email ?? "").toLowerCase() === adminEmail.toLowerCase();
 
   useEffect(() => {
+    // localStorage doesn't exist during SSR, so the server always renders
+    // collapsed=false; reading it here (rather than a lazy useState
+    // initializer) is what keeps that first client render matching the
+    // server's HTML instead of mismatching on hydration.
     const stored = window.localStorage.getItem("aprova-sidebar-collapsed");
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (stored === "true") setCollapsed(true);
   }, []);
 
-  useEffect(() => {
+  // Close the mobile menu whenever the route changes, adjusted during
+  // render (React's documented pattern) instead of an effect, so it lands
+  // in the same commit as the navigation.
+  const [renderedPathname, setRenderedPathname] = useState(pathname);
+  if (pathname !== renderedPathname) {
+    setRenderedPathname(pathname);
     setMobileOpen(false);
-  }, [pathname]);
+  }
 
   useEffect(() => {
     if (!mobileOpen) return;

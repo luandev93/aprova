@@ -15,6 +15,10 @@ export function PWAInstall() {
     const onInstalled = () => { setInstalled(true); setPromptEvent(null); };
     window.addEventListener("beforeinstallprompt", onBeforeInstall);
     window.addEventListener("appinstalled", onInstalled);
+    // matchMedia/navigator don't exist during SSR, so this can only be read
+    // client-side; a lazy useState initializer would read the real value on
+    // the client's first render and mismatch the server's HTML.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setInstalled(window.matchMedia("(display-mode: standalone)").matches || Boolean((navigator as Navigator & { standalone?: boolean }).standalone));
     return () => { window.removeEventListener("beforeinstallprompt", onBeforeInstall); window.removeEventListener("appinstalled", onInstalled); };
   }, []);

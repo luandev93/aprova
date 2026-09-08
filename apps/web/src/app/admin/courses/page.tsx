@@ -21,7 +21,16 @@ export default function CoursesPage() {
       .finally(() => setLoading(false));
   }
 
-  useEffect(reload, []);
+  // Mount fetch only — loading/error already start at their post-reload()
+  // values (true/null), so this effect has no synchronous setState of its
+  // own; reload() itself (called from the "Atualizar" button) is a normal
+  // event handler, not an effect, so its synchronous sets there are fine.
+  useEffect(() => {
+    listCourses()
+      .then((result) => setCourses(result ?? []))
+      .catch((err) => setError(String(err)))
+      .finally(() => setLoading(false));
+  }, []);
 
   async function handleCreate(event: React.FormEvent) {
     event.preventDefault();

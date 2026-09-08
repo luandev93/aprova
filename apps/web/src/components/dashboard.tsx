@@ -4,7 +4,7 @@ import Link from "next/link";
 import type { User } from "firebase/auth";
 import { useEffect, useState } from "react";
 import { AppShell } from "@/components/app-shell";
-import { BookIcon, ChartIcon, TargetIcon, TimerIcon } from "@/components/icons";
+import { BookIcon, TargetIcon, TimerIcon } from "@/components/icons";
 import { StudyTimer } from "@/components/study-timer";
 import { apiFetch } from "@/lib/api";
 import { getDashboard, getSubjectProgress, type DashboardStats, type SubjectProgress } from "@/lib/student-api";

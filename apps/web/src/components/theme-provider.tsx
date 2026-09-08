@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { getPreferences, savePreferences, type Preferences } from "@/lib/student-api";
 
 type Theme = Preferences["theme"];
@@ -17,8 +17,13 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [theme, setThemeState] = useState<Theme>("system");
 
   useEffect(() => {
+    // localStorage doesn't exist during SSR, so theme always starts
+    // "system" server-side; reading it here (rather than a lazy useState
+    // initializer) is what keeps the client's first render matching that
+    // instead of mismatching on hydration.
     const local = window.localStorage.getItem("aprova-theme") as Theme | null;
     if (local === "light" || local === "dark" || local === "system") {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setThemeState(local);
       applyTheme(local);
     } else {
@@ -33,15 +38,18 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     }).catch(() => undefined);
   }, []);
 
-  const setTheme = (next: Theme) => {
+  const setTheme = useCallback((next: Theme) => {
     setThemeState(next);
     window.localStorage.setItem("aprova-theme", next);
     applyTheme(next);
     getPreferences().then((current) => savePreferences({ ...current, theme: next })).catch(() => undefined);
-  };
+  }, []);
 
-  const cycleTheme = () => setTheme(theme === "system" ? "light" : theme === "light" ? "dark" : "system");
-  const value = useMemo(() => ({ theme, setTheme, cycleTheme }), [theme]);
+  const cycleTheme = useCallback(() => {
+    setTheme(theme === "system" ? "light" : theme === "light" ? "dark" : "system");
+  }, [theme, setTheme]);
+
+  const value = useMemo(() => ({ theme, setTheme, cycleTheme }), [theme, setTheme, cycleTheme]);
   return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;
 }
 
