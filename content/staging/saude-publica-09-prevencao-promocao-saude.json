@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Saúde Pública",
+    "topic": "Prevenção e promoção da saúde",
+    "position": 9,
+    "source_section": "II.I",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC atualizada realizada; cobrança conceitual analisada, sem anexar ID ou gabarito não confirmado inequivocamente.",
+  "normative_references": [
+    {
+      "title": "Política Nacional de Promoção da Saúde",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/politica_nacional_promocao_saude_pnaps.pdf"
+    },
+    {
+      "title": "Atenção Primária à Saúde",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 9 — Prevenção e promoção da saúde",
+    "objective": "Dominar prevenção e promoção da saúde no SUS, distinguindo conceitos próximos e aplicações práticas.",
+    "content_markdown": "# Aula 9 — Prevenção e promoção da saúde\n\n## 1. Conceitos\nPrevenção reduz probabilidade, detecta precocemente ou limita danos de doenças e agravos. Promoção amplia capacidades, autonomia e condições favoráveis à vida, atuando também sobre determinantes sociais. São complementares, não sinônimos.\n\n## 2. Promoção da saúde\nInclui políticas saudáveis, ambientes favoráveis, ação comunitária, habilidades pessoais e reorientação dos serviços. Não se resume a aconselhar comportamento individual nem responsabilizar quem vive sob restrições sociais.\n\n## 3. Prevenção primordial\nEvita surgimento ou consolidação de fatores de risco na população, por exemplo políticas urbanas, alimentação adequada e ambientes livres de tabaco. Atua antes de o risco individual estar estabelecido.\n\n## 4. Prevenção primária\nAge antes da doença: vacinação, preservativo, saneamento e redução de exposição. Inclui promoção específica e proteção. Seu público pode ser população geral ou grupos sob risco.\n\n## 5. Prevenção secundária\nBusca detectar e tratar precocemente doença existente, frequentemente assintomática. Rastreamento é oferecido a população-alvo sem sintomas; investigação diagnóstica atende sinais, sintomas ou teste alterado. Rastrear sem evidência pode causar dano.\n\n## 6. Prevenção terciária\nReduz complicações, incapacidade e recorrência em doença estabelecida, com tratamento adequado, reabilitação e prevenção de sequelas. Não significa cuidado de terceiro nível hospitalar.\n\n## 7. Prevenção quaternária\nProtege contra intervenções desnecessárias, excessos diagnósticos e danos iatrogênicos. Inclui decisão compartilhada e uso criterioso de exames e tratamentos; não é negar cuidado necessário.\n\n## 8. Risco e população\nMedida individual de alto risco pode beneficiar quem mais precisa; estratégia populacional desloca distribuição do risco. Combinação costuma ser necessária. Informação deve apresentar benefícios, limites e possíveis danos.\n\n## 9. Equidade e participação\nAmbientes, renda, trabalho e acesso condicionam escolhas. Promoção efetiva envolve comunidade e ação intersetorial. Oferecer recomendação impossível sem enfrentar barreiras aumenta culpabilização.\n\nMetas preventivas devem ser acompanhadas por qualidade, alcance e possíveis danos. Uma cobertura média elevada pode esconder grupos excluídos; busca ativa e adequação do acesso precisam respeitar autonomia, confidencialidade e critérios técnicos.\n\n## 10. Prova\nAntes da doença: primária; detecção precoce: secundária; reduzir sequelas: terciária; evitar excesso: quaternária. Promoção atua sobre autonomia e condições de vida, podendo ocorrer em qualquer fase do cuidado.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-SP-PREV-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Vacinação é exemplo de prevenção:",
+        "options": [
+          {
+            "position": 1,
+            "body": "secundária.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "primária.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "terciária.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "quaternária.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "diagnóstica.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Age antes da doença específica.",
+        "topic_tags": [
+          "Prevenção e promoção da saúde",
+          "Primária"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PREV-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Rastreamento corresponde à prevenção:",
+        "options": [
+          {
+            "position": 1,
+            "body": "primária.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "secundária.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "terciária.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "quaternária.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "primordial.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Busca detecção precoce.",
+        "topic_tags": [
+          "Prevenção e promoção da saúde",
+          "Secundária"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PREV-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Reabilitação após sequela é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "primária.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "terciária.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "secundária.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "primordial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "rastreamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Reduz impacto de condição estabelecida.",
+        "topic_tags": [
+          "Prevenção e promoção da saúde",
+          "Terciária"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PREV-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Evitar exame desnecessário expressa prevenção:",
+        "options": [
+          {
+            "position": 1,
+            "body": "primária.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "quaternária.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "secundária.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "terciária.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "primordial apenas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Previne dano por excesso de intervenção.",
+        "topic_tags": [
+          "Prevenção e promoção da saúde",
+          "Quaternária"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PREV-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Promoção da saúde atua:",
+        "options": [
+          {
+            "position": 1,
+            "body": "só em doença.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "sobre autonomia e condições de vida.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apenas em hospital.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente por palestra.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sem participação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Seu alcance supera prevenção específica.",
+        "topic_tags": [
+          "Prevenção e promoção da saúde",
+          "Promoção"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PREV-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Rastreamento dirige-se em regra a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "pessoa sintomática.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "população-alvo sem sintomas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "caso confirmado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas internado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "qualquer pessoa sem critério.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sintomas pedem investigação, não rastreamento.",
+        "topic_tags": [
+          "Prevenção e promoção da saúde",
+          "Rastreamento"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PREV-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Prevenção primordial busca:",
+        "options": [
+          {
+            "position": 1,
+            "body": "tratar sequela.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "evitar formação de fatores de risco.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "confirmar diagnóstico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "reabilitar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reduzir iatrogenia apenas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Age sobre condições anteriores ao risco instalado.",
+        "topic_tags": [
+          "Prevenção e promoção da saúde",
+          "Primordial"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PREV-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Campanha que culpa indivíduos e ignora barreiras:",
+        "options": [
+          {
+            "position": 1,
+            "body": "promove equidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "é limitada e pode reforçar estigma.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "resolve determinantes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "garante autonomia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é intersetorial.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Condições de vida moldam possibilidades.",
+        "topic_tags": [
+          "Prevenção e promoção da saúde",
+          "Equidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PREV-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Prevenção terciária:",
+        "options": [
+          {
+            "position": 1,
+            "body": "equivale ao nível terciário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "refere-se à fase da doença, não ao local do serviço.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "ocorre só em UTI.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é sempre vacinação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é rastreamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Níveis preventivos não são níveis assistenciais.",
+        "topic_tags": [
+          "Prevenção e promoção da saúde",
+          "Pegadinha"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PREV-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "A relação correta é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "promoção e prevenção são idênticas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "são complementares, com promoção mais ampla.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "promoção ocorre só antes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "prevenção ignora risco.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "promoção dispensa evidência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Promoção atua amplamente e prevenção em riscos/doenças.",
+        "topic_tags": [
+          "Prevenção e promoção da saúde",
+          "Síntese"
+        ]
+      }
+    ]
+  }
+}
