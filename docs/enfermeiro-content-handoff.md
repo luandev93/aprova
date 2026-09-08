@@ -87,42 +87,73 @@ produtos/módulos comerciais distintos sem triplicar aulas e questões.
 | Saúde Pública | 15 | 30% |
 | **Total** | **50** | **100%** |
 
-## Cobertura
+## Cobertura real do edital
 
-| Disciplina | Tópicos | Situação |
-|---|---:|---|
-| Língua Portuguesa | 3 | pendente |
-| Legislação em Saúde | 10 | pendente |
-| Conhecimentos Profissionais — Enfermagem | 20 | pendente |
-| Saúde Pública | 15 | reutilizar aulas já validadas do ACS |
+O progresso é medido pelos **48 tópicos do edital**, não pela quantidade de
+arquivos novos.
 
-O currículo possui 48 tópicos. O trabalho novo corresponde a 33 aulas; as 15
-aulas de Saúde Pública são compartilháveis porque o conteúdo do edital é
-literalmente igual ao curso ACS.
+| Disciplina | Tópicos do edital | Cobertos | Pendentes | Estratégia |
+|---|---:|---:|---:|---|
+| Língua Portuguesa | 3 | 3 | 0 | reutilização + complemento |
+| Legislação em Saúde | 10 | 0 | 10 | base conceitual reutilizada + estudo normativo |
+| Conhecimentos Profissionais — Enfermagem | 20 | 0 | 20 | conteúdo específico novo |
+| Saúde Pública | 15 | 15 | 0 | reutilização integral do ACS |
+| **Total** | **48** | **18** | **30** | — |
 
-## Ordem de execução
+### Português
 
-1. Português — interpretação e análise textual;
-2. Português — redação oficial;
-3. Português — sintaxe;
-4. Legislação em Saúde, tópicos 1–10;
-5. Conhecimentos Profissionais — Enfermagem, tópicos 1–20;
-6. auditoria do reaproveitamento de Saúde Pública;
-7. geração e dry-run do manifesto schema v3;
-8. revisão editorial cruzada.
+- Interpretação e análise textual: aulas do ACS sobre interpretação, coerência,
+  coesão e gêneros, acrescidas do complemento de variedades linguísticas e
+  revisão integradora já criado;
+- Redação oficial: conteúdo novo já criado porque não existia no ACS;
+- Sintaxe: reutilização das aulas de concordância nominal e verbal, crase,
+  pontuação e regência nominal e verbal; nenhuma nova aula ampla de Sintaxe deve
+  ser criada.
 
-Cada aula deve possuir banco inicial de dez questões, cinco alternativas,
-gabarito único, explicação, dificuldade, tags e fontes. As disciplinas de 30%
-recebem prioridade de ampliação. Questões oficiais de terceiros são
-catalogadas por metadados sem reprodução integral quando houver restrição.
+### Legislação em Saúde
+
+A auditoria encontrou sobreposição conceitual com Atenção Primária,
+Humanização, Participação Social, Redes de Atenção e SUS. Contudo, as aulas do
+ACS não substituem a leitura sistemática das normas exigidas. As dez entradas
+legais permanecem pendentes como cobertura normativa, com reaproveitamento dos
+conceitos e das questões compatíveis.
+
+## Ordem de execução corrigida
+
+1. Legislação em Saúde, tópicos 1–10;
+2. Conhecimentos Profissionais — Enfermagem, tópicos 1–20;
+3. auditoria final dos vínculos compartilhados;
+4. geração e dry-run do manifesto compatível com a taxonomia;
+5. revisão editorial cruzada.
+
+Não criar Português 3 — Sintaxe: essa cobertura será composta pelas aulas
+granulares já existentes.
+
+Cada unidade nova deve possuir banco inicial de dez questões, cinco
+alternativas, gabarito único, explicação, dificuldade, tags e fontes. As
+disciplinas de 30% recebem prioridade de ampliação. Questões oficiais de
+terceiros são catalogadas por metadados sem reprodução integral quando houver
+restrição.
 
 ## Estado atual
 
 - currículo oficial criado e validado;
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
-- 48 tópicos numerados;
-- conteúdo novo: 2/33 aulas;
-- Saúde Pública reutilizável: 15/15 aulas existentes;\n- último tópico concluído: Português 2 — Redação oficial;\n- próximo tópico: Português 3 — Sintaxe;\n- validação do último staging: 10 questões, 5 alternativas por questão, gabarito único, IDs únicos, distribuição 3 fáceis/4 médias/3 difíceis;
+- cobertura: 18/48 tópicos do edital;
+- pendências: 10 tópicos de Legislação e 20 tópicos profissionais;
+- Português: 3/3 tópicos cobertos por reutilização e conteúdo complementar;
+- Saúde Pública: 15/15 tópicos cobertos por reutilização;
+- último conteúdo novo concluído: Português — Redação oficial;
+- próximo tópico: Legislação em Saúde 1 — Lei Federal nº 8.080/1990;
 - publicação: bloqueada;
-- deploy: bloqueado.\n\n## Commits deste workstream\n\n- `539c4589383fa73a3f23908f62a0972357c3636f` — currículo oficial de Enfermeiro;\n- `03729d0a1cfe3544bb451e7270ce357d86209dbf` — handoff editorial inicial;\n- `eb65334d42d53d461ccd87f9c1b5d86923103f1f` — guardrails entre branches;\n- `1a1867d4aeb3343d1466486498a33188c2bd03bc` — Português 1, interpretação e análise textual;\n- `7da57fc6440f6cac135a56ceec946fd2fa46be53` — atualização do handoff após Português 1;\n- `f6c7b9278b3459083abf6d0a5465b41c2a561e75` — Português 2, redação oficial.
+- deploy: bloqueado.
+
+## Commits deste workstream
+
+- `539c4589383fa73a3f23908f62a0972357c3636f` — currículo oficial de Enfermeiro;
+- `03729d0a1cfe3544bb451e7270ce357d86209dbf` — handoff editorial inicial;
+- `eb65334d42d53d461ccd87f9c1b5d86923103f1f` — guardrails entre branches;
+- `1a1867d4aeb3343d1466486498a33188c2bd03bc` — Português: interpretação e análise textual;
+- `f6c7b9278b3459083abf6d0a5465b41c2a561e75` — Português: redação oficial;
+- `902f9ee41e971b3cd56e9a6cfc10381c6cabccf8` — mapa de reutilização e cobertura real.
