@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 import { ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
-import { submitStudyAnswer, type StudyAnswer, type StudyQuestion } from "@/lib/student-api";
+import type { MockExamAnswer, StudyAnswer, StudyQuestion } from "@/lib/student-api";
 
 /**
  * PULAR ≠ ERRAR: skipping is a distinct, explicit action from getting a
@@ -14,23 +14,57 @@ type AnswerState = "CORRETA" | "ERRADA" | "PULADA" | "NAO_RESPONDIDA";
 
 type Outcome = { state: AnswerState; selectedPosition: number | null; result: StudyAnswer | null };
 
-function initialOutcomes(questions: StudyQuestion[]): Record<string, Outcome> {
+// Skips are never persisted server-side (there's nothing to grade), so a
+// reload always forgets them — only confirmed answers rehydrate.
+function initialOutcomes(questions: StudyQuestion[], initialAnswers?: MockExamAnswer[]): Record<string, Outcome> {
   const out: Record<string, Outcome> = {};
   for (const question of questions) {
     out[question.id] = { state: "NAO_RESPONDIDA", selectedPosition: null, result: null };
   }
+  for (const a of initialAnswers ?? []) {
+    if (!out[a.question_id]) continue;
+    out[a.question_id] = {
+      state: a.correct ? "CORRETA" : "ERRADA",
+      selectedPosition: a.selected_position,
+      result: {
+        correct: a.correct,
+        selected_position: a.selected_position,
+        correct_option_position: a.correct_option_position,
+        explanation: a.explanation,
+      },
+    };
+  }
   return out;
 }
 
+export type QuestionCarouselProps = {
+  questions: StudyQuestion[];
+  /** Grades one answer server-side — the carousel never decides correctness itself. */
+  onAnswer: (question: StudyQuestion, position: number) => Promise<StudyAnswer>;
+  /** Panel heading — "Questões da aula" by default, override for other contexts (e.g. a simulado). */
+  title?: string;
+  /**
+   * Called when the student clicks "Concluir revisão" on the last
+   * question, instead of showing the built-in local summary. Use this
+   * when the caller has its own (e.g. server-computed) results view —
+   * a mock exam submits and shows a per-subject breakdown, which the
+   * generic local tally here can't reflect.
+   */
+  onComplete?: () => void;
+  /** Already-recorded answers to rehydrate on mount — resumes an in-progress mock exam after a reload. */
+  initialAnswers?: MockExamAnswer[];
+};
+
 /**
  * One question at a time instead of a stacked list — the discipline/topic
- * doesn't page students through a wall of questions. Answering grades
- * server-side via submitStudyAnswer (never decided client-side), and a
- * confirmed answer locks: it can't be silently changed after correction.
+ * doesn't page students through a wall of questions. Grading is delegated
+ * to the caller via onAnswer (lesson study and mock exams grade through
+ * different endpoints), and a confirmed answer locks: it can't be silently
+ * changed after correction.
  */
-export function QuestionCarousel({ courseId, questions }: { courseId: string; questions: StudyQuestion[] }) {
+export function QuestionCarousel({ questions, onAnswer, title = "Questões da aula", onComplete, initialAnswers }: QuestionCarouselProps) {
   const [index, setIndex] = useState(0);
-  const [outcomes, setOutcomes] = useState<Record<string, Outcome>>(() => initialOutcomes(questions));
+  const [outcomes, setOutcomes] = useState<Record<string, Outcome>>(() => initialOutcomes(questions, initialAnswers));
   const [pending, setPending] = useState<number | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
@@ -74,7 +108,7 @@ export function QuestionCarousel({ courseId, questions }: { courseId: string; qu
     setSubmitting(true);
     setError("");
     try {
-      const result = await submitStudyAnswer(courseId, question.id, pending);
+      const result = await onAnswer(question, pending);
       setOutcomes((prev) => ({
         ...prev,
         [question.id]: { state: result.correct ? "CORRETA" : "ERRADA", selectedPosition: pending, result },
@@ -97,7 +131,7 @@ export function QuestionCarousel({ courseId, questions }: { courseId: string; qu
   return (
     <div className="panel" style={{ marginTop: 16 }}>
       <div className="panel-title">
-        <h2>Questões da aula</h2>
+        <h2>{title}</h2>
         <span>
           Questão {index + 1} de {questions.length}
         </span>
@@ -214,7 +248,7 @@ export function QuestionCarousel({ courseId, questions }: { courseId: string; qu
             </button>
           )}
           {isLast && (
-            <button type="button" className="btn-primary" onClick={() => setFinished(true)}>
+            <button type="button" className="btn-primary" onClick={onComplete ?? (() => setFinished(true))}>
               Concluir revisão
             </button>
           )}
