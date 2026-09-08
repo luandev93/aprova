@@ -35,6 +35,12 @@ type studentSubjectProgress struct {
 	TotalLessons     int       `json:"total_lessons"`
 	CompletedLessons int       `json:"completed_lessons"`
 	RemainingLessons int       `json:"remaining_lessons"`
+	// CorrectAnswers/WrongAnswers count distinct questions of this subject
+	// by their latest attempt (a retried question only counts once, as
+	// whatever it resolved to most recently) — a simple per-subject
+	// performance signal, not the full per-topic adaptive diagnostic.
+	CorrectAnswers int `json:"correct_answers"`
+	WrongAnswers   int `json:"wrong_answers"`
 }
 type studentPreferences struct {
 	Theme     string `json:"theme"`
@@ -90,7 +96,28 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 			writeError(w, http.StatusUnauthorized, "unauthenticated")
 			return
 		}
-		rows, err := pool.Query(req.Context(), `SELECT s.id,s.title,s.position,COUNT(DISTINCT l.id),COUNT(DISTINCT ulp.lesson_id) FROM users u JOIN user_modules um ON um.user_id=u.id JOIN modules m ON m.id=um.module_id AND m.is_active=true JOIN courses c ON c.module_id=m.id AND c.is_published=true JOIN subjects s ON s.course_id=c.id JOIN lessons l ON l.subject_id=s.id LEFT JOIN user_lesson_progress ulp ON ulp.user_id=u.id AND ulp.lesson_id=l.id WHERE u.firebase_uid=$1 GROUP BY s.id,s.title,s.position ORDER BY s.position ASC,s.created_at ASC`, user.UID)
+		rows, err := pool.Query(req.Context(), `
+			SELECT s.id, s.title, s.position,
+				COUNT(DISTINCT l.id),
+				COUNT(DISTINCT ulp.lesson_id),
+				COUNT(DISTINCT CASE WHEN latest.is_correct = true THEN latest.question_id END),
+				COUNT(DISTINCT CASE WHEN latest.is_correct = false THEN latest.question_id END)
+			FROM users u
+			JOIN user_modules um ON um.user_id = u.id
+			JOIN modules m ON m.id = um.module_id AND m.is_active = true
+			JOIN courses c ON c.module_id = m.id AND c.is_published = true
+			JOIN subjects s ON s.course_id = c.id
+			JOIN lessons l ON l.subject_id = s.id
+			LEFT JOIN user_lesson_progress ulp ON ulp.user_id = u.id AND ulp.lesson_id = l.id
+			LEFT JOIN questions q ON q.subject_id = s.id
+			LEFT JOIN LATERAL (
+				SELECT question_id, is_correct FROM user_question_attempts
+				WHERE user_id = u.id AND question_id = q.id
+				ORDER BY answered_at DESC LIMIT 1
+			) latest ON q.id IS NOT NULL
+			WHERE u.firebase_uid = $1
+			GROUP BY s.id, s.title, s.position
+			ORDER BY s.position ASC, s.created_at ASC`, user.UID)
 		if err != nil {
 			writeError(w, http.StatusInternalServerError, "get student progress")
 			return
@@ -99,7 +126,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		out := make([]studentSubjectProgress, 0)
 		for rows.Next() {
 			var item studentSubjectProgress
-			if err := rows.Scan(&item.ID, &item.Title, &item.Position, &item.TotalLessons, &item.CompletedLessons); err != nil {
+			if err := rows.Scan(&item.ID, &item.Title, &item.Position, &item.TotalLessons, &item.CompletedLessons, &item.CorrectAnswers, &item.WrongAnswers); err != nil {
 				writeError(w, http.StatusInternalServerError, "decode student progress")
 				return
 			}
