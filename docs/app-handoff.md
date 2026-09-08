@@ -164,14 +164,23 @@ alterar a arquitetura ou os fluxos de UX aprovados:
 Pendências encontradas, mantidas fora deste bloco para evitar mudanças sem
 cobertura suficiente:
 
-- consolidar as rotas administrativas duplicadas `/admin/access` e
-  `/admin/acesso` depois de confirmar todos os links;
-- substituir confirmações/destruições diretas do admin por diálogo acessível e
-  testar os fluxos de exclusão;
-- executar `npm run lint` e `npm run build` em checkout com dependências
-  instaladas antes do release;
-- validar navegação autenticada, estados vazios e persistência de preferências
-  em teste de ponta a ponta.
+- [x] consolidar as rotas administrativas duplicadas `/admin/access` e
+  `/admin/acesso` — `/admin/access` só ela ficou, com o conteúdo mais
+  recente (que estava, sem querer, na rota não linkada) e importando de
+  `admin-api.ts`, o cliente que todo o resto do admin já usa;
+- [x] substituir confirmações/destruições diretas do admin por diálogo
+  acessível — `ConfirmDialog` (`<dialog>` nativo) cobre exclusão de curso,
+  disciplina, questão e plano; nenhuma delas apagava nada sem confirmação
+  antes disso;
+- [x] executar `npm run lint` e `npm run build` de verdade — feito em toda
+  sessão de continuação; os 8 erros de `react-hooks/set-state-in-effect`
+  pré-existentes (não causados por este trabalho) foram corrigidos ou, nos
+  casos legítimos de leitura client-only (relógio, tema, localStorage,
+  matchMedia), documentados com supressão pontual em vez de forçados a
+  desaparecer de um jeito que quebraria a hidratação;
+- [ ] validar navegação autenticada, estados vazios e persistência de
+  preferências em teste de ponta a ponta (continua exigindo Firebase real —
+  ver pendência de credenciais).
 
 ## Identidade visual e assets
 
@@ -285,9 +294,11 @@ primeira camada; o módulo completo ainda não está pronto.
 - [x] Implementar domínio/API/execução real de simulados e conectar os filtros
       (peso oficial do edital, modo por matéria, revisão de erros — ver seção
       "Carrossel de questões e simulados").
-- [ ] Popular `subjects.exam_weight_percent` com os pesos reais do edital ACS
-      (20/20/30/30) via `PUT .../exam-weight` — o simulado completo já
-      funciona, mas com pesos iguais até isso ser feito.
+- [x] Popular `subjects.exam_weight_percent` com os pesos reais do edital ACS
+      (20/20/30/30) — migration `000010_acs_exam_weights`, casada por
+      slug/título com `content/acs-trindade-pe-2026-curriculum.json`. Ainda
+      não aplicada em produção (migrations só rodam com autorização
+      expressa).
 - [ ] Diagnóstico adaptativo por tópico de verdade (o que existe hoje é um
       contador simples de certas/erradas por disciplina, não por tópico —
       falta ligar `curriculum_topics` a alguma lógica de cálculo/recomendação).
