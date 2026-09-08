@@ -45,6 +45,8 @@ O APROVA está hospedado no Google Cloud e com os serviços principais operacion
 | Educação, informação e equipe | 16–20 | atividades coletivas, registros, sistemas de informação, planejamento e atuação integrada |
 
 Cada tópico possui aula própria, dez questões autorais validadas, cinco alternativas, gabarito único, explicação, dificuldade e tags. A conclusão dos 20 tópicos representa a primeira camada integral da disciplina; a ampliação do banco e a revisão editorial cruzada continuam necessárias antes de o módulo ACS ser considerado pronto.
+
+Saúde Pública iniciou sua primeira camada com Atenção Primária à Saúde, determinantes sociais da saúde e epidemiologia básica. Esse núcleo cobre atributos da APS, equidade e condições de vida, incidência, prevalência, mortalidade, letalidade e interpretação de indicadores.
 - Questões oficiais são registradas por metadados, fonte e gabarito confirmado, sem reprodução integral; questões autorais possuem cinco alternativas, explicação, dificuldade e tags.
 - O staging não está publicado. O importador schema v3 já persiste taxonomia, proveniência, dificuldade e status de revisão; a importação definitiva permanece bloqueada até a conclusão editorial do módulo, validação da migration e autorização explícita.
 - O manifesto gerado de Português está em `content/generated/acs-trindade-pe-2026-portugues.schema-v3.json`; ele mantém o curso como rascunho e pode ser reproduzido por `node content/tools/build-portuguese-manifest.mjs`.
@@ -65,7 +67,7 @@ O módulo **não é considerado pronto** apenas porque uma disciplina ou um mani
 | Língua Portuguesa | 10/50 | 14 tópicos, 14 aulas e 140 questões na primeira camada robusta; ampliação do banco ainda prevista |
 | Informática | 10/50 | conteúdo integral ainda pendente |
 | Conhecimentos Profissionais — ACS | 15/50 | 20/20 tópicos, 20 aulas e 200 questões na primeira camada robusta; ampliação e revisão ainda previstas |
-| Saúde Pública | 15/50 | prioridade máxima; conteúdo integral ainda pendente |
+| Saúde Pública | 15/50 | 3 de 15 tópicos concluídos, com 3 aulas e 30 questões; prioridade máxima |
 
 Portanto, o módulo ACS permanece **em desenvolvimento** e não deve ser publicado.
 
@@ -186,7 +188,7 @@ Firebase Auth → autenticação de usuários
 ### Conteúdo
 
 - Língua Portuguesa possui a primeira camada robusta concluída em staging.
-- Conhecimentos Profissionais — ACS possui a primeira camada integral concluída. Avançar agora para Saúde Pública, que junto de Conhecimentos Profissionais representa 30 das 50 questões da prova.
+- Conhecimentos Profissionais — ACS possui a primeira camada integral concluída. Saúde Pública avançou pelos tópicos 1–3 (Atenção Primária, determinantes sociais e epidemiologia básica); o próximo tópico exato é Educação em saúde. As duas disciplinas representam 30 das 50 questões da prova.
 - Completar Informática e ampliar os bancos de todas as matérias além da camada inicial de dez questões por aula.
 - Fazer revisão editorial cruzada antes de considerar o módulo ACS concluído.
 
