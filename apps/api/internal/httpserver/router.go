@@ -31,8 +31,20 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 			rows,err:=pool.Query(req.Context(),`SELECT c.id,c.title,c.slug,c.description,c.is_published,c.created_at::text,c.updated_at::text FROM courses c JOIN modules m ON m.id=c.module_id AND m.is_active=true JOIN user_modules um ON um.module_id=m.id JOIN users u ON u.id=um.user_id WHERE c.is_published=true AND u.firebase_uid=$1 ORDER BY c.created_at DESC`,user.UID);if err!=nil{writeError(w,http.StatusInternalServerError,"list accessible courses");return};defer rows.Close();courses:=make([]studentCourse,0);for rows.Next(){var c studentCourse;if err:=rows.Scan(&c.ID,&c.Title,&c.Slug,&c.Description,&c.IsPublished,&c.CreatedAt,&c.UpdatedAt);err!=nil{writeError(w,http.StatusInternalServerError,"decode accessible courses");return};courses=append(courses,c)};if err:=rows.Err();err!=nil{writeError(w,http.StatusInternalServerError,"iterate accessible courses");return};writeJSON(w,http.StatusOK,courses)
 		})
 		r.Mount("/courses",courseStudyRouter(pool)); r.Mount("/student",studentExperienceRouter(pool))
-		r.Route("/admin",func(r chi.Router){r.Use(adminOnly);r.Mount("/courses",coursesRouter(pool,q));r.Mount("/plans",plansRouter(q));r.Mount("/subscriptions",subscriptionsRouter(q));r.Mount("/users/{userID}/subscription",userSubscriptionRouter(q));r.Mount("/access",accessRouter(pool))})
+		r.Route("/admin",func(r chi.Router){r.Use(adminOnly);r.Mount("/",adminRouter(pool,q))})
 	})
+	return r
+}
+
+// adminRouter is factored out so tests can exercise it directly, without the
+// adminOnly middleware that production traffic goes through.
+func adminRouter(pool *pgxpool.Pool, q *sqlc.Queries) chi.Router {
+	r := chi.NewRouter()
+	r.Mount("/courses", coursesRouter(pool, q))
+	r.Mount("/plans", plansRouter(q))
+	r.Mount("/subscriptions", subscriptionsRouter(q))
+	r.Mount("/users/{userID}/subscription", userSubscriptionRouter(q))
+	r.Mount("/access", accessRouter(pool))
 	return r
 }
 

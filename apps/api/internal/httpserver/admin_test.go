@@ -78,11 +78,27 @@ func TestAdminCourseCatalogCRUD(t *testing.T) {
 
 	admin := adminRouter(pool, q)
 
+	// A published course requires a module (courses_published_requires_module,
+	// migration 000004) but CreateCourseParams has no module_id field yet —
+	// the admin course-creation endpoint can't set one. Create unpublished
+	// via the API, then attach a module and publish directly, the same way
+	// migration 000004 seeds the existing "acs" module/course.
+	var moduleID string
+	if err := pool.QueryRow(context.Background(),
+		`INSERT INTO modules (name, slug) VALUES ($1, $2) RETURNING id`,
+		"Módulo de teste", fmt.Sprintf("test-module-%d", os.Getpid()),
+	).Scan(&moduleID); err != nil {
+		t.Fatalf("create test module: %v", err)
+	}
+	t.Cleanup(func() {
+		pool.Exec(context.Background(), `DELETE FROM modules WHERE id = $1`, moduleID)
+	})
+
 	code, course := doJSON(t, admin, http.MethodPost, "/courses", map[string]any{
 		"title":        "INSS 2026",
 		"slug":         fmt.Sprintf("inss-2026-%d", os.Getpid()),
 		"description":  "Preparatório para o INSS",
-		"is_published": true,
+		"is_published": false,
 	})
 	if code != http.StatusCreated {
 		t.Fatalf("create course: want 201, got %d (%v)", code, course)
@@ -91,6 +107,13 @@ func TestAdminCourseCatalogCRUD(t *testing.T) {
 	t.Cleanup(func() {
 		doJSON(t, admin, http.MethodDelete, "/courses/"+courseID, nil)
 	})
+
+	if _, err := pool.Exec(context.Background(),
+		`UPDATE courses SET module_id = $1, is_published = true WHERE id = $2`,
+		moduleID, courseID,
+	); err != nil {
+		t.Fatalf("attach module and publish test course: %v", err)
+	}
 
 	code, subject := doJSON(t, admin, http.MethodPost, "/courses/"+courseID+"/subjects", map[string]any{
 		"title":    "Direito Previdenciário",
