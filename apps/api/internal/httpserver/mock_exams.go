@@ -1,0 +1,680 @@
+package httpserver
+
+import (
+	"context"
+	"math/rand"
+	"net/http"
+	"sort"
+	"strconv"
+
+	"github.com/go-chi/chi/v5"
+	"github.com/google/uuid"
+	"github.com/jackc/pgx/v5"
+	"github.com/jackc/pgx/v5/pgxpool"
+
+	"github.com/luandev93/aprova/apps/api/internal/auth"
+)
+
+const (
+	mockExamModeComplete = "complete"
+	mockExamModeSubject  = "subject"
+	mockExamModeWrong    = "wrong"
+
+	mockExamMaxQuestions = 200
+)
+
+var mockExamDifficulties = map[string]bool{"FACIL": true, "MEDIO": true, "DIFICIL": true}
+
+type mockExamQuestionOut struct {
+	ID        uuid.UUID             `json:"id"`
+	SubjectID uuid.UUID             `json:"subject_id"`
+	Statement string                `json:"statement"`
+	Options   []studyQuestionOption `json:"options"`
+}
+
+type mockExamAnswerOut struct {
+	QuestionID            uuid.UUID `json:"question_id"`
+	SelectedPosition      int32     `json:"selected_position"`
+	Correct               bool      `json:"correct"`
+	CorrectOptionPosition int32     `json:"correct_option_position"`
+	Explanation           string    `json:"explanation"`
+}
+
+type mockExamSubjectResult struct {
+	SubjectID    uuid.UUID `json:"subject_id"`
+	SubjectTitle string    `json:"subject_title"`
+	Total        int       `json:"total"`
+	Correct      int       `json:"correct"`
+	Wrong        int       `json:"wrong"`
+}
+
+type mockExamResult struct {
+	Total      int                     `json:"total"`
+	Correct    int                     `json:"correct"`
+	Wrong      int                     `json:"wrong"`
+	Unanswered int                     `json:"unanswered"`
+	BySubject  []mockExamSubjectResult `json:"by_subject"`
+}
+
+type mockExamOut struct {
+	ID              uuid.UUID             `json:"id"`
+	CourseID        uuid.UUID             `json:"course_id"`
+	Mode            string                `json:"mode"`
+	QuestionCount   int                   `json:"question_count"`
+	DurationMinutes *int32                `json:"duration_minutes"`
+	SubmittedAt     *string               `json:"submitted_at"`
+	Questions       []mockExamQuestionOut `json:"questions"`
+	Answers         []mockExamAnswerOut   `json:"answers"`
+	Result          *mockExamResult       `json:"result"`
+}
+
+// mockExamsRouter is mounted at /api/student/mock-exams. It generates,
+// serves, grades and finalizes simulados: "complete" honors each subject's
+// official edital weight (subjects.exam_weight_percent), "subject" draws
+// only from one subject, "wrong" reuses questions the student previously
+// missed. Grading is always server-side, same discipline as course_study.go.
+func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
+	r := chi.NewRouter()
+
+	r.Post("/", func(w http.ResponseWriter, req *http.Request) {
+		user, ok := auth.UserFromContext(req.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
+
+		var input struct {
+			CourseID        string  `json:"course_id"`
+			Mode            string  `json:"mode"`
+			SubjectID       *string `json:"subject_id"`
+			Difficulty      *string `json:"difficulty"`
+			Quantity        int     `json:"quantity"`
+			DurationMinutes *int32  `json:"duration_minutes"`
+		}
+		if err := decodeJSON(req, &input); err != nil {
+			writeError(w, http.StatusBadRequest, "invalid body")
+			return
+		}
+
+		courseID, err := uuid.Parse(input.CourseID)
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid course id")
+			return
+		}
+		if input.Mode != mockExamModeComplete && input.Mode != mockExamModeSubject && input.Mode != mockExamModeWrong {
+			writeError(w, http.StatusBadRequest, "mode must be complete, subject or wrong")
+			return
+		}
+		if input.Quantity < 1 || input.Quantity > mockExamMaxQuestions {
+			writeError(w, http.StatusBadRequest, "quantity out of range")
+			return
+		}
+		if input.Difficulty != nil && *input.Difficulty != "" && !mockExamDifficulties[*input.Difficulty] {
+			writeError(w, http.StatusBadRequest, "invalid difficulty")
+			return
+		}
+		difficulty := input.Difficulty
+		if difficulty != nil && *difficulty == "" {
+			difficulty = nil
+		}
+
+		var subjectFilter *uuid.UUID
+		if input.SubjectID != nil && *input.SubjectID != "" {
+			id, err := uuid.Parse(*input.SubjectID)
+			if err != nil {
+				writeError(w, http.StatusBadRequest, "invalid subject id")
+				return
+			}
+			subjectFilter = &id
+		}
+		if input.Mode == mockExamModeSubject && subjectFilter == nil {
+			writeError(w, http.StatusBadRequest, "subject_id is required for mode=subject")
+			return
+		}
+
+		var userID uuid.UUID
+		if err := pool.QueryRow(req.Context(), "SELECT id FROM users WHERE firebase_uid = $1", user.UID).Scan(&userID); err != nil {
+			writeError(w, http.StatusInternalServerError, "get user")
+			return
+		}
+
+		// Course must be published and covered by a module the student has
+		// access to — same entitlement check as everywhere else in the
+		// student-facing API.
+		var courseOK bool
+		if err := pool.QueryRow(req.Context(), `
+			SELECT EXISTS(
+				SELECT 1 FROM courses c
+				JOIN modules m ON m.id = c.module_id AND m.is_active = true
+				JOIN user_modules um ON um.module_id = m.id
+				WHERE c.id = $1 AND c.is_published = true AND um.user_id = $2
+			)`, courseID, userID).Scan(&courseOK); err != nil || !courseOK {
+			writeError(w, http.StatusNotFound, "course not found")
+			return
+		}
+
+		if subjectFilter != nil {
+			var subjectOK bool
+			if err := pool.QueryRow(req.Context(),
+				`SELECT EXISTS(SELECT 1 FROM subjects WHERE id = $1 AND course_id = $2)`,
+				*subjectFilter, courseID).Scan(&subjectOK); err != nil || !subjectOK {
+				writeError(w, http.StatusBadRequest, "subject does not belong to this course")
+				return
+			}
+		}
+
+		type selected struct {
+			questionID uuid.UUID
+			subjectID  uuid.UUID
+		}
+		var picks []selected
+
+		switch input.Mode {
+		case mockExamModeComplete:
+			rows, err := pool.Query(req.Context(),
+				`SELECT id, exam_weight_percent FROM subjects WHERE course_id = $1 ORDER BY position ASC, created_at ASC`,
+				courseID)
+			if err != nil {
+				writeError(w, http.StatusInternalServerError, "list subjects")
+				return
+			}
+			var weights []subjectWeight
+			for rows.Next() {
+				var sw subjectWeight
+				if err := rows.Scan(&sw.SubjectID, &sw.Percent); err != nil {
+					rows.Close()
+					writeError(w, http.StatusInternalServerError, "decode subjects")
+					return
+				}
+				weights = append(weights, sw)
+			}
+			rows.Close()
+			if len(weights) == 0 {
+				writeError(w, http.StatusBadRequest, "course has no subjects")
+				return
+			}
+
+			targets := distributeQuestionCounts(weights, input.Quantity)
+			for _, sw := range weights {
+				target := targets[sw.SubjectID]
+				if target == 0 {
+					continue
+				}
+				ids, err := selectRandomQuestionIDs(req.Context(), pool, sw.SubjectID, difficulty, target)
+				if err != nil {
+					writeError(w, http.StatusInternalServerError, "select questions")
+					return
+				}
+				for _, id := range ids {
+					picks = append(picks, selected{questionID: id, subjectID: sw.SubjectID})
+				}
+			}
+
+		case mockExamModeSubject:
+			ids, err := selectRandomQuestionIDs(req.Context(), pool, *subjectFilter, difficulty, input.Quantity)
+			if err != nil {
+				writeError(w, http.StatusInternalServerError, "select questions")
+				return
+			}
+			for _, id := range ids {
+				picks = append(picks, selected{questionID: id, subjectID: *subjectFilter})
+			}
+
+		case mockExamModeWrong:
+			query := `
+				SELECT q.id, q.subject_id
+				FROM questions q
+				JOIN subjects s ON s.id = q.subject_id AND s.course_id = $1
+				JOIN LATERAL (
+					SELECT is_correct FROM user_question_attempts
+					WHERE user_id = $2 AND question_id = q.id
+					ORDER BY answered_at DESC LIMIT 1
+				) latest ON true
+				WHERE latest.is_correct = false`
+			args := []any{courseID, userID}
+			if subjectFilter != nil {
+				args = append(args, *subjectFilter)
+				query += ` AND s.id = $` + strconv.Itoa(len(args))
+			}
+			if difficulty != nil {
+				args = append(args, *difficulty)
+				query += ` AND q.difficulty = $` + strconv.Itoa(len(args))
+			}
+			args = append(args, input.Quantity)
+			query += ` ORDER BY random() LIMIT $` + strconv.Itoa(len(args))
+
+			rows, err := pool.Query(req.Context(), query, args...)
+			if err != nil {
+				writeError(w, http.StatusInternalServerError, "select wrong questions")
+				return
+			}
+			for rows.Next() {
+				var s selected
+				if err := rows.Scan(&s.questionID, &s.subjectID); err != nil {
+					rows.Close()
+					writeError(w, http.StatusInternalServerError, "decode wrong questions")
+					return
+				}
+				picks = append(picks, s)
+			}
+			rows.Close()
+		}
+
+		if len(picks) == 0 {
+			writeError(w, http.StatusBadRequest, "no questions available for the requested filters")
+			return
+		}
+
+		rand.Shuffle(len(picks), func(i, j int) { picks[i], picks[j] = picks[j], picks[i] })
+
+		tx, err := pool.Begin(req.Context())
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "start transaction")
+			return
+		}
+		defer tx.Rollback(req.Context())
+
+		var examID uuid.UUID
+		if err := tx.QueryRow(req.Context(), `
+			INSERT INTO mock_exams (user_id, course_id, mode, subject_id, difficulty, question_count, duration_minutes)
+			VALUES ($1, $2, $3, $4, $5, $6, $7) RETURNING id`,
+			userID, courseID, input.Mode, subjectFilter, difficulty, len(picks), input.DurationMinutes,
+		).Scan(&examID); err != nil {
+			writeError(w, http.StatusInternalServerError, "create mock exam")
+			return
+		}
+
+		for i, p := range picks {
+			if _, err := tx.Exec(req.Context(), `
+				INSERT INTO mock_exam_questions (mock_exam_id, question_id, subject_id, position)
+				VALUES ($1, $2, $3, $4)`,
+				examID, p.questionID, p.subjectID, i+1,
+			); err != nil {
+				writeError(w, http.StatusInternalServerError, "save mock exam questions")
+				return
+			}
+		}
+
+		if err := tx.Commit(req.Context()); err != nil {
+			writeError(w, http.StatusInternalServerError, "commit mock exam")
+			return
+		}
+
+		out, err := loadMockExam(req.Context(), pool, examID, userID)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "load mock exam")
+			return
+		}
+		writeJSON(w, http.StatusCreated, out)
+	})
+
+	r.Route("/{examID}", func(r chi.Router) {
+		r.Get("/", func(w http.ResponseWriter, req *http.Request) {
+			user, ok := auth.UserFromContext(req.Context())
+			if !ok {
+				writeError(w, http.StatusUnauthorized, "unauthenticated")
+				return
+			}
+			examID, userID, err := resolveMockExamOwner(req, pool, user.UID)
+			if err != nil {
+				writeError(w, http.StatusNotFound, "mock exam not found")
+				return
+			}
+			out, err := loadMockExam(req.Context(), pool, examID, userID)
+			if err != nil {
+				writeError(w, http.StatusInternalServerError, "load mock exam")
+				return
+			}
+			writeJSON(w, http.StatusOK, out)
+		})
+
+		r.Post("/questions/{questionID}/answer", func(w http.ResponseWriter, req *http.Request) {
+			user, ok := auth.UserFromContext(req.Context())
+			if !ok {
+				writeError(w, http.StatusUnauthorized, "unauthenticated")
+				return
+			}
+			examID, userID, err := resolveMockExamOwner(req, pool, user.UID)
+			if err != nil {
+				writeError(w, http.StatusNotFound, "mock exam not found")
+				return
+			}
+			questionID, err := uuid.Parse(chi.URLParam(req, "questionID"))
+			if err != nil {
+				writeError(w, http.StatusBadRequest, "invalid question id")
+				return
+			}
+
+			var submitted bool
+			if err := pool.QueryRow(req.Context(), `SELECT submitted_at IS NOT NULL FROM mock_exams WHERE id = $1`, examID).Scan(&submitted); err != nil {
+				writeError(w, http.StatusInternalServerError, "get mock exam")
+				return
+			}
+			if submitted {
+				writeError(w, http.StatusConflict, "mock exam already submitted")
+				return
+			}
+
+			var belongs bool
+			if err := pool.QueryRow(req.Context(),
+				`SELECT EXISTS(SELECT 1 FROM mock_exam_questions WHERE mock_exam_id = $1 AND question_id = $2)`,
+				examID, questionID).Scan(&belongs); err != nil || !belongs {
+				writeError(w, http.StatusNotFound, "question not in this mock exam")
+				return
+			}
+
+			var input studyAnswerInput
+			if err := decodeJSON(req, &input); err != nil {
+				writeError(w, http.StatusBadRequest, "invalid body")
+				return
+			}
+			if input.OptionPosition < 1 || input.OptionPosition > 5 {
+				writeError(w, http.StatusBadRequest, "option_position must be between 1 and 5")
+				return
+			}
+
+			var correctPosition int32
+			var explanation string
+			if err := pool.QueryRow(req.Context(), `
+				SELECT qo.position, q.explanation
+				FROM questions q
+				JOIN question_options qo ON qo.question_id = q.id AND qo.is_correct = true
+				WHERE q.id = $1 LIMIT 1`, questionID,
+			).Scan(&correctPosition, &explanation); err != nil {
+				writeError(w, http.StatusInternalServerError, "check answer")
+				return
+			}
+
+			correct := input.OptionPosition == correctPosition
+			if _, err := pool.Exec(req.Context(), `
+				INSERT INTO user_question_attempts (user_id, question_id, selected_position, is_correct, mock_exam_id)
+				VALUES ($1, $2, $3, $4, $5)`,
+				userID, questionID, input.OptionPosition, correct, examID,
+			); err != nil {
+				writeError(w, http.StatusInternalServerError, "record answer")
+				return
+			}
+
+			writeJSON(w, http.StatusOK, studyAnswerResponse{
+				Correct: correct, SelectedPosition: input.OptionPosition,
+				CorrectOptionPosition: correctPosition, Explanation: explanation,
+			})
+		})
+
+		r.Post("/submit", func(w http.ResponseWriter, req *http.Request) {
+			user, ok := auth.UserFromContext(req.Context())
+			if !ok {
+				writeError(w, http.StatusUnauthorized, "unauthenticated")
+				return
+			}
+			examID, _, err := resolveMockExamOwner(req, pool, user.UID)
+			if err != nil {
+				writeError(w, http.StatusNotFound, "mock exam not found")
+				return
+			}
+
+			tag, err := pool.Exec(req.Context(),
+				`UPDATE mock_exams SET submitted_at = now() WHERE id = $1 AND submitted_at IS NULL`, examID)
+			if err != nil {
+				writeError(w, http.StatusInternalServerError, "submit mock exam")
+				return
+			}
+			if tag.RowsAffected() == 0 {
+				writeError(w, http.StatusConflict, "mock exam already submitted")
+				return
+			}
+
+			result, err := computeMockExamResult(req.Context(), pool, examID)
+			if err != nil {
+				writeError(w, http.StatusInternalServerError, "compute result")
+				return
+			}
+			writeJSON(w, http.StatusOK, result)
+		})
+	})
+
+	return r
+}
+
+type subjectWeight struct {
+	SubjectID uuid.UUID
+	Percent   *float64
+}
+
+// distributeQuestionCounts turns each subject's official edital weight into
+// a question count that sums exactly to quantity (largest-remainder
+// method). Subjects without a weight set yet share the percentage points
+// left over by the ones that do, equally, so a course can generate a
+// working (if not perfectly weighted) "simulado completo" before every
+// subject's weight has been curated.
+func distributeQuestionCounts(subjects []subjectWeight, quantity int) map[uuid.UUID]int {
+	var knownPercent float64
+	var unset []int
+	effective := make([]float64, len(subjects))
+	for i, s := range subjects {
+		if s.Percent != nil {
+			knownPercent += *s.Percent
+			effective[i] = *s.Percent
+		} else {
+			unset = append(unset, i)
+		}
+	}
+	if len(unset) > 0 {
+		remaining := 100 - knownPercent
+		if remaining < 0 {
+			remaining = 0
+		}
+		share := remaining / float64(len(unset))
+		for _, i := range unset {
+			effective[i] = share
+		}
+	}
+
+	var sumEffective float64
+	for _, e := range effective {
+		sumEffective += e
+	}
+	if sumEffective <= 0 {
+		for i := range effective {
+			effective[i] = 1
+		}
+		sumEffective = float64(len(effective))
+	}
+
+	type target struct {
+		index     int
+		floor     int
+		remainder float64
+	}
+	targets := make([]target, len(subjects))
+	assigned := 0
+	for i, e := range effective {
+		raw := e / sumEffective * float64(quantity)
+		floor := int(raw)
+		targets[i] = target{index: i, floor: floor, remainder: raw - float64(floor)}
+		assigned += floor
+	}
+	leftover := quantity - assigned
+	sort.SliceStable(targets, func(i, j int) bool { return targets[i].remainder > targets[j].remainder })
+
+	out := make(map[uuid.UUID]int, len(subjects))
+	for i, t := range targets {
+		count := t.floor
+		if i < leftover {
+			count++
+		}
+		out[subjects[t.index].SubjectID] = count
+	}
+	return out
+}
+
+func selectRandomQuestionIDs(ctx context.Context, pool *pgxpool.Pool, subjectID uuid.UUID, difficulty *string, limit int) ([]uuid.UUID, error) {
+	if limit <= 0 {
+		return nil, nil
+	}
+	query := `SELECT id FROM questions WHERE subject_id = $1`
+	args := []any{subjectID}
+	if difficulty != nil {
+		args = append(args, *difficulty)
+		query += ` AND difficulty = $` + strconv.Itoa(len(args))
+	}
+	args = append(args, limit)
+	query += ` ORDER BY random() LIMIT $` + strconv.Itoa(len(args))
+
+	rows, err := pool.Query(ctx, query, args...)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	var ids []uuid.UUID
+	for rows.Next() {
+		var id uuid.UUID
+		if err := rows.Scan(&id); err != nil {
+			return nil, err
+		}
+		ids = append(ids, id)
+	}
+	return ids, rows.Err()
+}
+
+// resolveMockExamOwner parses {examID} from the request, resolves the
+// caller's internal user id, and confirms the exam belongs to them —
+// students can only ever see or act on their own mock exams.
+func resolveMockExamOwner(req *http.Request, pool *pgxpool.Pool, firebaseUID string) (examID, userID uuid.UUID, err error) {
+	examID, err = uuid.Parse(chi.URLParam(req, "examID"))
+	if err != nil {
+		return uuid.UUID{}, uuid.UUID{}, err
+	}
+	if err := pool.QueryRow(req.Context(), "SELECT id FROM users WHERE firebase_uid = $1", firebaseUID).Scan(&userID); err != nil {
+		return uuid.UUID{}, uuid.UUID{}, err
+	}
+	var owned bool
+	if err := pool.QueryRow(req.Context(), `SELECT EXISTS(SELECT 1 FROM mock_exams WHERE id = $1 AND user_id = $2)`, examID, userID).Scan(&owned); err != nil {
+		return uuid.UUID{}, uuid.UUID{}, err
+	}
+	if !owned {
+		return uuid.UUID{}, uuid.UUID{}, pgx.ErrNoRows
+	}
+	return examID, userID, nil
+}
+
+func loadMockExam(ctx context.Context, pool *pgxpool.Pool, examID, userID uuid.UUID) (mockExamOut, error) {
+	var out mockExamOut
+	var submittedAt *string
+	if err := pool.QueryRow(ctx, `
+		SELECT id, course_id, mode, question_count, duration_minutes, submitted_at::text
+		FROM mock_exams WHERE id = $1`, examID,
+	).Scan(&out.ID, &out.CourseID, &out.Mode, &out.QuestionCount, &out.DurationMinutes, &submittedAt); err != nil {
+		return mockExamOut{}, err
+	}
+	out.SubmittedAt = submittedAt
+
+	rows, err := pool.Query(ctx, `
+		SELECT meq.question_id, meq.subject_id, q.statement, qo.id, qo.body, qo.position
+		FROM mock_exam_questions meq
+		JOIN questions q ON q.id = meq.question_id
+		JOIN question_options qo ON qo.question_id = q.id
+		WHERE meq.mock_exam_id = $1
+		ORDER BY meq.position ASC, qo.position ASC`, examID)
+	if err != nil {
+		return mockExamOut{}, err
+	}
+	index := map[uuid.UUID]int{}
+	for rows.Next() {
+		var questionID, subjectID, optionID uuid.UUID
+		var statement, optionBody string
+		var optionPosition int32
+		if err := rows.Scan(&questionID, &subjectID, &statement, &optionID, &optionBody, &optionPosition); err != nil {
+			rows.Close()
+			return mockExamOut{}, err
+		}
+		i, exists := index[questionID]
+		if !exists {
+			out.Questions = append(out.Questions, mockExamQuestionOut{ID: questionID, SubjectID: subjectID, Statement: statement, Options: []studyQuestionOption{}})
+			i = len(out.Questions) - 1
+			index[questionID] = i
+		}
+		out.Questions[i].Options = append(out.Questions[i].Options, studyQuestionOption{ID: optionID, Body: optionBody, Position: optionPosition})
+	}
+	rows.Close()
+	if err := rows.Err(); err != nil {
+		return mockExamOut{}, err
+	}
+
+	answerRows, err := pool.Query(ctx, `
+		SELECT meq.question_id, latest.selected_position, latest.is_correct, q.explanation,
+			(SELECT position FROM question_options WHERE question_id = q.id AND is_correct = true)
+		FROM mock_exam_questions meq
+		JOIN questions q ON q.id = meq.question_id
+		JOIN LATERAL (
+			SELECT selected_position, is_correct FROM user_question_attempts
+			WHERE mock_exam_id = meq.mock_exam_id AND question_id = meq.question_id AND user_id = $2
+			ORDER BY answered_at DESC LIMIT 1
+		) latest ON true
+		WHERE meq.mock_exam_id = $1`, examID, userID)
+	if err != nil {
+		return mockExamOut{}, err
+	}
+	out.Answers = []mockExamAnswerOut{}
+	for answerRows.Next() {
+		var a mockExamAnswerOut
+		if err := answerRows.Scan(&a.QuestionID, &a.SelectedPosition, &a.Correct, &a.Explanation, &a.CorrectOptionPosition); err != nil {
+			answerRows.Close()
+			return mockExamOut{}, err
+		}
+		out.Answers = append(out.Answers, a)
+	}
+	answerRows.Close()
+	if err := answerRows.Err(); err != nil {
+		return mockExamOut{}, err
+	}
+
+	if out.SubmittedAt != nil {
+		result, err := computeMockExamResult(ctx, pool, examID)
+		if err != nil {
+			return mockExamOut{}, err
+		}
+		out.Result = &result
+	}
+
+	return out, nil
+}
+
+func computeMockExamResult(ctx context.Context, pool *pgxpool.Pool, examID uuid.UUID) (mockExamResult, error) {
+	rows, err := pool.Query(ctx, `
+		SELECT meq.subject_id, s.title, COUNT(*),
+			COUNT(*) FILTER (WHERE latest.is_correct = true),
+			COUNT(*) FILTER (WHERE latest.is_correct = false)
+		FROM mock_exam_questions meq
+		JOIN subjects s ON s.id = meq.subject_id
+		LEFT JOIN LATERAL (
+			SELECT is_correct FROM user_question_attempts
+			WHERE mock_exam_id = meq.mock_exam_id AND question_id = meq.question_id
+			ORDER BY answered_at DESC LIMIT 1
+		) latest ON true
+		WHERE meq.mock_exam_id = $1
+		GROUP BY meq.subject_id, s.title
+		ORDER BY s.title`, examID)
+	if err != nil {
+		return mockExamResult{}, err
+	}
+	defer rows.Close()
+
+	var result mockExamResult
+	result.BySubject = []mockExamSubjectResult{}
+	for rows.Next() {
+		var sr mockExamSubjectResult
+		if err := rows.Scan(&sr.SubjectID, &sr.SubjectTitle, &sr.Total, &sr.Correct, &sr.Wrong); err != nil {
+			return mockExamResult{}, err
+		}
+		result.BySubject = append(result.BySubject, sr)
+		result.Total += sr.Total
+		result.Correct += sr.Correct
+		result.Wrong += sr.Wrong
+	}
+	if err := rows.Err(); err != nil {
+		return mockExamResult{}, err
+	}
+	result.Unanswered = result.Total - result.Correct - result.Wrong
+	return result, nil
+}

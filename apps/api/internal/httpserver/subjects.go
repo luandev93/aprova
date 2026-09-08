@@ -127,6 +127,44 @@ func subjectsRouter(pool *pgxpool.Pool, q *sqlc.Queries) chi.Router {
 			w.WriteHeader(http.StatusNoContent)
 		})
 
+		// exam-weight sets the official edital weight (%) this subject
+		// contributes to a "simulado completo" for its course. Not part of
+		// sqlc's generated Subject CRUD (that predates the mock-exam work),
+		// so it's a small raw-SQL addition rather than a schema-wide
+		// regeneration.
+		r.Put("/exam-weight", func(w http.ResponseWriter, r *http.Request) {
+			id, err := pathUUID(r, "subjectID")
+			if err != nil {
+				writeError(w, http.StatusBadRequest, "invalid subject id")
+				return
+			}
+
+			var body struct {
+				Percent *float64 `json:"percent"`
+			}
+			if err := decodeJSON(r, &body); err != nil {
+				writeError(w, http.StatusBadRequest, "invalid body")
+				return
+			}
+			if body.Percent != nil && (*body.Percent <= 0 || *body.Percent > 100) {
+				writeError(w, http.StatusBadRequest, "percent must be between 0 and 100")
+				return
+			}
+
+			tag, err := pool.Exec(r.Context(),
+				`UPDATE subjects SET exam_weight_percent = $1, updated_at = now() WHERE id = $2`,
+				body.Percent, id)
+			if err != nil {
+				writeError(w, http.StatusBadRequest, "update exam weight")
+				return
+			}
+			if tag.RowsAffected() == 0 {
+				writeError(w, http.StatusNotFound, "subject not found")
+				return
+			}
+			writeJSON(w, http.StatusOK, map[string]any{"id": id, "exam_weight_percent": body.Percent})
+		})
+
 		r.Mount("/questions", questionsRouter(pool, q))
 	})
 

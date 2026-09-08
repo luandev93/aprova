@@ -1,0 +1,419 @@
+package httpserver
+
+import (
+	"bytes"
+	"context"
+	"encoding/json"
+	"fmt"
+	"net/http"
+	"net/http/httptest"
+	"os"
+	"testing"
+
+	"github.com/google/uuid"
+	"github.com/jackc/pgx/v5/pgxpool"
+
+	"github.com/luandev93/aprova/apps/api/internal/auth"
+	"github.com/luandev93/aprova/apps/api/internal/db/sqlc"
+)
+
+// mockExamFixture is a published course with 4 subjects (weighted 20/20/30/30,
+// matching the ACS edital table) each carrying 5 questions, granted to a
+// fresh test user via a fresh module.
+type mockExamFixture struct {
+	firebaseUID string
+	userID      uuid.UUID
+	courseID    uuid.UUID
+	subjects    []mockExamFixtureSubject
+}
+
+type mockExamFixtureSubject struct {
+	id         uuid.UUID
+	weight     float64
+	questionID []uuid.UUID // 5 questions, correct option always position 1
+}
+
+func seedMockExamFixture(t *testing.T, pool *pgxpool.Pool, admin http.Handler) mockExamFixture {
+	t.Helper()
+	ctx := context.Background()
+	pid := os.Getpid()
+
+	firebaseUID := fmt.Sprintf("mock-exam-uid-%d", pid)
+	var userID uuid.UUID
+	if err := pool.QueryRow(ctx,
+		`INSERT INTO users (firebase_uid, email) VALUES ($1, $2) RETURNING id`,
+		firebaseUID, fmt.Sprintf("mock-exam-%d@example.com", pid),
+	).Scan(&userID); err != nil {
+		t.Fatalf("seed user: %v", err)
+	}
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM users WHERE id = $1`, userID) })
+
+	var moduleID uuid.UUID
+	if err := pool.QueryRow(ctx,
+		`INSERT INTO modules (name, slug) VALUES ($1, $2) RETURNING id`,
+		"Módulo teste simulado", fmt.Sprintf("mock-exam-module-%d", pid),
+	).Scan(&moduleID); err != nil {
+		t.Fatalf("seed module: %v", err)
+	}
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM modules WHERE id = $1`, moduleID) })
+
+	if _, err := pool.Exec(ctx, `INSERT INTO user_modules (user_id, module_id) VALUES ($1, $2)`, userID, moduleID); err != nil {
+		t.Fatalf("grant module: %v", err)
+	}
+
+	code, course := doJSON(t, admin, http.MethodPost, "/courses", map[string]any{
+		"title":        "Curso simulado",
+		"slug":         fmt.Sprintf("mock-exam-course-%d", pid),
+		"description":  "",
+		"is_published": false,
+	})
+	if code != http.StatusCreated {
+		t.Fatalf("create course: want 201, got %d (%v)", code, course)
+	}
+	courseID, err := uuid.Parse(course["id"].(string))
+	if err != nil {
+		t.Fatalf("parse course id: %v", err)
+	}
+	t.Cleanup(func() { doJSON(t, admin, http.MethodDelete, "/courses/"+courseID.String(), nil) })
+
+	if _, err := pool.Exec(ctx,
+		`UPDATE courses SET module_id = $1, is_published = true WHERE id = $2`, moduleID, courseID,
+	); err != nil {
+		t.Fatalf("publish course: %v", err)
+	}
+
+	weights := []float64{20, 20, 30, 30}
+	fixture := mockExamFixture{firebaseUID: firebaseUID, userID: userID, courseID: courseID}
+
+	for i, weight := range weights {
+		code, subject := doJSON(t, admin, http.MethodPost, "/courses/"+courseID.String()+"/subjects", map[string]any{
+			"title":    fmt.Sprintf("Disciplina %d", i+1),
+			"position": i + 1,
+		})
+		if code != http.StatusCreated {
+			t.Fatalf("create subject: want 201, got %d (%v)", code, subject)
+		}
+		subjectID, err := uuid.Parse(subject["id"].(string))
+		if err != nil {
+			t.Fatalf("parse subject id: %v", err)
+		}
+
+		code, weightResp := doJSON(t, admin, http.MethodPut, "/courses/"+courseID.String()+"/subjects/"+subjectID.String()+"/exam-weight",
+			map[string]any{"percent": weight})
+		if code != http.StatusOK {
+			t.Fatalf("set exam weight: want 200, got %d (%v)", code, weightResp)
+		}
+
+		fs := mockExamFixtureSubject{id: subjectID, weight: weight}
+		for q := 0; q < 5; q++ {
+			code, question := doJSON(t, admin, http.MethodPost,
+				"/courses/"+courseID.String()+"/subjects/"+subjectID.String()+"/questions",
+				map[string]any{
+					"statement":   fmt.Sprintf("Questão %d da disciplina %d?", q+1, i+1),
+					"explanation": "Explicação.",
+					"options": []map[string]any{
+						{"body": "Correta", "is_correct": true, "position": 1},
+						{"body": "Errada", "is_correct": false, "position": 2},
+					},
+				})
+			if code != http.StatusCreated {
+				t.Fatalf("create question: want 201, got %d (%v)", code, question)
+			}
+			questionID, err := uuid.Parse(question["id"].(string))
+			if err != nil {
+				t.Fatalf("parse question id: %v", err)
+			}
+			fs.questionID = append(fs.questionID, questionID)
+		}
+		fixture.subjects = append(fixture.subjects, fs)
+	}
+
+	return fixture
+}
+
+// doAuthedJSON is doJSON's counterpart for handlers that read the caller
+// from context via auth.UserFromContext — it attaches the fixture's user
+// the same way auth.Verifier.Middleware would after a real token check.
+func doAuthedJSON(t *testing.T, h http.Handler, fx mockExamFixture, method, path string, body any) (int, map[string]any) {
+	t.Helper()
+
+	var reqBody *bytes.Buffer
+	if body != nil {
+		b, err := json.Marshal(body)
+		if err != nil {
+			t.Fatalf("marshal request body: %v", err)
+		}
+		reqBody = bytes.NewBuffer(b)
+	} else {
+		reqBody = bytes.NewBuffer(nil)
+	}
+
+	req := httptest.NewRequest(method, path, reqBody)
+	req.Header.Set("Content-Type", "application/json")
+	ctx := auth.WithUser(req.Context(), auth.User{UID: fx.firebaseUID, Email: fx.firebaseUID + "@example.com"})
+	req = req.WithContext(ctx)
+
+	rec := httptest.NewRecorder()
+	h.ServeHTTP(rec, req)
+	if rec.Body.Len() == 0 {
+		return rec.Code, nil
+	}
+	var out map[string]any
+	if err := json.Unmarshal(rec.Body.Bytes(), &out); err != nil {
+		t.Fatalf("decode response body %q: %v", rec.Body.String(), err)
+	}
+	return rec.Code, out
+}
+
+func TestDistributeQuestionCounts(t *testing.T) {
+	a, b, c, d := uuid.New(), uuid.New(), uuid.New(), uuid.New()
+	pa, pb, pc, pd := 20.0, 20.0, 30.0, 30.0
+	subjects := []subjectWeight{
+		{SubjectID: a, Percent: &pa},
+		{SubjectID: b, Percent: &pb},
+		{SubjectID: c, Percent: &pc},
+		{SubjectID: d, Percent: &pd},
+	}
+
+	got := distributeQuestionCounts(subjects, 10)
+	want := map[uuid.UUID]int{a: 2, b: 2, c: 3, d: 3}
+	for id, w := range want {
+		if got[id] != w {
+			t.Fatalf("subject %s: want %d, got %d (full: %v)", id, w, got[id], got)
+		}
+	}
+	sum := 0
+	for _, n := range got {
+		sum += n
+	}
+	if sum != 10 {
+		t.Fatalf("want counts summing to 10, got %d (%v)", sum, got)
+	}
+
+	// Subjects without a weight share whatever percentage is left over.
+	unweighted := []subjectWeight{{SubjectID: a, Percent: nil}, {SubjectID: b, Percent: nil}}
+	got = distributeQuestionCounts(unweighted, 10)
+	if got[a]+got[b] != 10 {
+		t.Fatalf("unweighted subjects should still sum to quantity, got %v", got)
+	}
+}
+
+func TestMockExamCompleteRespectsWeight(t *testing.T) {
+	pool := testPool(t)
+	q := sqlc.New(pool)
+	admin := adminRouter(pool, q)
+	exams := mockExamsRouter(pool)
+
+	fx := seedMockExamFixture(t, pool, admin)
+
+	code, out := doAuthedJSON(t, exams, fx, http.MethodPost, "/", map[string]any{
+		"course_id": fx.courseID.String(),
+		"mode":      "complete",
+		"quantity":  10,
+	})
+	if code != http.StatusCreated {
+		t.Fatalf("create mock exam: want 201, got %d (%v)", code, out)
+	}
+	if int(out["question_count"].(float64)) != 10 {
+		t.Fatalf("want 10 questions, got %v", out["question_count"])
+	}
+
+	questions, _ := out["questions"].([]any)
+	if len(questions) != 10 {
+		t.Fatalf("want 10 questions in payload, got %d", len(questions))
+	}
+	counts := map[string]int{}
+	for _, q := range questions {
+		qm := q.(map[string]any)
+		options, _ := qm["options"].([]any)
+		for _, o := range options {
+			om := o.(map[string]any)
+			if _, has := om["is_correct"]; has {
+				t.Fatalf("mock exam option must not leak is_correct: %v", om)
+			}
+		}
+		counts[qm["subject_id"].(string)]++
+	}
+	want := map[int]int{0: 2, 1: 2, 2: 3, 3: 3}
+	for i, s := range fx.subjects {
+		if counts[s.id.String()] != want[i] {
+			t.Fatalf("subject %d (weight %.0f%%): want %d questions, got %d", i, s.weight, want[i], counts[s.id.String()])
+		}
+	}
+}
+
+func TestMockExamSubjectMode(t *testing.T) {
+	pool := testPool(t)
+	q := sqlc.New(pool)
+	admin := adminRouter(pool, q)
+	exams := mockExamsRouter(pool)
+
+	fx := seedMockExamFixture(t, pool, admin)
+	targetSubject := fx.subjects[1]
+
+	code, out := doAuthedJSON(t, exams, fx, http.MethodPost, "/", map[string]any{
+		"course_id":  fx.courseID.String(),
+		"mode":       "subject",
+		"subject_id": targetSubject.id.String(),
+		"quantity":   3,
+	})
+	if code != http.StatusCreated {
+		t.Fatalf("create subject mock exam: want 201, got %d (%v)", code, out)
+	}
+	questions, _ := out["questions"].([]any)
+	if len(questions) != 3 {
+		t.Fatalf("want 3 questions, got %d", len(questions))
+	}
+	for _, q := range questions {
+		qm := q.(map[string]any)
+		if qm["subject_id"].(string) != targetSubject.id.String() {
+			t.Fatalf("subject mode leaked another subject's question: %v", qm)
+		}
+	}
+}
+
+func TestMockExamAnswerAndSubmit(t *testing.T) {
+	pool := testPool(t)
+	q := sqlc.New(pool)
+	admin := adminRouter(pool, q)
+	exams := mockExamsRouter(pool)
+
+	fx := seedMockExamFixture(t, pool, admin)
+
+	code, out := doAuthedJSON(t, exams, fx, http.MethodPost, "/", map[string]any{
+		"course_id":  fx.courseID.String(),
+		"mode":       "subject",
+		"subject_id": fx.subjects[0].id.String(),
+		"quantity":   2,
+	})
+	if code != http.StatusCreated {
+		t.Fatalf("create mock exam: want 201, got %d (%v)", code, out)
+	}
+	examID := out["id"].(string)
+	questions, _ := out["questions"].([]any)
+	if len(questions) != 2 {
+		t.Fatalf("want 2 questions, got %d", len(questions))
+	}
+	q1 := questions[0].(map[string]any)["id"].(string)
+	q2 := questions[1].(map[string]any)["id"].(string)
+
+	// Answer the first correctly (position 1 is always correct in the
+	// fixture) and the second wrong (position 2).
+	code, answer := doAuthedJSON(t, exams, fx, http.MethodPost, "/"+examID+"/questions/"+q1+"/answer",
+		map[string]any{"option_position": 1})
+	if code != http.StatusOK || answer["correct"] != true {
+		t.Fatalf("answer q1 correct: want 200/correct=true, got %d (%v)", code, answer)
+	}
+	code, answer = doAuthedJSON(t, exams, fx, http.MethodPost, "/"+examID+"/questions/"+q2+"/answer",
+		map[string]any{"option_position": 2})
+	if code != http.StatusOK || answer["correct"] != false {
+		t.Fatalf("answer q2 wrong: want 200/correct=false, got %d (%v)", code, answer)
+	}
+
+	code, result := doAuthedJSON(t, exams, fx, http.MethodPost, "/"+examID+"/submit", nil)
+	if code != http.StatusOK {
+		t.Fatalf("submit: want 200, got %d (%v)", code, result)
+	}
+	if int(result["total"].(float64)) != 2 || int(result["correct"].(float64)) != 1 || int(result["wrong"].(float64)) != 1 {
+		t.Fatalf("want total=2 correct=1 wrong=1, got %v", result)
+	}
+
+	// Answering after submission must be rejected.
+	code, _ = doAuthedJSON(t, exams, fx, http.MethodPost, "/"+examID+"/questions/"+q1+"/answer",
+		map[string]any{"option_position": 1})
+	if code != http.StatusConflict {
+		t.Fatalf("answer after submit: want 409, got %d", code)
+	}
+
+	// GET after submission must include the same result.
+	code, out = doAuthedJSON(t, exams, fx, http.MethodGet, "/"+examID, nil)
+	if code != http.StatusOK {
+		t.Fatalf("get submitted exam: want 200, got %d (%v)", code, out)
+	}
+	if out["result"] == nil {
+		t.Fatalf("want result populated after submit, got %v", out)
+	}
+}
+
+func TestMockExamWrongMode(t *testing.T) {
+	pool := testPool(t)
+	q := sqlc.New(pool)
+	admin := adminRouter(pool, q)
+	exams := mockExamsRouter(pool)
+
+	fx := seedMockExamFixture(t, pool, admin)
+	wrongSubject := fx.subjects[2]
+	wrongQuestionID := wrongSubject.questionID[0]
+
+	if _, err := pool.Exec(context.Background(),
+		`INSERT INTO user_question_attempts (user_id, question_id, selected_position, is_correct) VALUES ($1, $2, 2, false)`,
+		fx.userID, wrongQuestionID,
+	); err != nil {
+		t.Fatalf("seed wrong attempt: %v", err)
+	}
+
+	code, out := doAuthedJSON(t, exams, fx, http.MethodPost, "/", map[string]any{
+		"course_id": fx.courseID.String(),
+		"mode":      "wrong",
+		"quantity":  10,
+	})
+	if code != http.StatusCreated {
+		t.Fatalf("create wrong-review exam: want 201, got %d (%v)", code, out)
+	}
+	questions, _ := out["questions"].([]any)
+	if len(questions) != 1 {
+		t.Fatalf("want exactly 1 previously-wrong question, got %d (%v)", len(questions), questions)
+	}
+	if questions[0].(map[string]any)["id"].(string) != wrongQuestionID.String() {
+		t.Fatalf("wrong-review returned an unexpected question: %v", questions[0])
+	}
+}
+
+func TestMockExamRejectsUnentitledCourse(t *testing.T) {
+	pool := testPool(t)
+	q := sqlc.New(pool)
+	admin := adminRouter(pool, q)
+	exams := mockExamsRouter(pool)
+
+	// A published course whose module exists but was never granted to this
+	// test user (courses_published_requires_module means it needs some
+	// module to be published at all — just not one this user has).
+	pid := os.Getpid()
+	var otherModuleID uuid.UUID
+	if err := pool.QueryRow(context.Background(),
+		`INSERT INTO modules (name, slug) VALUES ($1, $2) RETURNING id`,
+		"Módulo sem acesso", fmt.Sprintf("no-access-module-%d", pid),
+	).Scan(&otherModuleID); err != nil {
+		t.Fatalf("seed other module: %v", err)
+	}
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM modules WHERE id = $1`, otherModuleID) })
+
+	code, course := doJSON(t, admin, http.MethodPost, "/courses", map[string]any{
+		"title":        "Curso sem acesso",
+		"slug":         fmt.Sprintf("no-access-course-%d", pid),
+		"description":  "",
+		"is_published": false,
+	})
+	if code != http.StatusCreated {
+		t.Fatalf("create course: want 201, got %d (%v)", code, course)
+	}
+	courseID := course["id"].(string)
+	t.Cleanup(func() { doJSON(t, admin, http.MethodDelete, "/courses/"+courseID, nil) })
+
+	if _, err := pool.Exec(context.Background(),
+		`UPDATE courses SET module_id = $1, is_published = true WHERE id = $2`, otherModuleID, courseID,
+	); err != nil {
+		t.Fatalf("publish other course: %v", err)
+	}
+
+	fx := seedMockExamFixture(t, pool, admin) // grants access to fx.courseID, not this one
+
+	code, out := doAuthedJSON(t, exams, fx, http.MethodPost, "/", map[string]any{
+		"course_id": courseID,
+		"mode":      "complete",
+		"quantity":  5,
+	})
+	if code != http.StatusNotFound {
+		t.Fatalf("unentitled course: want 404, got %d (%v)", code, out)
+	}
+}

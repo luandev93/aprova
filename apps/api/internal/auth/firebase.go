@@ -86,6 +86,12 @@ func UserFromContext(ctx context.Context) (User, bool) {
 	return u, ok
 }
 
+// WithUser attaches a user the same way Middleware does, for tests that
+// exercise handlers directly without a real Firebase ID token.
+func WithUser(ctx context.Context, u User) context.Context {
+	return context.WithValue(ctx, userContextKey, u)
+}
+
 func bearerToken(header string) string {
 	const prefix = "Bearer "
 	if !strings.HasPrefix(header, prefix) {
