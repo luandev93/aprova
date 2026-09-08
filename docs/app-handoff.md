@@ -154,7 +154,7 @@ cobertura suficiente:
 - O banco autoral complementa a cobertura quando a quantidade/classificação de
   questões oficiais é insuficiente e cada questão autoral recebe tags e
   explicação.
-- O bloco de Português reúne 14 aulas e 140 questões autorais iniciais. Referências oficiais recentes da IGEDUC são registradas por metadados; lacunas de evidência são declaradas, sem inventar IDs ou gabaritos.\n- Conhecimentos Profissionais — ACS possui 5 de 20 tópicos concluídos em staging: visitas domiciliares, identificação/cadastramento, atualização cadastral, acompanhamento das condições de saúde e orientação sobre os serviços, totalizando 5 aulas e 50 questões. O próximo tópico exato é identificação de situações de risco e vulnerabilidade em saúde.
+- O bloco de Português reúne 14 aulas e 140 questões autorais iniciais. Referências oficiais recentes da IGEDUC são registradas por metadados; lacunas de evidência são declaradas, sem inventar IDs ou gabaritos.\n- Conhecimentos Profissionais — ACS possui 7 de 20 tópicos concluídos em staging, totalizando 7 aulas e 70 questões. Além dos cinco primeiros, foram concluídos identificação de risco/vulnerabilidade e comunicação de problemas à equipe. O próximo tópico exato é acompanhamento de gestantes e orientação quanto ao pré-natal.
 - Os manifests de staging ainda não significam publicação em produção.
 - O importador schema v3 integra taxonomia, fontes, dificuldade e revisão.
 - O manifesto de Português foi gerado em `content/generated/acs-trindade-pe-2026-portugues.schema-v3.json`, com 14 tópicos, 14 aulas e 140 questões, e permanece com `is_published: false`.
@@ -225,7 +225,7 @@ primeira camada; o módulo completo ainda não está pronto.
 - [x] Eliminar a numeração duplicada das migrations (`question_bank` = 000007; `content_taxonomy` = 000008).
 - [ ] Conferir `schema_migrations` no banco e executar a suíte Go antes de importar o staging.
 - [x] Converter o bloco de Português para manifesto schema v3 não publicado.
-- [ ] Completar aulas e bancos de Conhecimentos Profissionais — ACS (5/20), Saúde Pública (0/15) e Informática (0/15).
+- [ ] Completar aulas e bancos de Conhecimentos Profissionais — ACS (7/20), Saúde Pública (0/15) e Informática (0/15).
 - [ ] Ampliar os bancos além da camada inicial de dez questões por aula e fazer revisão editorial cruzada.
 - [ ] Implementar domínio/API/execução real de simulados e conectar os filtros.
 - [ ] Validar os novos fluxos de módulo e matéria isolada antes do próximo release.
