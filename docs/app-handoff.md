@@ -155,7 +155,7 @@ cobertura suficiente:
   questões oficiais é insuficiente e cada questão autoral recebe tags e
   explicação.
 - O bloco de Português reúne 14 aulas e 140 questões autorais iniciais. Referências oficiais recentes da IGEDUC são registradas por metadados; lacunas de evidência são declaradas, sem inventar IDs ou gabaritos.
-- Conhecimentos Profissionais — ACS possui os 20 de 20 tópicos concluídos em staging, totalizando 20 aulas e 200 questões na primeira camada robusta. A cobertura vai de trabalho territorial, cadastros, risco e ciclos de vida até condições crônicas, busca ativa, educação, vigilância, registros, sistemas de informação, planejamento e atuação integrada. A disciplina está integralmente coberta nesta camada, mas ainda exige ampliação do banco e revisão editorial cruzada antes da publicação. Saúde Pública possui 15 de 15 tópicos concluídos, com 15 aulas e 150 questões na primeira camada robusta. Os tópicos finais distinguem vigilância ambiental, epidemiológica e sanitária. O staging editorial totaliza agora 49 aulas e 490 questões. O próximo bloco exato é Informática, tópico 1 — Aplicativos de edição de texto.
+- Conhecimentos Profissionais — ACS possui os 20 de 20 tópicos concluídos em staging, totalizando 20 aulas e 200 questões na primeira camada robusta. A cobertura vai de trabalho territorial, cadastros, risco e ciclos de vida até condições crônicas, busca ativa, educação, vigilância, registros, sistemas de informação, planejamento e atuação integrada. A disciplina está integralmente coberta nesta camada, mas ainda exige ampliação do banco e revisão editorial cruzada antes da publicação. Saúde Pública possui 15 de 15 tópicos concluídos, com 15 aulas e 150 questões na primeira camada robusta. Os tópicos finais distinguem vigilância ambiental, epidemiológica e sanitária. O staging editorial totaliza agora 52 aulas e 520 questões. Informática possui 3 de 15 tópicos concluídos na primeira camada: aplicativos de edição de texto, armazenamento em nuvem e backup de dados. Cada aula inclui dez questões autorais validadas, com distribuição inicial de 30% fácil, 40% média e 30% difícil. O próximo bloco exato é Informática, tópico 4 — Conceitos básicos de hardware e software.
 - Os manifests de staging ainda não significam publicação em produção.
 - O importador schema v3 integra taxonomia, fontes, dificuldade e revisão.
 - O manifesto de Português foi gerado em `content/generated/acs-trindade-pe-2026-portugues.schema-v3.json`, com 14 tópicos, 14 aulas e 140 questões, e permanece com `is_published: false`.
@@ -228,7 +228,7 @@ primeira camada; o módulo completo ainda não está pronto.
 - [x] Converter o bloco de Português para manifesto schema v3 não publicado.
 - [x] Completar a primeira camada de Conhecimentos Profissionais — ACS (20/20, 20 aulas, 200 questões).
 - [x] Completar a primeira camada de Saúde Pública (15/15, 15 aulas, 150 questões).
-- [ ] Completar aulas e bancos de Informática (0/15).
+- [ ] Completar aulas e bancos de Informática (3/15); próximo: hardware e software.
 - [ ] Ampliar os bancos além da camada inicial de dez questões por aula e fazer revisão editorial cruzada.
 - [ ] Implementar domínio/API/execução real de simulados e conectar os filtros.
 - [ ] Validar os novos fluxos de módulo e matéria isolada antes do próximo release.
