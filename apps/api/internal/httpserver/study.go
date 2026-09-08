@@ -1,6 +1,7 @@
 package httpserver
 
 import (
+	"context"
 	"errors"
 	"net/http"
 
@@ -52,14 +53,14 @@ func studyRouter(q *sqlc.Queries) chi.Router {
 		writeJSON(w, http.StatusOK, subjects)
 	})
 
-	r.Get("/subjects/{subjectID}/questions", func(w http.ResponseWriter, r *http.Request) {
+	r.Get("/subjects/{subjectID}", func(w http.ResponseWriter, r *http.Request) {
 		subjectID, err := pathUUID(r, "subjectID")
 		if err != nil {
 			writeError(w, http.StatusBadRequest, "invalid subject id")
 			return
 		}
 
-		subject, err := q.GetSubject(r.Context(), subjectID)
+		subject, err := requirePublishedSubject(r.Context(), q, subjectID)
 		if errors.Is(err, pgx.ErrNoRows) {
 			writeError(w, http.StatusNotFound, "subject not found")
 			return
@@ -68,10 +69,23 @@ func studyRouter(q *sqlc.Queries) chi.Router {
 			writeError(w, http.StatusInternalServerError, "get subject")
 			return
 		}
+		writeJSON(w, http.StatusOK, subject)
+	})
 
-		course, err := q.GetCourse(r.Context(), subject.CourseID)
-		if err != nil || !course.IsPublished {
+	r.Get("/subjects/{subjectID}/questions", func(w http.ResponseWriter, r *http.Request) {
+		subjectID, err := pathUUID(r, "subjectID")
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid subject id")
+			return
+		}
+
+		_, err = requirePublishedSubject(r.Context(), q, subjectID)
+		if errors.Is(err, pgx.ErrNoRows) {
 			writeError(w, http.StatusNotFound, "subject not found")
+			return
+		}
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "get subject")
 			return
 		}
 
@@ -154,6 +168,28 @@ func studyRouter(q *sqlc.Queries) chi.Router {
 	})
 
 	return r
+}
+
+// requirePublishedSubject loads a subject and confirms its course is
+// published, returning pgx.ErrNoRows otherwise. A subject that exists but
+// whose course isn't published yet must look the same as one that doesn't
+// exist at all — students should never be able to probe unpublished catalog
+// structure by ID.
+func requirePublishedSubject(ctx context.Context, q *sqlc.Queries, subjectID pgtype.UUID) (sqlc.Subject, error) {
+	subject, err := q.GetSubject(ctx, subjectID)
+	if err != nil {
+		return sqlc.Subject{}, err
+	}
+
+	course, err := q.GetCourse(ctx, subject.CourseID)
+	if err != nil {
+		return sqlc.Subject{}, err
+	}
+	if !course.IsPublished {
+		return sqlc.Subject{}, pgx.ErrNoRows
+	}
+
+	return subject, nil
 }
 
 // studyQuestionOption is the student-facing option shape: no is_correct.

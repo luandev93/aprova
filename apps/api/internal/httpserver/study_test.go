@@ -120,6 +120,28 @@ func TestStudySubjectsRequirePublishedCourse(t *testing.T) {
 	}
 }
 
+func TestStudySubjectDetail(t *testing.T) {
+	pool := testPool(t)
+	q := sqlc.New(pool)
+	admin := adminRouter(pool, q)
+	study := studyRouter(q)
+
+	_, subjectID, _, _ := seedStudyFixture(t, admin)
+
+	code, subject := doJSON(t, study, http.MethodGet, "/subjects/"+subjectID, nil)
+	if code != http.StatusOK {
+		t.Fatalf("get study subject: want 200, got %d (%v)", code, subject)
+	}
+	if subject["title"] != "Direito Previdenciário" {
+		t.Fatalf("want subject title, got %v", subject)
+	}
+
+	code, body := doJSON(t, study, http.MethodGet, "/subjects/00000000-0000-0000-0000-000000000000", nil)
+	if code != http.StatusNotFound {
+		t.Fatalf("unknown subject: want 404, got %d (%v)", code, body)
+	}
+}
+
 // TestStudyQuestionsHideAnswerKey is the core regression guard: the
 // student-facing question list must never expose is_correct or the
 // pedagogical explanation before the student answers.
