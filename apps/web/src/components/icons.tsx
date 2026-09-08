@@ -21,6 +21,7 @@ export const CloudIcon = (props: IconProps) => <Base {...props}><path d="M6 18h1
 export const CheckIcon = (props: IconProps) => <Base {...props}><path d="m5 12 4 4L19 6"/></Base>;
 export const LockIcon = (props: IconProps) => <Base {...props}><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></Base>;
 export const ChevronRightIcon = (props: IconProps) => <Base {...props}><path d="m9 18 6-6-6-6"/></Base>;
+export const ChevronLeftIcon = (props: IconProps) => <Base {...props}><path d="m15 18-6-6 6-6"/></Base>;
 export const MenuIcon = (props: IconProps) => <Base {...props}><path d="M4 6h16M4 12h16M4 18h16"/></Base>;
 export const LogOutIcon = (props: IconProps) => <Base {...props}><path d="M10 17l5-5-5-5M15 12H3M21 5v14"/></Base>;
 export const ImageIcon = (props: IconProps) => <Base {...props}><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="m4 17 5-5 3 3 2-2 6 6"/></Base>;
