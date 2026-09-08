@@ -1,6 +1,6 @@
 # APROVA — Aplicação (estado oficial)
 
-> Última atualização: 2026-09-07. Este documento registra as decisões e o
+> Última atualização: 2026-09-08. Este documento registra as decisões e o
 > estado do workstream de aplicação (backend + frontend). A infraestrutura
 > GCP é coberta separadamente em [`infra-handoff.md`](infra-handoff.md).
 
@@ -31,7 +31,7 @@
 
 A hierarquia de navegação é deliberadamente simples:
 
-`Módulo → Curso → Aula → Questões`
+`Módulo → Curso → Disciplina → Tópico do edital → Aula → Questões`
 
 - **Página Inicial**: apresenta primeiro os **módulos liberados** para o
   aluno. O aluno escolhe um módulo sem precisar atravessar o catálogo inteiro.
@@ -90,6 +90,37 @@ papel `users.role` no backend, mantendo a autorização fora do client.
 - A antiga página `/metas` foi removida; planejamento relevante fica integrado
   à página inicial e ao foco de estudo.
 
+## Auditoria de frontend — 2026-09-08
+
+A auditoria estática verificou os fluxos de autenticação, shell responsivo,
+perfil, simulados e formulários administrativos. Correções aplicadas sem
+alterar a arquitetura ou os fluxos de UX aprovados:
+
+- o formulário administrativo de questões agora exige exatamente cinco
+  alternativas e seleção exclusiva do único gabarito, refletindo o contrato da
+  API/importador;
+- ações de envio do formulário de questão e do login bloqueiam submissões
+  duplicadas e expõem estado de carregamento;
+- o login recebeu rótulos, autocomplete e mensagens de erro acessíveis;
+- o relógio do topo não renderiza uma data divergente antes da hidratação;
+- o menu mobile fecha na mudança de rota e pela tecla `Escape`;
+- controles interativos receberam foco de teclado visível e o CSS respeita
+  `prefers-reduced-motion`;
+- a grade de filtros de simulados passa de três para duas e uma coluna em
+  larguras menores.
+
+Pendências encontradas, mantidas fora deste bloco para evitar mudanças sem
+cobertura suficiente:
+
+- consolidar as rotas administrativas duplicadas `/admin/access` e
+  `/admin/acesso` depois de confirmar todos os links;
+- substituir confirmações/destruições diretas do admin por diálogo acessível e
+  testar os fluxos de exclusão;
+- executar `npm run lint` e `npm run build` em checkout com dependências
+  instaladas antes do release;
+- validar navegação autenticada, estados vazios e persistência de preferências
+  em teste de ponta a ponta.
+
 ## Identidade visual e assets
 
 - Favicon, ícone Apple e ícones PWA usam o símbolo APROVA disponível no projeto.
@@ -125,8 +156,10 @@ papel `users.role` no backend, mantendo a autorização fora do client.
   explicação.
 - O bloco de Português reúne 14 aulas e 140 questões autorais iniciais. Referências oficiais recentes da IGEDUC são registradas por metadados; lacunas de evidência são declaradas, sem inventar IDs ou gabaritos.
 - Os manifests de staging ainda não significam publicação em produção.
-- O importador atual ainda precisa integrar plenamente a taxonomia (`topics`,
-  fontes, dificuldade e revisão) antes da importação definitiva.
+- O importador schema v3 integra taxonomia, fontes, dificuldade e revisão.
+- O manifesto de Português foi gerado em `content/generated/acs-trindade-pe-2026-portugues.schema-v3.json`, com 14 tópicos, 14 aulas e 140 questões, e permanece com `is_published: false`.
+- A geração é reproduzível por `node content/tools/build-portuguese-manifest.mjs`; o script valida quantidade de tópicos, IDs, dificuldades, cinco alternativas e gabarito único.
+- A existência do manifesto não autoriza importação nem publicação.
 
 ## Estado — produção (2026-09-06)
 
@@ -173,6 +206,15 @@ nesta sessão porque o runtime de trabalho não possui a toolchain Go.
 - `cloudbuild.yaml` é validação; `cloudbuild-release.yaml` é release.
 - O trigger automático foi desativado após o incidente de acúmulo de builds.
 
+## Critério de pronto do módulo ACS
+
+O módulo somente estará pronto quando **todas** as disciplinas do edital
+(Português, Informática, Conhecimentos Profissionais — ACS e Saúde Pública)
+tiverem cobertura integral por tópico, aulas robustas, questões revisadas e
+banco suficiente para substituição, randomização e simulados. Os dez itens por
+aula representam apenas a primeira camada. Português está concluído nessa
+primeira camada; o módulo completo ainda não está pronto.
+
 ## Pendências atuais
 
 - [ ] Implementar autorização por papel (`users.role`) nas rotas `/api/admin/*`.
@@ -181,7 +223,10 @@ nesta sessão porque o runtime de trabalho não possui a toolchain Go.
 - [ ] Validar publicação e fluxo do estudante com conteúdo real.
 - [x] Integrar taxonomia/fontes/dificuldade/revisão no importador, preservando schemas v1/v2.
 - [x] Eliminar a numeração duplicada das migrations (`question_bank` = 000007; `content_taxonomy` = 000008).
-- [ ] Conferir `schema_migrations` no banco e executar a suíte Go antes de converter/importar o staging.
+- [ ] Conferir `schema_migrations` no banco e executar a suíte Go antes de importar o staging.
+- [x] Converter o bloco de Português para manifesto schema v3 não publicado.
+- [ ] Completar aulas e bancos de Conhecimentos Profissionais — ACS, Saúde Pública e Informática.
+- [ ] Ampliar os bancos além da camada inicial de dez questões por aula e fazer revisão editorial cruzada.
 - [ ] Implementar domínio/API/execução real de simulados e conectar os filtros.
 - [ ] Validar os novos fluxos de módulo e matéria isolada antes do próximo release.
 - [ ] CI dedicado de lint/build/test, se necessário.
