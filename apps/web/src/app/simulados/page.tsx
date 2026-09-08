@@ -28,7 +28,7 @@ export default function SimuladosPage() {
 
     <section className="panel" style={{ marginTop: 20 }}>
       <div className="panel-title"><h2>Filtros</h2><span>defina o treino</span></div>
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: 10 }}>
+      <div className="simulado-filter-grid">
         <label style={{ display: "grid", gap: 5, fontSize: 11 }}><span>Módulo</span><select className={field} value={module} onChange={e=>setModule(e.target.value)}><option value="all">Todos os módulos</option></select></label>
         <label style={{ display: "grid", gap: 5, fontSize: 11 }}><span>Matéria</span><select className={field} value={subject} onChange={e=>setSubject(e.target.value)}><option value="all">Todas as matérias</option></select></label>
         <label style={{ display: "grid", gap: 5, fontSize: 11 }}><span>Dificuldade</span><select className={field} value={difficulty} onChange={e=>setDifficulty(e.target.value)}><option value="all">Todas</option><option value="easy">Fácil</option><option value="medium">Média</option><option value="hard">Difícil</option></select></label>
