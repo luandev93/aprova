@@ -12,7 +12,22 @@ type Props = {
   onSubmit: (input: { statement: string; explanation: string; options: QuestionOption[] }) => Promise<void>;
 };
 
-const emptyOption: QuestionOption = { body: "", is_correct: false, position: 0 };
+function emptyOptions(): QuestionOption[] {
+  return Array.from({ length: 5 }, (_, index) => ({
+    body: "",
+    is_correct: false,
+    position: index + 1,
+  }));
+}
+
+function normalizeOptions(options?: QuestionOption[]): QuestionOption[] {
+  if (!options?.length) return emptyOptions();
+  return Array.from({ length: 5 }, (_, index) => ({
+    body: options[index]?.body ?? "",
+    is_correct: options[index]?.is_correct ?? false,
+    position: index + 1,
+  }));
+}
 
 export function QuestionForm({
   initialStatement = "",
@@ -23,89 +38,108 @@ export function QuestionForm({
 }: Props) {
   const [statement, setStatement] = useState(initialStatement);
   const [explanation, setExplanation] = useState(initialExplanation);
-  const [options, setOptions] = useState<QuestionOption[]>(initialOptions?.length ? initialOptions : [{ ...emptyOption }]);
+  const [options, setOptions] = useState<QuestionOption[]>(() => normalizeOptions(initialOptions));
   const [error, setError] = useState<string | null>(null);
+  const [submitting, setSubmitting] = useState(false);
 
-  function updateOption(index: number, patch: Partial<QuestionOption>) {
-    setOptions((prev) => prev.map((opt, i) => (i === index ? { ...opt, ...patch } : opt)));
+  function updateOption(index: number, body: string) {
+    setOptions((current) =>
+      current.map((option, optionIndex) => (optionIndex === index ? { ...option, body } : option)),
+    );
   }
 
-  function addOption() {
-    setOptions((prev) => [...prev, { ...emptyOption, position: prev.length + 1 }]);
-  }
-
-  function removeOption(index: number) {
-    setOptions((prev) => prev.filter((_, i) => i !== index));
+  function selectCorrectOption(index: number) {
+    setOptions((current) =>
+      current.map((option, optionIndex) => ({ ...option, is_correct: optionIndex === index })),
+    );
   }
 
   async function handleSubmit(event: React.FormEvent) {
     event.preventDefault();
     setError(null);
+
+    if (options.some((option) => !option.body.trim())) {
+      setError("Preencha as cinco alternativas.");
+      return;
+    }
+    if (options.filter((option) => option.is_correct).length !== 1) {
+      setError("Selecione exatamente uma alternativa correta.");
+      return;
+    }
+
+    setSubmitting(true);
     try {
       await onSubmit({
-        statement,
-        explanation,
-        options: options.map((opt, i) => ({ ...opt, position: i + 1 })),
+        statement: statement.trim(),
+        explanation: explanation.trim(),
+        options: options.map((option, index) => ({ ...option, body: option.body.trim(), position: index + 1 })),
       });
     } catch (err) {
-      setError(String(err));
+      setError(err instanceof Error ? err.message : "Não foi possível salvar a questão.");
+    } finally {
+      setSubmitting(false);
     }
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-3 rounded border border-black/10 p-4 dark:border-white/20">
-      {error && <p className="text-sm text-red-600">{error}</p>}
+    <form
+      onSubmit={handleSubmit}
+      className="space-y-3 rounded border border-black/10 p-4 dark:border-white/20"
+      aria-busy={submitting}
+    >
+      {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
 
-      <textarea
-        required
-        value={statement}
-        onChange={(e) => setStatement(e.target.value)}
-        placeholder="Enunciado"
-        className="w-full rounded border border-black/10 px-2 py-1 dark:border-white/20"
-      />
-      <textarea
-        value={explanation}
-        onChange={(e) => setExplanation(e.target.value)}
-        placeholder="Explicação (opcional)"
-        className="w-full rounded border border-black/10 px-2 py-1 dark:border-white/20"
-      />
+      <label className="block space-y-1">
+        <span className="text-xs font-medium">Enunciado</span>
+        <textarea
+          required
+          value={statement}
+          onChange={(event) => setStatement(event.target.value)}
+          className="w-full rounded border border-black/10 px-2 py-1 dark:border-white/20"
+        />
+      </label>
+      <label className="block space-y-1">
+        <span className="text-xs font-medium">Explicação pedagógica</span>
+        <textarea
+          value={explanation}
+          onChange={(event) => setExplanation(event.target.value)}
+          className="w-full rounded border border-black/10 px-2 py-1 dark:border-white/20"
+        />
+      </label>
 
-      <div className="space-y-2">
-        <p className="text-xs opacity-70">Alternativas</p>
-        {options.map((option, i) => (
-          <div key={i} className="flex items-center gap-2">
+      <fieldset className="space-y-2">
+        <legend className="text-xs font-medium">Alternativas — selecione o único gabarito correto</legend>
+        {options.map((option, index) => (
+          <div key={index} className="flex items-center gap-2">
             <input
-              required
-              value={option.body}
-              onChange={(e) => updateOption(i, { body: e.target.value })}
-              placeholder={`Alternativa ${i + 1}`}
-              className="flex-1 rounded border border-black/10 px-2 py-1 dark:border-white/20"
+              type="radio"
+              name="correct-option"
+              checked={option.is_correct}
+              onChange={() => selectCorrectOption(index)}
+              aria-label={`Marcar alternativa ${String.fromCharCode(65 + index)} como correta`}
             />
-            <label className="flex items-center gap-1 text-xs">
+            <label className="flex flex-1 items-center gap-2">
+              <span className="w-5 text-xs font-semibold" aria-hidden="true">
+                {String.fromCharCode(65 + index)}
+              </span>
               <input
-                type="checkbox"
-                checked={option.is_correct}
-                onChange={(e) => updateOption(i, { is_correct: e.target.checked })}
+                required
+                value={option.body}
+                onChange={(event) => updateOption(index, event.target.value)}
+                aria-label={`Texto da alternativa ${String.fromCharCode(65 + index)}`}
+                className="min-w-0 flex-1 rounded border border-black/10 px-2 py-1 dark:border-white/20"
               />
-              correta
             </label>
-            <button
-              type="button"
-              onClick={() => removeOption(i)}
-              disabled={options.length <= 1}
-              className="text-xs text-red-600 disabled:opacity-40"
-            >
-              remover
-            </button>
           </div>
         ))}
-        <button type="button" onClick={addOption} className="text-xs underline">
-          + adicionar alternativa
-        </button>
-      </div>
+      </fieldset>
 
-      <button type="submit" className="rounded bg-foreground px-3 py-1 text-background">
-        {submitLabel}
+      <button
+        type="submit"
+        disabled={submitting}
+        className="rounded bg-foreground px-3 py-1 text-background disabled:cursor-not-allowed disabled:opacity-40"
+      >
+        {submitting ? "Salvando..." : submitLabel}
       </button>
     </form>
   );
