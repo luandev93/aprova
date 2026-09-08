@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 
 import { type Plan, createPlan, deletePlan, listPlans, updatePlan } from "@/lib/admin-api";
+import { ConfirmDialog } from "@/components/confirm-dialog";
 
 function formatBRL(cents: number) {
   return (cents / 100).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -14,6 +15,7 @@ export default function PlansPage() {
   const [name, setName] = useState("");
   const [slug, setSlug] = useState("");
   const [price, setPrice] = useState("");
+  const [confirmingDeleteId, setConfirmingDeleteId] = useState<string | null>(null);
 
   function reload() {
     listPlans().then(setPlans).catch((err) => setError(String(err)));
@@ -119,10 +121,7 @@ export default function PlansPage() {
                   {plan.is_active ? "desativar" : "ativar"}
                 </button>
                 <button
-                  onClick={async () => {
-                    await deletePlan(plan.id);
-                    reload();
-                  }}
+                  onClick={() => setConfirmingDeleteId(plan.id)}
                   className="text-red-600 underline"
                 >
                   excluir
@@ -133,6 +132,21 @@ export default function PlansPage() {
         </tbody>
       </table>
       {plans?.length === 0 && <p className="text-sm opacity-70">Nenhum plano ainda.</p>}
+
+      <ConfirmDialog
+        open={confirmingDeleteId !== null}
+        title="Excluir plano"
+        description={`Tem certeza que deseja excluir o plano "${plans?.find((p) => p.id === confirmingDeleteId)?.name ?? ""}"? Essa ação não pode ser desfeita.`}
+        confirmLabel="Excluir plano"
+        onCancel={() => setConfirmingDeleteId(null)}
+        onConfirm={async () => {
+          const planId = confirmingDeleteId;
+          setConfirmingDeleteId(null);
+          if (!planId) return;
+          await deletePlan(planId);
+          reload();
+        }}
+      />
     </div>
   );
 }

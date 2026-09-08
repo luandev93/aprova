@@ -17,6 +17,7 @@ import {
   setCourseModule,
   updateCourse,
 } from "@/lib/admin-api";
+import { ConfirmDialog } from "@/components/confirm-dialog";
 
 export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[courseId]">) {
   const { courseId } = use(params);
@@ -29,6 +30,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
   const [error, setError] = useState<string | null>(null);
   const [subjectTitle, setSubjectTitle] = useState("");
   const [saving, setSaving] = useState(false);
+  const [confirmingDelete, setConfirmingDelete] = useState(false);
 
   function reload() {
     Promise.all([getCourse(courseId), listSubjects(courseId), listModules(), getCourseModule(courseId)])
@@ -164,13 +166,25 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
           </button>
           <button
             type="button"
-            onClick={handleDelete}
+            onClick={() => setConfirmingDelete(true)}
             className="rounded border border-red-600 px-3 py-1 text-red-600"
           >
             Excluir curso
           </button>
         </div>
       </form>
+
+      <ConfirmDialog
+        open={confirmingDelete}
+        title="Excluir curso"
+        description={`Tem certeza que deseja excluir "${course.title}"? Essa ação não pode ser desfeita e remove todas as disciplinas e questões vinculadas a este curso.`}
+        confirmLabel="Excluir curso"
+        onCancel={() => setConfirmingDelete(false)}
+        onConfirm={() => {
+          setConfirmingDelete(false);
+          handleDelete();
+        }}
+      />
 
       <div className="space-y-3">
         <h2 className="text-base font-semibold">Disciplinas</h2>

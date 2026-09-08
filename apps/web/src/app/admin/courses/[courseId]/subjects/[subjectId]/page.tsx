@@ -15,6 +15,7 @@ import {
   updateQuestion,
   updateSubject,
 } from "@/lib/admin-api";
+import { ConfirmDialog } from "@/components/confirm-dialog";
 import { QuestionForm } from "@/components/question-form";
 
 export default function SubjectDetailPage({
@@ -28,6 +29,8 @@ export default function SubjectDetailPage({
   const [error, setError] = useState<string | null>(null);
   const [showNewQuestion, setShowNewQuestion] = useState(false);
   const [editingID, setEditingID] = useState<string | null>(null);
+  const [confirmingDeleteSubject, setConfirmingDeleteSubject] = useState(false);
+  const [confirmingDeleteQuestionId, setConfirmingDeleteQuestionId] = useState<string | null>(null);
 
   function reload() {
     getSubject(courseId, subjectId).then(setSubject).catch((err) => setError(String(err)));
@@ -85,13 +88,25 @@ export default function SubjectDetailPage({
           </button>
           <button
             type="button"
-            onClick={handleDeleteSubject}
+            onClick={() => setConfirmingDeleteSubject(true)}
             className="rounded border border-red-600 px-3 py-1 text-red-600"
           >
             Excluir disciplina
           </button>
         </div>
       </form>
+
+      <ConfirmDialog
+        open={confirmingDeleteSubject}
+        title="Excluir disciplina"
+        description={`Tem certeza que deseja excluir "${subject.title}"? Essa ação não pode ser desfeita e remove todas as questões desta disciplina.`}
+        confirmLabel="Excluir disciplina"
+        onCancel={() => setConfirmingDeleteSubject(false)}
+        onConfirm={() => {
+          setConfirmingDeleteSubject(false);
+          handleDeleteSubject();
+        }}
+      />
 
       <div className="space-y-4">
         <div className="flex items-center justify-between">
@@ -142,10 +157,7 @@ export default function SubjectDetailPage({
                       editar
                     </button>
                     <button
-                      onClick={async () => {
-                        await deleteQuestion(courseId, subjectId, question.id);
-                        reload();
-                      }}
+                      onClick={() => setConfirmingDeleteQuestionId(question.id)}
                       className="text-red-600 underline"
                     >
                       excluir
@@ -158,6 +170,21 @@ export default function SubjectDetailPage({
           {questions?.length === 0 && <li className="text-sm opacity-70">Nenhuma questão ainda.</li>}
         </ul>
       </div>
+
+      <ConfirmDialog
+        open={confirmingDeleteQuestionId !== null}
+        title="Excluir questão"
+        description="Tem certeza que deseja excluir esta questão? Essa ação não pode ser desfeita."
+        confirmLabel="Excluir questão"
+        onCancel={() => setConfirmingDeleteQuestionId(null)}
+        onConfirm={async () => {
+          const questionId = confirmingDeleteQuestionId;
+          setConfirmingDeleteQuestionId(null);
+          if (!questionId) return;
+          await deleteQuestion(courseId, subjectId, questionId);
+          reload();
+        }}
+      />
     </div>
   );
 }
