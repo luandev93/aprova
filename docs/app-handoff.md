@@ -44,8 +44,9 @@ A hierarquia de navegação é deliberadamente simples:
   registro de progresso.
 - **Simulados**: é uma área separada de prova, com filtros por módulo,
   matéria, dificuldade, quantidade de questões, tempo e modo de execução.
-  Neste momento a interface dos filtros está preparada; o domínio de
-  simulados e sua execução ainda precisam ser implementados no backend.
+  O domínio e a execução real (geração respeitando o peso oficial do
+  edital, resposta e resultado por disciplina) estão implementados — ver
+  seção "Carrossel de questões e simulados" abaixo.
 
 ## Estado — backend e domínio (`apps/api`)
 
@@ -89,6 +90,57 @@ papel `users.role` no backend, mantendo a autorização fora do client.
   (aberta sobre o conteúdo pelo botão de menu).
 - A antiga página `/metas` foi removida; planejamento relevante fica integrado
   à página inicial e ao foco de estudo.
+
+## Carrossel de questões e simulados — 2026-09-08 (sessão de continuação)
+
+Branch `claude/aprova-question-carousel`, criada a partir da ponta desta
+branch (`claude/aprova-app-structure-build-sjjy5p`) — não confundir com
+`claude/aprova-frontend-handoff-1qmaik`, uma branch órfã de uma sessão
+anterior que divergiu antes de todo este trabalho existir e não deve ser
+usada como base para nada.
+
+- **Carrossel de questões** (`apps/web/src/components/question-carousel.tsx`):
+  substitui a lista de questões empilhadas que existia em
+  `/courses/[courseId]` e `/materias/[subjectId]` (duas implementações
+  quase idênticas, agora unificadas). Uma questão por vez, estados
+  `CORRETA`/`ERRADA`/`PULADA`/`NAO_RESPONDIDA`, pular ≠ errar, correção
+  travada após confirmar. Reutilizável: recebe `onAnswer` como callback
+  em vez de decidir como corrigir, então serve tanto o estudo por
+  aula/matéria quanto os simulados.
+- **Backend de simulados** (`apps/api/internal/httpserver/mock_exams.go`,
+  migration `000009_mock_exams`): `subjects.exam_weight_percent` guarda o
+  peso oficial do edital por disciplina (nulo = divide igualmente o que
+  sobrar — um curso ainda funciona antes de todas as disciplinas terem
+  peso curado). `POST /api/student/mock-exams` gera um simulado: modo
+  `complete` distribui a quantidade pedida pelo peso de cada disciplina
+  (método dos maiores restos, soma sempre bate exatamente com o pedido),
+  `subject` restringe a uma matéria, `wrong` reaproveita questões já
+  erradas antes. Resposta e submissão corrigem no servidor, nunca no
+  cliente; resultado inclui detalhamento por disciplina.
+  `PUT /api/admin/courses/{courseID}/subjects/{subjectID}/exam-weight`
+  define o peso de uma disciplina — **ainda não populado para o curso ACS
+  real**; alguém com acesso ao admin precisa setar 20/20/30/30 nas quatro
+  disciplinas do edital para o simulado completo seguir a distribuição
+  oficial de verdade (até lá, ele já funciona, só que com pesos iguais).
+- **Diagnóstico simples por disciplina**: `/api/student/progress` ganhou
+  `correct_answers`/`wrong_answers` por matéria (não é o diagnóstico
+  adaptativo por tópico do handoff mestre — isso continua exigindo
+  modelar tópico de verdade, que `curriculum_topics` já suporta no schema
+  mas nenhuma lógica usa ainda). Aparece em `/materias` ao lado da barra
+  de progresso de aulas.
+- Corrigidos de passagem, encontrados ao validar o trabalho acima (não
+  causados por ele): `go vet`/`go test` não compilavam (`adminRouter`
+  removido mas ainda referenciado pelo teste; import não usado em
+  `student_modules.go`); `next build` falhava (`manifest.ts` com um
+  valor de `purpose` que o tipo do Next não aceita; `\n` literal quebrando
+  duas regras `@media` do CSS de simulados). Nenhum desses estava
+  relacionado a este trabalho — só apareceram ao rodar lint/build/test de
+  verdade, o que reforça o achado da auditoria abaixo: "lint e build não
+  foram executados" antes de commits anteriores.
+- Testado contra Postgres local real (não só skip): distribuição de peso
+  (unitário + ponta a ponta), modo por matéria, modo de revisão de erros,
+  resposta + submissão + resultado por disciplina, bloqueio de resposta
+  após submissão, controle de acesso.
 
 ## Auditoria de frontend — 2026-09-08
 
@@ -230,7 +282,15 @@ primeira camada; o módulo completo ainda não está pronto.
 - [x] Completar a primeira camada de Saúde Pública (15/15, 15 aulas, 150 questões).
 - [x] Completar a primeira camada de Informática (15/15, 15 aulas, 150 questões).\n- [ ] Ampliar o banco de Informática e executar revisão editorial cruzada.
 - [ ] Ampliar os bancos além da camada inicial de dez questões por aula e fazer revisão editorial cruzada.
-- [ ] Implementar domínio/API/execução real de simulados e conectar os filtros.
+- [x] Implementar domínio/API/execução real de simulados e conectar os filtros
+      (peso oficial do edital, modo por matéria, revisão de erros — ver seção
+      "Carrossel de questões e simulados").
+- [ ] Popular `subjects.exam_weight_percent` com os pesos reais do edital ACS
+      (20/20/30/30) via `PUT .../exam-weight` — o simulado completo já
+      funciona, mas com pesos iguais até isso ser feito.
+- [ ] Diagnóstico adaptativo por tópico de verdade (o que existe hoje é um
+      contador simples de certas/erradas por disciplina, não por tópico —
+      falta ligar `curriculum_topics` a alguma lógica de cálculo/recomendação).
 - [ ] Validar os novos fluxos de módulo e matéria isolada antes do próximo release.
 - [ ] CI dedicado de lint/build/test, se necessário.
 - [ ] Login social, caso entre no escopo do produto.
