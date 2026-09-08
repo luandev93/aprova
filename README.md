@@ -31,7 +31,28 @@ O APROVA está hospedado no Google Cloud e com os serviços principais operacion
 - Currículo oficial do curso `acs-trindade-pe-2026` organizado por disciplina e tópico do edital.
 - Os 14 tópicos de Língua Portuguesa do edital estão concluídos em `content/staging/`, com 14 aulas e um banco inicial de 140 questões autorais.
 - Questões oficiais são registradas por metadados, fonte e gabarito confirmado, sem reprodução integral; questões autorais possuem cinco alternativas, explicação, dificuldade e tags.
-- O staging não está publicado. A importação definitiva aguarda a evolução do importador para persistir taxonomia, proveniência, dificuldade e status de revisão.
+- O staging não está publicado. O importador schema v3 já persiste taxonomia, proveniência, dificuldade e status de revisão; a importação definitiva permanece bloqueada até a conclusão editorial do módulo, validação da migration e autorização explícita.
+- O manifesto gerado de Português está em `content/generated/acs-trindade-pe-2026-portugues.schema-v3.json`; ele mantém o curso como rascunho e pode ser reproduzido por `node content/tools/build-portuguese-manifest.mjs`.
+
+### Critério de conclusão do módulo ACS
+
+O módulo **não é considerado pronto** apenas porque uma disciplina ou um manifesto foi concluído. A conclusão exige:
+
+1. todos os tópicos do conteúdo programático oficial mapeados na taxonomia;
+2. uma aula robusta por tópico, cobrindo conceito, regras, exceções, pegadinhas, padrão da banca, exemplos e estratégia de resolução;
+3. questões oficiais catalogadas por metadados e questões autorais revisadas, com cinco alternativas, gabarito único, explicação, dificuldade e múltiplas tags quando aplicável;
+4. banco maior que a camada editorial inicial de dez questões por aula, suficiente para troca, revisão, randomização e simulados;
+5. validação estrutural pelo schema v3 e revisão editorial cruzada;
+6. importação e publicação somente após autorização expressa.
+
+| Disciplina | Peso na prova | Estado editorial |
+|---|---:|---|
+| Língua Portuguesa | 10/50 | 14 tópicos, 14 aulas e 140 questões na primeira camada robusta; ampliação do banco ainda prevista |
+| Informática | 10/50 | conteúdo integral ainda pendente |
+| Conhecimentos Profissionais — ACS | 15/50 | prioridade máxima; conteúdo integral ainda pendente |
+| Saúde Pública | 15/50 | prioridade máxima; conteúdo integral ainda pendente |
+
+Portanto, o módulo ACS permanece **em desenvolvimento** e não deve ser publicado.
 
 ### Aplicação
 
@@ -40,7 +61,7 @@ O APROVA está hospedado no Google Cloud e com os serviços principais operacion
 - Entitlement por usuário com uma assinatura ativa por usuário.
 - Catálogo público separado do admin em `/api/courses`, consumindo somente cursos publicados.
 - Autenticação Firebase no cliente e verificação de ID token na API.
-- Autorização administrativa por papel (`role`).
+- Autorização administrativa ainda baseada temporariamente no e-mail privilegiado; a migração obrigatória para `users.role = admin` permanece pendente no backend.
 - PWA instalável.
 - Testes de integração Go contra PostgreSQL real via `docker-compose.yml`.
 
@@ -149,14 +170,16 @@ Firebase Auth → autenticação de usuários
 
 ### Conteúdo
 
-- Língua Portuguesa está concluída em staging.
-- Evoluir agora o importador de conteúdo para a taxonomia completa antes de qualquer publicação.
-- Depois, priorizar Conhecimentos Profissionais — ACS e Saúde Pública, que somam 30 das 50 questões da prova.
+- Língua Portuguesa possui a primeira camada robusta concluída em staging.
+- Produzir integralmente Conhecimentos Profissionais — ACS e Saúde Pública, que somam 30 das 50 questões da prova.
+- Completar Informática e ampliar os bancos de todas as matérias além da camada inicial de dez questões por aula.
+- Fazer revisão editorial cruzada antes de considerar o módulo ACS concluído.
 
 ### Aplicação
 
-- Evoluir o `content-import` com compatibilidade para os schemas existentes e suporte integral à taxonomia editorial.
+- Executar a suíte Go do importador schema v3 em ambiente com toolchain e PostgreSQL.
 - Implementar autorização administrativa por `users.role` no backend.
+- Manter a auditoria de regressão do frontend antes de cada release.
 
 ### Infraestrutura
 
