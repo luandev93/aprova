@@ -138,7 +138,9 @@
       "topics": [
         {
           "position": 1,
-          "title": "Sistema Único de Saúde — Lei Federal nº 8.080/1990"
+          "title": "Sistema Único de Saúde — Lei Federal nº 8.080/1990",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-01-lei-8080.json"
         },
         {
           "position": 2,
@@ -187,7 +189,7 @@
           "saude-publica-11-rede-atencao-saude.json",
           "saude-publica-12-sistema-unico-saude-sus.json"
         ],
-        "legal_specific_topics_required": 10,
+        "legal_specific_topics_required": 9,
         "rule": "Reaproveitar conceitos e questões compatíveis, mas produzir cobertura normativa específica para cada uma das dez entradas do edital."
       }
     },
@@ -364,9 +366,9 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 48,
-    "covered_topics": 18,
-    "pending_topics": 30,
-    "covered_by_new_staging": 2,
+    "covered_topics": 19,
+    "pending_topics": 29,
+    "covered_by_new_staging": 3,
     "covered_by_full_reuse": 16,
     "rule": "O progresso mede tópicos do edital efetivamente cobertos. Quantidade de arquivos ou aulas novas não é usada como denominador."
   }
