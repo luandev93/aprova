@@ -16,7 +16,19 @@ export default function Home() {
           Entrar
         </Link>
       )}
-      {!loading && user && <p>Logado como {user.email}</p>}
+      {!loading && user && (
+        <>
+          <p>Logado como {user.email}</p>
+          <nav className="flex gap-4">
+            <Link href="/courses" className="underline">
+              Cursos
+            </Link>
+            <Link href="/materias" className="underline">
+              Matérias
+            </Link>
+          </nav>
+        </>
+      )}
     </main>
   );
 }
