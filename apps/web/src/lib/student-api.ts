@@ -13,8 +13,31 @@ export type DashboardStats = {
   progress_percent: number; remaining_lessons: number; remaining_questions: number; days_until_exam: number | null; exam_date: string | null;
   daily_lesson_goal: number; daily_question_goal: number;
 };
-export type SubjectProgress = { id: string; title: string; position: number; total_lessons: number; completed_lessons: number; remaining_lessons: number };
+export type SubjectProgress = {
+  id: string; title: string; position: number;
+  total_lessons: number; completed_lessons: number; remaining_lessons: number;
+  correct_answers: number; wrong_answers: number;
+};
 export type Preferences = { theme: "system" | "light" | "dark"; avatar_url: string };
+
+export type MockExamMode = "complete" | "subject" | "wrong";
+export type Difficulty = "FACIL" | "MEDIO" | "DIFICIL";
+export type MockExamQuestion = { id: string; subject_id: string; statement: string; options: StudyQuestionOption[] };
+export type MockExamAnswer = {
+  question_id: string; selected_position: number; correct: boolean;
+  correct_option_position: number; explanation: string;
+};
+export type MockExamSubjectResult = { subject_id: string; subject_title: string; total: number; correct: number; wrong: number };
+export type MockExamResult = { total: number; correct: number; wrong: number; unanswered: number; by_subject: MockExamSubjectResult[] };
+export type MockExam = {
+  id: string; course_id: string; mode: MockExamMode; question_count: number;
+  duration_minutes: number | null; submitted_at: string | null;
+  questions: MockExamQuestion[]; answers: MockExamAnswer[]; result: MockExamResult | null;
+};
+export type CreateMockExamInput = {
+  course_id: string; mode: MockExamMode; subject_id?: string; difficulty?: Difficulty;
+  quantity: number; duration_minutes?: number;
+};
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await apiFetch(path, init);
@@ -33,3 +56,11 @@ export const getSubjectProgress = () => request<SubjectProgress[]>("/api/student
 export const completeLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "PUT" });
 export const getPreferences = () => request<Preferences>("/api/student/preferences");
 export const savePreferences = (input: Preferences) => request<Preferences>("/api/student/preferences", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(input) });
+
+export const createMockExam = (input: CreateMockExamInput) =>
+  request<MockExam>("/api/student/mock-exams", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(input) });
+export const getMockExam = (examId: string) => request<MockExam>(`/api/student/mock-exams/${examId}`);
+export const submitMockExamAnswer = (examId: string, questionId: string, optionPosition: number) =>
+  request<StudyAnswer>(`/api/student/mock-exams/${examId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
+export const submitMockExam = (examId: string) =>
+  request<MockExamResult>(`/api/student/mock-exams/${examId}/submit`, { method: "POST" });

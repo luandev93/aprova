@@ -1,47 +1,195 @@
 "use client";
 
-import { useState } from "react";
+import { useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
 import { TargetIcon } from "@/components/icons";
+import {
+  createMockExam,
+  getCourses,
+  getStudyCourse,
+  type Course,
+  type Difficulty,
+  type MockExamMode,
+  type StudySubject,
+} from "@/lib/student-api";
 
 export default function SimuladosPage() {
   const { user, loading } = useAuth();
-  const [module, setModule] = useState("all");
-  const [subject, setSubject] = useState("all");
-  const [difficulty, setDifficulty] = useState("all");
+  const router = useRouter();
+
+  const [courses, setCourses] = useState<Course[]>([]);
+  const [courseId, setCourseId] = useState("");
+  const [subjects, setSubjects] = useState<StudySubject[]>([]);
+  const [subjectId, setSubjectId] = useState("");
+  const [difficulty, setDifficulty] = useState<"" | Difficulty>("");
   const [quantity, setQuantity] = useState("20");
   const [duration, setDuration] = useState("60");
-  const [mode, setMode] = useState("complete");
+  const [mode, setMode] = useState<MockExamMode>("complete");
+  const [error, setError] = useState("");
+  const [generating, setGenerating] = useState(false);
+
+  useEffect(() => {
+    if (!user) return;
+    getCourses()
+      .then((data) => {
+        const list = data ?? [];
+        setCourses(list);
+        if (list.length > 0) setCourseId(list[0].id);
+      })
+      .catch((e) => setError(String(e)));
+  }, [user]);
+
+  useEffect(() => {
+    if (!courseId) return;
+    let cancelled = false;
+    getStudyCourse(courseId)
+      .then((course) => {
+        if (cancelled) return;
+        setSubjects(course.subjects);
+        setSubjectId("");
+      })
+      .catch((e) => {
+        if (!cancelled) setError(String(e));
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [courseId]);
 
   if (loading) return <p className="p-8">Carregando...</p>;
   if (!user) return <p className="p-8">Entre para acessar os simulados.</p>;
 
   const field = "btn-secondary";
 
-  return <AppShell user={user}>
-    <div>
-      <p className="eyebrow" style={{ color: "var(--primary)" }}>Área de prova</p>
-      <h1 style={{ fontSize: 28, fontWeight: 800, margin: "6px 0" }}>Simulados</h1>
-      <p style={{ fontSize: 13, color: "var(--muted)" }}>Monte o treino pelo conteúdo que deseja revisar.</p>
-    </div>
+  async function generate() {
+    if (!courseId) {
+      setError("Selecione um curso.");
+      return;
+    }
+    if (mode === "subject" && !subjectId) {
+      setError("Selecione uma matéria para o modo por matéria.");
+      return;
+    }
+    setError("");
+    setGenerating(true);
+    try {
+      const exam = await createMockExam({
+        course_id: courseId,
+        mode,
+        subject_id: mode !== "complete" && subjectId ? subjectId : undefined,
+        difficulty: difficulty || undefined,
+        quantity: Number(quantity),
+        duration_minutes: duration === "none" ? undefined : Number(duration),
+      });
+      router.push(`/simulados/${exam.id}`);
+    } catch (e) {
+      setError(String(e));
+    } finally {
+      setGenerating(false);
+    }
+  }
 
-    <section className="panel" style={{ marginTop: 20 }}>
-      <div className="panel-title"><h2>Filtros</h2><span>defina o treino</span></div>
-      <div className="simulado-filter-grid">
-        <label style={{ display: "grid", gap: 5, fontSize: 11 }}><span>Módulo</span><select className={field} value={module} onChange={e=>setModule(e.target.value)}><option value="all">Todos os módulos</option></select></label>
-        <label style={{ display: "grid", gap: 5, fontSize: 11 }}><span>Matéria</span><select className={field} value={subject} onChange={e=>setSubject(e.target.value)}><option value="all">Todas as matérias</option></select></label>
-        <label style={{ display: "grid", gap: 5, fontSize: 11 }}><span>Dificuldade</span><select className={field} value={difficulty} onChange={e=>setDifficulty(e.target.value)}><option value="all">Todas</option><option value="easy">Fácil</option><option value="medium">Média</option><option value="hard">Difícil</option></select></label>
-        <label style={{ display: "grid", gap: 5, fontSize: 11 }}><span>Questões</span><select className={field} value={quantity} onChange={e=>setQuantity(e.target.value)}><option value="10">10</option><option value="20">20</option><option value="30">30</option><option value="50">50</option><option value="80">80</option></select></label>
-        <label style={{ display: "grid", gap: 5, fontSize: 11 }}><span>Tempo</span><select className={field} value={duration} onChange={e=>setDuration(e.target.value)}><option value="30">30 min</option><option value="60">60 min</option><option value="90">90 min</option><option value="120">120 min</option><option value="none">Sem limite</option></select></label>
-        <label style={{ display: "grid", gap: 5, fontSize: 11 }}><span>Modo</span><select className={field} value={mode} onChange={e=>setMode(e.target.value)}><option value="complete">Simulado completo</option><option value="subject">Por matéria</option><option value="wrong">Revisão de erros</option></select></label>
+  return (
+    <AppShell user={user}>
+      <div>
+        <p className="eyebrow" style={{ color: "var(--primary)" }}>
+          Área de prova
+        </p>
+        <h1 style={{ fontSize: 28, fontWeight: 800, margin: "6px 0" }}>Simulados</h1>
+        <p style={{ fontSize: 13, color: "var(--muted)" }}>Monte o treino pelo conteúdo que deseja revisar.</p>
       </div>
-    </section>
 
-    <section className="panel" style={{ marginTop: 18 }}>
-      <div className="course-icon"><TargetIcon size={22} /></div>
-      <h2 style={{ margin: "0 0 6px", fontSize: 17 }}>Nenhum simulado disponível</h2>
-      <p style={{ margin: 0, color: "var(--muted)", fontSize: 12 }}>Os filtros já estão preparados para o banco de simulados. Quando houver provas cadastradas, esta tela mostrará somente as opções compatíveis com o módulo e as matérias liberadas.</p>
-    </section>
-  </AppShell>;
+      <section className="panel" style={{ marginTop: 20 }}>
+        <div className="panel-title">
+          <h2>Filtros</h2>
+          <span>defina o treino</span>
+        </div>
+        <div className="simulado-filter-grid">
+          <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
+            <span>Curso</span>
+            <select className={field} value={courseId} onChange={(e) => setCourseId(e.target.value)}>
+              {courses.length === 0 && <option value="">Nenhum curso liberado</option>}
+              {courses.map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.title}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
+            <span>Matéria</span>
+            <select
+              className={field}
+              value={subjectId}
+              onChange={(e) => setSubjectId(e.target.value)}
+              disabled={mode === "complete"}
+            >
+              <option value="">{mode === "complete" ? "Todas (peso do edital)" : "Todas as erradas"}</option>
+              {subjects.map((s) => (
+                <option key={s.id} value={s.id}>
+                  {s.title}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
+            <span>Dificuldade</span>
+            <select className={field} value={difficulty} onChange={(e) => setDifficulty(e.target.value as "" | Difficulty)}>
+              <option value="">Todas</option>
+              <option value="FACIL">Fácil</option>
+              <option value="MEDIO">Média</option>
+              <option value="DIFICIL">Difícil</option>
+            </select>
+          </label>
+          <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
+            <span>Questões</span>
+            <select className={field} value={quantity} onChange={(e) => setQuantity(e.target.value)}>
+              <option value="10">10</option>
+              <option value="20">20</option>
+              <option value="30">30</option>
+              <option value="50">50</option>
+              <option value="80">80</option>
+            </select>
+          </label>
+          <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
+            <span>Tempo</span>
+            <select className={field} value={duration} onChange={(e) => setDuration(e.target.value)}>
+              <option value="30">30 min</option>
+              <option value="60">60 min</option>
+              <option value="90">90 min</option>
+              <option value="120">120 min</option>
+              <option value="none">Sem limite</option>
+            </select>
+          </label>
+          <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
+            <span>Modo</span>
+            <select className={field} value={mode} onChange={(e) => setMode(e.target.value as MockExamMode)}>
+              <option value="complete">Simulado completo</option>
+              <option value="subject">Por matéria</option>
+              <option value="wrong">Revisão de erros</option>
+            </select>
+          </label>
+        </div>
+
+        {error && (
+          <div className="notice" style={{ marginTop: 14, borderColor: "var(--danger)" }}>
+            {error}
+          </div>
+        )}
+
+        <button
+          type="button"
+          className="btn-primary"
+          style={{ marginTop: 16 }}
+          onClick={generate}
+          disabled={generating || courses.length === 0}
+        >
+          <TargetIcon size={16} />
+          {generating ? "Gerando..." : "Gerar simulado"}
+        </button>
+      </section>
+    </AppShell>
+  );
 }
