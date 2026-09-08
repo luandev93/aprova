@@ -11,7 +11,7 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 export const metadata: Metadata = {
   title: "APROVA — Preparação para concursos",
-  description: "Plataforma de preparação para concursos com estudo orientado, metas e progresso.",
+  description: "Plataforma de preparação para concursos com módulos, aulas, questões e acompanhamento de progresso.",
   manifest: "/manifest.webmanifest",
 };
 
