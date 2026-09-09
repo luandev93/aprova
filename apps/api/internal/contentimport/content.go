@@ -25,6 +25,7 @@ type Course struct {
 	Slug        string `json:"slug"`
 	Description string `json:"description"`
 	IsPublished bool   `json:"is_published"`
+	ModuleSlug  string `json:"module_slug,omitempty"`
 }
 
 type Subject struct {
@@ -291,7 +292,8 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 	defer tx.Rollback(ctx)
 
 	var existing uuid.UUID
-	err = tx.QueryRow(ctx, `SELECT id FROM courses WHERE slug = $1`, payload.Course.Slug).Scan(&existing)
+	var existingModuleID *uuid.UUID
+	err = tx.QueryRow(ctx, `SELECT id, module_id FROM courses WHERE slug = $1`, payload.Course.Slug).Scan(&existing, &existingModuleID)
 	if err == nil {
 		if !replace {
 			return Stats{}, fmt.Errorf("course slug %q already exists; rerun with --replace to replace it", payload.Course.Slug)
@@ -303,12 +305,26 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 		return Stats{}, fmt.Errorf("check existing course: %w", err)
 	}
 
+	var moduleID any
+	if payload.Course.ModuleSlug != "" {
+		var resolved uuid.UUID
+		if err := tx.QueryRow(ctx, `SELECT id FROM modules WHERE slug = $1`, payload.Course.ModuleSlug).Scan(&resolved); err != nil {
+			if errors.Is(err, pgx.ErrNoRows) {
+				return Stats{}, fmt.Errorf("module slug %q does not exist", payload.Course.ModuleSlug)
+			}
+			return Stats{}, fmt.Errorf("resolve module slug %q: %w", payload.Course.ModuleSlug, err)
+		}
+		moduleID = resolved
+	} else if existingModuleID != nil {
+		moduleID = *existingModuleID
+	}
+
 	var courseID uuid.UUID
 	err = tx.QueryRow(ctx, `
-		INSERT INTO courses (title, slug, description, is_published)
-		VALUES ($1, $2, $3, $4)
+		INSERT INTO courses (title, slug, description, is_published, module_id)
+		VALUES ($1, $2, $3, $4, $5)
 		RETURNING id
-	`, payload.Course.Title, payload.Course.Slug, payload.Course.Description, payload.Course.IsPublished).Scan(&courseID)
+	`, payload.Course.Title, payload.Course.Slug, payload.Course.Description, payload.Course.IsPublished, moduleID).Scan(&courseID)
 	if err != nil {
 		return Stats{}, fmt.Errorf("create course: %w", err)
 	}
