@@ -6,16 +6,12 @@ import { useEffect, useState } from "react";
 import { AppShell } from "@/components/app-shell";
 import { BookIcon, TargetIcon, TimerIcon } from "@/components/icons";
 import { ExamCountdown } from "@/components/exam-countdown";
+import { ModuleProgressBar } from "@/components/module-progress-bar";
 import { apiFetch } from "@/lib/api";
 import { getDashboard, getSubjectProgress, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
 type StudentModule = { id: string; name: string; slug: string; exam_date: string | null; courses: { id: string; title: string; description: string }[] };
-
-function ProgressRing({ value }: { value: number }) {
-  const pct = Math.min(100, Math.max(0, value));
-  return <div aria-label={`${pct.toFixed(0)}% concluído`} style={{ position: "relative", width: 86, height: 86, borderRadius: "50%", background: `conic-gradient(var(--primary) ${pct * 3.6}deg, var(--primary-soft) 0deg)`, display: "grid", placeItems: "center" }}><div style={{ width: 68, height: 68, borderRadius: "50%", background: "var(--surface)", display: "grid", placeItems: "center" }}><strong style={{ fontSize: 17 }}>{pct.toFixed(0)}%</strong></div></div>;
-}
 
 export function Dashboard({ user }: { user: User }) {
   const [stats, setStats] = useState<DashboardStats | null>(null);
@@ -51,10 +47,7 @@ export function Dashboard({ user }: { user: User }) {
     </section>
 
     <section className="dashboard-grid">
-      <div className="panel" style={{ display: "flex", alignItems: "center", gap: 18 }}>
-        <ProgressRing value={stats?.progress_percent ?? 0} />
-        <div><div className="stat-label">Progresso</div><div className="stat-value" style={{ marginTop: 2 }}>{stats?.progress_percent.toFixed(0) ?? "—"}%</div><div className="stat-help">{stats?.remaining_lessons ?? 0} aulas restantes.</div></div>
-      </div>
+      <ModuleProgressBar subjects={subjects} />
       <div className="panel">
         <div className="panel-title"><h2>Prova</h2><span>{stats?.exam_date ? stats.exam_date.split("-").reverse().join("/") : "sem data"}</span></div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 10 }}>
