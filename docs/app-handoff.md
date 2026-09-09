@@ -375,6 +375,11 @@ As alterações abaixo estão na branch canônica, mas ainda não foram publicad
 - Os cartões de **Matérias** usam ícones lineares semânticos para Português,
   Informática, Conhecimentos Profissionais — ACS e Saúde Pública, mantendo o
   livro como fallback para disciplinas futuras.
+- O progresso geral da Página Inicial passou de anel isolado para uma barra
+  horizontal segmentada por matéria. A largura segue `exam_weight_percent`
+  (ACS: 20/20/30/30) e o preenchimento de cada segmento representa as aulas
+  concluídas naquela disciplina; cursos sem pesos completos recebem divisão
+  proporcional segura como fallback.
 
 
 ## Integração com infraestrutura e deploy
