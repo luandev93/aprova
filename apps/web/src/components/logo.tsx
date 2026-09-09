@@ -23,9 +23,9 @@ export function LogoMark({ size = 32, className, checkPop = false }: LogoProps &
     >
       <defs>
         <linearGradient id="aprova-bg" x1="14" y1="6" x2="176" y2="188">
-          <stop offset="0" stopColor="#4facf7" />
-          <stop offset="0.45" stopColor="#1565d8" />
-          <stop offset="1" stopColor="#072a5c" />
+          <stop offset="0" stopColor="#2f7fe0" />
+          <stop offset="0.45" stopColor="#0f4fb0" />
+          <stop offset="1" stopColor="#041d42" />
         </linearGradient>
         <radialGradient id="aprova-sheen" cx="0.3" cy="0.14" r="0.6">
           <stop offset="0" stopColor="#fff" stopOpacity="0.4" />
@@ -37,8 +37,8 @@ export function LogoMark({ size = 32, className, checkPop = false }: LogoProps &
         </linearGradient>
         <linearGradient id="aprova-check" x1="54" y1="132" x2="160" y2="70">
           <stop offset="0" stopColor="#d3f3ff" />
-          <stop offset="0.5" stopColor="#5cc2f7" />
-          <stop offset="1" stopColor="#1f7fe0" />
+          <stop offset="0.5" stopColor="#4db2f0" />
+          <stop offset="1" stopColor="#1568c4" />
         </linearGradient>
         <clipPath id="aprova-squircle">
           <rect width="192" height="192" rx="46" />
