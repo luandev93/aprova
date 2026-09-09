@@ -214,3 +214,18 @@ restrição.
 - `00530fde8487f35111bc28caba82ee9db778202a` — Profissionais 19, ações coletivas e promoção da saúde.
 - `b22a0e7688ce805bd7d826543ad01fc46551da53` — Profissionais 20, trabalho multiprofissional na ESF.
 - `194aee52be18a7f649944d919c312bb8e9faf404` — cobertura curricular concluída em 48/48.
+
+## Auditoria estrutural final dos Conhecimentos Profissionais
+
+Executada diretamente sobre os 20 arquivos de staging em 09/09/2026:
+
+- 20/20 arquivos JSON legíveis;
+- 200 questões e 1.000 alternativas;
+- exatamente 10 questões por tópico e 5 alternativas por questão;
+- exatamente um gabarito por questão;
+- 200 IDs únicos, sem colisões;
+- explicações e tags presentes em todas as questões;
+- dificuldade consolidada: 60 fáceis, 80 médias e 60 difíceis;
+- nenhuma falha estrutural encontrada.
+
+Esta auditoria valida estrutura editorial, não substitui revisão clínica cruzada nem autoriza importação/publicação.
