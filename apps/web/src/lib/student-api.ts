@@ -15,7 +15,7 @@ export type DashboardStats = {
   daily_lesson_goal: number; daily_question_goal: number;
 };
 export type SubjectProgress = {
-  id: string; title: string; position: number;
+  id: string; title: string; position: number; exam_weight_percent: number | null;
   total_lessons: number; completed_lessons: number; remaining_lessons: number;
   correct_answers: number; wrong_answers: number;
 };
