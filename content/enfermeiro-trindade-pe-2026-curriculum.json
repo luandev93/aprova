@@ -243,15 +243,21 @@
         },
         {
           "position": 5,
-          "title": "Procedimentos de enfermagem na Atenção Básica"
+          "title": "Procedimentos de enfermagem na Atenção Básica",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-05-procedimentos-atencao-basica.json"
         },
         {
           "position": 6,
-          "title": "Administração de medicamentos e respostas ao tratamento"
+          "title": "Administração de medicamentos e respostas ao tratamento",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-06-administracao-medicamentos.json"
         },
         {
           "position": 7,
-          "title": "Curativos, cuidados com feridas e evolução do paciente"
+          "title": "Curativos, cuidados com feridas e evolução do paciente",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-07-curativos-feridas-evolucao.json"
         },
         {
           "position": 8,
@@ -392,9 +398,9 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 48,
-    "covered_topics": 32,
-    "pending_topics": 16,
-    "covered_by_new_staging": 16,
+    "covered_topics": 35,
+    "pending_topics": 13,
+    "covered_by_new_staging": 19,
     "covered_by_full_reuse": 16,
     "rule": "O progresso mede tópicos do edital efetivamente cobertos. Quantidade de arquivos ou aulas novas não é usada como denominador."
   }
