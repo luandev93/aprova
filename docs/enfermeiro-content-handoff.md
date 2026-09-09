@@ -95,10 +95,10 @@ arquivos novos.
 | Disciplina | Tópicos do edital | Cobertos | Pendentes | Estratégia |
 |---|---:|---:|---:|---|
 | Língua Portuguesa | 3 | 3 | 0 | reutilização + complemento |
-| Legislação em Saúde | 10 | 3 | 7 | base conceitual reutilizada + estudo normativo |
+| Legislação em Saúde | 10 | 4 | 6 | base conceitual reutilizada + estudo normativo |
 | Conhecimentos Profissionais — Enfermagem | 20 | 0 | 20 | conteúdo específico novo |
 | Saúde Pública | 15 | 15 | 0 | reutilização integral do ACS |
-| **Total** | **48** | **21** | **27** | — |
+| **Total** | **48** | **22** | **26** | — |
 
 ### Português
 
@@ -140,12 +140,12 @@ restrição.
 - currículo oficial criado e validado;
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
-- cobertura: 21/48 tópicos do edital;
-- pendências: 7 tópicos de Legislação e 20 tópicos profissionais;
+- cobertura: 22/48 tópicos do edital;
+- pendências: 6 tópicos de Legislação e 20 tópicos profissionais;
 - Português: 3/3 tópicos cobertos por reutilização e conteúdo complementar;
 - Saúde Pública: 15/15 tópicos cobertos por reutilização;
-- último conteúdo novo concluído: Legislação em Saúde 3 — Saúde na Constituição Federal de 1988;
-- próximo tópico: Legislação em Saúde 4 — Decreto Federal nº 7.508/2011;
+- último conteúdo novo concluído: Legislação em Saúde 4 — Decreto Federal nº 7.508/2011;
+- próximo tópico: Legislação em Saúde 5 — Política Nacional de Atenção Básica, Portaria GM/MS nº 2.436/2017;
 - publicação: bloqueada;
 - deploy: bloqueado.
 
@@ -161,3 +161,5 @@ restrição.
 - `3b42922617d258363a74c5bf35c87d59d4c10deb` — Legislação 2, Lei nº 8.142/1990.
 
 - `5be2c73786b47338852498c6df2386c3d32179b3` — Legislação 3, Saúde na Constituição Federal de 1988.
+
+- `c6695e2c1a8743e86b9c93ea26f7e9028ad7e20e` — Legislação 4, Decreto nº 7.508/2011.
