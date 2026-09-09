@@ -96,9 +96,9 @@ arquivos novos.
 |---|---:|---:|---:|---|
 | Língua Portuguesa | 3 | 3 | 0 | reutilização + complemento |
 | Legislação em Saúde | 10 | 10 | 0 | base conceitual reutilizada + estudo normativo |
-| Conhecimentos Profissionais — Enfermagem | 20 | 14 | 6 | conteúdo específico novo |
+| Conhecimentos Profissionais — Enfermagem | 20 | 17 | 3 | conteúdo específico novo |
 | Saúde Pública | 15 | 15 | 0 | reutilização integral do ACS |
-| **Total** | **48** | **42** | **6** | — |
+| **Total** | **48** | **45** | **3** | — |
 
 ### Português
 
@@ -138,13 +138,13 @@ restrição.
 - currículo oficial criado e validado;
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
-- cobertura: 42/48 tópicos do edital;
-- pendências: 6 tópicos de Conhecimentos Profissionais — Enfermagem;
+- cobertura: 45/48 tópicos do edital;
+- pendências: 3 tópicos de Conhecimentos Profissionais — Enfermagem;
 - Português: 3/3 tópicos cobertos por reutilização e conteúdo complementar;
 - Saúde Pública: 15/15 tópicos cobertos por reutilização;
-- Conhecimentos Profissionais — Enfermagem: 14/20 tópicos cobertos com conteúdo novo;
-- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 14 — Visitas domiciliares e acompanhamento de usuários e famílias;
-- próximo tópico: Conhecimentos Profissionais — Enfermagem 15 — Educação em saúde para a comunidade;
+- Conhecimentos Profissionais — Enfermagem: 17/20 tópicos cobertos com conteúdo novo;
+- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 17 — Registros de atendimentos, procedimentos e sistemas de saúde;
+- próximo tópico: Conhecimentos Profissionais — Enfermagem 18 — Organização de prontuários, materiais, medicamentos e insumos;
 - publicação: bloqueada;
 - deploy: bloqueado.
 
@@ -202,3 +202,8 @@ restrição.
 
 - `3eeeb7d97d93b1ddcdf27b5f86582498ecf93714` — Profissionais 14, visitas domiciliares e acompanhamento familiar.
 - `ed777abad5a94cfc1713101b513b7c252c9c691b` — cobertura curricular atualizada para 42/48.
+
+- `0d5feaaaf7b49650a01c753c4727e103ed4f3592` — Profissionais 15, educação em saúde.
+- `e933aba3fad132a09c54912d97a871e3b921829f` — Profissionais 16, busca ativa.
+- `a11fcb9580a4000c5b0edeb6d025320d204ecae2` — Profissionais 17, registros e sistemas de saúde.
+- `caa15d5c5275ff742f0ce8aa35a9f3885af76c3d` — cobertura curricular atualizada para 45/48.
