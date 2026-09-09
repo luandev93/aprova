@@ -96,9 +96,9 @@ arquivos novos.
 |---|---:|---:|---:|---|
 | Língua Portuguesa | 3 | 3 | 0 | reutilização + complemento |
 | Legislação em Saúde | 10 | 10 | 0 | base conceitual reutilizada + estudo normativo |
-| Conhecimentos Profissionais — Enfermagem | 20 | 10 | 10 | conteúdo específico novo |
+| Conhecimentos Profissionais — Enfermagem | 20 | 13 | 7 | conteúdo específico novo |
 | Saúde Pública | 15 | 15 | 0 | reutilização integral do ACS |
-| **Total** | **48** | **38** | **10** | — |
+| **Total** | **48** | **41** | **7** | — |
 
 ### Português
 
@@ -138,13 +138,13 @@ restrição.
 - currículo oficial criado e validado;
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
-- cobertura: 38/48 tópicos do edital;
-- pendências: 10 tópicos de Conhecimentos Profissionais — Enfermagem;
+- cobertura: 41/48 tópicos do edital;
+- pendências: 7 tópicos de Conhecimentos Profissionais — Enfermagem;
 - Português: 3/3 tópicos cobertos por reutilização e conteúdo complementar;
 - Saúde Pública: 15/15 tópicos cobertos por reutilização;
-- Conhecimentos Profissionais — Enfermagem: 10/20 tópicos cobertos com conteúdo novo;
-- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 10 — Atendimento e acompanhamento de crianças;
-- próximo tópico: Conhecimentos Profissionais — Enfermagem 11 — Acompanhamento de pessoas com hipertensão e diabetes;
+- Conhecimentos Profissionais — Enfermagem: 13/20 tópicos cobertos com conteúdo novo;
+- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 13 — Vacinação e ações de imunização;
+- próximo tópico: Conhecimentos Profissionais — Enfermagem 14 — Visitas domiciliares e acompanhamento de usuários e famílias;
 - publicação: bloqueada;
 - deploy: bloqueado.
 
@@ -194,3 +194,8 @@ restrição.
 - `17ceb30867dd938e555d94597979691e4051aeec` — Profissionais 9, pré-natal de baixo risco.
 - `2ed68dc88acbf1e4c841e9e63351c7cd451a94c5` — Profissionais 10, acompanhamento de crianças.
 - `6ac461d2447407b092652d0a30f9453cddb046dc` — cobertura curricular atualizada para 38/48.
+
+- `83e3f719744ce9dfad670722b69b47cafb82b261` — Profissionais 11, hipertensão e diabetes.
+- `269fed35771f463f8d679e2243de742cbb2fe4a3` — Profissionais 12, prevenção e controle de agravos.
+- `f03932d5d2170998bad31da89624990c36b61e41` — Profissionais 13, vacinação e imunização.
+- `c33d6319bfe61da1f8e34f7b34f2edc889a263b0` — cobertura curricular atualizada para 41/48.
