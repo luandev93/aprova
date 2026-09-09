@@ -179,6 +179,43 @@ Firebase real, no navegador do celular do responsável pelo produto.
   deveria virar, na prática, só o ponto de entrada para publicar/despublicar
   e vincular acesso a um curso já importado — não para autorá-lo do zero.
 
+## Acesso por curso e criação de usuário — 2026-09-09
+
+O painel `/admin/access` liberava acesso por **módulo** (`user_modules`), não
+por curso — cada módulo pode conter mais de um curso, então não dava para
+liberar um curso de um módulo sem liberar todos. Isso não batia com a
+intenção real do painel ("escolher quais cursos cada usuário pode
+acessar"), então a granularidade passou para o curso:
+
+- Migration `000011_user_course_access`: nova tabela `user_courses
+  (user_id, course_id)`; backfill automático a partir de `user_modules`
+  existente (um grant de módulo vira grant em todos os cursos publicados
+  daquele módulo, então ninguém perde acesso na transição).
+- Todo ponto de checagem de matrícula do backend trocou de
+  `user_modules`/`modules` para `user_courses` direto: dashboard, progresso,
+  conclusão de aula, conteúdo da matéria, conteúdo do curso, resposta de
+  questão, geração de simulado, e o `GET /api/courses` do próprio aluno
+  (esse último **também estava quebrado com CORS-adjacent bug de schema
+  antigo** — usava `user_modules` ainda, então "Meus cursos" e o seletor de
+  curso do simulado dependiam dele).
+- `PUT/GET /api/admin/access/users/{userID}/courses` substitui as antigas
+  rotas `.../modules`; o payload agora é `course_ids`, não `module_ids`.
+- **Criar usuário pelo admin**: `POST /api/admin/access/users` usa o
+  Firebase Admin SDK (`Verifier.CreateUser`, já inicializado no backend)
+  para provisionar a conta E cria a linha em `users` na hora — antes só
+  existia login self-service (sem tela de cadastro) e a única forma de um
+  aluno aparecer no seletor do admin era logar pelo menos uma vez. O painel
+  `/admin/access` ganhou um formulário "Novo usuário" (e-mail, senha com
+  botão de gerar aleatória, nome opcional).
+- Confirmado, a pedido do responsável pelo produto: `/admin` já é
+  exclusivo dele — `adminOnly` no backend (`access.go`) recusa qualquer
+  request cujo e-mail autenticado não seja exatamente
+  `luandev93@gmail.com`, e todo dado de aluno (respostas, progresso,
+  simulados, avatar, preferências) já é isolado por `user_id` no Postgres.
+- Design mais compacto: `.topbar` de 72px→60px (54px no mobile), `.panel`
+  de 20px→16px de padding, `.hero`/`.stat-card`/`.course-card` com menos
+  padding e gap, nova quebra em 380px que esconde a data sob o relógio.
+
 ## Auditoria de frontend — 2026-09-08
 
 A auditoria estática verificou os fluxos de autenticação, shell responsivo,

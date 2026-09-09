@@ -10,6 +10,8 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
+	fbauth "firebase.google.com/go/v4/auth"
+
 	"github.com/luandev93/aprova/apps/api/internal/auth"
 )
 
@@ -26,6 +28,7 @@ type accessCourse struct {
 	ID          uuid.UUID `json:"id"`
 	Title       string    `json:"title"`
 	IsPublished bool      `json:"is_published"`
+	Enabled     bool      `json:"enabled"`
 }
 
 type accessModule struct {
@@ -33,16 +36,21 @@ type accessModule struct {
 	Name     string         `json:"name"`
 	Slug     string         `json:"slug"`
 	IsActive bool           `json:"is_active"`
-	Enabled  bool           `json:"enabled"`
 	Courses  []accessCourse `json:"courses"`
 }
 
-type setUserModulesInput struct {
-	ModuleIDs []string `json:"module_ids"`
+type setUserCoursesInput struct {
+	CourseIDs []string `json:"course_ids"`
 }
 
 type setCourseModuleInput struct {
 	ModuleID string `json:"module_id"`
+}
+
+type createUserInput struct {
+	Email       string `json:"email"`
+	Password    string `json:"password"`
+	DisplayName string `json:"display_name"`
 }
 
 func adminOnly(next http.Handler) http.Handler {
@@ -92,8 +100,56 @@ func ensureUserExists(ctx context.Context, pool *pgxpool.Pool, userID uuid.UUID)
 	return nil
 }
 
-func accessRouter(pool *pgxpool.Pool) chi.Router {
+func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 	r := chi.NewRouter()
+
+	// Creates the Firebase Auth account and the matching Postgres row in one
+	// step, so the student shows up in the picker below immediately instead
+	// of only after their first login (syncUserMiddleware normally creates
+	// that row lazily, on first authenticated request).
+	r.Post("/users", func(w http.ResponseWriter, r *http.Request) {
+		var input createUserInput
+		if err := decodeJSON(r, &input); err != nil {
+			writeError(w, http.StatusBadRequest, "invalid body")
+			return
+		}
+		email := strings.TrimSpace(input.Email)
+		if email == "" {
+			writeError(w, http.StatusBadRequest, "email is required")
+			return
+		}
+		if len(input.Password) < 6 {
+			writeError(w, http.StatusBadRequest, "password must be at least 6 characters")
+			return
+		}
+		if verifier == nil {
+			writeError(w, http.StatusInternalServerError, "user creation unavailable")
+			return
+		}
+
+		firebaseUID, err := verifier.CreateUser(r.Context(), email, input.Password)
+		if err != nil {
+			if fbauth.IsEmailAlreadyExists(err) {
+				writeError(w, http.StatusConflict, "email already registered")
+				return
+			}
+			writeError(w, http.StatusBadRequest, "create firebase user")
+			return
+		}
+
+		var user accessUser
+		if err := pool.QueryRow(r.Context(), `
+			INSERT INTO users (firebase_uid, email, display_name)
+			VALUES ($1, $2, $3)
+			RETURNING id, email, display_name, role
+		`, firebaseUID, email, strings.TrimSpace(input.DisplayName)).Scan(
+			&user.ID, &user.Email, &user.DisplayName, &user.Role,
+		); err != nil {
+			writeError(w, http.StatusInternalServerError, "save user")
+			return
+		}
+		writeJSON(w, http.StatusCreated, user)
+	})
 
 	r.Get("/users", func(w http.ResponseWriter, r *http.Request) {
 		rows, err := pool.Query(r.Context(), `
@@ -123,7 +179,7 @@ func accessRouter(pool *pgxpool.Pool) chi.Router {
 		writeJSON(w, http.StatusOK, users)
 	})
 
-	r.Get("/users/{userID}/modules", func(w http.ResponseWriter, r *http.Request) {
+	r.Get("/users/{userID}/courses", func(w http.ResponseWriter, r *http.Request) {
 		userID, err := uuid.Parse(chi.URLParam(r, "userID"))
 		if err != nil {
 			writeError(w, http.StatusBadRequest, "invalid user id")
@@ -144,20 +200,20 @@ func accessRouter(pool *pgxpool.Pool) chi.Router {
 				m.name,
 				m.slug,
 				m.is_active,
-				EXISTS (
-					SELECT 1 FROM user_modules um
-					WHERE um.user_id = $1 AND um.module_id = m.id
-				) AS enabled,
 				c.id,
 				c.title,
-				c.is_published
+				c.is_published,
+				EXISTS (
+					SELECT 1 FROM user_courses uc
+					WHERE uc.user_id = $1 AND uc.course_id = c.id
+				) AS enabled
 			FROM modules m
 			LEFT JOIN courses c ON c.module_id = m.id
 			WHERE m.is_active = true
 			ORDER BY m.name ASC, c.created_at ASC
 		`, userID)
 		if err != nil {
-			writeError(w, http.StatusInternalServerError, "list module access")
+			writeError(w, http.StatusInternalServerError, "list course access")
 			return
 		}
 		defer rows.Close()
@@ -170,17 +226,18 @@ func accessRouter(pool *pgxpool.Pool) chi.Router {
 			var courseID *uuid.UUID
 			var courseTitle *string
 			var coursePublished *bool
+			var courseEnabled bool
 			if err := rows.Scan(
 				&moduleID,
 				&module.Name,
 				&module.Slug,
 				&module.IsActive,
-				&module.Enabled,
 				&courseID,
 				&courseTitle,
 				&coursePublished,
+				&courseEnabled,
 			); err != nil {
-				writeError(w, http.StatusInternalServerError, "decode module access")
+				writeError(w, http.StatusInternalServerError, "decode course access")
 				return
 			}
 			module.ID = moduleID
@@ -194,43 +251,43 @@ func accessRouter(pool *pgxpool.Pool) chi.Router {
 			}
 			if courseID != nil {
 				modules[i].Courses = append(modules[i].Courses, accessCourse{
-					ID: *courseID, Title: *courseTitle, IsPublished: *coursePublished,
+					ID: *courseID, Title: *courseTitle, IsPublished: *coursePublished, Enabled: courseEnabled,
 				})
 			}
 		}
 		if err := rows.Err(); err != nil {
-			writeError(w, http.StatusInternalServerError, "iterate module access")
+			writeError(w, http.StatusInternalServerError, "iterate course access")
 			return
 		}
 		writeJSON(w, http.StatusOK, modules)
 	})
 
-	r.Put("/users/{userID}/modules", func(w http.ResponseWriter, r *http.Request) {
+	r.Put("/users/{userID}/courses", func(w http.ResponseWriter, r *http.Request) {
 		userID, err := uuid.Parse(chi.URLParam(r, "userID"))
 		if err != nil {
 			writeError(w, http.StatusBadRequest, "invalid user id")
 			return
 		}
 
-		var input setUserModulesInput
+		var input setUserCoursesInput
 		if err := decodeJSON(r, &input); err != nil {
 			writeError(w, http.StatusBadRequest, "invalid body")
 			return
 		}
 
-		moduleIDs := make([]uuid.UUID, 0, len(input.ModuleIDs))
-		seen := make(map[uuid.UUID]struct{}, len(input.ModuleIDs))
-		for _, value := range input.ModuleIDs {
+		courseIDs := make([]uuid.UUID, 0, len(input.CourseIDs))
+		seen := make(map[uuid.UUID]struct{}, len(input.CourseIDs))
+		for _, value := range input.CourseIDs {
 			id, err := uuid.Parse(value)
 			if err != nil {
-				writeError(w, http.StatusBadRequest, "invalid module id")
+				writeError(w, http.StatusBadRequest, "invalid course id")
 				return
 			}
 			if _, exists := seen[id]; exists {
 				continue
 			}
 			seen[id] = struct{}{}
-			moduleIDs = append(moduleIDs, id)
+			courseIDs = append(courseIDs, id)
 		}
 
 		tx, err := pool.Begin(r.Context())
@@ -249,17 +306,17 @@ func accessRouter(pool *pgxpool.Pool) chi.Router {
 			return
 		}
 
-		if _, err := tx.Exec(r.Context(), "DELETE FROM user_modules WHERE user_id = $1", userID); err != nil {
-			writeError(w, http.StatusInternalServerError, "clear module access")
+		if _, err := tx.Exec(r.Context(), "DELETE FROM user_courses WHERE user_id = $1", userID); err != nil {
+			writeError(w, http.StatusInternalServerError, "clear course access")
 			return
 		}
-		for _, moduleID := range moduleIDs {
+		for _, courseID := range courseIDs {
 			if _, err := tx.Exec(r.Context(), `
-				INSERT INTO user_modules (user_id, module_id)
-				SELECT $1, id FROM modules WHERE id = $2 AND is_active = true
+				INSERT INTO user_courses (user_id, course_id)
+				SELECT $1, id FROM courses WHERE id = $2 AND is_published = true
 				ON CONFLICT DO NOTHING
-			`, userID, moduleID); err != nil {
-				writeError(w, http.StatusInternalServerError, "grant module access")
+			`, userID, courseID); err != nil {
+				writeError(w, http.StatusInternalServerError, "grant course access")
 				return
 			}
 		}
@@ -268,7 +325,7 @@ func accessRouter(pool *pgxpool.Pool) chi.Router {
 			writeError(w, http.StatusInternalServerError, "commit permissions update")
 			return
 		}
-		writeJSON(w, http.StatusOK, map[string]any{"ok": true, "module_ids": input.ModuleIDs})
+		writeJSON(w, http.StatusOK, map[string]any{"ok": true, "course_ids": input.CourseIDs})
 	})
 
 	r.Get("/modules", func(w http.ResponseWriter, r *http.Request) {

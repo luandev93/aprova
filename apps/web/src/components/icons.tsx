@@ -28,3 +28,4 @@ export const ImageIcon = (props: IconProps) => <Base {...props}><rect x="3" y="4
 export const PlayIcon = (props: IconProps) => <Base {...props}><path d="m8 5 11 7-11 7z"/></Base>;
 export const PauseIcon = (props: IconProps) => <Base {...props}><path d="M8 5v14M16 5v14"/></Base>;
 export const RotateIcon = (props: IconProps) => <Base {...props}><path d="M20 11a8 8 0 1 0 2 5"/><path d="M20 5v6h-6"/></Base>;
+export const UserPlusIcon = (props: IconProps) => <Base {...props}><circle cx="9" cy="8" r="3"/><path d="M3 21a6 6 0 0 1 12 0"/><path d="M19 8v6M16 11h6"/></Base>;

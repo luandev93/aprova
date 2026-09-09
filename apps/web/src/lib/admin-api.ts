@@ -58,6 +58,7 @@ export type AccessCourse = {
   id: string;
   title: string;
   is_published: boolean;
+  enabled: boolean;
 };
 
 export type AccessModule = {
@@ -65,7 +66,6 @@ export type AccessModule = {
   name: string;
   slug: string;
   is_active: boolean;
-  enabled: boolean;
   courses: AccessCourse[];
 };
 
@@ -165,13 +165,15 @@ export const updatePlan = (id: string, input: Omit<Plan, "id" | "created_at" | "
   request<Plan>(`/api/admin/plans/${id}`, { ...json(input), method: "PUT" });
 export const deletePlan = (id: string) => request<void>(`/api/admin/plans/${id}`, { method: "DELETE" });
 
-// User/module permissions
+// User/course permissions
 
 export const listAccessUsers = () => request<AccessUser[]>("/api/admin/access/users");
-export const getUserModuleAccess = (userId: string) =>
-  request<AccessModule[]>(`/api/admin/access/users/${userId}/modules`);
-export const setUserModuleAccess = (userId: string, moduleIds: string[]) =>
-  request<{ ok: boolean; module_ids: string[] }>(`/api/admin/access/users/${userId}/modules`, {
-    ...json({ module_ids: moduleIds }),
+export const createAccessUser = (input: { email: string; password: string; display_name?: string }) =>
+  request<AccessUser>("/api/admin/access/users", json(input));
+export const getUserCourseAccess = (userId: string) =>
+  request<AccessModule[]>(`/api/admin/access/users/${userId}/courses`);
+export const setUserCourseAccess = (userId: string, courseIds: string[]) =>
+  request<{ ok: boolean; course_ids: string[] }>(`/api/admin/access/users/${userId}/courses`, {
+    ...json({ course_ids: courseIds }),
     method: "PUT",
   });

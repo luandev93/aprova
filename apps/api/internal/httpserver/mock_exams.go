@@ -138,16 +138,15 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 			return
 		}
 
-		// Course must be published and covered by a module the student has
-		// access to — same entitlement check as everywhere else in the
-		// student-facing API.
+		// Course must be published and directly granted to the student —
+		// same entitlement check as everywhere else in the student-facing
+		// API.
 		var courseOK bool
 		if err := pool.QueryRow(req.Context(), `
 			SELECT EXISTS(
 				SELECT 1 FROM courses c
-				JOIN modules m ON m.id = c.module_id AND m.is_active = true
-				JOIN user_modules um ON um.module_id = m.id
-				WHERE c.id = $1 AND c.is_published = true AND um.user_id = $2
+				JOIN user_courses uc ON uc.course_id = c.id
+				WHERE c.id = $1 AND c.is_published = true AND uc.user_id = $2
 			)`, courseID, userID).Scan(&courseOK); err != nil || !courseOK {
 			writeError(w, http.StatusNotFound, "course not found")
 			return

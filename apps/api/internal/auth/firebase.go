@@ -80,6 +80,18 @@ func (v *Verifier) Middleware(next http.Handler) http.Handler {
 	})
 }
 
+// CreateUser provisions a new Firebase Auth account with the given email and
+// password (used by the admin panel to onboard a student before their first
+// login) and returns its Firebase UID.
+func (v *Verifier) CreateUser(ctx context.Context, email, password string) (string, error) {
+	params := (&auth.UserToCreate{}).Email(email).Password(password).EmailVerified(false)
+	created, err := v.client.CreateUser(ctx, params)
+	if err != nil {
+		return "", err
+	}
+	return created.UID, nil
+}
+
 // UserFromContext returns the authenticated user attached by Middleware.
 func UserFromContext(ctx context.Context) (User, bool) {
 	u, ok := ctx.Value(userContextKey).(User)

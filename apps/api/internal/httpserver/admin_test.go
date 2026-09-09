@@ -76,7 +76,7 @@ func TestAdminCourseCatalogCRUD(t *testing.T) {
 	pool := testPool(t)
 	q := sqlc.New(pool)
 
-	admin := adminRouter(pool, q)
+	admin := adminRouter(pool, q, nil)
 
 	// A published course requires a module (courses_published_requires_module,
 	// migration 000004) but CreateCourseParams has no module_id field yet —
@@ -181,7 +181,7 @@ func TestAdminCourseCatalogCRUD(t *testing.T) {
 func TestAdminPlansCRUD(t *testing.T) {
 	pool := testPool(t)
 	q := sqlc.New(pool)
-	admin := adminRouter(pool, q)
+	admin := adminRouter(pool, q, nil)
 
 	code, plan := doJSON(t, admin, http.MethodPost, "/plans", map[string]any{
 		"name":        "Plano Anual",
