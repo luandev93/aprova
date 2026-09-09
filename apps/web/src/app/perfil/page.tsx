@@ -45,7 +45,6 @@ export default function ProfilePage() {
   useEffect(() => {
     if (!user) return;
     let active = true;
-    setPerformanceLoading(true);
     getTopicPerformance()
       .then((data) => {
         if (active) {
