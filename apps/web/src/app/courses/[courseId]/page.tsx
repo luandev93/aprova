@@ -4,6 +4,7 @@ import Link from "next/link";
 import { use, useEffect, useState } from "react";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
+import { LoadingScreen } from "@/components/loading-screen";
 import { CheckIcon } from "@/components/icons";
 import { QuestionCarousel } from "@/components/question-carousel";
 import { StudyTimer } from "@/components/study-timer";
@@ -27,7 +28,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   const [course, setCourse] = useState<StudyCourse | null>(null);
   const [error, setError] = useState("");
   useEffect(() => { if (user) getStudyCourse(courseId).then(setCourse).catch(e => setError(toUserMessage(e))); }, [courseId, user]);
-  if (loading) return <p className="p-8">Carregando...</p>;
+  if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para estudar.</p>;
   if (error) return <AppShell user={user}><div className="notice">{error}</div></AppShell>;
   if (!course) return <AppShell user={user}><p>Carregando curso...</p></AppShell>;

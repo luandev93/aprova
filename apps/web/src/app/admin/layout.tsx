@@ -3,6 +3,7 @@
 import { redirect } from "next/navigation";
 
 import { useAuth } from "@/components/auth-provider";
+import { LoadingScreen } from "@/components/loading-screen";
 
 const ADMIN_EMAIL = "luandev93@gmail.com";
 
@@ -10,7 +11,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   const { user, loading } = useAuth();
 
   if (loading) {
-    return <p className="p-8">Carregando...</p>;
+    return <LoadingScreen />;
   }
 
   if (!user) {

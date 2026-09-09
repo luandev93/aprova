@@ -18,6 +18,7 @@ import {
   updateCourse,
 } from "@/lib/admin-api";
 import { ConfirmDialog } from "@/components/confirm-dialog";
+import { LoadingScreen } from "@/components/loading-screen";
 import { toUserMessage, UserFacingError } from "@/lib/errors";
 
 export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[courseId]">) {
@@ -93,7 +94,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
   }
 
   if (!course) {
-    return <p>Carregando...</p>;
+    return <LoadingScreen inline />;
   }
 
   return (

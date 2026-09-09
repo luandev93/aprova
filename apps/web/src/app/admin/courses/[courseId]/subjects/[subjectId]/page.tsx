@@ -17,6 +17,7 @@ import {
 } from "@/lib/admin-api";
 import { ConfirmDialog } from "@/components/confirm-dialog";
 import { QuestionForm } from "@/components/question-form";
+import { LoadingScreen } from "@/components/loading-screen";
 import { toUserMessage } from "@/lib/errors";
 
 export default function SubjectDetailPage({
@@ -63,7 +64,7 @@ export default function SubjectDetailPage({
   }
 
   if (!subject) {
-    return <p>Carregando...</p>;
+    return <LoadingScreen inline />;
   }
 
   return (

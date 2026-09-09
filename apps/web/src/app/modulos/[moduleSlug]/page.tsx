@@ -4,6 +4,7 @@ import Link from "next/link";
 import { use, useEffect, useState } from "react";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
+import { LoadingScreen } from "@/components/loading-screen";
 import { BookIcon, ChevronRightIcon } from "@/components/icons";
 import { apiFetch } from "@/lib/api";
 import { toUserMessage, UserFacingError } from "@/lib/errors";
@@ -29,7 +30,7 @@ export default function ModulePage({ params }: PageProps<"/modulos/[moduleSlug]"
       .catch((err) => setError(toUserMessage(err)));
   }, [moduleSlug, user]);
 
-  if (loading) return <p className="p-8">Carregando...</p>;
+  if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para estudar.</p>;
 
   return <AppShell user={user}>

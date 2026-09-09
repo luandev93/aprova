@@ -4,12 +4,14 @@ import Link from "next/link";
 
 import { useAuth } from "@/components/auth-provider";
 import { Dashboard } from "@/components/dashboard";
+import { LoadingScreen } from "@/components/loading-screen";
+import { Logo } from "@/components/logo";
 
 export default function Home() {
   const { user, loading } = useAuth();
 
   if (loading) {
-    return <p className="p-8 text-center">Carregando...</p>;
+    return <LoadingScreen />;
   }
 
   if (user) {
@@ -18,7 +20,7 @@ export default function Home() {
 
   return (
     <main className="flex flex-1 flex-col items-center justify-center gap-4 p-8 text-center">
-      <h1 className="text-2xl font-semibold">APROVA</h1>
+      <Logo size={38} />
       <p>Plataforma de preparação para concursos.</p>
       <Link href="/login" className="underline">
         Entrar

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AppShell } from "@/components/app-shell";
+import { LoadingScreen } from "@/components/loading-screen";
 import { BookIcon, ChevronRightIcon } from "@/components/icons";
 import { getSubjectProgress, type SubjectProgress } from "@/lib/student-api";
 import { useAuth } from "@/components/auth-provider";
@@ -18,7 +19,7 @@ export default function SubjectsPage() {
     getSubjectProgress().then(setSubjects).catch((err) => setError(toUserMessage(err)));
   }, [user]);
 
-  if (loading) return <p className="p-8">Carregando...</p>;
+  if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para acessar suas matérias.</p>;
 
   return <AppShell user={user}>

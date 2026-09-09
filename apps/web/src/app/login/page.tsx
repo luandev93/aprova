@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 
 import { getFirebaseAuth } from "@/lib/firebase";
+import { Logo } from "@/components/logo";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -36,6 +37,7 @@ export default function LoginPage() {
         className="w-full max-w-sm space-y-4"
         aria-busy={submitting}
       >
+        <Logo size={34} className="mb-2" />
         <div className="space-y-1">
           <h1 className="text-xl font-semibold">Entrar</h1>
           <p className="text-sm opacity-70">Acesse seus módulos e continue seus estudos.</p>

@@ -179,34 +179,28 @@ Firebase real, no navegador do celular do responsável pelo produto.
   deveria virar, na prática, só o ponto de entrada para publicar/despublicar
   e vincular acesso a um curso já importado — não para autorá-lo do zero.
 
-## Acesso por curso e criação de usuário — 2026-09-09
+## Criação de usuário pelo admin — 2026-09-09
 
-O painel `/admin/access` liberava acesso por **módulo** (`user_modules`), não
-por curso — cada módulo pode conter mais de um curso, então não dava para
-liberar um curso de um módulo sem liberar todos. Isso não batia com a
-intenção real do painel ("escolher quais cursos cada usuário pode
-acessar"), então a granularidade passou para o curso:
+Cogitei nesta sessão trocar a granularidade de acesso de módulo para curso
+(`user_courses`), a partir de um relato de que "a ideia era escolher quais
+cursos". Cheguei a implementar (migration `000011`, entitlement por
+`user_courses` em todo o backend, checkbox por curso no admin) — revertido
+na mesma sessão a pedido do responsável pelo produto: o painel deve
+continuar liberando por **módulo** (`user_modules`), como sempre foi. O
+relato original era sobre a lista de módulos aparecer vazia ao testar
+(efeito colateral do bug de CORS descrito na seção anterior, não da
+granularidade do painel). Nada disso chegou a ser aplicado em produção —
+reverter foi só apagar a migration e as trocas de query, sem risco de dado.
+O que sobrou dessa exploração, mantido:
 
-- Migration `000011_user_course_access`: nova tabela `user_courses
-  (user_id, course_id)`; backfill automático a partir de `user_modules`
-  existente (um grant de módulo vira grant em todos os cursos publicados
-  daquele módulo, então ninguém perde acesso na transição).
-- Todo ponto de checagem de matrícula do backend trocou de
-  `user_modules`/`modules` para `user_courses` direto: dashboard, progresso,
-  conclusão de aula, conteúdo da matéria, conteúdo do curso, resposta de
-  questão, geração de simulado, e o `GET /api/courses` do próprio aluno
-  (esse último **também estava quebrado com CORS-adjacent bug de schema
-  antigo** — usava `user_modules` ainda, então "Meus cursos" e o seletor de
-  curso do simulado dependiam dele).
-- `PUT/GET /api/admin/access/users/{userID}/courses` substitui as antigas
-  rotas `.../modules`; o payload agora é `course_ids`, não `module_ids`.
 - **Criar usuário pelo admin**: `POST /api/admin/access/users` usa o
   Firebase Admin SDK (`Verifier.CreateUser`, já inicializado no backend)
   para provisionar a conta E cria a linha em `users` na hora — antes só
   existia login self-service (sem tela de cadastro) e a única forma de um
   aluno aparecer no seletor do admin era logar pelo menos uma vez. O painel
   `/admin/access` ganhou um formulário "Novo usuário" (e-mail, senha com
-  botão de gerar aleatória, nome opcional).
+  botão de gerar aleatória, nome opcional), acima do seletor de aluno de
+  sempre.
 - Confirmado, a pedido do responsável pelo produto: `/admin` já é
   exclusivo dele — `adminOnly` no backend (`access.go`) recusa qualquer
   request cujo e-mail autenticado não seja exatamente
@@ -215,6 +209,33 @@ acessar"), então a granularidade passou para o curso:
 - Design mais compacto: `.topbar` de 72px→60px (54px no mobile), `.panel`
   de 20px→16px de padding, `.hero`/`.stat-card`/`.course-card` com menos
   padding e gap, nova quebra em 380px que esconde a data sob o relógio.
+
+## Identidade visual, transições e loading — 2026-09-09
+
+Ícone/favicon/logo trocados por um monograma "A" próprio (traço arredondado,
+não mais o triângulo de aresta viva anterior) — `src/components/logo.tsx`
+exporta `LogoMark` (só o símbolo) e `Logo` (símbolo + "APROVA"), usados no
+topo do app e no login (que antes não tinha nenhuma marca). Os quatro
+arquivos de ícone estático (`icon.svg`, `apple-icon.svg`,
+`public/icon-{192,512}.svg`) foram regerados com o mesmo traço; os dois
+`maskable` do manifest passaram a ter fundo full-bleed (sem `rx` — quem
+aplica a máscara é o SO, não o próprio SVG). `LoadingScreen`
+(`src/components/loading-screen.tsx`) substitui todo "Carregando..." em
+texto puro por um pulso discreto no monograma — variante `inline` para
+estados aninhados dentro de uma tela já renderizada (ex.: painel de curso do
+admin esperando mais um fetch). Não existe splash screen: é só o estado que
+já aparecia antes, com um componente de verdade.
+
+Transições adicionadas em `globals.css`, todas curtas e sem gerar nenhuma
+mudança de estado pedagógico: fade na troca de página (`.page-content`
+recebe `key={pathname}`, reaproveitando `@keyframes rise` já existente),
+deslizamento horizontal ao trocar de questão no carrossel (`.q-slide`, cuja
+direção depende de ter avançado ou voltado), realce de alternativa com
+transição de cor/borda (`.q-option`), fade+escala no `<dialog>` do
+`ConfirmDialog` e no overlay do menu mobile, hover de botões/cards ajustado
+para 120–150ms. Nada de zoom, 3D, ou avanço automático do carrossel — a
+próxima questão só entra depois de Responder/Pular/navegação manual, e
+PULADA continua distinto de ERRADA.
 
 ## Auditoria de frontend — 2026-09-08
 

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type CSSProperties } from "react";
 
 import { ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
 import type { MockExamAnswer, StudyAnswer, StudyQuestion } from "@/lib/student-api";
@@ -74,9 +74,12 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
 
   // Reset the uncommitted selection when moving to a different question,
   // adjusted during render (React's documented pattern) instead of an
-  // effect, so it lands in the same commit as the navigation.
+  // effect, so it lands in the same commit as the navigation. The same
+  // diff also picks which way the next question should slide in from.
   const [renderedIndex, setRenderedIndex] = useState(index);
+  const [slideDir, setSlideDir] = useState(1);
   if (index !== renderedIndex) {
+    setSlideDir(index > renderedIndex ? 1 : -1);
     setRenderedIndex(index);
     setPending(null);
     setError("");
@@ -142,49 +145,52 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
         <div className="progress-fill" style={{ width: `${Math.round((answeredCount / questions.length) * 100)}%` }} />
       </div>
 
-      <p style={{ fontWeight: 700, fontSize: 14, margin: "16px 0 12px" }}>{question.statement}</p>
+      <div key={question.id} className="q-slide" style={{ "--slide-dir": slideDir } as CSSProperties}>
+        <p style={{ fontWeight: 700, fontSize: 14, margin: "16px 0 12px" }}>{question.statement}</p>
 
-      <fieldset style={{ display: "grid", gap: 8, border: 0, padding: 0, margin: 0 }} disabled={submitting}>
-        <legend className="sr-only">Alternativas</legend>
-        {question.options.map((option) => {
-          const isSelected = selectedPosition === option.position;
-          const isCorrectOption = isLocked && outcome.result?.correct_option_position === option.position;
-          const isWrongSelected = isLocked && isSelected && !isCorrectOption;
+        <fieldset style={{ display: "grid", gap: 8, border: 0, padding: 0, margin: 0 }} disabled={submitting}>
+          <legend className="sr-only">Alternativas</legend>
+          {question.options.map((option) => {
+            const isSelected = selectedPosition === option.position;
+            const isCorrectOption = isLocked && outcome.result?.correct_option_position === option.position;
+            const isWrongSelected = isLocked && isSelected && !isCorrectOption;
 
-          return (
-            <label
-              key={option.id}
-              style={{
-                display: "flex",
-                gap: 10,
-                alignItems: "flex-start",
-                padding: 12,
-                border: "1px solid",
-                borderColor: isCorrectOption ? "var(--success)" : isWrongSelected ? "var(--danger)" : "var(--line)",
-                borderRadius: 10,
-                background: isCorrectOption
-                  ? "color-mix(in srgb, var(--success) 10%, transparent)"
-                  : isWrongSelected
-                    ? "color-mix(in srgb, var(--danger) 8%, transparent)"
-                    : "transparent",
-                cursor: isLocked ? "default" : "pointer",
-              }}
-            >
-              <input
-                type="radio"
-                name={question.id}
-                checked={isSelected}
-                disabled={isLocked}
-                onChange={() => setPending(option.position)}
-                style={{ marginTop: 3 }}
-              />
-              <span>
-                {String.fromCharCode(64 + option.position)}. {option.body}
-              </span>
-            </label>
-          );
-        })}
-      </fieldset>
+            return (
+              <label
+                key={option.id}
+                className="q-option"
+                style={{
+                  display: "flex",
+                  gap: 10,
+                  alignItems: "flex-start",
+                  padding: 12,
+                  border: "1px solid",
+                  borderColor: isCorrectOption ? "var(--success)" : isWrongSelected ? "var(--danger)" : "var(--line)",
+                  borderRadius: 10,
+                  background: isCorrectOption
+                    ? "color-mix(in srgb, var(--success) 10%, transparent)"
+                    : isWrongSelected
+                      ? "color-mix(in srgb, var(--danger) 8%, transparent)"
+                      : "transparent",
+                  cursor: isLocked ? "default" : "pointer",
+                }}
+              >
+                <input
+                  type="radio"
+                  name={question.id}
+                  checked={isSelected}
+                  disabled={isLocked}
+                  onChange={() => setPending(option.position)}
+                  style={{ marginTop: 3 }}
+                />
+                <span>
+                  {String.fromCharCode(64 + option.position)}. {option.body}
+                </span>
+              </label>
+            );
+          })}
+        </fieldset>
+      </div>
 
       {error && (
         <div className="notice" style={{ marginTop: 10, borderColor: "var(--danger)" }}>

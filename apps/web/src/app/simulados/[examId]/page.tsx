@@ -4,6 +4,7 @@ import Link from "next/link";
 import { use, useEffect, useState } from "react";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
+import { LoadingScreen } from "@/components/loading-screen";
 import { MockExamResult } from "@/components/mock-exam-result";
 import { QuestionCarousel } from "@/components/question-carousel";
 import { getMockExam, submitMockExam, submitMockExamAnswer, type MockExam } from "@/lib/student-api";
@@ -29,7 +30,7 @@ export default function MockExamPage({ params }: PageProps<"/simulados/[examId]"
       .catch((e) => setError(toUserMessage(e)));
   }, [examId, user]);
 
-  if (loading) return <p className="p-8">Carregando...</p>;
+  if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para acessar o simulado.</p>;
 
   async function finish() {

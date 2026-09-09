@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { BookIcon, ChartIcon, ListIcon, UserIcon, SettingsIcon, MenuIcon, LogOutIcon, TargetIcon } from "@/components/icons";
 import { PWAInstall } from "@/components/pwa-install";
+import { Logo } from "@/components/logo";
 
 const adminEmail = "luandev93@gmail.com";
 
@@ -93,9 +94,8 @@ export function AppShell({ user, children }: { user: User; children: React.React
           <button type="button" className="sidebar-toggle icon-action" onClick={toggleSidebar} aria-label="Abrir ou recolher menu de navegação" title="Menu de navegação">
             <MenuIcon size={18} />
           </button>
-          <Link href="/" className="brand" aria-label="APROVA início">
-            <span className="brand-mark" aria-hidden="true">A</span>
-            <span>APROVA</span>
+          <Link href="/" aria-label="APROVA início">
+            <Logo size={30} />
           </Link>
         </div>
 
@@ -126,7 +126,9 @@ export function AppShell({ user, children }: { user: User; children: React.React
         {mobileOpen && <button type="button" className="sidebar-overlay" aria-label="Fechar menu" onClick={() => setMobileOpen(false)} />}
 
         <div className="main-column">
-          <main className="page-content">{children}</main>
+          <main className="page-content" key={pathname} style={{ animation: "rise .2s ease both" }}>
+            {children}
+          </main>
         </div>
       </div>
     </div>

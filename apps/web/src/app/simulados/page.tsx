@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
+import { LoadingScreen } from "@/components/loading-screen";
 import { TargetIcon } from "@/components/icons";
 import {
   createMockExam,
@@ -59,7 +60,7 @@ export default function SimuladosPage() {
     };
   }, [courseId]);
 
-  if (loading) return <p className="p-8">Carregando...</p>;
+  if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para acessar os simulados.</p>;
 
   const field = "btn-secondary";
