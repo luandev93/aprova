@@ -96,9 +96,9 @@ arquivos novos.
 |---|---:|---:|---:|---|
 | Língua Portuguesa | 3 | 3 | 0 | reutilização + complemento |
 | Legislação em Saúde | 10 | 10 | 0 | base conceitual reutilizada + estudo normativo |
-| Conhecimentos Profissionais — Enfermagem | 20 | 13 | 7 | conteúdo específico novo |
+| Conhecimentos Profissionais — Enfermagem | 20 | 14 | 6 | conteúdo específico novo |
 | Saúde Pública | 15 | 15 | 0 | reutilização integral do ACS |
-| **Total** | **48** | **41** | **7** | — |
+| **Total** | **48** | **42** | **6** | — |
 
 ### Português
 
@@ -138,13 +138,13 @@ restrição.
 - currículo oficial criado e validado;
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
-- cobertura: 41/48 tópicos do edital;
-- pendências: 7 tópicos de Conhecimentos Profissionais — Enfermagem;
+- cobertura: 42/48 tópicos do edital;
+- pendências: 6 tópicos de Conhecimentos Profissionais — Enfermagem;
 - Português: 3/3 tópicos cobertos por reutilização e conteúdo complementar;
 - Saúde Pública: 15/15 tópicos cobertos por reutilização;
-- Conhecimentos Profissionais — Enfermagem: 13/20 tópicos cobertos com conteúdo novo;
-- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 13 — Vacinação e ações de imunização;
-- próximo tópico: Conhecimentos Profissionais — Enfermagem 14 — Visitas domiciliares e acompanhamento de usuários e famílias;
+- Conhecimentos Profissionais — Enfermagem: 14/20 tópicos cobertos com conteúdo novo;
+- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 14 — Visitas domiciliares e acompanhamento de usuários e famílias;
+- próximo tópico: Conhecimentos Profissionais — Enfermagem 15 — Educação em saúde para a comunidade;
 - publicação: bloqueada;
 - deploy: bloqueado.
 
@@ -199,3 +199,6 @@ restrição.
 - `269fed35771f463f8d679e2243de742cbb2fe4a3` — Profissionais 12, prevenção e controle de agravos.
 - `f03932d5d2170998bad31da89624990c36b61e41` — Profissionais 13, vacinação e imunização.
 - `c33d6319bfe61da1f8e34f7b34f2edc889a263b0` — cobertura curricular atualizada para 41/48.
+
+- `3eeeb7d97d93b1ddcdf27b5f86582498ecf93714` — Profissionais 14, visitas domiciliares e acompanhamento familiar.
+- `ed777abad5a94cfc1713101b513b7c252c9c691b` — cobertura curricular atualizada para 42/48.
