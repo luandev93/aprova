@@ -297,7 +297,9 @@
         },
         {
           "position": 14,
-          "title": "Visitas domiciliares e acompanhamento de usuários e famílias"
+          "title": "Visitas domiciliares e acompanhamento de usuários e famílias",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-14-visitas-domiciliares.json"
         },
         {
           "position": 15,
@@ -410,9 +412,9 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 48,
-    "covered_topics": 41,
-    "pending_topics": 7,
-    "covered_by_new_staging": 25,
+    "covered_topics": 42,
+    "pending_topics": 6,
+    "covered_by_new_staging": 26,
     "covered_by_full_reuse": 16,
     "rule": "O progresso mede tópicos do edital efetivamente cobertos. Quantidade de arquivos ou aulas novas não é usada como denominador."
   }
