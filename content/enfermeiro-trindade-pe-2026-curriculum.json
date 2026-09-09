@@ -144,23 +144,33 @@
         },
         {
           "position": 2,
-          "title": "Participação da comunidade na gestão do SUS — Lei Federal nº 8.142/1990"
+          "title": "Participação da comunidade na gestão do SUS — Lei Federal nº 8.142/1990",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-02-lei-8142.json"
         },
         {
           "position": 3,
-          "title": "Saúde na Constituição Federal de 1988"
+          "title": "Saúde na Constituição Federal de 1988",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-03-constituicao-federal.json"
         },
         {
           "position": 4,
-          "title": "Organização do SUS — Decreto Federal nº 7.508/2011"
+          "title": "Organização do SUS — Decreto Federal nº 7.508/2011",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-04-decreto-7508.json"
         },
         {
           "position": 5,
-          "title": "Política Nacional de Atenção Básica — Portaria GM/MS nº 2.436/2017"
+          "title": "Política Nacional de Atenção Básica — Portaria GM/MS nº 2.436/2017",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-05-pnab.json"
         },
         {
           "position": 6,
-          "title": "Política Nacional de Humanização"
+          "title": "Política Nacional de Humanização",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-06-pnh.json"
         },
         {
           "position": 7,
@@ -366,9 +376,9 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 48,
-    "covered_topics": 19,
-    "pending_topics": 29,
-    "covered_by_new_staging": 3,
+    "covered_topics": 24,
+    "pending_topics": 24,
+    "covered_by_new_staging": 8,
     "covered_by_full_reuse": 16,
     "rule": "O progresso mede tópicos do edital efetivamente cobertos. Quantidade de arquivos ou aulas novas não é usada como denominador."
   }
