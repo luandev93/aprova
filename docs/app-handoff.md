@@ -354,6 +354,29 @@ tabelas já existentes. O rollback da 000008 preserva `difficulty`, pertencente 
 `schema_migrations`. Os testes v3 foram adicionados, mas não foram executados
 nesta sessão porque o runtime de trabalho não possui a toolchain Go.
 
+
+## Ajustes de experiência versionados após o release — 2026-09-09
+
+As alterações abaixo estão na branch canônica, mas ainda não foram publicadas:
+
+- `Meu Perfil` ganhou a ação protegida **Resetar respostas**, com diálogo de
+  confirmação. O endpoint autenticado
+  `DELETE /api/student/progress/answers` remove somente as tentativas e os
+  simulados do usuário logado; conta, acessos, aulas concluídas, foto e tema
+  permanecem intactos.
+- A listagem usada por **Cursos** e **Simulados** foi corrigida. O roteador
+  montado em `/api/courses` agora responde também na própria raiz, e a tela
+  de simulados usa `/api/student/modules`, a mesma fonte da Página Inicial.
+- A Página Inicial substitui o temporizador de foco inferior por uma contagem
+  regressiva acessível até a prova. A data pertence ao módulo, não ao
+  componente: a migration `000011_acs_exam_date` define
+  `modules.exam_date = 2026-12-06` para o módulo `acs`. Essa migration
+  ainda não foi aplicada em produção.
+- Os cartões de **Matérias** usam ícones lineares semânticos para Português,
+  Informática, Conhecimentos Profissionais — ACS e Saúde Pública, mantendo o
+  livro como fallback para disciplinas futuras.
+
+
 ## Integração com infraestrutura e deploy
 
 - `apps/api/Dockerfile` gera imagem multi-stage com runtime distroless.
