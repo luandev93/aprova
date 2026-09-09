@@ -386,6 +386,31 @@ As alterações abaixo estão na branch canônica, mas ainda não foram publicad
   disciplina; números e rótulos acompanham as cores para acessibilidade.
 
 
+## Diagnóstico por tópico e compartilhamento — 2026-09-09
+
+- `Meu Perfil` possui dois gráficos de pizza alimentados por dados reais:
+  acertos e erros agrupados pelo tópico principal do edital. O endpoint
+  autenticado `GET /api/student/progress/topics` usa somente a tentativa
+  mais recente de cada questão, conta cada questão uma única vez e respeita
+  os módulos liberados ao usuário.
+- Quando uma questão está ligada a uma tag filha, o diagnóstico sobe para o
+  tópico-pai de `curriculum_topics`. O vínculo de maior `relevance` é
+  escolhido de forma determinística; itens sem taxonomia aparecem como
+  `Sem tópico do edital`, sem serem ocultados.
+- Para manter a leitura viável, o frontend mostra individualmente até seis
+  tópicos mais frequentes e agrupa a cauda em `Outros tópicos`. A legenda
+  informa disciplina, tópico, quantidade e percentual; os gráficos possuem
+  texto alternativo e estado vazio.
+- A tela pós-simulado ganhou `Compartilhar resultado`. Em dispositivos
+  compatíveis usa o compartilhamento nativo; nos demais copia um resumo com
+  aproveitamento, acertos, erros, não respondidas e resultado por disciplina.
+  O compartilhamento não inclui nome, e-mail, IDs nem alternativas marcadas.
+- O seletor de matéria do simulado diferencia corretamente os modos: peso do
+  edital, revisão de erros e seleção obrigatória por matéria. Sem curso
+  carregado, orienta selecionar primeiro um curso em vez de exibir
+  `Todas as erradas` indevidamente.
+
+
 ## Integração com infraestrutura e deploy
 
 - `apps/api/Dockerfile` gera imagem multi-stage com runtime distroless.
@@ -426,9 +451,10 @@ primeira camada; o módulo completo ainda não está pronto.
       slug/título com `content/acs-trindade-pe-2026-curriculum.json`. Ainda
       não aplicada em produção (migrations só rodam com autorização
       expressa).
-- [ ] Diagnóstico adaptativo por tópico de verdade (o que existe hoje é um
-      contador simples de certas/erradas por disciplina, não por tópico —
-      falta ligar `curriculum_topics` a alguma lógica de cálculo/recomendação).
+- [ ] Completar o diagnóstico adaptativo com recomendações de estudo. A
+      medição por tópico já existe em `GET /api/student/progress/topics` e
+      nos gráficos do perfil; falta transformar esses dados em priorização
+      automática de aulas e questões.
 - [ ] Validar os novos fluxos de módulo e matéria isolada antes do próximo release.
 - [ ] CI dedicado de lint/build/test, se necessário.
 - [ ] Login social, caso entre no escopo do produto.
