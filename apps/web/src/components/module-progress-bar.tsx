@@ -51,7 +51,12 @@ export function ModuleProgressBar({ subjects }: { subjects: SubjectProgress[] })
       <div style={{ display: "grid", gap: 12, marginTop: 4 }}>
         {subjects.map((subject, index) => {
           const weight = Math.round(weights[index]);
+          const done = Math.round(progress[index]);
           const color = BAR_COLORS[index % BAR_COLORS.length];
+          // Below this fill width the "X%" label can't fit inside the bar
+          // (it'd be clipped or overlap the track) — show it just outside
+          // the fill instead of forcing a fake minimum width on the bar.
+          const labelFitsInside = done >= 12;
           return (
             <div key={subject.id}>
               <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 5, fontSize: 12.5 }}>
@@ -63,25 +68,40 @@ export function ModuleProgressBar({ subjects }: { subjects: SubjectProgress[] })
               </div>
               <div
                 role="img"
-                aria-label={shortTitle(subject.title) + ": peso " + weight + "% do edital, " + Math.round(progress[index]) + "% das aulas concluídas"}
-                title={Math.round(progress[index]) + "% das aulas concluídas"}
-                style={{ height: 22, borderRadius: 8, background: "var(--primary-soft)", overflow: "hidden" }}
+                aria-label={shortTitle(subject.title) + ": " + done + "% das aulas concluídas (peso " + weight + "% do edital)"}
+                title={done + "% das aulas concluídas"}
+                style={{ height: 22, borderRadius: 8, background: "var(--primary-soft)", overflow: "hidden", position: "relative" }}
               >
                 <div
                   style={{
-                    width: `${Math.max(weight, 14)}%`,
+                    width: `${done}%`,
                     height: "100%",
                     background: color,
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "flex-end",
-                    padding: "0 8px",
+                    padding: labelFitsInside ? "0 8px" : 0,
                     boxSizing: "border-box",
                     transition: "width 220ms ease",
                   }}
                 >
-                  <span style={{ color: "#fff", fontSize: 11, fontWeight: 700 }}>{weight}%</span>
+                  {labelFitsInside && <span style={{ color: "#fff", fontSize: 11, fontWeight: 700 }}>{done}%</span>}
                 </div>
+                {!labelFitsInside && (
+                  <span
+                    style={{
+                      position: "absolute",
+                      top: "50%",
+                      left: `calc(${done}% + 8px)`,
+                      transform: "translateY(-50%)",
+                      fontSize: 11,
+                      fontWeight: 700,
+                      color: "var(--foreground)",
+                    }}
+                  >
+                    {done}%
+                  </span>
+                )}
               </div>
             </div>
           );
