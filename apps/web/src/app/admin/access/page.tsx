@@ -5,9 +5,9 @@ import { useEffect, useState } from "react";
 import { BookIcon, CheckIcon, ChevronRightIcon, LockIcon, UserPlusIcon } from "@/components/icons";
 import {
   createAccessUser,
-  getUserCourseAccess,
+  getUserModuleAccess,
   listAccessUsers,
-  setUserCourseAccess,
+  setUserModuleAccess,
   type AccessModule,
   type AccessUser,
 } from "@/lib/admin-api";
@@ -33,7 +33,7 @@ export default function AccessPage() {
   const [createError, setCreateError] = useState("");
   const [showNewUser, setShowNewUser] = useState(false);
 
-  // Clear the previous user's courses the instant the selection changes,
+  // Clear the previous user's modules the instant the selection changes,
   // adjusted during render (React's documented pattern) instead of an
   // effect, so it lands in the same commit as the selection itself.
   const [renderedSelected, setRenderedSelected] = useState(selected);
@@ -53,10 +53,10 @@ export default function AccessPage() {
 
   useEffect(() => {
     if (!selected) return;
-    getUserCourseAccess(selected)
+    getUserModuleAccess(selected)
       .then((mods) => {
         setModules(mods);
-        setChecked(mods.flatMap((m) => m.courses.filter((c) => c.enabled).map((c) => c.id)));
+        setChecked(mods.filter((m) => m.enabled).map((m) => m.id));
       })
       .catch((e) => setMessage(toUserMessage(e)));
   }, [selected]);
@@ -65,7 +65,7 @@ export default function AccessPage() {
     setSaving(true);
     setMessage("");
     try {
-      await setUserCourseAccess(selected, checked);
+      await setUserModuleAccess(selected, checked);
       setMessage("Permissões salvas.");
     } catch (e) {
       setMessage(toUserMessage(e));
@@ -98,7 +98,6 @@ export default function AccessPage() {
   }
 
   const selectedUser = users.find((u) => u.id === selected);
-  const totalCourses = modules.reduce((n, m) => n + m.courses.length, 0);
 
   return (
     <div style={{ display: "grid", gap: 14, maxWidth: 640 }}>
@@ -110,9 +109,9 @@ export default function AccessPage() {
         <p className="eyebrow" style={{ color: "var(--primary)" }}>
           Controle de acesso
         </p>
-        <h1 style={{ fontSize: 22, fontWeight: 800, margin: "4px 0" }}>Liberação de cursos</h1>
+        <h1 style={{ fontSize: 22, fontWeight: 800, margin: "4px 0" }}>Liberação de módulos</h1>
         <p style={{ color: "var(--muted)", fontSize: 12.5, margin: 0 }}>
-          Escolha o aluno e marque exatamente quais cursos ele pode acessar.
+          Escolha o aluno e libere módulos. Cada módulo já carrega seus cursos automaticamente.
         </p>
       </div>
 
@@ -204,68 +203,60 @@ export default function AccessPage() {
         {selectedUser && (
           <div style={{ marginTop: 16 }}>
             <div className="panel-title" style={{ marginBottom: 10 }}>
-              <h2 style={{ fontSize: 13 }}>Cursos disponíveis</h2>
-              <span style={{ fontSize: 11 }}>
-                {checked.length}/{totalCourses} liberado(s)
-              </span>
+              <h2 style={{ fontSize: 13 }}>Módulos disponíveis</h2>
+              <span style={{ fontSize: 11 }}>{checked.length} liberado(s)</span>
             </div>
 
-            {modules.length === 0 && <p style={{ fontSize: 12, color: "var(--muted)" }}>Nenhum curso cadastrado ainda.</p>}
+            {modules.length === 0 && <p style={{ fontSize: 12, color: "var(--muted)" }}>Nenhum módulo cadastrado ainda.</p>}
 
-            <div style={{ display: "grid", gap: 14 }}>
-              {modules.map((m) => (
-                <div key={m.id}>
-                  <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 6 }}>
-                    <BookIcon size={14} />
-                    <strong style={{ fontSize: 12 }}>{m.name}</strong>
-                  </div>
-                  {m.courses.length === 0 ? (
-                    <p style={{ fontSize: 11.5, color: "var(--muted)", margin: "0 0 0 20px" }}>Sem cursos neste módulo ainda.</p>
-                  ) : (
-                    <div style={{ display: "grid", gap: 6 }}>
-                      {m.courses.map((c) => {
-                        const isChecked = checked.includes(c.id);
-                        return (
-                          <label
-                            key={c.id}
-                            style={{
-                              display: "flex",
-                              alignItems: "center",
-                              gap: 10,
-                              padding: "10px 12px",
-                              border: "1px solid var(--line)",
-                              borderRadius: 10,
-                              cursor: c.is_published ? "pointer" : "not-allowed",
-                              opacity: c.is_published ? 1 : 0.55,
-                              background: isChecked ? "var(--primary-soft)" : "var(--surface)",
-                            }}
-                          >
-                            <input
-                              type="checkbox"
-                              checked={isChecked}
-                              disabled={!c.is_published}
-                              onChange={(e) =>
-                                setChecked((v) => (e.target.checked ? [...v, c.id] : v.filter((id) => id !== c.id)))
-                              }
-                            />
-                            <div style={{ flex: 1, minWidth: 0 }}>
-                              <div style={{ fontSize: 13, fontWeight: 600, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-                                {c.title}
-                              </div>
-                              {!c.is_published && (
-                                <div style={{ fontSize: 10.5, color: "var(--muted)", display: "flex", alignItems: "center", gap: 4, marginTop: 2 }}>
-                                  <ChevronRightIcon size={11} /> rascunho — publique antes de liberar
-                                </div>
-                              )}
-                            </div>
-                            {isChecked ? <CheckIcon size={16} /> : <LockIcon size={15} />}
-                          </label>
-                        );
-                      })}
+            <div style={{ display: "grid", gap: 8 }}>
+              {modules.map((m) => {
+                const isChecked = checked.includes(m.id);
+                return (
+                  <label
+                    key={m.id}
+                    style={{
+                      display: "flex",
+                      alignItems: "flex-start",
+                      gap: 10,
+                      padding: "10px 12px",
+                      border: "1px solid var(--line)",
+                      borderRadius: 10,
+                      cursor: "pointer",
+                      background: isChecked ? "var(--primary-soft)" : "var(--surface)",
+                    }}
+                  >
+                    <input
+                      type="checkbox"
+                      checked={isChecked}
+                      style={{ marginTop: 3 }}
+                      onChange={(e) =>
+                        setChecked((v) => (e.target.checked ? [...v, m.id] : v.filter((id) => id !== m.id)))
+                      }
+                    />
+                    <div style={{ flex: 1, minWidth: 0 }}>
+                      <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 13, fontWeight: 600 }}>
+                        <BookIcon size={14} />
+                        {m.name}
+                      </div>
+                      <div style={{ fontSize: 10.5, color: "var(--muted)", marginTop: 3 }}>
+                        {m.courses.length} curso(s) vinculado(s)
+                      </div>
+                      {m.courses.map((c) => (
+                        <div
+                          key={c.id}
+                          style={{ fontSize: 11, color: "var(--muted)", marginTop: 4, display: "flex", alignItems: "center", gap: 4 }}
+                        >
+                          <ChevronRightIcon size={11} />
+                          {c.title}
+                          {!c.is_published && <span> · rascunho</span>}
+                        </div>
+                      ))}
                     </div>
-                  )}
-                </div>
-              ))}
+                    {isChecked ? <CheckIcon size={19} /> : <LockIcon size={18} />}
+                  </label>
+                );
+              })}
             </div>
 
             <button

@@ -57,6 +57,10 @@ func seedMockExamFixture(t *testing.T, pool *pgxpool.Pool, admin http.Handler) m
 	}
 	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM modules WHERE id = $1`, moduleID) })
 
+	if _, err := pool.Exec(ctx, `INSERT INTO user_modules (user_id, module_id) VALUES ($1, $2)`, userID, moduleID); err != nil {
+		t.Fatalf("grant module: %v", err)
+	}
+
 	code, course := doJSON(t, admin, http.MethodPost, "/courses", map[string]any{
 		"title":        "Curso simulado",
 		"slug":         fmt.Sprintf("mock-exam-course-%d", pid),
@@ -76,10 +80,6 @@ func seedMockExamFixture(t *testing.T, pool *pgxpool.Pool, admin http.Handler) m
 		`UPDATE courses SET module_id = $1, is_published = true WHERE id = $2`, moduleID, courseID,
 	); err != nil {
 		t.Fatalf("publish course: %v", err)
-	}
-
-	if _, err := pool.Exec(ctx, `INSERT INTO user_courses (user_id, course_id) VALUES ($1, $2)`, userID, courseID); err != nil {
-		t.Fatalf("grant course: %v", err)
 	}
 
 	weights := []float64{20, 20, 30, 30}

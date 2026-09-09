@@ -28,11 +28,11 @@ func studentModulesHandler(pool *pgxpool.Pool) http.HandlerFunc {
     user, ok := auth.UserFromContext(r.Context())
     if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
     rows, err := pool.Query(r.Context(), `
-      SELECT DISTINCT m.id, m.name, m.slug, m.exam_date::text, c.id, c.title, c.description
+      SELECT m.id, m.name, m.slug, m.exam_date::text, c.id, c.title, c.description
       FROM modules m
-      JOIN courses c ON c.module_id = m.id AND c.is_published = true
-      JOIN user_courses uc ON uc.course_id = c.id
-      JOIN users u ON u.id = uc.user_id
+      JOIN user_modules um ON um.module_id = m.id
+      JOIN users u ON u.id = um.user_id
+      LEFT JOIN courses c ON c.module_id = m.id AND c.is_published = true
       WHERE m.is_active = true AND u.firebase_uid = $1
       ORDER BY m.name, c.created_at DESC
     `, user.UID)

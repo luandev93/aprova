@@ -28,7 +28,6 @@ type accessCourse struct {
 	ID          uuid.UUID `json:"id"`
 	Title       string    `json:"title"`
 	IsPublished bool      `json:"is_published"`
-	Enabled     bool      `json:"enabled"`
 }
 
 type accessModule struct {
@@ -36,11 +35,12 @@ type accessModule struct {
 	Name     string         `json:"name"`
 	Slug     string         `json:"slug"`
 	IsActive bool           `json:"is_active"`
+	Enabled  bool           `json:"enabled"`
 	Courses  []accessCourse `json:"courses"`
 }
 
-type setUserCoursesInput struct {
-	CourseIDs []string `json:"course_ids"`
+type setUserModulesInput struct {
+	ModuleIDs []string `json:"module_ids"`
 }
 
 type setCourseModuleInput struct {
@@ -179,7 +179,7 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 		writeJSON(w, http.StatusOK, users)
 	})
 
-	r.Get("/users/{userID}/courses", func(w http.ResponseWriter, r *http.Request) {
+	r.Get("/users/{userID}/modules", func(w http.ResponseWriter, r *http.Request) {
 		userID, err := uuid.Parse(chi.URLParam(r, "userID"))
 		if err != nil {
 			writeError(w, http.StatusBadRequest, "invalid user id")
@@ -200,20 +200,20 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 				m.name,
 				m.slug,
 				m.is_active,
+				EXISTS (
+					SELECT 1 FROM user_modules um
+					WHERE um.user_id = $1 AND um.module_id = m.id
+				) AS enabled,
 				c.id,
 				c.title,
-				c.is_published,
-				EXISTS (
-					SELECT 1 FROM user_courses uc
-					WHERE uc.user_id = $1 AND uc.course_id = c.id
-				) AS enabled
+				c.is_published
 			FROM modules m
 			LEFT JOIN courses c ON c.module_id = m.id
 			WHERE m.is_active = true
 			ORDER BY m.name ASC, c.created_at ASC
 		`, userID)
 		if err != nil {
-			writeError(w, http.StatusInternalServerError, "list course access")
+			writeError(w, http.StatusInternalServerError, "list module access")
 			return
 		}
 		defer rows.Close()
@@ -226,18 +226,17 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 			var courseID *uuid.UUID
 			var courseTitle *string
 			var coursePublished *bool
-			var courseEnabled bool
 			if err := rows.Scan(
 				&moduleID,
 				&module.Name,
 				&module.Slug,
 				&module.IsActive,
+				&module.Enabled,
 				&courseID,
 				&courseTitle,
 				&coursePublished,
-				&courseEnabled,
 			); err != nil {
-				writeError(w, http.StatusInternalServerError, "decode course access")
+				writeError(w, http.StatusInternalServerError, "decode module access")
 				return
 			}
 			module.ID = moduleID
@@ -251,43 +250,43 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 			}
 			if courseID != nil {
 				modules[i].Courses = append(modules[i].Courses, accessCourse{
-					ID: *courseID, Title: *courseTitle, IsPublished: *coursePublished, Enabled: courseEnabled,
+					ID: *courseID, Title: *courseTitle, IsPublished: *coursePublished,
 				})
 			}
 		}
 		if err := rows.Err(); err != nil {
-			writeError(w, http.StatusInternalServerError, "iterate course access")
+			writeError(w, http.StatusInternalServerError, "iterate module access")
 			return
 		}
 		writeJSON(w, http.StatusOK, modules)
 	})
 
-	r.Put("/users/{userID}/courses", func(w http.ResponseWriter, r *http.Request) {
+	r.Put("/users/{userID}/modules", func(w http.ResponseWriter, r *http.Request) {
 		userID, err := uuid.Parse(chi.URLParam(r, "userID"))
 		if err != nil {
 			writeError(w, http.StatusBadRequest, "invalid user id")
 			return
 		}
 
-		var input setUserCoursesInput
+		var input setUserModulesInput
 		if err := decodeJSON(r, &input); err != nil {
 			writeError(w, http.StatusBadRequest, "invalid body")
 			return
 		}
 
-		courseIDs := make([]uuid.UUID, 0, len(input.CourseIDs))
-		seen := make(map[uuid.UUID]struct{}, len(input.CourseIDs))
-		for _, value := range input.CourseIDs {
+		moduleIDs := make([]uuid.UUID, 0, len(input.ModuleIDs))
+		seen := make(map[uuid.UUID]struct{}, len(input.ModuleIDs))
+		for _, value := range input.ModuleIDs {
 			id, err := uuid.Parse(value)
 			if err != nil {
-				writeError(w, http.StatusBadRequest, "invalid course id")
+				writeError(w, http.StatusBadRequest, "invalid module id")
 				return
 			}
 			if _, exists := seen[id]; exists {
 				continue
 			}
 			seen[id] = struct{}{}
-			courseIDs = append(courseIDs, id)
+			moduleIDs = append(moduleIDs, id)
 		}
 
 		tx, err := pool.Begin(r.Context())
@@ -306,17 +305,17 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 			return
 		}
 
-		if _, err := tx.Exec(r.Context(), "DELETE FROM user_courses WHERE user_id = $1", userID); err != nil {
-			writeError(w, http.StatusInternalServerError, "clear course access")
+		if _, err := tx.Exec(r.Context(), "DELETE FROM user_modules WHERE user_id = $1", userID); err != nil {
+			writeError(w, http.StatusInternalServerError, "clear module access")
 			return
 		}
-		for _, courseID := range courseIDs {
+		for _, moduleID := range moduleIDs {
 			if _, err := tx.Exec(r.Context(), `
-				INSERT INTO user_courses (user_id, course_id)
-				SELECT $1, id FROM courses WHERE id = $2 AND is_published = true
+				INSERT INTO user_modules (user_id, module_id)
+				SELECT $1, id FROM modules WHERE id = $2 AND is_active = true
 				ON CONFLICT DO NOTHING
-			`, userID, courseID); err != nil {
-				writeError(w, http.StatusInternalServerError, "grant course access")
+			`, userID, moduleID); err != nil {
+				writeError(w, http.StatusInternalServerError, "grant module access")
 				return
 			}
 		}
@@ -325,7 +324,7 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 			writeError(w, http.StatusInternalServerError, "commit permissions update")
 			return
 		}
-		writeJSON(w, http.StatusOK, map[string]any{"ok": true, "course_ids": input.CourseIDs})
+		writeJSON(w, http.StatusOK, map[string]any{"ok": true, "module_ids": input.ModuleIDs})
 	})
 
 	r.Get("/modules", func(w http.ResponseWriter, r *http.Request) {
