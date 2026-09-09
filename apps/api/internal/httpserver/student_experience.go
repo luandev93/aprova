@@ -32,6 +32,7 @@ type studentSubjectProgress struct {
 	ID               uuid.UUID `json:"id"`
 	Title            string    `json:"title"`
 	Position         int32     `json:"position"`
+	ExamWeightPercent *float64 `json:"exam_weight_percent"`
 	TotalLessons     int       `json:"total_lessons"`
 	CompletedLessons int       `json:"completed_lessons"`
 	RemainingLessons int       `json:"remaining_lessons"`
@@ -97,7 +98,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 			return
 		}
 		rows, err := pool.Query(req.Context(), `
-			SELECT s.id, s.title, s.position,
+			SELECT s.id, s.title, s.position, s.exam_weight_percent,
 				COUNT(DISTINCT l.id),
 				COUNT(DISTINCT ulp.lesson_id),
 				COUNT(DISTINCT CASE WHEN latest.is_correct = true THEN latest.question_id END),
@@ -126,7 +127,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		out := make([]studentSubjectProgress, 0)
 		for rows.Next() {
 			var item studentSubjectProgress
-			if err := rows.Scan(&item.ID, &item.Title, &item.Position, &item.TotalLessons, &item.CompletedLessons, &item.CorrectAnswers, &item.WrongAnswers); err != nil {
+			if err := rows.Scan(&item.ID, &item.Title, &item.Position, &item.ExamWeightPercent, &item.TotalLessons, &item.CompletedLessons, &item.CorrectAnswers, &item.WrongAnswers); err != nil {
 				writeError(w, http.StatusInternalServerError, "decode student progress")
 				return
 			}
