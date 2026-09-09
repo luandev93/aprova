@@ -15,13 +15,42 @@ func studentSubjectHandler(pool *pgxpool.Pool) http.HandlerFunc {
     var courseID uuid.UUID; var subjectTitle string
     if err := pool.QueryRow(r.Context(), `SELECT s.course_id,s.title FROM subjects s JOIN courses c ON c.id=s.course_id AND c.is_published=true JOIN modules m ON m.id=c.module_id AND m.is_active=true JOIN user_modules um ON um.module_id=m.id JOIN users u ON u.id=um.user_id WHERE s.id=$1 AND u.firebase_uid=$2`,subjectID,user.UID).Scan(&courseID,&subjectTitle); err != nil { writeError(w,http.StatusNotFound,"subject not found"); return }
     type option struct { ID uuid.UUID `json:"id"`; Body string `json:"body"`; Position int32 `json:"position"` }
-    type question struct { ID uuid.UUID `json:"id"`; Statement string `json:"statement"`; Options []option `json:"options"` }
-    type lesson struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; ContentMarkdown string `json:"content_markdown"`; Questions []question `json:"questions"` }
+    type question struct { ID uuid.UUID `json:"id"`; Statement string `json:"statement"`; Options []option `json:"options"`; Source *studyQuestionSource `json:"source"` }
+    type lesson struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; ContentMarkdown string `json:"content_markdown"`; Completed bool `json:"completed"`; Questions []question `json:"questions"` }
     out := struct { ID uuid.UUID `json:"id"`; CourseID uuid.UUID `json:"course_id"`; Title string `json:"title"`; Lessons []lesson `json:"lessons"` }{ID:subjectID,CourseID:courseID,Title:subjectTitle,Lessons:[]lesson{}}
-    rows, err := pool.Query(r.Context(), `SELECT l.id,l.title,l.position,l.content_markdown,q.id,q.statement,qo.id,qo.body,qo.position FROM lessons l JOIN subjects s ON s.id=l.subject_id JOIN courses c ON c.id=s.course_id AND c.is_published=true JOIN modules m ON m.id=c.module_id AND m.is_active=true JOIN user_modules um ON um.module_id=m.id JOIN users u ON u.id=um.user_id JOIN lesson_questions lq ON lq.lesson_id=l.id JOIN questions q ON q.id=lq.question_id JOIN question_options qo ON qo.question_id=q.id WHERE s.id=$1 AND u.firebase_uid=$2 ORDER BY l.position,l.created_at,lq.position,qo.position`,subjectID,user.UID)
+    rows, err := pool.Query(r.Context(), `SELECT l.id,l.title,l.position,l.content_markdown,ulp.lesson_id IS NOT NULL,q.id,q.statement,qsrc.source_type,qsrc.board,qsrc.organization,qsrc.exam_year,qsrc.question_ref,qo.id,qo.body,qo.position
+        FROM lessons l
+        JOIN subjects s ON s.id=l.subject_id
+        JOIN courses c ON c.id=s.course_id AND c.is_published=true
+        JOIN modules m ON m.id=c.module_id AND m.is_active=true
+        JOIN user_modules um ON um.module_id=m.id
+        JOIN users u ON u.id=um.user_id
+        LEFT JOIN user_lesson_progress ulp ON ulp.user_id=u.id AND ulp.lesson_id=l.id
+        JOIN lesson_questions lq ON lq.lesson_id=l.id
+        JOIN questions q ON q.id=lq.question_id
+        LEFT JOIN question_sources qsrc ON qsrc.id=q.source_id
+        JOIN question_options qo ON qo.question_id=q.id
+        WHERE s.id=$1 AND u.firebase_uid=$2
+        ORDER BY l.position,l.created_at,lq.position,qo.position`,subjectID,user.UID)
     if err != nil { writeError(w,http.StatusInternalServerError,"list subject content"); return }; defer rows.Close()
     lessonIdx := map[uuid.UUID]int{}
-    for rows.Next(){ var lid,qid,oid uuid.UUID; var lt,content,statement,body string; var lp,op int32; if err:=rows.Scan(&lid,&lt,&lp,&content,&qid,&statement,&oid,&body,&op);err!=nil{writeError(w,http.StatusInternalServerError,"decode subject content");return}; li,exists:=lessonIdx[lid];if !exists{out.Lessons=append(out.Lessons,lesson{ID:lid,Title:lt,Position:lp,ContentMarkdown:content,Questions:[]question{}});li=len(out.Lessons)-1;lessonIdx[lid]=li}; qi:=-1;for i:=range out.Lessons[li].Questions{if out.Lessons[li].Questions[i].ID==qid{qi=i;break}};if qi<0{out.Lessons[li].Questions=append(out.Lessons[li].Questions,question{ID:qid,Statement:statement,Options:[]option{}});qi=len(out.Lessons[li].Questions)-1};out.Lessons[li].Questions[qi].Options=append(out.Lessons[li].Questions[qi].Options,option{ID:oid,Body:body,Position:op}) }
+    for rows.Next(){
+        var lid,qid,oid uuid.UUID
+        var lt,content,statement,body string
+        var lp,op int32
+        var completed bool
+        var sourceType,sourceBoard,sourceOrg,sourceRef *string
+        var sourceYear *int32
+        if err:=rows.Scan(&lid,&lt,&lp,&content,&completed,&qid,&statement,&sourceType,&sourceBoard,&sourceOrg,&sourceYear,&sourceRef,&oid,&body,&op);err!=nil{writeError(w,http.StatusInternalServerError,"decode subject content");return}
+        li,exists:=lessonIdx[lid];if !exists{out.Lessons=append(out.Lessons,lesson{ID:lid,Title:lt,Position:lp,ContentMarkdown:content,Completed:completed,Questions:[]question{}});li=len(out.Lessons)-1;lessonIdx[lid]=li}
+        qi:=-1;for i:=range out.Lessons[li].Questions{if out.Lessons[li].Questions[i].ID==qid{qi=i;break}}
+        if qi<0{
+            var source *studyQuestionSource
+            if sourceType!=nil{source=&studyQuestionSource{Type:*sourceType,Board:sourceBoard,Organization:sourceOrg,Year:sourceYear,Ref:sourceRef}}
+            out.Lessons[li].Questions=append(out.Lessons[li].Questions,question{ID:qid,Statement:statement,Options:[]option{},Source:source});qi=len(out.Lessons[li].Questions)-1
+        }
+        out.Lessons[li].Questions[qi].Options=append(out.Lessons[li].Questions[qi].Options,option{ID:oid,Body:body,Position:op})
+    }
     if err:=rows.Err();err!=nil{writeError(w,http.StatusInternalServerError,"iterate subject content");return};writeJSON(w,http.StatusOK,out)
   }
 }

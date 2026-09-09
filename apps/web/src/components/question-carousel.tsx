@@ -2,9 +2,28 @@
 
 import { useState, type CSSProperties } from "react";
 
-import { ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
-import type { MockExamAnswer, StudyAnswer, StudyQuestion } from "@/lib/student-api";
+import { AwardIcon, ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
+import type { MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
+
+// Every question gets a visible provenance label: real IGEDUC/other-board
+// questions are referenced by organization + year so students know they're
+// training on real exam material, and in-house questions are named just as
+// clearly instead of being left unmarked.
+function describeSource(source: QuestionSource | null): { label: string; official: boolean } {
+  if (!source) return { label: "Questão inédita APROVA", official: false };
+  const place = [source.organization, source.year].filter(Boolean).join(" · ");
+  switch (source.type) {
+    case "OFICIAL_IGEDUC":
+      return { label: place ? `IGEDUC · ${place}` : "IGEDUC", official: true };
+    case "OFICIAL_OUTRA_BANCA":
+      return { label: [source.board ?? "Banca oficial", place].filter(Boolean).join(" · "), official: true };
+    case "LEGADO_NAO_OFICIAL":
+      return { label: "Questão de referência (não oficial)", official: false };
+    default:
+      return { label: "Questão inédita APROVA", official: false };
+  }
+}
 
 /**
  * PULAR ≠ ERRAR: skipping is a distinct, explicit action from getting a
@@ -146,7 +165,29 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
       </div>
 
       <div key={question.id} className="q-slide" style={{ "--slide-dir": slideDir } as CSSProperties}>
-        <p style={{ fontWeight: 700, fontSize: 14, margin: "16px 0 12px" }}>{question.statement}</p>
+        {(() => {
+          const source = describeSource(question.source);
+          return (
+            <span
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 5,
+                marginTop: 14,
+                padding: "3px 9px",
+                borderRadius: 999,
+                fontSize: 11,
+                fontWeight: 700,
+                color: source.official ? "var(--primary)" : "var(--muted)",
+                background: source.official ? "var(--primary-soft)" : "var(--surface-2, rgba(127,127,127,0.12))",
+              }}
+            >
+              <AwardIcon size={12} />
+              {source.label}
+            </span>
+          );
+        })()}
+        <p style={{ fontWeight: 700, fontSize: 14, margin: "10px 0 12px" }}>{question.statement}</p>
 
         <fieldset style={{ display: "grid", gap: 8, border: 0, padding: 0, margin: 0 }} disabled={submitting}>
           <legend className="sr-only">Alternativas</legend>

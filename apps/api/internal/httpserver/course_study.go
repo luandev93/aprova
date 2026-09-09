@@ -16,9 +16,18 @@ type studyCourseResponse struct {
 	ID uuid.UUID `json:"id"`; Title string `json:"title"`; Slug string `json:"slug"`; Description string `json:"description"`; Subjects []studySubject `json:"subjects"`
 }
 type studySubject struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; Lessons []studyLesson `json:"lessons"` }
-type studyLesson struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; ContentMarkdown string `json:"content_markdown"`; Questions []studyQuestion `json:"questions"` }
-type studyQuestion struct { ID uuid.UUID `json:"id"`; Statement string `json:"statement"`; Options []studyQuestionOption `json:"options"` }
+type studyLesson struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; ContentMarkdown string `json:"content_markdown"`; Completed bool `json:"completed"`; Questions []studyQuestion `json:"questions"` }
+type studyQuestion struct { ID uuid.UUID `json:"id"`; Statement string `json:"statement"`; Options []studyQuestionOption `json:"options"`; Source *studyQuestionSource `json:"source"` }
 type studyQuestionOption struct { ID uuid.UUID `json:"id"`; Body string `json:"body"`; Position int32 `json:"position"` }
+// studyQuestionSource is nil for questions with no linked question_sources row (source_id IS NULL) —
+// the frontend treats a missing source the same as an unbranded/inédita APROVA question.
+type studyQuestionSource struct {
+	Type         string  `json:"type"`
+	Board        *string `json:"board"`
+	Organization *string `json:"organization"`
+	Year         *int32  `json:"year"`
+	Ref          *string `json:"ref"`
+}
 type studyAnswerInput struct { OptionPosition int32 `json:"option_position"` }
 type studyAnswerResponse struct { Correct bool `json:"correct"`; SelectedPosition int32 `json:"selected_position"`; CorrectOptionPosition int32 `json:"correct_option_position"`; Explanation string `json:"explanation"` }
 
@@ -76,15 +85,39 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 		user, ok := auth.UserFromContext(r.Context()); if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
 		var out studyCourseResponse
 		if err := pool.QueryRow(r.Context(), `SELECT c.id, c.title, c.slug, c.description FROM courses c JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $2 WHERE c.id = $1 AND c.is_published = true`, courseID, user.UID).Scan(&out.ID, &out.Title, &out.Slug, &out.Description); err != nil { if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "course not found"); return }; writeError(w, http.StatusInternalServerError, "get course"); return }
-		rows, err := pool.Query(r.Context(), `SELECT s.id, s.title, s.position, l.id, l.title, l.position, l.content_markdown, q.id, q.statement, qo.id, qo.body, qo.position FROM subjects s JOIN courses c ON c.id = s.course_id JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $1 JOIN lessons l ON l.subject_id = s.id JOIN lesson_questions lq ON lq.lesson_id = l.id JOIN questions q ON q.id = lq.question_id JOIN question_options qo ON qo.question_id = q.id WHERE s.course_id = $2 AND c.is_published = true ORDER BY s.position ASC, s.created_at ASC, l.position ASC, l.created_at ASC, lq.position ASC, qo.position ASC`, user.UID, courseID)
+		rows, err := pool.Query(r.Context(), `SELECT s.id, s.title, s.position, l.id, l.title, l.position, l.content_markdown, ulp.lesson_id IS NOT NULL, q.id, q.statement, qsrc.source_type, qsrc.board, qsrc.organization, qsrc.exam_year, qsrc.question_ref, qo.id, qo.body, qo.position
+			FROM subjects s
+			JOIN courses c ON c.id = s.course_id
+			JOIN modules m ON m.id = c.module_id AND m.is_active = true
+			JOIN user_modules um ON um.module_id = m.id
+			JOIN users u ON u.id = um.user_id AND u.firebase_uid = $1
+			JOIN lessons l ON l.subject_id = s.id
+			LEFT JOIN user_lesson_progress ulp ON ulp.user_id = u.id AND ulp.lesson_id = l.id
+			JOIN lesson_questions lq ON lq.lesson_id = l.id
+			JOIN questions q ON q.id = lq.question_id
+			LEFT JOIN question_sources qsrc ON qsrc.id = q.source_id
+			JOIN question_options qo ON qo.question_id = q.id
+			WHERE s.course_id = $2 AND c.is_published = true
+			ORDER BY s.position ASC, s.created_at ASC, l.position ASC, l.created_at ASC, lq.position ASC, qo.position ASC`, user.UID, courseID)
 		if err != nil { writeError(w, http.StatusInternalServerError, "list course content"); return }; defer rows.Close()
 		subjectIndex := make(map[uuid.UUID]int); lessonIndex := make(map[uuid.UUID]struct{ subject, lesson int })
 		for rows.Next() {
-			var subjectID, lessonID, questionID, optionID uuid.UUID; var subjectTitle, lessonTitle, lessonContent, questionStatement, optionBody string; var subjectPosition, lessonPosition, optionPosition int32
-			if err := rows.Scan(&subjectID, &subjectTitle, &subjectPosition, &lessonID, &lessonTitle, &lessonPosition, &lessonContent, &questionID, &questionStatement, &optionID, &optionBody, &optionPosition); err != nil { writeError(w, http.StatusInternalServerError, "decode course content"); return }
+			var subjectID, lessonID, questionID, optionID uuid.UUID
+			var subjectTitle, lessonTitle, lessonContent, questionStatement, optionBody string
+			var subjectPosition, lessonPosition, optionPosition int32
+			var completed bool
+			var sourceType, sourceBoard, sourceOrg, sourceRef *string
+			var sourceYear *int32
+			if err := rows.Scan(&subjectID, &subjectTitle, &subjectPosition, &lessonID, &lessonTitle, &lessonPosition, &lessonContent, &completed, &questionID, &questionStatement, &sourceType, &sourceBoard, &sourceOrg, &sourceYear, &sourceRef, &optionID, &optionBody, &optionPosition); err != nil { writeError(w, http.StatusInternalServerError, "decode course content"); return }
 			si, ok := subjectIndex[subjectID]; if !ok { out.Subjects = append(out.Subjects, studySubject{ID: subjectID, Title: subjectTitle, Position: subjectPosition, Lessons: []studyLesson{}}); si = len(out.Subjects)-1; subjectIndex[subjectID] = si }
-			li, ok := lessonIndex[lessonID]; if !ok { out.Subjects[si].Lessons = append(out.Subjects[si].Lessons, studyLesson{ID: lessonID, Title: lessonTitle, Position: lessonPosition, ContentMarkdown: lessonContent, Questions: []studyQuestion{}}); li = struct{subject, lesson int}{si, len(out.Subjects[si].Lessons)-1}; lessonIndex[lessonID] = li }
-			qs := &out.Subjects[li.subject].Lessons[li.lesson].Questions; qi := -1; for i := range *qs { if (*qs)[i].ID == questionID { qi=i; break } }; if qi == -1 { *qs = append(*qs, studyQuestion{ID: questionID, Statement: questionStatement, Options: []studyQuestionOption{}}); qi=len(*qs)-1 }; (*qs)[qi].Options=append((*qs)[qi].Options, studyQuestionOption{ID: optionID, Body: optionBody, Position: optionPosition})
+			li, ok := lessonIndex[lessonID]; if !ok { out.Subjects[si].Lessons = append(out.Subjects[si].Lessons, studyLesson{ID: lessonID, Title: lessonTitle, Position: lessonPosition, ContentMarkdown: lessonContent, Completed: completed, Questions: []studyQuestion{}}); li = struct{subject, lesson int}{si, len(out.Subjects[si].Lessons)-1}; lessonIndex[lessonID] = li }
+			qs := &out.Subjects[li.subject].Lessons[li.lesson].Questions; qi := -1; for i := range *qs { if (*qs)[i].ID == questionID { qi=i; break } }
+			if qi == -1 {
+				var source *studyQuestionSource
+				if sourceType != nil { source = &studyQuestionSource{Type: *sourceType, Board: sourceBoard, Organization: sourceOrg, Year: sourceYear, Ref: sourceRef} }
+				*qs = append(*qs, studyQuestion{ID: questionID, Statement: questionStatement, Options: []studyQuestionOption{}, Source: source}); qi=len(*qs)-1
+			}
+			(*qs)[qi].Options=append((*qs)[qi].Options, studyQuestionOption{ID: optionID, Body: optionBody, Position: optionPosition})
 		}
 		if err := rows.Err(); err != nil { writeError(w, http.StatusInternalServerError, "iterate course content"); return }; if out.Subjects == nil { out.Subjects=[]studySubject{} }; writeJSON(w, http.StatusOK, out)
 	})

@@ -8,7 +8,6 @@ import (
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/chi/v5/middleware"
 	"github.com/go-chi/cors"
-	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5/pgxpool"
 
 	"github.com/luandev93/aprova/apps/api/internal/auth"
@@ -25,11 +24,9 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 		r.Use(verifier.Middleware); r.Use(syncUserMiddleware(pool)); r.Get("/me", meHandler)
 		r.Get("/student/modules", studentModulesHandler(pool))
 		r.Get("/student/subjects/{subjectID}", studentSubjectHandler(pool))
-		r.Get("/courses", func(w http.ResponseWriter, req *http.Request) {
-			user,ok:=auth.UserFromContext(req.Context());if !ok{http.Error(w,"unauthenticated",http.StatusUnauthorized);return}
-			type studentCourse struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Slug string `json:"slug"`; Description string `json:"description"`; IsPublished bool `json:"is_published"`; CreatedAt string `json:"created_at"`; UpdatedAt string `json:"updated_at"` }
-			rows,err:=pool.Query(req.Context(),`SELECT c.id,c.title,c.slug,c.description,c.is_published,c.created_at::text,c.updated_at::text FROM courses c JOIN modules m ON m.id=c.module_id AND m.is_active=true JOIN user_modules um ON um.module_id=m.id JOIN users u ON u.id=um.user_id WHERE c.is_published=true AND u.firebase_uid=$1 ORDER BY c.created_at DESC`,user.UID);if err!=nil{writeError(w,http.StatusInternalServerError,"list accessible courses");return};defer rows.Close();courses:=make([]studentCourse,0);for rows.Next(){var c studentCourse;if err:=rows.Scan(&c.ID,&c.Title,&c.Slug,&c.Description,&c.IsPublished,&c.CreatedAt,&c.UpdatedAt);err!=nil{writeError(w,http.StatusInternalServerError,"decode accessible courses");return};courses=append(courses,c)};if err:=rows.Err();err!=nil{writeError(w,http.StatusInternalServerError,"iterate accessible courses");return};writeJSON(w,http.StatusOK,courses)
-		})
+		// courseStudyRouter owns both course listing (GET /) and a single
+		// course's content (GET /{courseID}); this used to also be registered
+		// inline here, which duplicated the same route.
 		r.Mount("/courses",courseStudyRouter(pool)); r.Mount("/student",studentExperienceRouter(pool)); r.Mount("/student/mock-exams",mockExamsRouter(pool))
 		r.Route("/admin",func(r chi.Router){r.Use(adminOnly);r.Mount("/",adminRouter(pool,q,verifier))})
 	})

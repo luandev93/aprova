@@ -9,6 +9,11 @@
 .input-icon{position:absolute;left:12px;color:var(--muted);pointer-events:none}
 .input-with-icon{width:100%;padding:11px 12px 11px 38px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--foreground);font-size:14px}
 .input-with-icon:focus-visible{outline:2px solid var(--primary);outline-offset:1px}
+.subject-tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;margin-top:20px;border-bottom:1px solid var(--line)}
+.subject-tab{display:inline-flex;align-items:center;gap:7px;flex:none;padding:10px 14px;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.subject-tab:hover{color:var(--foreground)}
+.subject-tab.active{color:var(--primary);border-bottom-color:var(--primary)}
+.subject-tab-count{padding:1px 7px;border-radius:999px;background:var(--primary-soft);color:var(--primary);font-size:11px;font-weight:800}
 .aprova-check-pop{transform-box:fill-box;transform-origin:center;animation:aprova-check-pop 1.7s ease-in-out infinite}
 @keyframes aprova-check-pop{0%,55%,100%{transform:translate(0,0) scale(1) rotate(0deg)}20%{transform:translate(-3px,3px) scale(.8) rotate(-5deg)}38%{transform:translate(7px,-12px) scale(1.4) rotate(7deg)}70%{transform:translate(1px,-2px) scale(1.06) rotate(-1deg)}}
 dialog[open]{animation:aprova-dialog-in .18s ease both}dialog[open]::backdrop{animation:aprova-backdrop-in .18s ease both}

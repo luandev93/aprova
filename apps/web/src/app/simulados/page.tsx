@@ -31,6 +31,7 @@ export default function SimuladosPage() {
   const [quantity, setQuantity] = useState("20");
   const [duration, setDuration] = useState("60");
   const [mode, setMode] = useState<MockExamMode>("complete");
+  const [repeatAnswered, setRepeatAnswered] = useState(false);
   const [error, setError] = useState("");
   const [generating, setGenerating] = useState(false);
 
@@ -46,8 +47,8 @@ export default function SimuladosPage() {
       })
       .then((modules) => {
         const byID = new Map<string, CourseOption>();
-        for (const module of modules ?? []) {
-          for (const course of module.courses ?? []) byID.set(course.id, course);
+        for (const mod of modules ?? []) {
+          for (const course of mod.courses ?? []) byID.set(course.id, course);
         }
         const list = Array.from(byID.values());
         setCourses(list);
@@ -98,6 +99,7 @@ export default function SimuladosPage() {
         difficulty: difficulty || undefined,
         quantity: Number(quantity),
         duration_minutes: duration === "none" ? undefined : Number(duration),
+        repeat_answered: repeatAnswered,
       });
       router.push(`/simulados/${exam.id}`);
     } catch (e) {
@@ -196,6 +198,32 @@ export default function SimuladosPage() {
             </select>
           </label>
         </div>
+
+        <label
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: 8,
+            marginTop: 16,
+            fontSize: 12.5,
+            color: mode === "wrong" ? "var(--muted)" : "var(--foreground)",
+            opacity: mode === "wrong" ? 0.6 : 1,
+            cursor: mode === "wrong" ? "default" : "pointer",
+          }}
+        >
+          <input
+            type="checkbox"
+            checked={mode === "wrong" ? true : repeatAnswered}
+            disabled={mode === "wrong"}
+            onChange={(e) => setRepeatAnswered(e.target.checked)}
+          />
+          Repetir questões já respondidas antes
+        </label>
+        <p className="stat-help" style={{ marginTop: 4 }}>
+          {mode === "wrong"
+            ? "A revisão de erros sempre reutiliza questões que você já respondeu."
+            : "Desmarcado, o simulado prioriza questões que você ainda não viu (usa repetições só se a matéria não tiver questões suficientes). Isso não altera a forma como seus acertos e erros são contados — apenas soma novas respostas."}
+        </p>
 
         {error && (
           <div className="notice" style={{ marginTop: 14, borderColor: "var(--danger)" }}>

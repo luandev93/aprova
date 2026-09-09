@@ -30,6 +30,7 @@ type mockExamQuestionOut struct {
 	SubjectID uuid.UUID             `json:"subject_id"`
 	Statement string                `json:"statement"`
 	Options   []studyQuestionOption `json:"options"`
+	Source    *studyQuestionSource  `json:"source"`
 }
 
 type mockExamAnswerOut struct {
@@ -90,6 +91,11 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 			Difficulty      *string `json:"difficulty"`
 			Quantity        int     `json:"quantity"`
 			DurationMinutes *int32  `json:"duration_minutes"`
+			// RepeatAnswered opts into drawing questions the student already
+			// answered before (in this course). Defaults to false: a fresh
+			// simulado avoids repeats where the subject has enough unseen
+			// questions, falling back to repeats only to fill the quota.
+			RepeatAnswered bool `json:"repeat_answered"`
 		}
 		if err := decodeJSON(req, &input); err != nil {
 			writeError(w, http.StatusBadRequest, "invalid body")
@@ -200,7 +206,7 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 				if target == 0 {
 					continue
 				}
-				ids, err := selectRandomQuestionIDs(req.Context(), pool, sw.SubjectID, difficulty, target)
+				ids, err := selectRandomQuestionIDs(req.Context(), pool, sw.SubjectID, difficulty, target, userID, !input.RepeatAnswered)
 				if err != nil {
 					writeError(w, http.StatusInternalServerError, "select questions")
 					return
@@ -211,7 +217,7 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 			}
 
 		case mockExamModeSubject:
-			ids, err := selectRandomQuestionIDs(req.Context(), pool, *subjectFilter, difficulty, input.Quantity)
+			ids, err := selectRandomQuestionIDs(req.Context(), pool, *subjectFilter, difficulty, input.Quantity, userID, !input.RepeatAnswered)
 			if err != nil {
 				writeError(w, http.StatusInternalServerError, "select questions")
 				return
@@ -508,33 +514,70 @@ func distributeQuestionCounts(subjects []subjectWeight, quantity int) map[uuid.U
 	return out
 }
 
-func selectRandomQuestionIDs(ctx context.Context, pool *pgxpool.Pool, subjectID uuid.UUID, difficulty *string, limit int) ([]uuid.UUID, error) {
+// selectRandomQuestionIDs draws up to limit random questions from a subject's
+// bank. When avoidRepeats is set it first excludes questions the student has
+// already attempted; if that leaves fewer than limit (the subject doesn't
+// have enough unseen questions), it tops up with previously-answered ones
+// rather than generating a short/empty simulado — repeats become a graceful
+// fallback, not the default behavior.
+func selectRandomQuestionIDs(ctx context.Context, pool *pgxpool.Pool, subjectID uuid.UUID, difficulty *string, limit int, userID uuid.UUID, avoidRepeats bool) ([]uuid.UUID, error) {
 	if limit <= 0 {
 		return nil, nil
 	}
-	query := `SELECT id FROM questions WHERE subject_id = $1`
-	args := []any{subjectID}
-	if difficulty != nil {
-		args = append(args, *difficulty)
-		query += ` AND difficulty = $` + strconv.Itoa(len(args))
-	}
-	args = append(args, limit)
-	query += ` ORDER BY random() LIMIT $` + strconv.Itoa(len(args))
 
-	rows, err := pool.Query(ctx, query, args...)
+	pick := func(excludeAnswered bool, need int, exclude []uuid.UUID) ([]uuid.UUID, error) {
+		if need <= 0 {
+			return nil, nil
+		}
+		query := `SELECT id FROM questions WHERE subject_id = $1`
+		args := []any{subjectID}
+		if difficulty != nil {
+			args = append(args, *difficulty)
+			query += ` AND difficulty = $` + strconv.Itoa(len(args))
+		}
+		if excludeAnswered {
+			args = append(args, userID)
+			query += ` AND id NOT IN (SELECT question_id FROM user_question_attempts WHERE user_id = $` + strconv.Itoa(len(args)) + `)`
+		}
+		if len(exclude) > 0 {
+			args = append(args, exclude)
+			query += ` AND id != ALL($` + strconv.Itoa(len(args)) + `)`
+		}
+		args = append(args, need)
+		query += ` ORDER BY random() LIMIT $` + strconv.Itoa(len(args))
+
+		rows, err := pool.Query(ctx, query, args...)
+		if err != nil {
+			return nil, err
+		}
+		defer rows.Close()
+		var ids []uuid.UUID
+		for rows.Next() {
+			var id uuid.UUID
+			if err := rows.Scan(&id); err != nil {
+				return nil, err
+			}
+			ids = append(ids, id)
+		}
+		return ids, rows.Err()
+	}
+
+	if !avoidRepeats {
+		return pick(false, limit, nil)
+	}
+
+	ids, err := pick(true, limit, nil)
 	if err != nil {
 		return nil, err
 	}
-	defer rows.Close()
-	var ids []uuid.UUID
-	for rows.Next() {
-		var id uuid.UUID
-		if err := rows.Scan(&id); err != nil {
-			return nil, err
-		}
-		ids = append(ids, id)
+	if len(ids) >= limit {
+		return ids, nil
 	}
-	return ids, rows.Err()
+	topUp, err := pick(false, limit-len(ids), ids)
+	if err != nil {
+		return nil, err
+	}
+	return append(ids, topUp...), nil
 }
 
 // resolveMockExamOwner parses {examID} from the request, resolves the
@@ -570,9 +613,10 @@ func loadMockExam(ctx context.Context, pool *pgxpool.Pool, examID, userID uuid.U
 	out.SubmittedAt = submittedAt
 
 	rows, err := pool.Query(ctx, `
-		SELECT meq.question_id, meq.subject_id, q.statement, qo.id, qo.body, qo.position
+		SELECT meq.question_id, meq.subject_id, q.statement, qsrc.source_type, qsrc.board, qsrc.organization, qsrc.exam_year, qsrc.question_ref, qo.id, qo.body, qo.position
 		FROM mock_exam_questions meq
 		JOIN questions q ON q.id = meq.question_id
+		LEFT JOIN question_sources qsrc ON qsrc.id = q.source_id
 		JOIN question_options qo ON qo.question_id = q.id
 		WHERE meq.mock_exam_id = $1
 		ORDER BY meq.position ASC, qo.position ASC`, examID)
@@ -584,13 +628,19 @@ func loadMockExam(ctx context.Context, pool *pgxpool.Pool, examID, userID uuid.U
 		var questionID, subjectID, optionID uuid.UUID
 		var statement, optionBody string
 		var optionPosition int32
-		if err := rows.Scan(&questionID, &subjectID, &statement, &optionID, &optionBody, &optionPosition); err != nil {
+		var sourceType, sourceBoard, sourceOrg, sourceRef *string
+		var sourceYear *int32
+		if err := rows.Scan(&questionID, &subjectID, &statement, &sourceType, &sourceBoard, &sourceOrg, &sourceYear, &sourceRef, &optionID, &optionBody, &optionPosition); err != nil {
 			rows.Close()
 			return mockExamOut{}, err
 		}
 		i, exists := index[questionID]
 		if !exists {
-			out.Questions = append(out.Questions, mockExamQuestionOut{ID: questionID, SubjectID: subjectID, Statement: statement, Options: []studyQuestionOption{}})
+			var source *studyQuestionSource
+			if sourceType != nil {
+				source = &studyQuestionSource{Type: *sourceType, Board: sourceBoard, Organization: sourceOrg, Year: sourceYear, Ref: sourceRef}
+			}
+			out.Questions = append(out.Questions, mockExamQuestionOut{ID: questionID, SubjectID: subjectID, Statement: statement, Options: []studyQuestionOption{}, Source: source})
 			i = len(out.Questions) - 1
 			index[questionID] = i
 		}

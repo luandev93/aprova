@@ -4,8 +4,16 @@ import { ApiError } from "@/lib/errors";
 export type Me = { uid: string; email: string };
 export type Course = { id: string; title: string; slug: string; description: string; is_published: boolean; created_at: string; updated_at: string };
 export type StudyQuestionOption = { id: string; body: string; position: number };
-export type StudyQuestion = { id: string; statement: string; options: StudyQuestionOption[] };
-export type StudyLesson = { id: string; title: string; position: number; content_markdown: string; questions: StudyQuestion[] };
+export type QuestionSourceType = "OFICIAL_IGEDUC" | "OFICIAL_OUTRA_BANCA" | "INEDITA_APROVA_VALIDADA" | "LEGADO_NAO_OFICIAL";
+export type QuestionSource = {
+  type: QuestionSourceType;
+  board: string | null;
+  organization: string | null;
+  year: number | null;
+  ref: string | null;
+};
+export type StudyQuestion = { id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null };
+export type StudyLesson = { id: string; title: string; position: number; content_markdown: string; completed: boolean; questions: StudyQuestion[] };
 export type StudySubject = { id: string; title: string; position: number; lessons: StudyLesson[] };
 export type StudyCourse = { id: string; title: string; slug: string; description: string; subjects: StudySubject[] };
 export type StudyAnswer = { correct: boolean; selected_position: number; correct_option_position: number; explanation: string };
@@ -25,7 +33,7 @@ export type TopicPerformance = { correct: TopicPerformanceItem[]; wrong: TopicPe
 
 export type MockExamMode = "complete" | "subject" | "wrong";
 export type Difficulty = "FACIL" | "MEDIO" | "DIFICIL";
-export type MockExamQuestion = { id: string; subject_id: string; statement: string; options: StudyQuestionOption[] };
+export type MockExamQuestion = { id: string; subject_id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null };
 export type MockExamAnswer = {
   question_id: string; selected_position: number; correct: boolean;
   correct_option_position: number; explanation: string;
@@ -39,7 +47,7 @@ export type MockExam = {
 };
 export type CreateMockExamInput = {
   course_id: string; mode: MockExamMode; subject_id?: string; difficulty?: Difficulty;
-  quantity: number; duration_minutes?: number;
+  quantity: number; duration_minutes?: number; repeat_answered?: boolean;
 };
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {

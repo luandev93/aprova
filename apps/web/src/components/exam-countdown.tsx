@@ -36,6 +36,10 @@ export function ExamCountdown({
 
   useEffect(() => {
     if (!target) return;
+    // The server can't know the client's clock, so `now` starts null and is
+    // set here — the only way to avoid a hydration mismatch on a value the
+    // server can't produce (same pattern as AppShell's TopClock).
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setNow(Date.now());
     const id = window.setInterval(() => setNow(Date.now()), 1000);
     return () => window.clearInterval(id);
