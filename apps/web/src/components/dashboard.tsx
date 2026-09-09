@@ -5,7 +5,7 @@ import type { User } from "firebase/auth";
 import { useEffect, useState } from "react";
 import { AppShell } from "@/components/app-shell";
 import { BookIcon, TargetIcon, TimerIcon } from "@/components/icons";
-import { StudyTimer } from "@/components/study-timer";
+import { ExamCountdown } from "@/components/exam-countdown";
 import { apiFetch } from "@/lib/api";
 import { getDashboard, getSubjectProgress, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
@@ -87,7 +87,7 @@ export function Dashboard({ user }: { user: User }) {
     </section>
 
     <section style={{ marginTop: 18 }}>
-      <StudyTimer examDate={stats?.exam_date} daysUntilExam={stats?.days_until_exam} dailyLessonGoal={stats?.daily_lesson_goal} dailyQuestionGoal={stats?.daily_question_goal} />
+      <ExamCountdown examDate={stats?.exam_date} dailyLessonGoal={stats?.daily_lesson_goal} dailyQuestionGoal={stats?.daily_question_goal} />
     </section>
   </AppShell>;
 }
