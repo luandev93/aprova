@@ -225,15 +225,21 @@
         },
         {
           "position": 2,
-          "title": "Acolhimento, escuta qualificada e classificação das necessidades"
+          "title": "Acolhimento, escuta qualificada e classificação das necessidades",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-02-acolhimento-escuta-classificacao.json"
         },
         {
           "position": 3,
-          "title": "Consulta de enfermagem e avaliação das condições de saúde"
+          "title": "Consulta de enfermagem e avaliação das condições de saúde",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-03-consulta-avaliacao-saude.json"
         },
         {
           "position": 4,
-          "title": "Planejamento e execução da assistência na unidade básica"
+          "title": "Planejamento e execução da assistência na unidade básica",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-04-planejamento-execucao-assistencia.json"
         },
         {
           "position": 5,
@@ -386,9 +392,9 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 48,
-    "covered_topics": 29,
-    "pending_topics": 19,
-    "covered_by_new_staging": 13,
+    "covered_topics": 32,
+    "pending_topics": 16,
+    "covered_by_new_staging": 16,
     "covered_by_full_reuse": 16,
     "rule": "O progresso mede tópicos do edital efetivamente cobertos. Quantidade de arquivos ou aulas novas não é usada como denominador."
   }
