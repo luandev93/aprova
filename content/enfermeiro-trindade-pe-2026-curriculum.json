@@ -303,15 +303,21 @@
         },
         {
           "position": 15,
-          "title": "Educação em saúde para a comunidade"
+          "title": "Educação em saúde para a comunidade",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-15-educacao-saude.json"
         },
         {
           "position": 16,
-          "title": "Busca ativa e acompanhamento de usuários"
+          "title": "Busca ativa e acompanhamento de usuários",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-16-busca-ativa.json"
         },
         {
           "position": 17,
-          "title": "Registros de atendimentos, procedimentos e sistemas de saúde"
+          "title": "Registros de atendimentos, procedimentos e sistemas de saúde",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-17-registros-sistemas-saude.json"
         },
         {
           "position": 18,
@@ -412,9 +418,9 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 48,
-    "covered_topics": 42,
-    "pending_topics": 6,
-    "covered_by_new_staging": 26,
+    "covered_topics": 45,
+    "pending_topics": 3,
+    "covered_by_new_staging": 29,
     "covered_by_full_reuse": 16,
     "rule": "O progresso mede tópicos do edital efetivamente cobertos. Quantidade de arquivos ou aulas novas não é usada como denominador."
   }
