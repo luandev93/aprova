@@ -13,6 +13,24 @@ substitutions:
   _FIREBASE_APP_ID: ''
 
 steps:
+  # Fails loudly instead of silently shipping a web build with an empty
+  # Firebase config (auth/invalid-api-key for every user) — this happened
+  # once because the substitutions default to '' and Cloud Build doesn't
+  # otherwise notice a blank --build-arg.
+  - id: check-firebase-config
+    name: gcr.io/cloud-builders/docker
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        if [ -z "${_FIREBASE_API_KEY}" ] || [ -z "${_FIREBASE_APP_ID}" ]; then
+          echo "ERROR: _FIREBASE_API_KEY and/or _FIREBASE_APP_ID substitution is empty." >&2
+          echo "Refusing to build a web image that would break login for everyone." >&2
+          echo 'Pass both: --substitutions="_FIREBASE_API_KEY=...,_FIREBASE_APP_ID=..."' >&2
+          exit 1
+        fi
+        echo "Firebase substitutions present (not printing values)."
+
   - id: build-api
     name: gcr.io/cloud-builders/docker
     args:
@@ -22,6 +40,8 @@ steps:
       - -t
       - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:latest
       - apps/api
+    waitFor:
+      - check-firebase-config
 
   - id: push-api
     name: gcr.io/cloud-builders/docker
@@ -51,6 +71,8 @@ steps:
       - --build-arg
       - NEXT_PUBLIC_FIREBASE_APP_ID=${_FIREBASE_APP_ID}
       - apps/web
+    waitFor:
+      - check-firebase-config
 
   - id: push-web
     name: gcr.io/cloud-builders/docker
