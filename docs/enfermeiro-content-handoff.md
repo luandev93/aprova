@@ -96,9 +96,9 @@ arquivos novos.
 |---|---:|---:|---:|---|
 | Língua Portuguesa | 3 | 3 | 0 | reutilização + complemento |
 | Legislação em Saúde | 10 | 10 | 0 | base conceitual reutilizada + estudo normativo |
-| Conhecimentos Profissionais — Enfermagem | 20 | 1 | 19 | conteúdo específico novo |
+| Conhecimentos Profissionais — Enfermagem | 20 | 4 | 16 | conteúdo específico novo |
 | Saúde Pública | 15 | 15 | 0 | reutilização integral do ACS |
-| **Total** | **48** | **29** | **19** | — |
+| **Total** | **48** | **32** | **16** | — |
 
 ### Português
 
@@ -114,9 +114,7 @@ arquivos novos.
 
 Os 10/10 tópicos normativos estão cobertos por aulas específicas e bancos iniciais validados. A auditoria encontrou sobreposição conceitual com Atenção Primária,
 Humanização, Participação Social, Redes de Atenção e SUS. Contudo, as aulas do
-ACS não substituem a leitura sistemática das normas exigidas. As dez entradas
-legais permanecem pendentes como cobertura normativa, com reaproveitamento dos
-conceitos e das questões compatíveis.
+ACS não substituem a leitura sistemática das normas exigidas. As dez entradas legais possuem agora cobertura normativa própria, preservando o reaproveitamento apenas onde conceitos e questões são realmente compatíveis.
 
 ## Ordem de execução corrigida
 
@@ -140,12 +138,13 @@ restrição.
 - currículo oficial criado e validado;
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
-- cobertura: 29/48 tópicos do edital;
-- pendências: 19 tópicos de Conhecimentos Profissionais — Enfermagem;
+- cobertura: 32/48 tópicos do edital;
+- pendências: 16 tópicos de Conhecimentos Profissionais — Enfermagem;
 - Português: 3/3 tópicos cobertos por reutilização e conteúdo complementar;
 - Saúde Pública: 15/15 tópicos cobertos por reutilização;
-- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 1 — Atendimento de enfermagem aos usuários da Atenção Básica;
-- próximo tópico: Conhecimentos Profissionais — Enfermagem 2 — Acolhimento, escuta qualificada e classificação das necessidades;
+- Conhecimentos Profissionais — Enfermagem: 4/20 tópicos cobertos com conteúdo novo;
+- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 4 — Planejamento e execução da assistência na unidade básica;
+- próximo tópico: Conhecimentos Profissionais — Enfermagem 5 — Procedimentos de enfermagem na Atenção Básica;
 - publicação: bloqueada;
 - deploy: bloqueado.
 
@@ -156,7 +155,11 @@ restrição.
 - `eb65334d42d53d461ccd87f9c1b5d86923103f1f` — guardrails entre branches;
 - `1a1867d4aeb3343d1466486498a33188c2bd03bc` — Português: interpretação e análise textual;
 - `f6c7b9278b3459083abf6d0a5465b41c2a561e75` — Português: redação oficial;
-- `902f9ee41e971b3cd56e9a6cfc10381c6cabccf8` — mapa de reutilização e cobertura real;\n- `96d01f9eb5e0376fed0d35ef5ace8424d5a9cfa9` — correção da métrica do handoff;\n- `84c21b0a3f92821881baaac1c3d251f3b4ec1adc` — sincronização segura com o carrossel;\n- `380a03c65526a8d2823bb5850c62d2092a7e66ef` — Legislação 1, Lei nº 8.080/1990;\n- `abb64596a0b726e5896eeabee119b4053c5ac276` — atualização da cobertura curricular.
+- `902f9ee41e971b3cd56e9a6cfc10381c6cabccf8` — mapa de reutilização e cobertura real;
+- `96d01f9eb5e0376fed0d35ef5ace8424d5a9cfa9` — correção da métrica do handoff;
+- `84c21b0a3f92821881baaac1c3d251f3b4ec1adc` — sincronização segura com o carrossel;
+- `380a03c65526a8d2823bb5850c62d2092a7e66ef` — Legislação 1, Lei nº 8.080/1990;
+- `abb64596a0b726e5896eeabee119b4053c5ac276` — atualização da cobertura curricular.
 
 - `3b42922617d258363a74c5bf35c87d59d4c10deb` — Legislação 2, Lei nº 8.142/1990.
 
@@ -176,3 +179,8 @@ restrição.
 - `5b4dba5bb8c35e5db6c16058c9ebd598b1a59642` — Legislação concluída e cobertura atualizada para 28/48.
 - `04529cd40f11ce1241194317962c24f4a678f5d2` — Profissionais 1, atendimento de enfermagem na Atenção Básica.
 - `2f4ca5d3e3595c36beb48b1dfec4560a966f43be` — cobertura curricular atualizada para 29/48.
+
+- `b896c82ea1b5b434b6a03211906b3c2d5a10ae6c` — Profissionais 2, acolhimento, escuta qualificada e classificação das necessidades.
+- `da4e4d74d6fe156a56c5c79a7896eadd6a3655d1` — Profissionais 3, consulta de enfermagem e avaliação das condições de saúde.
+- `981992459b70ca562baecca7b282b45697cbd5ca` — Profissionais 4, planejamento e execução da assistência na unidade básica.
+- `887bc766cc5f62a60916a75443b7992dd59715d1` — cobertura curricular atualizada para 32/48.
