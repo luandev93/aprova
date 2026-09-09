@@ -36,6 +36,7 @@ type studentSubjectProgress struct {
 	TotalLessons     int       `json:"total_lessons"`
 	CompletedLessons int       `json:"completed_lessons"`
 	RemainingLessons int       `json:"remaining_lessons"`
+	TotalQuestions   int       `json:"total_questions"`
 	// CorrectAnswers/WrongAnswers count distinct questions of this subject
 	// by their latest attempt (a retried question only counts once, as
 	// whatever it resolved to most recently) — a simple per-subject
@@ -101,6 +102,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 			SELECT s.id, s.title, s.position, s.exam_weight_percent,
 				COUNT(DISTINCT l.id),
 				COUNT(DISTINCT ulp.lesson_id),
+				COUNT(DISTINCT q.id),
 				COUNT(DISTINCT CASE WHEN latest.is_correct = true THEN latest.question_id END),
 				COUNT(DISTINCT CASE WHEN latest.is_correct = false THEN latest.question_id END)
 			FROM users u
@@ -127,7 +129,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		out := make([]studentSubjectProgress, 0)
 		for rows.Next() {
 			var item studentSubjectProgress
-			if err := rows.Scan(&item.ID, &item.Title, &item.Position, &item.ExamWeightPercent, &item.TotalLessons, &item.CompletedLessons, &item.CorrectAnswers, &item.WrongAnswers); err != nil {
+			if err := rows.Scan(&item.ID, &item.Title, &item.Position, &item.ExamWeightPercent, &item.TotalLessons, &item.CompletedLessons, &item.TotalQuestions, &item.CorrectAnswers, &item.WrongAnswers); err != nil {
 				writeError(w, http.StatusInternalServerError, "decode student progress")
 				return
 			}
