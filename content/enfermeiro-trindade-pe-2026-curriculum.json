@@ -174,7 +174,9 @@
         },
         {
           "position": 7,
-          "title": "Carta dos Direitos e Deveres dos Usuários da Saúde — Portaria GM/MS nº 1.820/2009"
+          "title": "Carta dos Direitos e Deveres dos Usuários da Saúde — Portaria GM/MS nº 1.820/2009",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-07-direitos-usuarios.json"
         },
         {
           "position": 8,
@@ -376,9 +378,9 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 48,
-    "covered_topics": 24,
-    "pending_topics": 24,
-    "covered_by_new_staging": 8,
+    "covered_topics": 25,
+    "pending_topics": 23,
+    "covered_by_new_staging": 9,
     "covered_by_full_reuse": 16,
     "rule": "O progresso mede tópicos do edital efetivamente cobertos. Quantidade de arquivos ou aulas novas não é usada como denominador."
   }
