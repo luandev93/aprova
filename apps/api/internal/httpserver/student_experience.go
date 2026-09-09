@@ -170,6 +170,44 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		}
 		writeJSON(w, http.StatusOK, map[string]bool{"completed": true})
 	})
+	r.Delete("/progress/answers", func(w http.ResponseWriter, req *http.Request) {
+		user, ok := auth.UserFromContext(req.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
+
+		var attemptsDeleted, mockExamsDeleted int
+		err := pool.QueryRow(req.Context(), `
+			WITH current_user AS (
+				SELECT id FROM users WHERE firebase_uid = $1
+			),
+			deleted_attempts AS (
+				DELETE FROM user_question_attempts
+				WHERE user_id IN (SELECT id FROM current_user)
+				RETURNING 1
+			),
+			deleted_mock_exams AS (
+				DELETE FROM mock_exams
+				WHERE user_id IN (SELECT id FROM current_user)
+				RETURNING 1
+			)
+			SELECT
+				(SELECT COUNT(*) FROM deleted_attempts),
+				(SELECT COUNT(*) FROM deleted_mock_exams)`,
+			user.UID,
+		).Scan(&attemptsDeleted, &mockExamsDeleted)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "reset saved answers")
+			return
+		}
+
+		writeJSON(w, http.StatusOK, map[string]int{
+			"attempts_deleted": attemptsDeleted,
+			"mock_exams_deleted": mockExamsDeleted,
+		})
+	})
+
 	r.Get("/preferences", func(w http.ResponseWriter, req *http.Request) {
 		user, ok := auth.UserFromContext(req.Context())
 		if !ok {
