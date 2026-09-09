@@ -8,20 +8,22 @@ import { LoadingScreen } from "@/components/loading-screen";
 import { TargetIcon } from "@/components/icons";
 import {
   createMockExam,
-  getCourses,
   getStudyCourse,
-  type Course,
   type Difficulty,
   type MockExamMode,
   type StudySubject,
 } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
+import { apiFetch } from "@/lib/api";
+
+type CourseOption = { id: string; title: string };
+type StudentModule = { courses: CourseOption[] };
 
 export default function SimuladosPage() {
   const { user, loading } = useAuth();
   const router = useRouter();
 
-  const [courses, setCourses] = useState<Course[]>([]);
+  const [courses, setCourses] = useState<CourseOption[]>([]);
   const [courseId, setCourseId] = useState("");
   const [subjects, setSubjects] = useState<StudySubject[]>([]);
   const [subjectId, setSubjectId] = useState("");
@@ -34,11 +36,23 @@ export default function SimuladosPage() {
 
   useEffect(() => {
     if (!user) return;
-    getCourses()
-      .then((data) => {
-        const list = data ?? [];
+    apiFetch("/api/student/modules")
+      .then(async (response) => {
+        if (!response.ok) {
+          const body = await response.json().catch(() => ({}));
+          throw new Error(body.error ?? `request failed: ${response.status}`);
+        }
+        return response.json() as Promise<StudentModule[]>;
+      })
+      .then((modules) => {
+        const byID = new Map<string, CourseOption>();
+        for (const module of modules ?? []) {
+          for (const course of module.courses ?? []) byID.set(course.id, course);
+        }
+        const list = Array.from(byID.values());
         setCourses(list);
-        if (list.length > 0) setCourseId(list[0].id);
+        setCourseId((current) => current || list[0]?.id || "");
+        setError("");
       })
       .catch((e) => setError(toUserMessage(e)));
   }, [user]);
