@@ -95,10 +95,10 @@ arquivos novos.
 | Disciplina | Tópicos do edital | Cobertos | Pendentes | Estratégia |
 |---|---:|---:|---:|---|
 | Língua Portuguesa | 3 | 3 | 0 | reutilização + complemento |
-| Legislação em Saúde | 10 | 5 | 5 | base conceitual reutilizada + estudo normativo |
+| Legislação em Saúde | 10 | 6 | 4 | base conceitual reutilizada + estudo normativo |
 | Conhecimentos Profissionais — Enfermagem | 20 | 0 | 20 | conteúdo específico novo |
 | Saúde Pública | 15 | 15 | 0 | reutilização integral do ACS |
-| **Total** | **48** | **23** | **25** | — |
+| **Total** | **48** | **24** | **24** | — |
 
 ### Português
 
@@ -140,12 +140,12 @@ restrição.
 - currículo oficial criado e validado;
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
-- cobertura: 23/48 tópicos do edital;
-- pendências: 5 tópicos de Legislação e 20 tópicos profissionais;
+- cobertura: 24/48 tópicos do edital;
+- pendências: 4 tópicos de Legislação e 20 tópicos profissionais;
 - Português: 3/3 tópicos cobertos por reutilização e conteúdo complementar;
 - Saúde Pública: 15/15 tópicos cobertos por reutilização;
-- último conteúdo novo concluído: Legislação em Saúde 5 — Política Nacional de Atenção Básica;
-- próximo tópico: Legislação em Saúde 6 — Política Nacional de Humanização;
+- último conteúdo novo concluído: Legislação em Saúde 6 — Política Nacional de Humanização;
+- próximo tópico: Legislação em Saúde 7 — Carta dos Direitos e Deveres dos Usuários da Saúde;
 - publicação: bloqueada;
 - deploy: bloqueado.
 
@@ -165,3 +165,6 @@ restrição.
 - `c6695e2c1a8743e86b9c93ea26f7e9028ad7e20e` — Legislação 4, Decreto nº 7.508/2011.
 
 - `6d9fbcd9c01b1a916b05e0b598d720fe100465ba` — Legislação 5, Política Nacional de Atenção Básica.
+
+- `263b83ae22c522459417893e24e5b20472b1fde5` — Legislação 6, Política Nacional de Humanização.
+- `d8b6370b3a176df37fa207a2e2cead8c4e7ca82a` — sincronização da cobertura curricular em 24/48.
