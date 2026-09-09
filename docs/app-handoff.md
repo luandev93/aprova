@@ -380,6 +380,10 @@ As alterações abaixo estão na branch canônica, mas ainda não foram publicad
   (ACS: 20/20/30/30) e o preenchimento de cada segmento representa as aulas
   concluídas naquela disciplina; cursos sem pesos completos recebem divisão
   proporcional segura como fallback.
+- Na lista **Matérias** da Página Inicial, cada barra agora é divergente:
+  erros crescem em vermelho para a esquerda e acertos em azul para a direita,
+  a partir do eixo central. O denominador é o total real de questões da
+  disciplina; números e rótulos acompanham as cores para acessibilidade.
 
 
 ## Integração com infraestrutura e deploy
