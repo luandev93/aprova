@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
-import { BookIcon, ChevronRightIcon } from "@/components/icons";
+import { ChevronRightIcon } from "@/components/icons";
+import { SubjectIcon } from "@/components/subject-icon";
 import { getSubjectProgress, type SubjectProgress } from "@/lib/student-api";
 import { useAuth } from "@/components/auth-provider";
 import { toUserMessage } from "@/lib/errors";
@@ -32,7 +33,7 @@ export default function SubjectsPage() {
     {subjects.length === 0 ? <div className="panel" style={{ marginTop: 20 }}>Nenhuma matéria disponível.</div> : <div className="course-grid" style={{ marginTop: 20 }}>{subjects.map((subject) => {
       const percentage = subject.total_lessons > 0 ? Math.round((subject.completed_lessons / subject.total_lessons) * 100) : 0;
       const answered = subject.correct_answers + subject.wrong_answers;
-      return <Link key={subject.id} href={`/materias/${subject.id}`} className="course-card"><div className="course-icon"><BookIcon size={22} /></div><h3>{subject.title}</h3><p>{subject.total_lessons} aula(s) disponíveis.</p><div className="progress-bar" style={{ marginTop: 14 }}><div className="progress-fill" style={{ width: `${percentage}%` }} /></div>{answered > 0 && <p style={{ fontSize: 11, color: "var(--muted)", marginTop: 8 }}><span style={{ color: "var(--success)", fontWeight: 700 }}>{subject.correct_answers} certas</span>{" · "}<span style={{ color: "var(--danger)", fontWeight: 700 }}>{subject.wrong_answers} erradas</span></p>}<div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: 10, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}><span>{percentage}% concluído</span><ChevronRightIcon size={15} /></div></Link>;
+      return <Link key={subject.id} href={`/materias/${subject.id}`} className="course-card"><div className="course-icon"><SubjectIcon title={subject.title} /></div><h3>{subject.title}</h3><p>{subject.total_lessons} aula(s) disponíveis.</p><div className="progress-bar" style={{ marginTop: 14 }}><div className="progress-fill" style={{ width: `${percentage}%` }} /></div>{answered > 0 && <p style={{ fontSize: 11, color: "var(--muted)", marginTop: 8 }}><span style={{ color: "var(--success)", fontWeight: 700 }}>{subject.correct_answers} certas</span>{" · "}<span style={{ color: "var(--danger)", fontWeight: 700 }}>{subject.wrong_answers} erradas</span></p>}<div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: 10, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}><span>{percentage}% concluído</span><ChevronRightIcon size={15} /></div></Link>;
     })}</div>}
   </AppShell>;
 }
