@@ -142,6 +142,43 @@ usada como base para nada.
   resposta + submissão + resultado por disciplina, bloqueio de resposta
   após submissão, controle de acesso.
 
+## Validação em produção e correção de CORS — 2026-09-08/09
+
+O release consolidado (commit `bf092c6`, branch
+`claude/aprova-app-structure-build-sjjy5p`) foi publicado em produção via
+`cloudbuild-release.yaml` e testado de ponta a ponta pela primeira vez com
+Firebase real, no navegador do celular do responsável pelo produto.
+
+- **Bug encontrado**: toda tela que chama a API (`/`, `/materias`,
+  `/meus-cursos`, `/simulados`, `/admin`, `/admin/access`) falhava com
+  `TypeError: Failed to fetch`. Causa única: `ALLOWED_ORIGINS`
+  (`apps/api/internal/config/config.go`) nunca foi configurada no serviço
+  `aprova-api` do Cloud Run, então o CORS (`go-chi/cors`) usava o padrão
+  `http://localhost:3000` e rejeitava toda origem real
+  (`https://aprova-web-681658596417.us-central1.run.app`). Autenticação
+  Firebase funcionava normalmente — o corte era só na chamada à API.
+- **Correção**: `cloudbuild-release.yaml` agora define
+  `--update-env-vars=ALLOWED_ORIGINS=${_WEB_ORIGIN}` no passo `deploy-api`
+  (usa `--update-env-vars`, não `--set-env-vars`, para não apagar
+  `DATABASE_URL`/`FIREBASE_*` já configurados diretamente no serviço). Todo
+  release futuro já sai com CORS correto; a produção existente recebeu o
+  mesmo ajuste manualmente via `gcloud run services update` para não
+  esperar um rebuild completo.
+- **Migrations em produção confirmadas**: `schema_migrations` em
+  `aprova-db` já estava em `version 10, dirty false` no momento da
+  verificação — `000009_mock_exams` e `000010_acs_exam_weights` foram
+  aplicadas com sucesso (verificado também via schema real: tabela
+  `mock_exams` e coluna `subjects.exam_weight_percent` existem).
+- **Observação de produto (não corrigida nesta sessão)**: criar curso pelo
+  painel admin via formulário simples (título + slug) foi apontado como
+  impraticável — um curso real precisa de módulos, disciplinas com peso de
+  edital, aulas e centenas de questões, o que não cabe em um formulário
+  manual. A criação de curso completo deveria continuar pelo pipeline de
+  conteúdo (`content-import` + manifests JSON, como já existe para ACS), não
+  pelo admin web. O formulário atual de "Criar curso" do admin
+  deveria virar, na prática, só o ponto de entrada para publicar/despublicar
+  e vincular acesso a um curso já importado — não para autorá-lo do zero.
+
 ## Auditoria de frontend — 2026-09-08
 
 A auditoria estática verificou os fluxos de autenticação, shell responsivo,

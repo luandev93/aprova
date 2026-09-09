@@ -6,6 +6,7 @@ substitutions:
   _REPO: aprova
   _AR_HOST: us-central1-docker.pkg.dev
   _API_BASE_URL: https://aprova-api-681658596417.us-central1.run.app
+  _WEB_ORIGIN: https://aprova-web-681658596417.us-central1.run.app
   _FIREBASE_API_KEY: ''
   _FIREBASE_AUTH_DOMAIN: aprova-33.firebaseapp.com
   _FIREBASE_PROJECT_ID: aprova-33
@@ -71,6 +72,11 @@ steps:
       - --region=${_REGION}
       - --quiet
       - --allow-unauthenticated
+      # CORS: the API only accepts requests from origins listed here (see
+      # apps/api/internal/config/config.go). --update-env-vars merges into
+      # the existing env vars rather than replacing them, so it won't wipe
+      # DATABASE_URL/FIREBASE_* set directly on the Cloud Run service.
+      - --update-env-vars=ALLOWED_ORIGINS=${_WEB_ORIGIN}
     waitFor:
       - push-api
 
