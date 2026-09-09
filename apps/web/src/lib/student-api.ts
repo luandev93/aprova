@@ -20,6 +20,8 @@ export type SubjectProgress = {
   correct_answers: number; wrong_answers: number;
 };
 export type Preferences = { theme: "system" | "light" | "dark"; avatar_url: string };
+export type TopicPerformanceItem = { subject_title: string; topic_title: string; count: number };
+export type TopicPerformance = { correct: TopicPerformanceItem[]; wrong: TopicPerformanceItem[] };
 
 export type MockExamMode = "complete" | "subject" | "wrong";
 export type Difficulty = "FACIL" | "MEDIO" | "DIFICIL";
@@ -54,6 +56,7 @@ export const getStudyCourse = (courseId: string) => request<StudyCourse>(`/api/c
 export const submitStudyAnswer = (courseId: string, questionId: string, optionPosition: number) => request<StudyAnswer>(`/api/courses/${courseId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
 export const getDashboard = () => request<DashboardStats>("/api/student/dashboard");
 export const getSubjectProgress = () => request<SubjectProgress[]>("/api/student/progress");
+export const getTopicPerformance = () => request<TopicPerformance>("/api/student/progress/topics");
 export const completeLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "PUT" });
 export const getPreferences = () => request<Preferences>("/api/student/preferences");
 export const savePreferences = (input: Preferences) => request<Preferences>("/api/student/preferences", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(input) });
