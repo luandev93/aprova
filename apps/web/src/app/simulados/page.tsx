@@ -14,6 +14,7 @@ import {
   type MockExamMode,
   type StudySubject,
 } from "@/lib/student-api";
+import { toUserMessage } from "@/lib/errors";
 
 export default function SimuladosPage() {
   const { user, loading } = useAuth();
@@ -38,7 +39,7 @@ export default function SimuladosPage() {
         setCourses(list);
         if (list.length > 0) setCourseId(list[0].id);
       })
-      .catch((e) => setError(String(e)));
+      .catch((e) => setError(toUserMessage(e)));
   }, [user]);
 
   useEffect(() => {
@@ -51,7 +52,7 @@ export default function SimuladosPage() {
         setSubjectId("");
       })
       .catch((e) => {
-        if (!cancelled) setError(String(e));
+        if (!cancelled) setError(toUserMessage(e));
       });
     return () => {
       cancelled = true;
@@ -85,7 +86,7 @@ export default function SimuladosPage() {
       });
       router.push(`/simulados/${exam.id}`);
     } catch (e) {
-      setError(String(e));
+      setError(toUserMessage(e));
     } finally {
       setGenerating(false);
     }

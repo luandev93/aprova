@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 import { type Course, createCourse, listCourses } from "@/lib/admin-api";
+import { toUserMessage } from "@/lib/errors";
 
 export default function CoursesPage() {
   const [courses, setCourses] = useState<Course[]>([]);
@@ -17,7 +18,7 @@ export default function CoursesPage() {
     setError(null);
     listCourses()
       .then((result) => setCourses(result ?? []))
-      .catch((err) => setError(String(err)))
+      .catch((err) => setError(toUserMessage(err)))
       .finally(() => setLoading(false));
   }
 
@@ -28,7 +29,7 @@ export default function CoursesPage() {
   useEffect(() => {
     listCourses()
       .then((result) => setCourses(result ?? []))
-      .catch((err) => setError(String(err)))
+      .catch((err) => setError(toUserMessage(err)))
       .finally(() => setLoading(false));
   }, []);
 
@@ -41,7 +42,7 @@ export default function CoursesPage() {
       setSlug("");
       reload();
     } catch (err) {
-      setError(String(err));
+      setError(toUserMessage(err));
     }
   }
 

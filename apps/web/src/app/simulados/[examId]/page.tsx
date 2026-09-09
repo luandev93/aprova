@@ -7,6 +7,7 @@ import { AppShell } from "@/components/app-shell";
 import { MockExamResult } from "@/components/mock-exam-result";
 import { QuestionCarousel } from "@/components/question-carousel";
 import { getMockExam, submitMockExam, submitMockExamAnswer, type MockExam } from "@/lib/student-api";
+import { toUserMessage } from "@/lib/errors";
 
 const modeTitle: Record<MockExam["mode"], string> = {
   complete: "Simulado completo",
@@ -25,7 +26,7 @@ export default function MockExamPage({ params }: PageProps<"/simulados/[examId]"
     if (!user) return;
     getMockExam(examId)
       .then(setExam)
-      .catch((e) => setError(String(e)));
+      .catch((e) => setError(toUserMessage(e)));
   }, [examId, user]);
 
   if (loading) return <p className="p-8">Carregando...</p>;
@@ -38,7 +39,7 @@ export default function MockExamPage({ params }: PageProps<"/simulados/[examId]"
       const result = await submitMockExam(examId);
       setExam((prev) => (prev ? { ...prev, submitted_at: new Date().toISOString(), result } : prev));
     } catch (e) {
-      setError(String(e));
+      setError(toUserMessage(e));
     } finally {
       setSubmitting(false);
     }

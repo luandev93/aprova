@@ -4,6 +4,7 @@ import { useState } from "react";
 
 import { ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
 import type { MockExamAnswer, StudyAnswer, StudyQuestion } from "@/lib/student-api";
+import { toUserMessage } from "@/lib/errors";
 
 /**
  * PULAR ≠ ERRAR: skipping is a distinct, explicit action from getting a
@@ -115,7 +116,7 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
       }));
       setAnnouncement(result.correct ? "Resposta correta." : "Resposta incorreta. Veja a explicação abaixo.");
     } catch (e) {
-      setError(String(e));
+      setError(toUserMessage(e));
     } finally {
       setSubmitting(false);
     }

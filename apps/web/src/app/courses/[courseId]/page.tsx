@@ -8,6 +8,7 @@ import { CheckIcon } from "@/components/icons";
 import { QuestionCarousel } from "@/components/question-carousel";
 import { StudyTimer } from "@/components/study-timer";
 import { completeLesson, getStudyCourse, submitStudyAnswer, type StudyCourse } from "@/lib/student-api";
+import { toUserMessage } from "@/lib/errors";
 
 function MarkdownContent({ content }: { content: string }) {
   return <div style={{ display: "grid", gap: 14, fontSize: 14, lineHeight: 1.75 }}>{content.split(/\n{2,}/).map((block, index) => { const t = block.trim(); if (!t) return null; if (t.startsWith("# ")) return <h3 key={index} style={{ fontSize: 21, fontWeight: 800 }}>{t.slice(2)}</h3>; if (t.startsWith("## ")) return <h4 key={index} style={{ fontSize: 17, fontWeight: 800 }}>{t.slice(3)}</h4>; if (t.split("\n").every(line => line.trim().startsWith("- "))) return <ul key={index} style={{ paddingLeft: 20 }}>{t.split("\n").map((line, i) => <li key={i}>{line.trim().slice(2)}</li>)}</ul>; return <p key={index} style={{ margin: 0, whiteSpace: "pre-wrap" }}>{t}</p>; })}</div>;
@@ -25,7 +26,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   const { user, loading } = useAuth();
   const [course, setCourse] = useState<StudyCourse | null>(null);
   const [error, setError] = useState("");
-  useEffect(() => { if (user) getStudyCourse(courseId).then(setCourse).catch(e => setError(String(e))); }, [courseId, user]);
+  useEffect(() => { if (user) getStudyCourse(courseId).then(setCourse).catch(e => setError(toUserMessage(e))); }, [courseId, user]);
   if (loading) return <p className="p-8">Carregando...</p>;
   if (!user) return <p className="p-8">Entre para estudar.</p>;
   if (error) return <AppShell user={user}><div className="notice">{error}</div></AppShell>;

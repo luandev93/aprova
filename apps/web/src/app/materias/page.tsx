@@ -6,6 +6,7 @@ import { AppShell } from "@/components/app-shell";
 import { BookIcon, ChevronRightIcon } from "@/components/icons";
 import { getSubjectProgress, type SubjectProgress } from "@/lib/student-api";
 import { useAuth } from "@/components/auth-provider";
+import { toUserMessage } from "@/lib/errors";
 
 export default function SubjectsPage() {
   const { user, loading } = useAuth();
@@ -14,7 +15,7 @@ export default function SubjectsPage() {
 
   useEffect(() => {
     if (!user) return;
-    getSubjectProgress().then(setSubjects).catch((err) => setError(String(err)));
+    getSubjectProgress().then(setSubjects).catch((err) => setError(toUserMessage(err)));
   }, [user]);
 
   if (loading) return <p className="p-8">Carregando...</p>;

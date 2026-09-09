@@ -1,4 +1,5 @@
 import { apiFetch } from "@/lib/api";
+import { ApiError } from "@/lib/errors";
 
 export type Course = {
   id: string;
@@ -77,7 +78,7 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await apiFetch(path, init);
   if (!res.ok) {
     const body = await res.json().catch(() => ({}));
-    throw new Error(body.error ?? `request failed: ${res.status}`);
+    throw new ApiError(res.status, body.error ?? `request failed: ${res.status}`);
   }
   if (res.status === 204) {
     return undefined as T;

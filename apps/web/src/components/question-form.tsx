@@ -3,6 +3,7 @@
 import { useState } from "react";
 
 import type { QuestionOption } from "@/lib/admin-api";
+import { toUserMessage } from "@/lib/errors";
 
 type Props = {
   initialStatement?: string;
@@ -75,7 +76,7 @@ export function QuestionForm({
         options: options.map((option, index) => ({ ...option, body: option.body.trim(), position: index + 1 })),
       });
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Não foi possível salvar a questão.");
+      setError(toUserMessage(err));
     } finally {
       setSubmitting(false);
     }

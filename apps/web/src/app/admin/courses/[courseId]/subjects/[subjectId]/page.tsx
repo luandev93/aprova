@@ -17,6 +17,7 @@ import {
 } from "@/lib/admin-api";
 import { ConfirmDialog } from "@/components/confirm-dialog";
 import { QuestionForm } from "@/components/question-form";
+import { toUserMessage } from "@/lib/errors";
 
 export default function SubjectDetailPage({
   params,
@@ -33,8 +34,8 @@ export default function SubjectDetailPage({
   const [confirmingDeleteQuestionId, setConfirmingDeleteQuestionId] = useState<string | null>(null);
 
   function reload() {
-    getSubject(courseId, subjectId).then(setSubject).catch((err) => setError(String(err)));
-    listQuestions(courseId, subjectId).then(setQuestions).catch((err) => setError(String(err)));
+    getSubject(courseId, subjectId).then(setSubject).catch((err) => setError(toUserMessage(err)));
+    listQuestions(courseId, subjectId).then(setQuestions).catch((err) => setError(toUserMessage(err)));
   }
 
   useEffect(reload, [courseId, subjectId]);
@@ -47,7 +48,7 @@ export default function SubjectDetailPage({
       await updateSubject(courseId, subjectId, { title: subject.title, position: subject.position });
       reload();
     } catch (err) {
-      setError(String(err));
+      setError(toUserMessage(err));
     }
   }
 
@@ -57,7 +58,7 @@ export default function SubjectDetailPage({
       await deleteSubject(courseId, subjectId);
       router.push(`/admin/courses/${courseId}`);
     } catch (err) {
-      setError(String(err));
+      setError(toUserMessage(err));
     }
   }
 

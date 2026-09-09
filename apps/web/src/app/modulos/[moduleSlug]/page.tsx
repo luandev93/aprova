@@ -6,6 +6,7 @@ import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
 import { BookIcon, ChevronRightIcon } from "@/components/icons";
 import { apiFetch } from "@/lib/api";
+import { toUserMessage, UserFacingError } from "@/lib/errors";
 
 type Module = { id: string; name: string; slug: string; exam_date: string | null; courses: { id: string; title: string; description: string }[] };
 
@@ -22,10 +23,10 @@ export default function ModulePage({ params }: PageProps<"/modulos/[moduleSlug]"
         if (!res.ok) throw new Error(`request failed: ${res.status}`);
         const modules = await res.json() as Module[];
         const found = modules.find((item) => item.slug === moduleSlug);
-        if (!found) throw new Error("Módulo não encontrado ou não liberado.");
+        if (!found) throw new UserFacingError("Módulo não encontrado ou não liberado.");
         setModule(found);
       })
-      .catch((err) => setError(String(err)));
+      .catch((err) => setError(toUserMessage(err)));
   }, [moduleSlug, user]);
 
   if (loading) return <p className="p-8">Carregando...</p>;

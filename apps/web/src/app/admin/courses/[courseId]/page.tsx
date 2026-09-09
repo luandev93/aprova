@@ -18,6 +18,7 @@ import {
   updateCourse,
 } from "@/lib/admin-api";
 import { ConfirmDialog } from "@/components/confirm-dialog";
+import { toUserMessage, UserFacingError } from "@/lib/errors";
 
 export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[courseId]">) {
   const { courseId } = use(params);
@@ -40,7 +41,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
         setModules(modulesResult ?? []);
         setModuleId(moduleResult.module_id ?? "");
       })
-      .catch((err) => setError(String(err)));
+      .catch((err) => setError(toUserMessage(err)));
   }
 
   useEffect(reload, [courseId]);
@@ -52,7 +53,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
     setError(null);
     try {
       if (!moduleId) {
-        throw new Error("Selecione um módulo antes de salvar o curso.");
+        throw new UserFacingError("Selecione um módulo antes de salvar o curso.");
       }
       await updateCourse(courseId, {
         title: course.title,
@@ -63,7 +64,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
       await setCourseModule(courseId, moduleId);
       reload();
     } catch (err) {
-      setError(String(err));
+      setError(toUserMessage(err));
     } finally {
       setSaving(false);
     }
@@ -75,7 +76,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
       await deleteCourse(courseId);
       router.push("/admin/courses");
     } catch (err) {
-      setError(String(err));
+      setError(toUserMessage(err));
     }
   }
 
@@ -87,7 +88,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
       setSubjectTitle("");
       reload();
     } catch (err) {
-      setError(String(err));
+      setError(toUserMessage(err));
     }
   }
 

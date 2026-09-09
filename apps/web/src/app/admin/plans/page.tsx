@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 
 import { type Plan, createPlan, deletePlan, listPlans, updatePlan } from "@/lib/admin-api";
 import { ConfirmDialog } from "@/components/confirm-dialog";
+import { toUserMessage } from "@/lib/errors";
 
 function formatBRL(cents: number) {
   return (cents / 100).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -18,7 +19,7 @@ export default function PlansPage() {
   const [confirmingDeleteId, setConfirmingDeleteId] = useState<string | null>(null);
 
   function reload() {
-    listPlans().then(setPlans).catch((err) => setError(String(err)));
+    listPlans().then(setPlans).catch((err) => setError(toUserMessage(err)));
   }
 
   useEffect(reload, []);
@@ -38,7 +39,7 @@ export default function PlansPage() {
       setPrice("");
       reload();
     } catch (err) {
-      setError(String(err));
+      setError(toUserMessage(err));
     }
   }
 
@@ -53,7 +54,7 @@ export default function PlansPage() {
       });
       reload();
     } catch (err) {
-      setError(String(err));
+      setError(toUserMessage(err));
     }
   }
 

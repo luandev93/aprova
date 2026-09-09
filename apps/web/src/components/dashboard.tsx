@@ -8,6 +8,7 @@ import { BookIcon, TargetIcon, TimerIcon } from "@/components/icons";
 import { StudyTimer } from "@/components/study-timer";
 import { apiFetch } from "@/lib/api";
 import { getDashboard, getSubjectProgress, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
+import { toUserMessage } from "@/lib/errors";
 
 type StudentModule = { id: string; name: string; slug: string; exam_date: string | null; courses: { id: string; title: string; description: string }[] };
 
@@ -32,7 +33,7 @@ export function Dashboard({ user }: { user: User }) {
       }),
     ])
       .then(([d, p, m]) => { setStats(d); setSubjects(p); setModules(m); })
-      .catch((err) => setError(String(err)));
+      .catch((err) => setError(toUserMessage(err)));
   }, []);
 
   return <AppShell user={user}>
