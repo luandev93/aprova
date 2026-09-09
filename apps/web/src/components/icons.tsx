@@ -35,3 +35,8 @@ export const EyeOffIcon = (props: IconProps) => <Base {...props}><path d="M3 3l1
 export const AlertCircleIcon = (props: IconProps) => <Base {...props}><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></Base>;
 export const ShareIcon = (props: IconProps) => <Base {...props}><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5 15.4 6.5M8.6 13.5 15.4 17.5"/></Base>;
 export const MessageCircleIcon = (props: IconProps) => <Base {...props}><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5c-1.3 0-2.5-.3-3.6-.8L3 21l1.3-5.4A8.5 8.5 0 1 1 21 12Z"/></Base>;
+
+export const LanguageIcon = (props: IconProps) => <Base {...props}><path d="M5 6h14M5 10h9M5 14h7"/><path d="M15 14h4v4a2 2 0 0 1-2 2h-2v-6ZM5 14h4v4a2 2 0 0 1-2 2H5v-6Z"/></Base>;
+export const ComputerCodeIcon = (props: IconProps) => <Base {...props}><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M9 8l-2 2 2 2M15 8l2 2-2 2"/></Base>;
+export const CommunityHealthIcon = (props: IconProps) => <Base {...props}><circle cx="8" cy="8" r="2.5"/><circle cx="16.5" cy="9" r="2"/><path d="M3.5 19a4.5 4.5 0 0 1 9 0M13 18a3.5 3.5 0 0 1 7 0"/><path d="M12 3v4M10 5h4"/></Base>;
+export const PublicHealthIcon = (props: IconProps) => <Base {...props}><path d="M12 3 5 6v5c0 4.6 2.9 8.1 7 10 4.1-1.9 7-5.4 7-10V6l-7-3Z"/><path d="M12 8v7M8.5 11.5h7"/></Base>;
