@@ -4,11 +4,13 @@ import { useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
 import { ConfirmDialog } from "@/components/confirm-dialog";
+import { TopicPieChart } from "@/components/topic-pie-chart";
 import { LoadingScreen } from "@/components/loading-screen";
 import { ImageIcon, SunIcon, MoonIcon, MonitorIcon } from "@/components/icons";
 import { apiFetch } from "@/lib/api";
 import { useTheme } from "@/components/theme-provider";
 import { toUserMessage } from "@/lib/errors";
+import { getTopicPerformance, type TopicPerformance } from "@/lib/student-api";
 
 export default function ProfilePage() {
   const { user, loading } = useAuth();
@@ -18,6 +20,9 @@ export default function ProfilePage() {
   const [uploading, setUploading] = useState(false);
   const [resetDialogOpen, setResetDialogOpen] = useState(false);
   const [resetting, setResetting] = useState(false);
+  const [topicPerformance, setTopicPerformance] = useState<TopicPerformance>({ correct: [], wrong: [] });
+  const [performanceLoading, setPerformanceLoading] = useState(true);
+  const [performanceError, setPerformanceError] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -34,6 +39,28 @@ export default function ProfilePage() {
       .catch(() => undefined);
     return () => {
       if (url) URL.revokeObjectURL(url);
+    };
+  }, [user]);
+
+  useEffect(() => {
+    if (!user) return;
+    let active = true;
+    setPerformanceLoading(true);
+    getTopicPerformance()
+      .then((data) => {
+        if (active) {
+          setTopicPerformance(data);
+          setPerformanceError("");
+        }
+      })
+      .catch((error) => {
+        if (active) setPerformanceError(toUserMessage(error));
+      })
+      .finally(() => {
+        if (active) setPerformanceLoading(false);
+      });
+    return () => {
+      active = false;
     };
   }, [user]);
 
@@ -72,6 +99,7 @@ export default function ProfilePage() {
         throw new Error(body.error ?? "falha ao resetar respostas");
       }
       const result = (await res.json()) as { attempts_deleted: number; mock_exams_deleted: number };
+      setTopicPerformance({ correct: [], wrong: [] });
       setResetDialogOpen(false);
       setMessage(
         result.attempts_deleted > 0 || result.mock_exams_deleted > 0
@@ -92,6 +120,29 @@ export default function ProfilePage() {
         <h1 style={{ fontSize: 28, fontWeight: 800, margin: "6px 0" }}>Meu Perfil</h1>
         <p style={{ fontSize: 13, color: "var(--muted)" }}>Foto, tema e dados de estudo.</p>
       </div>
+
+      {performanceLoading ? (
+        <section className="panel" style={{ marginTop: 20 }} aria-live="polite">
+          <p style={{ margin: 0, color: "var(--muted)", fontSize: 13 }}>Carregando diagnóstico por tópico...</p>
+        </section>
+      ) : performanceError ? (
+        <div className="notice" style={{ marginTop: 20 }} role="alert">{performanceError}</div>
+      ) : (
+        <div className="profile-chart-grid">
+          <TopicPieChart
+            title="Acertos por tópico"
+            description="Último resultado de cada questão, organizado pelo edital."
+            items={topicPerformance.correct}
+            tone="correct"
+          />
+          <TopicPieChart
+            title="Erros por tópico"
+            description="Tópicos que mais precisam de revisão e reforço."
+            items={topicPerformance.wrong}
+            tone="wrong"
+          />
+        </div>
+      )}
 
       <div className="dashboard-grid" style={{ marginTop: 20 }}>
         <section className="panel">
