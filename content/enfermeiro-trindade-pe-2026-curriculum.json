@@ -261,15 +261,21 @@
         },
         {
           "position": 8,
-          "title": "Coleta de materiais para exames e testes rápidos"
+          "title": "Coleta de materiais para exames e testes rápidos",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-08-coleta-exames-testes-rapidos.json"
         },
         {
           "position": 9,
-          "title": "Acompanhamento de gestantes no pré-natal de baixo risco"
+          "title": "Acompanhamento de gestantes no pré-natal de baixo risco",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-09-prenatal-baixo-risco.json"
         },
         {
           "position": 10,
-          "title": "Atendimento e acompanhamento de crianças"
+          "title": "Atendimento e acompanhamento de crianças",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-10-acompanhamento-criancas.json"
         },
         {
           "position": 11,
@@ -398,9 +404,9 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 48,
-    "covered_topics": 35,
-    "pending_topics": 13,
-    "covered_by_new_staging": 19,
+    "covered_topics": 38,
+    "pending_topics": 10,
+    "covered_by_new_staging": 22,
     "covered_by_full_reuse": 16,
     "rule": "O progresso mede tópicos do edital efetivamente cobertos. Quantidade de arquivos ou aulas novas não é usada como denominador."
   }
