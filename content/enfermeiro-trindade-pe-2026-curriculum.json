@@ -321,15 +321,21 @@
         },
         {
           "position": 18,
-          "title": "Organização de prontuários, materiais, medicamentos e insumos"
+          "title": "Organização de prontuários, materiais, medicamentos e insumos",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-18-organizacao-prontuarios-insumos.json"
         },
         {
           "position": 19,
-          "title": "Ações coletivas, campanhas e promoção da saúde"
+          "title": "Ações coletivas, campanhas e promoção da saúde",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-19-acoes-coletivas-promocao.json"
         },
         {
           "position": 20,
-          "title": "Trabalho multiprofissional na Estratégia Saúde da Família"
+          "title": "Trabalho multiprofissional na Estratégia Saúde da Família",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-20-trabalho-multiprofissional-esf.json"
         }
       ]
     },
@@ -418,9 +424,9 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 48,
-    "covered_topics": 45,
-    "pending_topics": 3,
-    "covered_by_new_staging": 29,
+    "covered_topics": 48,
+    "pending_topics": 0,
+    "covered_by_new_staging": 32,
     "covered_by_full_reuse": 16,
     "rule": "O progresso mede tópicos do edital efetivamente cobertos. Quantidade de arquivos ou aulas novas não é usada como denominador."
   }
