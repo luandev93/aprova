@@ -140,9 +140,17 @@ export default function SimuladosPage() {
               className={field}
               value={subjectId}
               onChange={(e) => setSubjectId(e.target.value)}
-              disabled={mode === "complete"}
+              disabled={mode === "complete" || !courseId || subjects.length === 0}
             >
-              <option value="">{mode === "complete" ? "Todas (peso do edital)" : "Todas as erradas"}</option>
+              <option value="">
+                {mode === "complete"
+                  ? "Todas (peso do edital)"
+                  : mode === "wrong"
+                    ? "Todas as matérias com erros"
+                    : courseId && subjects.length > 0
+                      ? "Selecione uma matéria"
+                      : "Selecione primeiro um curso"}
+              </option>
               {subjects.map((s) => (
                 <option key={s.id} value={s.id}>
                   {s.title}
