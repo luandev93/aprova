@@ -96,9 +96,9 @@ arquivos novos.
 |---|---:|---:|---:|---|
 | Língua Portuguesa | 3 | 3 | 0 | reutilização + complemento |
 | Legislação em Saúde | 10 | 10 | 0 | base conceitual reutilizada + estudo normativo |
-| Conhecimentos Profissionais — Enfermagem | 20 | 0 | 20 | conteúdo específico novo |
+| Conhecimentos Profissionais — Enfermagem | 20 | 1 | 19 | conteúdo específico novo |
 | Saúde Pública | 15 | 15 | 0 | reutilização integral do ACS |
-| **Total** | **48** | **28** | **20** | — |
+| **Total** | **48** | **29** | **19** | — |
 
 ### Português
 
@@ -140,12 +140,12 @@ restrição.
 - currículo oficial criado e validado;
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
-- cobertura: 28/48 tópicos do edital;
-- pendências: 20 tópicos de Conhecimentos Profissionais — Enfermagem;
+- cobertura: 29/48 tópicos do edital;
+- pendências: 19 tópicos de Conhecimentos Profissionais — Enfermagem;
 - Português: 3/3 tópicos cobertos por reutilização e conteúdo complementar;
 - Saúde Pública: 15/15 tópicos cobertos por reutilização;
-- último conteúdo novo concluído: Legislação em Saúde 10 — Planos de Saúde;
-- próximo tópico: Conhecimentos Profissionais — Enfermagem 1 — Atendimento de enfermagem aos usuários da Atenção Básica;
+- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 1 — Atendimento de enfermagem aos usuários da Atenção Básica;
+- próximo tópico: Conhecimentos Profissionais — Enfermagem 2 — Acolhimento, escuta qualificada e classificação das necessidades;
 - publicação: bloqueada;
 - deploy: bloqueado.
 
@@ -174,3 +174,5 @@ restrição.
 - `624383054805fcb3015f70329a63809efe602742` — Legislação 9, Lei da Reforma Psiquiátrica.
 - `2a4cae255405582fada367f74ae290e19e00f62c` — Legislação 10, planos de saúde.
 - `5b4dba5bb8c35e5db6c16058c9ebd598b1a59642` — Legislação concluída e cobertura atualizada para 28/48.
+- `04529cd40f11ce1241194317962c24f4a678f5d2` — Profissionais 1, atendimento de enfermagem na Atenção Básica.
+- `2f4ca5d3e3595c36beb48b1dfec4560a966f43be` — cobertura curricular atualizada para 29/48.
