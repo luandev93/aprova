@@ -96,9 +96,9 @@ arquivos novos.
 |---|---:|---:|---:|---|
 | Língua Portuguesa | 3 | 3 | 0 | reutilização + complemento |
 | Legislação em Saúde | 10 | 10 | 0 | base conceitual reutilizada + estudo normativo |
-| Conhecimentos Profissionais — Enfermagem | 20 | 17 | 3 | conteúdo específico novo |
+| Conhecimentos Profissionais — Enfermagem | 20 | 20 | 0 | conteúdo específico novo |
 | Saúde Pública | 15 | 15 | 0 | reutilização integral do ACS |
-| **Total** | **48** | **45** | **3** | — |
+| **Total** | **48** | **48** | **0** | — |
 
 ### Português
 
@@ -135,16 +135,18 @@ restrição.
 
 ## Estado atual
 
+> Cobertura 48/48 significa que todos os tópicos do edital possuem aula e banco inicial em staging ou reutilização integral validada. Não significa conteúdo importado ou publicado.
+
 - currículo oficial criado e validado;
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
-- cobertura: 45/48 tópicos do edital;
-- pendências: 3 tópicos de Conhecimentos Profissionais — Enfermagem;
+- cobertura: 48/48 tópicos do edital;
+- pendências de cobertura programática: 0;
 - Português: 3/3 tópicos cobertos por reutilização e conteúdo complementar;
 - Saúde Pública: 15/15 tópicos cobertos por reutilização;
-- Conhecimentos Profissionais — Enfermagem: 17/20 tópicos cobertos com conteúdo novo;
-- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 17 — Registros de atendimentos, procedimentos e sistemas de saúde;
-- próximo tópico: Conhecimentos Profissionais — Enfermagem 18 — Organização de prontuários, materiais, medicamentos e insumos;
+- Conhecimentos Profissionais — Enfermagem: 20/20 tópicos cobertos com conteúdo novo;
+- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 20 — Trabalho multiprofissional na Estratégia Saúde da Família;
+- próximo passo: auditoria editorial cruzada, geração do manifesto e dry-run do importador, sem publicação;
 - publicação: bloqueada;
 - deploy: bloqueado.
 
@@ -207,3 +209,8 @@ restrição.
 - `e933aba3fad132a09c54912d97a871e3b921829f` — Profissionais 16, busca ativa.
 - `a11fcb9580a4000c5b0edeb6d025320d204ecae2` — Profissionais 17, registros e sistemas de saúde.
 - `caa15d5c5275ff742f0ce8aa35a9f3885af76c3d` — cobertura curricular atualizada para 45/48.
+
+- `a58407b73549aac122e546f968ad0a2a35ed783d` — Profissionais 18, organização de prontuários e insumos.
+- `00530fde8487f35111bc28caba82ee9db778202a` — Profissionais 19, ações coletivas e promoção da saúde.
+- `b22a0e7688ce805bd7d826543ad01fc46551da53` — Profissionais 20, trabalho multiprofissional na ESF.
+- `194aee52be18a7f649944d919c312bb8e9faf404` — cobertura curricular concluída em 48/48.
