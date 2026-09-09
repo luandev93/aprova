@@ -205,3 +205,19 @@ Firebase Auth → autenticação de usuários
 - Evoluir o fluxo de CI/CD quando houver necessidade de automação, mantendo separação clara entre validação e release.
 - Manter o deploy bloqueado até autorização expressa.
 - Manter [`docs/infra-handoff.md`](docs/infra-handoff.md) e [`docs/app-handoff.md`](docs/app-handoff.md) como documentos de continuidade detalhada.
+
+
+### Diagnóstico de desempenho e simulados
+
+- O perfil separa acertos e erros em gráficos por tópico principal do edital,
+  considerando somente a tentativa mais recente de cada questão.
+- Cada questão conta uma única vez; vínculos filhos da taxonomia são
+  consolidados no tópico-pai para orientar a revisão sem duplicar resultados.
+- O resultado do simulado pode ser compartilhado pelo recurso nativo do
+  dispositivo ou copiado como texto, sem dados pessoais e com detalhamento
+  por disciplina.
+- O próximo passo adaptativo é usar esse diagnóstico para priorizar
+  automaticamente aulas e questões dos tópicos com maior dificuldade.
+
+Essas capacidades estão versionadas no GitHub e não devem ser confundidas
+com o estado efetivamente publicado no Google Cloud.
