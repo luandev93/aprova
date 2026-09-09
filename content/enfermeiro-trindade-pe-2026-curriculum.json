@@ -279,15 +279,21 @@
         },
         {
           "position": 11,
-          "title": "Acompanhamento de pessoas com hipertensão e diabetes"
+          "title": "Acompanhamento de pessoas com hipertensão e diabetes",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-11-hipertensao-diabetes.json"
         },
         {
           "position": 12,
-          "title": "Prevenção, controle e acompanhamento de doenças e agravos"
+          "title": "Prevenção, controle e acompanhamento de doenças e agravos",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-12-prevencao-controle-agravos.json"
         },
         {
           "position": 13,
-          "title": "Vacinação e ações de imunização"
+          "title": "Vacinação e ações de imunização",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-13-vacinacao-imunizacao.json"
         },
         {
           "position": 14,
@@ -404,9 +410,9 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 48,
-    "covered_topics": 38,
-    "pending_topics": 10,
-    "covered_by_new_staging": 22,
+    "covered_topics": 41,
+    "pending_topics": 7,
+    "covered_by_new_staging": 25,
     "covered_by_full_reuse": 16,
     "rule": "O progresso mede tópicos do edital efetivamente cobertos. Quantidade de arquivos ou aulas novas não é usada como denominador."
   }
