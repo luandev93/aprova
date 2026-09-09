@@ -29,7 +29,27 @@ steps:
           echo 'Pass both: --substitutions="_FIREBASE_API_KEY=...,_FIREBASE_APP_ID=..."' >&2
           exit 1
         fi
-        echo "Firebase substitutions present (not printing values)."
+        # Real Firebase Web API keys always start with "AIza"; real Firebase
+        # App IDs always look like 1:<project-number>:web:<hex>. This catches
+        # a literal placeholder (e.g. a variable that never got set to the
+        # real value before this command ran) that --set-env-vars would
+        # otherwise ship as-is.
+        case "${_FIREBASE_API_KEY}" in
+          AIza*) ;;
+          *)
+            echo 'ERROR: _FIREBASE_API_KEY does not look like a real Firebase Web API key (should start with "AIza").' >&2
+            echo "Got a value that looks like a placeholder or was typed literally instead of substituted." >&2
+            exit 1
+            ;;
+        esac
+        case "${_FIREBASE_APP_ID}" in
+          1:*:web:*) ;;
+          *)
+            echo 'ERROR: _FIREBASE_APP_ID does not look like a real Firebase App ID (should look like "1:<number>:web:<hex>").' >&2
+            exit 1
+            ;;
+        esac
+        echo "Firebase substitutions present and look real (not printing values)."
 
   - id: build-api
     name: gcr.io/cloud-builders/docker
