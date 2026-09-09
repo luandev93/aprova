@@ -7,6 +7,7 @@ import { AppShell } from "@/components/app-shell";
 import { BookIcon, TargetIcon, TimerIcon } from "@/components/icons";
 import { ExamCountdown } from "@/components/exam-countdown";
 import { ModuleProgressBar } from "@/components/module-progress-bar";
+import { AnswerBalanceBar } from "@/components/answer-balance-bar";
 import { apiFetch } from "@/lib/api";
 import { getDashboard, getSubjectProgress, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
@@ -67,8 +68,20 @@ export function Dashboard({ user }: { user: User }) {
 
     <section className="dashboard-grid">
       <div className="panel">
-        <div className="panel-title"><h2>Matérias</h2><span>progresso</span></div>
-        {subjects.map((s) => { const pct = s.total_lessons ? s.completed_lessons / s.total_lessons * 100 : 0; return <div className="subject-row" key={s.id}><div className="subject-row-head"><strong>{s.title}</strong><span>{s.completed_lessons}/{s.total_lessons}</span></div><div className="progress-bar"><div className="progress-fill" style={{ width: `${pct}%` }} /></div></div>; })}
+        <div className="panel-title"><h2>Matérias</h2><span>erros × acertos</span></div>
+        {subjects.map((subject) => (
+          <div className="subject-row" key={subject.id}>
+            <div className="subject-row-head">
+              <strong>{subject.title}</strong>
+              <span>{subject.correct_answers + subject.wrong_answers}/{subject.total_questions} respondidas</span>
+            </div>
+            <AnswerBalanceBar
+              correct={subject.correct_answers}
+              wrong={subject.wrong_answers}
+              total={subject.total_questions}
+            />
+          </div>
+        ))}
         {subjects.length === 0 && <div className="notice">Nenhuma matéria disponível.</div>}
       </div>
       <aside className="panel">
