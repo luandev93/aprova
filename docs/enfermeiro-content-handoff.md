@@ -96,9 +96,9 @@ arquivos novos.
 |---|---:|---:|---:|---|
 | Língua Portuguesa | 3 | 3 | 0 | reutilização + complemento |
 | Legislação em Saúde | 10 | 10 | 0 | base conceitual reutilizada + estudo normativo |
-| Conhecimentos Profissionais — Enfermagem | 20 | 7 | 13 | conteúdo específico novo |
+| Conhecimentos Profissionais — Enfermagem | 20 | 10 | 10 | conteúdo específico novo |
 | Saúde Pública | 15 | 15 | 0 | reutilização integral do ACS |
-| **Total** | **48** | **35** | **13** | — |
+| **Total** | **48** | **38** | **10** | — |
 
 ### Português
 
@@ -138,13 +138,13 @@ restrição.
 - currículo oficial criado e validado;
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
-- cobertura: 35/48 tópicos do edital;
-- pendências: 13 tópicos de Conhecimentos Profissionais — Enfermagem;
+- cobertura: 38/48 tópicos do edital;
+- pendências: 10 tópicos de Conhecimentos Profissionais — Enfermagem;
 - Português: 3/3 tópicos cobertos por reutilização e conteúdo complementar;
 - Saúde Pública: 15/15 tópicos cobertos por reutilização;
-- Conhecimentos Profissionais — Enfermagem: 7/20 tópicos cobertos com conteúdo novo;
-- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 7 — Curativos, cuidados com feridas e evolução do paciente;
-- próximo tópico: Conhecimentos Profissionais — Enfermagem 8 — Coleta de materiais para exames e testes rápidos;
+- Conhecimentos Profissionais — Enfermagem: 10/20 tópicos cobertos com conteúdo novo;
+- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 10 — Atendimento e acompanhamento de crianças;
+- próximo tópico: Conhecimentos Profissionais — Enfermagem 11 — Acompanhamento de pessoas com hipertensão e diabetes;
 - publicação: bloqueada;
 - deploy: bloqueado.
 
@@ -189,3 +189,8 @@ restrição.
 - `1bd0b9750463c3b1bdf30aaad9d74030538e2531` — Profissionais 6, administração de medicamentos e respostas ao tratamento.
 - `616a5ac6d1309837755128abcbda8e45cdaef7d5` — Profissionais 7, curativos, feridas e evolução.
 - `ff6d17054b3ae1f1072f518a95bd913e216e7c6e` — cobertura curricular atualizada para 35/48.
+
+- `98c9e683c7aa6816bacb66c15e10646f41543a5d` — Profissionais 8, coleta de materiais, exames e testes rápidos.
+- `17ceb30867dd938e555d94597979691e4051aeec` — Profissionais 9, pré-natal de baixo risco.
+- `2ed68dc88acbf1e4c841e9e63351c7cd451a94c5` — Profissionais 10, acompanhamento de crianças.
+- `6ac461d2447407b092652d0a30f9453cddb046dc` — cobertura curricular atualizada para 38/48.
