@@ -95,10 +95,10 @@ arquivos novos.
 | Disciplina | Tópicos do edital | Cobertos | Pendentes | Estratégia |
 |---|---:|---:|---:|---|
 | Língua Portuguesa | 3 | 3 | 0 | reutilização + complemento |
-| Legislação em Saúde | 10 | 7 | 3 | base conceitual reutilizada + estudo normativo |
+| Legislação em Saúde | 10 | 10 | 0 | base conceitual reutilizada + estudo normativo |
 | Conhecimentos Profissionais — Enfermagem | 20 | 0 | 20 | conteúdo específico novo |
 | Saúde Pública | 15 | 15 | 0 | reutilização integral do ACS |
-| **Total** | **48** | **25** | **23** | — |
+| **Total** | **48** | **28** | **20** | — |
 
 ### Português
 
@@ -112,7 +112,7 @@ arquivos novos.
 
 ### Legislação em Saúde
 
-A auditoria encontrou sobreposição conceitual com Atenção Primária,
+Os 10/10 tópicos normativos estão cobertos por aulas específicas e bancos iniciais validados. A auditoria encontrou sobreposição conceitual com Atenção Primária,
 Humanização, Participação Social, Redes de Atenção e SUS. Contudo, as aulas do
 ACS não substituem a leitura sistemática das normas exigidas. As dez entradas
 legais permanecem pendentes como cobertura normativa, com reaproveitamento dos
@@ -140,12 +140,12 @@ restrição.
 - currículo oficial criado e validado;
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
-- cobertura: 25/48 tópicos do edital;
-- pendências: 3 tópicos de Legislação e 20 tópicos profissionais;
+- cobertura: 28/48 tópicos do edital;
+- pendências: 20 tópicos de Conhecimentos Profissionais — Enfermagem;
 - Português: 3/3 tópicos cobertos por reutilização e conteúdo complementar;
 - Saúde Pública: 15/15 tópicos cobertos por reutilização;
-- último conteúdo novo concluído: Legislação em Saúde 7 — Carta dos Direitos e Deveres dos Usuários da Saúde;
-- próximo tópico: Legislação em Saúde 8 — Direitos das pessoas com transtorno do espectro autista;
+- último conteúdo novo concluído: Legislação em Saúde 10 — Planos de Saúde;
+- próximo tópico: Conhecimentos Profissionais — Enfermagem 1 — Atendimento de enfermagem aos usuários da Atenção Básica;
 - publicação: bloqueada;
 - deploy: bloqueado.
 
@@ -170,3 +170,7 @@ restrição.
 - `d8b6370b3a176df37fa207a2e2cead8c4e7ca82a` — sincronização da cobertura curricular em 24/48.
 - `8e7557d898b59b49922d42ae990e1df9542b8291` — Legislação 7, direitos e deveres da pessoa usuária da saúde.
 - `ae9edaeb9ab54cfb892077f13b21be3b0c3bbf60` — cobertura curricular atualizada para 25/48.
+- `5a387e527e980f3d4bf11f9c2614357c25112553` — Legislação 8, direitos da pessoa com TEA.
+- `624383054805fcb3015f70329a63809efe602742` — Legislação 9, Lei da Reforma Psiquiátrica.
+- `2a4cae255405582fada367f74ae290e19e00f62c` — Legislação 10, planos de saúde.
+- `5b4dba5bb8c35e5db6c16058c9ebd598b1a59642` — Legislação concluída e cobertura atualizada para 28/48.
