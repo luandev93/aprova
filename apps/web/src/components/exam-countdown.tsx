@@ -32,10 +32,11 @@ export function ExamCountdown({
   dailyQuestionGoal = 0,
 }: ExamCountdownProps) {
   const target = useMemo(() => targetFromDate(examDate), [examDate]);
-  const [now, setNow] = useState(() => Date.now());
+  const [now, setNow] = useState<number | null>(null);
 
   useEffect(() => {
     if (!target) return;
+    setNow(Date.now());
     const id = window.setInterval(() => setNow(Date.now()), 1000);
     return () => window.clearInterval(id);
   }, [target]);
@@ -47,19 +48,20 @@ export function ExamCountdown({
         year: "numeric",
       }).format(target)
     : null;
-  const remaining = splitRemaining((target?.getTime() ?? now) - now);
-  const reached = Boolean(target && target.getTime() <= now);
+  const remaining = now == null ? null : splitRemaining((target?.getTime() ?? now) - now);
+  const reached = Boolean(target && now != null && target.getTime() <= now);
   const units = [
-    ["dias", remaining.days],
-    ["horas", remaining.hours],
-    ["min", remaining.minutes],
-    ["seg", remaining.seconds],
+    ["dias", remaining?.days],
+    ["horas", remaining?.hours],
+    ["min", remaining?.minutes],
+    ["seg", remaining?.seconds],
   ] as const;
-  const accessibleRemaining =
-    remaining.days + " dias, " +
-    remaining.hours + " horas, " +
-    remaining.minutes + " minutos e " +
-    remaining.seconds + " segundos para a prova";
+  const accessibleRemaining = remaining
+    ? remaining.days + " dias, " +
+      remaining.hours + " horas, " +
+      remaining.minutes + " minutos e " +
+      remaining.seconds + " segundos para a prova"
+    : "Calculando o tempo restante para a prova";
 
   return (
     <section className="panel" aria-label="Contagem regressiva para a prova">
@@ -83,7 +85,7 @@ export function ExamCountdown({
             {units.map(([label, value]) => (
               <div key={label} className="notice" style={{ textAlign: "center", padding: 14 }}>
                 <strong style={{ display: "block", fontSize: 28, lineHeight: 1.1, fontVariantNumeric: "tabular-nums" }}>
-                  {String(value).padStart(2, "0")}
+                  {value == null ? "—" : String(value).padStart(2, "0")}
                 </strong>
                 <span className="stat-help">{label}</span>
               </div>
