@@ -96,9 +96,9 @@ arquivos novos.
 |---|---:|---:|---:|---|
 | Língua Portuguesa | 3 | 3 | 0 | reutilização + complemento |
 | Legislação em Saúde | 10 | 10 | 0 | base conceitual reutilizada + estudo normativo |
-| Conhecimentos Profissionais — Enfermagem | 20 | 4 | 16 | conteúdo específico novo |
+| Conhecimentos Profissionais — Enfermagem | 20 | 7 | 13 | conteúdo específico novo |
 | Saúde Pública | 15 | 15 | 0 | reutilização integral do ACS |
-| **Total** | **48** | **32** | **16** | — |
+| **Total** | **48** | **35** | **13** | — |
 
 ### Português
 
@@ -138,13 +138,13 @@ restrição.
 - currículo oficial criado e validado;
 - três cargos mapeados para um curso compartilhado;
 - distribuição da prova validada;
-- cobertura: 32/48 tópicos do edital;
-- pendências: 16 tópicos de Conhecimentos Profissionais — Enfermagem;
+- cobertura: 35/48 tópicos do edital;
+- pendências: 13 tópicos de Conhecimentos Profissionais — Enfermagem;
 - Português: 3/3 tópicos cobertos por reutilização e conteúdo complementar;
 - Saúde Pública: 15/15 tópicos cobertos por reutilização;
-- Conhecimentos Profissionais — Enfermagem: 4/20 tópicos cobertos com conteúdo novo;
-- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 4 — Planejamento e execução da assistência na unidade básica;
-- próximo tópico: Conhecimentos Profissionais — Enfermagem 5 — Procedimentos de enfermagem na Atenção Básica;
+- Conhecimentos Profissionais — Enfermagem: 7/20 tópicos cobertos com conteúdo novo;
+- último conteúdo novo concluído: Conhecimentos Profissionais — Enfermagem 7 — Curativos, cuidados com feridas e evolução do paciente;
+- próximo tópico: Conhecimentos Profissionais — Enfermagem 8 — Coleta de materiais para exames e testes rápidos;
 - publicação: bloqueada;
 - deploy: bloqueado.
 
@@ -184,3 +184,8 @@ restrição.
 - `da4e4d74d6fe156a56c5c79a7896eadd6a3655d1` — Profissionais 3, consulta de enfermagem e avaliação das condições de saúde.
 - `981992459b70ca562baecca7b282b45697cbd5ca` — Profissionais 4, planejamento e execução da assistência na unidade básica.
 - `887bc766cc5f62a60916a75443b7992dd59715d1` — cobertura curricular atualizada para 32/48.
+
+- `3c50ae145833bb5c8d14ceaa0693c4c4e0e7628f` — Profissionais 5, procedimentos de enfermagem na Atenção Básica.
+- `1bd0b9750463c3b1bdf30aaad9d74030538e2531` — Profissionais 6, administração de medicamentos e respostas ao tratamento.
+- `616a5ac6d1309837755128abcbda8e45cdaef7d5` — Profissionais 7, curativos, feridas e evolução.
+- `ff6d17054b3ae1f1072f518a95bd913e216e7c6e` — cobertura curricular atualizada para 35/48.
