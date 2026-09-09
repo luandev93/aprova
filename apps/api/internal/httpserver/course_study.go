@@ -24,6 +24,53 @@ type studyAnswerResponse struct { Correct bool `json:"correct"`; SelectedPositio
 
 func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 	r := chi.NewRouter()
+	r.Get("/", func(w http.ResponseWriter, req *http.Request) {
+		user, ok := auth.UserFromContext(req.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
+		type studentCourse struct {
+			ID uuid.UUID `json:"id"`
+			Title string `json:"title"`
+			Slug string `json:"slug"`
+			Description string `json:"description"`
+			IsPublished bool `json:"is_published"`
+			CreatedAt string `json:"created_at"`
+			UpdatedAt string `json:"updated_at"`
+		}
+		rows, err := pool.Query(req.Context(), `
+			SELECT c.id, c.title, c.slug, c.description, c.is_published,
+			       c.created_at::text, c.updated_at::text
+			FROM courses c
+			JOIN modules m ON m.id = c.module_id AND m.is_active = true
+			JOIN user_modules um ON um.module_id = m.id
+			JOIN users u ON u.id = um.user_id
+			WHERE c.is_published = true AND u.firebase_uid = $1
+			ORDER BY c.created_at DESC`, user.UID)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "list accessible courses")
+			return
+		}
+		defer rows.Close()
+		courses := make([]studentCourse, 0)
+		for rows.Next() {
+			var course studentCourse
+			if err := rows.Scan(
+				&course.ID, &course.Title, &course.Slug, &course.Description,
+				&course.IsPublished, &course.CreatedAt, &course.UpdatedAt,
+			); err != nil {
+				writeError(w, http.StatusInternalServerError, "decode accessible courses")
+				return
+			}
+			courses = append(courses, course)
+		}
+		if err := rows.Err(); err != nil {
+			writeError(w, http.StatusInternalServerError, "iterate accessible courses")
+			return
+		}
+		writeJSON(w, http.StatusOK, courses)
+	})
 	r.Get("/{courseID}", func(w http.ResponseWriter, r *http.Request) {
 		courseID, err := uuid.Parse(chi.URLParam(r, "courseID")); if err != nil { writeError(w, http.StatusBadRequest, "invalid course id"); return }
 		user, ok := auth.UserFromContext(r.Context()); if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
