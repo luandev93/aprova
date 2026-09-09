@@ -44,6 +44,17 @@ type studentSubjectProgress struct {
 	CorrectAnswers int `json:"correct_answers"`
 	WrongAnswers   int `json:"wrong_answers"`
 }
+type studentTopicPerformanceItem struct {
+	SubjectTitle string `json:"subject_title"`
+	TopicTitle   string `json:"topic_title"`
+	Count        int    `json:"count"`
+}
+
+type studentTopicPerformanceResponse struct {
+	Correct []studentTopicPerformanceItem `json:"correct"`
+	Wrong   []studentTopicPerformanceItem `json:"wrong"`
+}
+
 type studentPreferences struct {
 	Theme     string `json:"theme"`
 	AvatarURL string `json:"avatar_url"`
@@ -145,6 +156,79 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		}
 		writeJSON(w, http.StatusOK, out)
 	})
+	r.Get("/progress/topics", func(w http.ResponseWriter, req *http.Request) {
+		user, ok := auth.UserFromContext(req.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
+
+		rows, err := pool.Query(req.Context(), `
+			WITH current_user AS (
+				SELECT id FROM users WHERE firebase_uid = $1
+			),
+			latest_attempt AS (
+				SELECT DISTINCT ON (uqa.question_id)
+					uqa.question_id, uqa.is_correct
+				FROM user_question_attempts uqa
+				JOIN current_user cu ON cu.id = uqa.user_id
+				ORDER BY uqa.question_id, uqa.answered_at DESC, uqa.id DESC
+			)
+			SELECT
+				la.is_correct,
+				s.title,
+				COALESCE(parent_topic.title, selected_topic.title, 'Sem tópico do edital') AS topic_title,
+				COUNT(DISTINCT la.question_id)
+			FROM latest_attempt la
+			JOIN questions q ON q.id = la.question_id
+			JOIN subjects s ON s.id = q.subject_id
+			JOIN courses c ON c.id = s.course_id AND c.is_published = true
+			JOIN user_modules um ON um.module_id = c.module_id
+			JOIN current_user cu ON cu.id = um.user_id
+			LEFT JOIN LATERAL (
+				SELECT ct.title, ct.parent_id
+				FROM question_topics qt
+				JOIN curriculum_topics ct ON ct.id = qt.topic_id
+				WHERE qt.question_id = q.id
+				ORDER BY qt.relevance DESC, ct.position ASC, ct.id ASC
+				LIMIT 1
+			) selected_topic ON true
+			LEFT JOIN curriculum_topics parent_topic ON parent_topic.id = selected_topic.parent_id
+			GROUP BY la.is_correct, s.title,
+				COALESCE(parent_topic.title, selected_topic.title, 'Sem tópico do edital')
+			ORDER BY la.is_correct DESC, COUNT(DISTINCT la.question_id) DESC, s.title ASC, topic_title ASC`,
+			user.UID,
+		)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "get topic performance")
+			return
+		}
+		defer rows.Close()
+
+		out := studentTopicPerformanceResponse{
+			Correct: make([]studentTopicPerformanceItem, 0),
+			Wrong:   make([]studentTopicPerformanceItem, 0),
+		}
+		for rows.Next() {
+			var isCorrect bool
+			var item studentTopicPerformanceItem
+			if err := rows.Scan(&isCorrect, &item.SubjectTitle, &item.TopicTitle, &item.Count); err != nil {
+				writeError(w, http.StatusInternalServerError, "decode topic performance")
+				return
+			}
+			if isCorrect {
+				out.Correct = append(out.Correct, item)
+			} else {
+				out.Wrong = append(out.Wrong, item)
+			}
+		}
+		if err := rows.Err(); err != nil {
+			writeError(w, http.StatusInternalServerError, "iterate topic performance")
+			return
+		}
+		writeJSON(w, http.StatusOK, out)
+	})
+
 	r.Put("/lessons/{lessonID}/complete", func(w http.ResponseWriter, req *http.Request) {
 		user, ok := auth.UserFromContext(req.Context())
 		if !ok {
