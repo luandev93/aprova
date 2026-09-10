@@ -301,16 +301,28 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 
 	var existing uuid.UUID
 	var existingModuleID *uuid.UUID
-	err = tx.QueryRow(ctx, `SELECT id, module_id FROM courses WHERE slug = $1`, payload.Course.Slug).Scan(&existing, &existingModuleID)
+	var existingIsPublished bool
+	replacingExisting := false
+	err = tx.QueryRow(ctx, `SELECT id, module_id, is_published FROM courses WHERE slug = $1`, payload.Course.Slug).Scan(&existing, &existingModuleID, &existingIsPublished)
 	if err == nil {
 		if !replace {
 			return Stats{}, fmt.Errorf("course slug %q already exists; rerun with --replace to replace it", payload.Course.Slug)
 		}
+		replacingExisting = true
 		if _, err := tx.Exec(ctx, `DELETE FROM courses WHERE id = $1`, existing); err != nil {
 			return Stats{}, fmt.Errorf("remove existing course: %w", err)
 		}
 	} else if !errors.Is(err, pgx.ErrNoRows) {
 		return Stats{}, fmt.Errorf("check existing course: %w", err)
+	}
+
+	// Manifests always ship is_published: false (a fresh import must never
+	// auto-publish), so --replace must not use it to silently unpublish a
+	// course that was already live — that's an operator decision made
+	// through the admin UI, not something a content refresh should undo.
+	isPublished := payload.Course.IsPublished
+	if replacingExisting {
+		isPublished = existingIsPublished
 	}
 
 	var moduleID any
@@ -332,7 +344,7 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 		INSERT INTO courses (title, slug, description, is_published, module_id)
 		VALUES ($1, $2, $3, $4, $5)
 		RETURNING id
-	`, payload.Course.Title, payload.Course.Slug, payload.Course.Description, payload.Course.IsPublished, moduleID).Scan(&courseID)
+	`, payload.Course.Title, payload.Course.Slug, payload.Course.Description, isPublished, moduleID).Scan(&courseID)
 	if err != nil {
 		return Stats{}, fmt.Errorf("create course: %w", err)
 	}

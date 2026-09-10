@@ -1,6 +1,36 @@
 package contentimport
 
-import "testing"
+import (
+	"context"
+	"os"
+	"testing"
+
+	"github.com/jackc/pgx/v5/pgxpool"
+)
+
+// testPool connects to a local Postgres for integration testing, skipping
+// (not failing) when none is reachable — same pattern as httpserver's
+// testPool in admin_test.go.
+func testPool(t *testing.T) *pgxpool.Pool {
+	t.Helper()
+
+	dbURL := os.Getenv("DATABASE_URL")
+	if dbURL == "" {
+		dbURL = "postgresql://aprova:aprova@localhost:5432/aprova?sslmode=disable"
+	}
+
+	pool, err := pgxpool.New(context.Background(), dbURL)
+	if err != nil {
+		t.Skipf("no local postgres available: %v", err)
+	}
+	if err := pool.Ping(context.Background()); err != nil {
+		pool.Close()
+		t.Skipf("no local postgres available: %v", err)
+	}
+
+	t.Cleanup(pool.Close)
+	return pool
+}
 
 func validQuestion() Question {
 	return Question{
@@ -163,5 +193,55 @@ func TestValidateV3RejectsTopicCycleAtImportBoundary(t *testing.T) {
 	payload.Subjects[0].Lessons[0].Questions[0].TopicKeys = []string{"a"}
 	if err := Validate(payload); err == nil {
 		t.Fatal("expected cyclic hierarchy validation error")
+	}
+}
+
+// TestImportReplacePreservesPublishedState guards against a production
+// incident: manifests always ship is_published: false (a fresh import must
+// never auto-publish), so a -replace re-import used to silently unpublish
+// an already-live course, since it deleted and recreated the course row
+// straight from the manifest. Import must instead treat is_published as
+// operator-owned state (set via the admin UI, not the manifest) and carry
+// it across a replace, the same way it already carries module_id.
+func TestImportReplacePreservesPublishedState(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+
+	// A published course must have a module (courses_published_requires_module),
+	// same as every real manifest.
+	moduleSlug := "test-replace-publish-module"
+	if _, err := pool.Exec(ctx, `INSERT INTO modules (name, slug) VALUES ('Módulo teste', $1) ON CONFLICT (slug) DO NOTHING`, moduleSlug); err != nil {
+		t.Fatalf("seed module: %v", err)
+	}
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM modules WHERE slug = $1`, moduleSlug) })
+
+	payload := validPayload()
+	payload.Course.Slug = "test-replace-publish"
+	payload.Course.ModuleSlug = moduleSlug
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM courses WHERE slug = $1`, payload.Course.Slug) })
+
+	if _, err := Import(ctx, pool, payload, false); err != nil {
+		t.Fatalf("initial import: %v", err)
+	}
+
+	// Simulate an operator publishing the course later via the admin UI —
+	// the exact state a content refresh must not clobber.
+	if _, err := pool.Exec(ctx, `UPDATE courses SET is_published = true WHERE slug = $1`, payload.Course.Slug); err != nil {
+		t.Fatalf("publish course: %v", err)
+	}
+
+	// Re-import with -replace, exactly like a routine content refresh. The
+	// manifest itself still says is_published: false (validPayload's zero
+	// value), matching every real generator's output.
+	if _, err := Import(ctx, pool, payload, true); err != nil {
+		t.Fatalf("replace import: %v", err)
+	}
+
+	var isPublished bool
+	if err := pool.QueryRow(ctx, `SELECT is_published FROM courses WHERE slug = $1`, payload.Course.Slug).Scan(&isPublished); err != nil {
+		t.Fatalf("read course: %v", err)
+	}
+	if !isPublished {
+		t.Fatal("replace unpublished an already-published course")
 	}
 }
