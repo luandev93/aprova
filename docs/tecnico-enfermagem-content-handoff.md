@@ -1,0 +1,155 @@
+# APROVA — Curso Técnico de Enfermagem Trindade/PE 2026
+
+> Estado editorial do workstream de conteúdo. Este documento não autoriza
+> importação, publicação ou deploy.
+
+## Repositório e isolamento
+
+- Repositório: `luandev93/aprova`
+- Branch editorial: `codex/tecnico-enfermagem-trindade-2026-content`
+- Branch-base: `claude/aprova-app-structure-build-sjjy5p`
+- Currículo: `content/tecnico-enfermagem-trindade-pe-2026-curriculum.json`
+- Slug previsto do curso: `tecnico-enfermagem-trindade-pe-2026`
+- Slug previsto do módulo: `tecnico-enfermagem`
+
+A branch foi criada diretamente da canônica atual. Antes de integrar ou criar
+migration, confirmar novamente as branches remotas, a ancestralidade e a maior
+numeração de migration existente.
+
+## Autoridade editorial
+
+A única matriz obrigatória é o Edital nº 001/2026 do Município de Trindade/PE,
+publicado pelo Instituto IGEDUC em 04/09/2026:
+
+- Anexo I: requisitos e atribuições do cargo;
+- Anexo II.F: conhecimentos gerais de nível médio e técnico;
+- Anexo II.I: conhecimentos específicos de Técnico de Enfermagem.
+
+Cursos comerciais não substituem o edital.
+
+## Cargo
+
+- 32 vagas: 30 de ampla concorrência e 2 para pessoas com deficiência;
+- jornada de 30 horas semanais;
+- Ensino Médio completo;
+- certificado de Curso Técnico em Enfermagem;
+- registro ativo e regular no COREN no momento da posse;
+- atuação técnica sob orientação e supervisão do enfermeiro.
+
+Toda aula profissional deve respeitar esse limite. Não atribuir ao técnico
+consulta de enfermagem, prescrição, direção, planejamento privativo ou
+supervisão própria do enfermeiro.
+
+## Prova
+
+| Disciplina | Questões | Peso |
+|---|---:|---:|
+| Língua Portuguesa | 10 | 20% |
+| Informática | 10 | 20% |
+| Conhecimentos Profissionais — Técnico de Enfermagem | 15 | 30% |
+| Saúde Pública | 15 | 30% |
+| **Total** | **50** | **100%** |
+
+## Reutilização confirmada
+
+O edital de Técnico repete literalmente os conteúdos já usados no curso ACS em
+três disciplinas:
+
+| Disciplina | Tópicos oficiais | Aulas reutilizadas | Questões reutilizadas |
+|---|---:|---:|---:|
+| Língua Portuguesa | 9 | 14 | 140 |
+| Informática | 15 | 15 | 150 |
+| Saúde Pública | 15 | 15 | 150 |
+| **Subtotal** | **39** | **44** | **440** |
+
+Português possui nove entradas no edital, mas quatorze aulas granulares no
+acervo do ACS. Essa diferença é intencional e não representa conteúdo ausente.
+
+## Conteúdo profissional a produzir
+
+A disciplina profissional tem peso de 15/50 e exige vinte unidades específicas:
+
+1. atendimento e acolhimento na unidade;
+2. sinais vitais;
+3. administração de medicamentos;
+4. curativos e feridas;
+5. preparação de materiais;
+6. coleta para exames laboratoriais;
+7. testes e procedimentos compatíveis com as atribuições;
+8. auxílio em consultas, exames e procedimentos;
+9. acompanhamento durante atendimento e observação;
+10. higiene, conforto, alimentação e mobilidade;
+11. vacinação e imunização;
+12. identificação e comunicação de alterações clínicas;
+13. orientação sobre cuidados básicos e procedimentos;
+14. limpeza e desinfecção de materiais e equipamentos;
+15. controle e armazenamento de medicamentos e insumos;
+16. prevenção e controle de infecções;
+17. equipamentos de proteção individual;
+18. registros em prontuários e sistemas;
+19. educação em saúde, campanhas e ações coletivas;
+20. trabalho integrado com a equipe de saúde.
+
+Cada unidade deve conter aula robusta e banco inicial de dez questões com cinco
+alternativas, um único gabarito, explicação pedagógica, dificuldade, tags e
+proveniência. A distribuição inicial desejada é 30% fácil, 40% média e 30%
+difícil.
+
+## Relação com o curso Enfermeiro
+
+O curso Enfermeiro pode fornecer fontes, estrutura e conceitos comuns, mas não
+será reutilizado automaticamente na disciplina profissional. Cada unidade deve
+ser adaptada à execução técnica, à prescrição existente, aos protocolos locais,
+à comunicação de alterações e à supervisão do enfermeiro.
+
+Essa separação evita ensinar atribuições privativas do enfermeiro como se fossem
+autonomia do técnico.
+
+## Cobertura atual
+
+| Disciplina | Tópicos | Cobertos | Pendentes |
+|---|---:|---:|---:|
+| Língua Portuguesa | 9 | 9 | 0 |
+| Informática | 15 | 15 | 0 |
+| Conhecimentos Profissionais | 20 | 0 | 20 |
+| Saúde Pública | 15 | 15 | 0 |
+| **Total** | **59** | **39** | **20** |
+
+Ao concluir as vinte unidades profissionais, o manifesto esperado terá 64
+aulas, 640 questões e 3.200 alternativas.
+
+## Validações e gates
+
+Após cada unidade:
+
+1. validar JSON;
+2. confirmar dez questões e cinquenta alternativas;
+3. confirmar cinco alternativas e um gabarito por questão;
+4. verificar IDs únicos, explicações, dificuldades, tags e fontes;
+5. conferir o limite de atuação do técnico;
+6. atualizar currículo e este handoff;
+7. fazer commit pequeno e descritivo.
+
+Ao final:
+
+1. gerar manifesto schema v3 de forma reproduzível;
+2. executar o gerador novamente e confirmar ausência de diff inesperado;
+3. executar `go test ./...` e o dry-run do importador;
+4. confirmar 4 disciplinas, 64 aulas, 640 questões e 3.200 alternativas;
+5. realizar auditoria técnica independente por outra IA, integral e baseada em
+   fontes oficiais atuais;
+6. bloquear qualquer item cuja dose, calendário, contraindicação, procedimento,
+   fluxo ou norma não esteja confirmado;
+7. executar lint e build do frontend antes de integração/publicação.
+
+## Estados separados
+
+- **Versionado no GitHub:** currículo inicial e este handoff.
+- **Configurado no Google Cloud:** nenhuma alteração deste workstream.
+- **Publicado em produção:** nada deste curso.
+- **Importação:** bloqueada.
+- **Deploy/release:** bloqueado até autorização expressa.
+
+## Commits
+
+- `691d8acd06bdf991e4d138e9f531ac4d95635772` — matriz curricular oficial e estratégia de reutilização.
