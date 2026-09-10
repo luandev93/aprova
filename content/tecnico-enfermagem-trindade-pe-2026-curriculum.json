@@ -236,7 +236,7 @@
         {
           "position": 10,
           "title": "Cuidados de higiene, conforto, alimentação e mobilidade dos pacientes",
-          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
           "staging_file": "tecnico-enfermagem-profissionais-10-higiene-conforto-mobilidade.json"
         },
         {
@@ -393,10 +393,10 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 59,
-    "covered_topics": 48,
-    "pending_topics": 11,
+    "covered_topics": 49,
+    "pending_topics": 10,
     "covered_by_full_reuse": 39,
-    "covered_by_new_staging": 9,
+    "covered_by_new_staging": 10,
     "expected_final_lessons": 64,
     "expected_final_questions": 640,
     "rule": "A cobertura mede tópicos do edital. Português possui 9 tópicos oficiais atendidos por 14 aulas granulares já existentes; Informática e Saúde Pública possuem 15 cada; Conhecimentos Profissionais exige 20 aulas novas."
