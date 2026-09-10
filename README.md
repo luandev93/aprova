@@ -187,10 +187,12 @@ Firebase Auth → autenticação de usuários
 
 ### Conteúdo
 
-- Língua Portuguesa possui a primeira camada robusta concluída em staging.
-- Conhecimentos Profissionais — ACS possui a primeira camada integral concluída. Saúde Pública concluiu os 15 tópicos da primeira camada, encerrando com vigilância ambiental, epidemiológica e sanitária. Informática possui 15 de 15 tópicos concluídos; o próximo próximo marco editorial é ampliar os bancos além das dez questões iniciais e executar revisão cruzada das quatro disciplinas. As duas disciplinas representam 30 das 50 questões da prova.
-- Completar Informática e ampliar os bancos de todas as matérias além da camada inicial de dez questões por aula.
-- Fazer revisão editorial cruzada antes de considerar o módulo ACS concluído.
+- O curso ACS possui a primeira camada completa nas quatro disciplinas; a próxima evolução é ampliar bancos e manter revisão cruzada.
+- O curso Agente de Combate às Endemias — Trindade/PE 2026 está editorialmente coberto em 64/64 tópicos: 44 tópicos reutilizados do ACS e 20 profissionais novos.
+- Os 20 stagings exclusivos de ACE somam 20 aulas e 200 questões autorais validadas estruturalmente, com 1.000 alternativas e distribuição 30% fácil, 40% média e 30% difícil.
+- A matriz de ACE reaproveita Português, Informática e Saúde Pública do ACS, cobrindo 35 das 50 questões da prova; Conhecimentos Profissionais recebeu conteúdo próprio.
+- Estado de ACE: `EDITORIAL_COMPLETE_PENDING_AI_AUDIT`. A revisão independente por outra IA e a validação do manifesto v3 ainda antecedem qualquer importação.
+- Farmacêutico permanece pausado na branch editorial própria.
 
 ### Aplicação
 
