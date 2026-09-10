@@ -229,3 +229,84 @@ Executada diretamente sobre os 20 arquivos de staging em 09/09/2026:
 - nenhuma falha estrutural encontrada.
 
 Esta auditoria valida estrutura editorial, não substitui revisão clínica cruzada nem autoriza importação/publicação.
+
+
+## Handoff de implementação — curso Enfermeiro (10/09/2026)
+
+### Estado verificado
+
+- Branch editorial: `codex/enfermeiro-trindade-2026-content`.
+- Branch canônica da aplicação: `claude/aprova-app-structure-build-sjjy5p`.
+- As branches estão divergentes: na verificação de 10/09/2026, a editorial estava 69 commits à frente e 48 atrás da canônica, com merge-base `bf092c6ae967118eb6397e3a5258ea4c34af237b`.
+- Não integrar por sobrescrita nem tratar a branch editorial como substituta da canônica. Fazer merge/rebase controlado, revisar conflitos e preservar integralmente as evoluções de frontend/backend da canônica.
+- Conteúdo do edital: 48/48 tópicos cobertos; 32 por staging novo e 16 por reaproveitamento integral.
+- Artefato importável: `content/enfermeiro-trindade-pe-2026-v3.json`.
+- Gerador reproduzível: `content/tools/build-enfermeiro-manifest.mjs`.
+- O curso permanece `is_published: false`. Nenhuma importação ou publicação foi executada nesta branch.
+
+### Composição do manifesto v3
+
+| Disciplina | Peso do edital | Tópicos do edital | Aulas | Questões |
+|---|---:|---:|---:|---:|
+| Língua Portuguesa | 10/50 | 3 | 12 | 120 |
+| Legislação em Saúde | 10/50 | 10 | 10 | 100 |
+| Conhecimentos Profissionais — Enfermagem | 15/50 | 20 | 20 | 200 |
+| Saúde Pública | 15/50 | 15 | 15 | 150 |
+| **Total** | **50/50** | **48** | **57** | **570** |
+
+A diferença entre 48 tópicos e 57 aulas é deliberada: os três tópicos amplos de Português são atendidos por doze aulas granulares. O manifesto contém 790 nós de taxonomia ao incluir tags/subtópicos, além de 2.850 alternativas.
+
+### Auditoria estrutural consolidada
+
+Executada sobre as 57 unidades que compõem o manifesto:
+
+- 570 questões e 2.850 alternativas;
+- 169 fáceis, 225 médias e 176 difíceis;
+- 570 questões autorais marcadas como `INEDITA_APROVA_VALIDADA`;
+- nenhum ID duplicado;
+- exatamente cinco alternativas e um gabarito por questão;
+- explicação, dificuldade e tags presentes;
+- 17 referências de questões oficiais IGEDUC catalogadas por metadados, sem reprodução integral;
+- 98 referências normativas/editoriais;
+- nenhum erro estrutural detectado no manifesto gerado.
+
+A auditoria automatizada não substitui a revisão clínica humana. Antes da publicação, um enfermeiro ou revisor técnico qualificado deve revisar recomendações clínicas, calendários, doses, contraindicações, fluxos e normas que possam ter mudado.
+
+### Commits finais desta fase
+
+- `ded3ba04b7bc4f77864ca1ffa070cbdb6e6e4dad` — gerador do manifesto Enfermeiro schema v3;
+- `62b02b884476d0c6b36c4567113fdf52e672441c` — manifesto importável com 57 aulas e 570 questões;
+- `1631c4bffc32fcf1c546651d25fb1a014680cb7c` — documentação operacional atualizada para schema v3.
+
+### Sequência obrigatória para a IA implementadora
+
+1. Confirmar todas as branches remotas e o ancestral comum antes de integrar.
+2. Partir da branch canônica atual, nunca de uma branch histórica.
+3. Integrar os commits editoriais em bloco controlado e resolver conflitos sem regredir carrossel, autenticação, simulados, perfil, progresso ou responsividade.
+4. Executar `node content/tools/build-enfermeiro-manifest.mjs` e confirmar que não há diff inesperado no manifesto.
+5. A partir de `apps/api`, executar:
+   ```bash
+   go test ./...
+   go run ./cmd/content-import -file ../../content/enfermeiro-trindade-pe-2026-v3.json -dry-run
+   ```
+   Saída esperada do dry-run: 4 disciplinas, 57 aulas, 570 questões e 2.850 alternativas.
+6. Executar `npm run lint` e `npm run build` em `apps/web`, além da auditoria antirregressão das rotas principais.
+7. Antes de qualquer importação real, verificar o maior número de migration existente na branch canônica e o estado real de `schema_migrations`; não criar número duplicado.
+8. Garantir que exista um módulo ativo com slug `enfermeiro`. O importador falhará de forma segura se o slug não existir.
+9. Configurar os pesos das disciplinas conforme 10/10/15/15 sem alterar os pesos do ACS; se isso exigir migration, numerá-la somente após verificar a branch-base atual.
+10. Importar primeiro como não publicado e validar curso, disciplinas, aulas, taxonomia, questões e acessos em ambiente controlado.
+11. Publicação e release dependem de autorização expressa. Não reativar trigger, não executar deploy automático e não expor segredos.
+
+### Critérios de aceite antes de publicar
+
+- revisão clínica/editorial cruzada concluída e registrada;
+- manifesto regenerável e dry-run real aprovado pelo importador Go;
+- testes Go, lint e build do frontend aprovados;
+- módulo `enfermeiro` e pesos 10/10/15/15 validados;
+- curso visível apenas a usuários com entitlement correspondente;
+- navegação módulo → curso → disciplina → aula → questões sem etapas redundantes;
+- questões puladas preservadas como estado distinto de erro;
+- simulados respeitando peso do edital;
+- nenhum conteúdo marcado como oficial sem proveniência confirmada;
+- nenhuma regressão nas funções existentes;
+- autorização explícita do usuário para importação/publicação/release.
