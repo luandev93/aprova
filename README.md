@@ -111,6 +111,7 @@ Portanto, o módulo ACS permanece **em desenvolvimento** e não deve ser publica
 - Autenticação Firebase no cliente e verificação de ID token na API.
 - Autorização administrativa ainda baseada temporariamente no e-mail privilegiado; a migração obrigatória para `users.role = admin` permanece pendente no backend.
 - PWA instalável.
+- No celular, o menu lateral abre como drawer expandido, com identificação do aluno e rótulos completos; a preferência de recolhimento continua exclusiva do desktop.
 - Testes de integração Go contra PostgreSQL real via `docker-compose.yml`.
 
 ### Infraestrutura
