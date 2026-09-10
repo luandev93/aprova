@@ -105,7 +105,6 @@ export function AppShell({ user, children }: { user: User; children: React.React
             onClick={toggleSidebar}
             aria-label="Abrir ou recolher menu de navegação"
             aria-controls="app-sidebar"
-            aria-expanded={mobileOpen || !collapsed}
             title="Menu de navegação"
           >
             <MenuIcon size={18} />
