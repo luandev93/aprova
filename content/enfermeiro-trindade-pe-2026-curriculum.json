@@ -1,0 +1,433 @@
+{
+  "version": 2,
+  "course_slug": "enfermeiro-trindade-pe-2026",
+  "title": "Preparação Enfermeiro — Trindade/PE 2026",
+  "status": "DRAFT",
+  "source": {
+    "type": "official_edital",
+    "title": "Edital nº 001/2026 do Concurso Público do Município de Trindade (PE)",
+    "publisher": "Instituto IGEDUC",
+    "publication_date": "2026-09-04",
+    "general_content_page": 50,
+    "professional_content_pages": [
+      58,
+      59
+    ],
+    "exam_questions": 50,
+    "exam_options": 5
+  },
+  "applicable_roles": [
+    "Enfermeiro — Atenção Básica",
+    "Enfermeiro — Atenção Primária à Saúde",
+    "Enfermeiro — Plantonista"
+  ],
+  "delivery_model": {
+    "shared_course": true,
+    "reason": "Os três cargos possuem conteúdo programático e distribuição de questões idênticos no edital.",
+    "access_rule": "O mesmo curso editorial pode ser vinculado a produtos ou módulos comerciais distintos sem duplicar aulas e questões."
+  },
+  "exam_blueprint": [
+    {
+      "subject": "Língua Portuguesa",
+      "question_count": 10,
+      "weight_percent": 20
+    },
+    {
+      "subject": "Legislação em Saúde",
+      "question_count": 10,
+      "weight_percent": 20
+    },
+    {
+      "subject": "Conhecimentos Profissionais — Enfermagem",
+      "question_count": 15,
+      "weight_percent": 30
+    },
+    {
+      "subject": "Saúde Pública",
+      "question_count": 15,
+      "weight_percent": 30
+    }
+  ],
+  "subjects": [
+    {
+      "position": 1,
+      "title": "Língua Portuguesa",
+      "exam_question_count": 10,
+      "source_section": "II.E",
+      "topics": [
+        {
+          "position": 1,
+          "title": "Interpretação e análise textual",
+          "subtopics": [
+            "compreensão global",
+            "ideias principais e secundárias",
+            "inferências",
+            "coesão",
+            "coerência",
+            "gêneros textuais",
+            "variedades linguísticas"
+          ]
+        },
+        {
+          "position": 2,
+          "title": "Redação oficial",
+          "subtopics": [
+            "correspondências",
+            "ofícios",
+            "circulares",
+            "protocolos"
+          ]
+        },
+        {
+          "position": 3,
+          "title": "Sintaxe",
+          "subtopics": [
+            "concordância verbal",
+            "concordância nominal",
+            "regência",
+            "crase",
+            "pontuação"
+          ]
+        }
+      ],
+      "reuse_policy": {
+        "source_course_slug": "acs-trindade-pe-2026",
+        "rule": "Reutilizar aulas granulares existentes e criar somente lacunas ou revisão integradora; não duplicar Sintaxe.",
+        "mappings": [
+          {
+            "edital_topic_position": 1,
+            "title": "Interpretação e análise textual",
+            "status": "COBERTO_COM_REUSO_E_COMPLEMENTO",
+            "existing_lessons": [
+              "portugues-02-interpretacao-textos.json",
+              "portugues-03-coerencia-textual.json",
+              "portugues-04-coesao-textual.json",
+              "portugues-13-tipos-generos-textuais.json"
+            ],
+            "complement": "enfermeiro-portugues-01-interpretacao-analise-textual.json",
+            "specific_gap": "variedades linguísticas"
+          },
+          {
+            "edital_topic_position": 2,
+            "title": "Redação oficial",
+            "status": "COBERTO_COM_CONTEUDO_NOVO",
+            "new_lesson": "enfermeiro-portugues-02-redacao-oficial.json"
+          },
+          {
+            "edital_topic_position": 3,
+            "title": "Sintaxe",
+            "status": "COBERTO_POR_REUSO",
+            "existing_lessons": [
+              "portugues-05-concordancia-nominal.json",
+              "portugues-06-concordancia-verbal.json",
+              "portugues-07-emprego-crase.json",
+              "portugues-09-pontuacao.json",
+              "portugues-10-regencia-nominal.json",
+              "portugues-11-regencia-verbal.json"
+            ],
+            "new_lesson_required": false
+          }
+        ]
+      }
+    },
+    {
+      "position": 2,
+      "title": "Legislação em Saúde",
+      "exam_question_count": 10,
+      "source_section": "II.E",
+      "topics": [
+        {
+          "position": 1,
+          "title": "Sistema Único de Saúde — Lei Federal nº 8.080/1990",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-01-lei-8080.json"
+        },
+        {
+          "position": 2,
+          "title": "Participação da comunidade na gestão do SUS — Lei Federal nº 8.142/1990",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-02-lei-8142.json"
+        },
+        {
+          "position": 3,
+          "title": "Saúde na Constituição Federal de 1988",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-03-constituicao-federal.json"
+        },
+        {
+          "position": 4,
+          "title": "Organização do SUS — Decreto Federal nº 7.508/2011",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-04-decreto-7508.json"
+        },
+        {
+          "position": 5,
+          "title": "Política Nacional de Atenção Básica — Portaria GM/MS nº 2.436/2017",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-05-pnab.json"
+        },
+        {
+          "position": 6,
+          "title": "Política Nacional de Humanização",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-06-pnh.json"
+        },
+        {
+          "position": 7,
+          "title": "Carta dos Direitos e Deveres dos Usuários da Saúde — Portaria GM/MS nº 1.820/2009",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-07-direitos-usuarios.json"
+        },
+        {
+          "position": 8,
+          "title": "Direitos das pessoas com transtorno do espectro autista — Lei Federal nº 12.764/2012",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-08-lei-12764-tea.json"
+        },
+        {
+          "position": 9,
+          "title": "Saúde Mental — Lei Federal nº 10.216/2001",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-09-lei-10216-saude-mental.json"
+        },
+        {
+          "position": 10,
+          "title": "Planos de Saúde — Lei Federal nº 9.656/1998",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-legislacao-saude-10-lei-9656-planos-saude.json"
+        }
+      ],
+      "reuse_audit": {
+        "status": "AUDITADO_CONCEITUALMENTE",
+        "conclusion": "As aulas do ACS fornecem base conceitual, mas não substituem o estudo literal e sistemático das normas exigidas.",
+        "shared_prerequisites": [
+          "saude-publica-01-atencao-primaria-saude.json",
+          "saude-publica-05-humanizacao-atendimento-saude.json",
+          "saude-publica-07-participacao-controle-social-saude.json",
+          "saude-publica-11-rede-atencao-saude.json",
+          "saude-publica-12-sistema-unico-saude-sus.json"
+        ],
+        "legal_specific_topics_required": 9,
+        "rule": "Reaproveitar conceitos e questões compatíveis, mas produzir cobertura normativa específica para cada uma das dez entradas do edital."
+      }
+    },
+    {
+      "position": 3,
+      "title": "Conhecimentos Profissionais — Enfermagem",
+      "exam_question_count": 15,
+      "source_section": "II.H",
+      "topics": [
+        {
+          "position": 1,
+          "title": "Atendimento de enfermagem aos usuários da Atenção Básica",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-01-atendimento-atencao-basica.json"
+        },
+        {
+          "position": 2,
+          "title": "Acolhimento, escuta qualificada e classificação das necessidades",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-02-acolhimento-escuta-classificacao.json"
+        },
+        {
+          "position": 3,
+          "title": "Consulta de enfermagem e avaliação das condições de saúde",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-03-consulta-avaliacao-saude.json"
+        },
+        {
+          "position": 4,
+          "title": "Planejamento e execução da assistência na unidade básica",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-04-planejamento-execucao-assistencia.json"
+        },
+        {
+          "position": 5,
+          "title": "Procedimentos de enfermagem na Atenção Básica",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-05-procedimentos-atencao-basica.json"
+        },
+        {
+          "position": 6,
+          "title": "Administração de medicamentos e respostas ao tratamento",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-06-administracao-medicamentos.json"
+        },
+        {
+          "position": 7,
+          "title": "Curativos, cuidados com feridas e evolução do paciente",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-07-curativos-feridas-evolucao.json"
+        },
+        {
+          "position": 8,
+          "title": "Coleta de materiais para exames e testes rápidos",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-08-coleta-exames-testes-rapidos.json"
+        },
+        {
+          "position": 9,
+          "title": "Acompanhamento de gestantes no pré-natal de baixo risco",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-09-prenatal-baixo-risco.json"
+        },
+        {
+          "position": 10,
+          "title": "Atendimento e acompanhamento de crianças",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-10-acompanhamento-criancas.json"
+        },
+        {
+          "position": 11,
+          "title": "Acompanhamento de pessoas com hipertensão e diabetes",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-11-hipertensao-diabetes.json"
+        },
+        {
+          "position": 12,
+          "title": "Prevenção, controle e acompanhamento de doenças e agravos",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-12-prevencao-controle-agravos.json"
+        },
+        {
+          "position": 13,
+          "title": "Vacinação e ações de imunização",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-13-vacinacao-imunizacao.json"
+        },
+        {
+          "position": 14,
+          "title": "Visitas domiciliares e acompanhamento de usuários e famílias",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-14-visitas-domiciliares.json"
+        },
+        {
+          "position": 15,
+          "title": "Educação em saúde para a comunidade",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-15-educacao-saude.json"
+        },
+        {
+          "position": 16,
+          "title": "Busca ativa e acompanhamento de usuários",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-16-busca-ativa.json"
+        },
+        {
+          "position": 17,
+          "title": "Registros de atendimentos, procedimentos e sistemas de saúde",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-17-registros-sistemas-saude.json"
+        },
+        {
+          "position": 18,
+          "title": "Organização de prontuários, materiais, medicamentos e insumos",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-18-organizacao-prontuarios-insumos.json"
+        },
+        {
+          "position": 19,
+          "title": "Ações coletivas, campanhas e promoção da saúde",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-19-acoes-coletivas-promocao.json"
+        },
+        {
+          "position": 20,
+          "title": "Trabalho multiprofissional na Estratégia Saúde da Família",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "enfermeiro-profissionais-20-trabalho-multiprofissional-esf.json"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Saúde Pública",
+      "exam_question_count": 15,
+      "source_section": "II.H",
+      "reuse_policy": {
+        "source_course_slug": "acs-trindade-pe-2026",
+        "reuse_existing_lessons": true,
+        "reason": "O edital repete literalmente os mesmos quinze tópicos de Saúde Pública utilizados no curso ACS."
+      },
+      "topics": [
+        {
+          "position": 1,
+          "title": "Atenção primária à saúde"
+        },
+        {
+          "position": 2,
+          "title": "Determinantes sociais da saúde"
+        },
+        {
+          "position": 3,
+          "title": "Epidemiologia básica"
+        },
+        {
+          "position": 4,
+          "title": "Educação em saúde"
+        },
+        {
+          "position": 5,
+          "title": "Humanização no atendimento em saúde"
+        },
+        {
+          "position": 6,
+          "title": "Modelos de atenção à saúde"
+        },
+        {
+          "position": 7,
+          "title": "Participação e controle social na saúde"
+        },
+        {
+          "position": 8,
+          "title": "Políticas públicas de saúde"
+        },
+        {
+          "position": 9,
+          "title": "Prevenção e promoção da saúde"
+        },
+        {
+          "position": 10,
+          "title": "Programas de saúde pública"
+        },
+        {
+          "position": 11,
+          "title": "Rede de atenção à saúde"
+        },
+        {
+          "position": 12,
+          "title": "Sistema Único de Saúde (SUS)"
+        },
+        {
+          "position": 13,
+          "title": "Vigilância ambiental em saúde"
+        },
+        {
+          "position": 14,
+          "title": "Vigilância epidemiológica"
+        },
+        {
+          "position": 15,
+          "title": "Vigilância sanitária"
+        }
+      ]
+    }
+  ],
+  "editorial_policy": {
+    "official_source_priority": true,
+    "official_igeduc_questions_first": true,
+    "third_party_question_full_text_forbidden_when_reproduction_is_restricted": true,
+    "initial_questions_per_topic": 10,
+    "higher_weight_subjects_receive_priority": true,
+    "publication_allowed": false
+  },
+  "coverage_model": {
+    "metric": "TOPICOS_DO_EDITAL",
+    "total_topics": 48,
+    "covered_topics": 48,
+    "pending_topics": 0,
+    "covered_by_new_staging": 32,
+    "covered_by_full_reuse": 16,
+    "rule": "O progresso mede tópicos do edital efetivamente cobertos. Quantidade de arquivos ou aulas novas não é usada como denominador."
+  }
+}

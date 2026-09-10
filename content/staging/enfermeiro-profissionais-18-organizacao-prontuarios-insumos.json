@@ -1,0 +1,453 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais — Enfermagem",
+    "topic": "Organização de prontuários, materiais, medicamentos e insumos",
+    "position": 18,
+    "source_section": "II.H",
+    "course_slug": "enfermeiro-trindade-pe-2026"
+  },
+  "normative_references": [
+    {
+      "title": "Portaria GM/MS nº 2.436/2017 — Política Nacional de Atenção Básica",
+      "publisher": "Ministério da Saúde — BVS",
+      "source_url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html",
+      "accessed_on": "2026-09-09",
+      "status": "FONTE_OFICIAL_SUS"
+    },
+    {
+      "title": "Resolução Cofen nº 736/2024",
+      "publisher": "Conselho Federal de Enfermagem",
+      "source_url": "https://www.cofen.gov.br/resolucao-cofen-no-736-de-17-de-janeiro-de-2024/",
+      "accessed_on": "2026-09-09",
+      "status": "FONTE_OFICIAL_PROFISSIONAL"
+    },
+    {
+      "title": "RDC Anvisa nº 430/2020 — Boas Práticas de Distribuição, Armazenagem e Transporte de Medicamentos",
+      "publisher": "Agência Nacional de Vigilância Sanitária",
+      "source_url": "https://www.in.gov.br/en/web/dou/-/resolucao-de-diretoria-colegiada-rdc-n-430-de-8-de-outubro-de-2020-282070593",
+      "accessed_on": "2026-09-09",
+      "status": "FONTE_OFICIAL_SANITARIA"
+    }
+  ],
+  "official_igeduc_references": [],
+  "research_notes": {
+    "researched_on": "2026-09-09",
+    "clinical_snapshot": "Organizar recursos e documentos da UBS com rastreabilidade, conservação, disponibilidade e segurança.",
+    "observed_pattern": [
+      "Prontuário",
+      "Recebimento",
+      "Validade",
+      "Não conformidade",
+      "Inventário"
+    ],
+    "editorial_warning": "Conteúdo autoral baseado em fontes oficiais; fluxos, estoques e atribuições locais não foram inventados."
+  },
+  "lesson": {
+    "title": "Aula 18 — Organização de prontuários, materiais, medicamentos e insumos",
+    "objective": "Organizar recursos e documentos da UBS com rastreabilidade, conservação, disponibilidade e segurança.",
+    "content_markdown": "# Aula 18 — Organização de prontuários, materiais, medicamentos e insumos\n\n## 1. Organização como segurança\nOrganizar não é apenas arrumar. É garantir que prontuário, material e medicamento corretos estejam disponíveis, íntegros e rastreáveis quando necessários.\n\n## 2. Prontuários\nUse identificação única, arquivamento padronizado, controle de acesso e localização. Evite duplicidade e documentos soltos. Em prontuário eletrônico, cada profissional usa credencial própria.\n\n## 3. Confidencialidade\nArmários, telas, impressos e transporte devem impedir acesso indevido. Empréstimos e movimentações precisam de controle. Descarte de documentos segue temporalidade e método seguro.\n\n## 4. Inventário\nConheça consumo, estoque disponível, reservado, validade, lote e ponto de reposição. Contagem física deve ser confrontada com registros; divergências são investigadas, não ajustadas sem justificativa.\n\n## 5. Recebimento\nConfira produto, quantidade, lote, validade, integridade, temperatura quando aplicável e documento. Segregue não conformidades antes de incorporar ao estoque.\n\n## 6. Armazenamento\nRespeite fabricante e normas: temperatura, umidade, luz, ventilação, limpeza, distância de piso e parede e controle de acesso. Não misture itens vencidos ou avariados ao estoque utilizável.\n\n## 7. Validade e rotação\nA prioridade é usar primeiro o que vence primeiro, desde que íntegro. Monitore prazos e redistribua por fluxo autorizado antes da perda. Produto vencido é segregado e destinado corretamente.\n\n## 8. Medicamentos\nSepare por risco e exigência: controlados, termolábeis, nomes/aparências semelhantes e alto risco demandam barreiras próprias. Não use abreviações ambíguas nem embalagens sem identificação.\n\n## 9. Cadeia de frio\nMonitore temperatura, registre limites e responda a desvios. Produto exposto é identificado e segregado até avaliação técnica; não se usa nem descarta por suposição.\n\n## 10. Kits e salas\nPadronize kits sem ocultar lote e validade. Após uso, registre, reponha e confira. Carro ou material de emergência precisa de verificação programada e após abertura.\n\n## 11. Perdas\nRegistre vencimento, quebra, extravio e desvio com causa e destino. Indicadores ajudam a ajustar compra e armazenamento. Ocultar perda impede prevenção.\n\n## 12. Continuidade\nPlano de contingência cobre falta, queda de energia, falha de geladeira e indisponibilidade de sistema, com responsáveis e canais definidos.\n\n## 13. Pegadinhas\nErradas: ajustar saldo sem investigar; guardar vencido junto; compartilhar senha; usar termolábil após desvio; escolher produto só por menor preço.\n\n## 14. Estratégia\nReceber → conferir → registrar → armazenar → monitorar → dispensar com rastreabilidade → reconciliar saldo → tratar não conformidade.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true,
+      "difficulty_distribution": {
+        "FACIL": 3,
+        "MEDIO": 4,
+        "DIFICIL": 3
+      }
+    },
+    "questions": [
+      {
+        "id": "APROVA-ENF-PROF-ORG-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Prontuário deve ser organizado com:",
+        "options": [
+          {
+            "position": 1,
+            "body": "livre acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "contas compartilhadas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "folhas soltas sem controle.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "arquivamento por memória.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "identificação segura, acesso controlado e localização rastreável.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Rastreabilidade protege continuidade e sigilo.",
+        "topic_tags": [
+          "Conhecimentos Profissionais — Enfermagem",
+          "Organização de prontuários, materiais, medicamentos e insumos",
+          "Prontuário"
+        ]
+      },
+      {
+        "id": "APROVA-ENF-PROF-ORG-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "No recebimento de insumo, deve-se conferir:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente quantidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas fornecedor.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "somente aparência externa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "produto, quantidade, lote, validade, integridade e conservação.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "apenas preço.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A conferência evita entrada de item inadequado.",
+        "topic_tags": [
+          "Conhecimentos Profissionais — Enfermagem",
+          "Organização de prontuários, materiais, medicamentos e insumos",
+          "Recebimento"
+        ]
+      },
+      {
+        "id": "APROVA-ENF-PROF-ORG-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A regra de rotação apropriada é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ignorar lote.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "abrir todas as caixas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "priorizar o item que vence primeiro, mantendo integridade e rastreabilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "usar o mais novo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "misturar vencidos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "FEFO reduz perdas sem comprometer segurança.",
+        "topic_tags": [
+          "Conhecimentos Profissionais — Enfermagem",
+          "Organização de prontuários, materiais, medicamentos e insumos",
+          "Validade"
+        ]
+      },
+      {
+        "id": "APROVA-ENF-PROF-ORG-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Produto vencido deve ser:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ter validade alterada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "segregado, identificado e destinado pelo fluxo correto.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "mantido na prateleira.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "usado rapidamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "doado informalmente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Vencidos não podem permanecer como estoque utilizável.",
+        "topic_tags": [
+          "Conhecimentos Profissionais — Enfermagem",
+          "Organização de prontuários, materiais, medicamentos e insumos",
+          "Não conformidade"
+        ]
+      },
+      {
+        "id": "APROVA-ENF-PROF-ORG-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Divergência entre saldo e contagem física exige:",
+        "options": [
+          {
+            "position": 1,
+            "body": "investigação, registro e ajuste autorizado com justificativa.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "alteração silenciosa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclusão do histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "culpa automática.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "nova compra sem análise.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A reconciliação preserva auditoria.",
+        "topic_tags": [
+          "Conhecimentos Profissionais — Enfermagem",
+          "Organização de prontuários, materiais, medicamentos e insumos",
+          "Inventário"
+        ]
+      },
+      {
+        "id": "APROVA-ENF-PROF-ORG-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Após desvio de temperatura, termolábil deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ser usado de imediato.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ser congelado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "voltar ao estoque.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ser descartado sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ser segregado e avaliado tecnicamente antes de decisão.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A estabilidade não pode ser presumida.",
+        "topic_tags": [
+          "Conhecimentos Profissionais — Enfermagem",
+          "Organização de prontuários, materiais, medicamentos e insumos",
+          "Cadeia de frio"
+        ]
+      },
+      {
+        "id": "APROVA-ENF-PROF-ORG-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Medicamentos com nomes semelhantes devem:",
+        "options": [
+          {
+            "position": 1,
+            "body": "perder rótulo secundário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ser abreviados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ser dispensados por cor.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "receber barreiras de separação, identificação e conferência.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "ficar misturados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Barreiras reduzem troca.",
+        "topic_tags": [
+          "Conhecimentos Profissionais — Enfermagem",
+          "Organização de prontuários, materiais, medicamentos e insumos",
+          "LASA"
+        ]
+      },
+      {
+        "id": "APROVA-ENF-PROF-ORG-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Material de emergência aberto deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "usar itens de outro kit sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ficar incompleto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ser conferido, registrado e reposto prontamente.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "esperar inventário anual.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ser lacrado sem conferir.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Disponibilidade precisa ser restaurada.",
+        "topic_tags": [
+          "Conhecimentos Profissionais — Enfermagem",
+          "Organização de prontuários, materiais, medicamentos e insumos",
+          "Emergência"
+        ]
+      },
+      {
+        "id": "APROVA-ENF-PROF-ORG-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Documento com dado de saúde descartado deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ser reutilizado como rascunho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "seguir retenção e destruição seguras, impedindo reconstrução indevida.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "ir ao lixo comum legível.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ser levado para casa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ser publicado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Confidencialidade persiste no descarte.",
+        "topic_tags": [
+          "Conhecimentos Profissionais — Enfermagem",
+          "Organização de prontuários, materiais, medicamentos e insumos",
+          "Proteção de dados"
+        ]
+      },
+      {
+        "id": "APROVA-ENF-PROF-ORG-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Perdas recorrentes por vencimento devem levar a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "analisar consumo, compra, distribuição e níveis de estoque.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "ocultar a perda.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "aumentar toda compra.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "alterar validade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "dispensar sem demanda.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A análise causal orienta melhoria.",
+        "topic_tags": [
+          "Conhecimentos Profissionais — Enfermagem",
+          "Organização de prontuários, materiais, medicamentos e insumos",
+          "Gestão"
+        ]
+      }
+    ]
+  }
+}

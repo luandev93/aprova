@@ -51,6 +51,37 @@ Saúde Pública concluiu os quinze tópicos da primeira camada, com 15 aulas e 1
 - O staging não está publicado. O importador schema v3 já persiste taxonomia, proveniência, dificuldade e status de revisão; a importação definitiva permanece bloqueada até a conclusão editorial do módulo, validação da migration e autorização explícita.
 - O manifesto gerado de Português está em `content/generated/acs-trindade-pe-2026-portugues.schema-v3.json`; ele mantém o curso como rascunho e pode ser reproduzido por `node content/tools/build-portuguese-manifest.mjs`.
 
+### Curso Enfermeiro — Trindade/PE 2026
+
+O curso editorial compartilhado atende aos cargos de Enfermeiro da Atenção Básica, Enfermeiro da Atenção Primária à Saúde e Enfermeiro Plantonista, que possuem conteúdo programático e distribuição de questões idênticos no Edital nº 001/2026.
+
+| Disciplina | Peso na prova | Tópicos do edital | Aulas no manifesto | Questões |
+|---|---:|---:|---:|---:|
+| Língua Portuguesa | 10/50 | 3 | 12 | 120 |
+| Legislação em Saúde | 10/50 | 10 | 10 | 100 |
+| Conhecimentos Profissionais — Enfermagem | 15/50 | 20 | 20 | 200 |
+| Saúde Pública | 15/50 | 15 | 15 | 150 |
+| **Total** | **50/50** | **48** | **57** | **570** |
+
+Estado editorial verificado:
+
+- 48/48 tópicos do edital cobertos;
+- 32 tópicos atendidos por staging novo e 16 por reaproveitamento integral;
+- 57 aulas, 570 questões e 2.850 alternativas no manifesto schema v3;
+- 790 nós de taxonomia, incluindo subtópicos derivados das tags;
+- dificuldades consolidadas: 169 fáceis, 225 médias e 176 difíceis;
+- curso mantido como rascunho, com `is_published: false`;
+- nenhuma importação ou publicação realizada nesta fase.
+
+Arquivos principais:
+
+- `content/enfermeiro-trindade-pe-2026-curriculum.json` — matriz oficial e política de reaproveitamento;
+- `content/enfermeiro-trindade-pe-2026-v3.json` — manifesto importável;
+- `content/tools/build-enfermeiro-manifest.mjs` — gerador reproduzível;
+- `docs/enfermeiro-content-handoff.md` — auditoria, integração e critérios de aceite.
+
+Antes da publicação ainda são obrigatórios: auditoria técnica independente por outra IA, com conferência integral das aulas e questões contra fontes oficiais atuais e registro dos achados; dry-run real do importador Go após integração na branch canônica; testes de backend e frontend; criação/validação do módulo `enfermeiro`; pesos 10/10/15/15; e autorização expressa.
+
 ### Critério de conclusão do módulo ACS
 
 O módulo **não é considerado pronto** apenas porque uma disciplina ou um manifesto foi concluído. A conclusão exige:
@@ -65,7 +96,7 @@ O módulo **não é considerado pronto** apenas porque uma disciplina ou um mani
 | Disciplina | Peso na prova | Estado editorial |
 |---|---:|---|
 | Língua Portuguesa | 10/50 | 14 tópicos, 14 aulas e 140 questões na primeira camada robusta; ampliação do banco ainda prevista |
-| Informática | 10/50 | 15/15 tópicos, 6 aulas e 60 questões na primeira camada; primeira camada integral concluída; ampliação e revisão ainda previstas |
+| Informática | 10/50 | 15/15 tópicos, 15 aulas e 150 questões na primeira camada; ampliação e revisão ainda previstas |
 | Conhecimentos Profissionais — ACS | 15/50 | 20/20 tópicos, 20 aulas e 200 questões na primeira camada robusta; ampliação e revisão ainda previstas |
 | Saúde Pública | 15/50 | 15/15 tópicos, 15 aulas e 150 questões na primeira camada robusta; ampliação e revisão ainda previstas |
 
