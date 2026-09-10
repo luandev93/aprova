@@ -257,6 +257,35 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		}
 		writeJSON(w, http.StatusOK, map[string]bool{"completed": true})
 	})
+	// Undoes a PUT .../complete — marking a lesson done has no confirmation
+	// step in the UI, so a stray click needs a way back.
+	r.Delete("/lessons/{lessonID}/complete", func(w http.ResponseWriter, req *http.Request) {
+		user, ok := auth.UserFromContext(req.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
+		lessonID, err := uuid.Parse(chi.URLParam(req, "lessonID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid lesson id")
+			return
+		}
+		var userID uuid.UUID
+		if err := pool.QueryRow(req.Context(), "SELECT id FROM users WHERE firebase_uid=$1", user.UID).Scan(&userID); err != nil {
+			writeError(w, http.StatusInternalServerError, "get user")
+			return
+		}
+		var allowed bool
+		if err := pool.QueryRow(req.Context(), `SELECT EXISTS(SELECT 1 FROM lessons l JOIN subjects s ON s.id=l.subject_id JOIN courses c ON c.id=s.course_id AND c.is_published=true JOIN user_modules um ON um.module_id=c.module_id WHERE l.id=$1 AND um.user_id=$2)`, lessonID, userID).Scan(&allowed); err != nil || !allowed {
+			writeError(w, http.StatusNotFound, "lesson not accessible")
+			return
+		}
+		if _, err := pool.Exec(req.Context(), `DELETE FROM user_lesson_progress WHERE user_id=$1 AND lesson_id=$2`, userID, lessonID); err != nil {
+			writeError(w, http.StatusInternalServerError, "uncomplete lesson")
+			return
+		}
+		writeJSON(w, http.StatusOK, map[string]bool{"completed": false})
+	})
 	r.Delete("/progress/answers", func(w http.ResponseWriter, req *http.Request) {
 		user, ok := auth.UserFromContext(req.Context())
 		if !ok {

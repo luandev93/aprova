@@ -9,7 +9,7 @@ import { CheckIcon } from "@/components/icons";
 import { QuestionCarousel } from "@/components/question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { apiFetch } from "@/lib/api";
-import { completeLesson, submitStudyAnswer, type QuestionSource, type StudyQuestionOption } from "@/lib/student-api";
+import { completeLesson, submitStudyAnswer, uncompleteLesson, type QuestionSource, type StudyQuestionOption } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
 type Lesson = {
@@ -46,9 +46,18 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
   if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para estudar.</p>;
 
-  async function markDone(lessonId: string) {
-    await completeLesson(lessonId);
-    setCompletedIds((prev) => new Set(prev).add(lessonId));
+  async function toggleDone(lessonId: string, done: boolean) {
+    if (done) {
+      await uncompleteLesson(lessonId);
+      setCompletedIds((prev) => {
+        const next = new Set(prev);
+        next.delete(lessonId);
+        return next;
+      });
+    } else {
+      await completeLesson(lessonId);
+      setCompletedIds((prev) => new Set(prev).add(lessonId));
+    }
   }
 
   return (
@@ -77,8 +86,8 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
                     <button
                       type="button"
                       className={done ? "btn-secondary" : "btn-primary"}
-                      disabled={done}
-                      onClick={() => markDone(lesson.id)}
+                      onClick={() => toggleDone(lesson.id, done)}
+                      title={done ? "Desmarcar como concluída" : undefined}
                     >
                       <CheckIcon size={16} />
                       {done ? "Concluída" : "Concluir aula"}

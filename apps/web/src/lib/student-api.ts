@@ -66,6 +66,7 @@ export const getDashboard = () => request<DashboardStats>("/api/student/dashboar
 export const getSubjectProgress = () => request<SubjectProgress[]>("/api/student/progress");
 export const getTopicPerformance = () => request<TopicPerformance>("/api/student/progress/topics");
 export const completeLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "PUT" });
+export const uncompleteLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "DELETE" });
 export const getPreferences = () => request<Preferences>("/api/student/preferences");
 export const savePreferences = (input: Preferences) => request<Preferences>("/api/student/preferences", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(input) });
 
