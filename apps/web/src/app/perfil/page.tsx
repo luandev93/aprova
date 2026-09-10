@@ -1,13 +1,15 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { EmailAuthProvider, reauthenticateWithCredential, updatePassword } from "firebase/auth";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
 import { ConfirmDialog } from "@/components/confirm-dialog";
 import { TopicPieChart } from "@/components/topic-pie-chart";
 import { LoadingScreen } from "@/components/loading-screen";
-import { ImageIcon, SunIcon, MoonIcon, MonitorIcon } from "@/components/icons";
+import { ImageIcon, SunIcon, MoonIcon, MonitorIcon, LockIcon } from "@/components/icons";
 import { apiFetch } from "@/lib/api";
+import { getFirebaseAuth } from "@/lib/firebase";
 import { useTheme } from "@/components/theme-provider";
 import { toUserMessage } from "@/lib/errors";
 import { getTopicPerformance, type TopicPerformance } from "@/lib/student-api";
@@ -24,6 +26,12 @@ export default function ProfilePage() {
   const [performanceLoading, setPerformanceLoading] = useState(true);
   const [performanceError, setPerformanceError] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
+
+  const [currentPassword, setCurrentPassword] = useState("");
+  const [newPassword, setNewPassword] = useState("");
+  const [confirmPassword, setConfirmPassword] = useState("");
+  const [changingPassword, setChangingPassword] = useState(false);
+  const [passwordMessage, setPasswordMessage] = useState("");
 
   useEffect(() => {
     let url = "";
@@ -112,6 +120,42 @@ export default function ProfilePage() {
     }
   }
 
+  async function changePassword(event: React.FormEvent) {
+    event.preventDefault();
+    setPasswordMessage("");
+    if (newPassword.length < 6) {
+      setPasswordMessage("A nova senha precisa ter pelo menos 6 caracteres.");
+      return;
+    }
+    if (newPassword !== confirmPassword) {
+      setPasswordMessage("A confirmação não bate com a nova senha.");
+      return;
+    }
+    setChangingPassword(true);
+    try {
+      const currentUser = getFirebaseAuth().currentUser;
+      if (!currentUser?.email) throw new Error("no authenticated user");
+      // Firebase requires a recent sign-in to change the password — the
+      // current password re-proves identity instead of forcing a full
+      // sign-out/sign-in round trip.
+      await reauthenticateWithCredential(currentUser, EmailAuthProvider.credential(currentUser.email, currentPassword));
+      await updatePassword(currentUser, newPassword);
+      setCurrentPassword("");
+      setNewPassword("");
+      setConfirmPassword("");
+      setPasswordMessage("Senha alterada com sucesso.");
+    } catch (error) {
+      const code = (error as { code?: string })?.code;
+      if (code === "auth/wrong-password" || code === "auth/invalid-credential") {
+        setPasswordMessage("Senha atual incorreta.");
+      } else {
+        setPasswordMessage(toUserMessage(error));
+      }
+    } finally {
+      setChangingPassword(false);
+    }
+  }
+
   return (
     <AppShell user={user}>
       <div>
@@ -195,6 +239,48 @@ export default function ProfilePage() {
               </button>
             ))}
           </div>
+        </section>
+
+        <section className="panel">
+          <div className="panel-title"><h2>Senha</h2></div>
+          <form onSubmit={changePassword} style={{ display: "grid", gap: 8 }}>
+            <label style={{ display: "grid", gap: 4, fontSize: 11 }}>
+              <span>Senha atual</span>
+              <input
+                required
+                type="password"
+                autoComplete="current-password"
+                value={currentPassword}
+                onChange={(e) => setCurrentPassword(e.target.value)}
+              />
+            </label>
+            <label style={{ display: "grid", gap: 4, fontSize: 11 }}>
+              <span>Nova senha</span>
+              <input
+                required
+                type="password"
+                autoComplete="new-password"
+                minLength={6}
+                value={newPassword}
+                onChange={(e) => setNewPassword(e.target.value)}
+              />
+            </label>
+            <label style={{ display: "grid", gap: 4, fontSize: 11 }}>
+              <span>Confirmar nova senha</span>
+              <input
+                required
+                type="password"
+                autoComplete="new-password"
+                minLength={6}
+                value={confirmPassword}
+                onChange={(e) => setConfirmPassword(e.target.value)}
+              />
+            </label>
+            <button type="submit" className="btn-secondary" disabled={changingPassword} style={{ justifyContent: "center" }}>
+              <LockIcon size={17} />{changingPassword ? "Alterando..." : "Alterar senha"}
+            </button>
+            {passwordMessage && <div className="notice" style={{ marginTop: 4 }}>{passwordMessage}</div>}
+          </form>
         </section>
 
         <section className="panel">
