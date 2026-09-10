@@ -286,6 +286,42 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		}
 		writeJSON(w, http.StatusOK, map[string]bool{"completed": false})
 	})
+	// Clears just this lesson's answered questions — narrower than
+	// DELETE /progress/answers (which wipes the whole account) — so a
+	// student can redo one lesson's questions from scratch without losing
+	// everything else they've answered.
+	r.Delete("/lessons/{lessonID}/answers", func(w http.ResponseWriter, req *http.Request) {
+		user, ok := auth.UserFromContext(req.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
+		lessonID, err := uuid.Parse(chi.URLParam(req, "lessonID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid lesson id")
+			return
+		}
+		var userID uuid.UUID
+		if err := pool.QueryRow(req.Context(), "SELECT id FROM users WHERE firebase_uid=$1", user.UID).Scan(&userID); err != nil {
+			writeError(w, http.StatusInternalServerError, "get user")
+			return
+		}
+		var allowed bool
+		if err := pool.QueryRow(req.Context(), `SELECT EXISTS(SELECT 1 FROM lessons l JOIN subjects s ON s.id=l.subject_id JOIN courses c ON c.id=s.course_id AND c.is_published=true JOIN user_modules um ON um.module_id=c.module_id WHERE l.id=$1 AND um.user_id=$2)`, lessonID, userID).Scan(&allowed); err != nil || !allowed {
+			writeError(w, http.StatusNotFound, "lesson not accessible")
+			return
+		}
+		commandTag, err := pool.Exec(req.Context(), `
+			DELETE FROM user_question_attempts
+			WHERE user_id = $1 AND question_id IN (
+				SELECT question_id FROM lesson_questions WHERE lesson_id = $2
+			)`, userID, lessonID)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "reset lesson answers")
+			return
+		}
+		writeJSON(w, http.StatusOK, map[string]int64{"attempts_deleted": commandTag.RowsAffected()})
+	})
 	r.Delete("/progress/answers", func(w http.ResponseWriter, req *http.Request) {
 		user, ok := auth.UserFromContext(req.Context())
 		if !ok {

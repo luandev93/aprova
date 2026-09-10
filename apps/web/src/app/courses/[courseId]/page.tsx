@@ -4,12 +4,13 @@ import Link from "next/link";
 import { use, useEffect, useState } from "react";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
+import { ConfirmDialog } from "@/components/confirm-dialog";
 import { LoadingScreen } from "@/components/loading-screen";
-import { CheckIcon, ChevronRightIcon } from "@/components/icons";
+import { CheckIcon, ChevronRightIcon, RotateIcon } from "@/components/icons";
 import { QuestionCarousel } from "@/components/question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { SubjectIcon } from "@/components/subject-icon";
-import { completeLesson, getStudyCourse, submitStudyAnswer, type StudyCourse } from "@/lib/student-api";
+import { completeLesson, getStudyCourse, resetLessonAnswers, submitStudyAnswer, type MockExamAnswer, type StudyCourse } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
 type StudyLesson = StudyCourse["subjects"][number]["lessons"][number];
@@ -20,16 +21,22 @@ function LessonCard({
   number,
   open,
   completed,
+  hideAnswered,
+  resetVersion,
   onToggle,
   onComplete,
+  onRequestReset,
 }: {
   courseId: string;
   lesson: StudyLesson;
   number: number;
   open: boolean;
   completed: boolean;
+  hideAnswered: boolean;
+  resetVersion: number;
   onToggle: () => void;
   onComplete: () => void;
+  onRequestReset: () => void;
 }) {
   const [saving, setSaving] = useState(false);
 
@@ -43,6 +50,11 @@ function LessonCard({
       setSaving(false);
     }
   }
+
+  const visibleQuestions = hideAnswered ? lesson.questions.filter((q) => !q.answer) : lesson.questions;
+  const initialAnswers: MockExamAnswer[] = lesson.questions
+    .filter((q) => q.answer)
+    .map((q) => ({ question_id: q.id, ...(q.answer as NonNullable<typeof q.answer>) }));
 
   return (
     <article className="panel" style={{ padding: 0, overflow: "hidden" }}>
@@ -94,7 +106,13 @@ function LessonCard({
 
       {open && (
         <div style={{ padding: "0 18px 22px" }}>
-          <div style={{ display: "flex", justifyContent: "flex-end", marginBottom: 14 }}>
+          <div style={{ display: "flex", justifyContent: "flex-end", gap: 8, marginBottom: 14 }}>
+            {initialAnswers.length > 0 && (
+              <button type="button" className="btn-secondary" onClick={onRequestReset}>
+                <RotateIcon size={16} />
+                Resetar questões
+              </button>
+            )}
             <button type="button" className={completed ? "btn-secondary" : "btn-primary"} onClick={done} disabled={saving || completed}>
               <CheckIcon size={16} />
               {completed ? "Concluída" : saving ? "Salvando..." : "Concluir aula"}
@@ -102,7 +120,16 @@ function LessonCard({
           </div>
           <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
           <div style={{ marginTop: 20 }}>
-            <QuestionCarousel questions={lesson.questions} onAnswer={(q, pos) => submitStudyAnswer(courseId, q.id, pos)} />
+            {visibleQuestions.length === 0 ? (
+              <div className="panel">Todas as questões desta aula já foram respondidas.</div>
+            ) : (
+              <QuestionCarousel
+                key={`${lesson.id}-${resetVersion}-${hideAnswered}`}
+                questions={visibleQuestions}
+                initialAnswers={initialAnswers}
+                onAnswer={(q, pos) => submitStudyAnswer(courseId, q.id, pos)}
+              />
+            )}
           </div>
         </div>
       )}
@@ -118,10 +145,16 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   const [activeSubjectId, setActiveSubjectId] = useState("");
   const [openLessonId, setOpenLessonId] = useState("");
   const [hideCompleted, setHideCompleted] = useState(false);
+  const [hideAnswered, setHideAnswered] = useState(false);
   // Completion starts from what the server persisted, then updates locally
   // the instant a lesson is marked done — so the "ocultar concluídas"
   // filter reacts immediately instead of waiting for a reload.
   const [completedIds, setCompletedIds] = useState<Set<string>>(new Set());
+  // Bumped per lesson on reset so QuestionCarousel's key changes and it
+  // remounts with a clean slate instead of keeping stale local state.
+  const [resetVersions, setResetVersions] = useState<Record<string, number>>({});
+  const [resetTarget, setResetTarget] = useState<{ id: string; title: string } | null>(null);
+  const [resetting, setResetting] = useState(false);
 
   useEffect(() => {
     if (!user) return;
@@ -150,6 +183,31 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
 
   function markCompleted(lessonId: string) {
     setCompletedIds((prev) => new Set(prev).add(lessonId));
+  }
+
+  async function confirmResetLesson() {
+    if (!resetTarget) return;
+    setResetting(true);
+    try {
+      await resetLessonAnswers(resetTarget.id);
+      setCourse((prev) =>
+        prev
+          ? {
+              ...prev,
+              subjects: prev.subjects.map((s) => ({
+                ...s,
+                lessons: s.lessons.map((l) =>
+                  l.id === resetTarget.id ? { ...l, questions: l.questions.map((q) => ({ ...q, answer: null })) } : l,
+                ),
+              })),
+            }
+          : prev,
+      );
+      setResetVersions((prev) => ({ ...prev, [resetTarget.id]: (prev[resetTarget.id] ?? 0) + 1 }));
+      setResetTarget(null);
+    } finally {
+      setResetting(false);
+    }
   }
 
   return (
@@ -189,10 +247,16 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           {activeSubject && (
             <>
               {activeSubject.lessons.length > 0 && (
-                <label style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 16, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
-                  <input type="checkbox" checked={hideCompleted} onChange={(e) => setHideCompleted(e.target.checked)} />
-                  Ocultar aulas já concluídas
-                </label>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 18, marginTop: 16 }}>
+                  <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
+                    <input type="checkbox" checked={hideCompleted} onChange={(e) => setHideCompleted(e.target.checked)} />
+                    Ocultar aulas já concluídas
+                  </label>
+                  <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
+                    <input type="checkbox" checked={hideAnswered} onChange={(e) => setHideAnswered(e.target.checked)} />
+                    Ocultar questões já respondidas
+                  </label>
+                </div>
               )}
 
               <div style={{ display: "grid", gap: 14, marginTop: 14 }}>
@@ -210,9 +274,12 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                         lesson={lesson}
                         number={number}
                         completed={completedIds.has(lesson.id)}
+                        hideAnswered={hideAnswered}
+                        resetVersion={resetVersions[lesson.id] ?? 0}
                         open={openLessonId === lesson.id}
                         onToggle={() => setOpenLessonId((current) => (current === lesson.id ? "" : lesson.id))}
                         onComplete={() => markCompleted(lesson.id)}
+                        onRequestReset={() => setResetTarget({ id: lesson.id, title: lesson.title })}
                       />
                     );
                   })
@@ -222,6 +289,19 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           )}
         </>
       )}
+
+      <ConfirmDialog
+        open={resetTarget !== null}
+        title="Resetar questões desta aula?"
+        description={`As respostas que você já deu em "${resetTarget?.title ?? ""}" serão apagadas e as questões voltam a ficar em branco. As outras aulas não são afetadas.`}
+        confirmLabel={resetting ? "Resetando..." : "Resetar questões"}
+        onConfirm={() => {
+          if (!resetting) void confirmResetLesson();
+        }}
+        onCancel={() => {
+          if (!resetting) setResetTarget(null);
+        }}
+      />
     </AppShell>
   );
 }

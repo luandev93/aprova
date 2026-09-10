@@ -12,11 +12,14 @@ export type QuestionSource = {
   year: number | null;
   ref: string | null;
 };
-export type StudyQuestion = { id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null };
+export type StudyAnswer = { correct: boolean; selected_position: number; correct_option_position: number; explanation: string };
+// answer is optional (not just nullable) because QuestionCarouselProps.questions
+// also accepts MockExamQuestion[], which never carries per-question answers —
+// a mock exam rehydrates via the separate initialAnswers prop instead.
+export type StudyQuestion = { id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null; answer?: StudyAnswer | null };
 export type StudyLesson = { id: string; title: string; position: number; content_markdown: string; completed: boolean; questions: StudyQuestion[] };
 export type StudySubject = { id: string; title: string; position: number; lessons: StudyLesson[] };
 export type StudyCourse = { id: string; title: string; slug: string; description: string; subjects: StudySubject[] };
-export type StudyAnswer = { correct: boolean; selected_position: number; correct_option_position: number; explanation: string };
 export type DashboardStats = {
   total_lessons: number; completed_lessons: number; total_questions: number; answered_questions: number; correct_answers: number;
   progress_percent: number; remaining_lessons: number; remaining_questions: number; days_until_exam: number | null; exam_date: string | null;
@@ -67,6 +70,8 @@ export const getSubjectProgress = () => request<SubjectProgress[]>("/api/student
 export const getTopicPerformance = () => request<TopicPerformance>("/api/student/progress/topics");
 export const completeLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "PUT" });
 export const uncompleteLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "DELETE" });
+/** Clears only this lesson's answered questions — narrower than resetAllAnswers, which wipes the whole account. */
+export const resetLessonAnswers = (lessonId: string) => request<{ attempts_deleted: number }>(`/api/student/lessons/${lessonId}/answers`, { method: "DELETE" });
 export const getPreferences = () => request<Preferences>("/api/student/preferences");
 export const savePreferences = (input: Preferences) => request<Preferences>("/api/student/preferences", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(input) });
 

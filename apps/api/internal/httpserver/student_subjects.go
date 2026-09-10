@@ -15,10 +15,13 @@ func studentSubjectHandler(pool *pgxpool.Pool) http.HandlerFunc {
     var courseID uuid.UUID; var subjectTitle string
     if err := pool.QueryRow(r.Context(), `SELECT s.course_id,s.title FROM subjects s JOIN courses c ON c.id=s.course_id AND c.is_published=true JOIN modules m ON m.id=c.module_id AND m.is_active=true JOIN user_modules um ON um.module_id=m.id JOIN users u ON u.id=um.user_id WHERE s.id=$1 AND u.firebase_uid=$2`,subjectID,user.UID).Scan(&courseID,&subjectTitle); err != nil { writeError(w,http.StatusNotFound,"subject not found"); return }
     type option struct { ID uuid.UUID `json:"id"`; Body string `json:"body"`; Position int32 `json:"position"` }
-    type question struct { ID uuid.UUID `json:"id"`; Statement string `json:"statement"`; Options []option `json:"options"`; Source *studyQuestionSource `json:"source"` }
+    type question struct { ID uuid.UUID `json:"id"`; Statement string `json:"statement"`; Options []option `json:"options"`; Source *studyQuestionSource `json:"source"`; Answer *studyAnswerResponse `json:"answer"` }
     type lesson struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; ContentMarkdown string `json:"content_markdown"`; Completed bool `json:"completed"`; Questions []question `json:"questions"` }
     out := struct { ID uuid.UUID `json:"id"`; CourseID uuid.UUID `json:"course_id"`; Title string `json:"title"`; Lessons []lesson `json:"lessons"` }{ID:subjectID,CourseID:courseID,Title:subjectTitle,Lessons:[]lesson{}}
-    rows, err := pool.Query(r.Context(), `SELECT l.id,l.title,l.position,l.content_markdown,ulp.lesson_id IS NOT NULL,q.id,q.statement,qsrc.source_type,qsrc.board,qsrc.organization,qsrc.exam_year,qsrc.question_ref,qo.id,qo.body,qo.position
+    rows, err := pool.Query(r.Context(), `SELECT l.id,l.title,l.position,l.content_markdown,ulp.lesson_id IS NOT NULL,
+            q.id,q.statement,q.explanation,qsrc.source_type,qsrc.board,qsrc.organization,qsrc.exam_year,qsrc.question_ref,
+            correct_opt.position,latest.selected_position,latest.is_correct,
+            qo.id,qo.body,qo.position
         FROM lessons l
         JOIN subjects s ON s.id=l.subject_id
         JOIN courses c ON c.id=s.course_id AND c.is_published=true
@@ -29,6 +32,14 @@ func studentSubjectHandler(pool *pgxpool.Pool) http.HandlerFunc {
         JOIN lesson_questions lq ON lq.lesson_id=l.id
         JOIN questions q ON q.id=lq.question_id
         LEFT JOIN question_sources qsrc ON qsrc.id=q.source_id
+        LEFT JOIN LATERAL (
+            SELECT position FROM question_options WHERE question_id=q.id AND is_correct=true LIMIT 1
+        ) correct_opt ON true
+        LEFT JOIN LATERAL (
+            SELECT selected_position, is_correct FROM user_question_attempts
+            WHERE user_id=u.id AND question_id=q.id
+            ORDER BY answered_at DESC LIMIT 1
+        ) latest ON true
         JOIN question_options qo ON qo.question_id=q.id
         WHERE s.id=$1 AND u.firebase_uid=$2
         ORDER BY l.position,l.created_at,lq.position,qo.position`,subjectID,user.UID)
@@ -36,18 +47,24 @@ func studentSubjectHandler(pool *pgxpool.Pool) http.HandlerFunc {
     lessonIdx := map[uuid.UUID]int{}
     for rows.Next(){
         var lid,qid,oid uuid.UUID
-        var lt,content,statement,body string
+        var lt,content,statement,explanation,body string
         var lp,op int32
         var completed bool
         var sourceType,sourceBoard,sourceOrg,sourceRef *string
         var sourceYear *int32
-        if err:=rows.Scan(&lid,&lt,&lp,&content,&completed,&qid,&statement,&sourceType,&sourceBoard,&sourceOrg,&sourceYear,&sourceRef,&oid,&body,&op);err!=nil{writeError(w,http.StatusInternalServerError,"decode subject content");return}
+        var correctOptionPosition,latestSelectedPosition *int32
+        var latestIsCorrect *bool
+        if err:=rows.Scan(&lid,&lt,&lp,&content,&completed,&qid,&statement,&explanation,&sourceType,&sourceBoard,&sourceOrg,&sourceYear,&sourceRef,&correctOptionPosition,&latestSelectedPosition,&latestIsCorrect,&oid,&body,&op);err!=nil{writeError(w,http.StatusInternalServerError,"decode subject content");return}
         li,exists:=lessonIdx[lid];if !exists{out.Lessons=append(out.Lessons,lesson{ID:lid,Title:lt,Position:lp,ContentMarkdown:content,Completed:completed,Questions:[]question{}});li=len(out.Lessons)-1;lessonIdx[lid]=li}
         qi:=-1;for i:=range out.Lessons[li].Questions{if out.Lessons[li].Questions[i].ID==qid{qi=i;break}}
         if qi<0{
             var source *studyQuestionSource
             if sourceType!=nil{source=&studyQuestionSource{Type:*sourceType,Board:sourceBoard,Organization:sourceOrg,Year:sourceYear,Ref:sourceRef}}
-            out.Lessons[li].Questions=append(out.Lessons[li].Questions,question{ID:qid,Statement:statement,Options:[]option{},Source:source});qi=len(out.Lessons[li].Questions)-1
+            var answer *studyAnswerResponse
+            if latestSelectedPosition!=nil && correctOptionPosition!=nil {
+                answer=&studyAnswerResponse{Correct: latestIsCorrect!=nil && *latestIsCorrect, SelectedPosition: *latestSelectedPosition, CorrectOptionPosition: *correctOptionPosition, Explanation: explanation}
+            }
+            out.Lessons[li].Questions=append(out.Lessons[li].Questions,question{ID:qid,Statement:statement,Options:[]option{},Source:source,Answer:answer});qi=len(out.Lessons[li].Questions)-1
         }
         out.Lessons[li].Questions[qi].Options=append(out.Lessons[li].Questions[qi].Options,option{ID:oid,Body:body,Position:op})
     }

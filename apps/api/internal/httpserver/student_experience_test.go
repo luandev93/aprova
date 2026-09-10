@@ -11,6 +11,7 @@ import (
 	"testing"
 
 	"github.com/google/uuid"
+	"github.com/jackc/pgx/v5/pgxpool"
 
 	"github.com/luandev93/aprova/apps/api/internal/auth"
 )
@@ -133,4 +134,74 @@ func TestLessonCompleteToggle(t *testing.T) {
 	if rows != 0 {
 		t.Fatalf("want 0 user_lesson_progress rows after DELETE, got %d", rows)
 	}
+}
+
+// TestResetLessonAnswers guards DELETE /lessons/{lessonID}/answers: it must
+// clear only the answered questions belonging to that one lesson, leaving
+// attempts on other lessons (and other students' data) untouched — narrower
+// than the account-wide DELETE /progress/answers.
+func TestResetLessonAnswers(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+	fx := seedStudyFixture(t, pool)
+
+	if _, err := pool.Exec(ctx, `INSERT INTO user_question_attempts (user_id, question_id, selected_position, is_correct) VALUES ($1, $2, 1, true)`, fx.userID, fx.questionID); err != nil {
+		t.Fatalf("seed prior attempt: %v", err)
+	}
+
+	// A second lesson (with its own question+attempt) proves the reset
+	// doesn't reach beyond the targeted lesson.
+	otherLessonID := seedExtraLessonWithAttempt(t, pool, fx)
+
+	router := studentExperienceRouter(pool)
+	code, out := doAuthedJSONAs(t, router, fx.firebaseUID, http.MethodDelete, "/lessons/"+fx.lessonID.String()+"/answers", nil)
+	if code != http.StatusOK {
+		t.Fatalf("reset lesson answers: want 200, got %d (%v)", code, out)
+	}
+	if out["attempts_deleted"] != 1.0 {
+		t.Fatalf("want attempts_deleted: 1, got %v", out["attempts_deleted"])
+	}
+
+	var targetCount, otherCount int
+	if err := pool.QueryRow(ctx, `SELECT count(*) FROM user_question_attempts WHERE user_id=$1 AND question_id=$2`, fx.userID, fx.questionID).Scan(&targetCount); err != nil {
+		t.Fatalf("check target lesson attempts: %v", err)
+	}
+	if targetCount != 0 {
+		t.Fatalf("want 0 attempts left on the reset lesson, got %d", targetCount)
+	}
+	if err := pool.QueryRow(ctx, `SELECT count(*) FROM user_question_attempts uqa JOIN lesson_questions lq ON lq.question_id = uqa.question_id WHERE uqa.user_id=$1 AND lq.lesson_id=$2`, fx.userID, otherLessonID).Scan(&otherCount); err != nil {
+		t.Fatalf("check other lesson attempts: %v", err)
+	}
+	if otherCount != 1 {
+		t.Fatalf("want the other lesson's attempt untouched, got %d", otherCount)
+	}
+}
+
+// seedExtraLessonWithAttempt adds a second lesson+question to fx's subject,
+// with its own answered attempt, for tests that need to prove an action
+// scoped to one lesson doesn't leak into another.
+func seedExtraLessonWithAttempt(t *testing.T, pool *pgxpool.Pool, fx studyFixture) uuid.UUID {
+	t.Helper()
+	ctx := context.Background()
+
+	var lessonID uuid.UUID
+	if err := pool.QueryRow(ctx, `INSERT INTO lessons (subject_id, title, content_markdown, position) VALUES ($1, $2, $3, 2) RETURNING id`,
+		fx.subjectID, "Outra aula", "conteúdo").Scan(&lessonID); err != nil {
+		t.Fatalf("seed extra lesson: %v", err)
+	}
+	var questionID uuid.UUID
+	if err := pool.QueryRow(ctx, `INSERT INTO questions (subject_id, statement, explanation) VALUES ($1, $2, $3) RETURNING id`,
+		fx.subjectID, "Outra pergunta?", "Porque sim.").Scan(&questionID); err != nil {
+		t.Fatalf("seed extra question: %v", err)
+	}
+	if _, err := pool.Exec(ctx, `INSERT INTO lesson_questions (lesson_id, question_id, position) VALUES ($1, $2, 1)`, lessonID, questionID); err != nil {
+		t.Fatalf("link extra question to lesson: %v", err)
+	}
+	if _, err := pool.Exec(ctx, `INSERT INTO question_options (question_id, body, is_correct, position) VALUES ($1, 'Certa', true, 1), ($1, 'Errada', false, 2)`, questionID); err != nil {
+		t.Fatalf("seed extra options: %v", err)
+	}
+	if _, err := pool.Exec(ctx, `INSERT INTO user_question_attempts (user_id, question_id, selected_position, is_correct) VALUES ($1, $2, 1, true)`, fx.userID, questionID); err != nil {
+		t.Fatalf("seed extra attempt: %v", err)
+	}
+	return lessonID
 }
