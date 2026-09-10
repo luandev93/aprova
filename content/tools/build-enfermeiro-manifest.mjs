@@ -175,7 +175,7 @@ const manifest = {
   course: {
     title: "Preparação Enfermeiro — Trindade/PE 2026",
     slug: "enfermeiro-trindade-pe-2026",
-    description: "Curso completo conforme o Edital nº 001/2026 de Trindade/PE para Enfermeiro da Atenção Básica, Enfermeiro da Atenção Primária à Saúde e Enfermeiro Plantonista.",
+    description: "Curso completo conforme o Edital nº 001/2026 de Trindade/PE para os cargos de Enfermeiro da Atenção Básica, Atenção Primária à Saúde e Plantonista, com Língua Portuguesa, Legislação em Saúde, Conhecimentos Profissionais de Enfermagem e Saúde Pública.",
     is_published: false,
     module_slug: "enfermeiro",
   },
