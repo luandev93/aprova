@@ -16,7 +16,7 @@ import { AlertCircleIcon, EyeIcon, EyeOffIcon, LockIcon, MailIcon, MessageCircle
 import { toUserMessage } from "@/lib/errors";
 
 const SUPPORT_WHATSAPP =
-  "https://wa.me/5587992017029?text=" + encodeURIComponent("Olá! Ainda não recebi meu acesso ao APROVA.");
+  "https://wa.me/5587992017029?text=" + encodeURIComponent("Olá! Preciso de ajuda com o APROVA.");
 
 /** Large translucent "A" behind the card — decorative only. */
 function Watermark() {
