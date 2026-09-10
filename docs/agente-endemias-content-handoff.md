@@ -7,7 +7,7 @@ Atualizado em: 10/09/2026
 - Branch editorial: `codex/agente-endemias-trindade-2026-content`.
 - Branch-base: `claude/aprova-app-structure-build-sjjy5p`.
 - Currículo: `content/agente-endemias-trindade-pe-2026-curriculum.json`.
-- Estado: currículo versionado e tópicos profissionais 1–6 concluídos em staging; conteúdo de ACE ainda não importado nem publicado.
+- Estado: currículo versionado e tópicos profissionais 1–9 concluídos em staging; conteúdo de ACE ainda não importado nem publicado.
 - Farmacêutico permanece pausado na branch própria.
 - Nenhum deploy, release ou importação de produção faz parte desta branch.
 
@@ -41,7 +41,7 @@ A fonte principal é o Edital nº 001/2026 do Concurso Público do Município de
 | Saúde Pública | 15 | 30% | Reaproveitar ACS |
 | **Total** | **50** | **100%** | |
 
-O reaproveitamento validado cobre 35 das 50 questões da matriz, ou 70% da prova. Em tópicos editoriais, são 44 tópicos reutilizados e 20 tópicos profissionais novos, totalizando 64. Neste corte, 6 dos 20 novos estão concluídos; a cobertura editorial total é 50/64.
+O reaproveitamento validado cobre 35 das 50 questões da matriz, ou 70% da prova. Em tópicos editoriais, são 44 tópicos reutilizados e 20 tópicos profissionais novos, totalizando 64. Neste corte, 9 dos 20 novos estão concluídos; a cobertura editorial total é 53/64.
 
 ## 5. Regra de reaproveitamento
 
@@ -124,6 +124,9 @@ No estado atual, o curso ACE não está importado nem publicado.
 - Tópico 4 — eliminação, tratamento e controle de criadouros: concluído, 10 questões.
 - Tópico 5 — controle químico, físico e mecânico: concluído, 10 questões.
 - Tópico 6 — coleta e acondicionamento de amostras: concluído, 10 questões.
+- Tópico 7 — orientação e prevenção de doenças vetoriais: concluído, 10 questões.
+- Tópico 8 — riscos à saúde durante inspeções: concluído, 10 questões.
+- Tópico 9 — busca ativa de focos, doenças e agravos: concluído, 10 questões.
 - Validação aplicada: 10 questões por aula, cinco alternativas, uma correta e distribuição 3/4/3 por dificuldade.
 
 ## 11. Próxima ação
