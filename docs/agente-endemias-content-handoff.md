@@ -7,7 +7,7 @@ Atualizado em: 10/09/2026
 - Branch editorial: `codex/agente-endemias-trindade-2026-content`.
 - Branch-base: `claude/aprova-app-structure-build-sjjy5p`.
 - Currículo: `content/agente-endemias-trindade-pe-2026-curriculum.json`.
-- Estado: planejamento editorial versionado; conteúdo novo de ACE ainda não importado nem publicado.
+- Estado: currículo versionado e tópicos profissionais 1–3 concluídos em staging; conteúdo de ACE ainda não importado nem publicado.
 - Farmacêutico permanece pausado na branch própria.
 - Nenhum deploy, release ou importação de produção faz parte desta branch.
 
@@ -41,7 +41,7 @@ A fonte principal é o Edital nº 001/2026 do Concurso Público do Município de
 | Saúde Pública | 15 | 30% | Reaproveitar ACS |
 | **Total** | **50** | **100%** | |
 
-O reaproveitamento validado cobre 35 das 50 questões da matriz, ou 70% da prova. Em tópicos editoriais, são 44 tópicos reutilizados e 20 tópicos profissionais novos, totalizando 64.
+O reaproveitamento validado cobre 35 das 50 questões da matriz, ou 70% da prova. Em tópicos editoriais, são 44 tópicos reutilizados e 20 tópicos profissionais novos, totalizando 64. Neste corte, 3 dos 20 novos estão concluídos; a cobertura editorial total é 47/64.
 
 ## 5. Regra de reaproveitamento
 
@@ -116,6 +116,13 @@ Achados devem ser classificados por severidade, corrigidos e revalidados. A audi
 
 No estado atual, o curso ACE não está importado nem publicado.
 
-## 10. Próxima ação
+## 10. Progresso do staging
+
+- Tópico 1 — visitas domiciliares e controle de focos: concluído, 10 questões.
+- Tópico 2 — inspeção de imóveis e áreas de risco: concluído, 10 questões.
+- Tópico 3 — identificação de criadouros e vetores: concluído, 10 questões.
+- Validação aplicada: 10 questões por aula, cinco alternativas, uma correta e distribuição 3/4/3 por dificuldade.
+
+## 11. Próxima ação
 
 Produzir sequencialmente os 20 arquivos `content/staging/ace-profissionais-*.json`, validar cada bloco, atualizar este documento e somente depois gerar manifesto v3. Deploy e importação continuam fora do escopo até autorização expressa.
