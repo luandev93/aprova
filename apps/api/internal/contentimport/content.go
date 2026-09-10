@@ -59,6 +59,13 @@ type Topic struct {
 	ParentKey string `json:"parent_key,omitempty"`
 	Title     string `json:"title"`
 	Position  int32  `json:"position"`
+	// Priority classifies the topic against the official edital matrix.
+	// Empty defaults to OFICIAL (schema v3 manifests predating this field
+	// are all-official, matching their original intent). COMPLEMENTAR marks
+	// reusable content that is not part of the edital's expressed core: it
+	// stays studyable but is excluded from official coverage and from the
+	// weighted mock exam's per-subject quota.
+	Priority string `json:"priority,omitempty"`
 }
 
 type Source struct {
@@ -143,6 +150,7 @@ func Validate(payload Payload) error {
 					if err := validateRequired(tpref+".key", topic.Key); err != nil { return err }
 					if err := validateRequired(tpref+".title", topic.Title); err != nil { return err }
 					if topic.Position < 1 { return fmt.Errorf("%s.position must be >= 1", tpref) }
+					if topic.Priority != "" && topic.Priority != "OFICIAL" && topic.Priority != "COMPLEMENTAR" { return fmt.Errorf("%s.priority must be OFICIAL or COMPLEMENTAR", tpref) }
 					if _, ok := topicKeys[topic.Key]; ok { return fmt.Errorf("duplicate topic key %q in %s", topic.Key, prefix) }
 					if _, ok := topicPositions[topic.Position]; ok { return fmt.Errorf("duplicate topic position %d in %s", topic.Position, prefix) }
 					topicKeys[topic.Key], topicPositions[topic.Position] = struct{}{}, struct{}{}
@@ -356,9 +364,9 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 					}
 					var topicID uuid.UUID
 					if err := tx.QueryRow(ctx, `
-						INSERT INTO curriculum_topics (subject_id, parent_id, title, position)
-						VALUES ($1, $2, $3, $4) RETURNING id
-					`, subjectID, parentID, topic.Title, topic.Position).Scan(&topicID); err != nil {
+						INSERT INTO curriculum_topics (subject_id, parent_id, title, position, priority)
+						VALUES ($1, $2, $3, $4, $5) RETURNING id
+					`, subjectID, parentID, topic.Title, topic.Position, topicPriority(topic.Priority)).Scan(&topicID); err != nil {
 						return Stats{}, fmt.Errorf("create topic %q: %w", topic.Title, err)
 					}
 					topicIDs[topic.Key] = topicID
@@ -405,6 +413,13 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 		return Stats{}, fmt.Errorf("commit import: %w", err)
 	}
 	return stats, nil
+}
+
+func topicPriority(priority string) string {
+	if priority == "" {
+		return "OFICIAL"
+	}
+	return priority
 }
 
 func importQuestions(ctx context.Context, tx pgx.Tx, schemaVersion int, subjectID, lessonID uuid.UUID, topicIDs map[string]uuid.UUID, questions []Question, stats *Stats) error {

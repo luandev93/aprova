@@ -206,7 +206,7 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 				if target == 0 {
 					continue
 				}
-				ids, err := selectRandomQuestionIDs(req.Context(), pool, sw.SubjectID, difficulty, target, userID, !input.RepeatAnswered)
+				ids, err := selectRandomQuestionIDs(req.Context(), pool, sw.SubjectID, difficulty, target, userID, !input.RepeatAnswered, true)
 				if err != nil {
 					writeError(w, http.StatusInternalServerError, "select questions")
 					return
@@ -217,7 +217,7 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 			}
 
 		case mockExamModeSubject:
-			ids, err := selectRandomQuestionIDs(req.Context(), pool, *subjectFilter, difficulty, input.Quantity, userID, !input.RepeatAnswered)
+			ids, err := selectRandomQuestionIDs(req.Context(), pool, *subjectFilter, difficulty, input.Quantity, userID, !input.RepeatAnswered, false)
 			if err != nil {
 				writeError(w, http.StatusInternalServerError, "select questions")
 				return
@@ -519,8 +519,13 @@ func distributeQuestionCounts(subjects []subjectWeight, quantity int) map[uuid.U
 // already attempted; if that leaves fewer than limit (the subject doesn't
 // have enough unseen questions), it tops up with previously-answered ones
 // rather than generating a short/empty simulado — repeats become a graceful
-// fallback, not the default behavior.
-func selectRandomQuestionIDs(ctx context.Context, pool *pgxpool.Pool, subjectID uuid.UUID, difficulty *string, limit int, userID uuid.UUID, avoidRepeats bool) ([]uuid.UUID, error) {
+// fallback, not the default behavior. When officialOnly is set, questions
+// whose every linked curriculum_topics row is COMPLEMENTAR are excluded —
+// used for the weighted "complete" simulado so extra reusable content (not
+// expressed in the edital's own topic matrix) never occupies a subject's
+// official question quota. Untagged questions (no topic link at all) are
+// kept either way, so courses without topic tagging are unaffected.
+func selectRandomQuestionIDs(ctx context.Context, pool *pgxpool.Pool, subjectID uuid.UUID, difficulty *string, limit int, userID uuid.UUID, avoidRepeats bool, officialOnly bool) ([]uuid.UUID, error) {
 	if limit <= 0 {
 		return nil, nil
 	}
@@ -531,6 +536,16 @@ func selectRandomQuestionIDs(ctx context.Context, pool *pgxpool.Pool, subjectID 
 		}
 		query := `SELECT id FROM questions WHERE subject_id = $1`
 		args := []any{subjectID}
+		if officialOnly {
+			query += ` AND (
+				NOT EXISTS (SELECT 1 FROM question_topics qt WHERE qt.question_id = questions.id)
+				OR EXISTS (
+					SELECT 1 FROM question_topics qt
+					JOIN curriculum_topics ct ON ct.id = qt.topic_id
+					WHERE qt.question_id = questions.id AND ct.priority = 'OFICIAL'
+				)
+			)`
+		}
 		if difficulty != nil {
 			args = append(args, *difficulty)
 			query += ` AND difficulty = $` + strconv.Itoa(len(args))

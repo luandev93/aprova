@@ -242,6 +242,86 @@ func TestMockExamCompleteRespectsWeight(t *testing.T) {
 	}
 }
 
+// TestMockExamCompleteExcludesComplementaryTopics guards the ACS Português
+// fix: a question whose only curriculum_topics link is COMPLEMENTAR (content
+// reused outside the edital's expressed núcleo, e.g. regência nominal for
+// the ACS course) must never fill a subject's official quota in the
+// weighted "complete" simulado, while still being selectable in subject
+// practice mode. See selectRandomQuestionIDs's officialOnly parameter.
+func TestMockExamCompleteExcludesComplementaryTopics(t *testing.T) {
+	pool := testPool(t)
+	q := sqlc.New(pool)
+	admin := adminRouter(pool, q, nil)
+	exams := mockExamsRouter(pool)
+	ctx := context.Background()
+
+	fx := seedMockExamFixture(t, pool, admin)
+	subject := fx.subjects[0] // 5 questions
+
+	var officialTopicID, complementaryTopicID uuid.UUID
+	if err := pool.QueryRow(ctx,
+		`INSERT INTO curriculum_topics (subject_id, title, position, priority) VALUES ($1, 'Oficial', 1, 'OFICIAL') RETURNING id`,
+		subject.id,
+	).Scan(&officialTopicID); err != nil {
+		t.Fatalf("seed official topic: %v", err)
+	}
+	if err := pool.QueryRow(ctx,
+		`INSERT INTO curriculum_topics (subject_id, title, position, priority) VALUES ($1, 'Complementar', 2, 'COMPLEMENTAR') RETURNING id`,
+		subject.id,
+	).Scan(&complementaryTopicID); err != nil {
+		t.Fatalf("seed complementary topic: %v", err)
+	}
+
+	// Question 0 is tagged official; questions 1-4 are tagged complementar
+	// only, so officialOnly=true must leave exactly one eligible question.
+	if _, err := pool.Exec(ctx, `INSERT INTO question_topics (question_id, topic_id) VALUES ($1, $2)`, subject.questionID[0], officialTopicID); err != nil {
+		t.Fatalf("link official question: %v", err)
+	}
+	for _, questionID := range subject.questionID[1:] {
+		if _, err := pool.Exec(ctx, `INSERT INTO question_topics (question_id, topic_id) VALUES ($1, $2)`, questionID, complementaryTopicID); err != nil {
+			t.Fatalf("link complementary question: %v", err)
+		}
+	}
+
+	officialIDs, err := selectRandomQuestionIDs(ctx, pool, subject.id, nil, 5, fx.userID, false, true)
+	if err != nil {
+		t.Fatalf("select official only: %v", err)
+	}
+	if len(officialIDs) != 1 || officialIDs[0] != subject.questionID[0] {
+		t.Fatalf("officialOnly=true: want only the official-tagged question, got %v", officialIDs)
+	}
+
+	allIDs, err := selectRandomQuestionIDs(ctx, pool, subject.id, nil, 5, fx.userID, false, false)
+	if err != nil {
+		t.Fatalf("select without filter: %v", err)
+	}
+	if len(allIDs) != 5 {
+		t.Fatalf("officialOnly=false: want all 5 questions selectable, got %d", len(allIDs))
+	}
+
+	// The weighted "complete" simulado must reflect the same restriction
+	// end-to-end through the HTTP handler, not just at the SQL helper.
+	code, out := doAuthedJSON(t, exams, fx, http.MethodPost, "/", map[string]any{
+		"course_id": fx.courseID.String(),
+		"mode":      "complete",
+		"quantity":  40, // large enough to hit every subject's full quota
+	})
+	if code != http.StatusCreated {
+		t.Fatalf("create mock exam: want 201, got %d (%v)", code, out)
+	}
+	questions, _ := out["questions"].([]any)
+	got := 0
+	for _, q := range questions {
+		qm := q.(map[string]any)
+		if qm["subject_id"].(string) == subject.id.String() {
+			got++
+		}
+	}
+	if got != 1 {
+		t.Fatalf("weighted simulado: want exactly the 1 official-tagged question from subject 0, got %d", got)
+	}
+}
+
 func TestMockExamSubjectMode(t *testing.T) {
 	pool := testPool(t)
 	q := sqlc.New(pool)

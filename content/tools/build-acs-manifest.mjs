@@ -15,6 +15,27 @@ const groups = [
   { prefix: "saude-publica-", title: "Saúde Pública", position: 4 },
 ];
 
+// Explicit núcleo of Língua Portuguesa per the edital's general section
+// II.F (page 50) applicable to ACS — the only 9 topics expressly named
+// there. Any other portugues-* staging file (regência nominal, regência
+// verbal, significação de palavras, tipos e gêneros textuais, emprego e
+// colocação de pronomes) is real, reusable content, but is NOT part of the
+// edital's expressed core: build-acs-manifest tags it COMPLEMENTAR instead
+// of dropping it, so it stays studyable without inflating official coverage
+// or taking a slot in the weighted simulado's 10 official Português
+// questions (see selectRandomQuestionIDs's officialOnly filter).
+const OFFICIAL_PORTUGUES_TOPICS = new Set([
+  "Acentuação gráfica",
+  "Análise e interpretação de textos",
+  "Coerência textual",
+  "Coesão textual",
+  "Concordância nominal",
+  "Concordância verbal",
+  "Emprego da crase",
+  "Ortografia oficial",
+  "Pontuação",
+]);
+
 function slugify(value) {
   return value
     .normalize("NFD")
@@ -50,10 +71,14 @@ async function loadGroup(group, files) {
 
   for (const unit of units) {
     const mainKey = `edital-${String(unit.curriculum.position).padStart(2, "0")}`;
+    const unitPriority = group.title === "Língua Portuguesa" && !OFFICIAL_PORTUGUES_TOPICS.has(unit.curriculum.topic)
+      ? "COMPLEMENTAR"
+      : "OFICIAL";
     topics.push({
       key: mainKey,
       title: unit.curriculum.topic,
       position: unit.curriculum.position,
+      priority: unitPriority,
     });
 
     const tagKeyByTitle = new Map();
@@ -72,6 +97,7 @@ async function loadGroup(group, files) {
             parent_key: mainKey,
             title,
             position: nextTopicPosition++,
+            priority: unitPriority,
           });
         }
       }
@@ -135,6 +161,21 @@ assert(totals.lessons === 64, `esperadas 64 aulas, encontradas ${totals.lessons}
 assert(totals.questions === 640, `esperadas 640 questões, encontradas ${totals.questions}`);
 assert(totals.options === 3200, `esperadas 3200 alternativas, encontradas ${totals.options}`);
 
+// Locks the Língua Portuguesa núcleo classification against regressions:
+// exactly the 9 topics of edital II.F are OFICIAL, the other 5 reusable
+// lessons (regência nominal/verbal, significação de palavras, tipos e
+// gêneros textuais, uso e colocação dos pronomes) stay COMPLEMENTAR.
+const portugues = subjects.find((subject) => subject.title === "Língua Portuguesa");
+const portuguesLessonTopics = portugues.topics.filter((topic) => !topic.parent_key);
+const oficiais = portuguesLessonTopics.filter((topic) => topic.priority === "OFICIAL");
+const complementares = portuguesLessonTopics.filter((topic) => topic.priority === "COMPLEMENTAR");
+assert(oficiais.length === 9, `Língua Portuguesa: esperados 9 tópicos oficiais (edital II.F), encontrados ${oficiais.length}`);
+assert(complementares.length === 5, `Língua Portuguesa: esperados 5 tópicos complementares, encontrados ${complementares.length}`);
+assert(
+  oficiais.every((topic) => OFFICIAL_PORTUGUES_TOPICS.has(topic.title)),
+  "Língua Portuguesa: um tópico marcado OFICIAL não está na lista explícita do edital II.F",
+);
+
 const manifest = {
   schema_version: 3,
   course: {
@@ -150,6 +191,9 @@ const manifest = {
 await writeFile(outputFile, JSON.stringify(manifest, null, 2) + "\n", "utf8");
 console.log(
   `Manifesto v3 gerado: ${totals.subjects} disciplinas, ${totals.topics} tópicos, ${totals.lessons} aulas, ${totals.questions} questões e ${totals.options} alternativas.`,
+);
+console.log(
+  `Língua Portuguesa: ${oficiais.length} tópicos oficiais (edital II.F) + ${complementares.length} complementares (fora do simulado ponderado).`,
 );
 console.log(path.relative(root, outputFile));
 
