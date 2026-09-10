@@ -3,6 +3,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
+import { questionSource } from "./question-source.mjs";
 
 const root = process.cwd();
 const stagingDir = path.join(root, "content", "staging");
@@ -103,7 +104,7 @@ async function buildSubject(spec) {
         statement: question.statement,
         explanation: question.explanation,
         options: question.options,
-        source: { source_type: question.source_type },
+        source: questionSource(question),
         difficulty: question.difficulty,
         review_status: "VALIDADA",
         topic_keys: [mainKey, ...new Set(tagKeys)],
