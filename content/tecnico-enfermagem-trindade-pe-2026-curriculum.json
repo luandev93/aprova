@@ -218,7 +218,7 @@
         {
           "position": 7,
           "title": "Realização de testes e procedimentos de enfermagem conforme as atribuições profissionais",
-          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
           "staging_file": "tecnico-enfermagem-profissionais-07-testes-procedimentos.json"
         },
         {
@@ -393,10 +393,10 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 59,
-    "covered_topics": 45,
-    "pending_topics": 14,
+    "covered_topics": 46,
+    "pending_topics": 13,
     "covered_by_full_reuse": 39,
-    "covered_by_new_staging": 6,
+    "covered_by_new_staging": 7,
     "expected_final_lessons": 64,
     "expected_final_questions": 640,
     "rule": "A cobertura mede tópicos do edital. Português possui 9 tópicos oficiais atendidos por 14 aulas granulares já existentes; Informática e Saúde Pública possuem 15 cada; Conhecimentos Profissionais exige 20 aulas novas."
