@@ -111,11 +111,11 @@ autonomia do técnico.
 |---|---:|---:|---:|
 | Língua Portuguesa | 9 | 9 | 0 |
 | Informática | 15 | 15 | 0 |
-| Conhecimentos Profissionais | 20 | 1 | 19 |
+| Conhecimentos Profissionais | 20 | 2 | 18 |
 | Saúde Pública | 15 | 15 | 0 |
-| **Total** | **59** | **40** | **19** |
+| **Total** | **59** | **41** | **18** |
 
-Unidade profissional 1 concluída e validada: atendimento e acolhimento na unidade. Ao concluir as vinte unidades profissionais, o manifesto esperado terá 64
+Unidades profissionais 1–2 concluídas e validadas: atendimento e acolhimento; verificação e registro de sinais vitais. Ao concluir as vinte unidades profissionais, o manifesto esperado terá 64
 aulas, 640 questões e 3.200 alternativas.
 
 ## Validações e gates
@@ -156,3 +156,6 @@ Ao final:
 - `0551fd4277389b908140b8914cdbd4591227c35a` — handoff editorial inicial.
 - `bd00678a30448e9eaa0125a986b349b0f2b4de7b` — Profissionais 1, atendimento e acolhimento.
 - `28d1024ed52d907be649084c6c558fe9d1bb8432` — cobertura atualizada para 40/59.
+- `2e8d58177467f56026798ba1fd953ef505aea318` — Profissionais 2, verificação e registro de sinais vitais.
+- `2312ccda368dcece89f819c4e9183c6a83aa1c39` — remoção preventiva de referência não confirmada.
+- `6c0995ffd505fb758baa72d89a2f5916e474ed57` — cobertura atualizada para 41/59.
