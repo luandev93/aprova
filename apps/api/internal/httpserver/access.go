@@ -2,6 +2,7 @@ package httpserver
 
 import (
 	"context"
+	"log"
 	"net/http"
 	"strings"
 
@@ -133,7 +134,14 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 				writeError(w, http.StatusConflict, "email already registered")
 				return
 			}
-			writeError(w, http.StatusBadRequest, "create firebase user")
+			// The Admin SDK error (permission, password policy, invalid
+			// email, quota...) was previously discarded here, leaving both
+			// the server logs and the admin UI with no way to tell why
+			// user creation failed. Logging it is safe (server-side only)
+			// and this whole route is already gated to the single admin
+			// email by adminOnly, so echoing it back is safe too.
+			log.Printf("access: create firebase user %q: %v", email, err)
+			writeError(w, http.StatusBadRequest, "create firebase user: "+err.Error())
 			return
 		}
 

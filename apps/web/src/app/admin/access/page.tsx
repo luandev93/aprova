@@ -11,7 +11,7 @@ import {
   type AccessModule,
   type AccessUser,
 } from "@/lib/admin-api";
-import { toUserMessage } from "@/lib/errors";
+import { ApiError, toUserMessage } from "@/lib/errors";
 
 function randomPassword() {
   const chars = "abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789";
@@ -91,7 +91,12 @@ export default function AccessPage() {
       setNewPassword("");
       setShowNewUser(false);
     } catch (e) {
-      setCreateError(toUserMessage(e));
+      // This form is only reachable by the single hardcoded admin account
+      // (backend adminOnly check), not students — showing the backend's
+      // actual reason (Firebase permission/quota/password-policy error)
+      // beats the generic message toUserMessage gives everyone else, and
+      // saves a trip to Cloud Run logs to see why user creation failed.
+      setCreateError(e instanceof ApiError ? e.message : toUserMessage(e));
     } finally {
       setCreating(false);
     }
