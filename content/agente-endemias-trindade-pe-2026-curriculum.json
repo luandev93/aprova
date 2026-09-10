@@ -260,19 +260,19 @@
         {
           "position": 1,
           "title": "Realização de visitas domiciliares para identificação e controle de focos de endemias",
-          "status": "PENDING",
+          "status": "COMPLETED",
           "staging_file": "content/staging/ace-profissionais-01-visitas-domiciliares.json"
         },
         {
           "position": 2,
           "title": "Inspeção de imóveis, terrenos, estabelecimentos e áreas de risco",
-          "status": "PENDING",
+          "status": "COMPLETED",
           "staging_file": "content/staging/ace-profissionais-02-inspecao-imoveis-areas-risco.json"
         },
         {
           "position": 3,
           "title": "Identificação de criadouros e focos de vetores transmissores de doenças",
-          "status": "PENDING",
+          "status": "COMPLETED",
           "staging_file": "content/staging/ace-profissionais-03-identificacao-criadouros-vetores.json"
         },
         {
@@ -470,8 +470,8 @@
   "coverage": {
     "total_topics": 64,
     "reused_topics": 44,
-    "new_topics_completed": 0,
-    "new_topics_pending": 20,
+    "new_topics_completed": 3,
+    "new_topics_pending": 17,
     "exam_weight_covered_by_reuse_percent": 70
   },
   "publication": {
