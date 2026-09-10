@@ -7,7 +7,6 @@ import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
 import { CheckIcon, ChevronRightIcon } from "@/components/icons";
 import { QuestionCarousel } from "@/components/question-carousel";
-import { StudyTimer } from "@/components/study-timer";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { SubjectIcon } from "@/components/subject-icon";
 import { completeLesson, getStudyCourse, submitStudyAnswer, type StudyCourse } from "@/lib/student-api";
@@ -160,10 +159,6 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
         <p className="eyebrow" style={{ color: "var(--primary)", marginTop: 18 }}>Sala de estudo</p>
         <h1 style={{ fontSize: 32, fontWeight: 900, margin: "5px 0" }}>{course.title}</h1>
         <p style={{ fontSize: 13, color: "var(--muted)", maxWidth: 820 }}>{course.description}</p>
-      </div>
-
-      <div style={{ marginTop: 20 }}>
-        <StudyTimer />
       </div>
 
       {course.subjects.length === 0 ? (
