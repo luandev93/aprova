@@ -2,7 +2,7 @@
   "version": 2,
   "course_slug": "agente-endemias-trindade-pe-2026",
   "title": "Preparação Agente de Combate às Endemias — Trindade/PE 2026",
-  "status": "DRAFT",
+  "status": "EDITORIAL_COMPLETE_PENDING_AI_AUDIT",
   "source": {
     "type": "official_edital",
     "title": "Edital nº 001/2026 do Concurso Público do Município de Trindade (PE)",
@@ -350,31 +350,31 @@
         {
           "position": 16,
           "title": "Participação em campanhas e ações de prevenção e controle de endemias",
-          "status": "PENDING",
+          "status": "COMPLETED",
           "staging_file": "content/staging/ace-profissionais-16-campanhas-controle-endemias.json"
         },
         {
           "position": 17,
           "title": "Comunicação à equipe de saúde sobre situações de risco e ocorrências identificadas no território",
-          "status": "PENDING",
+          "status": "COMPLETED",
           "staging_file": "content/staging/ace-profissionais-17-comunicacao-riscos-equipe.json"
         },
         {
           "position": 18,
           "title": "Orientação da comunidade sobre eliminação de recipientes e ambientes favoráveis à proliferação de vetores",
-          "status": "PENDING",
+          "status": "COMPLETED",
           "staging_file": "content/staging/ace-profissionais-18-eliminacao-ambientes-vetores.json"
         },
         {
           "position": 19,
           "title": "Participação em ações integradas de vigilância epidemiológica, ambiental e sanitária",
-          "status": "PENDING",
+          "status": "COMPLETED",
           "staging_file": "content/staging/ace-profissionais-19-vigilancias-integradas.json"
         },
         {
           "position": 20,
           "title": "Trabalho integrado com a equipe de saúde nas ações de prevenção, controle e monitoramento de endemias",
-          "status": "PENDING",
+          "status": "COMPLETED",
           "staging_file": "content/staging/ace-profissionais-20-trabalho-integrado-equipe.json"
         }
       ]
@@ -470,13 +470,29 @@
   "coverage": {
     "total_topics": 64,
     "reused_topics": 44,
-    "new_topics_completed": 15,
-    "new_topics_pending": 5,
-    "exam_weight_covered_by_reuse_percent": 70
+    "new_topics_completed": 20,
+    "new_topics_pending": 0,
+    "exam_weight_covered_by_reuse_percent": 70,
+    "total_topics_completed": 64,
+    "total_questions_in_new_ace_staging": 200
   },
   "publication": {
     "staging_only": true,
     "production_imported": false,
     "deploy_required": false
+  },
+  "editorial_audit": {
+    "structural_status": "PASSED",
+    "audited_files": 20,
+    "questions": 200,
+    "options": 1000,
+    "difficulty_distribution": {
+      "FACIL": 60,
+      "MEDIO": 80,
+      "DIFICIL": 60
+    },
+    "minimum_lesson_characters": 3401,
+    "total_lesson_characters": 93696,
+    "independent_ai_review_status": "PENDING"
   }
 }
