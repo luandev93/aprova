@@ -165,14 +165,14 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		}
 
 		rows, err := pool.Query(req.Context(), `
-			WITH current_user AS (
+			WITH student AS (
 				SELECT id FROM users WHERE firebase_uid = $1
 			),
 			latest_attempt AS (
 				SELECT DISTINCT ON (uqa.question_id)
 					uqa.question_id, uqa.is_correct
 				FROM user_question_attempts uqa
-				JOIN current_user cu ON cu.id = uqa.user_id
+				JOIN student st ON st.id = uqa.user_id
 				ORDER BY uqa.question_id, uqa.answered_at DESC, uqa.id DESC
 			)
 			SELECT
@@ -185,7 +185,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 			JOIN subjects s ON s.id = q.subject_id
 			JOIN courses c ON c.id = s.course_id AND c.is_published = true
 			JOIN user_modules um ON um.module_id = c.module_id
-			JOIN current_user cu ON cu.id = um.user_id
+			JOIN student st ON st.id = um.user_id
 			LEFT JOIN LATERAL (
 				SELECT ct.title, ct.parent_id
 				FROM question_topics qt
@@ -332,17 +332,17 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 
 		var attemptsDeleted, mockExamsDeleted int
 		err := pool.QueryRow(req.Context(), `
-			WITH current_user AS (
+			WITH student AS (
 				SELECT id FROM users WHERE firebase_uid = $1
 			),
 			deleted_attempts AS (
 				DELETE FROM user_question_attempts
-				WHERE user_id IN (SELECT id FROM current_user)
+				WHERE user_id IN (SELECT id FROM student)
 				RETURNING 1
 			),
 			deleted_mock_exams AS (
 				DELETE FROM mock_exams
-				WHERE user_id IN (SELECT id FROM current_user)
+				WHERE user_id IN (SELECT id FROM student)
 				RETURNING 1
 			)
 			SELECT

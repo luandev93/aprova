@@ -259,3 +259,70 @@ func TestStudyTimeHeartbeatAccumulatesAndRejectsOutOfRange(t *testing.T) {
 		t.Fatalf("want today's row at 55 seconds, got %v", byDay[0])
 	}
 }
+
+// TestTopicPerformanceEndpoint guards GET /progress/topics: the query named
+// its own CTE "current_user", which PostgreSQL rejects as a reserved
+// keyword (WITH current_user AS (...) fails with "syntax error at or near
+// \"current_user\""). Every call returned 500, so the "Acertos/Erros por
+// tópico" pie charts on Meu Perfil have shown only the generic error banner
+// since this endpoint was introduced — this locks the query stays valid SQL
+// and returns the right shape.
+func TestTopicPerformanceEndpoint(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+	fx := seedStudyFixture(t, pool)
+
+	if _, err := pool.Exec(ctx, `INSERT INTO user_question_attempts (user_id, question_id, selected_position, is_correct) VALUES ($1, $2, 1, true)`, fx.userID, fx.questionID); err != nil {
+		t.Fatalf("seed attempt: %v", err)
+	}
+
+	router := studentExperienceRouter(pool)
+	code, out := doAuthedJSONAs(t, router, fx.firebaseUID, http.MethodGet, "/progress/topics", nil)
+	if code != http.StatusOK {
+		t.Fatalf("get topic performance: want 200, got %d (%v)", code, out)
+	}
+	correct, _ := out["correct"].([]any)
+	if len(correct) != 1 {
+		t.Fatalf("want 1 correct topic bucket, got %d (%v)", len(correct), out)
+	}
+	item, _ := correct[0].(map[string]any)
+	if item["subject_title"] != "Disciplina teste" || item["count"] != 1.0 {
+		t.Fatalf("unexpected topic performance item: %v", item)
+	}
+}
+
+// TestResetAllAnswersEndpoint guards DELETE /progress/answers — the same
+// "current_user" reserved-keyword CTE name broke this query too, so
+// "Resetar respostas" on Meu Perfil always failed with a 500.
+func TestResetAllAnswersEndpoint(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+	fx := seedStudyFixture(t, pool)
+
+	if _, err := pool.Exec(ctx, `INSERT INTO user_question_attempts (user_id, question_id, selected_position, is_correct) VALUES ($1, $2, 1, true)`, fx.userID, fx.questionID); err != nil {
+		t.Fatalf("seed attempt: %v", err)
+	}
+	if _, err := pool.Exec(ctx, `INSERT INTO mock_exams (user_id, course_id, mode, question_count) VALUES ($1, $2, 'complete', 1)`, fx.userID, fx.courseID); err != nil {
+		t.Fatalf("seed mock exam: %v", err)
+	}
+
+	router := studentExperienceRouter(pool)
+	code, out := doAuthedJSONAs(t, router, fx.firebaseUID, http.MethodDelete, "/progress/answers", nil)
+	if code != http.StatusOK {
+		t.Fatalf("reset all answers: want 200, got %d (%v)", code, out)
+	}
+	if out["attempts_deleted"] != 1.0 || out["mock_exams_deleted"] != 1.0 {
+		t.Fatalf("want 1 attempt and 1 mock exam deleted, got %v", out)
+	}
+
+	var attemptRows, examRows int
+	if err := pool.QueryRow(ctx, `SELECT count(*) FROM user_question_attempts WHERE user_id=$1`, fx.userID).Scan(&attemptRows); err != nil {
+		t.Fatalf("check remaining attempts: %v", err)
+	}
+	if err := pool.QueryRow(ctx, `SELECT count(*) FROM mock_exams WHERE user_id=$1`, fx.userID).Scan(&examRows); err != nil {
+		t.Fatalf("check remaining mock exams: %v", err)
+	}
+	if attemptRows != 0 || examRows != 0 {
+		t.Fatalf("want everything cleared, got %d attempts, %d mock exams", attemptRows, examRows)
+	}
+}
