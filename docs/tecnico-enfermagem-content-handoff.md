@@ -111,11 +111,11 @@ autonomia do técnico.
 |---|---:|---:|---:|
 | Língua Portuguesa | 9 | 9 | 0 |
 | Informática | 15 | 15 | 0 |
-| Conhecimentos Profissionais | 20 | 0 | 20 |
+| Conhecimentos Profissionais | 20 | 1 | 19 |
 | Saúde Pública | 15 | 15 | 0 |
-| **Total** | **59** | **39** | **20** |
+| **Total** | **59** | **40** | **19** |
 
-Ao concluir as vinte unidades profissionais, o manifesto esperado terá 64
+Unidade profissional 1 concluída e validada: atendimento e acolhimento na unidade. Ao concluir as vinte unidades profissionais, o manifesto esperado terá 64
 aulas, 640 questões e 3.200 alternativas.
 
 ## Validações e gates
@@ -153,3 +153,6 @@ Ao final:
 ## Commits
 
 - `691d8acd06bdf991e4d138e9f531ac4d95635772` — matriz curricular oficial e estratégia de reutilização.
+- `0551fd4277389b908140b8914cdbd4591227c35a` — handoff editorial inicial.
+- `bd00678a30448e9eaa0125a986b349b0f2b4de7b` — Profissionais 1, atendimento e acolhimento.
+- `28d1024ed52d907be649084c6c558fe9d1bb8432` — cobertura atualizada para 40/59.
