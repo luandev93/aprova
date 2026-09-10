@@ -68,11 +68,19 @@ export function AppShell({ user, children }: { user: User; children: React.React
 
   useEffect(() => {
     if (!mobileOpen) return;
+
     function closeOnEscape(event: KeyboardEvent) {
       if (event.key === "Escape") setMobileOpen(false);
     }
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
     window.addEventListener("keydown", closeOnEscape);
-    return () => window.removeEventListener("keydown", closeOnEscape);
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", closeOnEscape);
+    };
   }, [mobileOpen]);
 
   function toggleSidebar() {
@@ -91,7 +99,14 @@ export function AppShell({ user, children }: { user: User; children: React.React
     <div className="app-shell">
       <header className="topbar">
         <div className="topbar-left">
-          <button type="button" className="sidebar-toggle icon-action" onClick={toggleSidebar} aria-label="Abrir ou recolher menu de navegação" title="Menu de navegação">
+          <button
+            type="button"
+            className="sidebar-toggle icon-action"
+            onClick={toggleSidebar}
+            aria-label="Abrir ou recolher menu de navegação"
+            aria-controls="app-sidebar"
+            title="Menu de navegação"
+          >
             <MenuIcon size={18} />
           </button>
           <Link href="/" aria-label="APROVA início">
@@ -109,7 +124,7 @@ export function AppShell({ user, children }: { user: User; children: React.React
       </header>
 
       <div className="shell-body">
-        <aside className={`sidebar${collapsed ? " collapsed" : ""}${mobileOpen ? " mobile-open" : ""}`}>
+        <aside id="app-sidebar" className={`sidebar${collapsed ? " collapsed" : ""}${mobileOpen ? " mobile-open" : ""}`}>
           <div className="sidebar-user">
             <div className="avatar avatar-small">{(user.email?.[0] ?? "A").toUpperCase()}</div>
             <div className="sidebar-user-copy"><strong>{user.displayName || "Aluno"}</strong><span>{user.email}</span></div>

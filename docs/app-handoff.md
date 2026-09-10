@@ -467,3 +467,33 @@ primeira camada; o módulo completo ainda não está pronto.
 - Manter API e WEB no mesmo contrato documentado.
 - Não transformar o Firebase em dono do domínio de assinatura/autorização.
 - Mudanças de produção devem usar o pipeline de release deliberado.
+
+
+## Correção do menu móvel — 2026-09-10
+
+A captura real em celular mostrou que o drawer ocupava espaço, mas exibia apenas
+avatar e ícones. A causa era a combinação dos breakpoints: a regra até 1000 px
+ocultava os textos, enquanto a regra até 650 px só os restaurava quando a
+preferência persistida do desktop estava no estado `collapsed`.
+
+A correção foi aplicada no componente compartilhado `AppShell` e no stylesheet
+global:
+
+- no celular, o drawer sempre abre expandido, independentemente da preferência
+  de recolhimento do desktop;
+- nome, e-mail e rótulos de Meu Perfil, Página Inicial, Cursos, Matérias e
+  Simulados permanecem visíveis;
+- largura responsiva limitada a `min(86vw, 320px)`;
+- rolagem vertical própria em telas baixas;
+- menu fechado usa `visibility: hidden` e `pointer-events: none`, impedindo
+  interação acidental com links fora da tela;
+- a página ao fundo não rola enquanto o drawer está aberto;
+- fechamento por toque no backdrop, mudança de rota e tecla Escape foi
+  preservado;
+- o comportamento recolhível do desktop não foi alterado.
+
+Commits: `9c5e96b`, `119faa2` e `3245605`. A alteração está versionada na
+branch canônica, mas ainda não foi publicada. Deploy continua sendo uma etapa
+manual e deliberada.
+
+Validação deste corte: auditoria estática estrita do componente e do CSS sem achados, chaves do stylesheet balanceadas e contratos móvel/desktop confirmados. `npm run lint` e `npm run build` não foram executados porque esta sessão não possui checkout completo nem dependências do frontend; permanecem obrigatórios antes do próximo release.
