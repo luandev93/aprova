@@ -21,6 +21,7 @@ func main() {
 	replace := flag.Bool("replace", false, "replace an existing course with the same slug")
 	dryRun := flag.Bool("dry-run", false, "validate the manifest without writing to PostgreSQL")
 	databaseURL := flag.String("database-url", os.Getenv("DATABASE_URL"), "PostgreSQL connection URL (default: DATABASE_URL)")
+	timeout := flag.Duration("timeout", 20*time.Minute, "deadline for the whole import (raise this when connecting through a slow tunnel)")
 	flag.Parse()
 
 	if *filePath == "" {
@@ -64,7 +65,7 @@ func main() {
 		log.Fatal("DATABASE_URL is required unless -dry-run is used")
 	}
 
-	ctx, cancel := context.WithTimeout(context.Background(), 2*time.Minute)
+	ctx, cancel := context.WithTimeout(context.Background(), *timeout)
 	defer cancel()
 
 	pool, err := pgxpool.New(ctx, *databaseURL)
