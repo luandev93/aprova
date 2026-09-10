@@ -200,7 +200,7 @@
         {
           "position": 4,
           "title": "Realização de curativos e cuidados com feridas",
-          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
           "staging_file": "tecnico-enfermagem-profissionais-04-curativos-feridas.json"
         },
         {
@@ -393,10 +393,10 @@
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
     "total_topics": 59,
-    "covered_topics": 42,
-    "pending_topics": 17,
+    "covered_topics": 43,
+    "pending_topics": 16,
     "covered_by_full_reuse": 39,
-    "covered_by_new_staging": 3,
+    "covered_by_new_staging": 4,
     "expected_final_lessons": 64,
     "expected_final_questions": 640,
     "rule": "A cobertura mede tópicos do edital. Português possui 9 tópicos oficiais atendidos por 14 aulas granulares já existentes; Informática e Saúde Pública possuem 15 cada; Conhecimentos Profissionais exige 20 aulas novas."
