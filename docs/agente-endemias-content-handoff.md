@@ -175,4 +175,6 @@ Smoke test estrutural executado em 10/09/2026:
 
 O arquivo de saída não foi versionado neste corte: primeiro deve ocorrer a auditoria independente da seção 8. Depois das correções, executar o gerador e validar a saída com `content-import --dry-run` em ambiente com Go disponível.
 
+O manifesto usa `module_slug=ace`. O importador não cria módulos: antes de uma importação controlada, confirmar que o módulo `ace` existe e está inativo no banco-alvo; se não existir, criá-lo pelo fluxo administrativo/migração apropriado, sem publicar o curso. Nesta sessão, a validação Go do importador não foi executada porque o ambiente local não possui o binário `go`; isso permanece um gate obrigatório, não um resultado presumido.
+
 A comparação remota realizada em 10/09/2026 mostrou que esta branch editorial divergiu da branch canônica: contém os commits de ACE, mas também está atrás de mudanças posteriores da aplicação. Portanto, a integração deve partir da cabeça mais recente de `claude/aprova-app-structure-build-sjjy5p`, trazendo os commits editoriais de ACE de forma controlada. Não substituir a canônica pela branch editorial, não usar force push e executar a suíte antirregressão completa depois da integração.
