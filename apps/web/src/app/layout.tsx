@@ -5,6 +5,7 @@ import "./globals.css";
 import { AuthProvider } from "@/components/auth-provider";
 import { ThemeProvider } from "@/components/theme-provider";
 import { ServiceWorker } from "@/components/service-worker";
+import { StudyTimeTracker } from "@/components/study-time-tracker";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
@@ -20,7 +21,7 @@ export const viewport: Viewport = { themeColor: "#0b4f9c", width: "device-width"
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="pt-BR" className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
-      <body><ThemeProvider><AuthProvider><ServiceWorker />{children}</AuthProvider></ThemeProvider></body>
+      <body><ThemeProvider><AuthProvider><ServiceWorker /><StudyTimeTracker />{children}</AuthProvider></ThemeProvider></body>
     </html>
   );
 }

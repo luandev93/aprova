@@ -31,6 +31,8 @@ export type SubjectProgress = {
   correct_answers: number; wrong_answers: number;
 };
 export type Preferences = { theme: "system" | "light" | "dark"; avatar_url: string };
+export type StudyTimeDay = { date: string; seconds: number };
+export type StudyTime = { total_seconds: number; by_day: StudyTimeDay[] };
 export type TopicPerformanceItem = { subject_title: string; topic_title: string; count: number };
 export type TopicPerformance = { correct: TopicPerformanceItem[]; wrong: TopicPerformanceItem[] };
 
@@ -72,6 +74,10 @@ export const completeLesson = (lessonId: string) => request<{ completed: boolean
 export const uncompleteLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "DELETE" });
 /** Clears only this lesson's answered questions — narrower than resetAllAnswers, which wipes the whole account. */
 export const resetLessonAnswers = (lessonId: string) => request<{ attempts_deleted: number }>(`/api/student/lessons/${lessonId}/answers`, { method: "DELETE" });
+export const getStudyTime = () => request<StudyTime>("/api/student/study-time");
+/** Sends an accumulated chunk of active-study seconds (see components/study-time-tracker.tsx). Best-effort: a failed heartbeat just loses that chunk, nothing to retry or surface to the student. */
+export const sendStudyHeartbeat = (seconds: number) =>
+  request<{ ok: boolean }>("/api/student/study-time/heartbeat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ seconds }) });
 export const getPreferences = () => request<Preferences>("/api/student/preferences");
 export const savePreferences = (input: Preferences) => request<Preferences>("/api/student/preferences", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(input) });
 

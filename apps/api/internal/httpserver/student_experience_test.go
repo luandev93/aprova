@@ -205,3 +205,57 @@ func seedExtraLessonWithAttempt(t *testing.T, pool *pgxpool.Pool, fx studyFixtur
 	}
 	return lessonID
 }
+
+// TestStudyTimeHeartbeatAccumulatesAndRejectsOutOfRange covers the study
+// time tracker's server side: heartbeats accumulate into today's row, the
+// total sums across days, and an implausible single-call value (the client
+// only ever flushes up to ~30s at a time) is rejected rather than silently
+// accepted.
+func TestStudyTimeHeartbeatAccumulatesAndRejectsOutOfRange(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+	pid := os.Getpid()
+
+	firebaseUID := fmt.Sprintf("study-time-uid-%d", pid)
+	var userID uuid.UUID
+	if err := pool.QueryRow(ctx, `INSERT INTO users (firebase_uid, email) VALUES ($1, $2) RETURNING id`,
+		firebaseUID, fmt.Sprintf("study-time-%d@example.com", pid)).Scan(&userID); err != nil {
+		t.Fatalf("seed user: %v", err)
+	}
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM users WHERE id = $1`, userID) })
+
+	router := studentExperienceRouter(pool)
+
+	code, out := doAuthedJSONAs(t, router, firebaseUID, http.MethodPost, "/study-time/heartbeat", map[string]any{"seconds": 25})
+	if code != http.StatusOK || out["ok"] != true {
+		t.Fatalf("heartbeat 1: want 200/ok, got %d %v", code, out)
+	}
+	code, out = doAuthedJSONAs(t, router, firebaseUID, http.MethodPost, "/study-time/heartbeat", map[string]any{"seconds": 30})
+	if code != http.StatusOK || out["ok"] != true {
+		t.Fatalf("heartbeat 2: want 200/ok, got %d %v", code, out)
+	}
+
+	code, out = doAuthedJSONAs(t, router, firebaseUID, http.MethodPost, "/study-time/heartbeat", map[string]any{"seconds": 200})
+	if code != http.StatusBadRequest {
+		t.Fatalf("out-of-range heartbeat: want 400, got %d %v", code, out)
+	}
+	code, out = doAuthedJSONAs(t, router, firebaseUID, http.MethodPost, "/study-time/heartbeat", map[string]any{"seconds": 0})
+	if code != http.StatusBadRequest {
+		t.Fatalf("zero-second heartbeat: want 400, got %d %v", code, out)
+	}
+
+	code, out = doAuthedJSONAs(t, router, firebaseUID, http.MethodGet, "/study-time", nil)
+	if code != http.StatusOK {
+		t.Fatalf("get study time: want 200, got %d (%v)", code, out)
+	}
+	if out["total_seconds"] != 55.0 {
+		t.Fatalf("want total_seconds: 55, got %v", out["total_seconds"])
+	}
+	byDay, _ := out["by_day"].([]any)
+	if len(byDay) != 1 {
+		t.Fatalf("want 1 day recorded, got %d (%v)", len(byDay), byDay)
+	}
+	if byDay[0].(map[string]any)["seconds"] != 55.0 {
+		t.Fatalf("want today's row at 55 seconds, got %v", byDay[0])
+	}
+}

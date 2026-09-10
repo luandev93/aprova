@@ -12,7 +12,35 @@ import { apiFetch } from "@/lib/api";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { useTheme } from "@/components/theme-provider";
 import { toUserMessage } from "@/lib/errors";
-import { getTopicPerformance, type TopicPerformance } from "@/lib/student-api";
+import { getStudyTime, getTopicPerformance, type StudyTime, type TopicPerformance } from "@/lib/student-api";
+
+function formatDuration(totalSeconds: number) {
+  const hours = Math.floor(totalSeconds / 3600);
+  const minutes = Math.floor((totalSeconds % 3600) / 60);
+  if (hours === 0 && minutes === 0) return "menos de 1 min";
+  if (hours === 0) return `${minutes} min`;
+  return `${hours}h ${minutes}min`;
+}
+
+/**
+ * Last 7 calendar dates (oldest first), each paired with its recorded
+ * seconds (0 when the day has no row at all). Built in UTC to match
+ * study_date, which the backend stamps with Postgres's CURRENT_DATE — doing
+ * this in the browser's local time could shift the key by a day and miss
+ * the lookup depending on the viewer's timezone and time of day.
+ */
+function lastSevenDays(byDay: StudyTime["by_day"]) {
+  const seconds = new Map(byDay.map((d) => [d.date, d.seconds]));
+  const days: { date: string; label: string; seconds: number }[] = [];
+  const now = new Date();
+  for (let i = 6; i >= 0; i--) {
+    const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - i));
+    const date = d.toISOString().slice(0, 10);
+    const label = d.toLocaleDateString("pt-BR", { weekday: "short", timeZone: "UTC" }).replace(".", "");
+    days.push({ date, label, seconds: seconds.get(date) ?? 0 });
+  }
+  return days;
+}
 
 export default function ProfilePage() {
   const { user, loading } = useAuth();
@@ -25,6 +53,7 @@ export default function ProfilePage() {
   const [topicPerformance, setTopicPerformance] = useState<TopicPerformance>({ correct: [], wrong: [] });
   const [performanceLoading, setPerformanceLoading] = useState(true);
   const [performanceError, setPerformanceError] = useState("");
+  const [studyTime, setStudyTime] = useState<StudyTime | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
   const [currentPassword, setCurrentPassword] = useState("");
@@ -66,6 +95,17 @@ export default function ProfilePage() {
       .finally(() => {
         if (active) setPerformanceLoading(false);
       });
+    return () => {
+      active = false;
+    };
+  }, [user]);
+
+  useEffect(() => {
+    if (!user) return;
+    let active = true;
+    getStudyTime().then((data) => {
+      if (active) setStudyTime(data);
+    }).catch(() => undefined);
     return () => {
       active = false;
     };
@@ -185,6 +225,38 @@ export default function ProfilePage() {
             tone="wrong"
           />
         </div>
+      )}
+
+      {studyTime && (
+        <section className="panel" style={{ marginTop: 20 }}>
+          <div className="panel-title">
+            <h2>Tempo de estudo</h2>
+            <span>{formatDuration(studyTime.total_seconds)} no total</span>
+          </div>
+          {(() => {
+            const days = lastSevenDays(studyTime.by_day);
+            const max = Math.max(...days.map((d) => d.seconds), 1);
+            return (
+              <div style={{ display: "flex", alignItems: "flex-end", gap: 10, height: 90, marginTop: 6 }}>
+                {days.map((d) => (
+                  <div key={d.date} style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", gap: 6, height: "100%", justifyContent: "flex-end" }}>
+                    <div
+                      title={`${d.label}: ${formatDuration(d.seconds)}`}
+                      style={{
+                        width: "100%",
+                        maxWidth: 28,
+                        height: `${Math.max(4, (d.seconds / max) * 64)}px`,
+                        borderRadius: 6,
+                        background: d.seconds > 0 ? "var(--primary)" : "var(--primary-soft)",
+                      }}
+                    />
+                    <span style={{ fontSize: 10, color: "var(--muted)", textTransform: "capitalize" }}>{d.label}</span>
+                  </div>
+                ))}
+              </div>
+            );
+          })()}
+        </section>
       )}
 
       <div className="dashboard-grid" style={{ marginTop: 20 }}>

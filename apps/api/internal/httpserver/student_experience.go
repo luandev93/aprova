@@ -1,6 +1,7 @@
 package httpserver
 
 import (
+	"encoding/json"
 	"io"
 	"net/http"
 	"strings"
@@ -463,6 +464,93 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 			return
 		}
 		writeJSON(w, http.StatusOK, map[string]bool{"uploaded": true})
+	})
+
+	// The client flushes accumulated active-study seconds roughly every 30s,
+	// only while the tab is visible and the student has interacted recently
+	// (see components/study-time-tracker.tsx) — this just persists the
+	// running total per calendar day, it doesn't decide what counts as
+	// "studying".
+	r.Post("/study-time/heartbeat", func(w http.ResponseWriter, req *http.Request) {
+		user, ok := auth.UserFromContext(req.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
+		var input struct {
+			Seconds int `json:"seconds"`
+		}
+		if err := json.NewDecoder(req.Body).Decode(&input); err != nil {
+			writeError(w, http.StatusBadRequest, "invalid body")
+			return
+		}
+		// Clamped defensively against a buggy or malicious client claiming an
+		// implausibly large chunk in one call — the client's own heartbeat
+		// interval is 30s, so anything past double that is rejected outright
+		// rather than silently truncated.
+		if input.Seconds < 1 || input.Seconds > 60 {
+			writeError(w, http.StatusBadRequest, "seconds must be between 1 and 60")
+			return
+		}
+		var userID uuid.UUID
+		if err := pool.QueryRow(req.Context(), "SELECT id FROM users WHERE firebase_uid=$1", user.UID).Scan(&userID); err != nil {
+			writeError(w, http.StatusInternalServerError, "get user")
+			return
+		}
+		if _, err := pool.Exec(req.Context(), `
+			INSERT INTO user_study_time (user_id, study_date, seconds)
+			VALUES ($1, CURRENT_DATE, $2)
+			ON CONFLICT (user_id, study_date) DO UPDATE SET seconds = user_study_time.seconds + EXCLUDED.seconds, updated_at = now()
+		`, userID, input.Seconds); err != nil {
+			writeError(w, http.StatusInternalServerError, "record study time")
+			return
+		}
+		writeJSON(w, http.StatusOK, map[string]bool{"ok": true})
+	})
+	r.Get("/study-time", func(w http.ResponseWriter, req *http.Request) {
+		user, ok := auth.UserFromContext(req.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
+		rows, err := pool.Query(req.Context(), `
+			SELECT ust.study_date::text, ust.seconds
+			FROM user_study_time ust
+			JOIN users u ON u.id = ust.user_id
+			WHERE u.firebase_uid = $1 AND ust.study_date >= CURRENT_DATE - INTERVAL '29 days'
+			ORDER BY ust.study_date ASC`, user.UID)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "list study time")
+			return
+		}
+		defer rows.Close()
+		type studyTimeDay struct {
+			Date    string `json:"date"`
+			Seconds int    `json:"seconds"`
+		}
+		byDay := make([]studyTimeDay, 0)
+		for rows.Next() {
+			var d studyTimeDay
+			if err := rows.Scan(&d.Date, &d.Seconds); err != nil {
+				writeError(w, http.StatusInternalServerError, "decode study time")
+				return
+			}
+			byDay = append(byDay, d)
+		}
+		if err := rows.Err(); err != nil {
+			writeError(w, http.StatusInternalServerError, "iterate study time")
+			return
+		}
+		var total int
+		if err := pool.QueryRow(req.Context(), `
+			SELECT COALESCE(SUM(ust.seconds), 0)
+			FROM user_study_time ust
+			JOIN users u ON u.id = ust.user_id
+			WHERE u.firebase_uid = $1`, user.UID).Scan(&total); err != nil {
+			writeError(w, http.StatusInternalServerError, "sum study time")
+			return
+		}
+		writeJSON(w, http.StatusOK, map[string]any{"total_seconds": total, "by_day": byDay})
 	})
 	return r
 }
