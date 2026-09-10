@@ -80,7 +80,7 @@ Arquivos principais:
 - `content/tools/build-enfermeiro-manifest.mjs` — gerador reproduzível;
 - `docs/enfermeiro-content-handoff.md` — auditoria, integração e critérios de aceite.
 
-Antes da publicação ainda são obrigatórios: revisão clínica humana, dry-run real do importador Go após integração na branch canônica, testes de backend e frontend, criação/validação do módulo `enfermeiro`, pesos 10/10/15/15 e autorização expressa.
+Antes da publicação ainda são obrigatórios: auditoria técnica independente por outra IA, com conferência integral das aulas e questões contra fontes oficiais atuais e registro dos achados; dry-run real do importador Go após integração na branch canônica; testes de backend e frontend; criação/validação do módulo `enfermeiro`; pesos 10/10/15/15; e autorização expressa.
 
 ### Critério de conclusão do módulo ACS
 
