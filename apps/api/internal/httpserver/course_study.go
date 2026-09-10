@@ -14,6 +14,12 @@ import (
 
 type studyCourseResponse struct {
 	ID uuid.UUID `json:"id"`; Title string `json:"title"`; Slug string `json:"slug"`; Description string `json:"description"`; Subjects []studySubject `json:"subjects"`
+	// OfficialTopics counts curriculum_topics rows with priority = 'OFICIAL'
+	// (top-level only, not the finer-grained tags derived from question
+	// topic_tags) — the topics expressly named in the edital's own matrix,
+	// as opposed to complementary content kept for study but outside its
+	// literal text. Shown as a trust/coverage signal on the course page.
+	OfficialTopics int `json:"official_topics"`
 }
 type studySubject struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; Lessons []studyLesson `json:"lessons"` }
 type studyLesson struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; ContentMarkdown string `json:"content_markdown"`; Completed bool `json:"completed"`; Questions []studyQuestion `json:"questions"` }
@@ -136,7 +142,13 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			}
 			(*qs)[qi].Options=append((*qs)[qi].Options, studyQuestionOption{ID: optionID, Body: optionBody, Position: optionPosition})
 		}
-		if err := rows.Err(); err != nil { writeError(w, http.StatusInternalServerError, "iterate course content"); return }; if out.Subjects == nil { out.Subjects=[]studySubject{} }; writeJSON(w, http.StatusOK, out)
+		if err := rows.Err(); err != nil { writeError(w, http.StatusInternalServerError, "iterate course content"); return }; if out.Subjects == nil { out.Subjects=[]studySubject{} }
+		if err := pool.QueryRow(r.Context(), `
+			SELECT COUNT(*) FROM curriculum_topics ct
+			JOIN subjects s ON s.id = ct.subject_id
+			WHERE s.course_id = $1 AND ct.parent_id IS NULL AND ct.priority = 'OFICIAL'
+		`, courseID).Scan(&out.OfficialTopics); err != nil { writeError(w, http.StatusInternalServerError, "count official topics"); return }
+		writeJSON(w, http.StatusOK, out)
 	})
 
 	r.Post("/{courseID}/questions/{questionID}/answer", func(w http.ResponseWriter, r *http.Request) {

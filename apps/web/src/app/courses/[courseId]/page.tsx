@@ -6,7 +6,7 @@ import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
 import { ConfirmDialog } from "@/components/confirm-dialog";
 import { LoadingScreen } from "@/components/loading-screen";
-import { CheckIcon, ChevronRightIcon, RotateIcon } from "@/components/icons";
+import { AwardIcon, CheckIcon, ChevronRightIcon, RotateIcon } from "@/components/icons";
 import { QuestionCarousel } from "@/components/question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { SubjectIcon } from "@/components/subject-icon";
@@ -217,6 +217,25 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
         <p className="eyebrow" style={{ color: "var(--primary)", marginTop: 18 }}>Sala de estudo</p>
         <h1 style={{ fontSize: 32, fontWeight: 900, margin: "5px 0" }}>{course.title}</h1>
         <p style={{ fontSize: 13, color: "var(--muted)", maxWidth: 820 }}>{course.description}</p>
+        {course.official_topics > 0 && (
+          <span
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: 6,
+              marginTop: 10,
+              padding: "5px 11px",
+              borderRadius: 999,
+              fontSize: 11.5,
+              fontWeight: 700,
+              color: "var(--primary)",
+              background: "var(--primary-soft)",
+            }}
+          >
+            <AwardIcon size={13} />
+            {course.official_topics} tópicos mapeados 1:1 com o edital oficial
+          </span>
+        )}
       </div>
 
       {course.subjects.length === 0 ? (
