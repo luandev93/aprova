@@ -314,19 +314,19 @@
         {
           "position": 10,
           "title": "Monitoramento de imóveis e locais previamente identificados como áreas de risco",
-          "status": "PENDING",
+          "status": "COMPLETED",
           "staging_file": "content/staging/ace-profissionais-10-monitoramento-areas-risco.json"
         },
         {
           "position": 11,
           "title": "Registro das visitas, inspeções, focos encontrados e medidas adotadas",
-          "status": "PENDING",
+          "status": "COMPLETED",
           "staging_file": "content/staging/ace-profissionais-11-registro-visitas-medidas.json"
         },
         {
           "position": 12,
           "title": "Preenchimento e atualização de formulários e sistemas de informação de vigilância em saúde",
-          "status": "PENDING",
+          "status": "COMPLETED",
           "staging_file": "content/staging/ace-profissionais-12-formularios-sistemas-vigilancia.json"
         },
         {
@@ -470,8 +470,8 @@
   "coverage": {
     "total_topics": 64,
     "reused_topics": 44,
-    "new_topics_completed": 9,
-    "new_topics_pending": 11,
+    "new_topics_completed": 12,
+    "new_topics_pending": 8,
     "exam_weight_covered_by_reuse_percent": 70
   },
   "publication": {
