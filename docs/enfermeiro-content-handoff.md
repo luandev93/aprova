@@ -228,7 +228,7 @@ Executada diretamente sobre os 20 arquivos de staging em 09/09/2026:
 - dificuldade consolidada: 60 fáceis, 80 médias e 60 difíceis;
 - nenhuma falha estrutural encontrada.
 
-Esta auditoria valida estrutura editorial, não substitui revisão clínica cruzada nem autoriza importação/publicação.
+Esta auditoria valida a estrutura editorial, mas não substitui a auditoria técnica independente por outra IA nem autoriza importação/publicação.
 
 
 ## Handoff de implementação — curso Enfermeiro (10/09/2026)
@@ -270,7 +270,7 @@ Executada sobre as 57 unidades que compõem o manifesto:
 - 98 referências normativas/editoriais;
 - nenhum erro estrutural detectado no manifesto gerado.
 
-A auditoria automatizada não substitui a revisão clínica humana. Antes da publicação, um enfermeiro ou revisor técnico qualificado deve revisar recomendações clínicas, calendários, doses, contraindicações, fluxos e normas que possam ter mudado.
+Antes da publicação, outra IA deverá executar uma auditoria técnica independente de todas as aulas e questões. A revisão deve confrontar recomendações clínicas, calendários, doses, contraindicações, procedimentos, fluxos e normas com fontes oficiais atuais; registrar arquivo, questão, achado, fonte, correção e resultado; bloquear qualquer item sem confirmação; e repetir as validações estruturais após as correções. A aprovação não pode ser feita apenas por amostragem nem por confiança no conteúdo existente.
 
 ### Commits finais desta fase
 
@@ -299,7 +299,7 @@ A auditoria automatizada não substitui a revisão clínica humana. Antes da pub
 
 ### Critérios de aceite antes de publicar
 
-- revisão clínica/editorial cruzada concluída e registrada;
+- auditoria técnica independente por outra IA concluída e registrada, com confronto integral contra fontes oficiais atuais;
 - manifesto regenerável e dry-run real aprovado pelo importador Go;
 - testes Go, lint e build do frontend aprovados;
 - módulo `enfermeiro` e pesos 10/10/15/15 validados;
