@@ -1,95 +1,111 @@
 # APROVA — Importação em lote de conteúdo
 
-O APROVA possui um importador operacional para carregar uma árvore completa de conteúdo:
+O APROVA possui um importador transacional para carregar:
 
-`curso → disciplinas → aulas → teoria → questões → alternativas A-E`
+`curso → disciplinas → tópicos do edital → aulas → questões → alternativas A–E`
 
-O importador é um comando separado e não um endpoint HTTP. Isso evita conceder poder de escrita em massa a qualquer sessão autenticada e mantém a carga de produção como uma operação explícita.
+O importador é um CLI, não um endpoint HTTP. Importações continuam explícitas e exigem acesso privado ao PostgreSQL.
 
-## Formato do manifesto — schema_version 2
+## Formato recomendado — schema_version 3
 
-A versão 2 adiciona a entidade pedagógica `lesson` (aula) entre disciplina e questões. A teoria fica em `content_markdown`, sem sobrecarregar `questions.explanation`.
+O schema v3 acrescenta taxonomia, proveniência editorial, dificuldade e revisão, mantendo leitura dos schemas v1 e v2.
 
 ```json
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "course": {
     "title": "Nome do curso",
     "slug": "nome-do-curso",
-    "description": "Descrição do curso",
-    "is_published": false
+    "description": "Descrição",
+    "is_published": false,
+    "module_slug": "slug-do-modulo"
   },
-  "subjects": [
-    {
-      "title": "Disciplina",
+  "subjects": [{
+    "title": "Disciplina",
+    "position": 1,
+    "topics": [
+      {"key": "edital-01", "title": "Tópico exato do edital", "position": 1},
+      {"key": "edital-01-subtopico", "parent_key": "edital-01", "title": "Subtópico", "position": 2}
+    ],
+    "lessons": [{
+      "title": "Aula 01 — Título",
       "position": 1,
-      "lessons": [
-        {
-          "title": "Aula 01 — Introdução",
-          "position": 1,
-          "content_markdown": "# Teoria\n\nConteúdo completo da aula.",
-          "questions": [
-            {
-              "statement": "Enunciado",
-              "explanation": "Comentário completo do gabarito.",
-              "options": [
-                {"body": "Alternativa A", "is_correct": false, "position": 1},
-                {"body": "Alternativa B", "is_correct": false, "position": 2},
-                {"body": "Alternativa C", "is_correct": true, "position": 3},
-                {"body": "Alternativa D", "is_correct": false, "position": 4},
-                {"body": "Alternativa E", "is_correct": false, "position": 5}
-              ]
-            }
-          ]
-        }
-      ]
-    }
-  ]
+      "content_markdown": "# Teoria\n\nConteúdo completo.",
+      "topic_keys": ["edital-01"],
+      "questions": [{
+        "statement": "Enunciado",
+        "explanation": "Comentário pedagógico.",
+        "source": {"source_type": "INEDITA_APROVA_VALIDADA"},
+        "difficulty": "MEDIO",
+        "review_status": "VALIDADA",
+        "topic_keys": ["edital-01", "edital-01-subtopico"],
+        "options": [
+          {"body": "A", "is_correct": false, "position": 1},
+          {"body": "B", "is_correct": false, "position": 2},
+          {"body": "C", "is_correct": true, "position": 3},
+          {"body": "D", "is_correct": false, "position": 4},
+          {"body": "E", "is_correct": false, "position": 5}
+        ]
+      }]
+    }]
+  }]
 }
 ```
 
+## Valores controlados
+
+- `difficulty`: `FACIL`, `MEDIO`, `DIFICIL`.
+- `review_status`: `PENDENTE`, `VALIDADA`, `BLOQUEADA`.
+- `source_type`: `OFICIAL_IGEDUC`, `OFICIAL_OUTRA_BANCA`, `INEDITA_APROVA_VALIDADA`, `LEGADO_NAO_OFICIAL`.
+- Fontes não autorais precisam de `question_ref` ou `source_url`.
+- `topic_keys` de aulas e questões devem apontar para chaves declaradas na própria disciplina.
+
 ## Compatibilidade
 
-- `schema_version: 1` continua aceito para conteúdos legados sem aulas.
-- `schema_version: 2` é o formato recomendado para novos cursos.
-- Na versão 2, cada disciplina precisa de pelo menos uma aula, cada aula precisa de teoria não vazia e pelo menos uma questão.
+- v1: conteúdo legado com questões diretamente na disciplina.
+- v2: aulas e questões, sem taxonomia editorial.
+- v3: formato obrigatório para novos cursos e recomendado para evolução de conteúdo.
 
 ## Garantias
 
-- `schema_version` deve ser suportado pelo importador.
-- Curso, disciplinas, aulas e questões são validados antes de qualquer escrita.
-- Cada questão precisa de exatamente cinco alternativas, posições 1–5 e exatamente uma correta.
-- A ordem de disciplinas e aulas é explícita pelas posições e não depende da ordem acidental do arquivo.
-- O import é transacional: uma falha aborta toda a carga.
-- Sem `--replace`, um slug de curso já existente é recusado para evitar sobrescrita acidental.
-- Com `--replace`, o curso existente e toda a sua árvore dependente são substituídos em uma única transação.
-- O importador não altera os arquivos gerados pelo `sqlc`.
-- A teoria é armazenada em `lessons.content_markdown`; não é comprimida em `questions.explanation`.
+- Validação completa acontece antes da escrita.
+- Cada questão possui exatamente cinco alternativas, posições 1–5 e uma única correta.
+- Posições de disciplinas, tópicos e aulas são positivas e únicas no respectivo escopo.
+- Hierarquia de tópicos rejeita pais inexistentes, autorreferência e ciclos.
+- O import é atômico: qualquer falha desfaz a carga inteira.
+- Sem `--replace`, slug existente é recusado.
+- Com `--replace`, a árvore anterior é substituída em uma transação. Trate isso como ação destrutiva e faça backup.
+- `module_slug` é opcional, mas, quando informado, o módulo precisa existir antes da importação.
 
 ## Uso
 
-Validar somente:
+A partir de `apps/api`:
 
 ```bash
-go run ./cmd/content-import -file ./content/meu-curso.json -dry-run
+go run ./cmd/content-import \
+  -file ../../content/enfermeiro-trindade-pe-2026-v3.json \
+  -dry-run
 ```
 
-Importar:
+Importação real, somente em ambiente com acesso privado ao banco:
 
 ```bash
-DATABASE_URL='...' go run ./cmd/content-import -file ./content/meu-curso.json
+DATABASE_URL='...' go run ./cmd/content-import \
+  -file ../../content/enfermeiro-trindade-pe-2026-v3.json
 ```
 
-Substituir uma versão já existente pelo mesmo slug:
+Substituição deliberada:
 
 ```bash
-DATABASE_URL='...' go run ./cmd/content-import -file ./content/meu-curso.json -replace
+DATABASE_URL='...' go run ./cmd/content-import \
+  -file ../../content/enfermeiro-trindade-pe-2026-v3.json \
+  -replace
 ```
 
-Para produção, executar o comando de forma explícita em um ambiente que tenha acesso privado ao PostgreSQL (por exemplo, na VM `aprova-db`). Nunca colocar credenciais no manifesto ou no Git.
+Nunca versione a `DATABASE_URL` nem qualquer segredo.
 
-## Migração do banco
+## Banco e produção
 
-A versão 2 exige a migration `apps/api/db/migrations/000003_lessons.up.sql` antes de importar manifests com aulas. A migration cria `lessons` e `lesson_questions`, com exclusão em cascata para manter a árvore de conteúdo consistente.
+O schema v3 depende da taxonomia e proveniência criadas pelas migrations correspondentes (`curriculum_topics`, `question_sources`, `lesson_topics`, `question_topics` e colunas editoriais de `questions`). Antes de importar, confirme a versão real de produção e `dirty = false`.
 
-Como o Postgres de produção está deliberadamente fora do acesso público e as migrations históricas foram aplicadas manualmente, a aplicação da migration em produção continua sendo uma operação controlada no ambiente privado da VM.
+O Postgres de produção permanece privado. Gerar ou validar um manifesto não significa importá-lo; importar não significa publicar. Novos cursos devem entrar com `is_published: false` e só podem ser liberados após revisão editorial e autorização expressa.
