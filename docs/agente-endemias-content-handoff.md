@@ -156,3 +156,23 @@ No estado atual, o curso ACE não está importado nem publicado.
 O conteúdo programático está coberto em 64/64 tópicos: 44 reutilizados do ACS e 20 profissionais novos. O estado correto é `EDITORIAL_COMPLETE_PENDING_AI_AUDIT`.
 
 Antes da integração, outra IA deve executar a revisão independente definida na seção 8. Depois disso, gerar/validar o manifesto v3 e somente importar ou publicar mediante autorização expressa. Deploy e importação permanecem fora do escopo.
+
+
+## 13. Gerador do manifesto v3 e integração da branch
+
+Foi adicionado o gerador `content/tools/build-ace-manifest.mjs`. Ele reaproveita diretamente os stagings canônicos de Português, Informática e Saúde Pública e combina esses conteúdos com os 20 stagings profissionais de ACE, sem copiar arquivos de staging.
+
+Smoke test estrutural executado em 10/09/2026:
+
+- 4 disciplinas;
+- 64 aulas;
+- 571 nós de taxonomia, incluindo tópicos principais e subtópicos derivados das tags;
+- 640 questões;
+- 3.200 alternativas;
+- dificuldades presentes: `FACIL`, `MEDIO` e `DIFICIL`;
+- todas as questões com `review_status=VALIDADA`;
+- saída prevista: `content/agente-endemias-trindade-pe-2026-v3.json`.
+
+O arquivo de saída não foi versionado neste corte: primeiro deve ocorrer a auditoria independente da seção 8. Depois das correções, executar o gerador e validar a saída com `content-import --dry-run` em ambiente com Go disponível.
+
+A comparação remota realizada em 10/09/2026 mostrou que esta branch editorial divergiu da branch canônica: contém os commits de ACE, mas também está atrás de mudanças posteriores da aplicação. Portanto, a integração deve partir da cabeça mais recente de `claude/aprova-app-structure-build-sjjy5p`, trazendo os commits editoriais de ACE de forma controlada. Não substituir a canônica pela branch editorial, não usar force push e executar a suíte antirregressão completa depois da integração.
