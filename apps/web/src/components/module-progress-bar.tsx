@@ -6,6 +6,8 @@ function shortTitle(title: string) {
   const normalized = title.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   if (normalized.includes("portugues")) return "Português";
   if (normalized.includes("informatica")) return "Informática";
+  if (normalized.includes("legislacao")) return "Legislação em Saúde";
+  if (normalized.includes("enfermagem") || normalized.includes("enfermeiro")) return "Enfermagem";
   if (normalized.includes("agente comunitario") || normalized.includes("acs")) return "ACS";
   if (normalized.includes("saude publica")) return "Saúde Pública";
   return title;

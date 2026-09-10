@@ -41,3 +41,5 @@ export const LanguageIcon = (props: IconProps) => <Base {...props}><path d="M5 6
 export const ComputerCodeIcon = (props: IconProps) => <Base {...props}><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M9 8l-2 2 2 2M15 8l2 2-2 2"/></Base>;
 export const CommunityHealthIcon = (props: IconProps) => <Base {...props}><circle cx="8" cy="8" r="2.5"/><circle cx="16.5" cy="9" r="2"/><path d="M3.5 19a4.5 4.5 0 0 1 9 0M13 18a3.5 3.5 0 0 1 7 0"/><path d="M12 3v4M10 5h4"/></Base>;
 export const PublicHealthIcon = (props: IconProps) => <Base {...props}><path d="M12 3 5 6v5c0 4.6 2.9 8.1 7 10 4.1-1.9 7-5.4 7-10V6l-7-3Z"/><path d="M12 8v7M8.5 11.5h7"/></Base>;
+export const NursingIcon = (props: IconProps) => <Base {...props}><circle cx="12" cy="12" r="9"/><path d="M12 7.5v9M7.5 12h9"/></Base>;
+export const LegalScaleIcon = (props: IconProps) => <Base {...props}><path d="M12 3v14M7 21h10"/><path d="M4 7h16"/><path d="M4 7 2 11a2.4 2.4 0 0 0 4 0Z"/><path d="M20 7 18 11a2.4 2.4 0 0 0 4 0Z"/></Base>;

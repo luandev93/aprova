@@ -3,6 +3,8 @@ import {
   CommunityHealthIcon,
   ComputerCodeIcon,
   LanguageIcon,
+  LegalScaleIcon,
+  NursingIcon,
   PublicHealthIcon,
 } from "@/components/icons";
 
@@ -17,6 +19,10 @@ export function SubjectIcon({ title, size = 22 }: SubjectIconProps) {
   if (normalized.includes("portugues")) return <LanguageIcon size={size} />;
   if (normalized.includes("informatica")) return <ComputerCodeIcon size={size} />;
   if (normalized.includes("saude publica")) return <PublicHealthIcon size={size} />;
+  if (normalized.includes("legislacao")) return <LegalScaleIcon size={size} />;
+  if (normalized.includes("enfermagem") || normalized.includes("enfermeiro")) {
+    return <NursingIcon size={size} />;
+  }
   if (normalized.includes("agente comunitario") || normalized.includes("acs")) {
     return <CommunityHealthIcon size={size} />;
   }
