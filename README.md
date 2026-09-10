@@ -65,7 +65,7 @@ O módulo **não é considerado pronto** apenas porque uma disciplina ou um mani
 | Disciplina | Peso na prova | Estado editorial |
 |---|---:|---|
 | Língua Portuguesa | 10/50 | 14 tópicos, 14 aulas e 140 questões na primeira camada robusta; ampliação do banco ainda prevista |
-| Informática | 10/50 | 15/15 tópicos, 6 aulas e 60 questões na primeira camada; primeira camada integral concluída; ampliação e revisão ainda previstas |
+| Informática | 10/50 | 15/15 tópicos, 15 aulas e 150 questões na primeira camada robusta; ampliação e revisão ainda previstas |
 | Conhecimentos Profissionais — ACS | 15/50 | 20/20 tópicos, 20 aulas e 200 questões na primeira camada robusta; ampliação e revisão ainda previstas |
 | Saúde Pública | 15/50 | 15/15 tópicos, 15 aulas e 150 questões na primeira camada robusta; ampliação e revisão ainda previstas |
 
@@ -192,6 +192,7 @@ Firebase Auth → autenticação de usuários
 - Os 20 stagings exclusivos de ACE somam 20 aulas e 200 questões autorais validadas estruturalmente, com 1.000 alternativas e distribuição 30% fácil, 40% média e 30% difícil.
 - A matriz de ACE reaproveita Português, Informática e Saúde Pública do ACS, cobrindo 35 das 50 questões da prova; Conhecimentos Profissionais recebeu conteúdo próprio.
 - Estado de ACE: `EDITORIAL_COMPLETE_PENDING_AI_AUDIT`. A revisão independente por outra IA e a validação do manifesto v3 ainda antecedem qualquer importação.
+- O gerador `content/tools/build-ace-manifest.mjs` foi validado estruturalmente: produz 4 disciplinas, 64 aulas, 571 nós de taxonomia, 640 questões e 3.200 alternativas; a saída final só deve ser versionada após a auditoria independente.
 - Farmacêutico permanece pausado na branch editorial própria.
 
 ### Aplicação
