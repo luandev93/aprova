@@ -495,3 +495,5 @@ global:
 Commits: `9c5e96b`, `119faa2` e `3245605`. A alteração está versionada na
 branch canônica, mas ainda não foi publicada. Deploy continua sendo uma etapa
 manual e deliberada.
+
+Validação deste corte: auditoria estática estrita do componente e do CSS sem achados, chaves do stylesheet balanceadas e contratos móvel/desktop confirmados. `npm run lint` e `npm run build` não foram executados porque esta sessão não possui checkout completo nem dependências do frontend; permanecem obrigatórios antes do próximo release.
