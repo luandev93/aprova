@@ -111,11 +111,11 @@ autonomia do técnico.
 |---|---:|---:|---:|
 | Língua Portuguesa | 9 | 9 | 0 |
 | Informática | 15 | 15 | 0 |
-| Conhecimentos Profissionais | 20 | 4 | 16 |
+| Conhecimentos Profissionais | 20 | 5 | 15 |
 | Saúde Pública | 15 | 15 | 0 |
-| **Total** | **59** | **43** | **16** |
+| **Total** | **59** | **44** | **15** |
 
-Unidades profissionais 1–4 concluídas e validadas: atendimento e acolhimento; sinais vitais; administração segura de medicamentos; curativos e cuidados com feridas. Ao concluir as vinte unidades profissionais, o manifesto esperado terá 64
+Unidades profissionais 1–5 concluídas e validadas: atendimento e acolhimento; sinais vitais; medicamentos; curativos e feridas; preparação de materiais. Ao concluir as vinte unidades profissionais, o manifesto esperado terá 64
 aulas, 640 questões e 3.200 alternativas.
 
 ## Validações e gates
@@ -163,3 +163,5 @@ Ao final:
 - `8901d746dfb949c175d44904fbdba9a2616ebe76` — cobertura atualizada para 42/59.
 - `b360678e0668eab954bd9ce7da8152fcef4e9e4f` — Profissionais 4, curativos e cuidados com feridas.
 - `44cad43a4aa23fe8643e4dbbad6c08a4df092525` — cobertura atualizada para 43/59.
+- `fc5afe5920a39246126b6248e0b32b36ebf0a095` — Profissionais 5, preparação e organização de materiais.
+- `1d84716c5c54fd2b5bec05fab4beeef2e2ac1a23` — cobertura atualizada para 44/59.
