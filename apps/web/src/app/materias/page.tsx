@@ -4,21 +4,26 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
+import { ModuleSelector } from "@/components/module-selector";
 import { ChevronRightIcon } from "@/components/icons";
 import { SubjectIcon } from "@/components/subject-icon";
 import { getSubjectProgress, type SubjectProgress } from "@/lib/student-api";
+import { useSelectedModule } from "@/lib/use-selected-module";
 import { useAuth } from "@/components/auth-provider";
 import { toUserMessage } from "@/lib/errors";
 
 export default function SubjectsPage() {
   const { user, loading } = useAuth();
+  const { modules, selectedId, select, error: modulesError } = useSelectedModule();
   const [subjects, setSubjects] = useState<SubjectProgress[]>([]);
   const [error, setError] = useState("");
 
+  // Matérias are module-scoped — wait for a module to be selected instead
+  // of fetching an unscoped (all-modules-mixed) fallback.
   useEffect(() => {
-    if (!user) return;
-    getSubjectProgress().then(setSubjects).catch((err) => setError(toUserMessage(err)));
-  }, [user]);
+    if (!selectedId) return;
+    getSubjectProgress(selectedId).then(setSubjects).catch((err) => setError(toUserMessage(err)));
+  }, [selectedId]);
 
   if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para acessar suas matérias.</p>;
@@ -29,7 +34,8 @@ export default function SubjectsPage() {
       <h1 style={{ fontSize: 28, fontWeight: 800, margin: "6px 0" }}>Matérias</h1>
       <p style={{ fontSize: 13, color: "var(--muted)" }}>Estude uma matéria isoladamente, com aula e questões.</p>
     </div>
-    {error && <div className="notice" style={{ marginTop: 16 }}>{error}</div>}
+    <ModuleSelector modules={modules} selectedId={selectedId} onSelect={select} />
+    {(error || Boolean(modulesError)) && <div className="notice" style={{ marginTop: 16 }}>{modulesError ? toUserMessage(modulesError) : error}</div>}
     {subjects.length === 0 ? <div className="panel" style={{ marginTop: 20 }}>Nenhuma matéria disponível.</div> : <div className="course-grid" style={{ marginTop: 20 }}>{subjects.map((subject) => {
       const percentage = subject.total_lessons > 0 ? Math.round((subject.completed_lessons / subject.total_lessons) * 100) : 0;
       const answered = subject.correct_answers + subject.wrong_answers;

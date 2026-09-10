@@ -4,34 +4,40 @@ import Link from "next/link";
 import type { User } from "firebase/auth";
 import { useEffect, useState } from "react";
 import { AppShell } from "@/components/app-shell";
+import { ModuleSelector } from "@/components/module-selector";
 import { BookIcon, TargetIcon, TimerIcon } from "@/components/icons";
 import { ExamCountdown } from "@/components/exam-countdown";
 import { ModuleProgressBar } from "@/components/module-progress-bar";
 import { AnswerBalanceBar } from "@/components/answer-balance-bar";
-import { apiFetch } from "@/lib/api";
 import { getDashboard, getSubjectProgress, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
+import { useSelectedModule } from "@/lib/use-selected-module";
 import { toUserMessage } from "@/lib/errors";
 
-type StudentModule = { id: string; name: string; slug: string; exam_date: string | null; courses: { id: string; title: string; description: string }[] };
-
 export function Dashboard({ user }: { user: User }) {
+  const { modules, selectedId, select, loading: modulesLoading, error: modulesError } = useSelectedModule();
   const [stats, setStats] = useState<DashboardStats | null>(null);
   const [subjects, setSubjects] = useState<SubjectProgress[]>([]);
-  const [modules, setModules] = useState<StudentModule[]>([]);
   const [error, setError] = useState<string | null>(null);
 
+  // Clears the previous module's stats the instant the selection changes,
+  // adjusted during render (React's documented pattern, same as
+  // app-shell.tsx's sidebar reset) instead of an effect, so stale data
+  // never flashes while the new module's fetch is in flight.
+  const [renderedSelectedId, setRenderedSelectedId] = useState(selectedId);
+  if (selectedId !== renderedSelectedId) {
+    setRenderedSelectedId(selectedId);
+    setStats(null);
+    setSubjects([]);
+  }
+
+  // Dashboard/progress are module-scoped — wait for a module to be
+  // selected instead of fetching an unscoped (all-modules-mixed) fallback.
   useEffect(() => {
-    Promise.all([
-      getDashboard(),
-      getSubjectProgress(),
-      apiFetch("/api/student/modules").then(async (res) => {
-        if (!res.ok) throw new Error(`request failed: ${res.status}`);
-        return res.json() as Promise<StudentModule[]>;
-      }),
-    ])
-      .then(([d, p, m]) => { setStats(d); setSubjects(p); setModules(m); })
+    if (!selectedId) return;
+    Promise.all([getDashboard(selectedId), getSubjectProgress(selectedId)])
+      .then(([d, p]) => { setStats(d); setSubjects(p); })
       .catch((err) => setError(toUserMessage(err)));
-  }, []);
+  }, [selectedId]);
 
   return <AppShell user={user}>
     <section className="hero">
@@ -40,12 +46,19 @@ export function Dashboard({ user }: { user: User }) {
       <p>Entre em um módulo para acessar o curso, as aulas e as questões.</p>
     </section>
 
-    {error && <div className="notice" style={{ marginTop: 16 }}>{error}</div>}
+    {(error || Boolean(modulesError)) && <div className="notice" style={{ marginTop: 16 }}>{modulesError ? toUserMessage(modulesError) : error}</div>}
 
     <section style={{ marginTop: 20 }}>
       <div className="panel-title"><h2>Módulos disponíveis</h2><span>{modules.length}</span></div>
-      {modules.length === 0 ? <div className="panel">Nenhum módulo liberado para sua conta.</div> : <div className="course-grid">{modules.map((module) => <Link key={module.id} href={`/modulos/${module.slug}`} className="course-card"><div className="course-icon"><BookIcon size={22}/></div><h3>{module.name}</h3><p>{module.courses.length === 1 ? module.courses[0].title : `${module.courses.length} cursos disponíveis`}</p>{module.exam_date && <div className="stat-help" style={{ marginTop: 10 }}>Prova: {module.exam_date.split("-").reverse().join("/")}</div>}<div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Acessar módulo <span>→</span></div></Link>)}</div>}
+      {!modulesLoading && modules.length === 0 ? <div className="panel">Nenhum módulo liberado para sua conta.</div> : <div className="course-grid">{modules.map((module) => <Link key={module.id} href={`/modulos/${module.slug}`} className="course-card"><div className="course-icon"><BookIcon size={22}/></div><h3>{module.name}</h3><p>{module.courses.length === 1 ? module.courses[0].title : `${module.courses.length} cursos disponíveis`}</p>{module.exam_date && <div className="stat-help" style={{ marginTop: 10 }}>Prova: {module.exam_date.split("-").reverse().join("/")}</div>}<div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Acessar módulo <span>→</span></div></Link>)}</div>}
     </section>
+
+    {modules.length > 1 && (
+      <>
+        <p className="stat-help" style={{ marginTop: 20 }}>Mostrando progresso de:</p>
+        <ModuleSelector modules={modules} selectedId={selectedId} onSelect={select} />
+      </>
+    )}
 
     <section className="dashboard-grid">
       <ModuleProgressBar subjects={subjects} />

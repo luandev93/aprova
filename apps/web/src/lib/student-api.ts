@@ -67,8 +67,11 @@ export const getMe = () => request<Me>("/api/me");
 export const getCourses = () => request<Course[]>("/api/courses");
 export const getStudyCourse = (courseId: string) => request<StudyCourse>(`/api/courses/${courseId}`);
 export const submitStudyAnswer = (courseId: string, questionId: string, optionPosition: number) => request<StudyAnswer>(`/api/courses/${courseId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
-export const getDashboard = () => request<DashboardStats>("/api/student/dashboard");
-export const getSubjectProgress = () => request<SubjectProgress[]>("/api/student/progress");
+// moduleId scopes the figures to one module — an account with more than one
+// module must always pass it (see components/module-selector.tsx), or
+// lesson/question totals and exam dates get summed/mixed across modules.
+export const getDashboard = (moduleId?: string) => request<DashboardStats>(`/api/student/dashboard${moduleId ? `?module_id=${moduleId}` : ""}`);
+export const getSubjectProgress = (moduleId?: string) => request<SubjectProgress[]>(`/api/student/progress${moduleId ? `?module_id=${moduleId}` : ""}`);
 export const getTopicPerformance = () => request<TopicPerformance>("/api/student/progress/topics");
 export const completeLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "PUT" });
 export const uncompleteLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "DELETE" });

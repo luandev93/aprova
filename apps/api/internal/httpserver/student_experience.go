@@ -69,9 +69,24 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 			writeError(w, http.StatusUnauthorized, "unauthenticated")
 			return
 		}
+		// module_id scopes every figure below to one module — omitting it
+		// falls back to summing across every module the student has, which
+		// is only correct for an account with exactly one (mixing two
+		// modules' lesson/question counts into one total, and picking
+		// MAX(exam_date) across them, is exactly the multi-module bug this
+		// parameter exists to avoid).
+		var moduleID *uuid.UUID
+		if raw := req.URL.Query().Get("module_id"); raw != "" {
+			id, err := uuid.Parse(raw)
+			if err != nil {
+				writeError(w, http.StatusBadRequest, "invalid module id")
+				return
+			}
+			moduleID = &id
+		}
 		var out studentDashboardResponse
 		var examDate *time.Time
-		err := pool.QueryRow(req.Context(), `SELECT COUNT(DISTINCT l.id),COUNT(DISTINCT ulp.lesson_id),COUNT(DISTINCT q.id),COUNT(DISTINCT uqa.id),COUNT(DISTINCT CASE WHEN uqa.is_correct THEN uqa.id END),MAX(m.exam_date) FROM users u JOIN user_modules um ON um.user_id=u.id JOIN modules m ON m.id=um.module_id AND m.is_active=true JOIN courses c ON c.module_id=m.id AND c.is_published=true JOIN subjects s ON s.course_id=c.id JOIN lessons l ON l.subject_id=s.id LEFT JOIN user_lesson_progress ulp ON ulp.user_id=u.id AND ulp.lesson_id=l.id LEFT JOIN lesson_questions lq ON lq.lesson_id=l.id LEFT JOIN questions q ON q.id=lq.question_id LEFT JOIN LATERAL(SELECT id,is_correct FROM user_question_attempts WHERE user_id=u.id AND question_id=q.id ORDER BY answered_at DESC LIMIT 1) uqa ON true WHERE u.firebase_uid=$1`, user.UID).Scan(&out.TotalLessons, &out.CompletedLessons, &out.TotalQuestions, &out.AnsweredQuestions, &out.CorrectAnswers, &examDate)
+		err := pool.QueryRow(req.Context(), `SELECT COUNT(DISTINCT l.id),COUNT(DISTINCT ulp.lesson_id),COUNT(DISTINCT q.id),COUNT(DISTINCT uqa.id),COUNT(DISTINCT CASE WHEN uqa.is_correct THEN uqa.id END),MAX(m.exam_date) FROM users u JOIN user_modules um ON um.user_id=u.id JOIN modules m ON m.id=um.module_id AND m.is_active=true JOIN courses c ON c.module_id=m.id AND c.is_published=true JOIN subjects s ON s.course_id=c.id JOIN lessons l ON l.subject_id=s.id LEFT JOIN user_lesson_progress ulp ON ulp.user_id=u.id AND ulp.lesson_id=l.id LEFT JOIN lesson_questions lq ON lq.lesson_id=l.id LEFT JOIN questions q ON q.id=lq.question_id LEFT JOIN LATERAL(SELECT id,is_correct FROM user_question_attempts WHERE user_id=u.id AND question_id=q.id ORDER BY answered_at DESC LIMIT 1) uqa ON true WHERE u.firebase_uid=$1 AND ($2::uuid IS NULL OR m.id=$2)`, user.UID, moduleID).Scan(&out.TotalLessons, &out.CompletedLessons, &out.TotalQuestions, &out.AnsweredQuestions, &out.CorrectAnswers, &examDate)
 		if err != nil {
 			writeError(w, http.StatusInternalServerError, "get student dashboard")
 			return
@@ -110,6 +125,19 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 			writeError(w, http.StatusUnauthorized, "unauthenticated")
 			return
 		}
+		// Same module_id scoping as /dashboard: without it, subjects from
+		// every module the student has get grouped into one flat list —
+		// fine for one module, meaningless once weights and matérias from
+		// two different editais are mixed together.
+		var moduleID *uuid.UUID
+		if raw := req.URL.Query().Get("module_id"); raw != "" {
+			id, err := uuid.Parse(raw)
+			if err != nil {
+				writeError(w, http.StatusBadRequest, "invalid module id")
+				return
+			}
+			moduleID = &id
+		}
 		rows, err := pool.Query(req.Context(), `
 			SELECT s.id, s.title, s.position, s.exam_weight_percent,
 				COUNT(DISTINCT l.id),
@@ -130,9 +158,9 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 				WHERE user_id = u.id AND question_id = q.id
 				ORDER BY answered_at DESC LIMIT 1
 			) latest ON q.id IS NOT NULL
-			WHERE u.firebase_uid = $1
+			WHERE u.firebase_uid = $1 AND ($2::uuid IS NULL OR m.id = $2)
 			GROUP BY s.id, s.title, s.position
-			ORDER BY s.position ASC, s.created_at ASC`, user.UID)
+			ORDER BY s.position ASC, s.created_at ASC`, user.UID, moduleID)
 		if err != nil {
 			writeError(w, http.StatusInternalServerError, "get student progress")
 			return

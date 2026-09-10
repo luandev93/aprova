@@ -326,3 +326,106 @@ func TestResetAllAnswersEndpoint(t *testing.T) {
 		t.Fatalf("want everything cleared, got %d attempts, %d mock exams", attemptRows, examRows)
 	}
 }
+
+// TestDashboardAndProgressScopeByModule guards the multi-module bug: an
+// account with two modules (two different courses, exam dates and lesson
+// counts) must see each module's own numbers when module_id is passed —
+// not lesson/question totals summed across both and an exam_date picked
+// arbitrarily via MAX() from a module the student isn't even looking at.
+func TestDashboardAndProgressScopeByModule(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+	pid := os.Getpid()
+
+	firebaseUID := fmt.Sprintf("multi-module-uid-%d", pid)
+	var userID uuid.UUID
+	if err := pool.QueryRow(ctx, `INSERT INTO users (firebase_uid, email) VALUES ($1, $2) RETURNING id`,
+		firebaseUID, fmt.Sprintf("multi-module-%d@example.com", pid)).Scan(&userID); err != nil {
+		t.Fatalf("seed user: %v", err)
+	}
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM users WHERE id = $1`, userID) })
+
+	// Module A: exam date far out, 1 lesson. Module B: exam date sooner, 2 lessons.
+	type seededModule struct {
+		moduleID, courseID uuid.UUID
+		lessonCount        int
+	}
+	seed := func(name string, examDate string, lessonCount int) seededModule {
+		var m seededModule
+		if err := pool.QueryRow(ctx, `INSERT INTO modules (name, slug, exam_date) VALUES ($1, $2, $3) RETURNING id`,
+			name, fmt.Sprintf("%s-%d", name, pid), examDate).Scan(&m.moduleID); err != nil {
+			t.Fatalf("seed module %s: %v", name, err)
+		}
+		t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM modules WHERE id = $1`, m.moduleID) })
+		if _, err := pool.Exec(ctx, `INSERT INTO user_modules (user_id, module_id) VALUES ($1, $2)`, userID, m.moduleID); err != nil {
+			t.Fatalf("grant module %s: %v", name, err)
+		}
+		if err := pool.QueryRow(ctx, `INSERT INTO courses (title, slug, is_published, module_id) VALUES ($1, $2, true, $3) RETURNING id`,
+			"Curso "+name, fmt.Sprintf("course-%s-%d", name, pid), m.moduleID).Scan(&m.courseID); err != nil {
+			t.Fatalf("seed course %s: %v", name, err)
+		}
+		t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM courses WHERE id = $1`, m.courseID) })
+		var subjectID uuid.UUID
+		if err := pool.QueryRow(ctx, `INSERT INTO subjects (course_id, title, position) VALUES ($1, $2, 1) RETURNING id`,
+			m.courseID, "Disciplina "+name).Scan(&subjectID); err != nil {
+			t.Fatalf("seed subject %s: %v", name, err)
+		}
+		for i := 0; i < lessonCount; i++ {
+			if _, err := pool.Exec(ctx, `INSERT INTO lessons (subject_id, title, content_markdown, position) VALUES ($1, $2, 'x', $3)`,
+				subjectID, fmt.Sprintf("Aula %s %d", name, i+1), i+1); err != nil {
+				t.Fatalf("seed lesson %s: %v", name, err)
+			}
+		}
+		m.lessonCount = lessonCount
+		return m
+	}
+
+	modA := seed("modA", "2027-06-01", 1)
+	modB := seed("modB", "2026-12-01", 2)
+
+	router := studentExperienceRouter(pool)
+
+	_, dashA := doAuthedJSONAs(t, router, firebaseUID, http.MethodGet, "/dashboard?module_id="+modA.moduleID.String(), nil)
+	if dashA["total_lessons"] != float64(modA.lessonCount) {
+		t.Fatalf("module A dashboard: want %d total_lessons, got %v", modA.lessonCount, dashA["total_lessons"])
+	}
+	if dashA["exam_date"] != "2027-06-01" {
+		t.Fatalf("module A dashboard: want its own exam_date, got %v", dashA["exam_date"])
+	}
+
+	_, dashB := doAuthedJSONAs(t, router, firebaseUID, http.MethodGet, "/dashboard?module_id="+modB.moduleID.String(), nil)
+	if dashB["total_lessons"] != float64(modB.lessonCount) {
+		t.Fatalf("module B dashboard: want %d total_lessons, got %v", modB.lessonCount, dashB["total_lessons"])
+	}
+	if dashB["exam_date"] != "2026-12-01" {
+		t.Fatalf("module B dashboard: want its own exam_date, got %v", dashB["exam_date"])
+	}
+
+	subjectsA := getProgressList(t, router, firebaseUID, modA.moduleID)
+	if len(subjectsA) != 1 || subjectsA[0].(map[string]any)["title"] != "Disciplina modA" {
+		t.Fatalf("module A progress: want just its own subject, got %v", subjectsA)
+	}
+
+	subjectsB := getProgressList(t, router, firebaseUID, modB.moduleID)
+	if len(subjectsB) != 1 || subjectsB[0].(map[string]any)["title"] != "Disciplina modB" {
+		t.Fatalf("module B progress: want just its own subject, got %v", subjectsB)
+	}
+}
+
+// getProgressList calls GET /progress (which returns a top-level JSON
+// array, unlike every other endpoint in this file) and decodes it.
+func getProgressList(t *testing.T, router http.Handler, firebaseUID string, moduleID uuid.UUID) []any {
+	t.Helper()
+	req := httptest.NewRequest(http.MethodGet, "/progress?module_id="+moduleID.String(), nil)
+	ctx := auth.WithUser(req.Context(), auth.User{UID: firebaseUID, Email: firebaseUID + "@example.com"})
+	rec := httptest.NewRecorder()
+	router.ServeHTTP(rec, req.WithContext(ctx))
+	if rec.Code != http.StatusOK {
+		t.Fatalf("get progress: want 200, got %d (%s)", rec.Code, rec.Body.String())
+	}
+	var out []any
+	if err := json.Unmarshal(rec.Body.Bytes(), &out); err != nil {
+		t.Fatalf("decode progress list %q: %v", rec.Body.String(), err)
+	}
+	return out
+}
