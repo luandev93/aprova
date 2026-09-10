@@ -111,11 +111,11 @@ autonomia do técnico.
 |---|---:|---:|---:|
 | Língua Portuguesa | 9 | 9 | 0 |
 | Informática | 15 | 15 | 0 |
-| Conhecimentos Profissionais | 20 | 9 | 11 |
+| Conhecimentos Profissionais | 20 | 10 | 10 |
 | Saúde Pública | 15 | 15 | 0 |
-| **Total** | **59** | **48** | **11** |
+| **Total** | **59** | **49** | **10** |
 
-Unidades profissionais 1–9 concluídas e validadas: atendimento e acolhimento; sinais vitais; medicamentos; curativos e feridas; preparação de materiais; coleta laboratorial; testes e procedimentos compatíveis com as atribuições; auxílio em consultas, exames e procedimentos; acompanhamento durante atendimento e observação. Ao concluir as vinte unidades profissionais, o manifesto esperado terá 64
+Unidades profissionais 1–10 concluídas e validadas: atendimento e acolhimento; sinais vitais; medicamentos; curativos e feridas; preparação de materiais; coleta laboratorial; testes e procedimentos compatíveis com as atribuições; auxílio em consultas, exames e procedimentos; acompanhamento durante atendimento e observação; higiene, conforto, alimentação e mobilidade. Ao concluir as vinte unidades profissionais, o manifesto esperado terá 64
 aulas, 640 questões e 3.200 alternativas.
 
 ## Validações e gates
@@ -173,3 +173,5 @@ Ao final:
 - `3af40ae26667af6902465bac2c77959abd2fdca5` — cobertura atualizada para 47/59.
 - `fd71fa834e6de14f4f9d0abade47c2701b3a60e0` — Profissionais 9, acompanhamento durante atendimento e observação.
 - `ee7feb3441e1f06136e46ad1fd4001178c8f46b1` — cobertura atualizada para 48/59.
+- `9c36de676301e1e45fe6993703bdac9e01857e9d` — Profissionais 10, higiene, conforto, alimentação e mobilidade.
+- `8a698c881d86b660be2460ceb5e1c9949b399ef3` — cobertura atualizada para 49/59.
