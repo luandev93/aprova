@@ -1,0 +1,404 @@
+{
+  "version": 2,
+  "course_slug": "tecnico-enfermagem-trindade-pe-2026",
+  "title": "Preparação Técnico de Enfermagem — Trindade/PE 2026",
+  "status": "DRAFT",
+  "source": {
+    "type": "official_edital",
+    "title": "Edital nº 001/2026 do Concurso Público do Município de Trindade (PE)",
+    "publisher": "Instituto IGEDUC",
+    "publication_date": "2026-09-04",
+    "general_content_page": 50,
+    "professional_content_page": 69,
+    "exam_questions": 50,
+    "exam_options": 5
+  },
+  "role": {
+    "title": "Técnico de Enfermagem",
+    "vacancies": {
+      "total": 32,
+      "broad_competition": 30,
+      "people_with_disabilities": 2
+    },
+    "weekly_hours": 30,
+    "requirements": [
+      "Ensino Médio completo",
+      "Certificado de conclusão de Curso Técnico em Enfermagem",
+      "Registro ativo e regular no Conselho Regional de Enfermagem (COREN) no momento da posse"
+    ],
+    "scope_rule": "Executar atividades de enfermagem de nível técnico sob orientação e supervisão do enfermeiro, respeitando formação, competência profissional, protocolos e legislação aplicável."
+  },
+  "exam_blueprint": [
+    {
+      "subject": "Língua Portuguesa",
+      "question_count": 10,
+      "weight_percent": 20
+    },
+    {
+      "subject": "Informática",
+      "question_count": 10,
+      "weight_percent": 20
+    },
+    {
+      "subject": "Conhecimentos Profissionais — Técnico de Enfermagem",
+      "question_count": 15,
+      "weight_percent": 30
+    },
+    {
+      "subject": "Saúde Pública",
+      "question_count": 15,
+      "weight_percent": 30
+    }
+  ],
+  "subjects": [
+    {
+      "position": 1,
+      "title": "Língua Portuguesa",
+      "exam_question_count": 10,
+      "source_section": "II.F",
+      "topics": [
+        {
+          "position": 1,
+          "title": "Acentuação gráfica"
+        },
+        {
+          "position": 2,
+          "title": "Análise e interpretação de textos"
+        },
+        {
+          "position": 3,
+          "title": "Coerência textual"
+        },
+        {
+          "position": 4,
+          "title": "Coesão textual"
+        },
+        {
+          "position": 5,
+          "title": "Concordância nominal"
+        },
+        {
+          "position": 6,
+          "title": "Concordância verbal"
+        },
+        {
+          "position": 7,
+          "title": "Emprego da crase"
+        },
+        {
+          "position": 8,
+          "title": "Ortografia oficial"
+        },
+        {
+          "position": 9,
+          "title": "Pontuação"
+        }
+      ],
+      "reuse_policy": {
+        "source_course_slug": "acs-trindade-pe-2026",
+        "status": "COBERTO_POR_REUSO_INTEGRAL",
+        "rule": "O conteúdo do edital é idêntico ao do ACS. Reutilizar as aulas e questões existentes sem duplicação editorial."
+      }
+    },
+    {
+      "position": 2,
+      "title": "Informática",
+      "exam_question_count": 10,
+      "source_section": "II.F",
+      "topics": [
+        {
+          "position": 1,
+          "title": "Aplicativos de edição de texto"
+        },
+        {
+          "position": 2,
+          "title": "Armazenamento em nuvem"
+        },
+        {
+          "position": 3,
+          "title": "Backup de dados"
+        },
+        {
+          "position": 4,
+          "title": "Conceitos básicos de hardware e software"
+        },
+        {
+          "position": 5,
+          "title": "Correio eletrônico (e-mail)"
+        },
+        {
+          "position": 6,
+          "title": "Ferramentas de planilhas eletrônicas"
+        },
+        {
+          "position": 7,
+          "title": "Formatação de documentos"
+        },
+        {
+          "position": 8,
+          "title": "Internet e navegação em navegadores"
+        },
+        {
+          "position": 9,
+          "title": "Noções de segurança da informação"
+        },
+        {
+          "position": 10,
+          "title": "Sistema operacional Windows"
+        },
+        {
+          "position": 11,
+          "title": "Softwares de apresentação"
+        },
+        {
+          "position": 12,
+          "title": "Teclas de atalho"
+        },
+        {
+          "position": 13,
+          "title": "Uso de periféricos (impressora, scanner, teclado e mouse)"
+        },
+        {
+          "position": 14,
+          "title": "Uso de pastas e gerenciamento de arquivos"
+        },
+        {
+          "position": 15,
+          "title": "Vírus e malware"
+        }
+      ],
+      "reuse_policy": {
+        "source_course_slug": "acs-trindade-pe-2026",
+        "status": "COBERTO_POR_REUSO_INTEGRAL",
+        "rule": "O conteúdo do edital é idêntico ao do ACS. Reutilizar as aulas e questões existentes sem duplicação editorial."
+      }
+    },
+    {
+      "position": 3,
+      "title": "Conhecimentos Profissionais — Técnico de Enfermagem",
+      "exam_question_count": 15,
+      "source_section": "II.I",
+      "topics": [
+        {
+          "position": 1,
+          "title": "Atendimento e acolhimento de pacientes na unidade de saúde",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-01-acolhimento-unidade.json"
+        },
+        {
+          "position": 2,
+          "title": "Verificação e registro de sinais vitais dos pacientes",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-02-sinais-vitais.json"
+        },
+        {
+          "position": 3,
+          "title": "Administração de medicamentos conforme prescrição e orientação da equipe de enfermagem",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-03-administracao-medicamentos.json"
+        },
+        {
+          "position": 4,
+          "title": "Realização de curativos e cuidados com feridas",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-04-curativos-feridas.json"
+        },
+        {
+          "position": 5,
+          "title": "Preparação e organização de materiais para procedimentos de enfermagem",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-05-preparo-materiais.json"
+        },
+        {
+          "position": 6,
+          "title": "Coleta de materiais para exames laboratoriais",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-06-coleta-exames.json"
+        },
+        {
+          "position": 7,
+          "title": "Realização de testes e procedimentos de enfermagem conforme as atribuições profissionais",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-07-testes-procedimentos.json"
+        },
+        {
+          "position": 8,
+          "title": "Auxílio em consultas, exames e demais procedimentos de enfermagem",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-08-auxilio-consultas-exames.json"
+        },
+        {
+          "position": 9,
+          "title": "Acompanhamento dos pacientes durante o atendimento e período de observação",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-09-acompanhamento-observacao.json"
+        },
+        {
+          "position": 10,
+          "title": "Cuidados de higiene, conforto, alimentação e mobilidade dos pacientes",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-10-higiene-conforto-mobilidade.json"
+        },
+        {
+          "position": 11,
+          "title": "Administração de vacinas e participação nas ações de imunização, conforme protocolos",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-11-vacinacao-imunizacao.json"
+        },
+        {
+          "position": 12,
+          "title": "Identificação e comunicação de alterações nas condições de saúde dos pacientes",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-12-identificacao-comunicacao-alteracoes.json"
+        },
+        {
+          "position": 13,
+          "title": "Orientação aos pacientes sobre cuidados básicos de saúde e procedimentos realizados",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-13-orientacao-pacientes.json"
+        },
+        {
+          "position": 14,
+          "title": "Organização, limpeza e desinfecção de materiais e equipamentos de enfermagem",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-14-limpeza-desinfeccao.json"
+        },
+        {
+          "position": 15,
+          "title": "Controle, armazenamento e conferência de medicamentos, materiais e insumos",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-15-controle-medicamentos-insumos.json"
+        },
+        {
+          "position": 16,
+          "title": "Aplicação de medidas de prevenção e controle de infecções",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-16-prevencao-controle-infeccoes.json"
+        },
+        {
+          "position": 17,
+          "title": "Utilização adequada de equipamentos de proteção individual durante os procedimentos",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-17-equipamentos-protecao-individual.json"
+        },
+        {
+          "position": 18,
+          "title": "Registro de procedimentos, cuidados e informações nos prontuários e sistemas de saúde",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-18-registros-prontuarios-sistemas.json"
+        },
+        {
+          "position": 19,
+          "title": "Participação em ações de educação em saúde, campanhas e atividades coletivas",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-19-educacao-saude-campanhas.json"
+        },
+        {
+          "position": 20,
+          "title": "Trabalho integrado com enfermeiros e demais profissionais da equipe de saúde",
+          "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
+          "staging_file": "tecnico-enfermagem-profissionais-20-trabalho-integrado-equipe.json"
+        }
+      ],
+      "editorial_rule": "Produzir conteúdo próprio para o nível técnico. Materiais de Enfermeiro podem apoiar a pesquisa, mas não podem ampliar indevidamente autonomia, consulta, prescrição, direção ou supervisão atribuídas ao enfermeiro."
+    },
+    {
+      "position": 4,
+      "title": "Saúde Pública",
+      "exam_question_count": 15,
+      "source_section": "II.I",
+      "topics": [
+        {
+          "position": 1,
+          "title": "Atenção primária à saúde"
+        },
+        {
+          "position": 2,
+          "title": "Determinantes sociais da saúde"
+        },
+        {
+          "position": 3,
+          "title": "Epidemiologia básica"
+        },
+        {
+          "position": 4,
+          "title": "Educação em saúde"
+        },
+        {
+          "position": 5,
+          "title": "Humanização no atendimento em saúde"
+        },
+        {
+          "position": 6,
+          "title": "Modelos de atenção à saúde"
+        },
+        {
+          "position": 7,
+          "title": "Participação e controle social na saúde"
+        },
+        {
+          "position": 8,
+          "title": "Políticas públicas de saúde"
+        },
+        {
+          "position": 9,
+          "title": "Prevenção e promoção da saúde"
+        },
+        {
+          "position": 10,
+          "title": "Programas de saúde pública"
+        },
+        {
+          "position": 11,
+          "title": "Rede de atenção à saúde"
+        },
+        {
+          "position": 12,
+          "title": "Sistema Único de Saúde (SUS)"
+        },
+        {
+          "position": 13,
+          "title": "Vigilância ambiental em saúde"
+        },
+        {
+          "position": 14,
+          "title": "Vigilância epidemiológica"
+        },
+        {
+          "position": 15,
+          "title": "Vigilância sanitária"
+        }
+      ],
+      "reuse_policy": {
+        "source_course_slug": "acs-trindade-pe-2026",
+        "status": "COBERTO_POR_REUSO_INTEGRAL",
+        "rule": "O conteúdo do edital é idêntico ao do ACS. Reutilizar as aulas e questões existentes sem duplicação editorial."
+      }
+    }
+  ],
+  "editorial_policy": {
+    "official_source_priority": true,
+    "official_igeduc_questions_first": true,
+    "third_party_question_full_text_forbidden_when_reproduction_is_restricted": true,
+    "initial_questions_per_topic": 10,
+    "difficulty_distribution_percent": {
+      "FACIL": 30,
+      "MEDIO": 40,
+      "DIFICIL": 30
+    },
+    "higher_weight_subjects_receive_priority": true,
+    "independent_ai_review_required": true,
+    "publication_allowed": false
+  },
+  "coverage_model": {
+    "metric": "TOPICOS_DO_EDITAL",
+    "total_topics": 59,
+    "covered_topics": 39,
+    "pending_topics": 20,
+    "covered_by_full_reuse": 39,
+    "covered_by_new_staging": 0,
+    "expected_final_lessons": 64,
+    "expected_final_questions": 640,
+    "rule": "A cobertura mede tópicos do edital. Português possui 9 tópicos oficiais atendidos por 14 aulas granulares já existentes; Informática e Saúde Pública possuem 15 cada; Conhecimentos Profissionais exige 20 aulas novas."
+  }
+}
