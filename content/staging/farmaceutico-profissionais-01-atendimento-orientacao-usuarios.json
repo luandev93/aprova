@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais — Farmácia",
+    "topic": "Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos",
+    "position": 1,
+    "source_section": "Anexo — conteúdo profissional",
+    "course_slug": "farmaceutico-trindade-pe-2026"
+  },
+  "lesson": {
+    "title": "Aula 01 — Atendimento e orientação aos usuários",
+    "objective": "Reconhecer boas práticas de acolhimento, escuta ativa e orientação farmacêutica, com atenção ao sigilo profissional e aos limites de atuação.",
+    "content_markdown": "# Aula 01 — Atendimento e orientação aos usuários\n\n## 1. Acolhimento e escuta ativa\nO atendimento farmacêutico começa pelo acolhimento: ouvir genuinamente o que o usuário relata antes de orientar, em vez de assumir a necessidade dele de antemão. Escuta ativa significa prestar atenção real à fala do usuário, sem interromper, buscando compreender o contexto antes de responder.\n\n## 2. Linguagem acessível\nA orientação deve ser adaptada à compreensão de cada usuário — evitando termos técnicos desnecessários, usando referências práticas (como associar horários de medicamento a rotinas diárias) e sempre verificando, ao final, se a informação foi realmente compreendida.\n\n## 3. Sigilo profissional\nInformações de saúde compartilhadas pelo usuário no atendimento são protegidas por sigilo profissional — não devem ser repassadas a terceiros sem necessidade e consentimento.\n\n## 4. Reconhecendo os limites da atuação\nNem toda queixa relatada no balcão da farmácia pode ser resolvida ali. Parte da responsabilidade do atendimento é reconhecer sinais que indicam necessidade de avaliação médica e encaminhar o usuário adequadamente, em vez de tentar resolver tudo sozinho.\n\n## 5. Continuidade do cuidado\nO atendimento farmacêutico não termina na entrega do medicamento: envolve articulação com outros pontos da rede de saúde quando necessário, e atenção a informações relevantes relatadas pelo usuário — como o uso simultâneo de vários medicamentos, incluindo automedicação — para orientar riscos e reforçar que essa informação também deve chegar aos demais profissionais que acompanham o usuário.\n\n## 6. Postura ética\nO atendimento deve manter o mesmo padrão de qualidade e respeito para todos os usuários, independentemente de aparência, condição socioeconômica ou quantidade de perguntas feitas.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-FARM-PROF01-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "No atendimento farmacêutico, a orientação sobre o uso de um medicamento deve ser feita, preferencialmente, em linguagem:",
+        "options": [
+          {"position": 1, "body": "Técnica e detalhada, com termos científicos precisos", "is_correct": false},
+          {"position": 2, "body": "Acessível e clara, adaptada à compreensão do usuário", "is_correct": true},
+          {"position": 3, "body": "Resumida ao mínimo possível, sem explicações", "is_correct": false},
+          {"position": 4, "body": "Exclusivamente escrita, sem contato verbal", "is_correct": false},
+          {"position": 5, "body": "Padronizada, idêntica para todos os usuários independente do perfil", "is_correct": false}
+        ],
+        "explanation": "A orientação deve ser adaptada à compreensão de cada usuário, com linguagem clara e acessível.",
+        "topic_tags": ["Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos", "Linguagem acessível"]
+      },
+      {
+        "id": "APROVA-FARM-PROF01-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante o atendimento, um usuário demonstra dificuldade para entender a posologia prescrita. A conduta mais adequada do profissional é:",
+        "options": [
+          {"position": 1, "body": "Repetir a mesma explicação, da mesma forma, até o usuário concordar", "is_correct": false},
+          {"position": 2, "body": "Encaminhar imediatamente o usuário para outro profissional, sem tentar esclarecer", "is_correct": false},
+          {"position": 3, "body": "Reformular a explicação de maneira mais simples, verificando a compreensão do usuário", "is_correct": true},
+          {"position": 4, "body": "Entregar apenas a bula impressa e encerrar o atendimento", "is_correct": false},
+          {"position": 5, "body": "Ignorar a dificuldade e seguir para o próximo usuário", "is_correct": false}
+        ],
+        "explanation": "A conduta adequada é reformular a explicação de forma mais simples e verificar se o usuário realmente compreendeu.",
+        "topic_tags": ["Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos", "Orientação"]
+      },
+      {
+        "id": "APROVA-FARM-PROF01-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A escuta ativa no atendimento farmacêutico caracteriza-se por:",
+        "options": [
+          {"position": 1, "body": "Interromper o usuário para agilizar o atendimento", "is_correct": false},
+          {"position": 2, "body": "Prestar atenção genuína ao que o usuário relata, buscando compreender suas necessidades antes de orientar", "is_correct": true},
+          {"position": 3, "body": "Falar continuamente sobre o medicamento, sem pausas", "is_correct": false},
+          {"position": 4, "body": "Evitar qualquer pergunta ao usuário", "is_correct": false},
+          {"position": 5, "body": "Limitar-se a confirmar o nome do medicamento na prescrição", "is_correct": false}
+        ],
+        "explanation": "Escuta ativa é prestar atenção real ao relato do usuário antes de orientar, não apenas conferir dados mecanicamente.",
+        "topic_tags": ["Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos", "Escuta ativa"]
+      },
+      {
+        "id": "APROVA-FARM-PROF01-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Sobre o sigilo no atendimento farmacêutico, é correto afirmar que:",
+        "options": [
+          {"position": 1, "body": "Informações do usuário podem ser compartilhadas livremente com terceiros", "is_correct": false},
+          {"position": 2, "body": "O sigilo profissional deve ser mantido, resguardando a privacidade das informações de saúde do usuário", "is_correct": true},
+          {"position": 3, "body": "O sigilo só se aplica a medicamentos de uso controlado", "is_correct": false},
+          {"position": 4, "body": "Não há necessidade de sigilo em atendimentos rápidos", "is_correct": false},
+          {"position": 5, "body": "O sigilo é opcional, a critério do profissional", "is_correct": false}
+        ],
+        "explanation": "O sigilo profissional protege a privacidade das informações de saúde do usuário e deve sempre ser mantido.",
+        "topic_tags": ["Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos", "Sigilo profissional"]
+      },
+      {
+        "id": "APROVA-FARM-PROF01-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "No atendimento a um usuário idoso ou com dificuldade de leitura, uma boa prática de orientação farmacêutica é:",
+        "options": [
+          {"position": 1, "body": "Assumir que a bula é suficiente e dispensar orientação verbal", "is_correct": false},
+          {"position": 2, "body": "Utilizar recursos como associar horários a rotinas diárias e conferir a compreensão ao final da orientação", "is_correct": true},
+          {"position": 3, "body": "Reduzir a explicação ao mínimo possível, pois o usuário não vai entender de qualquer forma", "is_correct": false},
+          {"position": 4, "body": "Orientar exclusivamente por escrito, sem verificação", "is_correct": false},
+          {"position": 5, "body": "Encaminhar automaticamente para o acompanhante, sem se dirigir ao usuário", "is_correct": false}
+        ],
+        "explanation": "Associar horários a rotinas diárias e verificar a compreensão são estratégias eficazes de orientação, especialmente com usuários idosos.",
+        "topic_tags": ["Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos", "Orientação a idosos"]
+      },
+      {
+        "id": "APROVA-FARM-PROF01-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Identificar que um usuário relata sinais que sugerem necessidade de avaliação médica, mesmo diante de uma queixa inicialmente simples, é uma responsabilidade do atendimento farmacêutico porque:",
+        "options": [
+          {"position": 1, "body": "O farmacêutico deve sempre prescrever um tratamento alternativo", "is_correct": false},
+          {"position": 2, "body": "Cabe ao farmacêutico reconhecer limites de sua atuação e encaminhar o usuário para avaliação médica quando necessário", "is_correct": true},
+          {"position": 3, "body": "Esse tipo de situação nunca deve ser discutido no balcão da farmácia", "is_correct": false},
+          {"position": 4, "body": "O usuário deve resolver sozinho, sem orientação", "is_correct": false},
+          {"position": 5, "body": "É uma atribuição exclusiva do técnico de farmácia", "is_correct": false}
+        ],
+        "explanation": "Reconhecer os limites da atuação farmacêutica e encaminhar quando necessário é parte essencial do cuidado responsável.",
+        "topic_tags": ["Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos", "Limites de atuação"]
+      },
+      {
+        "id": "APROVA-FARM-PROF01-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A articulação do farmacêutico com outros serviços da rede de saúde durante o atendimento tem como principal objetivo:",
+        "options": [
+          {"position": 1, "body": "Reduzir o tempo de atendimento em qualquer circunstância", "is_correct": false},
+          {"position": 2, "body": "Garantir a continuidade do cuidado do usuário para além do momento da dispensação", "is_correct": true},
+          {"position": 3, "body": "Transferir toda a responsabilidade do cuidado para outro serviço", "is_correct": false},
+          {"position": 4, "body": "Evitar qualquer registro sobre o atendimento", "is_correct": false},
+          {"position": 5, "body": "Substituir a necessidade de orientação farmacêutica", "is_correct": false}
+        ],
+        "explanation": "A articulação com a rede de saúde busca garantir a continuidade do cuidado, e não substituir a atuação farmacêutica.",
+        "topic_tags": ["Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos", "Continuidade do cuidado"]
+      },
+      {
+        "id": "APROVA-FARM-PROF01-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Sobre a postura ética no atendimento farmacêutico, é correto afirmar que:",
+        "options": [
+          {"position": 1, "body": "O tratamento deve variar conforme a condição socioeconômica aparente do usuário", "is_correct": false},
+          {"position": 2, "body": "O respeito e a qualidade do atendimento devem ser mantidos de forma equânime, independentemente do perfil do usuário", "is_correct": true},
+          {"position": 3, "body": "Usuários que fazem muitas perguntas devem ser atendidos com menor atenção", "is_correct": false},
+          {"position": 4, "body": "A pressa no atendimento justifica reduzir explicações relevantes à segurança do uso", "is_correct": false},
+          {"position": 5, "body": "O julgamento pessoal do profissional deve guiar o tom do atendimento", "is_correct": false}
+        ],
+        "explanation": "O atendimento ético deve ser equânime, mantendo qualidade e respeito independentemente do perfil do usuário.",
+        "topic_tags": ["Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos", "Ética profissional"]
+      },
+      {
+        "id": "APROVA-FARM-PROF01-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um usuário relata estar usando vários medicamentos simultaneamente, incluindo automedicação. A conduta adequada do farmacêutico é:",
+        "options": [
+          {"position": 1, "body": "Ignorar a informação, pois não é responsabilidade da farmácia", "is_correct": false},
+          {"position": 2, "body": "Levantar essas informações e orientar sobre possíveis riscos, reforçando a importância de repassá-las também aos demais profissionais que acompanham o usuário", "is_correct": true},
+          {"position": 3, "body": "Recomendar que o usuário pare todos os medicamentos imediatamente", "is_correct": false},
+          {"position": 4, "body": "Aumentar, por conta própria, a dose de algum medicamento para compensar", "is_correct": false},
+          {"position": 5, "body": "Não registrar nenhuma informação sobre o relato", "is_correct": false}
+        ],
+        "explanation": "O farmacêutico deve levantar e orientar sobre os riscos do uso simultâneo de medicamentos, reforçando a importância de comunicar isso a toda a equipe que acompanha o usuário.",
+        "topic_tags": ["Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos", "Automedicação"]
+      },
+      {
+        "id": "APROVA-FARM-PROF01-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A orientação farmacêutica sobre um novo medicamento dispensado deve, no mínimo, contemplar:",
+        "options": [
+          {"position": 1, "body": "Apenas o nome comercial do produto", "is_correct": false},
+          {"position": 2, "body": "Nome do medicamento, forma de uso, horários e cuidados relevantes para o uso seguro", "is_correct": true},
+          {"position": 3, "body": "Somente o preço e a forma de pagamento", "is_correct": false},
+          {"position": 4, "body": "Apenas a validade da embalagem", "is_correct": false},
+          {"position": 5, "body": "Nenhuma informação verbal, apenas a bula", "is_correct": false}
+        ],
+        "explanation": "A orientação mínima deve cobrir nome, forma de uso, horários e cuidados relevantes — não basta entregar a bula.",
+        "topic_tags": ["Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos", "Orientação mínima"]
+      }
+    ]
+  }
+}
