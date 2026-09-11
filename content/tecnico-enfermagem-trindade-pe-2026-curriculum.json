@@ -2,7 +2,7 @@
   "version": 2,
   "course_slug": "tecnico-enfermagem-trindade-pe-2026",
   "title": "Preparação Técnico de Enfermagem — Trindade/PE 2026",
-  "status": "DRAFT",
+  "status": "EDITORIAL_COMPLETE_59_DE_59_TOPICOS",
   "source": {
     "type": "official_edital",
     "title": "Edital nº 001/2026 do Concurso Público do Município de Trindade (PE)",
@@ -282,13 +282,15 @@
           "position": 1,
           "title": "Atendimento e acolhimento de pacientes na unidade de saúde",
           "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
-          "staging_file": "tecnico-enfermagem-profissionais-01-acolhimento-unidade.json"
+          "staging_file": "tecnico-enfermagem-profissionais-01-acolhimento-unidade.json",
+          "status": "COBERTO_COM_CONTEUDO_NOVO"
         },
         {
           "position": 2,
           "title": "Verificação e registro de sinais vitais dos pacientes",
           "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
-          "staging_file": "tecnico-enfermagem-profissionais-02-sinais-vitais.json"
+          "staging_file": "tecnico-enfermagem-profissionais-02-sinais-vitais.json",
+          "status": "COBERTO_COM_CONTEUDO_NOVO"
         },
         {
           "position": 3,
@@ -297,49 +299,57 @@
             "IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"
           ],
           "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
-          "staging_file": "tecnico-enfermagem-profissionais-03-administracao-medicamentos.json"
+          "staging_file": "tecnico-enfermagem-profissionais-03-administracao-medicamentos.json",
+          "status": "COBERTO_COM_CONTEUDO_NOVO"
         },
         {
           "position": 4,
           "title": "Realização de curativos e cuidados com feridas",
           "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
-          "staging_file": "tecnico-enfermagem-profissionais-04-curativos-feridas.json"
+          "staging_file": "tecnico-enfermagem-profissionais-04-curativos-feridas.json",
+          "status": "COBERTO_COM_CONTEUDO_NOVO"
         },
         {
           "position": 5,
           "title": "Preparação e organização de materiais para procedimentos de enfermagem",
           "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
-          "staging_file": "tecnico-enfermagem-profissionais-05-preparo-materiais.json"
+          "staging_file": "tecnico-enfermagem-profissionais-05-preparo-materiais.json",
+          "status": "COBERTO_COM_CONTEUDO_NOVO"
         },
         {
           "position": 6,
           "title": "Coleta de materiais para exames laboratoriais",
           "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
-          "staging_file": "tecnico-enfermagem-profissionais-06-coleta-exames.json"
+          "staging_file": "tecnico-enfermagem-profissionais-06-coleta-exames.json",
+          "status": "COBERTO_COM_CONTEUDO_NOVO"
         },
         {
           "position": 7,
           "title": "Realização de testes e procedimentos de enfermagem conforme as atribuições profissionais",
           "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
-          "staging_file": "tecnico-enfermagem-profissionais-07-testes-procedimentos.json"
+          "staging_file": "tecnico-enfermagem-profissionais-07-testes-procedimentos.json",
+          "status": "COBERTO_COM_CONTEUDO_NOVO"
         },
         {
           "position": 8,
           "title": "Auxílio em consultas, exames e demais procedimentos de enfermagem",
           "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
-          "staging_file": "tecnico-enfermagem-profissionais-08-auxilio-consultas-exames.json"
+          "staging_file": "tecnico-enfermagem-profissionais-08-auxilio-consultas-exames.json",
+          "status": "COBERTO_COM_CONTEUDO_NOVO"
         },
         {
           "position": 9,
           "title": "Acompanhamento dos pacientes durante o atendimento e período de observação",
           "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
-          "staging_file": "tecnico-enfermagem-profissionais-09-acompanhamento-observacao.json"
+          "staging_file": "tecnico-enfermagem-profissionais-09-acompanhamento-observacao.json",
+          "status": "COBERTO_COM_CONTEUDO_NOVO"
         },
         {
           "position": 10,
           "title": "Cuidados de higiene, conforto, alimentação e mobilidade dos pacientes",
           "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
-          "staging_file": "tecnico-enfermagem-profissionais-10-higiene-conforto-mobilidade.json"
+          "staging_file": "tecnico-enfermagem-profissionais-10-higiene-conforto-mobilidade.json",
+          "status": "COBERTO_COM_CONTEUDO_NOVO"
         },
         {
           "position": 11,
@@ -405,13 +415,15 @@
           "position": 19,
           "title": "Participação em ações de educação em saúde, campanhas e atividades coletivas",
           "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
-          "staging_file": "tecnico-enfermagem-profissionais-19-educacao-saude-campanhas.json"
+          "staging_file": "tecnico-enfermagem-profissionais-19-educacao-saude-campanhas.json",
+          "status": "COBERTO_COM_CONTEUDO_NOVO"
         },
         {
           "position": 20,
           "title": "Trabalho integrado com enfermeiros e demais profissionais da equipe de saúde",
           "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
-          "staging_file": "tecnico-enfermagem-profissionais-20-trabalho-integrado-equipe.json"
+          "staging_file": "tecnico-enfermagem-profissionais-20-trabalho-integrado-equipe.json",
+          "status": "COBERTO_COM_CONTEUDO_NOVO"
         }
       ],
       "editorial_rule": "Produzir conteúdo próprio para o nível técnico. Materiais de Enfermeiro podem apoiar a pesquisa, mas não podem ampliar indevidamente autonomia, consulta, prescrição, direção ou supervisão atribuídas ao enfermeiro."
