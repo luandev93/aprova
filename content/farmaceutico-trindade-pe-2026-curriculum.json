@@ -112,15 +112,21 @@
         {
           "position": 1,
           "title": "Sistema Único de Saúde — Lei Federal nº 8.080/1990",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "IGEDUC — Triunfo/PE — Enfermeiro — 2023"]
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "IGEDUC — Triunfo/PE — Enfermeiro — 2023"],
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-01-lei-8080.json"
         },
         {
           "position": 2,
-          "title": "Participação da comunidade na gestão do SUS — Lei Federal nº 8.142/1990"
+          "title": "Participação da comunidade na gestão do SUS — Lei Federal nº 8.142/1990",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-02-lei-8142.json"
         },
         {
           "position": 3,
-          "title": "Saúde na Constituição Federal de 1988"
+          "title": "Saúde na Constituição Federal de 1988",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-03-constituicao-federal.json"
         },
         {
           "position": 4,
@@ -130,34 +136,46 @@
         },
         {
           "position": 5,
-          "title": "Política Nacional de Atenção Básica — Portaria GM/MS nº 2.436/2017"
+          "title": "Política Nacional de Atenção Básica — Portaria GM/MS nº 2.436/2017",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-05-pnab.json"
         },
         {
           "position": 6,
-          "title": "Política Nacional de Humanização"
+          "title": "Política Nacional de Humanização",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-06-pnh.json"
         },
         {
           "position": 7,
           "title": "Carta dos Direitos e Deveres dos Usuários da Saúde — Portaria GM/MS nº 1.820/2009",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "IGEDUC — Calumbi/PE — Enfermeiro — 2025"]
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "IGEDUC — Calumbi/PE — Enfermeiro — 2025"],
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-07-direitos-usuarios.json"
         },
         {
           "position": 8,
-          "title": "Direitos das pessoas com transtorno do espectro autista — Lei Federal nº 12.764/2012"
+          "title": "Direitos das pessoas com transtorno do espectro autista — Lei Federal nº 12.764/2012",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-08-lei-12764-tea.json"
         },
         {
           "position": 9,
-          "title": "Saúde Mental — Lei Federal nº 10.216/2001"
+          "title": "Saúde Mental — Lei Federal nº 10.216/2001",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-09-lei-10216-saude-mental.json"
         },
         {
           "position": 10,
-          "title": "Planos de Saúde — Lei Federal nº 9.656/1998"
+          "title": "Planos de Saúde — Lei Federal nº 9.656/1998",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-10-lei-9656-planos-saude.json"
         }
       ],
       "reuse_policy": {
         "source_course_slug": "enfermeiro-trindade-pe-2026",
         "rule": "Reutilizar integralmente as dez aulas e questões já produzidas para a mesma seção II.E.",
-        "status": "DEPENDENTE_DA_INTEGRACAO_DA_BRANCH_ENFERMEIRO"
+        "status": "APLICADO_9_DE_10_TOPICOS_TOPICO_4_TEM_CONTEUDO_PROPRIO"
       }
     },
     {
