@@ -404,6 +404,45 @@
           "Sistema operacional Windows",
           "Segurança"
         ]
+      },
+      {
+        "id": "APROVA-INF-WIN-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Ao executar o comando \"SFC /scannow\" no prompt de comando do Windows, o sistema irá:",
+        "options": [
+          {
+            "position": 1,
+            "body": "formatar o disco rígido automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "verificar e corrigir arquivos de sistema danificados, protegendo a integridade do Windows.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "desinstalar programas não utilizados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "atualizar automaticamente todos os drivers instalados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "criar um novo usuário administrador.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O System File Checker (SFC) varre e restaura arquivos de sistema corrompidos ou ausentes a partir de uma cópia protegida.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Prompt de comando",
+          "SFC"
+        ]
       }
     ]
   }

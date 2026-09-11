@@ -404,6 +404,84 @@
           "Ferramentas de planilhas eletrônicas",
           "Proteção"
         ]
+      },
+      {
+        "id": "APROVA-INF-PLN-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma planilha, os valores de vendas diárias estão nas células B2 até B31. Qual fórmula calcula corretamente a média desses valores?",
+        "options": [
+          {
+            "position": 1,
+            "body": "=SOMA(B2:B31)",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "=MÉDIA(B2:B31)",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "=CONT.VALORES(B2:B31)",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "=MÁXIMO(B2:B31)",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "=B2+B31",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A função MÉDIA calcula a média aritmética dos valores no intervalo informado.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Fórmulas",
+          "Média"
+        ]
+      },
+      {
+        "id": "APROVA-INF-PLN-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em relação ao uso combinado de ÍNDICE e CORRESP comparado ao PROCV, é correto afirmar que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ÍNDICE e CORRESP só funcionam em planilhas sem cabeçalho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "PROCV sempre localiza valores à esquerda da coluna de busca.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a combinação de ÍNDICE e CORRESP permite buscas em qualquer direção, superando a limitação do PROCV de buscar apenas à direita da coluna de referência.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "ÍNDICE e CORRESP não podem ser usados juntos na mesma fórmula.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "PROCV é mais flexível que ÍNDICE e CORRESP para buscas bidimensionais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "PROCV exige que a coluna buscada esteja à esquerda da coluna de retorno; ÍNDICE combinado com CORRESP não tem essa restrição de direção.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "ÍNDICE e CORRESP",
+          "PROCV"
+        ]
       }
     ]
   }

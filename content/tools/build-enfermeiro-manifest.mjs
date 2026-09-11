@@ -168,8 +168,8 @@ const totals = subjects.reduce((acc, subject) => {
 
 assert(totals.subjects === 4, `esperadas 4 disciplinas, encontradas ${totals.subjects}`);
 assert(totals.lessons === 57, `esperadas 57 aulas, encontradas ${totals.lessons}`);
-assert(totals.questions === 570, `esperadas 570 questões, encontradas ${totals.questions}`);
-assert(totals.options === 2850, `esperadas 2850 alternativas, encontradas ${totals.options}`);
+assert(totals.questions === 574, `esperadas 574 questões, encontradas ${totals.questions}`);
+assert(totals.options === 2870, `esperadas 2870 alternativas, encontradas ${totals.options}`);
 
 const manifest = {
   schema_version: 3,

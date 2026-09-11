@@ -408,6 +408,83 @@
           "Noções de segurança da informação",
           "Incidentes"
         ]
+      },
+      {
+        "id": "APROVA-INF-SEG-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Qual das práticas abaixo é mais eficaz para reduzir o risco de um ataque de phishing bem-sucedido contra a conta de um usuário?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Usar sempre a mesma senha em todos os serviços, para não esquecer.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Implementar autenticação multifator (2FA) para acesso à conta.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Clicar em links recebidos por e-mail para verificar se são confiáveis.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Desativar o antivírus durante o uso de redes públicas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Compartilhar a senha apenas com colegas de confiança.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mesmo que a senha seja descoberta por phishing, o segundo fator de autenticação impede o acesso não autorizado.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Phishing",
+          "Autenticação em dois fatores"
+        ]
+      },
+      {
+        "id": "APROVA-INF-SEG-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O conceito de \"defesa em profundidade\" em segurança da informação consiste em:",
+        "options": [
+          {
+            "position": 1,
+            "body": "confiar em uma única ferramenta de proteção, desde que seja robusta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "criar várias camadas de defesa, combinando diferentes tecnologias e práticas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "eliminar toda senha de acesso para simplificar o uso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "restringir a proteção apenas ao perímetro da rede.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aplicar segurança apenas após a ocorrência de um incidente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A defesa em profundidade reduz o risco de invasão ao combinar múltiplas camadas de proteção, de modo que a falha de uma não comprometa todo o sistema.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Defesa em profundidade"
+        ]
       }
     ]
   }

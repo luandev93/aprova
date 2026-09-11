@@ -404,6 +404,44 @@
           "Uso de pastas e gerenciamento de arquivos",
           "Segurança"
         ]
+      },
+      {
+        "id": "APROVA-INF-ARQ-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "No Windows, qual recurso permite organizar, renomear e acessar pastas e unidades de armazenamento, além de exibir propriedades de arquivos?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Painel de Controle.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Explorador de Arquivos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Gerenciador de Tarefas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Prompt de comando.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Central de Ações.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Explorador de Arquivos é o utilitário do Windows dedicado à navegação, organização e gerenciamento de pastas, arquivos e unidades.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Explorador de Arquivos"
+        ]
       }
     ]
   }

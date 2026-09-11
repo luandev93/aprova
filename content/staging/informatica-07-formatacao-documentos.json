@@ -404,6 +404,45 @@
           "Formatação de documentos",
           "PDF"
         ]
+      },
+      {
+        "id": "APROVA-INF-FMT-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Um documento longo, com várias seções, apresenta títulos com fontes diferentes entre si e um sumário que não se atualiza. A forma correta de resolver isso no Word é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "digitar o sumário manualmente sempre que o documento mudar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "aplicar estilos de título padronizados (como \"Título 1\", \"Título 2\") aos cabeçalhos, permitindo gerar e atualizar o sumário automaticamente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "aumentar manualmente o tamanho da fonte de cada título, um por um.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "converter o documento para imagem antes de inserir o sumário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "remover todos os títulos e usar apenas negrito.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Estilos de título padronizam a formatação e permitem que o Word reconheça a estrutura do documento, gerando e atualizando o sumário automaticamente.",
+        "topic_tags": [
+          "Formatação de documentos",
+          "Estilos",
+          "Sumário automático"
+        ]
       }
     ]
   }

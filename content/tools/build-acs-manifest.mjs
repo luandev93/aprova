@@ -159,8 +159,8 @@ const totals = subjects.reduce(
 
 assert(totals.subjects === 4, `esperadas 4 disciplinas, encontradas ${totals.subjects}`);
 assert(totals.lessons === 64, `esperadas 64 aulas, encontradas ${totals.lessons}`);
-assert(totals.questions === 640, `esperadas 640 questões, encontradas ${totals.questions}`);
-assert(totals.options === 3200, `esperadas 3200 alternativas, encontradas ${totals.options}`);
+assert(totals.questions === 651, `esperadas 651 questões, encontradas ${totals.questions}`);
+assert(totals.options === 3255, `esperadas 3255 alternativas, encontradas ${totals.options}`);
 
 // Locks the Língua Portuguesa núcleo classification against regressions:
 // exactly the 9 topics of edital II.F are OFICIAL, the other 5 reusable
