@@ -10,7 +10,7 @@ import { AwardIcon, CheckIcon, ChevronRightIcon, RotateIcon } from "@/components
 import { QuestionCarousel } from "@/components/question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { SubjectIcon } from "@/components/subject-icon";
-import { completeLesson, getStudyCourse, resetLessonAnswers, submitStudyAnswer, type MockExamAnswer, type StudyCourse } from "@/lib/student-api";
+import { completeLesson, getStudyCourse, resetLessonAnswers, submitStudyAnswer, uncompleteLesson, type MockExamAnswer, type StudyCourse } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
 type StudyLesson = StudyCourse["subjects"][number]["lessons"][number];
@@ -35,17 +35,22 @@ function LessonCard({
   hideAnswered: boolean;
   resetVersion: number;
   onToggle: () => void;
-  onComplete: () => void;
+  onComplete: (completed: boolean) => void;
   onRequestReset: () => void;
 }) {
   const [saving, setSaving] = useState(false);
 
-  async function done(event: React.MouseEvent) {
+  async function toggleDone(event: React.MouseEvent) {
     event.stopPropagation();
     setSaving(true);
     try {
-      await completeLesson(lesson.id);
-      onComplete();
+      if (completed) {
+        await uncompleteLesson(lesson.id);
+        onComplete(false);
+      } else {
+        await completeLesson(lesson.id);
+        onComplete(true);
+      }
     } finally {
       setSaving(false);
     }
@@ -113,9 +118,15 @@ function LessonCard({
                 Resetar questões
               </button>
             )}
-            <button type="button" className={completed ? "btn-secondary" : "btn-primary"} onClick={done} disabled={saving || completed}>
+            <button
+              type="button"
+              className={completed ? "btn-secondary" : "btn-primary"}
+              onClick={toggleDone}
+              disabled={saving}
+              title={completed ? "Desmarcar como concluída" : undefined}
+            >
               <CheckIcon size={16} />
-              {completed ? "Concluída" : saving ? "Salvando..." : "Concluir aula"}
+              {saving ? "Salvando..." : completed ? "Concluída" : "Concluir aula"}
             </button>
           </div>
           <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
@@ -181,8 +192,13 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
     setOpenLessonId(firstLessonId);
   }
 
-  function markCompleted(lessonId: string) {
-    setCompletedIds((prev) => new Set(prev).add(lessonId));
+  function setLessonCompleted(lessonId: string, completed: boolean) {
+    setCompletedIds((prev) => {
+      const next = new Set(prev);
+      if (completed) next.add(lessonId);
+      else next.delete(lessonId);
+      return next;
+    });
   }
 
   async function confirmResetLesson() {
@@ -297,7 +313,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                         resetVersion={resetVersions[lesson.id] ?? 0}
                         open={openLessonId === lesson.id}
                         onToggle={() => setOpenLessonId((current) => (current === lesson.id ? "" : lesson.id))}
-                        onComplete={() => markCompleted(lesson.id)}
+                        onComplete={(completed) => setLessonCompleted(lesson.id, completed)}
                         onRequestReset={() => setResetTarget({ id: lesson.id, title: lesson.title })}
                       />
                     );
