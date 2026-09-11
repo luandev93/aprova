@@ -63,6 +63,7 @@
         {
           "position": 1,
           "title": "Interpretação e análise textual",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "Q4231870 — IGEDUC — Salgueiro/PE — ACS — 2026", "Q4089454 — IGEDUC — Capoeiras/PE — ACS — 2026"],
           "subtopics": [
             "compreensão global",
             "ideias principais e secundárias",
@@ -86,6 +87,7 @@
         {
           "position": 3,
           "title": "Sintaxe",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "Q4231871 — IGEDUC — Salgueiro/PE — ACS — 2026", "IGEDUC — Calumbi/PE — ACS — 2025", "IGEDUC — São José do Campestre/RN — ACS — 2026"],
           "subtopics": [
             "concordância verbal",
             "concordância nominal",
@@ -109,7 +111,8 @@
       "topics": [
         {
           "position": 1,
-          "title": "Sistema Único de Saúde — Lei Federal nº 8.080/1990"
+          "title": "Sistema Único de Saúde — Lei Federal nº 8.080/1990",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "IGEDUC — Triunfo/PE — Enfermeiro — 2023"]
         },
         {
           "position": 2,
@@ -133,7 +136,8 @@
         },
         {
           "position": 7,
-          "title": "Carta dos Direitos e Deveres dos Usuários da Saúde — Portaria GM/MS nº 1.820/2009"
+          "title": "Carta dos Direitos e Deveres dos Usuários da Saúde — Portaria GM/MS nº 1.820/2009",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "IGEDUC — Calumbi/PE — Enfermeiro — 2025"]
         },
         {
           "position": 8,
@@ -169,6 +173,7 @@
         {
           "position": 2,
           "title": "Dispensação de medicamentos conforme prescrição e procedimentos estabelecidos",
+          "official_igeduc_evidence": ["IGEDUC — Tupanatinga/PE — Farmacêutico — 2023"],
           "status": "PENDENTE",
           "staging_file": "farmaceutico-profissionais-02-dispensacao-medicamentos.json"
         },
@@ -205,6 +210,7 @@
         {
           "position": 8,
           "title": "Controle de validade, lote e condições de conservação dos medicamentos",
+          "official_igeduc_evidence": ["IGEDUC — São José do Seridó/RN — Farmacêutico/Bioquímico — 2025"],
           "status": "PENDENTE",
           "staging_file": "farmaceutico-profissionais-08-validade-lote-conservacao.json"
         },
@@ -217,6 +223,7 @@
         {
           "position": 10,
           "title": "Inventário e levantamento periódico do estoque da farmácia",
+          "official_igeduc_evidence": ["IGEDUC — São José do Seridó/RN — Farmacêutico/Bioquímico — 2025"],
           "status": "PENDENTE",
           "staging_file": "farmaceutico-profissionais-10-inventario-estoque.json"
         },
@@ -271,6 +278,7 @@
         {
           "position": 19,
           "title": "Manutenção da organização, higiene e segurança do ambiente da farmácia",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025"],
           "status": "PENDENTE",
           "staging_file": "farmaceutico-profissionais-19-higiene-seguranca-farmacia.json"
         },
@@ -290,7 +298,8 @@
       "topics": [
         {
           "position": 1,
-          "title": "Atenção primária à saúde"
+          "title": "Atenção primária à saúde",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "IGEDUC — Calumbi/PE — Enfermeiro — 2025"]
         },
         {
           "position": 2,
@@ -298,7 +307,8 @@
         },
         {
           "position": 3,
-          "title": "Epidemiologia básica"
+          "title": "Epidemiologia básica",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Enfermeiro — 2025"]
         },
         {
           "position": 4,
@@ -306,7 +316,8 @@
         },
         {
           "position": 5,
-          "title": "Humanização no atendimento em saúde"
+          "title": "Humanização no atendimento em saúde",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "IGEDUC — Calumbi/PE — Enfermeiro — 2025"]
         },
         {
           "position": 6,
@@ -314,7 +325,8 @@
         },
         {
           "position": 7,
-          "title": "Participação e controle social na saúde"
+          "title": "Participação e controle social na saúde",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — ACS — 2025"]
         },
         {
           "position": 8,
@@ -334,7 +346,8 @@
         },
         {
           "position": 12,
-          "title": "Sistema Único de Saúde (SUS)"
+          "title": "Sistema Único de Saúde (SUS)",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Enfermeiro — 2025", "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"]
         },
         {
           "position": 13,
@@ -342,11 +355,13 @@
         },
         {
           "position": 14,
-          "title": "Vigilância epidemiológica"
+          "title": "Vigilância epidemiológica",
+          "official_igeduc_evidence": ["IGEDUC — Jatobá/PE — ACS — 2023"]
         },
         {
           "position": 15,
-          "title": "Vigilância sanitária"
+          "title": "Vigilância sanitária",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — ACS — 2025"]
         }
       ],
       "reuse_policy": {
