@@ -78,7 +78,7 @@ export default function SimuladosPage() {
   if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para acessar os simulados.</p>;
 
-  const field = "btn-secondary";
+  const field = "select-field";
 
   async function generate() {
     if (!courseId) {
@@ -126,6 +126,14 @@ export default function SimuladosPage() {
         </div>
         <div className="simulado-filter-grid">
           <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
+            <span>Modo</span>
+            <select className={field} value={mode} onChange={(e) => setMode(e.target.value as MockExamMode)}>
+              <option value="complete">Simulado completo</option>
+              <option value="subject">Por matéria</option>
+              <option value="wrong">Revisão de erros</option>
+            </select>
+          </label>
+          <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
             <span>Curso</span>
             <select className={field} value={courseId} onChange={(e) => setCourseId(e.target.value)}>
               {courses.length === 0 && <option value="">Nenhum curso liberado</option>}
@@ -159,6 +167,11 @@ export default function SimuladosPage() {
                 </option>
               ))}
             </select>
+            {mode === "complete" && (
+              <span style={{ fontSize: 10.5, color: "var(--muted)" }}>
+                Desativado no modo &quot;Simulado completo&quot; — troque o Modo para escolher uma matéria.
+              </span>
+            )}
           </label>
           <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
             <span>Dificuldade</span>
@@ -187,14 +200,6 @@ export default function SimuladosPage() {
               <option value="90">90 min</option>
               <option value="120">120 min</option>
               <option value="none">Sem limite</option>
-            </select>
-          </label>
-          <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
-            <span>Modo</span>
-            <select className={field} value={mode} onChange={(e) => setMode(e.target.value as MockExamMode)}>
-              <option value="complete">Simulado completo</option>
-              <option value="subject">Por matéria</option>
-              <option value="wrong">Revisão de erros</option>
             </select>
           </label>
         </div>
