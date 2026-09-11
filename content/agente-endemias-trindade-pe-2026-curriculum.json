@@ -143,34 +143,43 @@
         {
           "position": 9,
           "title": "Pontuação",
-          "status": "REUSE_ACS"
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/ace-portugues-09-pontuacao.json"
         },
         {
           "position": 10,
           "title": "Regência nominal",
-          "status": "REUSE_ACS"
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/ace-portugues-10-regencia-nominal.json"
         },
         {
           "position": 11,
           "title": "Regência verbal",
-          "status": "REUSE_ACS"
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/ace-portugues-11-regencia-verbal.json"
         },
         {
           "position": 12,
           "title": "Significação das palavras (sinônimos, antônimos, homônimos e parônimos)",
-          "status": "REUSE_ACS"
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/ace-portugues-12-significacao-palavras.json"
         },
         {
           "position": 13,
           "title": "Tipos e gêneros textuais",
-          "status": "REUSE_ACS"
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/ace-portugues-13-tipos-generos-textuais.json"
         },
         {
           "position": 14,
           "title": "Uso e colocação dos pronomes",
-          "status": "REUSE_ACS"
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/ace-portugues-14-colocacao-pronominal.json"
         }
-      ]
+      ],
+      "reuse_policy": {
+        "note": "Este bloco de 14 topicos de Portugues nao existia em nenhuma branch (ACS tambem nao tem staging_file para nenhum deles), entao foi escrito originalmente aqui (INEDITA_APROVA_VALIDADA). Pode ser reaproveitado pelo ACS quando a branch dele for atualizada, ja que o edital repete os mesmos 14 topicos."
+      }
     },
     {
       "position": 2,
