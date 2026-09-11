@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { signOut, type User } from "firebase/auth";
 import { usePathname } from "next/navigation";
 import { getFirebaseAuth } from "@/lib/firebase";
+import { apiFetch } from "@/lib/api";
 import { BookIcon, ChartIcon, ListIcon, UserIcon, SettingsIcon, MenuIcon, LogOutIcon, TargetIcon } from "@/components/icons";
 import { PWAInstall } from "@/components/pwa-install";
 import { Logo } from "@/components/logo";
@@ -45,7 +46,27 @@ export function AppShell({ user, children }: { user: User; children: React.React
   const pathname = usePathname();
   const [collapsed, setCollapsed] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
   const isAdmin = (user.email ?? "").toLowerCase() === adminEmail.toLowerCase();
+
+  // The sidebar chip only shows initials by default — fetch the student's
+  // uploaded photo (if any) so it actually reflects what they set on
+  // /perfil, same as the picture shown there. A 404 (no photo uploaded)
+  // is expected and just keeps the initials fallback.
+  useEffect(() => {
+    let objectUrl: string | null = null;
+    apiFetch("/api/student/avatar")
+      .then((res) => (res.ok ? res.blob() : null))
+      .then((blob) => {
+        if (!blob) return;
+        objectUrl = URL.createObjectURL(blob);
+        setAvatarUrl(objectUrl);
+      })
+      .catch(() => undefined);
+    return () => {
+      if (objectUrl) URL.revokeObjectURL(objectUrl);
+    };
+  }, []);
 
   useEffect(() => {
     // localStorage doesn't exist during SSR, so the server always renders
@@ -126,7 +147,14 @@ export function AppShell({ user, children }: { user: User; children: React.React
       <div className="shell-body">
         <aside id="app-sidebar" className={`sidebar${collapsed ? " collapsed" : ""}${mobileOpen ? " mobile-open" : ""}`}>
           <div className="sidebar-user">
-            <div className="avatar avatar-small">{(user.email?.[0] ?? "A").toUpperCase()}</div>
+            <div className="avatar avatar-small">
+              {avatarUrl ? (
+                // eslint-disable-next-line @next/next/no-img-element -- object URL from a fetched blob, not a static/remote asset next/image can optimize
+                <img src={avatarUrl} alt="" style={{ width: "100%", height: "100%", borderRadius: "50%", objectFit: "cover" }} />
+              ) : (
+                (user.email?.[0] ?? "A").toUpperCase()
+              )}
+            </div>
             <div className="sidebar-user-copy"><strong>{user.displayName || "Aluno"}</strong><span>{user.email}</span></div>
           </div>
 
