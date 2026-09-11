@@ -82,6 +82,85 @@ Arquivos principais:
 
 Antes da publicação ainda são obrigatórios: auditoria técnica independente por outra IA, com conferência integral das aulas e questões contra fontes oficiais atuais e registro dos achados; dry-run real do importador Go após integração na branch canônica; testes de backend e frontend; criação/validação do módulo `enfermeiro`; pesos 10/10/15/15; e autorização expressa.
 
+### Curso Técnico de Enfermagem — Trindade/PE 2026
+
+| Disciplina | Peso na prova | Tópicos do edital | Cobertos |
+|---|---:|---:|---:|
+| Língua Portuguesa | 10/50 | 9 | 9 |
+| Informática | 10/50 | 15 | 15 |
+| Conhecimentos Profissionais — Técnico de Enfermagem | 15/50 | 20 | 20 |
+| Saúde Pública | 15/50 | 15 | 15 |
+| **Total** | **50/50** | **59** | **59** |
+
+Estado editorial verificado:
+
+- 59/59 tópicos do edital cobertos, todos com aula e banco inicial de dez questões autorais em `content/staging/`;
+- Português (9) e Informática (15) reaproveitam, com IDs próprios, o conteúdo idêntico já escrito para a branch do Agente de Combate às Endemias — não existiam no ACS, fonte originalmente prevista para reúso;
+- Saúde Pública (15) referencia diretamente os arquivos compartilhados `content/staging/saude-publica-XX-*.json`, sem cópia;
+- Conhecimentos Profissionais — Técnico de Enfermagem (20) tem conteúdo próprio integral: 10 tópicos já existiam de um workstream anterior, os 10 restantes foram concluídos nesta fase;
+- branch editorial: `codex/tecnico-enfermagem-trindade-2026-content`;
+- currículo: `content/tecnico-enfermagem-trindade-pe-2026-curriculum.json`;
+- ainda não existe manifesto schema v3 nem gerador reproduzível para este curso — é o próximo passo antes de qualquer dry-run;
+- nenhuma importação ou publicação realizada.
+
+### Curso Farmacêutico — Trindade/PE 2026
+
+| Disciplina | Peso na prova | Tópicos do edital | Cobertos |
+|---|---:|---:|---:|
+| Língua Portuguesa | 10/50 | 3 | 3 |
+| Legislação em Saúde | 10/50 | 10 | 10 |
+| Conhecimentos Profissionais — Farmácia | 15/50 | 20 | 20 |
+| Saúde Pública | 15/50 | 15 | 15 |
+| **Total** | **50/50** | **48** | **48** |
+
+Estado editorial verificado:
+
+- 48/48 tópicos do edital cobertos;
+- Legislação em Saúde (9 de 10) e Português (2 de 3) reaproveitam, com IDs próprios, aulas já publicadas no manifesto do curso Enfermeiro; o tópico restante de cada disciplina (Decreto nº 7.508/2011 e Sintaxe, respectivamente) é conteúdo novo por não existir em nenhuma branch;
+- Saúde Pública (15) referencia diretamente os arquivos compartilhados `content/staging/saude-publica-XX-*.json`;
+- Conhecimentos Profissionais — Farmácia (20) é conteúdo novo integral;
+- branch editorial: `codex/farmaceutico-trindade-2026-content`;
+- currículo: `content/farmaceutico-trindade-pe-2026-curriculum.json`;
+- ainda não existe manifesto schema v3 nem gerador reproduzível para este curso;
+- nenhuma importação ou publicação realizada.
+
+### Curso Agente de Combate às Endemias — Trindade/PE 2026
+
+| Disciplina | Peso na prova | Tópicos do edital | Cobertos |
+|---|---:|---:|---:|
+| Língua Portuguesa | 10/50 | 14 | 14 |
+| Informática | 10/50 | 15 | 15 |
+| Conhecimentos Profissionais — Agente de Combate às Endemias | 15/50 | 20 | 20 |
+| Saúde Pública | 15/50 | 15 | 15 |
+| **Total** | **50/50** | **64** | **64** |
+
+Estado editorial verificado:
+
+- 64/64 tópicos do edital cobertos;
+- o curso trazia `status: EDITORIAL_COMPLETE_PENDING_AI_AUDIT` de um workstream anterior, mas a auditoria encontrou Português, Informática e Saúde Pública (44 dos 64 tópicos) marcados como reaproveitamento do ACS sem que o ACS tivesse qualquer aula escrita para essas disciplinas;
+- Saúde Pública (15) foi corrigida referenciando os arquivos compartilhados `content/staging/saude-publica-XX-*.json`, já existentes no repositório antes desta branch;
+- Português (14) e Informática (15) não existiam em nenhuma branch e foram escritos do zero nesta fase;
+- Conhecimentos Profissionais — Agente de Combate às Endemias (20) já era conteúdo novo genuíno de um workstream anterior, confirmado por auditoria;
+- branch editorial: `codex/agente-endemias-trindade-2026-content`;
+- currículo: `content/agente-endemias-trindade-pe-2026-curriculum.json`;
+- ainda não existe manifesto schema v3 nem gerador reproduzível para este curso;
+- nenhuma importação ou publicação realizada.
+
+### Etapas até a produção (Técnico de Enfermagem, Farmacêutico e ACE)
+
+Nenhum dos três cursos acima foi importado nem publicado. Faltam, nesta ordem:
+
+1. escrever o gerador de manifesto schema v3 de cada curso (`content/tools/build-<curso>-manifest.mjs`), seguindo o padrão de `build-enfermeiro-manifest.mjs`;
+2. `go test ./...` e dry-run do importador (`content-import -dry-run`) para cada manifesto gerado;
+3. auditoria técnica independente do conteúdo (como feito para o Enfermeiro) e correção dos achados;
+4. merge/integração de cada branch editorial na branch canônica;
+5. backup do banco de produção;
+6. importação real (sem `-replace`, por serem cursos novos) mediante autorização expressa;
+7. restauração manual de `exam_weight_percent` por disciplina, já que não faz parte do schema de import;
+8. concessão de entitlement de acesso aos cursos conforme o plano/assinatura;
+9. deploy do app somente se houver mudança de código (a plataforma já é agnóstica de curso);
+10. teste de fumaça em produção antes de considerar o curso disponível a alunos reais.
+
 ### Critério de conclusão do módulo ACS
 
 O módulo **não é considerado pronto** apenas porque uma disciplina ou um manifesto foi concluído. A conclusão exige:
@@ -223,6 +302,7 @@ Firebase Auth → autenticação de usuários
 - Conhecimentos Profissionais — ACS possui a primeira camada integral concluída. Saúde Pública concluiu os 15 tópicos da primeira camada, encerrando com vigilância ambiental, epidemiológica e sanitária. Informática possui 15 de 15 tópicos concluídos; o próximo próximo marco editorial é ampliar os bancos além das dez questões iniciais e executar revisão cruzada das quatro disciplinas. As duas disciplinas representam 30 das 50 questões da prova.
 - Completar Informática e ampliar os bancos de todas as matérias além da camada inicial de dez questões por aula.
 - Fazer revisão editorial cruzada antes de considerar o módulo ACS concluído.
+- Técnico de Enfermagem (59/59), Farmacêutico (48/48) e Agente de Combate às Endemias (64/64) concluíram a primeira camada editorial em suas branches próprias — ver seções dedicadas acima. Nenhum dos três tem manifesto schema v3 gerado ainda; esse é o próximo passo antes de qualquer dry-run, auditoria técnica independente ou importação.
 
 ### Aplicação
 
