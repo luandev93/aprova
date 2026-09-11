@@ -2,7 +2,7 @@
   "version": 2,
   "course_slug": "agente-endemias-trindade-pe-2026",
   "title": "Preparação Agente de Combate às Endemias — Trindade/PE 2026",
-  "status": "EDITORIAL_COMPLETE_PENDING_AI_AUDIT",
+  "status": "EDITORIAL_COMPLETE_64_DE_64_TOPICOS_AUDITADO",
   "source": {
     "type": "official_edital",
     "title": "Edital nº 001/2026 do Concurso Público do Município de Trindade (PE)",
@@ -266,19 +266,25 @@
         {
           "position": 13,
           "title": "Uso de periféricos (impressora, scanner, teclado e mouse)",
-          "status": "REUSE_ACS"
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/ace-informatica-13-perifericos.json"
         },
         {
           "position": 14,
           "title": "Uso de pastas e gerenciamento de arquivos",
-          "status": "REUSE_ACS"
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/ace-informatica-14-pastas-arquivos.json"
         },
         {
           "position": 15,
           "title": "Vírus e malware",
-          "status": "REUSE_ACS"
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/ace-informatica-15-virus-malware.json"
         }
-      ]
+      ],
+      "reuse_policy": {
+        "note": "Este bloco de 15 topicos de Informatica nao existia em nenhuma branch (ACS tambem nao tem staging_file para nenhum deles), entao foi escrito originalmente aqui (INEDITA_APROVA_VALIDADA). Pode ser reaproveitado pelo ACS quando a branch dele for atualizada, ja que o edital repete os mesmos 15 topicos."
+      }
     },
     {
       "position": 3,
