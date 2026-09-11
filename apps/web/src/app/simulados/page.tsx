@@ -1,15 +1,18 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
-import { TargetIcon } from "@/components/icons";
+import { TargetIcon, PlayIcon, ChevronRightIcon } from "@/components/icons";
 import {
   createMockExam,
   getStudyCourse,
+  listMockExams,
   type Difficulty,
+  type MockExamListItem,
   type MockExamMode,
   type StudySubject,
 } from "@/lib/student-api";
@@ -18,6 +21,12 @@ import { apiFetch } from "@/lib/api";
 
 type CourseOption = { id: string; title: string };
 type StudentModule = { courses: CourseOption[] };
+
+const modeLabel: Record<MockExamMode, string> = {
+  complete: "Simulado completo",
+  subject: "Por matéria",
+  wrong: "Revisão de erros",
+};
 
 export default function SimuladosPage() {
   const { user, loading } = useAuth();
@@ -34,6 +43,14 @@ export default function SimuladosPage() {
   const [repeatAnswered, setRepeatAnswered] = useState(false);
   const [error, setError] = useState("");
   const [generating, setGenerating] = useState(false);
+  const [pastExams, setPastExams] = useState<MockExamListItem[]>([]);
+
+  useEffect(() => {
+    if (!user) return;
+    listMockExams()
+      .then(setPastExams)
+      .catch(() => undefined);
+  }, [user]);
 
   useEffect(() => {
     if (!user) return;
@@ -247,6 +264,68 @@ export default function SimuladosPage() {
           {generating ? "Gerando..." : "Gerar simulado"}
         </button>
       </section>
+
+      {pastExams.length > 0 && (
+        <section className="panel" style={{ marginTop: 16 }}>
+          <div className="panel-title">
+            <h2>Simulados anteriores</h2>
+            <span>{pastExams.length}</span>
+          </div>
+          <div style={{ display: "grid", gap: 10 }}>
+            {pastExams.map((exam) => {
+              const unfinished = exam.submitted_at === null;
+              const percent = exam.question_count > 0 ? Math.round((exam.correct_count / exam.question_count) * 100) : 0;
+              const date = new Date(exam.created_at).toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", year: "numeric" });
+              return (
+                <Link
+                  key={exam.id}
+                  href={`/simulados/${exam.id}`}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                    gap: 12,
+                    padding: "12px 14px",
+                    borderRadius: 12,
+                    border: "1px solid var(--line)",
+                    textDecoration: "none",
+                    color: "inherit",
+                  }}
+                >
+                  <div style={{ minWidth: 0 }}>
+                    <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+                      <strong style={{ fontSize: 13 }}>{modeLabel[exam.mode]}</strong>
+                      <span className="stat-help">{exam.course_title}</span>
+                    </div>
+                    <div className="stat-help" style={{ marginTop: 3 }}>
+                      {date} ·{" "}
+                      {unfinished
+                        ? `${exam.answered_count}/${exam.question_count} respondidas`
+                        : `${exam.correct_count}/${exam.question_count} acertos (${percent}%)`}
+                    </div>
+                  </div>
+                  <span
+                    className={unfinished ? "btn-primary" : "btn-secondary"}
+                    style={{ flex: "none", fontSize: 12, padding: "7px 12px" }}
+                  >
+                    {unfinished ? (
+                      <>
+                        <PlayIcon size={14} />
+                        Continuar
+                      </>
+                    ) : (
+                      <>
+                        Ver resultado
+                        <ChevronRightIcon size={14} />
+                      </>
+                    )}
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+      )}
     </AppShell>
   );
 }

@@ -497,3 +497,111 @@ func TestMockExamRejectsUnentitledCourse(t *testing.T) {
 		t.Fatalf("unentitled course: want 404, got %d (%v)", code, out)
 	}
 }
+
+func doAuthedJSONList(t *testing.T, h http.Handler, fx mockExamFixture, method, path string) (int, []map[string]any) {
+	t.Helper()
+
+	req := httptest.NewRequest(method, path, nil)
+	ctx := auth.WithUser(req.Context(), auth.User{UID: fx.firebaseUID, Email: fx.firebaseUID + "@example.com"})
+	req = req.WithContext(ctx)
+
+	rec := httptest.NewRecorder()
+	h.ServeHTTP(rec, req)
+	if rec.Body.Len() == 0 {
+		return rec.Code, nil
+	}
+	var out []map[string]any
+	if err := json.Unmarshal(rec.Body.Bytes(), &out); err != nil {
+		t.Fatalf("decode response body as list %q: %v", rec.Body.String(), err)
+	}
+	return rec.Code, out
+}
+
+// A student who closes the tab mid-simulado must be able to find it again:
+// the list endpoint has to surface both an unfinished exam (so /simulados
+// can offer "continuar") and a submitted one with its score, most recent
+// first.
+func TestListMockExams(t *testing.T) {
+	pool := testPool(t)
+	q := sqlc.New(pool)
+	admin := adminRouter(pool, q, nil)
+	exams := mockExamsRouter(pool)
+
+	fx := seedMockExamFixture(t, pool, admin)
+
+	// Unfinished exam: created, one question answered, never submitted.
+	code, unfinished := doAuthedJSON(t, exams, fx, http.MethodPost, "/", map[string]any{
+		"course_id":  fx.courseID.String(),
+		"mode":       "subject",
+		"subject_id": fx.subjects[0].id.String(),
+		"quantity":   2,
+	})
+	if code != http.StatusCreated {
+		t.Fatalf("create unfinished exam: want 201, got %d (%v)", code, unfinished)
+	}
+	unfinishedID := unfinished["id"].(string)
+	questions, _ := unfinished["questions"].([]any)
+	firstQuestionID := questions[0].(map[string]any)["id"].(string)
+	code, _ = doAuthedJSON(t, exams, fx, http.MethodPost, "/"+unfinishedID+"/questions/"+firstQuestionID+"/answer",
+		map[string]any{"option_position": 1})
+	if code != http.StatusOK {
+		t.Fatalf("answer unfinished exam question: want 200, got %d", code)
+	}
+
+	// Submitted exam, created after the first so it sorts first (most recent).
+	code, submitted := doAuthedJSON(t, exams, fx, http.MethodPost, "/", map[string]any{
+		"course_id":  fx.courseID.String(),
+		"mode":       "subject",
+		"subject_id": fx.subjects[0].id.String(),
+		"quantity":   2,
+	})
+	if code != http.StatusCreated {
+		t.Fatalf("create submitted exam: want 201, got %d (%v)", code, submitted)
+	}
+	submittedID := submitted["id"].(string)
+	questions, _ = submitted["questions"].([]any)
+	for _, q := range questions {
+		qID := q.(map[string]any)["id"].(string)
+		code, _ = doAuthedJSON(t, exams, fx, http.MethodPost, "/"+submittedID+"/questions/"+qID+"/answer",
+			map[string]any{"option_position": 1})
+		if code != http.StatusOK {
+			t.Fatalf("answer submitted exam question: want 200, got %d", code)
+		}
+	}
+	code, _ = doAuthedJSON(t, exams, fx, http.MethodPost, "/"+submittedID+"/submit", nil)
+	if code != http.StatusOK {
+		t.Fatalf("submit exam: want 200, got %d", code)
+	}
+
+	code, list := doAuthedJSONList(t, exams, fx, http.MethodGet, "/")
+	if code != http.StatusOK {
+		t.Fatalf("list mock exams: want 200, got %d", code)
+	}
+	if len(list) != 2 {
+		t.Fatalf("want 2 exams in list, got %d (%v)", len(list), list)
+	}
+
+	// Most recent (submitted) first.
+	if list[0]["id"].(string) != submittedID {
+		t.Fatalf("want most recent exam (submitted) first, got %v", list[0])
+	}
+	if list[0]["submitted_at"] == nil {
+		t.Fatalf("want submitted_at set on the submitted exam, got %v", list[0])
+	}
+	if int(list[0]["answered_count"].(float64)) != 2 || int(list[0]["correct_count"].(float64)) != 2 {
+		t.Fatalf("want answered_count=2 correct_count=2 on the submitted exam, got %v", list[0])
+	}
+
+	if list[1]["id"].(string) != unfinishedID {
+		t.Fatalf("want unfinished exam second, got %v", list[1])
+	}
+	if list[1]["submitted_at"] != nil {
+		t.Fatalf("want submitted_at nil on the unfinished exam, got %v", list[1])
+	}
+	if int(list[1]["answered_count"].(float64)) != 1 {
+		t.Fatalf("want answered_count=1 on the unfinished exam (1 of 2 questions answered), got %v", list[1])
+	}
+	if int(list[1]["question_count"].(float64)) != 2 {
+		t.Fatalf("want question_count=2 on the unfinished exam, got %v", list[1])
+	}
+}

@@ -50,6 +50,11 @@ export type MockExam = {
   duration_minutes: number | null; submitted_at: string | null;
   questions: MockExamQuestion[]; answers: MockExamAnswer[]; result: MockExamResult | null;
 };
+export type MockExamListItem = {
+  id: string; course_id: string; course_title: string; mode: MockExamMode;
+  question_count: number; answered_count: number; correct_count: number;
+  created_at: string; submitted_at: string | null;
+};
 export type CreateMockExamInput = {
   course_id: string; mode: MockExamMode; subject_id?: string; difficulty?: Difficulty;
   quantity: number; duration_minutes?: number; repeat_answered?: boolean;
@@ -87,6 +92,7 @@ export const savePreferences = (input: Preferences) => request<Preferences>("/ap
 export const createMockExam = (input: CreateMockExamInput) =>
   request<MockExam>("/api/student/mock-exams", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(input) });
 export const getMockExam = (examId: string) => request<MockExam>(`/api/student/mock-exams/${examId}`);
+export const listMockExams = () => request<MockExamListItem[]>("/api/student/mock-exams");
 export const submitMockExamAnswer = (examId: string, questionId: string, optionPosition: number) =>
   request<StudyAnswer>(`/api/student/mock-exams/${examId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
 export const submitMockExam = (examId: string) =>

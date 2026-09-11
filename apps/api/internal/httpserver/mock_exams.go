@@ -69,6 +69,18 @@ type mockExamOut struct {
 	Result          *mockExamResult       `json:"result"`
 }
 
+type mockExamListItem struct {
+	ID            uuid.UUID `json:"id"`
+	CourseID      uuid.UUID `json:"course_id"`
+	CourseTitle   string    `json:"course_title"`
+	Mode          string    `json:"mode"`
+	QuestionCount int       `json:"question_count"`
+	AnsweredCount int       `json:"answered_count"`
+	CorrectCount  int       `json:"correct_count"`
+	CreatedAt     string    `json:"created_at"`
+	SubmittedAt   *string   `json:"submitted_at"`
+}
+
 // mockExamsRouter is mounted at /api/student/mock-exams. It generates,
 // serves, grades and finalizes simulados: "complete" honors each subject's
 // official edital weight (subjects.exam_weight_percent), "subject" draws
@@ -312,6 +324,56 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 			return
 		}
 		writeJSON(w, http.StatusCreated, out)
+	})
+
+	// GET / lists the student's own simulados, most recent first, so the
+	// /simulados page can offer "continuar" on an unfinished one (submitted_at
+	// is nil, answered_count < question_count) instead of it being lost the
+	// moment the student closes the tab without submitting.
+	r.Get("/", func(w http.ResponseWriter, req *http.Request) {
+		user, ok := auth.UserFromContext(req.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
+		var userID uuid.UUID
+		if err := pool.QueryRow(req.Context(), "SELECT id FROM users WHERE firebase_uid = $1", user.UID).Scan(&userID); err != nil {
+			writeError(w, http.StatusUnauthorized, "unknown user")
+			return
+		}
+		rows, err := pool.Query(req.Context(), `
+			SELECT me.id, me.course_id, c.title, me.mode, me.question_count, me.created_at::text, me.submitted_at::text,
+				(SELECT COUNT(DISTINCT question_id) FROM user_question_attempts WHERE mock_exam_id = me.id) AS answered_count,
+				(SELECT COUNT(*) FROM (
+					SELECT DISTINCT ON (question_id) is_correct FROM user_question_attempts
+					WHERE mock_exam_id = me.id ORDER BY question_id, answered_at DESC
+				) latest WHERE latest.is_correct) AS correct_count
+			FROM mock_exams me
+			JOIN courses c ON c.id = me.course_id
+			WHERE me.user_id = $1
+			ORDER BY me.created_at DESC
+			LIMIT 30`, userID)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "list mock exams")
+			return
+		}
+		defer rows.Close()
+		items := []mockExamListItem{}
+		for rows.Next() {
+			var item mockExamListItem
+			var submittedAt *string
+			if err := rows.Scan(&item.ID, &item.CourseID, &item.CourseTitle, &item.Mode, &item.QuestionCount, &item.CreatedAt, &submittedAt, &item.AnsweredCount, &item.CorrectCount); err != nil {
+				writeError(w, http.StatusInternalServerError, "scan mock exam")
+				return
+			}
+			item.SubmittedAt = submittedAt
+			items = append(items, item)
+		}
+		if err := rows.Err(); err != nil {
+			writeError(w, http.StatusInternalServerError, "list mock exams")
+			return
+		}
+		writeJSON(w, http.StatusOK, items)
 	})
 
 	r.Route("/{examID}", func(r chi.Router) {
