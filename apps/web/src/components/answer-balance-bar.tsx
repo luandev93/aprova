@@ -7,10 +7,10 @@ export function AnswerBalanceBar({
   wrong: number;
   total: number;
 }) {
-  const safeTotal = Math.max(1, total);
-  const correctWidth = Math.min(50, (correct / safeTotal) * 50);
-  const wrongWidth = Math.min(50, (wrong / safeTotal) * 50);
   const answered = correct + wrong;
+  const safeAnswered = Math.max(1, answered);
+  const correctWidth = Math.min(50, (correct / safeAnswered) * 50);
+  const wrongWidth = Math.min(50, (wrong / safeAnswered) * 50);
 
   return (
     <div
