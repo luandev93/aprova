@@ -60,52 +60,89 @@
         {
           "position": 1,
           "title": "Acentuação gráfica",
-          "official_igeduc_evidence": ["Q4231869 — IGEDUC — Salgueiro/PE — ACS — 2026"]
+          "official_igeduc_evidence": [
+            "Q4231869 — IGEDUC — Salgueiro/PE — ACS — 2026"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-portugues-01-acentuacao-grafica.json"
         },
         {
           "position": 2,
           "title": "Análise e interpretação de textos",
-          "official_igeduc_evidence": ["Q4231870 — IGEDUC — Salgueiro/PE — ACS — 2026", "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"]
+          "official_igeduc_evidence": [
+            "Q4231870 — IGEDUC — Salgueiro/PE — ACS — 2026",
+            "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-portugues-02-analise-interpretacao-textos.json"
         },
         {
           "position": 3,
-          "title": "Coerência textual"
+          "title": "Coerência textual",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-portugues-03-coerencia-textual.json"
         },
         {
           "position": 4,
           "title": "Coesão textual",
-          "official_igeduc_evidence": ["Q4089454 — IGEDUC — Capoeiras/PE — ACS — 2026", "Q3949960 — IGEDUC — Serraria/PB — ACS — 2026"]
+          "official_igeduc_evidence": [
+            "Q4089454 — IGEDUC — Capoeiras/PE — ACS — 2026",
+            "Q3949960 — IGEDUC — Serraria/PB — ACS — 2026"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-portugues-04-coesao-textual.json"
         },
         {
           "position": 5,
           "title": "Concordância nominal",
-          "official_igeduc_evidence": ["Q4231871 — IGEDUC — Salgueiro/PE — ACS — 2026", "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"]
+          "official_igeduc_evidence": [
+            "Q4231871 — IGEDUC — Salgueiro/PE — ACS — 2026",
+            "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-portugues-05-concordancia-nominal.json"
         },
         {
           "position": 6,
           "title": "Concordância verbal",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — ACS — 2025"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — ACS — 2025"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-portugues-06-concordancia-verbal.json"
         },
         {
           "position": 7,
           "title": "Emprego da crase",
-          "official_igeduc_evidence": ["IGEDUC — São José do Campestre/RN — ACS — 2026", "IGEDUC — Serraria/PB — ACS — 2026"]
+          "official_igeduc_evidence": [
+            "IGEDUC — São José do Campestre/RN — ACS — 2026",
+            "IGEDUC — Serraria/PB — ACS — 2026"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-portugues-07-emprego-crase.json"
         },
         {
           "position": 8,
           "title": "Ortografia oficial",
-          "official_igeduc_evidence": ["Q4231874 — IGEDUC — Salgueiro/PE — ACS — 2026", "IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"]
+          "official_igeduc_evidence": [
+            "Q4231874 — IGEDUC — Salgueiro/PE — ACS — 2026",
+            "IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-portugues-08-ortografia-oficial.json"
         },
         {
           "position": 9,
           "title": "Pontuação",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-portugues-09-pontuacao.json"
         }
       ],
       "reuse_policy": {
-        "source_course_slug": "acs-trindade-pe-2026",
-        "status": "COBERTO_POR_REUSO_INTEGRAL",
-        "rule": "O conteúdo do edital é idêntico ao do ACS. Reutilizar as aulas e questões existentes sem duplicação editorial."
+        "note": "O bloco original apontava para reuso do ACS, mas o ACS nao tinha estes 9 topicos escritos. Conteudo original identico ja existia na branch codex/agente-endemias-trindade-2026-content (mesmos 9 primeiros topicos do bloco de Portugues do ACE) e foi portado diretamente para ca (INEDITA_APROVA_VALIDADA, IDs renomeados para evitar colisao)."
       }
     },
     {
@@ -117,76 +154,122 @@
         {
           "position": 1,
           "title": "Aplicativos de edição de texto",
-          "official_igeduc_evidence": ["IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-01-editores-texto.json"
         },
         {
           "position": 2,
           "title": "Armazenamento em nuvem",
-          "official_igeduc_evidence": ["IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-02-armazenamento-nuvem.json"
         },
         {
           "position": 3,
           "title": "Backup de dados",
-          "official_igeduc_evidence": ["IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-03-backup-dados.json"
         },
         {
           "position": 4,
-          "title": "Conceitos básicos de hardware e software"
+          "title": "Conceitos básicos de hardware e software",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-04-hardware-software.json"
         },
         {
           "position": 5,
-          "title": "Correio eletrônico (e-mail)"
+          "title": "Correio eletrônico (e-mail)",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-05-correio-eletronico.json"
         },
         {
           "position": 6,
           "title": "Ferramentas de planilhas eletrônicas",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-06-planilhas-eletronicas.json"
         },
         {
           "position": 7,
           "title": "Formatação de documentos",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-07-formatacao-documentos.json"
         },
         {
           "position": 8,
-          "title": "Internet e navegação em navegadores"
+          "title": "Internet e navegação em navegadores",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-08-internet-navegadores.json"
         },
         {
           "position": 9,
           "title": "Noções de segurança da informação",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025", "IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025",
+            "IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-09-seguranca-informacao.json"
         },
         {
           "position": 10,
           "title": "Sistema operacional Windows",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025", "IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025",
+            "IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-10-sistema-windows.json"
         },
         {
           "position": 11,
-          "title": "Softwares de apresentação"
+          "title": "Softwares de apresentação",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-11-softwares-apresentacao.json"
         },
         {
           "position": 12,
-          "title": "Teclas de atalho"
+          "title": "Teclas de atalho",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-12-teclas-atalho.json"
         },
         {
           "position": 13,
-          "title": "Uso de periféricos (impressora, scanner, teclado e mouse)"
+          "title": "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-13-perifericos.json"
         },
         {
           "position": 14,
-          "title": "Uso de pastas e gerenciamento de arquivos"
+          "title": "Uso de pastas e gerenciamento de arquivos",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-14-pastas-arquivos.json"
         },
         {
           "position": 15,
           "title": "Vírus e malware",
-          "official_igeduc_evidence": ["IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "content/staging/tecnico-enfermagem-informatica-15-virus-malware.json"
         }
       ],
       "reuse_policy": {
-        "source_course_slug": "acs-trindade-pe-2026",
-        "status": "COBERTO_POR_REUSO_INTEGRAL",
-        "rule": "O conteúdo do edital é idêntico ao do ACS. Reutilizar as aulas e questões existentes sem duplicação editorial."
+        "note": "O bloco original apontava para reuso do ACS, mas o ACS nao tinha estes 15 topicos escritos. Conteudo original identico ja existia na branch codex/agente-endemias-trindade-2026-content (mesmo bloco de Informatica do ACE) e foi portado diretamente para ca (INEDITA_APROVA_VALIDADA, IDs renomeados para evitar colisao)."
       }
     },
     {
@@ -210,7 +293,9 @@
         {
           "position": 3,
           "title": "Administração de medicamentos conforme prescrição e orientação da equipe de enfermagem",
-          "official_igeduc_evidence": ["IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"],
+          "official_igeduc_evidence": [
+            "IGEDUC — Cupira/PE — Técnico de Enfermagem — 2024"
+          ],
           "coverage_status": "COBERTO_COM_CONTEUDO_NOVO",
           "staging_file": "tecnico-enfermagem-profissionais-03-administracao-medicamentos.json"
         },
@@ -265,7 +350,10 @@
         {
           "position": 12,
           "title": "Identificação e comunicação de alterações nas condições de saúde dos pacientes",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025", "IGEDUC — Triunfo/PE — Técnico de Enfermagem — 2023"],
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025",
+            "IGEDUC — Triunfo/PE — Técnico de Enfermagem — 2023"
+          ],
           "coverage_status": "PENDENTE_CONTEUDO_ESPECIFICO",
           "staging_file": "tecnico-enfermagem-profissionais-12-identificacao-comunicacao-alteracoes.json"
         },
@@ -329,75 +417,118 @@
         {
           "position": 1,
           "title": "Atenção primária à saúde",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Enfermeiro — 2025"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — Enfermeiro — 2025"
+          ],
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-01-atencao-primaria-saude.json"
         },
         {
           "position": 2,
-          "title": "Determinantes sociais da saúde"
+          "title": "Determinantes sociais da saúde",
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-02-determinantes-sociais-saude.json"
         },
         {
           "position": 3,
           "title": "Epidemiologia básica",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Enfermeiro — 2025"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — Enfermeiro — 2025"
+          ],
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-03-epidemiologia-basica.json"
         },
         {
           "position": 4,
-          "title": "Educação em saúde"
+          "title": "Educação em saúde",
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-04-educacao-em-saude.json"
         },
         {
           "position": 5,
           "title": "Humanização no atendimento em saúde",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Enfermeiro — 2025"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — Enfermeiro — 2025"
+          ],
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-05-humanizacao-atendimento-saude.json"
         },
         {
           "position": 6,
-          "title": "Modelos de atenção à saúde"
+          "title": "Modelos de atenção à saúde",
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-06-modelos-atencao-saude.json"
         },
         {
           "position": 7,
           "title": "Participação e controle social na saúde",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — ACS — 2025"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — ACS — 2025"
+          ],
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-07-participacao-controle-social-saude.json"
         },
         {
           "position": 8,
-          "title": "Políticas públicas de saúde"
+          "title": "Políticas públicas de saúde",
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-08-politicas-publicas-saude.json"
         },
         {
           "position": 9,
-          "title": "Prevenção e promoção da saúde"
+          "title": "Prevenção e promoção da saúde",
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-09-prevencao-promocao-saude.json"
         },
         {
           "position": 10,
-          "title": "Programas de saúde pública"
+          "title": "Programas de saúde pública",
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-10-programas-saude-publica.json"
         },
         {
           "position": 11,
-          "title": "Rede de atenção à saúde"
+          "title": "Rede de atenção à saúde",
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-11-rede-atencao-saude.json"
         },
         {
           "position": 12,
           "title": "Sistema Único de Saúde (SUS)",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Enfermeiro — 2025", "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — Enfermeiro — 2025",
+            "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"
+          ],
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-12-sistema-unico-saude-sus.json"
         },
         {
           "position": 13,
-          "title": "Vigilância ambiental em saúde"
+          "title": "Vigilância ambiental em saúde",
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-13-vigilancia-ambiental-saude.json"
         },
         {
           "position": 14,
           "title": "Vigilância epidemiológica",
-          "official_igeduc_evidence": ["IGEDUC — Jatobá/PE — ACS — 2023"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Jatobá/PE — ACS — 2023"
+          ],
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-14-vigilancia-epidemiologica.json"
         },
         {
           "position": 15,
           "title": "Vigilância sanitária",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — ACS — 2025"]
+          "official_igeduc_evidence": [
+            "IGEDUC — Calumbi/PE — ACS — 2025"
+          ],
+          "status": "COBERTO_VIA_ARQUIVO_COMPARTILHADO_SAUDE_PUBLICA",
+          "staging_file": "content/staging/saude-publica-15-vigilancia-sanitaria.json"
         }
       ],
       "reuse_policy": {
-        "source_course_slug": "acs-trindade-pe-2026",
-        "status": "COBERTO_POR_REUSO_INTEGRAL",
-        "rule": "O conteúdo do edital é idêntico ao do ACS. Reutilizar as aulas e questões existentes sem duplicação editorial."
+        "note": "O bloco original apontava para reuso do ACS, mas o ACS nao tinha staging_file para estes 15 topicos. Os arquivos genericos e compartilhados content/staging/saude-publica-XX-*.json ja existiam no repo antes desta branch e sao referenciados diretamente aqui, sem copia."
       }
     }
   ],
