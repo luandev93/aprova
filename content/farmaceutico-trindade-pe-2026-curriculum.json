@@ -395,23 +395,29 @@
         },
         {
           "position": 13,
-          "title": "Vigilância ambiental em saúde"
+          "title": "Vigilância ambiental em saúde",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-13-vigilancia-ambiental.json"
         },
         {
           "position": 14,
           "title": "Vigilância epidemiológica",
-          "official_igeduc_evidence": ["IGEDUC — Jatobá/PE — ACS — 2023"]
+          "official_igeduc_evidence": ["IGEDUC — Jatobá/PE — ACS — 2023"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-14-vigilancia-epidemiologica.json"
         },
         {
           "position": 15,
           "title": "Vigilância sanitária",
-          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — ACS — 2025"]
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — ACS — 2025"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-15-vigilancia-sanitaria.json"
         }
       ],
       "reuse_policy": {
         "source_course_slug": "acs-trindade-pe-2026",
-        "rule": "O edital repete literalmente os mesmos quinze tópicos já existentes no curso ACS.",
-        "status": "COBERTO_POR_REUSO"
+        "rule": "O edital repete literalmente os mesmos quinze tópicos já existentes no curso ACS. Como o curso ACS ainda não tinha aulas de Saúde Pública escritas, as 15 aulas foram escritas originalmente aqui (INEDITA_APROVA_VALIDADA) e podem ser reaproveitadas pelo ACS/Enfermeiro/Técnico de Enfermagem quando suas branches forem atualizadas.",
+        "status": "COBERTO_COM_CONTEUDO_NOVO_AQUI_DISPONIVEL_PARA_REUSO_REVERSO"
       }
     }
   ],
