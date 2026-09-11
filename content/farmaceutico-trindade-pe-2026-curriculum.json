@@ -72,7 +72,9 @@
             "coerência",
             "gêneros textuais",
             "variedades linguísticas"
-          ]
+          ],
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-portugues-01-interpretacao-analise-textual.json"
         },
         {
           "position": 2,
@@ -82,7 +84,9 @@
             "ofícios",
             "circulares",
             "protocolos"
-          ]
+          ],
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-portugues-02-redacao-oficial.json"
         },
         {
           "position": 3,
@@ -94,13 +98,15 @@
             "regência",
             "crase",
             "pontuação"
-          ]
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-portugues-03-sintaxe.json"
         }
       ],
       "reuse_policy": {
         "source_course_slug": "enfermeiro-trindade-pe-2026",
         "rule": "Reutilizar integralmente o mesmo bloco de nível superior da área da Saúde.",
-        "status": "DEPENDENTE_DA_INTEGRACAO_DA_BRANCH_ENFERMEIRO"
+        "status": "APLICADO_2_DE_3_TOPICOS_TOPICO_3_SINTAXE_TEVE_CONTEUDO_PROPRIO_POIS_NAO_EXISTIA_NO_ENFERMEIRO"
       }
     },
     {
