@@ -33,18 +33,8 @@ jobs:
             node content/tools/audit-question-expansion-baseline.mjs --write
           fi
 
-      - name: Commit frozen baseline if created
-        shell: bash
-        run: |
-          if [ -n "$(git status --porcelain -- content/question-expansion-baseline.json)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add content/question-expansion-baseline.json
-            git commit -m "chore: registra baseline de questões por módulo"
-            git push origin HEAD:feat/expand-hard-questions-30pct
-          else
-            echo "Baseline already frozen."
-          fi
+      - name: Build priority matrix
+        run: node content/tools/build-question-expansion-priority-matrix.mjs
 
       - name: Verify manifests remain schema v3 compatible
         shell: bash
@@ -66,3 +56,16 @@ jobs:
             console.log(`${file}: ${questions.length} questions`);
           }
           NODE
+
+      - name: Commit generated planning artifacts
+        shell: bash
+        run: |
+          if [ -n "$(git status --porcelain -- content/question-expansion-baseline.json content/question-expansion-priority-matrix.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add content/question-expansion-baseline.json content/question-expansion-priority-matrix.json
+            git commit -m "content: materializa baseline e matriz da expansão"
+            git push origin HEAD:feat/expand-hard-questions-30pct
+          else
+            echo "Planning artifacts already materialized."
+          fi
