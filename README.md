@@ -197,7 +197,7 @@ O módulo **não é considerado pronto** apenas porque uma disciplina ou um mani
 | Disciplina | Peso na prova | Estado editorial |
 |---|---:|---|
 | Língua Portuguesa | 10/50 | 14 tópicos, 14 aulas e 140 questões na primeira camada robusta; ampliação do banco ainda prevista |
-| Informática | 10/50 | 15/15 tópicos, 15 aulas e 150 questões na primeira camada; ampliação e revisão ainda previstas |
+| Informática | 10/50 | 15/15 tópicos, 15 aulas e 150 questões na primeira camada robusta; ampliação e revisão ainda previstas |
 | Conhecimentos Profissionais — ACS | 15/50 | 20/20 tópicos, 20 aulas e 200 questões na primeira camada robusta; ampliação e revisão ainda previstas |
 | Saúde Pública | 15/50 | 15/15 tópicos, 15 aulas e 150 questões na primeira camada robusta; ampliação e revisão ainda previstas |
 
@@ -321,10 +321,12 @@ Firebase Auth → autenticação de usuários
 ### Conteúdo
 
 - Língua Portuguesa possui a primeira camada robusta concluída em staging.
-- Conhecimentos Profissionais — ACS possui a primeira camada integral concluída. Saúde Pública concluiu os 15 tópicos da primeira camada, encerrando com vigilância ambiental, epidemiológica e sanitária. Informática possui 15 de 15 tópicos concluídos; o próximo próximo marco editorial é ampliar os bancos além das dez questões iniciais e executar revisão cruzada das quatro disciplinas. As duas disciplinas representam 30 das 50 questões da prova.
+- Conhecimentos Profissionais — ACS possui a primeira camada integral concluída. Saúde Pública concluiu os 15 tópicos da primeira camada, encerrando com vigilância ambiental, epidemiológica e sanitária. Informática possui 15 de 15 tópicos concluídos; o próximo marco editorial é ampliar os bancos além das dez questões iniciais e executar revisão cruzada das quatro disciplinas. As duas disciplinas representam 30 das 50 questões da prova.
 - Completar Informática e ampliar os bancos de todas as matérias além da camada inicial de dez questões por aula.
 - Fazer revisão editorial cruzada antes de considerar o módulo ACS concluído.
-- Técnico de Enfermagem (59/59), Farmacêutico (48/48) e Agente de Combate às Endemias (64/64) concluíram a primeira camada editorial em suas branches próprias — ver seções dedicadas acima. Nenhum dos três tem manifesto schema v3 gerado ainda; esse é o próximo passo antes de qualquer dry-run, auditoria técnica independente ou importação.
+- Técnico de Enfermagem (59/59), Farmacêutico (48/48), Agente de Combate às Endemias (64/64) e Professor I dos Anos Iniciais (66/66) já têm manifesto schema v3 gerado (`content/tools/build-<curso>-manifest.mjs`) e validado com `go test ./...` + `content-import -dry-run`, além de auditoria técnica independente (contagem de questões/alternativas, gabarito único, `topic_keys` referenciando tópicos declarados, ausência de conteúdo vazio). Todos os quatro branches editoriais foram mergeados nesta branch canônica.
+- Durante a auditoria de ACE, o gerador `content/tools/build-ace-manifest.mjs` que já existia na branch editorial foi descartado: ele varria `content/staging/` por prefixo (`portugues-`, `informatica-`) e por isso capturava silenciosamente os arquivos genéricos do ACS (`APROVA-PORT-*`, curso `acs-trindade-pe-2026`) em vez do conteúdo próprio de ACE (`APROVA-ACE-PORT-*`, arquivos `ace-portugues-*`/`ace-informatica-*`) apontado pelo `staging_file` de cada tópico no curriculum.json. O gerador final lê `staging_file` diretamente do curriculum, a mesma abordagem usada para Farmacêutico e Técnico de Enfermagem.
+- Próximo passo dos quatro cursos: backup do banco de produção, importação real sem `--replace` (cursos novos), restauração manual de `exam_weight_percent`, concessão de entitlement e teste de fumaça — todos pendentes de autorização explícita, sem código de aplicação a alterar (backend é agnóstico de curso).
 
 ### Aplicação
 
