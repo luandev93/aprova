@@ -3,6 +3,7 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
+import { questionSource } from "./question-source.mjs";
 
 const root = process.cwd();
 const contentDir = path.join(root, "content");
@@ -10,6 +11,7 @@ const authoredDir = path.join(contentDir, "question-expansion-authored");
 const baseline = JSON.parse(await readFile(path.join(contentDir, "question-expansion-baseline.json"), "utf8"));
 const marker = "[EXPANSAO_DIFICIL_30]";
 const authoredMarker = "[AUTORIA_CURADA]";
+const curatedLayer = "CURATED_ADD_ONLY";
 
 function assert(condition, message) {
   if (!condition) throw new Error(message);
@@ -57,6 +59,12 @@ function optionBodyAudit(question) {
 }
 
 const moduleBySlug = new Map(baseline.modules.map((module) => [module.course_slug, module]));
+moduleBySlug.set("professor-ensino-infantil-trindade-pe-2026", {
+  course_slug: "professor-ensino-infantil-trindade-pe-2026",
+  manifest: "professor-ensino-infantil-trindade-pe-2026-v3.json",
+  additive_extra_module: true,
+});
+
 let files = [];
 try {
   files = (await readdir(authoredDir)).filter((file) => file.endsWith(".json")).sort();
@@ -69,20 +77,24 @@ for (const file of files) {
   const payload = JSON.parse(await readFile(path.join(authoredDir, file), "utf8"));
   assert(payload.course_slug, `${file}: course_slug ausente`);
   assert(moduleBySlug.has(payload.course_slug), `${file}: módulo desconhecido ${payload.course_slug}`);
+  const layer = payload.layer ?? "EXPANSAO_DIFICIL_30";
+  assert(["EXPANSAO_DIFICIL_30", curatedLayer].includes(layer), `${file}: layer inválida ${layer}`);
   if (!grouped.has(payload.course_slug)) grouped.set(payload.course_slug, []);
-  grouped.get(payload.course_slug).push({ file, payload });
+  grouped.get(payload.course_slug).push({ file, payload, layer });
 }
 
 const reports = [];
 for (const [courseSlug, entries] of grouped) {
-  const frozen = moduleBySlug.get(courseSlug);
-  const manifestPath = path.join(contentDir, frozen.manifest);
+  const module = moduleBySlug.get(courseSlug);
+  const manifestPath = path.join(contentDir, module.manifest);
   const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
   let removedSynthetic = 0;
+  let removedManaged = 0;
   let insertedAuthored = 0;
+  let insertedOfficial = 0;
   const touchedTopics = new Set();
 
-  for (const { file, payload } of entries) {
+  for (const { file, payload, layer } of entries) {
     const subject = (manifest.subjects ?? []).find((entry) => normalize(entry.title) === normalize(payload.subject_title));
     assert(subject, `${file}: disciplina não encontrada: ${payload.subject_title}`);
 
@@ -92,6 +104,11 @@ for (const [courseSlug, entries] of grouped) {
       touchedTopics.add(topicKey);
       assert(Array.isArray(batch.questions), `${file}/${batch.topic_title}: questions ausente`);
       assert(batch.questions.length === batch.required_new_hard_questions, `${file}/${batch.topic_title}: ${batch.questions.length} questões; cota ${batch.required_new_hard_questions}`);
+
+      const managedMarker = layer === curatedLayer
+        ? `[AUTORIA_CURADA:${String(batch.batch_id ?? "").trim()}]`
+        : null;
+      if (layer === curatedLayer) assert(batch.batch_id?.trim(), `${file}/${batch.topic_title}: batch_id obrigatório na camada curada`);
 
       const targetLessons = (subject.lessons ?? []).filter((lesson) => {
         const root = rootTopic(subject, lesson.topic_keys?.[0]);
@@ -103,8 +120,14 @@ for (const [courseSlug, entries] of grouped) {
         const kept = [];
         for (const question of lesson.questions ?? []) {
           const qRoot = rootTopic(subject, question.topic_keys?.[0]);
-          if (isExpansion(question) && normalize(qRoot?.title) === normalize(batch.topic_title)) removedSynthetic += 1;
-          else kept.push(question);
+          const sameTopic = normalize(qRoot?.title) === normalize(batch.topic_title);
+          if (layer === "EXPANSAO_DIFICIL_30" && isExpansion(question) && sameTopic) {
+            removedSynthetic += 1;
+          } else if (layer === curatedLayer && sameTopic && String(question.source?.notes ?? "").includes(managedMarker)) {
+            removedManaged += 1;
+          } else {
+            kept.push(question);
+          }
         }
         lesson.questions = kept;
       }
@@ -127,10 +150,26 @@ for (const [courseSlug, entries] of grouped) {
         const qRoot = rootTopic(subject, question.topic_keys[0]);
         assert(normalize(qRoot?.title) === normalize(batch.topic_title), `${file}/${batch.topic_title}: topic_keys apontam para ${qRoot?.title ?? "tópico inexistente"}`);
 
-        question.source = {
-          source_type: "INEDITA_APROVA_VALIDADA",
-          notes: `${marker} ${authoredMarker} Questão autoral APROVA, redigida especificamente para o tópico oficial e submetida às travas de integridade editorial da expansão.`,
-        };
+        if (layer === "EXPANSAO_DIFICIL_30") {
+          // Preserve the historical expansion behavior exactly for the six
+          // frozen modules and their existing authoring files.
+          question.source = {
+            source_type: "INEDITA_APROVA_VALIDADA",
+            notes: `${marker} ${authoredMarker} Questão autoral APROVA, redigida especificamente para o tópico oficial e submetida às travas de integridade editorial da expansão.`,
+          };
+        } else {
+          const rawSource = question.source && typeof question.source === "object" ? structuredClone(question.source) : null;
+          if (rawSource?.source_type?.startsWith("OFICIAL_")) {
+            question.source = questionSource({ ...question, source: rawSource, source_type: rawSource.source_type });
+            question.source.notes = `${managedMarker} ${authoredMarker} ${String(question.source.notes ?? "").trim()}`.trim();
+            insertedOfficial += 1;
+          } else {
+            question.source = {
+              source_type: "INEDITA_APROVA_VALIDADA",
+              notes: `${managedMarker} ${authoredMarker} Questão autoral APROVA para Professor do Ensino Infantil, vinculada à teoria da aula e submetida às travas editoriais da camada aditiva.`,
+            };
+          }
+        }
         question.review_status = "VALIDADA";
         targetLesson.questions.push(question);
         insertedAuthored += 1;
@@ -144,7 +183,9 @@ for (const [courseSlug, entries] of grouped) {
     authored_files: entries.length,
     topics_replaced: touchedTopics.size,
     removed_expansion_questions: removedSynthetic,
+    removed_managed_additions: removedManaged,
     inserted_authored_questions: insertedAuthored,
+    inserted_official_questions: insertedOfficial,
   });
 }
 
