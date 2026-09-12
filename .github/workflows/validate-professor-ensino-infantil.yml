@@ -31,6 +31,9 @@ jobs:
       - name: Apply official previous-exam questions
         run: node content/tools/apply-professor-infantil-official-additions.mjs
 
+      - name: Sanitize Professor Ensino Infantil schema
+        run: node content/tools/sanitize-professor-infantil-schema.mjs
+
       - name: Regenerate existing manifests in mandatory order
         run: |
           node content/tools/build-acs-manifest.mjs
@@ -92,7 +95,7 @@ jobs:
             if (q.options.filter(o=>o.is_correct).length !== 1) throw new Error('gabarito não único');
           }
           for (const q of official) {
-            if (!q.source?.question_ref || !q.source?.source_url || !q.source?.definitive_answer) throw new Error(`fonte oficial incompleta: ${q.id??q.statement}`);
+            if (!q.source?.question_ref || !q.source?.source_url || !q.source?.definitive_answer) throw new Error(`fonte oficial incompleta: ${q.statement}`);
           }
           console.log(JSON.stringify({status:'PASS', subjects:m.subjects.length, lessons:lessons.length, questions:questions.length, official_igeduc:official.length, minimum_lesson_chars:Math.min(...lessons.map(l=>(l.content_markdown??'').length))}, null, 2));
           NODE
