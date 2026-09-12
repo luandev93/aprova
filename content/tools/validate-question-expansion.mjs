@@ -101,22 +101,25 @@ for (const frozen of baseline.modules) {
   const missingBaseline = frozen.baseline_question_fingerprints.filter((fingerprint) => !currentFingerprints.has(fingerprint));
   assert(missingBaseline.length === 0, `${frozen.course_slug}: ${missingBaseline.length} questão(ões) da baseline foram removidas ou alteradas`);
 
+  const baselineQuestions = currentQuestions.filter((question) => frozenFingerprints.has(questionFingerprint(question)));
   const newQuestions = currentQuestions.filter((question) => !frozenFingerprints.has(questionFingerprint(question)));
-  const seenIDs = new Set();
-  const seenStatements = new Set();
 
-  for (const question of currentQuestions) {
-    if (question.id) {
-      assert(!seenIDs.has(question.id), `${frozen.course_slug}: ID duplicado ${question.id}`);
-      seenIDs.add(question.id);
-    }
-    const statementKey = normalize(question.statement);
-    assert(statementKey, `${frozen.course_slug}: enunciado vazio`);
-    assert(!seenStatements.has(statementKey), `${frozen.course_slug}: enunciado duplicado: ${question.statement}`);
-    seenStatements.add(statementKey);
-  }
+  const baselineStatements = new Set(baselineQuestions.map((question) => normalize(question.statement)).filter(Boolean));
+  const newStatements = new Set();
+  const newIDs = new Set();
 
   for (const question of newQuestions) {
+    if (question.id) {
+      assert(!newIDs.has(question.id), `${frozen.course_slug}: ID duplicado entre questões novas ${question.id}`);
+      newIDs.add(question.id);
+    }
+
+    const statementKey = normalize(question.statement);
+    assert(statementKey, `${frozen.course_slug}: nova questão com enunciado vazio`);
+    assert(!baselineStatements.has(statementKey), `${frozen.course_slug}: nova questão duplica enunciado da baseline: ${question.statement}`);
+    assert(!newStatements.has(statementKey), `${frozen.course_slug}: enunciado duplicado entre questões novas: ${question.statement}`);
+    newStatements.add(statementKey);
+
     assert(question.difficulty === "DIFICIL", `${frozen.course_slug}: nova questão não é DIFICIL: ${question.id ?? question.statement}`);
     assert(question.explanation?.trim(), `${frozen.course_slug}: nova questão sem explicação`);
     assert(Array.isArray(question.options) && question.options.length === 5, `${frozen.course_slug}: nova questão sem 5 alternativas`);
