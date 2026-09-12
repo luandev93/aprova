@@ -1,0 +1,463 @@
+{
+  "version": 2,
+  "course_slug": "farmaceutico-trindade-pe-2026",
+  "title": "Preparação Farmacêutico — Trindade/PE 2026",
+  "status": "EDITORIAL_COMPLETE_48_DE_48_TOPICOS",
+  "source": {
+    "type": "official_edital",
+    "title": "Edital nº 001/2026 do Concurso Público do Município de Trindade (PE)",
+    "publisher": "Instituto IGEDUC",
+    "publication_date": "2026-09-04",
+    "source_url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/188/anexos/dfce1f12-1446-4219-9af9-e448700ba50b.pdf",
+    "general_content_page": 50,
+    "professional_content_page": 60,
+    "exam_questions": 50,
+    "exam_options": 5,
+    "exam_dates": [
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "exact_exam_date_status": "PENDING_CCI"
+  },
+  "role": {
+    "title": "Farmacêutico",
+    "vacancies": {
+      "broad_competition": 3,
+      "pcd": 1,
+      "total": 4
+    },
+    "workload": "30 horas semanais",
+    "remuneration_brl": 3000,
+    "requirements": "Graduação de nível superior em Farmácia e registro ativo e regular no Conselho Regional de Farmácia (CRF) no momento da posse.",
+    "titles_assessment": true
+  },
+  "exam_blueprint": [
+    {
+      "subject": "Língua Portuguesa",
+      "questions": 10,
+      "weight_percent": 20
+    },
+    {
+      "subject": "Legislação em Saúde",
+      "questions": 10,
+      "weight_percent": 20
+    },
+    {
+      "subject": "Conhecimentos Profissionais — Farmácia",
+      "questions": 15,
+      "weight_percent": 30
+    },
+    {
+      "subject": "Saúde Pública",
+      "questions": 15,
+      "weight_percent": 30
+    }
+  ],
+  "subjects": [
+    {
+      "position": 1,
+      "title": "Língua Portuguesa",
+      "exam_question_count": 10,
+      "source_section": "II.E",
+      "topics": [
+        {
+          "position": 1,
+          "title": "Interpretação e análise textual",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "Q4231870 — IGEDUC — Salgueiro/PE — ACS — 2026", "Q4089454 — IGEDUC — Capoeiras/PE — ACS — 2026"],
+          "subtopics": [
+            "compreensão global",
+            "ideias principais e secundárias",
+            "inferências",
+            "coesão",
+            "coerência",
+            "gêneros textuais",
+            "variedades linguísticas"
+          ],
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-portugues-01-interpretacao-analise-textual.json"
+        },
+        {
+          "position": 2,
+          "title": "Redação oficial",
+          "subtopics": [
+            "correspondências",
+            "ofícios",
+            "circulares",
+            "protocolos"
+          ],
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-portugues-02-redacao-oficial.json"
+        },
+        {
+          "position": 3,
+          "title": "Sintaxe",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "Q4231871 — IGEDUC — Salgueiro/PE — ACS — 2026", "IGEDUC — Calumbi/PE — ACS — 2025", "IGEDUC — São José do Campestre/RN — ACS — 2026"],
+          "subtopics": [
+            "concordância verbal",
+            "concordância nominal",
+            "regência",
+            "crase",
+            "pontuação"
+          ],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-portugues-03-sintaxe.json"
+        }
+      ],
+      "reuse_policy": {
+        "source_course_slug": "enfermeiro-trindade-pe-2026",
+        "rule": "Reutilizar integralmente o mesmo bloco de nível superior da área da Saúde.",
+        "status": "APLICADO_2_DE_3_TOPICOS_TOPICO_3_SINTAXE_TEVE_CONTEUDO_PROPRIO_POIS_NAO_EXISTIA_NO_ENFERMEIRO"
+      }
+    },
+    {
+      "position": 2,
+      "title": "Legislação em Saúde",
+      "exam_question_count": 10,
+      "source_section": "II.E",
+      "topics": [
+        {
+          "position": 1,
+          "title": "Sistema Único de Saúde — Lei Federal nº 8.080/1990",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "IGEDUC — Triunfo/PE — Enfermeiro — 2023"],
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-01-lei-8080.json"
+        },
+        {
+          "position": 2,
+          "title": "Participação da comunidade na gestão do SUS — Lei Federal nº 8.142/1990",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-02-lei-8142.json"
+        },
+        {
+          "position": 3,
+          "title": "Saúde na Constituição Federal de 1988",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-03-constituicao-federal.json"
+        },
+        {
+          "position": 4,
+          "title": "Organização do SUS — Decreto Federal nº 7.508/2011",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-legislacao-saude-04-decreto-7508.json"
+        },
+        {
+          "position": 5,
+          "title": "Política Nacional de Atenção Básica — Portaria GM/MS nº 2.436/2017",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-05-pnab.json"
+        },
+        {
+          "position": 6,
+          "title": "Política Nacional de Humanização",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-06-pnh.json"
+        },
+        {
+          "position": 7,
+          "title": "Carta dos Direitos e Deveres dos Usuários da Saúde — Portaria GM/MS nº 1.820/2009",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "IGEDUC — Calumbi/PE — Enfermeiro — 2025"],
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-07-direitos-usuarios.json"
+        },
+        {
+          "position": 8,
+          "title": "Direitos das pessoas com transtorno do espectro autista — Lei Federal nº 12.764/2012",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-08-lei-12764-tea.json"
+        },
+        {
+          "position": 9,
+          "title": "Saúde Mental — Lei Federal nº 10.216/2001",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-09-lei-10216-saude-mental.json"
+        },
+        {
+          "position": 10,
+          "title": "Planos de Saúde — Lei Federal nº 9.656/1998",
+          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "staging_file": "farmaceutico-legislacao-saude-10-lei-9656-planos-saude.json"
+        }
+      ],
+      "reuse_policy": {
+        "source_course_slug": "enfermeiro-trindade-pe-2026",
+        "rule": "Reutilizar integralmente as dez aulas e questões já produzidas para a mesma seção II.E.",
+        "status": "APLICADO_9_DE_10_TOPICOS_TOPICO_4_TEM_CONTEUDO_PROPRIO"
+      }
+    },
+    {
+      "position": 3,
+      "title": "Conhecimentos Profissionais — Farmácia",
+      "exam_question_count": 15,
+      "source_page": 60,
+      "topics": [
+        {
+          "position": 1,
+          "title": "Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-01-atendimento-orientacao-usuarios.json"
+        },
+        {
+          "position": 2,
+          "title": "Dispensação de medicamentos conforme prescrição e procedimentos estabelecidos",
+          "official_igeduc_evidence": ["IGEDUC — Tupanatinga/PE — Farmacêutico — 2023"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-02-dispensacao-medicamentos.json"
+        },
+        {
+          "position": 3,
+          "title": "Conferência de prescrições, medicamentos, doses, quantidades e formas farmacêuticas",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-03-conferencia-prescricoes.json"
+        },
+        {
+          "position": 4,
+          "title": "Orientação aos usuários sobre uso, horários, conservação e cuidados com medicamentos",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-04-orientacao-uso-conservacao.json"
+        },
+        {
+          "position": 5,
+          "title": "Identificação e prevenção de possíveis problemas relacionados ao uso de medicamentos",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-05-problemas-relacionados-medicamentos.json"
+        },
+        {
+          "position": 6,
+          "title": "Controle de entrada, saída e movimentação de medicamentos e insumos",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-06-movimentacao-medicamentos-insumos.json"
+        },
+        {
+          "position": 7,
+          "title": "Organização e armazenamento adequado de medicamentos e produtos de saúde",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-07-armazenamento-medicamentos.json"
+        },
+        {
+          "position": 8,
+          "title": "Controle de validade, lote e condições de conservação dos medicamentos",
+          "official_igeduc_evidence": ["IGEDUC — São José do Seridó/RN — Farmacêutico/Bioquímico — 2025"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-08-validade-lote-conservacao.json"
+        },
+        {
+          "position": 9,
+          "title": "Recebimento e conferência de medicamentos e insumos farmacêuticos",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-09-recebimento-conferencia.json"
+        },
+        {
+          "position": 10,
+          "title": "Inventário e levantamento periódico do estoque da farmácia",
+          "official_igeduc_evidence": ["IGEDUC — São José do Seridó/RN — Farmacêutico/Bioquímico — 2025"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-10-inventario-estoque.json"
+        },
+        {
+          "position": 11,
+          "title": "Identificação de perdas, vencimentos e divergências no estoque",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-11-perdas-vencimentos-divergencias.json"
+        },
+        {
+          "position": 12,
+          "title": "Registro e atualização das movimentações nos sistemas de controle farmacêutico",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-12-registros-sistemas-controle.json"
+        },
+        {
+          "position": 13,
+          "title": "Separação e distribuição de medicamentos para os setores e unidades de saúde",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-13-separacao-distribuicao.json"
+        },
+        {
+          "position": 14,
+          "title": "Acompanhamento da utilização de medicamentos pelos usuários",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-14-acompanhamento-utilizacao.json"
+        },
+        {
+          "position": 15,
+          "title": "Participação em ações de educação em saúde e uso racional de medicamentos",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-15-educacao-uso-racional.json"
+        },
+        {
+          "position": 16,
+          "title": "Orientação sobre armazenamento e descarte adequado de medicamentos",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-16-armazenamento-descarte.json"
+        },
+        {
+          "position": 17,
+          "title": "Controle e organização de medicamentos sujeitos a controle especial",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-17-controle-especial.json"
+        },
+        {
+          "position": 18,
+          "title": "Elaboração e organização de relatórios e documentos relacionados à assistência farmacêutica",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-18-relatorios-assistencia-farmaceutica.json"
+        },
+        {
+          "position": 19,
+          "title": "Manutenção da organização, higiene e segurança do ambiente da farmácia",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-19-higiene-seguranca-farmacia.json"
+        },
+        {
+          "position": 20,
+          "title": "Trabalho integrado com médicos, enfermeiros e demais profissionais da equipe de saúde",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-profissionais-20-trabalho-multiprofissional.json"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Saúde Pública",
+      "exam_question_count": 15,
+      "source_page": 60,
+      "topics": [
+        {
+          "position": 1,
+          "title": "Atenção primária à saúde",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "IGEDUC — Calumbi/PE — Enfermeiro — 2025"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-01-atencao-primaria.json"
+        },
+        {
+          "position": 2,
+          "title": "Determinantes sociais da saúde",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-02-determinantes-sociais.json"
+        },
+        {
+          "position": 3,
+          "title": "Epidemiologia básica",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Enfermeiro — 2025"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-03-epidemiologia-basica.json"
+        },
+        {
+          "position": 4,
+          "title": "Educação em saúde",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-04-educacao-saude.json"
+        },
+        {
+          "position": 5,
+          "title": "Humanização no atendimento em saúde",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Farmacêutico — 2025", "IGEDUC — Calumbi/PE — Enfermeiro — 2025"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-05-humanizacao.json"
+        },
+        {
+          "position": 6,
+          "title": "Modelos de atenção à saúde",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-06-modelos-atencao.json"
+        },
+        {
+          "position": 7,
+          "title": "Participação e controle social na saúde",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — ACS — 2025"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-07-controle-social.json"
+        },
+        {
+          "position": 8,
+          "title": "Políticas públicas de saúde",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-08-politicas-publicas.json"
+        },
+        {
+          "position": 9,
+          "title": "Prevenção e promoção da saúde",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-09-prevencao-promocao.json"
+        },
+        {
+          "position": 10,
+          "title": "Programas de saúde pública",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-10-programas-saude-publica.json"
+        },
+        {
+          "position": 11,
+          "title": "Rede de atenção à saúde",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-11-rede-atencao.json"
+        },
+        {
+          "position": 12,
+          "title": "Sistema Único de Saúde (SUS)",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — Enfermeiro — 2025", "IGEDUC — Calumbi/PE — Técnico de Enfermagem — 2025"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-12-sus.json"
+        },
+        {
+          "position": 13,
+          "title": "Vigilância ambiental em saúde",
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-13-vigilancia-ambiental.json"
+        },
+        {
+          "position": 14,
+          "title": "Vigilância epidemiológica",
+          "official_igeduc_evidence": ["IGEDUC — Jatobá/PE — ACS — 2023"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-14-vigilancia-epidemiologica.json"
+        },
+        {
+          "position": 15,
+          "title": "Vigilância sanitária",
+          "official_igeduc_evidence": ["IGEDUC — Calumbi/PE — ACS — 2025"],
+          "status": "COBERTO_COM_CONTEUDO_NOVO",
+          "staging_file": "farmaceutico-saude-publica-15-vigilancia-sanitaria.json"
+        }
+      ],
+      "reuse_policy": {
+        "source_course_slug": "acs-trindade-pe-2026",
+        "rule": "O edital repete literalmente os mesmos quinze tópicos já existentes no curso ACS. Como o curso ACS ainda não tinha aulas de Saúde Pública escritas, as 15 aulas foram escritas originalmente aqui (INEDITA_APROVA_VALIDADA) e podem ser reaproveitadas pelo ACS/Enfermeiro/Técnico de Enfermagem quando suas branches forem atualizadas.",
+        "status": "COBERTO_COM_CONTEUDO_NOVO_AQUI_DISPONIVEL_PARA_REUSO_REVERSO"
+      }
+    }
+  ],
+  "editorial_policy": {
+    "flow": [
+      "edital",
+      "tópico exato",
+      "pesquisa IGEDUC",
+      "padrão da banca",
+      "aula",
+      "questões",
+      "auditoria independente por outra IA"
+    ],
+    "initial_question_bank_per_new_topic": 10,
+    "difficulty_target_percent": {
+      "FACIL": 30,
+      "MEDIO": 40,
+      "DIFICIL": 30
+    },
+    "source_priority": [
+      "OFICIAL_IGEDUC",
+      "OFICIAL_OUTRA_BANCA",
+      "INEDITA_APROVA_VALIDADA"
+    ],
+    "official_question_policy": "Registrar metadados e URL; não reproduzir integralmente conteúdo protegido.",
+    "publication_rule": "Não importar ou publicar antes de integrar dependências, validar o schema v3 e obter autorização expressa."
+  },
+  "coverage_model": {
+    "metric": "TOPICOS_DO_EDITAL",
+    "total_topics": 48,
+    "covered_topics": 28,
+    "pending_topics": 20,
+    "covered_by_reuse": 28,
+    "covered_by_new_staging": 0,
+    "dependency_note": "Português e Legislação em Saúde dependem da integração controlada da branch editorial de Enfermeiro; Saúde Pública já existe na base ACS."
+  }
+}
