@@ -472,6 +472,18 @@ done
 # 7. Confira o DEPOIS com a mesma query do passo 4
 ```
 
+Contagens esperadas depois do import (as mesmas dos dry-runs; se alguma vier menor,
+pare e volte pelo snapshot):
+
+| slug | questões |
+|---|---:|
+| `acs-trindade-pe-2026` | 1039 |
+| `enfermeiro-trindade-pe-2026` | 1003 |
+| `professor-i-anos-iniciais-trindade-pe-2026` | 922 |
+| `agente-endemias-trindade-pe-2026` | 832 |
+| `tecnico-enfermagem-trindade-pe-2026` | 767 |
+| `farmaceutico-trindade-pe-2026` | 624 |
+
 `questions` liga em `subjects` pela coluna `subject_id`. **Não existe**
 `questions.lesson_id` — a relação com aula é a tabela de junção `lesson_questions`.
 
