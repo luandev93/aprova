@@ -1,0 +1,1728 @@
+{
+  "version": 1,
+  "policy": {
+    "additive_only": true,
+    "minimum_growth_percent": 30,
+    "new_questions_difficulty": "DIFICIL",
+    "source_default": "INEDITA_APROVA_VALIDADA",
+    "official_edital_only": true,
+    "exclude_complementary_topics": true,
+    "priority_basis": [
+      "peso da disciplina no edital",
+      "evidência de recorrência IGEDUC registrada no currículo",
+      "amplitude de subtemas do tópico",
+      "cobertura mínima de cada tópico oficial"
+    ],
+    "tier_definition": {
+      "A": "3 ou mais evidências IGEDUC registradas",
+      "B": "1 ou 2 evidências IGEDUC registradas",
+      "C": "sem evidência direta registrada; permanece dentro do edital e recebe cobertura mínima"
+    }
+  },
+  "modules": [
+    {
+      "course_slug": "acs-trindade-pe-2026",
+      "course_title": "Preparação ACS — Trindade-PE 2026",
+      "baseline_questions": 651,
+      "minimum_new_hard_questions": 196,
+      "target_questions": 847,
+      "subjects": [
+        {
+          "title": "Língua Portuguesa",
+          "exam_weight_percent": 20,
+          "baseline_questions": 144,
+          "new_hard_questions": 39,
+          "projected_questions": 183,
+          "official_topics_count": 9,
+          "topics": [
+            {
+              "position": 1,
+              "title": "Acentuação gráfica",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 2,
+              "title": "Análise e interpretação de textos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 3,
+              "title": "Coerência textual",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 4,
+              "title": "Coesão textual",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 6
+            },
+            {
+              "position": 5,
+              "title": "Concordância nominal",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 6,
+              "title": "Concordância verbal",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 7,
+              "title": "Emprego da crase",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 6
+            },
+            {
+              "position": 8,
+              "title": "Ortografia oficial",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 9,
+              "title": "Pontuação",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            }
+          ]
+        },
+        {
+          "title": "Informática",
+          "exam_weight_percent": 20,
+          "baseline_questions": 157,
+          "new_hard_questions": 39,
+          "projected_questions": 196,
+          "official_topics_count": 15,
+          "topics": [
+            {
+              "position": 1,
+              "title": "Aplicativos de edição de texto",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 4
+            },
+            {
+              "position": 2,
+              "title": "Armazenamento em nuvem",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 3,
+              "title": "Backup de dados",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 4,
+              "title": "Conceitos básicos de hardware e software",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 4
+            },
+            {
+              "position": 5,
+              "title": "Correio eletrônico (e-mail)",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 6,
+              "title": "Ferramentas de planilhas eletrônicas",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 4
+            },
+            {
+              "position": 7,
+              "title": "Formatação de documentos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 4
+            },
+            {
+              "position": 8,
+              "title": "Internet e navegação em navegadores",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 4
+            },
+            {
+              "position": 9,
+              "title": "Noções de segurança da informação",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 4
+            },
+            {
+              "position": 10,
+              "title": "Sistema operacional Windows",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 11,
+              "title": "Softwares de apresentação",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 12,
+              "title": "Teclas de atalho",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 13,
+              "title": "Uso de periféricos (impressora, scanner, teclado e mouse)",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 14,
+              "title": "Uso de pastas e gerenciamento de arquivos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 15,
+              "title": "Vírus e malware",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            }
+          ]
+        },
+        {
+          "title": "Conhecimentos Profissionais — Agente Comunitário de Saúde",
+          "exam_weight_percent": 30,
+          "baseline_questions": 200,
+          "new_hard_questions": 59,
+          "projected_questions": 259,
+          "official_topics_count": 20,
+          "topics": [
+            {
+              "position": 1,
+              "title": "Realização de visitas domiciliares às famílias da área de atuação",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 2,
+              "title": "Identificação e cadastramento das famílias e dos usuários da área",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 3,
+              "title": "Atualização dos cadastros e das informações das famílias acompanhadas",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 4,
+              "title": "Acompanhamento das condições de saúde das famílias da área",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 5,
+              "title": "Orientação dos usuários sobre os serviços disponíveis na unidade de saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 6,
+              "title": "Identificação de situações de risco e vulnerabilidade em saúde",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 7
+            },
+            {
+              "position": 7,
+              "title": "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 8,
+              "title": "Acompanhamento de gestantes e orientação quanto ao pré-natal",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 7
+            },
+            {
+              "position": 9,
+              "title": "Acompanhamento de crianças e orientação sobre vacinação, alimentação e cuidados básicos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 7
+            },
+            {
+              "position": 10,
+              "title": "Acompanhamento de pessoas com hipertensão, diabetes e outras condições crônicas",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 11,
+              "title": "Busca ativa de usuários com acompanhamento ou vacinação em atraso",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 12,
+              "title": "Orientação sobre prevenção de doenças e promoção de hábitos saudáveis",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 7
+            },
+            {
+              "position": 13,
+              "title": "Divulgação e orientação sobre campanhas, programas e ações de saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 14,
+              "title": "Acompanhamento após consultas, exames e encaminhamentos",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 15,
+              "title": "Identificação e comunicação de doenças e agravos na comunidade",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 16,
+              "title": "Participação em ações educativas, campanhas e atividades coletivas",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 17,
+              "title": "Registro de visitas, orientações e acompanhamentos",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 18,
+              "title": "Uso de sistemas de informação para registro e atualização",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 19,
+              "title": "Participação em reuniões e planejamento com a equipe",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 20,
+              "title": "Atuação integrada com a equipe da unidade",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            }
+          ]
+        },
+        {
+          "title": "Saúde Pública",
+          "exam_weight_percent": 30,
+          "baseline_questions": 150,
+          "new_hard_questions": 59,
+          "projected_questions": 209,
+          "official_topics_count": 15,
+          "topics": [
+            {
+              "position": 1,
+              "title": "Atenção primária à saúde",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 7
+            },
+            {
+              "position": 2,
+              "title": "Determinantes sociais da saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 3,
+              "title": "Epidemiologia básica",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 6
+            },
+            {
+              "position": 4,
+              "title": "Educação em saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 5,
+              "title": "Humanização no atendimento em saúde",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 6
+            },
+            {
+              "position": 6,
+              "title": "Modelos de atenção à saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 7,
+              "title": "Participação e controle social na saúde",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 6
+            },
+            {
+              "position": 8,
+              "title": "Políticas públicas de saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 9,
+              "title": "Prevenção e promoção da saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 10,
+              "title": "Programas de saúde pública",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 11,
+              "title": "Rede de atenção à saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 12,
+              "title": "Sistema Único de Saúde (SUS)",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 6
+            },
+            {
+              "position": 13,
+              "title": "Vigilância ambiental em saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 14,
+              "title": "Vigilância epidemiológica",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 6
+            },
+            {
+              "position": 15,
+              "title": "Vigilância sanitária",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_slug": "enfermeiro-trindade-pe-2026",
+      "course_title": "Preparação Enfermeiro — Trindade/PE 2026",
+      "baseline_questions": 574,
+      "minimum_new_hard_questions": 173,
+      "target_questions": 747,
+      "subjects": [
+        {
+          "title": "Língua Portuguesa",
+          "exam_weight_percent": 20,
+          "baseline_questions": 124,
+          "new_hard_questions": 35,
+          "projected_questions": 159,
+          "official_topics_count": 3,
+          "topics": [
+            {
+              "position": 1,
+              "title": "Interpretação e análise textual",
+              "priority_tier": "A",
+              "igeduc_evidence_count": 3,
+              "subtopics_count": 7,
+              "priority_score": 20,
+              "new_hard_questions": 14
+            },
+            {
+              "position": 2,
+              "title": "Redação oficial",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 4,
+              "priority_score": 3,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 3,
+              "title": "Sintaxe",
+              "priority_tier": "A",
+              "igeduc_evidence_count": 5,
+              "subtopics_count": 5,
+              "priority_score": 25,
+              "new_hard_questions": 18
+            }
+          ]
+        },
+        {
+          "title": "Legislação em Saúde",
+          "exam_weight_percent": 20,
+          "baseline_questions": 100,
+          "new_hard_questions": 34,
+          "projected_questions": 134,
+          "official_topics_count": 10,
+          "topics": [
+            {
+              "position": 1,
+              "title": "Sistema Único de Saúde — Lei Federal nº 8.080/1990",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 10
+            },
+            {
+              "position": 2,
+              "title": "Participação da comunidade na gestão do SUS — Lei Federal nº 8.142/1990",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 3,
+              "title": "Saúde na Constituição Federal de 1988",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 4,
+              "title": "Organização do SUS — Decreto Federal nº 7.508/2011",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 5,
+              "title": "Política Nacional de Atenção Básica — Portaria GM/MS nº 2.436/2017",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 6,
+              "title": "Política Nacional de Humanização",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 7,
+              "title": "Carta dos Direitos e Deveres dos Usuários da Saúde — Portaria GM/MS nº 1.820/2009",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 8
+            },
+            {
+              "position": 8,
+              "title": "Direitos das pessoas com transtorno do espectro autista — Lei Federal nº 12.764/2012",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 9,
+              "title": "Saúde Mental — Lei Federal nº 10.216/2001",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 10,
+              "title": "Planos de Saúde — Lei Federal nº 9.656/1998",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            }
+          ]
+        },
+        {
+          "title": "Conhecimentos Profissionais — Enfermagem",
+          "exam_weight_percent": 30,
+          "baseline_questions": 200,
+          "new_hard_questions": 52,
+          "projected_questions": 252,
+          "official_topics_count": 20,
+          "topics": [
+            {
+              "position": 1,
+              "title": "Atendimento de enfermagem aos usuários da Atenção Básica",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 2,
+              "title": "Acolhimento, escuta qualificada e classificação das necessidades",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 3,
+              "title": "Consulta de enfermagem e avaliação das condições de saúde",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 4,
+              "title": "Planejamento e execução da assistência na unidade básica",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 5,
+              "title": "Procedimentos de enfermagem na Atenção Básica",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 6,
+              "title": "Administração de medicamentos e respostas ao tratamento",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 7,
+              "title": "Curativos, cuidados com feridas e evolução do paciente",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 8,
+              "title": "Coleta de materiais para exames e testes rápidos",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 9,
+              "title": "Acompanhamento de gestantes no pré-natal de baixo risco",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 10,
+              "title": "Atendimento e acompanhamento de crianças",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 11,
+              "title": "Acompanhamento de pessoas com hipertensão e diabetes",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 12,
+              "title": "Prevenção, controle e acompanhamento de doenças e agravos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 13,
+              "title": "Vacinação e ações de imunização",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 14,
+              "title": "Visitas domiciliares e acompanhamento de usuários e famílias",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 15,
+              "title": "Educação em saúde para a comunidade",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 16,
+              "title": "Busca ativa e acompanhamento de usuários",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 17,
+              "title": "Registros de atendimentos, procedimentos e sistemas de saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 18,
+              "title": "Organização de prontuários, materiais, medicamentos e insumos",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 19,
+              "title": "Ações coletivas, campanhas e promoção da saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 20,
+              "title": "Trabalho multiprofissional na Estratégia Saúde da Família",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            }
+          ]
+        },
+        {
+          "title": "Saúde Pública",
+          "exam_weight_percent": 30,
+          "baseline_questions": 150,
+          "new_hard_questions": 52,
+          "projected_questions": 202,
+          "official_topics_count": 15,
+          "topics": [
+            {
+              "position": 1,
+              "title": "Atenção primária à saúde",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 6
+            },
+            {
+              "position": 2,
+              "title": "Determinantes sociais da saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 3,
+              "title": "Epidemiologia básica",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 4,
+              "title": "Educação em saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 5,
+              "title": "Humanização no atendimento em saúde",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 6,
+              "title": "Modelos de atenção à saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 7,
+              "title": "Participação e controle social na saúde",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 8,
+              "title": "Políticas públicas de saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 9,
+              "title": "Prevenção e promoção da saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 10,
+              "title": "Programas de saúde pública",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 11,
+              "title": "Rede de atenção à saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 12,
+              "title": "Sistema Único de Saúde (SUS)",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 13,
+              "title": "Vigilância ambiental em saúde",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 14,
+              "title": "Vigilância epidemiológica",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 15,
+              "title": "Vigilância sanitária",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_slug": "professor-i-anos-iniciais-trindade-pe-2026",
+      "course_title": "Preparação Professor I dos Anos Iniciais (1º ao 5º Ano) — Trindade/PE 2026",
+      "baseline_questions": 660,
+      "minimum_new_hard_questions": 198,
+      "target_questions": 858,
+      "subjects": [
+        {
+          "title": "Língua Portuguesa",
+          "exam_weight_percent": 20,
+          "baseline_questions": 150,
+          "new_hard_questions": 40,
+          "projected_questions": 190,
+          "official_topics_count": 15,
+          "topics": [
+            {
+              "position": 1,
+              "title": "Acentuação gráfica",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 2,
+              "title": "Análise e interpretação de textos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 3,
+              "title": "Coerência textual",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 4,
+              "title": "Coesão textual",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 5,
+              "title": "Concordância nominal",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 6,
+              "title": "Concordância verbal",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 4
+            },
+            {
+              "position": 7,
+              "title": "Emprego da crase",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 8,
+              "title": "Figuras de linguagem",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 9,
+              "title": "Ortografia oficial",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 4
+            },
+            {
+              "position": 10,
+              "title": "Pontuação",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 11,
+              "title": "Regência nominal",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 12,
+              "title": "Regência verbal",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 13,
+              "title": "Significação das palavras (sinônimos, antônimos, homônimos e parônimos)",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 1
+            },
+            {
+              "position": 14,
+              "title": "Tipos e gêneros textuais",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 15,
+              "title": "Uso e colocação dos pronomes",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            }
+          ]
+        },
+        {
+          "title": "Legislação para Professores",
+          "exam_weight_percent": 20,
+          "baseline_questions": 110,
+          "new_hard_questions": 40,
+          "projected_questions": 150,
+          "official_topics_count": 11,
+          "topics": [
+            {
+              "position": 1,
+              "title": "Conselho Escolar e Conselho Municipal de Educação: competências e atribuições",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 2,
+              "title": "Constituição Federal (art. 205 a 214): direito à educação e dever do Estado",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 3,
+              "title": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990): direito à educação e deveres da escola",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 4,
+              "title": "FUNDEB (Lei nº 14.113/2020): financiamento da educação básica e controle social",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 5,
+              "title": "Gestão democrática do ensino público: princípios legais e participação da comunidade escolar",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 6,
+              "title": "Gestão de patrimônio público escolar: controle, conservação e responsabilidade sobre bens públicos",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 7,
+              "title": "Lei de Acesso à Informação (Lei nº 12.527/2011): transparência na administração escolar",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 8,
+              "title": "Lei de Diretrizes e Bases da Educação Nacional (Lei nº 9.394/1996): organização da educação nacional e competências dos entes federativos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 13
+            },
+            {
+              "position": 9,
+              "title": "Plano Nacional de Educação (PNE - Lei nº 15.388/2026): metas e responsabilidades dos municípios",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 10,
+              "title": "Regimento Escolar: natureza jurídica, elaboração e aplicação",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 11,
+              "title": "Responsabilidade administrativa do gestor escolar: atos administrativos e deveres funcionais",
+              "priority_tier": "C",
+              "igeduc_evidence_count": 0,
+              "subtopics_count": 0,
+              "priority_score": 1,
+              "new_hard_questions": 2
+            }
+          ]
+        },
+        {
+          "title": "Conhecimentos Profissionais",
+          "exam_weight_percent": 30,
+          "baseline_questions": 200,
+          "new_hard_questions": 59,
+          "projected_questions": 259,
+          "official_topics_count": 20,
+          "topics": [
+            {
+              "position": 1,
+              "title": "Planejamento das atividades pedagógicas para os anos iniciais",
+              "priority_tier": "A",
+              "igeduc_evidence_count": 3,
+              "subtopics_count": 0,
+              "priority_score": 17,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 2,
+              "title": "Organização da rotina diária em sala de aula",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 3,
+              "title": "Alfabetização e desenvolvimento da leitura e da escrita",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 4,
+              "title": "Desenvolvimento da compreensão e interpretação de textos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 5,
+              "title": "Ensino da produção e organização de textos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 6,
+              "title": "Desenvolvimento do raciocínio lógico e das habilidades matemáticas",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 7,
+              "title": "Utilização de jogos e atividades lúdicas no processo de aprendizagem",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 8,
+              "title": "Preparação e aplicação de atividades de acordo com o nível de aprendizagem dos alunos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 9,
+              "title": "Adaptação de atividades para diferentes ritmos e necessidades de aprendizagem",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 10,
+              "title": "Correção e acompanhamento das atividades escolares dos alunos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 11,
+              "title": "Elaboração e aplicação de avaliações da aprendizagem",
+              "priority_tier": "A",
+              "igeduc_evidence_count": 3,
+              "subtopics_count": 0,
+              "priority_score": 17,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 12,
+              "title": "Registro e acompanhamento do desenvolvimento individual dos alunos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 13,
+              "title": "Utilização de materiais didáticos e recursos pedagógicos em sala de aula",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 14,
+              "title": "Organização do ambiente e dos materiais utilizados nas atividades escolares",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 15,
+              "title": "Desenvolvimento de atividades de leitura, escrita, matemática e conhecimentos gerais",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 16,
+              "title": "Condução de atividades individuais, em duplas e em grupos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 17,
+              "title": "Manejo da rotina, da disciplina e da convivência em sala de aula",
+              "priority_tier": "A",
+              "igeduc_evidence_count": 4,
+              "subtopics_count": 0,
+              "priority_score": 20,
+              "new_hard_questions": 5
+            },
+            {
+              "position": 18,
+              "title": "Identificação de dificuldades de aprendizagem e adoção de estratégias pedagógicas",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 19,
+              "title": "Comunicação com famílias sobre o desenvolvimento e a rotina escolar dos alunos",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 20,
+              "title": "Trabalho integrado com a coordenação pedagógica e demais profissionais da escola",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 2
+            }
+          ]
+        },
+        {
+          "title": "Conhecimentos Pedagógicos",
+          "exam_weight_percent": 30,
+          "baseline_questions": 200,
+          "new_hard_questions": 59,
+          "projected_questions": 259,
+          "official_topics_count": 20,
+          "topics": [
+            {
+              "position": 1,
+              "title": "Avaliação da aprendizagem",
+              "priority_tier": "A",
+              "igeduc_evidence_count": 3,
+              "subtopics_count": 0,
+              "priority_score": 17,
+              "new_hard_questions": 4
+            },
+            {
+              "position": 2,
+              "title": "Currículo escolar",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 3,
+              "title": "Desenvolvimento cognitivo e aprendizagem em Jean Piaget",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 4,
+              "title": "Desenvolvimento sociocultural da aprendizagem em Lev Vygotsky",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 5,
+              "title": "Didática e organização do ensino em José Carlos Libâneo",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 6,
+              "title": "Educação e pedagogia crítica em Paulo Freire",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 7,
+              "title": "Educação inclusiva e diversidade",
+              "priority_tier": "A",
+              "igeduc_evidence_count": 3,
+              "subtopics_count": 0,
+              "priority_score": 17,
+              "new_hard_questions": 4
+            },
+            {
+              "position": 8,
+              "title": "Gestão democrática da escola",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 9,
+              "title": "Interdisciplinaridade na educação em Ivani Fazenda",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 10,
+              "title": "Legislação educacional brasileira",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 11,
+              "title": "Planejamento de ensino",
+              "priority_tier": "A",
+              "igeduc_evidence_count": 3,
+              "subtopics_count": 0,
+              "priority_score": 17,
+              "new_hard_questions": 4
+            },
+            {
+              "position": 12,
+              "title": "Políticas públicas educacionais",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 13,
+              "title": "Projeto Político-Pedagógico (PPP)",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 14,
+              "title": "Psicologia da educação",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 15,
+              "title": "Tendências pedagógicas na educação brasileira em Dermeval Saviani",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 16,
+              "title": "Teorias da aprendizagem",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 17,
+              "title": "Tecnologias educacionais no processo de ensino-aprendizagem",
+              "priority_tier": "A",
+              "igeduc_evidence_count": 3,
+              "subtopics_count": 0,
+              "priority_score": 17,
+              "new_hard_questions": 4
+            },
+            {
+              "position": 18,
+              "title": "Trabalho pedagógico e interdisciplinaridade",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            },
+            {
+              "position": 19,
+              "title": "Construtivismo na educação em Emília Ferreiro",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 1,
+              "subtopics_count": 0,
+              "priority_score": 7,
+              "new_hard_questions": 2
+            },
+            {
+              "position": 20,
+              "title": "Avaliação mediadora em Jussara Hoffmann",
+              "priority_tier": "B",
+              "igeduc_evidence_count": 2,
+              "subtopics_count": 0,
+              "priority_score": 10,
+              "new_hard_questions": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
