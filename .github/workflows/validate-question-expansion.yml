@@ -55,6 +55,22 @@ jobs:
       - name: Build priority matrix
         run: node content/tools/build-question-expansion-priority-matrix.mjs
 
+      - name: Export authoring contexts
+        run: node content/tools/export-question-expansion-authoring-context.mjs
+
+      - name: Persist six-module planning artifacts
+        shell: bash
+        run: |
+          if [ -n "$(git status --porcelain -- content/question-expansion-priority-matrix.json content/question-expansion-authoring-context)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add content/question-expansion-priority-matrix.json content/question-expansion-authoring-context
+            git commit -m "content: materializa planejamento da expansão em seis módulos"
+            git push origin HEAD:feat/expand-hard-questions-30pct
+          else
+            echo "Six-module planning artifacts already materialized."
+          fi
+
       - name: Apply hard-question expansion
         run: node content/tools/apply-hard-question-expansion.mjs
 
@@ -162,10 +178,10 @@ jobs:
       - name: Commit expanded manifests and audit artifacts
         shell: bash
         run: |
-          if [ -n "$(git status --porcelain -- content/*-v3.json content/question-expansion-priority-matrix.json content/question-expansion-quality-report.json content/question-expansion-integrity-report.json content/question-expansion-authoring-progress.json)" ]; then
+          if [ -n "$(git status --porcelain -- content/*-v3.json content/question-expansion-quality-report.json content/question-expansion-integrity-report.json content/question-expansion-authoring-progress.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add content/*-v3.json content/question-expansion-priority-matrix.json content/question-expansion-quality-report.json content/question-expansion-integrity-report.json content/question-expansion-authoring-progress.json
+            git add content/*-v3.json content/question-expansion-quality-report.json content/question-expansion-integrity-report.json content/question-expansion-authoring-progress.json
             git commit -m "content: materializa auditorias da expansão difícil"
             git push origin HEAD:feat/expand-hard-questions-30pct
           else
