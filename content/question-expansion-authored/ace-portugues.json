@@ -1,0 +1,599 @@
+{
+  "version": 1,
+  "course_slug": "agente-endemias-trindade-pe-2026",
+  "subject_title": "Língua Portuguesa",
+  "batches": [
+    {
+      "topic_title": "Acentuação gráfica",
+      "lesson_title": "Aula 01 — Acentuação gráfica",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Um relatório registra: \"A equipe tem equipamentos adequados, mas algumas unidades ainda não os têm em quantidade suficiente.\" A diferença gráfica entre \"tem\" e \"têm\" decorre de qual princípio?",
+          "options": [
+            {"position": 1, "body": "O circunflexo em têm distingue a terceira pessoa do plural da terceira pessoa do singular do verbo ter.", "is_correct": true},
+            {"position": 2, "body": "O circunflexo marca obrigatoriamente toda forma verbal terminada em em.", "is_correct": false},
+            {"position": 3, "body": "Tem é monossílabo átono, enquanto têm é oxítona terminada em em.", "is_correct": false},
+            {"position": 4, "body": "A forma têm é acentuada por apresentar hiato entre e e m.", "is_correct": false},
+            {"position": 5, "body": "As duas formas poderiam ser grafadas sem acento, pois o sujeito já indica o número.", "is_correct": false}
+          ],
+          "explanation": "Tem e têm são formas do verbo ter. O acento circunflexo de têm diferencia a terceira pessoa do plural da forma singular tem; a regra é morfológica e diferencial, não uma regra geral de oxítonas ou hiatos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Na revisão de um comunicado foram encontradas as formas \"assembleia\", \"heroico\", \"voo\", \"enjoo\" e \"herói\". Considerando a ortografia vigente, qual avaliação é correta?",
+          "options": [
+            {"position": 1, "body": "As cinco formas devem receber acento por conservarem ditongo aberto ou vogais repetidas.", "is_correct": false},
+            {"position": 2, "body": "Assembleia, heroico, voo e enjoo são grafadas sem os antigos acentos; herói permanece acentuada.", "is_correct": true},
+            {"position": 3, "body": "Somente voo perdeu o acento; as demais formas permanecem como antes do Acordo Ortográfico.", "is_correct": false},
+            {"position": 4, "body": "Herói perdeu o acento pela mesma regra aplicada a heroico.", "is_correct": false},
+            {"position": 5, "body": "Assembleia e heroico recebem acento por serem oxítonas com ditongo aberto.", "is_correct": false}
+          ],
+          "explanation": "Paroxítonas com ditongos abertos ei/oi, como assembleia e heroico, perderam o acento; sequências oo em voo e enjoo também não levam circunflexo. Herói é oxítona com ditongo aberto e permanece acentuada.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Considere as palavras \"saída\", \"juízes\", \"baú\" e \"rainha\". Qual alternativa explica corretamente por que as três primeiras recebem acento e a última não?",
+          "options": [
+            {"position": 1, "body": "Todas apresentam hiato; rainha é exceção porque termina em a.", "is_correct": false},
+            {"position": 2, "body": "Saída, juízes e baú são proparoxítonas; rainha é paroxítona regular.", "is_correct": false},
+            {"position": 3, "body": "Nas três primeiras, i ou u tônicos formam hiato nas condições da regra; em rainha, o i é seguido de nh, o que impede esse acento.", "is_correct": true},
+            {"position": 4, "body": "O acento das três primeiras decorre de ditongo aberto, enquanto rainha contém ditongo fechado.", "is_correct": false},
+            {"position": 5, "body": "Rainha deveria ser grafada raínha, pois segue exatamente a mesma regra de saída.", "is_correct": false}
+          ],
+          "explanation": "A regra de i/u tônicos em hiato explica saída, juízes e baú. Quando o i ou u é seguido de nh, como em rainha, não se aplica esse acento de hiato.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Análise e interpretação de textos",
+      "lesson_title": "Aula 02 — Análise e interpretação de textos",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Leia: \"Após três semanas de visitas extras, caiu o número de imóveis que permaneciam fechados. A equipe, porém, manteve o novo horário porque ainda havia ruas com acesso difícil.\" Qual conclusão é sustentada pelo texto, sem extrapolação?",
+          "options": [
+            {"position": 1, "body": "O novo horário eliminou todos os imóveis fechados da área.", "is_correct": false},
+            {"position": 2, "body": "As ruas de acesso difícil foram a única causa de imóveis fechados.", "is_correct": false},
+            {"position": 3, "body": "A equipe considerou desnecessárias as visitas extras após a terceira semana.", "is_correct": false},
+            {"position": 4, "body": "Houve melhora no acesso, mas persistiram situações que justificaram a manutenção do novo horário.", "is_correct": true},
+            {"position": 5, "body": "A quantidade de imóveis fechados aumentou nas ruas de acesso difícil.", "is_correct": false}
+          ],
+          "explanation": "O texto informa redução dos imóveis fechados e, simultaneamente, permanência de dificuldades em algumas ruas. Logo, houve melhora sem solução total, justificando manter o novo horário.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Leia: \"A campanha não aumentou apenas o número de denúncias; ela também tornou mais precisas as informações recebidas pela vigilância.\" O emprego de \"não apenas... também\" produz, principalmente, qual efeito de sentido?",
+          "options": [
+            {"position": 1, "body": "Estabelece oposição absoluta entre quantidade e qualidade das informações.", "is_correct": false},
+            {"position": 2, "body": "Acrescenta um segundo resultado ao primeiro, reforçando que os efeitos da campanha foram cumulativos.", "is_correct": true},
+            {"position": 3, "body": "Indica que o aumento das denúncias foi apenas aparente e deve ser desconsiderado.", "is_correct": false},
+            {"position": 4, "body": "Expressa uma condição necessária para que a vigilância receba informações.", "is_correct": false},
+            {"position": 5, "body": "Introduz uma explicação causal para a redução das denúncias.", "is_correct": false}
+          ],
+          "explanation": "A construção correlativa soma dois efeitos: aumento quantitativo das denúncias e melhora qualitativa das informações. Não há oposição nem negação do primeiro resultado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Um texto afirma: \"Embora o índice geral tenha diminuído, três setores apresentaram aumento consecutivo nas últimas medições. Por isso, a equipe decidiu concentrar neles a próxima ação.\" Qual leitura preserva corretamente as relações lógicas do trecho?",
+          "options": [
+            {"position": 1, "body": "A queda geral torna incoerente qualquer ação dirigida aos três setores.", "is_correct": false},
+            {"position": 2, "body": "O aumento nos três setores contradiz e invalida necessariamente o índice geral.", "is_correct": false},
+            {"position": 3, "body": "A ação concentrada decorre do aumento localizado, mesmo em um cenário global de redução.", "is_correct": true},
+            {"position": 4, "body": "O conectivo embora indica que os três setores também apresentaram redução.", "is_correct": false},
+            {"position": 5, "body": "O trecho permite concluir que somente três setores foram avaliados.", "is_correct": false}
+          ],
+          "explanation": "Embora introduz concessão: a tendência geral é de queda, mas há exceção localizada. Por isso estabelece a consequência: priorizar os setores em crescimento.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Coerência textual",
+      "lesson_title": "Aula 03 — Coerência textual",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Considere: \"Nenhum imóvel da área foi visitado nesta semana. Por esse motivo, a equipe revisou os registros produzidos nas visitas realizadas ontem.\" O problema de coerência decorre de:",
+          "options": [
+            {"position": 1, "body": "uso inadequado de vocabulário técnico.", "is_correct": false},
+            {"position": 2, "body": "ausência de qualquer conectivo entre as orações.", "is_correct": false},
+            {"position": 3, "body": "contradição entre a inexistência de visitas na semana e a referência a visitas realizadas ontem.", "is_correct": true},
+            {"position": 4, "body": "emprego obrigatório de vírgula antes de ontem.", "is_correct": false},
+            {"position": 5, "body": "repetição do substantivo equipe.", "is_correct": false}
+          ],
+          "explanation": "Se ontem integra a mesma semana, afirmar que não houve visita alguma e logo depois mencionar visitas de ontem cria incompatibilidade interna de conteúdo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Em um relatório, lê-se: \"Apenas dois dos quarenta imóveis tinham recipientes descobertos. Logo, todos os moradores do bairro desconhecem as medidas de prevenção.\" A conclusão é incoerente principalmente porque:",
+          "options": [
+            {"position": 1, "body": "transforma uma observação limitada em generalização sobre todos os moradores sem suporte suficiente.", "is_correct": true},
+            {"position": 2, "body": "duas ocorrências nunca podem ser registradas em relatório técnico.", "is_correct": false},
+            {"position": 3, "body": "o conectivo logo só pode introduzir exemplos, não conclusões.", "is_correct": false},
+            {"position": 4, "body": "o texto deveria afirmar que exatamente dois moradores desconhecem prevenção.", "is_correct": false},
+            {"position": 5, "body": "qualquer conclusão quantitativa é proibida quando há amostra de imóveis.", "is_correct": false}
+          ],
+          "explanation": "O dado sobre dois imóveis não autoriza inferir desconhecimento de todos os moradores. A conclusão amplia indevidamente o alcance da premissa.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Qual reescrita torna coerente o período \"O risco foi considerado baixo; por isso, a equipe classificou a situação como prioritária por risco elevado\" sem alterar a ideia de prioridade?",
+          "options": [
+            {"position": 1, "body": "O risco foi considerado baixo; portanto, a prioridade decorreu do risco elevado.", "is_correct": false},
+            {"position": 2, "body": "Embora o risco específico fosse baixo, a equipe classificou a situação como prioritária por outro critério previamente identificado.", "is_correct": true},
+            {"position": 3, "body": "O risco foi baixo, porque a prioridade era elevada pelo mesmo risco.", "is_correct": false},
+            {"position": 4, "body": "A equipe classificou a situação como prioritária, logo o risco baixo passou a ser elevado automaticamente.", "is_correct": false},
+            {"position": 5, "body": "O risco foi baixo e elevado ao mesmo tempo, razão pela qual houve prioridade.", "is_correct": false}
+          ],
+          "explanation": "A reescrita elimina a contradição ao separar o risco mencionado do critério que justificou a prioridade. As demais mantêm incompatibilidade lógica.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Coesão textual",
+      "lesson_title": "Aula 04 — Coesão textual",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Leia: \"Os agentes localizaram dois focos no depósito. Esses achados foram registrados e, em seguida, eliminados.\" A expressão \"Esses achados\" exerce qual função coesiva?",
+          "options": [
+            {"position": 1, "body": "Antecipar uma informação que só será apresentada no parágrafo seguinte.", "is_correct": false},
+            {"position": 2, "body": "Retomar os dois focos por substituição nominal, evitando repetição literal.", "is_correct": true},
+            {"position": 3, "body": "Introduzir oposição entre localizar e eliminar.", "is_correct": false},
+            {"position": 4, "body": "Apagar o referente anterior e criar um novo sujeito sem relação com ele.", "is_correct": false},
+            {"position": 5, "body": "Transformar a sequência temporal em relação de causa.", "is_correct": false}
+          ],
+          "explanation": "Esses achados retoma semanticamente dois focos e mantém a cadeia referencial sem repetição idêntica.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "Em \"A equipe retornou ao imóvel porque o responsável pediu nova orientação; ainda assim, o recipiente permaneceu descoberto\", os conectores destacados estabelecem, respectivamente:",
+          "options": [
+            {"position": 1, "body": "conclusão e explicação.", "is_correct": false},
+            {"position": 2, "body": "condição e finalidade.", "is_correct": false},
+            {"position": 3, "body": "causa e oposição/concessão em relação ao resultado esperado.", "is_correct": true},
+            {"position": 4, "body": "tempo e comparação.", "is_correct": false},
+            {"position": 5, "body": "adição e consequência necessária.", "is_correct": false}
+          ],
+          "explanation": "Porque introduz a causa do retorno. Ainda assim contrapõe a permanência do problema à expectativa criada pela nova orientação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "Qual versão evita ambiguidade referencial em \"O supervisor comunicou ao agente que seu relatório precisava de correção\"?",
+          "options": [
+            {"position": 1, "body": "O supervisor comunicou ao agente que ele precisava corrigir seu relatório.", "is_correct": false},
+            {"position": 2, "body": "O supervisor, ao agente, comunicou que seu relatório precisava de correção.", "is_correct": false},
+            {"position": 3, "body": "O supervisor comunicou ao agente a necessidade de corrigir o relatório elaborado pelo agente.", "is_correct": true},
+            {"position": 4, "body": "O supervisor comunicou-lhe que seu relatório dele precisava de correção.", "is_correct": false},
+            {"position": 5, "body": "O supervisor comunicou ao agente isso: seu relatório precisava de correção.", "is_correct": false}
+          ],
+          "explanation": "A expressão relatório elaborado pelo agente identifica explicitamente o referente e elimina a dúvida sobre a quem pertence o relatório.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Concordância nominal",
+      "lesson_title": "Aula 05 — Concordância nominal",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Na frase \"Seguem anexas as fotografias e o relatório solicitado\", a concordância de \"anexas\" é inadequada se o termo qualifica conjuntamente fotografias e relatório. Qual correção atende à norma-padrão?",
+          "options": [
+            {"position": 1, "body": "Seguem anexo as fotografias e o relatório solicitado.", "is_correct": false},
+            {"position": 2, "body": "Segue anexas as fotografias e o relatório solicitado.", "is_correct": false},
+            {"position": 3, "body": "Seguem anexos as fotografias e o relatório solicitado.", "is_correct": true},
+            {"position": 4, "body": "Seguem anexa as fotografias e o relatório solicitado.", "is_correct": false},
+            {"position": 5, "body": "Segue anexo as fotografias e o relatório solicitado.", "is_correct": false}
+          ],
+          "explanation": "Quando o adjetivo posposto qualifica substantivos de gêneros diferentes no plural, a concordância normativa vai para o masculino plural: anexos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Assinale a alternativa em que as duas ocorrências da palavra destacada obedecem à concordância nominal: \"Havia ___ informações e os agentes estavam ___ atentos aos registros\".",
+          "options": [
+            {"position": 1, "body": "bastante / bastantes", "is_correct": false},
+            {"position": 2, "body": "bastantes / bastante", "is_correct": true},
+            {"position": 3, "body": "bastante / bastante", "is_correct": false},
+            {"position": 4, "body": "bastantes / bastantes", "is_correct": false},
+            {"position": 5, "body": "bastante / bastanteS, apenas por ênfase", "is_correct": false}
+          ],
+          "explanation": "Antes de informações, bastantes equivale a muitas e varia. Em bastante atentos, bastante é advérbio de intensidade e permanece invariável.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Qual frase apresenta concordância nominal adequada em uma construção com \"é necessário\"?",
+          "options": [
+            {"position": 1, "body": "É necessária cuidado durante a aplicação.", "is_correct": false},
+            {"position": 2, "body": "É necessários os cuidados previstos.", "is_correct": false},
+            {"position": 3, "body": "É necessário as medidas de segurança.", "is_correct": false},
+            {"position": 4, "body": "São necessário cautela e registro.", "is_correct": false},
+            {"position": 5, "body": "É necessária a conferência dos equipamentos antes da atividade.", "is_correct": true}
+          ],
+          "explanation": "Com substantivo determinado por artigo, o predicativo concorda com ele: é necessária a conferência. Nas demais opções há incompatibilidade de gênero ou número.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Concordância verbal",
+      "lesson_title": "Aula 06 — Concordância verbal",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Qual redação está de acordo com a norma-padrão quanto à concordância verbal?",
+          "options": [
+            {"position": 1, "body": "Fazem três meses que a área não registra novos focos.", "is_correct": false},
+            {"position": 2, "body": "Houveram diversas ocorrências no último levantamento.", "is_correct": false},
+            {"position": 3, "body": "Devem haver alternativas mais seguras para o procedimento.", "is_correct": false},
+            {"position": 4, "body": "Faz três meses que a área não registra novos focos.", "is_correct": true},
+            {"position": 5, "body": "Existiu diversas ocorrências no último levantamento.", "is_correct": false}
+          ],
+          "explanation": "Fazer indicando tempo transcorrido é impessoal e fica no singular. Haver com sentido de existir também é impessoal; existir, por sua vez, concorda com o sujeito plural.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Em \"Mais de um agente se apresentou, mas cerca de vinte por cento dos imóveis permaneceram fechados\", a concordância está correta porque:",
+          "options": [
+            {"position": 1, "body": "mais de um exige sempre verbo no plural, e porcentagem exige sempre singular.", "is_correct": false},
+            {"position": 2, "body": "mais de um normalmente leva o verbo ao singular; com porcentagem acompanhada de termo plural, o verbo pode concordar com esse termo.", "is_correct": true},
+            {"position": 3, "body": "os dois verbos estão no plural exclusivamente porque agente e imóveis são substantivos contáveis.", "is_correct": false},
+            {"position": 4, "body": "a expressão cerca de torna qualquer verbo invariável.", "is_correct": false},
+            {"position": 5, "body": "a norma-padrão exige apresentou no plural e permaneceram no singular.", "is_correct": false}
+          ],
+          "explanation": "A construção mais de um, em regra, seleciona singular. Em porcentagens, a concordância pode acompanhar o numeral ou o termo especificador; com vinte por cento dos imóveis, o plural é adequado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Assinale a reescrita correta de \"A maioria dos moradores aceitaram a orientação\" segundo as possibilidades de concordância admitidas pela norma-padrão.",
+          "options": [
+            {"position": 1, "body": "A maioria dos moradores aceitou a orientação, sendo também possível a concordância no plural com moradores.", "is_correct": true},
+            {"position": 2, "body": "Somente aceitaram é possível, porque moradores está no plural.", "is_correct": false},
+            {"position": 3, "body": "Somente aceitou é possível, pois expressões partitivas proíbem concordância atrativa.", "is_correct": false},
+            {"position": 4, "body": "A maioria dos moradores aceitaram-se a orientação.", "is_correct": false},
+            {"position": 5, "body": "A maioria dos moradores aceitarão a orientação, sem alteração de sentido temporal.", "is_correct": false}
+          ],
+          "explanation": "Com expressões partitivas como a maioria de, admite-se concordância com o núcleo singular (aceitou) ou, em muitos contextos, com o termo plural especificador (aceitaram).",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Emprego da crase",
+      "lesson_title": "Aula 07 — Emprego da crase",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Qual alternativa emprega corretamente o acento indicativo de crase em todas as ocorrências?",
+          "options": [
+            {"position": 1, "body": "A equipe retornou à uma residência e dirigiu-se à pé ao depósito.", "is_correct": false},
+            {"position": 2, "body": "O relatório foi entregue à coordenação e a visita ocorreu às quinze horas.", "is_correct": true},
+            {"position": 3, "body": "Os agentes ficaram frente à frente e começaram à registrar os dados.", "is_correct": false},
+            {"position": 4, "body": "A orientação destinou-se à todos os moradores da área.", "is_correct": false},
+            {"position": 5, "body": "O servidor se referiu à ela durante à reunião.", "is_correct": false}
+          ],
+          "explanation": "Há fusão da preposição a com o artigo feminino em à coordenação e com o artigo plural em às quinze horas. Não se usa crase antes de artigo indefinido, palavras masculinas, verbos, pronomes pessoais ou todos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Na frase \"A equipe chegou ___ unidade, apresentou-se ___ responsável e começou ___ inspecionar o pátio\", qual sequência completa corretamente as lacunas?",
+          "options": [
+            {"position": 1, "body": "à / à / a", "is_correct": true},
+            {"position": 2, "body": "a / a / à", "is_correct": false},
+            {"position": 3, "body": "à / a / à", "is_correct": false},
+            {"position": 4, "body": "a / à / à", "is_correct": false},
+            {"position": 5, "body": "à / à / à", "is_correct": false}
+          ],
+          "explanation": "Chegar rege a, e unidade admite artigo a: à unidade. Apresentar-se a alguém + a responsável: à responsável. Antes de verbo no infinitivo, não há artigo, portanto a inspecionar.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Em qual situação a substituição do termo feminino por um masculino confirma corretamente a ocorrência de crase?",
+          "options": [
+            {"position": 1, "body": "\"Referiu-se à norma\" → \"referiu-se ao regulamento\"; a presença de ao confirma a fusão em à norma.", "is_correct": true},
+            {"position": 2, "body": "\"Entregou a ficha\" → \"entregou ao formulário\"; por isso deveria haver crase em a ficha.", "is_correct": false},
+            {"position": 3, "body": "\"Começou a vistoriar\" → \"começou ao examinar\"; logo há crase antes de infinitivo.", "is_correct": false},
+            {"position": 4, "body": "\"Viu a agente\" → \"viu ao agente\"; todo objeto direto feminino exige crase.", "is_correct": false},
+            {"position": 5, "body": "\"Falou a ela\" → \"falou ao ele\"; pronomes pessoais sempre admitem artigo.", "is_correct": false}
+          ],
+          "explanation": "O teste de substituição é válido quando a regência e a estrutura se mantêm: referir-se a + o regulamento produz ao; com o feminino, a + a norma produz à norma.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Ortografia oficial",
+      "lesson_title": "Aula 08 — Ortografia oficial",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Assinale a frase integralmente correta quanto ao emprego de por que, porque, por quê e porquê.",
+          "options": [
+            {"position": 1, "body": "A equipe explicou o por que da nova visita, mas ninguém entendeu porque ela seria repetida.", "is_correct": false},
+            {"position": 2, "body": "Por quê a área foi priorizada? A equipe explicou por que havia aumento de focos.", "is_correct": false},
+            {"position": 3, "body": "Ninguém informou porquê o imóvel seria revistoriado.", "is_correct": false},
+            {"position": 4, "body": "A equipe quis saber por que o imóvel estava fechado e registrou o porquê da pendência quando recebeu a explicação.", "is_correct": true},
+            {"position": 5, "body": "O imóvel foi revistoriado por que havia pendência; não se sabia o porque antes.", "is_correct": false}
+          ],
+          "explanation": "Por que é adequado em pergunta indireta; o porquê, substantivado e precedido de artigo, significa motivo. Porque é conjunção explicativa/causal, e por quê ocorre antes de pausa final.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Qual alternativa apresenta somente grafias corretas segundo a ortografia oficial?",
+          "options": [
+            {"position": 1, "body": "exceção, empecilho, privilégio, reivindicar, beneficente", "is_correct": true},
+            {"position": 2, "body": "excessão, impecilho, previlégio, reinvindicar, beneficiente", "is_correct": false},
+            {"position": 3, "body": "exceção, impecilho, privilégio, reinvindicar, beneficente", "is_correct": false},
+            {"position": 4, "body": "excessão, empecilho, previlégio, reivindicar, beneficiente", "is_correct": false},
+            {"position": 5, "body": "exceção, empecilho, previlégio, reinvindicar, beneficiente", "is_correct": false}
+          ],
+          "explanation": "As grafias normativas são exceção, empecilho, privilégio, reivindicar e beneficente. As demais opções combinam erros frequentes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Um comunicado contém: \"O mau acondicionamento fez com que o produto funcionasse mal, mas o agente não agiu de má-fé.\" Sobre as formas destacadas, assinale a análise correta.",
+          "options": [
+            {"position": 1, "body": "Mau e mal são intercambiáveis porque pertencem à mesma classe gramatical.", "is_correct": false},
+            {"position": 2, "body": "Mau está inadequado, pois antes de substantivo só se admite mal.", "is_correct": false},
+            {"position": 3, "body": "Mal está inadequado, pois depois de verbo só se admite mau.", "is_correct": false},
+            {"position": 4, "body": "Má-fé deveria ser escrita sem hífen, como má fé.", "is_correct": false},
+            {"position": 5, "body": "Mau é adjetivo oposto de bom; mal funciona como advérbio oposto de bem; má-fé é grafada com hífen.", "is_correct": true}
+          ],
+          "explanation": "A frase distingue corretamente mau/bom de mal/bem. Má-fé é forma lexicalizada com hífen.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Pontuação",
+      "lesson_title": "Aula 09 — Pontuação",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Qual alternativa pontua corretamente uma oração adjetiva explicativa, preservando o sentido de que todos os recipientes mencionados estavam descobertos?",
+          "options": [
+            {"position": 1, "body": "Os recipientes que estavam descobertos foram eliminados.", "is_correct": false},
+            {"position": 2, "body": "Os recipientes, que estavam descobertos, foram eliminados.", "is_correct": true},
+            {"position": 3, "body": "Os recipientes que, estavam descobertos foram eliminados.", "is_correct": false},
+            {"position": 4, "body": "Os recipientes; que estavam descobertos; foram eliminados.", "is_correct": false},
+            {"position": 5, "body": "Os recipientes: que estavam descobertos, foram eliminados.", "is_correct": false}
+          ],
+          "explanation": "A oração entre vírgulas é explicativa e atribui a condição a todo o conjunto mencionado. Sem vírgulas, a oração seria restritiva e selecionaria apenas parte dos recipientes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        },
+        {
+          "statement": "Em qual frase a vírgula foi empregada por deslocamento de adjunto adverbial, e não para separar sujeito e predicado?",
+          "options": [
+            {"position": 1, "body": "Os agentes da área, realizaram a inspeção.", "is_correct": false},
+            {"position": 2, "body": "O relatório final, foi entregue à coordenação.", "is_correct": false},
+            {"position": 3, "body": "Após a última medição, a equipe revisou o mapa de risco.", "is_correct": true},
+            {"position": 4, "body": "Os imóveis vistoriados, apresentaram melhora.", "is_correct": false},
+            {"position": 5, "body": "A supervisora responsável pela área, informou a mudança.", "is_correct": false}
+          ],
+          "explanation": "Após a última medição é adjunto adverbial deslocado e pode ser isolado por vírgula. Nas demais, a vírgula separa indevidamente o sujeito de seu verbo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        },
+        {
+          "statement": "Compare: I. \"Não, aguarde o supervisor.\" II. \"Não aguarde o supervisor.\" A diferença de pontuação altera o sentido porque:",
+          "options": [
+            {"position": 1, "body": "em I, a vírgula separa uma resposta negativa do imperativo aguarde; em II, não modifica diretamente o verbo aguarde.", "is_correct": true},
+            {"position": 2, "body": "em I e II o sentido é rigorosamente idêntico; a vírgula é facultativa.", "is_correct": false},
+            {"position": 3, "body": "em I, não é sujeito do verbo aguardar.", "is_correct": false},
+            {"position": 4, "body": "em II, supervisor passa a exercer função de vocativo.", "is_correct": false},
+            {"position": 5, "body": "a vírgula de I transforma aguarde em forma do passado.", "is_correct": false}
+          ],
+          "explanation": "Em I, Não funciona como resposta ou intervenção independente, seguida da ordem para aguardar. Em II, não integra a ordem e a nega: a orientação é não aguardar.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Regência nominal",
+      "lesson_title": "Aula 10 — Regência nominal",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Assinale a opção em que todas as relações de regência nominal estão adequadas à norma-padrão.",
+          "options": [
+            {"position": 1, "body": "favorável com a medida; avesso com mudanças; apto de trabalhar", "is_correct": false},
+            {"position": 2, "body": "favorável à medida; avesso a mudanças; apto para o trabalho", "is_correct": true},
+            {"position": 3, "body": "favorável da medida; avesso pelas mudanças; apto no trabalho", "is_correct": false},
+            {"position": 4, "body": "favorável pela medida; avesso das mudanças; apto ao trabalhar", "is_correct": false},
+            {"position": 5, "body": "favorável sobre a medida; avesso para mudanças; apto com o trabalho", "is_correct": false}
+          ],
+          "explanation": "Favorável e avesso selecionam preposição a; apto admite construções como apto a/para. Com artigo feminino em a medida, ocorre à medida.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        },
+        {
+          "statement": "Na frase \"A equipe estava consciente ___ riscos e ansiosa ___ uma solução\", qual preenchimento atende às regências nominais usuais?",
+          "options": [
+            {"position": 1, "body": "dos / por", "is_correct": true},
+            {"position": 2, "body": "aos / de", "is_correct": false},
+            {"position": 3, "body": "nos / com", "is_correct": false},
+            {"position": 4, "body": "pelos / em", "is_correct": false},
+            {"position": 5, "body": "sobre os / a", "is_correct": false}
+          ],
+          "explanation": "Consciente rege de: consciente dos riscos. Ansioso admite por: ansiosa por uma solução. A combinação preserva a regência das duas formas nominais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        },
+        {
+          "statement": "Qual reescrita corrige a regência nominal e mantém o sentido de \"A decisão foi compatível às normas e prejudicial com a segurança\"?",
+          "options": [
+            {"position": 1, "body": "A decisão foi compatível pelas normas e prejudicial da segurança.", "is_correct": false},
+            {"position": 2, "body": "A decisão foi compatível nas normas e prejudicial para da segurança.", "is_correct": false},
+            {"position": 3, "body": "A decisão foi compatível com as normas e prejudicial à segurança.", "is_correct": true},
+            {"position": 4, "body": "A decisão foi compatível sobre as normas e prejudicial com segurança.", "is_correct": false},
+            {"position": 5, "body": "A decisão foi compatível às normas e prejudicial na segurança.", "is_correct": false}
+          ],
+          "explanation": "Compatível rege com. Prejudicial rege a; diante de segurança com artigo feminino, a + a resulta em à segurança.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Regência verbal",
+      "lesson_title": "Aula 11 — Regência verbal",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Assinale a frase adequada à norma-padrão quanto à regência dos verbos assistir e preferir.",
+          "options": [
+            {"position": 1, "body": "Os agentes assistiram o treinamento e preferiram a prática do que a exposição.", "is_correct": false},
+            {"position": 2, "body": "Os agentes assistiram ao treinamento e preferiram a prática à exposição.", "is_correct": true},
+            {"position": 3, "body": "Os agentes assistiram no treinamento e preferiram mais a prática que a exposição.", "is_correct": false},
+            {"position": 4, "body": "Os agentes assistiram do treinamento e preferiram antes a prática do que a exposição.", "is_correct": false},
+            {"position": 5, "body": "Os agentes assistiram para o treinamento e preferiram a prática que à exposição.", "is_correct": false}
+          ],
+          "explanation": "Assistir no sentido de ver/presenciar rege a: assistir ao treinamento. Preferir estabelece relação preferir X a Y: preferiram a prática à exposição.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-11"]
+        },
+        {
+          "statement": "Em qual alternativa o verbo implicar está empregado com regência compatível com o sentido de acarretar?",
+          "options": [
+            {"position": 1, "body": "O atraso implicou em nova visita obrigatoriamente.", "is_correct": false},
+            {"position": 2, "body": "O atraso implicou com o supervisor.", "is_correct": false},
+            {"position": 3, "body": "O atraso implicou uma nova visita ao imóvel.", "is_correct": true},
+            {"position": 4, "body": "O atraso implicou à nova visita.", "is_correct": false},
+            {"position": 5, "body": "O atraso implicou de uma nova visita.", "is_correct": false}
+          ],
+          "explanation": "No sentido de acarretar, implicar é tradicionalmente transitivo direto na norma-padrão: implicou uma nova visita. Implicar com alguém tem outro sentido.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-11"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Significação das palavras (sinônimos, antônimos, homônimos e parônimos)",
+      "lesson_title": "Aula 12 — Significação das palavras",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Um relatório informa que determinada medida foi \"iminente\", enquanto outro trecho diz que uma infração foi \"eminente\". Considerando o sentido das palavras, qual correção é necessária?",
+          "options": [
+            {"position": 1, "body": "Nenhuma, pois iminente e eminente são sinônimos perfeitos.", "is_correct": false},
+            {"position": 2, "body": "Trocar as duas por imigrante, porque pertencem ao mesmo campo semântico.", "is_correct": false},
+            {"position": 3, "body": "Manter iminente para algo prestes a ocorrer e revisar eminente se a intenção não for indicar algo elevado, ilustre ou destacado.", "is_correct": true},
+            {"position": 4, "body": "Usar eminente apenas para fatos futuros e iminente apenas para pessoas ilustres.", "is_correct": false},
+            {"position": 5, "body": "Grafar ambas como iminênte para distingui-las por acento.", "is_correct": false}
+          ],
+          "explanation": "Iminente significa prestes a acontecer; eminente significa elevado, destacado, ilustre. São parônimos e não podem ser trocados sem alteração de sentido.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-12"]
+        },
+        {
+          "statement": "Na frase \"A equipe ratificou o relatório depois de retificar dois dados\", a escolha vocabular é adequada porque:",
+          "options": [
+            {"position": 1, "body": "ratificar significa corrigir e retificar significa confirmar.", "is_correct": false},
+            {"position": 2, "body": "ratificar e retificar têm exatamente o mesmo sentido, variando apenas a grafia.", "is_correct": false},
+            {"position": 3, "body": "ratificar significa confirmar; retificar significa corrigir, e a sequência descreve corretamente as duas ações.", "is_correct": true},
+            {"position": 4, "body": "as duas palavras são antônimos absolutos e não podem ocorrer na mesma frase.", "is_correct": false},
+            {"position": 5, "body": "retificar significa repetir, enquanto ratificar significa arquivar.", "is_correct": false}
+          ],
+          "explanation": "Ratificar é confirmar ou validar; retificar é corrigir. A frase indica que dois dados foram corrigidos antes da confirmação final do relatório.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-12"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Tipos e gêneros textuais",
+      "lesson_title": "Aula 13 — Tipos e gêneros textuais",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Um documento apresenta data, identificação da área, achados da inspeção, providências tomadas e encaminhamentos, com linguagem objetiva e finalidade de registrar a atividade. A descrição caracteriza prioritariamente qual gênero?",
+          "options": [
+            {"position": 1, "body": "conto narrativo, porque apresenta acontecimentos em sequência.", "is_correct": false},
+            {"position": 2, "body": "artigo de opinião, porque toda providência expressa posicionamento do autor.", "is_correct": false},
+            {"position": 3, "body": "relatório, ainda que possa conter sequências descritivas e expositivas em sua composição.", "is_correct": true},
+            {"position": 4, "body": "receita, porque organiza ações em ordem prática.", "is_correct": false},
+            {"position": 5, "body": "poema, porque a objetividade é característica típica do gênero lírico.", "is_correct": false}
+          ],
+          "explanation": "A finalidade de documentar achados, providências e encaminhamentos em estrutura funcional caracteriza o gênero relatório. Gênero e tipo textual não se confundem: o relatório pode combinar descrição e exposição.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-13"]
+        },
+        {
+          "statement": "Uma campanha apresenta o título \"Elimine água parada hoje\" e, em seguida, passos numerados de inspeção do quintal. Quanto à tipologia predominante e à finalidade, a melhor análise é:",
+          "options": [
+            {"position": 1, "body": "predomina a narração, pois há ações ordenadas no tempo ficcional.", "is_correct": false},
+            {"position": 2, "body": "predomina a injunção, pois o texto orienta o leitor a realizar ações concretas.", "is_correct": true},
+            {"position": 3, "body": "predomina a descrição, pois todo texto com lista é descritivo.", "is_correct": false},
+            {"position": 4, "body": "predomina a argumentação acadêmica, pois o imperativo demonstra uma tese científica.", "is_correct": false},
+            {"position": 5, "body": "não há tipo textual identificável porque campanhas são apenas gêneros visuais.", "is_correct": false}
+          ],
+          "explanation": "Imperativos e passos orientados à ação caracterizam sequência injuntiva. A campanha é o gênero; a injunção é a tipologia predominante.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-13"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Uso e colocação dos pronomes",
+      "lesson_title": "Aula 14 — Uso e colocação dos pronomes",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Em qual alternativa a colocação pronominal está adequada à norma-padrão formal?",
+          "options": [
+            {"position": 1, "body": "Não deve-se omitir nenhuma ocorrência relevante.", "is_correct": false},
+            {"position": 2, "body": "Jamais comunicarei-lhe dados sem finalidade definida.", "is_correct": false},
+            {"position": 3, "body": "Quando identificou-se o problema, a equipe retornou.", "is_correct": false},
+            {"position": 4, "body": "Nunca se devem divulgar dados pessoais sem fundamento adequado.", "is_correct": true},
+            {"position": 5, "body": "Quem informou-me a alteração não registrou o fato.", "is_correct": false}
+          ],
+          "explanation": "Nunca é palavra atrativa e exige próclise: nunca se devem divulgar. Não, jamais, quando e quem também atraem o pronome, tornando inadequadas as posições propostas nas demais alternativas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-14"]
+        },
+        {
+          "statement": "Considere a reescrita formal de \"Entregarei o relatório ao supervisor amanhã\" substituindo \"o relatório\" por pronome oblíquo. Sem palavra atrativa antes do verbo no futuro do presente, qual forma é tradicionalmente indicada?",
+          "options": [
+            {"position": 1, "body": "O entregarei ao supervisor amanhã.", "is_correct": false},
+            {"position": 2, "body": "Entregarei-o ao supervisor amanhã.", "is_correct": false},
+            {"position": 3, "body": "Entregá-lo-ei ao supervisor amanhã.", "is_correct": true},
+            {"position": 4, "body": "Entregarei lhe-o ao supervisor amanhã.", "is_correct": false},
+            {"position": 5, "body": "Lhe entregarei-o ao supervisor amanhã.", "is_correct": false}
+          ],
+          "explanation": "Na tradição normativa, com futuro do presente sem fator de próclise, emprega-se mesóclise: entregá-lo-ei. A forma do pronome o torna-se lo após a forma verbal segmentada em entregar + ei.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-14"]
+        }
+      ]
+    }
+  ]
+}
