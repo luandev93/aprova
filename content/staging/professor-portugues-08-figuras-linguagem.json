@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic": "Figuras de linguagem",
+    "position": 8,
+    "source_section": "II.A",
+    "course_slug": "professor-i-anos-iniciais-trindade-pe-2026",
+    "role": "Professor I dos Anos Iniciais (1º ao 5º Ano)"
+  },
+  "lesson": {
+    "title": "Aula 08 — Figuras de linguagem",
+    "objective": "Identificar e interpretar as principais figuras de linguagem cobradas em concursos, distinguindo mecanismos semânticos, sintáticos e sonoros e reconhecendo seus efeitos de sentido.",
+    "content_markdown": "# Aula 08 — Figuras de linguagem\n\n## 1. Sentido literal e figurado\nFiguras de linguagem produzem efeitos expressivos por associação, contraste, exagero, substituição, repetição, omissão ou exploração sonora. A identificação deve considerar o contexto, e não apenas palavras isoladas.\n\n## 2. Metáfora e comparação\nNa metáfora há aproximação implícita entre realidades: **Aquele aluno é uma estrela.** Na comparação, a aproximação aparece explicitamente por conectivos como *como*, *tal qual* e *feito*: **Aquele aluno brilha como uma estrela.**\n\n## 3. Metonímia\nHá substituição por relação de proximidade: autor pela obra (**Li Machado de Assis**), marca pelo produto, continente pelo conteúdo, parte pelo todo, causa pelo efeito etc.\n\n## 4. Personificação ou prosopopeia\nAtribui características, ações ou sentimentos humanos a seres não humanos: **A cidade acordou triste.**\n\n## 5. Hipérbole e eufemismo\nHipérbole é exagero expressivo: **Esperei uma eternidade.** Eufemismo suaviza uma ideia desagradável: **Ele partiu desta para melhor.**\n\n## 6. Ironia\nExpressa sentido crítico ou humorístico por contraste entre o que se diz e o que se pretende significar. O contexto é indispensável para reconhecê-la.\n\n## 7. Antítese e paradoxo\nAntítese aproxima ideias opostas: **amor e ódio**. Paradoxo reúne ideias aparentemente incompatíveis numa mesma construção, produzindo tensão de sentido: **É ferida que dói e não se sente.**\n\n## 8. Gradação\nOrganiza ideias em progressão crescente ou decrescente: **sussurrou, falou, gritou.**\n\n## 9. Anáfora, pleonasmo e elipse\nAnáfora repete termos no início de segmentos sucessivos. Pleonasmo reforça uma ideia por repetição expressiva. Elipse omite termo recuperável pelo contexto.\n\n## 10. Figuras sonoras\nAliteração repete sons consonantais; assonância repete sons vocálicos; onomatopeia reproduz ou imita sons.\n\n### Como a IGEDUC tende a cobrar\nPriorize a identificação da figura dentro de uma frase ou pequeno texto e o efeito produzido. Pegadinhas frequentes confundem metáfora com comparação, metonímia com metáfora, antítese com paradoxo e hipérbole com eufemismo. Leia o contexto antes de nomear a figura.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-PROF-PORT-FIG-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Na frase 'A professora é uma ponte entre o estudante e o conhecimento', ocorre predominantemente qual figura de linguagem?",
+        "options": [
+          {"position": 1, "body": "Metáfora", "is_correct": true},
+          {"position": 2, "body": "Metonímia", "is_correct": false},
+          {"position": 3, "body": "Eufemismo", "is_correct": false},
+          {"position": 4, "body": "Hipérbole", "is_correct": false},
+          {"position": 5, "body": "Onomatopeia", "is_correct": false}
+        ],
+        "explanation": "Há uma aproximação implícita entre professora e ponte, sem conectivo comparativo. Esse mecanismo caracteriza metáfora.",
+        "topic_tags": ["Figuras de linguagem", "Metáfora"]
+      },
+      {
+        "id": "APROVA-PROF-PORT-FIG-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa que apresenta comparação, e não metáfora.",
+        "options": [
+          {"position": 1, "body": "A sala era um formigueiro no recreio.", "is_correct": false},
+          {"position": 2, "body": "A leitura abriu janelas para o mundo.", "is_correct": false},
+          {"position": 3, "body": "O menino correu como um raio.", "is_correct": true},
+          {"position": 4, "body": "Seus olhos eram estrelas.", "is_correct": false},
+          {"position": 5, "body": "A escola é o coração da comunidade.", "is_correct": false}
+        ],
+        "explanation": "Em 'correu como um raio', a aproximação é explicitada pelo conectivo 'como', traço típico da comparação.",
+        "topic_tags": ["Figuras de linguagem", "Comparação", "Metáfora"]
+      },
+      {
+        "id": "APROVA-PROF-PORT-FIG-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em 'A turma leu Monteiro Lobato durante o projeto de leitura', a expressão destacada exemplifica:",
+        "options": [
+          {"position": 1, "body": "antítese, pois opõe autor e leitor", "is_correct": false},
+          {"position": 2, "body": "metonímia, pois o autor é empregado no lugar de sua obra", "is_correct": true},
+          {"position": 3, "body": "hipérbole, pois exagera a quantidade lida", "is_correct": false},
+          {"position": 4, "body": "prosopopeia, pois atribui ação humana ao livro", "is_correct": false},
+          {"position": 5, "body": "paradoxo, pois reúne ideias incompatíveis", "is_correct": false}
+        ],
+        "explanation": "O nome do autor substitui suas obras. Trata-se de relação de proximidade entre autor e produção, característica da metonímia.",
+        "topic_tags": ["Figuras de linguagem", "Metonímia"]
+      },
+      {
+        "id": "APROVA-PROF-PORT-FIG-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Na frase 'O vento bateu à janela e pediu licença para entrar', identifica-se principalmente:",
+        "options": [
+          {"position": 1, "body": "eufemismo", "is_correct": false},
+          {"position": 2, "body": "aliteração", "is_correct": false},
+          {"position": 3, "body": "prosopopeia", "is_correct": true},
+          {"position": 4, "body": "metonímia", "is_correct": false},
+          {"position": 5, "body": "gradação", "is_correct": false}
+        ],
+        "explanation": "Ao vento são atribuídas ações humanas — bater à janela e pedir licença —, configurando personificação ou prosopopeia.",
+        "topic_tags": ["Figuras de linguagem", "Prosopopeia", "Personificação"]
+      },
+      {
+        "id": "APROVA-PROF-PORT-FIG-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que ocorre hipérbole.",
+        "options": [
+          {"position": 1, "body": "Esperei um século pelo resultado da prova.", "is_correct": true},
+          {"position": 2, "body": "Ele partiu desta para melhor.", "is_correct": false},
+          {"position": 3, "body": "A lua observava a praça silenciosa.", "is_correct": false},
+          {"position": 4, "body": "Li Clarice Lispector nas férias.", "is_correct": false},
+          {"position": 5, "body": "A resposta era clara como água.", "is_correct": false}
+        ],
+        "explanation": "Dizer que se esperou 'um século' amplia exageradamente o tempo de espera para produzir efeito expressivo, caracterizando hipérbole.",
+        "topic_tags": ["Figuras de linguagem", "Hipérbole"]
+      },
+      {
+        "id": "APROVA-PROF-PORT-FIG-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em 'Depois de longa enfermidade, o avô descansou para sempre', o emprego de 'descansou para sempre' busca suavizar a ideia de morte. A figura utilizada é:",
+        "options": [
+          {"position": 1, "body": "ironia", "is_correct": false},
+          {"position": 2, "body": "eufemismo", "is_correct": true},
+          {"position": 3, "body": "hipérbole", "is_correct": false},
+          {"position": 4, "body": "antítese", "is_correct": false},
+          {"position": 5, "body": "anáfora", "is_correct": false}
+        ],
+        "explanation": "O eufemismo substitui uma expressão potencialmente dolorosa ou desagradável por outra mais suave.",
+        "topic_tags": ["Figuras de linguagem", "Eufemismo"]
+      },
+      {
+        "id": "APROVA-PROF-PORT-FIG-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere a fala de um professor diante de uma atividade completamente em branco: 'Excelente, você realmente caprichou nas respostas!'. Nesse contexto, a figura predominante é:",
+        "options": [
+          {"position": 1, "body": "ironia", "is_correct": true},
+          {"position": 2, "body": "metonímia", "is_correct": false},
+          {"position": 3, "body": "gradação", "is_correct": false},
+          {"position": 4, "body": "pleonasmo", "is_correct": false},
+          {"position": 5, "body": "onomatopeia", "is_correct": false}
+        ],
+        "explanation": "O elogio literal contrasta com a situação real — a atividade está em branco. O sentido pretendido é crítico e oposto ao enunciado literal, caracterizando ironia.",
+        "topic_tags": ["Figuras de linguagem", "Ironia", "Efeito de sentido"]
+      },
+      {
+        "id": "APROVA-PROF-PORT-FIG-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa que apresenta corretamente a distinção entre antítese e paradoxo.",
+        "options": [
+          {"position": 1, "body": "A antítese reúne ideias aparentemente incompatíveis numa mesma formulação; o paradoxo apenas repete palavras.", "is_correct": false},
+          {"position": 2, "body": "A antítese aproxima ideias de sentidos opostos; o paradoxo constrói uma associação aparentemente contraditória que exige interpretação.", "is_correct": true},
+          {"position": 3, "body": "A antítese é figura sonora; o paradoxo é figura de repetição.", "is_correct": false},
+          {"position": 4, "body": "Antítese e paradoxo são nomes diferentes para a mesma figura e nunca se distinguem pelo contexto.", "is_correct": false},
+          {"position": 5, "body": "A antítese suaviza uma ideia; o paradoxo exagera uma ação.", "is_correct": false}
+        ],
+        "explanation": "Antítese coloca ideias opostas em contraste; paradoxo aproxima ideias aparentemente incompatíveis, gerando uma contradição expressiva que deve ser interpretada.",
+        "topic_tags": ["Figuras de linguagem", "Antítese", "Paradoxo"]
+      },
+      {
+        "id": "APROVA-PROF-PORT-FIG-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Na sequência 'sussurrou, falou, elevou a voz, gritou', a progressão de intensidade caracteriza:",
+        "options": [
+          {"position": 1, "body": "gradação", "is_correct": true},
+          {"position": 2, "body": "eufemismo", "is_correct": false},
+          {"position": 3, "body": "metonímia", "is_correct": false},
+          {"position": 4, "body": "elipse", "is_correct": false},
+          {"position": 5, "body": "ironia", "is_correct": false}
+        ],
+        "explanation": "Os verbos são organizados em progressão crescente de intensidade, recurso característico da gradação.",
+        "topic_tags": ["Figuras de linguagem", "Gradação"]
+      },
+      {
+        "id": "APROVA-PROF-PORT-FIG-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em 'Na sala, silêncio; no pátio, algazarra', há omissão de um termo verbal facilmente recuperável pelo contexto. Esse recurso é chamado de:",
+        "options": [
+          {"position": 1, "body": "elipse", "is_correct": true},
+          {"position": 2, "body": "hipérbole", "is_correct": false},
+          {"position": 3, "body": "metáfora", "is_correct": false},
+          {"position": 4, "body": "personificação", "is_correct": false},
+          {"position": 5, "body": "assonância", "is_correct": false}
+        ],
+        "explanation": "O verbo — por exemplo, 'havia' — não aparece, mas é recuperado pelo contexto. A omissão de termo identificável caracteriza elipse.",
+        "topic_tags": ["Figuras de linguagem", "Elipse"]
+      }
+    ]
+  }
+}
