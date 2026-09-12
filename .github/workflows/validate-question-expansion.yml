@@ -33,6 +33,9 @@ jobs:
       - name: Apply hard-question expansion
         run: node content/tools/apply-hard-question-expansion.mjs
 
+      - name: Replace synthetic expansion with authored batches
+        run: node content/tools/apply-authored-question-expansion.mjs
+
       - name: Validate final 30 percent expansion
         run: node content/tools/validate-question-expansion.mjs --final
 
