@@ -146,11 +146,33 @@ Estado editorial verificado:
 - ainda não existe manifesto schema v3 nem gerador reproduzível para este curso;
 - nenhuma importação ou publicação realizada.
 
-### Etapas até a produção (Técnico de Enfermagem, Farmacêutico e ACE)
+### Curso Professor I dos Anos Iniciais (1º ao 5º Ano) — Trindade/PE 2026
 
-Nenhum dos três cursos acima foi importado nem publicado. Faltam, nesta ordem:
+| Disciplina | Peso na prova | Tópicos do edital | Aulas no manifesto | Questões |
+|---|---:|---:|---:|---:|
+| Língua Portuguesa | 10/50 | 15 | 15 | 150 |
+| Legislação para Professores | 10/50 | 11 | 11 | 110 |
+| Conhecimentos Profissionais | 15/50 | 20 | 20 | 200 |
+| Conhecimentos Pedagógicos | 15/50 | 20 | 20 | 200 |
+| **Total** | **50/50** | **66** | **66** | **660** |
 
-1. escrever o gerador de manifesto schema v3 de cada curso (`content/tools/build-<curso>-manifest.mjs`), seguindo o padrão de `build-enfermeiro-manifest.mjs`;
+Estado editorial verificado (branch mais madura das quatro em desenvolvimento — já possui manifesto gerado, scripts próprios de build/auditoria/sanitização e validação em CI):
+
+- 66/66 tópicos do edital cobertos, todos com arquivo real em `content/staging/`;
+- manifesto schema v3 já gerado e estruturalmente validado: 660 questões, cinco alternativas e um gabarito único cada, sem IDs duplicados, sem título/status ausente;
+- 100% das questões marcadas `INEDITA_APROVA_VALIDADA` — nenhum texto de prova de terceiros foi reproduzido;
+- 51 dos 66 tópicos possuem citação de calibração editorial (`official_igeduc_evidence`) referenciando um edital real da mesma banca (IGEDUC) aplicado em Pão de Açúcar/AL para o mesmo cargo — apenas número da questão e gabarito, nunca o enunciado;
+- essas citações ficam restritas ao `curriculum.json`; um script próprio (`content/tools/sanitize-professor-i-public-references.mjs`) remove ativamente qualquer referência residual do nome do município de origem ou de blocos de "evidências de cobrança" que tenham vazado para o `content_markdown` das aulas, garantindo que o aluno nunca veja a fonte de calibração;
+- curso mantido como rascunho, com `is_published: false`, `module_slug: professor-i-anos-iniciais`;
+- branch: `feat/professor-i-anos-iniciais-trindade-2026`;
+- arquivos principais: `content/professor-i-anos-iniciais-trindade-pe-2026-curriculum.json` (matriz oficial), `content/professor-i-anos-iniciais-trindade-pe-2026-v3.json` (manifesto importável), `content/tools/build-professor-i-anos-iniciais-manifest.mjs` (gerador), `content/tools/audit-professor-i-editorial.mjs` (auditoria estrutural), `content/tools/sanitize-professor-i-public-references.mjs` (proteção contra vazamento de referência);
+- nenhuma importação ou publicação realizada.
+
+### Etapas até a produção (Técnico de Enfermagem, Farmacêutico, ACE e Professor I)
+
+Nenhum dos quatro cursos acima foi importado nem publicado. Professor I já tem manifesto gerado e validado estruturalmente, adiantando os passos 1–2 abaixo; os outros três ainda precisam do gerador de manifesto. Faltam, nesta ordem:
+
+1. escrever o gerador de manifesto schema v3 de cada curso que ainda não tem um (`content/tools/build-<curso>-manifest.mjs`), seguindo o padrão de `build-enfermeiro-manifest.mjs`/`build-professor-i-anos-iniciais-manifest.mjs`;
 2. `go test ./...` e dry-run do importador (`content-import -dry-run`) para cada manifesto gerado;
 3. auditoria técnica independente do conteúdo (como feito para o Enfermeiro) e correção dos achados;
 4. merge/integração de cada branch editorial na branch canônica;
