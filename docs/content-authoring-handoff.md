@@ -1,0 +1,522 @@
+# APROVA — Handoff de autoria de conteúdo
+
+Como acrescentar **questões** e **material de estudo (aulas)** aos cursos, gerar os
+manifestos e levar isso à produção sem perder conteúdo nem quebrar o app.
+
+Estado de referência deste documento: commit `b7a38b1`, branch
+`claude/aprova-app-structure-build-sjjy5p`, seis cursos importados e publicados.
+
+---
+
+## 1. Regra que governa tudo
+
+A política de conteúdo é **estritamente aditiva**:
+
+- questão existente se **preserva**;
+- questão nova se **acrescenta**;
+- remover, substituir ou rebaixar questão antiga é **proibido**;
+- contagem por curso **nunca** pode diminuir.
+
+Toda trava do repositório existe para garantir isso. Se uma trava barrar seu
+trabalho, entenda o que ela protege antes de mexer nela — em geral o certo é
+ajustar a forma do conteúdo, não desligar a verificação.
+
+---
+
+## 2. Onde o conteúdo mora
+
+Quatro camadas, e confundi-las é a causa mais comum de trabalho perdido:
+
+| Camada | Caminho | O que é |
+|---|---|---|
+| Staging | `content/staging/*.json` | Aula + banco de questões, uma por tópico do edital. É aqui que se escreve na maior parte dos casos. |
+| Cópia de módulo | `content/module-source/<curso>/*.json` | **Cópia separada** do staging para ACE, Farmacêutico e Técnico. Editar só o staging não alcança esses três. |
+| Camada autoral | `content/question-expansion-authored/*.json` | Os 1.080 itens `DIFICIL` da expansão de 30%. Entram nos manifestos por um passo próprio. |
+| Bancos do Professor I | `content/professor-i/*-bank.json` | Fonte **generativa**: o gerador do Professor I reescreve o staging a partir daqui. Editar o staging dele é inútil. |
+
+O produto final de tudo isso são os seis manifestos schema v3 em `content/*-v3.json`.
+**Só o manifesto é importado para o banco.** Staging nunca é importado direto.
+
+---
+
+## 3. Qual curso lê de onde
+
+Esta é a tabela que evita a maior parte dos erros:
+
+| Curso | Gerador | Lê de | Reescreve o manifesto? |
+|---|---|---|---|
+| ACS | `build-acs-manifest.mjs` | `content/staging/` | Sim |
+| Enfermeiro | `build-enfermeiro-manifest.mjs` | `content/staging/` | Sim |
+| ACE | `build-added-module-manifests.mjs` | `content/module-source/ace/` | **Não** (congelado) |
+| Farmacêutico | `build-added-module-manifests.mjs` | `content/module-source/farmaceutico/` | **Não** (congelado) |
+| Técnico de Enfermagem | `build-added-module-manifests.mjs` | `content/module-source/tecnico-enfermagem/` | **Não** (congelado) |
+| Professor I | `build-professor-i-anos-iniciais-manifest.mjs` | `content/professor-i/*-bank.json` | Sim (e reescreve o staging) |
+
+### O mecanismo de congelamento
+
+`build-added-module-manifests.mjs` considera congelado todo curso listado em
+`content/question-expansion-baseline.json` — hoje os seis. Para ACE, Farmacêutico e
+Técnico ele então **apenas valida** o manifesto existente e o reporta como
+`PRESERVED_FROZEN_BASELINE`, sem reescrever. Isso protege a expansão aplicada, mas
+significa que **conteúdo novo nesses três módulos não chega ao manifesto por esse
+gerador**. É uma inconsistência conhecida da arquitetura: ACS e Enfermeiro não têm
+essa guarda e por isso incorporam conteúdo novo normalmente.
+
+Consequência prática hoje: as 176 questões da camada aditiva de Saúde Pública estão
+em ACS e Enfermeiro, mas **não** em ACE e Técnico, apesar de os arquivos de origem já
+estarem sincronizados nas duas cópias.
+
+### Blocos compartilhados
+
+Alguns blocos servem vários cursos ao mesmo tempo — mexer neles rende muito:
+
+- `content/staging/saude-publica-*.json` (15 aulas) → ACS, ACE, Enfermeiro, Técnico
+- `content/staging/portugues-*.json`, `informatica-*.json` → ACS
+- Farmacêutico tem Saúde Pública própria (`farmaceutico-saude-publica-*.json`)
+- Professor I não tem Saúde Pública
+
+---
+
+## 4. Ordem obrigatória de regeneração
+
+Rodar fora de ordem **descarta as 1.080 questões da expansão sem emitir erro**.
+
+```bash
+cd ~/aprova
+node content/tools/build-acs-manifest.mjs
+node content/tools/build-enfermeiro-manifest.mjs
+node content/tools/build-added-module-manifests.mjs
+node content/tools/build-professor-i-anos-iniciais-manifest.mjs
+node content/tools/sanitize-professor-i-public-references.mjs
+node content/tools/apply-authored-question-expansion.mjs   # SEMPRE por último
+```
+
+`apply-authored-question-expansion.mjs` remove as questões marcadas
+`[EXPANSAO_DIFICIL_30]` dos tópicos que vai tocar e reinsere as versões curadas da
+camada autoral. Questões **sem** esse marcador ele preserva — é por isso que a camada
+aditiva sobrevive ao passo.
+
+O passo `sanitize-professor-i-public-references.mjs` é obrigatório depois do gerador do
+Professor I: o build injeta no markdown as evidências de calibração (incluindo
+referências a prova de outro município) e o sanitize as remove do conteúdo público.
+Rodar o build sem o sanitize publica essas referências para o aluno.
+
+---
+
+## 5. Formato de um arquivo de staging
+
+```json
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Saúde Pública",
+    "topic": "Sistema Único de Saúde (SUS)",
+    "position": 12,
+    "source_section": "II.I",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "lesson": {
+    "title": "Aula 12 — Sistema Único de Saúde (SUS)",
+    "objective": "Uma frase sobre o recorte da aula.",
+    "content_markdown": "# Aula 12 — ...\n\n## 1. Seção\nTexto...",
+    "question_pool_policy": { "minimum_target": 26 },
+    "questions": [
+      {
+        "id": "APROVA-SP-SUS-101",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Enunciado completo, com comando de prova.",
+        "options": [
+          { "position": 1, "body": "Alternativa A", "is_correct": true },
+          { "position": 2, "body": "Alternativa B", "is_correct": false },
+          { "position": 3, "body": "Alternativa C", "is_correct": false },
+          { "position": 4, "body": "Alternativa D", "is_correct": false },
+          { "position": 5, "body": "Alternativa E", "is_correct": false }
+        ],
+        "explanation": "Por que a correta está certa e por que a pegadinha falha.",
+        "topic_tags": ["Sistema Único de Saúde (SUS)", "Constituição Federal"]
+      }
+    ]
+  }
+}
+```
+
+Invariantes que as travas cobram:
+
+- exatamente **5 alternativas**, posições 1–5, **um único** `is_correct: true`;
+- `difficulty` ∈ `FACIL` | `MEDIO` | `DIFICIL`;
+- `source_type` ∈ `INEDITA_APROVA_VALIDADA` | `OFICIAL_IGEDUC` | `OFICIAL_OUTRA_BANCA` | `LEGADO_NAO_OFICIAL`;
+- `explanation` não vazia;
+- `id` único no arquivo (e, na prática, no curso);
+- `curriculum.discipline` e `curriculum.topic` precisam bater **exatamente** com o
+  título da disciplina e do tópico no `*-curriculum.json` do curso — o gerador dos
+  módulos adicionados valida isso e falha se divergir;
+- questão com `source_type` oficial exige `board`, `exam_title`, `organization`,
+  `question_ref`, `source_url` e `exam_year` dentro de `source` (ver
+  `content/tools/question-source.mjs`).
+
+### Convenção de `id`
+
+Baseline usa `APROVA-<CURSO>-<DISC>-<SIGLA>-001..NNN`. Camadas aditivas posteriores
+usam a **faixa 101+** na mesma família, para nunca colidir com a baseline. Exemplo:
+baseline `APROVA-SP-SUS-001..010`, camada aditiva `APROVA-SP-SUS-101..116`.
+
+---
+
+## 6. Padrão de qualidade da questão
+
+O item **3.1.7 do Edital 001/2026** diz que as questões podem envolver textos,
+gráficos, imagens ou **situações-problema relacionadas às atribuições do cargo**. É
+esse o nível a perseguir.
+
+O que caracteriza uma questão no nível da banca:
+
+1. **Enunciado é frase completa com comando de prova** ("assinale a alternativa
+   correta", "identifique a afirmação incorreta"), não um tronco solto terminado em
+   dois-pontos;
+2. **Distratores plausíveis** — cada alternativa errada erra por um motivo
+   nomeável (troca competência de ente federado, inverte princípio, extrapola regra,
+   confunde dois conceitos próximos). Alternativa descartável à primeira leitura é
+   desperdício;
+3. **Situação-problema** sempre que o tópico permitir: um caso concreto do cotidiano
+   do cargo, e a pergunta sobre a conduta correta;
+4. **Explicação que também desmonta a pegadinha**, não só afirma a correta;
+5. **Distinções finas nas difíceis** — equidade × igualdade, participar × executar,
+   complementar × substitutiva, vigilância sanitária × ambiental × epidemiológica.
+
+Distribuição usada na camada aditiva de Saúde Pública: 3 `FACIL`, 7 `MEDIO`,
+6 `DIFICIL` por aula.
+
+**Antipadrão real, ainda presente na baseline** (preservado pela regra aditiva, mas
+não imite): enunciados como `Anvisa:`, `A ESF é:`, `Saúde é:` com distratores do tipo
+"favor municipal", "produto privado apenas". Há 189 questões nesse formato no bloco
+compartilhado de Saúde Pública.
+
+**Referência de bom padrão:** as 16 questões de
+`content/staging/saude-publica-12-sistema-unico-saude-sus.json` na faixa de id 101+,
+e qualquer questão do Professor I.
+
+---
+
+## 7. Material de estudo (a aula)
+
+A aula é o `content_markdown` do arquivo de staging. Regra que o projeto segue: **a
+aula tem que sustentar as questões** — se você acrescenta uma questão sobre a
+periodicidade da Conferência de Saúde, a aula precisa dizer que é a cada quatro anos.
+
+Formato que funciona bem (é o das aulas existentes de Saúde Pública):
+
+```markdown
+# Aula 12 — Sistema Único de Saúde (SUS)
+
+## 1. Direito constitucional
+Parágrafo curto e denso, com o conceito e o erro comum.
+
+## 2. Relevância pública
+...
+
+## 10. Prova
+O que memorizar e o que rejeitar.
+```
+
+Seções curtas e numeradas, uma ideia por seção, e uma seção final de fechamento para
+prova. Evite parágrafos longos: o markdown é renderizado no app por
+`apps/web/src/components/lesson-markdown.tsx`.
+
+**Nunca** inclua no `content_markdown` referência a prova de outro município usada
+como calibração. Para o Professor I isso é removido automaticamente pelo sanitize; nos
+demais cursos é responsabilidade de quem escreve.
+
+---
+
+## 8. As travas e o que cada uma exige
+
+| Trava | Comando | O que cobra |
+|---|---|---|
+| Regras de fonte | `node --test content/tools/question-source.test.mjs` | Metadados obrigatórios em questão de fonte oficial |
+| Expansão | `node content/tools/validate-question-expansion.mjs --final` | Baseline intacta por fingerprint; cotas de 30%; qualidade das questões novas |
+| Integridade editorial | `node content/tools/audit-question-expansion-integrity.mjs` | Zero reuso textual, zero fragmento copiado, zero linguagem de meta |
+| Qualidade editorial | `node content/tools/audit-question-expansion-quality.mjs` | Enunciados degenerados, alternativas duplicadas |
+| Baseline congelada | `node content/tools/audit-question-expansion-baseline.mjs` | Recalcula o retrato da baseline |
+| Importador | `cd apps/api && go test ./internal/contentimport` | Validação de schema v3 |
+| Dry-run | `go run ./cmd/content-import -file ../../content/<curso>-v3.json -dry-run` | Manifesto válido, sem tocar o banco |
+
+### A regra das duas camadas no validador
+
+`validate-question-expansion.mjs` distingue, entre as questões que não estão na
+baseline congelada:
+
+- **camada da expansão** — marcadas `[EXPANSAO_DIFICIL_30]` em `source.notes`:
+  obrigatoriamente `DIFICIL`, e são as **únicas** que contam para as cotas de 30%;
+- **outras camadas aditivas** — aceitam `FACIL`, `MEDIO` e `DIFICIL`, sujeitas a todas
+  as demais exigências (enunciado único, não duplicar a baseline, 5 alternativas,
+  gabarito único, explicação, `source_type` válido, `topic_keys` dentro dos tópicos
+  oficiais do edital).
+
+Separar as cotas é essencial: se qualquer questão acrescentada contasse para a meta de
+30%, uma camada de conteúdo não relacionada poderia mascarar uma falta real da
+expansão.
+
+As guardas de contagem em `build-acs-manifest.mjs` e `build-enfermeiro-manifest.mjs`
+são **pisos** (`>=`), não igualdades — numa política aditiva o risco a barrar é perda,
+não crescimento.
+
+---
+
+## 9. Receitas
+
+### 9.1. Acrescentar questões a uma aula existente
+
+**ACS ou Enfermeiro** (ou bloco compartilhado):
+
+1. Edite `content/staging/<arquivo>.json`, **anexando** ao array `questions` (ids na
+   faixa 101+, ou 201+ se a 101 já estiver usada);
+2. Se o arquivo é do bloco compartilhado, sincronize as cópias:
+   ```bash
+   for mod in ace tecnico-enfermagem; do
+     cp content/staging/<arquivo>.json content/module-source/$mod/<arquivo>.json
+   done
+   ```
+3. Regenere na ordem da seção 4;
+4. Rode as travas da seção 8;
+5. Confirme que nenhuma contagem caiu (seção 9.4).
+
+**ACE, Farmacêutico ou Técnico:** edite `content/module-source/<curso>/<arquivo>.json`.
+Saiba que o manifesto **não será reescrito** enquanto o curso estiver congelado —
+para que o conteúdo chegue ao manifesto é preciso decidir uma das saídas da seção 11.
+
+**Professor I:** edite o bank correspondente em `content/professor-i/` (`portugues-`,
+`legislacao-`, `profissionais-` ou `pedagogicos-bank.json`). O gerador monta as
+questões a partir de `truths`, `myths` e `igeduc_focus` de cada aula, exigindo no
+mínimo 5 verdadeiras e 5 falsas. Não edite o staging do Professor I: ele é sobrescrito.
+
+### 9.2. Criar uma aula nova (tópico novo do edital)
+
+1. Acrescente o tópico em `content/<curso>-curriculum.json`, com `position`,
+   `title` **idêntico ao texto do edital** e `staging_file`;
+2. Crie o arquivo de staging no formato da seção 5, com `curriculum.discipline` e
+   `curriculum.topic` batendo exatamente com o currículo;
+3. Se o curso for um dos três de `module-source`, crie o arquivo lá também;
+4. Regenere, valide, confira contagens.
+
+Atenção: acrescentar tópico muda a cobertura oficial. Tópico que **não** está na matriz
+do cargo deve entrar como `COMPLEMENTAR` em `curriculum_topics.priority`, não como
+oficial — ver seção 11.
+
+### 9.3. Criar um curso novo
+
+1. `content/<curso>-curriculum.json` transcrito do Anexo II do edital;
+2. Arquivos de staging de todos os tópicos;
+3. Gerador dedicado, ou entrada nova em `build-added-module-manifests.mjs`;
+4. Migration criando o módulo (`INSERT INTO modules ... ON CONFLICT DO NOTHING`),
+   vinculando o curso e definindo `exam_weight_percent` — modelo: `000015` a `000018`;
+5. `module_slug` do manifesto **precisa ser igual** ao slug criado na migration;
+6. Dry-run, import, pesos, entitlement, teste.
+
+### 9.4. Provar que não houve regressão
+
+```bash
+# contagem por curso nos manifestos
+python3 - <<'PY'
+import json, glob
+for f in sorted(glob.glob("content/*-trindade-pe-2026-v3.json")):
+    d = json.load(open(f))
+    n = sum(len(l["questions"]) for s in d["subjects"] for l in s["lessons"])
+    print(f"{f.split('/')[-1]:<52}{n}")
+PY
+```
+
+Pisos atuais, que **nunca** podem baixar:
+
+| Curso | Piso |
+|---|---:|
+| ACS | 1023 |
+| Enfermeiro | 923 |
+| Professor I | 858 |
+| ACE | 832 |
+| Técnico | 767 |
+| Farmacêutico | 624 |
+
+E, contra o commit anterior, nenhum enunciado pode desaparecer:
+
+```bash
+python3 - <<'PY'
+import json, subprocess, glob
+for p in sorted(glob.glob("content/*-trindade-pe-2026-v3.json")):
+    old = json.loads(subprocess.run(["git","show",f"HEAD:{p}"],capture_output=True,text=True).stdout)
+    new = json.load(open(p))
+    o = [q["statement"].strip() for s in old["subjects"] for l in s["lessons"] for q in l["questions"]]
+    n = {q["statement"].strip() for s in new["subjects"] for l in s["lessons"] for q in l["questions"]}
+    print(f"{p.split('/')[-1]:<52} perdidas={len([x for x in o if x not in n])}")
+PY
+```
+
+---
+
+## 10. Levar à produção
+
+O Postgres é privado (VM `aprova-db`, sem IP público). Só se alcança por túnel IAP, do
+Cloud Shell ou de máquina com `gcloud` autenticado no projeto `aprova-33`.
+
+```bash
+# 1. Snapshot antes de qualquer escrita
+gcloud compute disks snapshot aprova-db \
+  --project=aprova-33 --zone=us-central1-a \
+  --snapshot-names=aprova-db-pre-import-$(date +%Y%m%d-%H%M%S) \
+  --storage-location=us
+
+# 2. Repo na versão certa
+cd ~/aprova && git fetch origin
+git reset --hard origin/claude/aprova-app-structure-build-sjjy5p
+git log --oneline -1        # confira o hash antes de seguir
+
+# 3. Túnel e conexão (o segredo traz o IP interno; reescreva para localhost)
+gcloud compute start-iap-tunnel aprova-db 5432 --local-host-port=localhost:5432 \
+  --zone=us-central1-a --project=aprova-33 &
+export DATABASE_URL=$(gcloud secrets versions access latest --secret=DATABASE_URL \
+  --project=aprova-33 | sed -E 's#@[^:/]+:#@localhost:#')
+
+# 4. Registre o ANTES
+psql "$DATABASE_URL" -c "
+SELECT c.slug, count(q.id) AS questoes, c.is_published
+FROM courses c
+LEFT JOIN subjects s ON s.course_id = c.id
+LEFT JOIN questions q ON q.subject_id = s.id
+GROUP BY c.slug, c.is_published ORDER BY c.slug;"
+
+# 5. Importe (sem || break, para ver todos os erros de uma vez)
+cd ~/aprova/apps/api
+for f in acs agente-endemias enfermeiro farmaceutico professor-i-anos-iniciais tecnico-enfermagem; do
+  echo "########## $f ##########"
+  go run ./cmd/content-import -file ../../content/${f}-trindade-pe-2026-v3.json -replace
+  echo "exit=$?"
+done
+
+# 6. Reaplique os pesos — obrigatório depois de TODO import com -replace
+#    (o SQL completo está na seção 10.2)
+
+# 7. Confira o DEPOIS com a mesma query do passo 4
+```
+
+`questions` liga em `subjects` pela coluna `subject_id`. **Não existe**
+`questions.lesson_id` — a relação com aula é a tabela de junção `lesson_questions`.
+
+### 10.1. O que `-replace` destrói e o que sobrevive
+
+`Import(..., replace=true)` executa `DELETE FROM courses WHERE id = ...` e recria a
+árvore inteira. Com `ON DELETE CASCADE`:
+
+**Destruído:** disciplinas, aulas, questões, alternativas e todo o histórico do aluno
+naquele curso — `student_answers`, `mock_exam_questions`, conclusão de aula, progresso.
+Também zera `subjects.exam_weight_percent`, porque as disciplinas são novas.
+
+**Preservado:** `is_published` (o importador lê o valor atual e o mantém — não
+despublica), `modules` e seu `exam_date`, e o entitlement em `user_modules`, que
+referencia `modules` e não `courses`.
+
+### 10.2. Pesos por disciplina
+
+Rode **depois de cada import**. Cada bloco deve responder `UPDATE 4`.
+
+```sql
+UPDATE subjects s SET exam_weight_percent=w.p, updated_at=now() FROM (VALUES
+ ('Língua Portuguesa',20.00),('Informática',20.00),('Conhecimentos Profissionais — Agente Comunitário de Saúde',30.00),('Saúde Pública',30.00)) AS w(t,p)
+WHERE s.title=w.t AND s.course_id=(SELECT id FROM courses WHERE slug='acs-trindade-pe-2026');
+
+UPDATE subjects s SET exam_weight_percent=w.p, updated_at=now() FROM (VALUES
+ ('Língua Portuguesa',20.00),('Informática',20.00),('Conhecimentos Profissionais — Agente de Combate às Endemias',30.00),('Saúde Pública',30.00)) AS w(t,p)
+WHERE s.title=w.t AND s.course_id=(SELECT id FROM courses WHERE slug='agente-endemias-trindade-pe-2026');
+
+UPDATE subjects s SET exam_weight_percent=w.p, updated_at=now() FROM (VALUES
+ ('Língua Portuguesa',20.00),('Legislação em Saúde',20.00),('Conhecimentos Profissionais — Enfermagem',30.00),('Saúde Pública',30.00)) AS w(t,p)
+WHERE s.title=w.t AND s.course_id=(SELECT id FROM courses WHERE slug='enfermeiro-trindade-pe-2026');
+
+UPDATE subjects s SET exam_weight_percent=w.p, updated_at=now() FROM (VALUES
+ ('Língua Portuguesa',20.00),('Legislação em Saúde',20.00),('Conhecimentos Profissionais — Farmácia',30.00),('Saúde Pública',30.00)) AS w(t,p)
+WHERE s.title=w.t AND s.course_id=(SELECT id FROM courses WHERE slug='farmaceutico-trindade-pe-2026');
+
+UPDATE subjects s SET exam_weight_percent=w.p, updated_at=now() FROM (VALUES
+ ('Língua Portuguesa',20.00),('Legislação para Professores',20.00),('Conhecimentos Profissionais',30.00),('Conhecimentos Pedagógicos',30.00)) AS w(t,p)
+WHERE s.title=w.t AND s.course_id=(SELECT id FROM courses WHERE slug='professor-i-anos-iniciais-trindade-pe-2026');
+
+UPDATE subjects s SET exam_weight_percent=w.p, updated_at=now() FROM (VALUES
+ ('Língua Portuguesa',20.00),('Informática',20.00),('Conhecimentos Profissionais — Técnico de Enfermagem',30.00),('Saúde Pública',30.00)) AS w(t,p)
+WHERE s.title=w.t AND s.course_id=(SELECT id FROM courses WHERE slug='tecnico-enfermagem-trindade-pe-2026');
+```
+
+### 10.3. Critérios de bloqueio
+
+Pare a operação se: alguma contagem diminuir, um arquivo de conteúdo desaparecer, uma
+questão da baseline mudar, disciplina ou aula desaparecer, `topic_key` ficar inválido,
+schema v3 falhar, dry-run falhar, integridade editorial falhar, questão da expansão
+deixar de ser `DIFICIL`, ou um conflito de merge que você não entendeu. O snapshot do
+passo 1 é o caminho de volta.
+
+---
+
+## 11. Pendências conhecidas
+
+1. **ACE e Técnico não recebem conteúdo novo no manifesto.** São congelados por
+   `question-expansion-baseline.json`. Saídas possíveis: (a) permitir rebuild
+   controlado desses cursos e reaplicar a camada autoral por cima; (b) migrar a camada
+   aditiva para o formato de `question-expansion-authored/`; (c) eliminar a duplicação
+   `module-source` e fazer os três lerem `content/staging/`. A (c) é a que resolve a
+   causa raiz.
+
+2. **`exam_weight_percent` guarda a proporção de questões, não o peso na nota.**
+   Gravamos 20/20/30/30 (10/10/15/15 de 50 questões). O item 3.1.5 do edital define
+   pontuação por questão: Língua Portuguesa 10×2,0 = 20 pontos; demais gerais
+   10×1,4 = 14; Conhecimentos Profissionais 15×2,7 = 40,5; demais específicos
+   15×1,7 = 25,5. Ou seja, o peso real é **20 / 14 / 40,5 / 25,5**. Para gerar
+   simulado com a composição da prova, a proporção de questões está correta; como
+   "peso na prova" exibido ao aluno, está errada e subestima Conhecimentos
+   Profissionais. São dois conceitos ocupando uma coluna só.
+
+3. **Regra de eliminação não está no app.** Item 3.1.6: elimina-se quem fizer menos de
+   50 pontos **ou** zerar qualquer disciplina.
+
+4. **189 questões-tronco fracas na baseline** do bloco compartilhado de Saúde Pública,
+   preservadas pela regra aditiva. Melhorá-las exige decisão editorial explícita, já
+   que reescrever enunciado de questão existente é vedado pela política atual.
+
+5. **Camada aditiva de Saúde Pública incompleta:** 11 das 15 aulas. Faltam educação em
+   saúde, políticas públicas, programas de saúde pública e vigilância ambiental.
+
+---
+
+## 12. Armadilhas já pagas
+
+Não repita:
+
+- **`module_slug` divergente.** O manifesto do ACE vinha com `ace`, mas o módulo no
+  banco é `agente-endemias`; o import falha com "module slug does not exist". O
+  dry-run **não** pega isso, porque não conecta ao banco.
+- **`|| break` no loop de import** esconde erros: o primeiro curso entra, o segundo
+  falha, os quatro seguintes nem tentam, e a contagem final engana.
+- **Repositório desatualizado na hora do import.** Confira `git log --oneline -1`
+  antes. Já aconteceu importar manifesto de um commit anterior ao da correção.
+- **Gerador que varre `content/staging/` por prefixo.** Um gerador antigo do ACE
+  filtrava por `portugues-`/`informatica-` e capturava silenciosamente os arquivos
+  genéricos do ACS. Sempre resolva o arquivo pelo `staging_file` do currículo.
+- **`DATABASE_URL` do Secret Manager traz o IP interno** (`10.10.0.2`), que não é
+  alcançável pelo Cloud Shell. Reescreva o host para `localhost` depois de subir o
+  túnel, e refaça isso a cada aba nova.
+- **`questions.lesson_id` não existe.** Conte por `q.subject_id = s.id`.
+- **Regenerar sem `apply-authored-question-expansion.mjs`** descarta 1.080 questões
+  sem erro nenhum.
+- **Build do Professor I sem o sanitize** publica referências de calibração de prova
+  de outro município no conteúdo do aluno.
+
+---
+
+## 13. Rastreabilidade
+
+| Commit | Conteúdo |
+|---|---|
+| `f7d22ff` | Camada aditiva de Saúde Pública: +176 questões, baseline 150/150 preservada |
+| `2559e6d` | Merge da expansão de 1.080 questões `DIFICIL` na branch canônica |
+| `b7a38b1` | Trava aceita camadas de dificuldade mista; correção do `module_slug` do ACE |
+
+Documentos relacionados: `docs/content-import.md` (schema v3 e uso do importador),
+`docs/question-expansion-30pct-plan.md` (plano da expansão),
+`docs/app-handoff.md`, `docs/infra-handoff.md`, e os handoffs por curso em `docs/`.
