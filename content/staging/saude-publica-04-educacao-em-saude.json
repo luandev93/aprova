@@ -20,9 +20,10 @@
     "objective": "Dominar educação em saúde no SUS e em situações objetivas de prova.",
     "content_markdown": "# Aula 4 — Educação em saúde\n\n## 1. Finalidade\nEducação em saúde desenvolve capacidades para compreender problemas, decidir e agir sobre a saúde. Não é simples transmissão de ordens. Informação correta é necessária, mas ganha sentido quando dialoga com experiências, necessidades e possibilidades do público.\n\n## 2. Modelo tradicional e dialógico\nNo modelo vertical, o profissional fala e o usuário recebe passivamente. A abordagem dialógica problematiza a realidade, valoriza saberes populares e constrói soluções. Valorizar saber local não significa aceitar informação falsa ou abandonar evidência científica.\n\n## 3. Educação Popular em Saúde\nParticipação, diálogo, amorosidade, problematização, construção compartilhada e compromisso com democracia orientam a prática. O objetivo é autonomia e protagonismo, sem culpabilizar pessoas por condições que também dependem de determinantes sociais.\n\n## 4. Diagnóstico educativo\nAntes da ação, identifique público, linguagem, conhecimentos prévios, dúvidas, risco, barreiras e contexto cultural. Dados do território e escuta definem prioridade. Tema escolhido apenas por conveniência profissional pode ser irrelevante.\n\n## 5. Planejamento\nDefina objetivo observável, conteúdo essencial, método, recursos, acessibilidade, responsáveis, tempo e avaliação. Roda de conversa, demonstração e estudo de situação podem ser combinados. Método deve corresponder ao público e ao objetivo.\n\n## 6. Comunicação de risco\nExplique o que se sabe, incertezas, prevenção e onde buscar ajuda. Evite terror, falsa segurança e promessa. Boatos são enfrentados com escuta respeitosa e fonte oficial, não com humilhação.\n\n## 7. Inclusão\nAdapte linguagem, fonte, contraste, áudio, local e horário. Baixa alfabetização não autoriza infantilizar. Pessoas com deficiência ou barreiras linguísticas precisam de recursos que garantam participação efetiva.\n\n## 8. Ética\nAtividade coletiva não autoriza exposição de diagnóstico ou lista nominal. Consentimento, privacidade e respeito permanecem. A educação apoia escolha informada; coerção só se justifica quando prevista em lei e não se confunde com educação.\n\n## 9. Avaliação\nAvalie compreensão, habilidade, mudança possível, acesso e barreiras, não apenas presença ou folhetos. Pedir ao participante que explique com suas palavras verifica entendimento melhor que “entendeu?”.\n\n## 10. Prova\nPrefira diálogo, autonomia, território, planejamento, acessibilidade e avaliação. Rejeite palestra como única técnica, culpabilização, linguagem tecnicista, exposição e informação sem fonte.",
     "question_pool_policy": {
-      "minimum_target": 10,
-      "official_first": true,
-      "original_questions_only_when_official_is_insufficient": true
+      "minimum_target": 26,
+      "baseline_preserved": 10,
+      "added_hard_layer": 16,
+      "banca_alignment": "Lote calibrado por docs/igeduc-question-calibration.md: enunciado com preâmbulo, 35% multi-item, distratores com erro nomeável."
     },
     "questions": [
       {
@@ -403,6 +404,626 @@
         "topic_tags": [
           "Educação em saúde",
           "Síntese"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-101",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considerando que a educação em saúde integra o campo de atuação do Sistema Único de Saúde e que sua finalidade não se esgota na transmissão de informação técnica, mas alcança a ampliação da autonomia dos sujeitos e a construção compartilhada de saberes entre equipe e comunidade, assinale a alternativa correta a respeito da concepção dialógica dessa prática.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A prática dialógica reconhece o saber prévio da população como ponto de partida e constrói o conhecimento em conjunto com ela, sem abandonar o rigor técnico da informação prestada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A prática dialógica dispensa o conhecimento técnico do profissional, que deve limitar-se a registrar as opiniões manifestadas pela comunidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A prática dialógica consiste em transmitir a informação correta de forma repetida até que a comunidade adira ao comportamento recomendado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A prática dialógica é incompatível com o uso de protocolos e diretrizes oficiais, que representam imposição de saber externo ao território.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A prática dialógica aplica-se apenas a atividades coletivas em escolas, sendo inadequada no atendimento individual na unidade de saúde.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O modelo dialógico parte do saber prévio da população e constrói conhecimento com ela, sem renunciar ao rigor técnico — as duas coisas convivem. A terceira alternativa descreve justamente o modelo tradicional, de transmissão vertical, que o dialógico supera. A segunda e a quarta caem no exagero oposto, como se valorizar o saber popular exigisse abandonar técnica e protocolo.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Modelo dialógico",
+          "Autonomia"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-102",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Uma equipe de saúde da família identifica, no diagnóstico do território, baixa adesão ao acompanhamento de hipertensos em uma microárea com alta proporção de trabalhadores em turnos noturnos. Antes de definir a intervenção educativa, a equipe decide levantar com os próprios moradores os motivos da ausência e os horários viáveis. Considerando a etapa do processo educativo descrita, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Trata-se do diagnóstico educativo, etapa em que se identificam necessidades, saberes prévios e condições concretas do público antes de definir conteúdo, método e momento da ação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Trata-se da avaliação da ação educativa, que por definição antecede o planejamento e substitui o diagnóstico de necessidades.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Trata-se de etapa dispensável, pois o conteúdo sobre hipertensão é padronizado em protocolo nacional e não depende do contexto local.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Trata-se da execução da ação educativa, uma vez que o contato com os moradores já configura a atividade de educação em saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Trata-se de pesquisa científica, que exige aprovação em comitê de ética antes de qualquer contato da equipe com os moradores.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Levantar motivos, saberes prévios e condições concretas do público antes de definir a ação é diagnóstico educativo. A avaliação vem depois, não antes (segunda alternativa). A terceira ignora que o protocolo define o conteúdo clínico, mas não resolve acesso e horário — que é exatamente a barreira identificada. E levantamento para planejar o próprio serviço não se confunde com pesquisa científica.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Diagnóstico educativo",
+          "Planejamento"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-103",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando as diferenças entre o modelo tradicional e o modelo dialógico de educação em saúde, bem como a perspectiva da Educação Popular em Saúde, analise as afirmativas a seguir.\n\nI. No modelo tradicional, o profissional é detentor exclusivo do saber e a comunidade ocupa posição de receptora passiva da informação prescrita.\nII. A Educação Popular em Saúde propõe a valorização do saber popular e a construção compartilhada do conhecimento, com participação ativa da população nas decisões sobre sua saúde.\nIII. A adoção do modelo dialógico implica abandonar o uso de evidências científicas, substituindo-as pelas crenças manifestadas pela comunidade.\n\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas I",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas I e II",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apenas II e III",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas I e III",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "I, II e III",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Os itens I e II descrevem corretamente os dois modelos e a proposta da Educação Popular em Saúde. O item III é falso e reproduz a caricatura mais comum sobre o tema: valorizar o saber popular não significa descartar evidência científica, e sim articular os dois na construção do cuidado. Logo, apenas I e II.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Educação Popular em Saúde",
+          "Modelo dialógico"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-104",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante uma campanha de prevenção de arboviroses, um agente percebe que parte dos moradores atribui os criadouros exclusivamente à atuação do poder público na limpeza urbana e não reconhece responsabilidade sobre recipientes do próprio domicílio. Considerando os princípios da educação em saúde, analise as afirmativas a seguir.\n\nI. A abordagem adequada reconhece a corresponsabilidade, tratando tanto as medidas domiciliares quanto as obrigações do poder público, sem transferir ao morador a responsabilidade integral pelo problema.\nII. A abordagem mais efetiva consiste em advertir o morador sobre a possibilidade de sanção, uma vez que a informação isolada não produz mudança de comportamento.\nIII. A percepção manifestada pelos moradores deve ser acolhida como ponto de partida do diálogo, e não descartada como desinformação a ser corrigida verticalmente.\n\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas I",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas I e II",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas II e III",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas I e III",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "I, II e III",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretos: corresponsabilidade e acolhimento da percepção como ponto de partida são o núcleo da abordagem dialógica. O item II é falso — reduzir a ação educativa à ameaça de sanção é coerção, não educação em saúde, e a premissa de que a informação isolada nada produz não autoriza substituí-la por punição. Logo, apenas I e III.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Corresponsabilidade",
+          "Situação-problema"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-105",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considerando que a comunicação de risco em saúde pública deve permitir que a população compreenda a ameaça e as medidas de proteção sem que isso produza pânico ou descrédito, assinale a alternativa correta a respeito dos atributos que qualificam essa comunicação durante um evento epidemiológico em curso.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A comunicação deve ser oportuna, transparente quanto ao que se sabe e ao que ainda se desconhece, em linguagem acessível e com orientação prática sobre o que a população deve fazer.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A comunicação deve ser postergada até a conclusão da investigação epidemiológica, para que apenas dados definitivos sejam divulgados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A comunicação deve omitir incertezas, pois admitir desconhecimento compromete a credibilidade da autoridade sanitária.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A comunicação deve utilizar terminologia técnica estrita, cabendo à população buscar esclarecimento junto aos serviços de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A comunicação deve restringir-se a divulgar números de casos, sem recomendação de conduta, para não influenciar o comportamento individual.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Oportunidade, transparência sobre incerteza, linguagem acessível e orientação prática são os atributos centrais. Esperar dados definitivos (segunda) contraria a oportunidade que define a resposta sanitária; omitir incerteza (terceira) é o que de fato destrói credibilidade quando o cenário muda; e divulgar número sem recomendação (quinta) deixa a população sem saber o que fazer.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Comunicação de risco"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-106",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Considerando que a educação em saúde deve alcançar toda a população adscrita ao território, inclusive pessoas com deficiência, baixa escolaridade ou domínio limitado da norma culta, assinale a alternativa correta sobre a adequação das atividades educativas.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A atividade deve ser planejada com recursos e linguagem acessíveis ao público concreto do território, sem reduzir o conteúdo essencial a ser comunicado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A atividade deve manter linguagem técnica uniforme, garantindo tratamento rigorosamente igual a todos os participantes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A atividade deve excluir temas complexos quando houver participantes com baixa escolaridade, para evitar constrangimento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A adequação de linguagem e recursos é atribuição exclusiva de profissionais de nível superior da equipe.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A acessibilidade em atividades educativas aplica-se somente quando houver solicitação formal de um participante.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Acessibilidade é adequar forma e recurso sem empobrecer o conteúdo. Linguagem técnica uniforme (segunda) confunde igualdade com identidade de tratamento e exclui parte do público; suprimir temas complexos (terceira) nega informação a quem tem direito a ela; e acessibilidade não depende de requerimento nem é atribuição de um único nível de formação.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Inclusão",
+          "Acessibilidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-107",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando os aspectos éticos que atravessam a prática de educação em saúde no território, analise as afirmativas a seguir.\n\nI. O profissional deve preservar o sigilo das informações de saúde obtidas no acompanhamento das famílias, ainda que a atividade educativa ocorra em espaço coletivo.\nII. É legítimo utilizar o caso clínico de um usuário identificável como exemplo em roda de conversa, desde que a intenção seja pedagógica e o conteúdo seja verdadeiro.\nIII. A adesão do usuário às recomendações deve ser buscada por convencimento e apoio, e não por constrangimento, ameaça de perda de benefício ou exposição perante o grupo.\n\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas I",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas I e II",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas II e III",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas I e III",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "I, II e III",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretos: o sigilo não é suspenso porque a atividade é coletiva, e a adesão se constrói por apoio, não por coerção. O item II é falso — finalidade pedagógica não autoriza expor caso de usuário identificável, e é exatamente essa a justificativa que costuma ser usada para violar o sigilo. Logo, apenas I e III.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Ética",
+          "Sigilo"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-108",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considerando que a avaliação da ação educativa não se limita a contabilizar presença, mas busca verificar se houve apropriação do conteúdo e repercussão nas condições de saúde do território, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A avaliação deve combinar indicadores de processo, como participação e adequação do método, com indicadores de resultado relacionados ao problema que motivou a ação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A avaliação deve restringir-se ao número de participantes presentes, único dado objetivamente verificável da atividade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A avaliação é dispensável quando a atividade segue material padronizado fornecido pelo nível central.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A avaliação deve ser realizada exclusivamente por avaliador externo à equipe, para assegurar imparcialidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A avaliação deve ocorrer somente ao final do ciclo anual de atividades, não sendo recomendável avaliação durante a execução.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Avaliar exige processo e resultado articulados. Contar presença (segunda) mede exposição, não aprendizado nem efeito. Material padronizado não dispensa avaliação local (terceira), e a avaliação formativa durante a execução é justamente a que permite corrigir rota (quinta).",
+        "topic_tags": [
+          "Educação em saúde",
+          "Avaliação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-109",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Uma unidade de saúde realiza mensalmente palestra expositiva sobre alimentação saudável, com baixa presença e sem repercussão nos indicadores do território. A equipe decide substituir o formato por rodas de conversa em horários negociados com os grupos, partindo das práticas alimentares já existentes na comunidade. Considerando a educação em saúde, assinale a alternativa correta sobre a mudança adotada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A mudança desloca a prática do modelo tradicional para o dialógico, ao negociar condições de participação e partir do saber e do contexto da comunidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A mudança é irrelevante do ponto de vista pedagógico, pois o conteúdo transmitido permanece o mesmo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A mudança é inadequada, porque a palestra expositiva é o formato recomendado para conteúdo de natureza técnica.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A mudança configura abandono da responsabilidade técnica da equipe, que passa a depender das opiniões dos participantes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A mudança só se justifica se houver aumento imediato do número de participantes na primeira atividade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Negociar horário e partir das práticas existentes é exatamente a passagem do modelo tradicional para o dialógico — e o conteúdo permanecer o mesmo não torna a mudança irrelevante, porque o que mudou foi a condição de apropriação. Partir do saber da comunidade tampouco significa abdicar do rigor técnico.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Modelo dialógico",
+          "Situação-problema"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-110",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a articulação entre educação em saúde, determinantes sociais e intersetorialidade, analise as afirmativas a seguir.\n\nI. Ação educativa que atribui ao indivíduo a responsabilidade integral por condições determinadas socialmente, como saneamento inadequado ou insegurança alimentar, tende a ser ineficaz e injusta.\nII. A articulação com educação, assistência social e saneamento amplia o alcance da ação educativa sobre problemas cujas causas extrapolam o setor saúde.\nIII. Reconhecer determinantes sociais torna dispensável a ação educativa, já que o comportamento individual não influencia os desfechos de saúde.\n\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas I",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas I e II",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apenas II e III",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas I e III",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "I, II e III",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretos: culpabilizar o indivíduo por determinante estrutural é ineficaz e injusto, e a intersetorialidade é o que permite alcançar a causa. O item III é falso por exagerar na direção oposta — determinantes sociais pesam muito, mas isso não anula o papel do comportamento nem torna a educação em saúde dispensável. Logo, apenas I e II.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Determinantes sociais",
+          "Intersetorialidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-111",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Considerando que a educação em saúde é atribuição de toda a equipe e não de uma categoria profissional isolada, assinale a alternativa correta sobre a participação do agente comunitário de saúde nessas ações.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O agente participa das ações educativas no território, com papel relevante no vínculo com as famílias, atuando de forma integrada aos demais profissionais da equipe.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O agente deve abster-se de ações educativas, restringindo-se ao cadastramento e ao registro de informações.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O agente é o único responsável pelas ações educativas no território, cabendo aos demais profissionais o atendimento clínico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O agente somente pode participar de ação educativa mediante autorização formal do conselho municipal de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O agente pode realizar ações educativas apenas em unidades de saúde, sendo vedada essa atuação em domicílio.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A educação em saúde é atribuição compartilhada, e o agente tem papel de destaque pelo vínculo territorial, atuando integrado à equipe. As demais alternativas ou esvaziam o papel dele, ou o isolam como único responsável, ou criam exigências e restrições de local que não existem.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Trabalho em equipe",
+          "Papel do ACS"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-112",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considerando que o planejamento de uma ação educativa deve definir objetivo, público, conteúdo, método, recursos e forma de avaliação antes da execução, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O método e os recursos devem ser escolhidos em função do objetivo e do perfil do público definidos previamente, e não pela disponibilidade de material já existente na unidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O método deve ser sempre a palestra expositiva, por permitir alcançar o maior número de pessoas em menor tempo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O objetivo da ação pode ser definido após a execução, a partir dos resultados efetivamente observados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A definição de público é dispensável quando a ação é aberta a toda a comunidade do território.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A forma de avaliação deve ser definida somente depois de concluída a atividade, para não enviesar a execução.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O objetivo e o público comandam a escolha de método e recurso — inverter essa ordem é deixar o material disponível definir a ação. Definir objetivo depois da execução (terceira) ou avaliação depois da atividade (quinta) desmonta a lógica do planejamento, e ação aberta ainda exige saber a quem se dirige prioritariamente.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Planejamento"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-113",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a distinção entre educação em saúde dirigida à população e educação permanente em saúde dirigida aos trabalhadores, analise as afirmativas a seguir.\n\nI. A educação em saúde tem como público a população do território e busca ampliar autonomia e capacidade de cuidado dos sujeitos.\nII. A educação permanente em saúde toma o processo de trabalho da equipe como objeto de aprendizagem, partindo dos problemas enfrentados no cotidiano do serviço.\nIII. As duas modalidades são sinônimas, distinguindo-se apenas pelo nível de governo responsável por financiá-las.\n\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas I",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas I e II",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apenas II e III",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas I e III",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "I, II e III",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II definem corretamente cada modalidade: uma dirigida à população, outra ao processo de trabalho da equipe. O item III é falso — a diferença é de objeto e de público, não de fonte de financiamento. Logo, apenas I e II.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Educação permanente",
+          "Distinções"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-114",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considerando que atividades educativas coletivas no território frequentemente ocorrem em espaços não pertencentes ao serviço de saúde, como escolas, igrejas e associações de moradores, assinale a alternativa correta sobre essa articulação.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O uso desses espaços amplia o alcance da ação e exige articulação prévia com os responsáveis locais, respeitando a dinâmica própria de cada equipamento comunitário.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A atividade educativa deve ocorrer exclusivamente na unidade de saúde, por ser o único espaço sob responsabilidade sanitária da equipe.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O uso de espaços comunitários dispensa planejamento, uma vez que a atividade se adapta ao que o espaço oferecer no momento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A articulação com equipamentos comunitários compete exclusivamente à gestão municipal, não à equipe local.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A realização de atividade em escola caracteriza atuação fora do escopo do SUS, por se tratar de equipamento de outro setor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ocupar o território amplia alcance e pede articulação prévia com quem responde pelo espaço. Restringir tudo à unidade (segunda) reduz o alcance sem fundamento; dispensar planejamento (terceira) inverte a lógica; e atuar em escola é intersetorialidade, não atuação fora do escopo do SUS.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Território",
+          "Intersetorialidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-115",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Considerando a finalidade da educação em saúde no âmbito do Sistema Único de Saúde, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Busca ampliar a autonomia e a capacidade de decisão dos sujeitos sobre sua própria saúde, contribuindo para a promoção da saúde e a prevenção de agravos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Busca assegurar o cumprimento das prescrições médicas pelos usuários, por meio de orientação repetida e verificação de adesão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Busca reduzir a demanda por atendimento nos serviços de saúde, desestimulando a procura por consultas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Busca uniformizar o comportamento da população conforme padrão definido pela autoridade sanitária.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Busca substituir ações assistenciais por ações informativas de menor custo operacional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A finalidade é ampliar autonomia e capacidade de decisão, servindo à promoção e à prevenção. As demais alternativas reduzem a educação em saúde a instrumento de adesão, de contenção de demanda, de uniformização de comportamento ou de economia — todas instrumentalizações que desfiguram o conceito.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Finalidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-116",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando que a mesma informação técnica pode produzir efeitos distintos segundo a forma e o contexto em que é comunicada, analise as afirmativas a seguir sobre a prática educativa no território.\n\nI. A escolha da linguagem e do momento da abordagem integra a competência técnica do profissional, e não apenas sua habilidade interpessoal.\nII. Repetir a mesma orientação sem investigar por que ela não foi incorporada tende a reproduzir a baixa adesão observada.\nIII. Havendo divergência entre a recomendação técnica e a prática cultural da família, cabe ao profissional impor a recomendação, encerrando o diálogo.\n\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas I",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas I e II",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apenas II e III",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas I e III",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "I, II e III",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretos: forma e momento fazem parte da competência técnica, e repetir sem investigar a barreira reproduz o problema. O item III é falso — divergência com prática cultural é ponto de partida para negociação, e impor encerrando o diálogo costuma produzir afastamento do serviço, não adesão. Logo, apenas I e II.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Competência cultural",
+          "Adesão"
         ]
       }
     ]
