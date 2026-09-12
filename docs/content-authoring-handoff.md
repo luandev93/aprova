@@ -654,6 +654,7 @@ Não repita:
 | `f7d22ff` | Camada aditiva de Saúde Pública: +176 questões, baseline 150/150 preservada |
 | `2559e6d` | Merge da expansão de 1.080 questões `DIFICIL` na branch canônica |
 | `b7a38b1` | Trava aceita camadas de dificuldade mista; correção do `module_slug` do ACE |
+| `46c53a5` | Correção do vício de gabarito concentrado numa letra em todos os módulos (`rebalance-answer-key.mjs`); fingerprint da baseline passa a ignorar a ordem das alternativas |
 
 Documentos relacionados: `docs/content-import.md` (schema v3 e uso do importador),
 `docs/question-expansion-30pct-plan.md` (plano da expansão),
