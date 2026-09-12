@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "generated_at": "2026-09-12T21:34:52.846Z",
+  "course_slug": "professor-ensino-infantil-trindade-pe-2026",
+  "status": "PASS",
+  "counts": {
+    "subjects": 4,
+    "lessons": 66,
+    "questions": 690,
+    "official_igeduc": 30
+  },
+  "zero_regression": {
+    "files": [
+      {
+        "file": "content/acs-trindade-pe-2026-v3.json",
+        "before": 1039,
+        "after": 1039,
+        "lost": 0
+      },
+      {
+        "file": "content/agente-endemias-trindade-pe-2026-v3.json",
+        "before": 832,
+        "after": 832,
+        "lost": 0
+      },
+      {
+        "file": "content/enfermeiro-trindade-pe-2026-v3.json",
+        "before": 1003,
+        "after": 1003,
+        "lost": 0
+      },
+      {
+        "file": "content/farmaceutico-trindade-pe-2026-v3.json",
+        "before": 624,
+        "after": 624,
+        "lost": 0
+      },
+      {
+        "file": "content/generated/acs-trindade-pe-2026-portugues.schema-v3.json",
+        "before": 140,
+        "after": 140,
+        "lost": 0
+      },
+      {
+        "file": "content/professor-i-anos-iniciais-trindade-pe-2026-v3.json",
+        "before": 922,
+        "after": 922,
+        "lost": 0
+      },
+      {
+        "file": "content/tecnico-enfermagem-trindade-pe-2026-v3.json",
+        "before": 767,
+        "after": 767,
+        "lost": 0
+      }
+    ],
+    "total_lost": 0,
+    "display": "TOTAL perdidas: 0"
+  },
+  "answer_distribution": {
+    "A": {
+      "count": 138,
+      "share": 0.2
+    },
+    "B": {
+      "count": 139,
+      "share": 0.2014
+    },
+    "C": {
+      "count": 140,
+      "share": 0.2029
+    },
+    "D": {
+      "count": 135,
+      "share": 0.1957
+    },
+    "E": {
+      "count": 138,
+      "share": 0.2
+    }
+  },
+  "gates": {
+    "validate_question_expansion": "PASS",
+    "audit_question_expansion_integrity": "PASS",
+    "audit_question_expansion_quality": "PASS",
+    "go_build": "PASS",
+    "go_vet": "PASS",
+    "go_test": "PASS",
+    "content_import_dry_run": "PASS"
+  }
+}
