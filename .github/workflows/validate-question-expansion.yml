@@ -34,7 +34,23 @@ jobs:
         run: node content/tools/apply-hard-question-expansion.mjs
 
       - name: Replace synthetic expansion with authored batches
-        run: node content/tools/apply-authored-question-expansion.mjs
+        id: authored_apply
+        shell: bash
+        run: |
+          set +e
+          node content/tools/apply-authored-question-expansion.mjs > authored-apply.log 2>&1
+          code=$?
+          cat authored-apply.log
+          exit "$code"
+
+      - name: Upload authored-apply diagnostic
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: authored-apply-log-${{ github.run_id }}
+          path: authored-apply.log
+          if-no-files-found: ignore
+          retention-days: 1
 
       - name: Validate final 30 percent expansion
         run: node content/tools/validate-question-expansion.mjs --final
