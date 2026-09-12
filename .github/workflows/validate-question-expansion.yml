@@ -1,0 +1,68 @@
+name: Validate question expansion
+
+on:
+  push:
+    branches:
+      - feat/expand-hard-questions-30pct
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  baseline-and-validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout expansion branch
+        uses: actions/checkout@v4
+        with:
+          ref: feat/expand-hard-questions-30pct
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Create or verify frozen baseline
+        shell: bash
+        run: |
+          if [ -f content/question-expansion-baseline.json ]; then
+            node content/tools/audit-question-expansion-baseline.mjs
+          else
+            node content/tools/audit-question-expansion-baseline.mjs --write
+          fi
+
+      - name: Commit frozen baseline if created
+        shell: bash
+        run: |
+          if git diff --quiet -- content/question-expansion-baseline.json; then
+            echo "Baseline already frozen."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add content/question-expansion-baseline.json
+            git commit -m "chore: registra baseline de questões por módulo"
+            git push origin HEAD:feat/expand-hard-questions-30pct
+          fi
+
+      - name: Verify manifests remain schema v3 compatible
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+          const files = fs.readdirSync('content').filter(f => f.endsWith('-v3.json')).sort();
+          if (!files.length) throw new Error('No v3 manifests found');
+          for (const file of files) {
+            const m = JSON.parse(fs.readFileSync(path.join('content', file), 'utf8'));
+            if (m.schema_version !== 3) throw new Error(`${file}: invalid schema_version`);
+            const lessons = m.subjects.flatMap(s => s.lessons || []);
+            const questions = lessons.flatMap(l => l.questions || []);
+            for (const q of questions) {
+              if (!Array.isArray(q.options) || q.options.length !== 5) throw new Error(`${file}: question without 5 options`);
+              if (q.options.filter(o => o.is_correct).length !== 1) throw new Error(`${file}: invalid answer key`);
+            }
+            console.log(`${file}: ${questions.length} questions`);
+          }
+          NODE
