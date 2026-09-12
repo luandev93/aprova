@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "course_slug": "farmaceutico-trindade-pe-2026",
+  "subject_title": "Conhecimentos Profissionais — Farmácia",
+  "batches": [
+    {
+      "topic_title": "Atendimento e orientação aos usuários sobre medicamentos e serviços farmacêuticos",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Durante atendimento, um usuário relata uso de vários medicamentos e dificuldade para compreender os horários. Qual conduta melhor combina acolhimento, segurança e limite profissional?",
+          "options": [
+            {"position": 1, "body": "Ouvir o relato, revisar as informações disponíveis, orientar em linguagem acessível, verificar compreensão e encaminhar situações que exijam avaliação de outro profissional.", "is_correct": true},
+            {"position": 2, "body": "Reduzir por conta própria o número de medicamentos prescritos.", "is_correct": false},
+            {"position": 3, "body": "Entregar apenas a bula e encerrar o atendimento.", "is_correct": false},
+            {"position": 4, "body": "Desconsiderar medicamentos obtidos sem prescrição porque não interferem no cuidado.", "is_correct": false},
+            {"position": 5, "body": "Expor o caso em área pública para obter opinião de outros usuários.", "is_correct": false}
+          ],
+          "explanation": "O atendimento farmacêutico exige escuta, linguagem compreensível, verificação de entendimento e reconhecimento dos limites de atuação. Uso concomitante de medicamentos, inclusive automedicação, é informação relevante para segurança.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Um usuário pede orientação sobre um sintoma novo e potencialmente grave enquanto retira medicamento de uso contínuo. Qual resposta é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Reconhecer que a queixa pode exigir avaliação clínica, orientar busca do serviço apropriado e manter as orientações farmacêuticas pertinentes ao medicamento.", "is_correct": true},
+            {"position": 2, "body": "Confirmar diagnóstico no balcão e substituir a prescrição sem avaliação médica.", "is_correct": false},
+            {"position": 3, "body": "Ignorar o sintoma porque o usuário veio apenas retirar medicamento.", "is_correct": false},
+            {"position": 4, "body": "Orientar suspensão definitiva de todos os medicamentos sem analisar o caso.", "is_correct": false},
+            {"position": 5, "body": "Compartilhar a informação com terceiros não envolvidos no cuidado.", "is_correct": false}
+          ],
+          "explanation": "O farmacêutico deve reconhecer sinais que ultrapassem o atendimento de rotina, encaminhar adequadamente e não assumir diagnóstico ou alteração terapêutica fora de sua competência e do contexto assistencial.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Dispensação de medicamentos conforme prescrição e procedimentos estabelecidos",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "Na dispensação, a prescrição apresenta medicamento correto, mas a concentração disponível no estoque difere daquela prescrita. Qual é a conduta mais segura?",
+          "options": [
+            {"position": 1, "body": "Interromper a dispensação automática e esclarecer a divergência conforme o procedimento do serviço antes de fornecer o medicamento.", "is_correct": true},
+            {"position": 2, "body": "Dispensar qualquer concentração e orientar o usuário a ajustar sozinho a dose.", "is_correct": false},
+            {"position": 3, "body": "Alterar a prescrição sem registro porque o princípio ativo é o mesmo.", "is_correct": false},
+            {"position": 4, "body": "Entregar duas apresentações diferentes para que o usuário escolha.", "is_correct": false},
+            {"position": 5, "body": "Omitir a diferença de concentração para evitar atraso.", "is_correct": false}
+          ],
+          "explanation": "Concentração é elemento crítico da dispensação. Divergências devem ser esclarecidas antes da entrega, evitando conversões improvisadas e erros de dose.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Um medicamento prescrito está indisponível, mas existe outro com nome parecido e indicação diferente. Qual prática previne erro de dispensação?",
+          "options": [
+            {"position": 1, "body": "Conferir princípio ativo, concentração, forma farmacêutica e prescrição, sem substituir apenas por semelhança de nome ou embalagem.", "is_correct": true},
+            {"position": 2, "body": "Usar o nome visualmente mais parecido como equivalente automático.", "is_correct": false},
+            {"position": 3, "body": "Ignorar a forma farmacêutica se a caixa tiver cor semelhante.", "is_correct": false},
+            {"position": 4, "body": "Dispensar o produto alternativo e corrigir o registro posteriormente.", "is_correct": false},
+            {"position": 5, "body": "Pedir ao usuário que escolha o medicamento pela embalagem.", "is_correct": false}
+          ],
+          "explanation": "Semelhança de nomes ou embalagens não comprova equivalência. A dispensação deve conferir os elementos da prescrição e seguir o procedimento de substituição aplicável, quando houver.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Durante a entrega de um medicamento, a quantidade separada não corresponde ao período previsto na prescrição. Qual ação deve ocorrer antes da finalização?",
+          "options": [
+            {"position": 1, "body": "Recalcular e conferir quantidade, posologia e duração, corrigindo a separação ou esclarecendo a prescrição antes da entrega.", "is_correct": true},
+            {"position": 2, "body": "Entregar a quantidade disponível e não registrar a diferença.", "is_correct": false},
+            {"position": 3, "body": "Modificar a duração do tratamento para coincidir com o estoque.", "is_correct": false},
+            {"position": 4, "body": "Solicitar que o usuário divida comprimidos independentemente da apresentação.", "is_correct": false},
+            {"position": 5, "body": "Considerar a quantidade irrelevante se o nome do medicamento estiver correto.", "is_correct": false}
+          ],
+          "explanation": "Quantidade, frequência e duração precisam ser coerentes. A conferência antes da entrega reduz risco de tratamento incompleto, excesso ou erro de uso.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Um usuário apresenta prescrição ilegível justamente no trecho da dose. Qual conduta melhor atende à segurança da dispensação?",
+          "options": [
+            {"position": 1, "body": "Não presumir a dose; buscar esclarecimento pelo fluxo apropriado antes de dispensar.", "is_correct": true},
+            {"position": 2, "body": "Escolher a dose mais comum para aquele medicamento.", "is_correct": false},
+            {"position": 3, "body": "Perguntar a outro usuário qual dose costuma usar.", "is_correct": false},
+            {"position": 4, "body": "Dispensar todas as concentrações existentes.", "is_correct": false},
+            {"position": 5, "body": "Registrar uma dose estimada para completar o sistema.", "is_correct": false}
+          ],
+          "explanation": "Dados essenciais ilegíveis não devem ser inferidos. A dispensação segura exige esclarecimento da prescrição antes da entrega.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Após dispensar corretamente um medicamento, o profissional percebe que o usuário não consegue explicar como irá utilizá-lo. Qual etapa ainda precisa ser concluída?",
+          "options": [
+            {"position": 1, "body": "Reforçar a orientação e verificar a compreensão, pois a dispensação inclui informação para uso seguro e adequado.", "is_correct": true},
+            {"position": 2, "body": "Nenhuma, porque a responsabilidade termina ao entregar a embalagem correta.", "is_correct": false},
+            {"position": 3, "body": "Alterar a prescrição sem comunicar ao prescritor.", "is_correct": false},
+            {"position": 4, "body": "Solicitar assinatura de termo de renúncia à orientação.", "is_correct": false},
+            {"position": 5, "body": "Orientar o usuário a pesquisar a posologia em redes sociais.", "is_correct": false}
+          ],
+          "explanation": "Entrega física e orientação fazem parte do processo seguro. Confirmar compreensão reduz falhas de administração e melhora continuidade do tratamento.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Conferência de prescrições, medicamentos, doses, quantidades e formas farmacêuticas",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Uma prescrição indica 500 mg por dose, mas a apresentação separada contém 250 mg por unidade. Antes da dispensação, qual raciocínio é indispensável?",
+          "options": [
+            {"position": 1, "body": "Verificar se a quantidade de unidades por dose é compatível com a prescrição, a forma farmacêutica permite o uso previsto e o total dispensado cobre o tratamento.", "is_correct": true},
+            {"position": 2, "body": "Assumir que uma unidade sempre corresponde a uma dose.", "is_correct": false},
+            {"position": 3, "body": "Ignorar a concentração porque o nome do medicamento coincide.", "is_correct": false},
+            {"position": 4, "body": "Duplicar automaticamente a duração do tratamento.", "is_correct": false},
+            {"position": 5, "body": "Substituir a forma farmacêutica sem verificar equivalência ou procedimento.", "is_correct": false}
+          ],
+          "explanation": "Conferência exige integrar dose prescrita, concentração por unidade, forma farmacêutica e quantidade total. A coincidência do nome não elimina a necessidade de cálculo e validação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "A prescrição contém medicamento em solução oral, mas foi separada apresentação injetável com o mesmo princípio ativo e concentração numérica semelhante. Qual erro de conferência ocorreu?",
+          "options": [
+            {"position": 1, "body": "Falha na verificação da forma farmacêutica e da via pretendida, elementos essenciais para uso seguro.", "is_correct": true},
+            {"position": 2, "body": "Nenhum, porque princípio ativo igual torna todas as formas intercambiáveis.", "is_correct": false},
+            {"position": 3, "body": "Apenas erro de lote, sem repercussão clínica.", "is_correct": false},
+            {"position": 4, "body": "Somente erro de preço.", "is_correct": false},
+            {"position": 5, "body": "Erro irrelevante se o volume da embalagem for parecido.", "is_correct": false}
+          ],
+          "explanation": "Forma farmacêutica e via fazem parte da conferência. Mesmo princípio ativo pode ter apresentações não intercambiáveis e riscos muito diferentes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Orientação aos usuários sobre uso, horários, conservação e cuidados com medicamentos",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Um usuário diz que costuma transferir comprimidos de diferentes medicamentos para um único recipiente sem identificação para facilitar o transporte. Qual orientação é mais segura?",
+          "options": [
+            {"position": 1, "body": "Manter identificação e condições adequadas de conservação, evitando mistura que dificulte reconhecimento, validade e uso correto.", "is_correct": true},
+            {"position": 2, "body": "Misturar é sempre seguro desde que os comprimidos tenham cores diferentes.", "is_correct": false},
+            {"position": 3, "body": "Retirar todas as embalagens melhora automaticamente a estabilidade.", "is_correct": false},
+            {"position": 4, "body": "Registrar apenas a aparência dos comprimidos substitui a identificação.", "is_correct": false},
+            {"position": 5, "body": "A conservação não interfere na segurança ou eficácia.", "is_correct": false}
+          ],
+          "explanation": "Identificação, validade e condições de conservação são essenciais. Misturar produtos sem rastreabilidade aumenta risco de troca, erro de horário e perda de informação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "Uma orientação de horário é incompatível com a rotina do usuário e ele admite que provavelmente não conseguirá segui-la. Qual abordagem é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Explorar a dificuldade, reforçar o esquema prescrito e buscar estratégia prática de organização compatível com a prescrição ou encaminhar necessidade de ajuste quando necessário.", "is_correct": true},
+            {"position": 2, "body": "Mandar o usuário modificar sozinho a frequência prescrita.", "is_correct": false},
+            {"position": 3, "body": "Ignorar a barreira porque adesão é responsabilidade exclusiva do usuário.", "is_correct": false},
+            {"position": 4, "body": "Suspender o tratamento sem avaliação.", "is_correct": false},
+            {"position": 5, "body": "Substituir o medicamento por outro apenas para adequar o horário.", "is_correct": false}
+          ],
+          "explanation": "Orientação deve ser compreensível e viável sem alterar indevidamente o esquema terapêutico. Barreiras de adesão precisam ser identificadas e, quando demandarem mudança da prescrição, encaminhadas adequadamente.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Identificação e prevenção de possíveis problemas relacionados ao uso de medicamentos",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Um usuário relata tontura iniciada após inclusão recente de um medicamento e informa que quase caiu duas vezes. Qual conduta farmacêutica é mais apropriada?",
+          "options": [
+            {"position": 1, "body": "Reconhecer possível problema relacionado ao medicamento, avaliar informações disponíveis, orientar segurança imediata e encaminhar para avaliação quando necessário, documentando o achado.", "is_correct": true},
+            {"position": 2, "body": "Garantir que o medicamento é a causa e suspender definitivamente todos os tratamentos.", "is_correct": false},
+            {"position": 3, "body": "Ignorar o relato porque efeitos adversos não fazem parte do acompanhamento farmacêutico.", "is_correct": false},
+            {"position": 4, "body": "Orientar o usuário a dobrar a dose para criar tolerância.", "is_correct": false},
+            {"position": 5, "body": "Eliminar o registro para não gerar preocupação.", "is_correct": false}
+          ],
+          "explanation": "A temporalidade sugere possível relação, mas não prova causalidade. O farmacêutico deve identificar risco, orientar medidas seguras, documentar e articular avaliação conforme gravidade e competência.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Na conferência do tratamento, o farmacêutico identifica dois medicamentos com possível duplicidade terapêutica e o usuário não sabe por que usa ambos. Qual é a melhor resposta?",
+          "options": [
+            {"position": 1, "body": "Verificar a prescrição e o histórico disponível e esclarecer a situação antes de concluir que há erro ou orientar retirada de um dos medicamentos.", "is_correct": true},
+            {"position": 2, "body": "Suspender automaticamente o medicamento mais caro.", "is_correct": false},
+            {"position": 3, "body": "Assumir que toda duplicidade aparente é intencional e não exige conferência.", "is_correct": false},
+            {"position": 4, "body": "Manter ambos sem qualquer orientação porque foram prescritos.", "is_correct": false},
+            {"position": 5, "body": "Escolher um deles pela aparência da embalagem.", "is_correct": false}
+          ],
+          "explanation": "Duplicidade aparente pode ser intencional ou erro. A segurança exige investigação do contexto e comunicação adequada antes de modificar o tratamento.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Controle de entrada, saída e movimentação de medicamentos e insumos",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "O sistema mostra 100 unidades em estoque, mas a contagem física encontra 82. Antes de ajustar o saldo sem justificativa, qual investigação é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Conferir entradas, saídas, devoluções, perdas e registros recentes para identificar a origem da divergência e documentar o ajuste conforme o procedimento.", "is_correct": true},
+            {"position": 2, "body": "Alterar o sistema diretamente para 82 e apagar o histórico.", "is_correct": false},
+            {"position": 3, "body": "Criar uma entrada fictícia de 18 unidades.", "is_correct": false},
+            {"position": 4, "body": "Ignorar a diferença porque a contagem física nunca é relevante.", "is_correct": false},
+            {"position": 5, "body": "Atribuir a divergência ao último usuário atendido sem evidência.", "is_correct": false}
+          ],
+          "explanation": "Controle de movimentação depende de rastreabilidade. Divergência deve ser investigada e corrigida com justificativa, preservando histórico e qualidade do estoque.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Uma transferência entre duas unidades foi registrada como saída na origem, mas não como entrada no destino. Qual efeito isso produz no controle integrado?",
+          "options": [
+            {"position": 1, "body": "Cria perda aparente no estoque global e quebra a rastreabilidade da movimentação entre os pontos.", "is_correct": true},
+            {"position": 2, "body": "Aumenta automaticamente a precisão do inventário.", "is_correct": false},
+            {"position": 3, "body": "Não produz efeito porque transferências não precisam ser registradas no destino.", "is_correct": false},
+            {"position": 4, "body": "Transforma o produto em item sem lote.", "is_correct": false},
+            {"position": 5, "body": "Corrige automaticamente a validade do medicamento.", "is_correct": false}
+          ],
+          "explanation": "Movimentações internas precisam ter origem e destino conciliados. Registrar só um lado produz saldo inconsistente e dificulta localizar fisicamente o item.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Organização e armazenamento adequado de medicamentos e produtos de saúde",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Uma farmácia possui espaço limitado e decide armazenar caixas diretamente no chão e encostadas em parede com sinais de umidade. Qual princípio de armazenamento foi comprometido?",
+          "options": [
+            {"position": 1, "body": "Proteção dos produtos contra umidade, sujidade e condições ambientais inadequadas, mantendo organização que permita conservação e inspeção.", "is_correct": true},
+            {"position": 2, "body": "Nenhum, porque embalagem externa torna o produto imune ao ambiente.", "is_correct": false},
+            {"position": 3, "body": "Somente a estética do setor, sem impacto sobre conservação.", "is_correct": false},
+            {"position": 4, "body": "A regra de dispensar primeiro o item mais caro.", "is_correct": false},
+            {"position": 5, "body": "A obrigação de misturar medicamentos com materiais de limpeza.", "is_correct": false}
+          ],
+          "explanation": "Armazenamento deve preservar integridade e permitir limpeza, inspeção e controle. Contato inadequado com piso e umidade aumenta risco de deterioração e perda.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Dois medicamentos visualmente semelhantes ficam lado a lado e são confundidos repetidamente durante a separação. Qual medida organizacional é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Reavaliar a disposição, identificação e sinalização para reduzir a proximidade de itens confundíveis e reforçar a conferência.", "is_correct": true},
+            {"position": 2, "body": "Retirar os rótulos para que os profissionais memorizem as embalagens.", "is_correct": false},
+            {"position": 3, "body": "Misturar os lotes dos dois produtos para economizar espaço.", "is_correct": false},
+            {"position": 4, "body": "Manter a organização inalterada porque erros são exclusivamente individuais.", "is_correct": false},
+            {"position": 5, "body": "Dispensar os dois medicamentos juntos sempre que houver dúvida.", "is_correct": false}
+          ],
+          "explanation": "Organização física é uma barreira de segurança. Separação, identificação clara e conferência ajudam a reduzir erros associados a nomes ou embalagens semelhantes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Controle de validade, lote e condições de conservação dos medicamentos",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "Há dois lotes do mesmo medicamento: lote A vence em três meses e lote B em nove meses. Ambos estão íntegros e liberados. Qual estratégia reduz o risco de perda por vencimento?",
+          "options": [
+            {"position": 1, "body": "Priorizar a saída do lote A, mantendo rastreabilidade e observando a regra de primeiro a vencer, primeiro a sair.", "is_correct": true},
+            {"position": 2, "body": "Dispensar sempre o lote B por ter validade maior.", "is_correct": false},
+            {"position": 3, "body": "Misturar fisicamente os lotes e retirar suas identificações.", "is_correct": false},
+            {"position": 4, "body": "Ignorar datas de validade quando o produto ainda está fechado.", "is_correct": false},
+            {"position": 5, "body": "Descartar imediatamente ambos os lotes.", "is_correct": false}
+          ],
+          "explanation": "A priorização do lote com vencimento mais próximo reduz perdas, desde que lote, validade e condições de armazenamento permaneçam rastreáveis.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Durante conferência, um medicamento dentro da validade apresenta embalagem primária danificada. Qual conclusão é mais segura?",
+          "options": [
+            {"position": 1, "body": "Validade cronológica não basta; a integridade e as condições de conservação também devem ser avaliadas antes de liberar o produto.", "is_correct": true},
+            {"position": 2, "body": "Todo produto dentro da validade pode ser dispensado independentemente da integridade.", "is_correct": false},
+            {"position": 3, "body": "A embalagem primária nunca influencia conservação.", "is_correct": false},
+            {"position": 4, "body": "Basta trocar a embalagem por outra sem identificar lote.", "is_correct": false},
+            {"position": 5, "body": "O lote deve ser alterado manualmente para nova numeração.", "is_correct": false}
+          ],
+          "explanation": "Qualidade depende de validade, integridade, armazenamento e rastreabilidade. Dano de embalagem pode comprometer o produto mesmo antes da data de vencimento.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Um produto termossensível fica por período desconhecido fora da condição de conservação prevista. O que torna a situação crítica?",
+          "options": [
+            {"position": 1, "body": "Sem avaliar tempo, temperatura e orientação aplicável, não é seguro presumir manutenção da estabilidade apenas porque o aspecto visual não mudou.", "is_correct": true},
+            {"position": 2, "body": "A aparência visual garante estabilidade de qualquer medicamento.", "is_correct": false},
+            {"position": 3, "body": "Produtos termossensíveis não dependem de temperatura.", "is_correct": false},
+            {"position": 4, "body": "A única informação relevante é o preço do lote.", "is_correct": false},
+            {"position": 5, "body": "Basta recolocar o produto na temperatura correta para restaurar automaticamente qualquer perda.", "is_correct": false}
+          ],
+          "explanation": "Desvio de conservação exige avaliação documentada. Ausência de alteração visual não prova estabilidade, e simplesmente retornar à condição prevista não desfaz necessariamente o impacto do desvio.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Um lote é objeto de alerta e precisa ser localizado rapidamente. Qual informação de estoque é essencial para rastreabilidade?",
+          "options": [
+            {"position": 1, "body": "Número do lote associado às quantidades, localizações e movimentações registradas.", "is_correct": true},
+            {"position": 2, "body": "Somente a cor das caixas.", "is_correct": false},
+            {"position": 3, "body": "A preferência do usuário pelo fabricante.", "is_correct": false},
+            {"position": 4, "body": "O nome do profissional que abriu a farmácia no dia.", "is_correct": false},
+            {"position": 5, "body": "A ordem alfabética dos pacientes, sem relação com o lote.", "is_correct": false}
+          ],
+          "explanation": "Rastreabilidade por lote permite localizar estoque e movimentações afetadas por alertas, recolhimentos ou investigações de qualidade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Uma equipe altera a data de validade registrada no sistema para evitar que o item apareça como próximo do vencimento, sem qualquer correção documental do fornecedor. Qual é o principal problema?",
+          "options": [
+            {"position": 1, "body": "Cria dado falso, rompe rastreabilidade e pode permitir uso indevido de produto vencido ou próximo do vencimento.", "is_correct": true},
+            {"position": 2, "body": "Melhora a gestão porque reduz alertas do sistema.", "is_correct": false},
+            {"position": 3, "body": "É prática aceitável se houver muito estoque.", "is_correct": false},
+            {"position": 4, "body": "Validade registrada não tem função no controle farmacêutico.", "is_correct": false},
+            {"position": 5, "body": "A data pode ser escolhida livremente pela farmácia.", "is_correct": false}
+          ],
+          "explanation": "Data de validade é dado crítico e deve refletir o produto real. Alteração sem respaldo documental compromete segurança e integridade do estoque.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Recebimento e conferência de medicamentos e insumos farmacêuticos",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "No recebimento, a nota informa 100 unidades, mas chegam 90; além disso, algumas caixas estão avariadas. Qual procedimento é mais adequado?",
+          "options": [
+            {"position": 1, "body": "Conferir quantidade e condições físicas, registrar as divergências e tratar os itens não conformes segundo o fluxo do serviço antes de incorporá-los ao estoque disponível.", "is_correct": true},
+            {"position": 2, "body": "Dar entrada em 100 unidades para coincidir com a nota e corrigir depois sem registro.", "is_correct": false},
+            {"position": 3, "body": "Aceitar todas as caixas avariadas porque o fornecedor já emitiu documento fiscal.", "is_correct": false},
+            {"position": 4, "body": "Descartar toda a entrega sem qualquer conferência ou comunicação.", "is_correct": false},
+            {"position": 5, "body": "Misturar os itens avariados com os íntegros antes da avaliação.", "is_correct": false}
+          ],
+          "explanation": "Recebimento é ponto de controle: quantidade, integridade, identificação e documentação precisam ser confrontadas antes da entrada definitiva no estoque utilizável.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        },
+        {
+          "statement": "Uma entrega termossensível chega sem evidência suficiente de que as condições de transporte foram mantidas. Qual é a resposta mais segura?",
+          "options": [
+            {"position": 1, "body": "Segregar preventivamente o material e avaliar a conformidade antes de disponibilizá-lo para uso, registrando a ocorrência.", "is_correct": true},
+            {"position": 2, "body": "Armazenar junto ao estoque liberado e presumir conformidade.", "is_correct": false},
+            {"position": 3, "body": "Dispensar primeiro para evitar perda financeira.", "is_correct": false},
+            {"position": 4, "body": "Apagar a informação sobre transporte para não gerar dúvida.", "is_correct": false},
+            {"position": 5, "body": "Alterar o lote no sistema para um lote já conhecido.", "is_correct": false}
+          ],
+          "explanation": "Quando a condição de conservação é incerta, o produto não deve ser incorporado automaticamente ao estoque disponível. Segregação e avaliação evitam distribuição de item potencialmente comprometido.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Inventário e levantamento periódico do estoque da farmácia",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "Durante inventário, três itens apresentam divergências repetidas entre saldo físico e sistema. Qual uso do inventário é mais adequado?",
+          "options": [
+            {"position": 1, "body": "Investigar padrões de movimentação e causas das divergências, corrigir registros com rastreabilidade e adotar ações preventivas.", "is_correct": true},
+            {"position": 2, "body": "Ajustar todos os saldos sem justificativa e encerrar a análise.", "is_correct": false},
+            {"position": 3, "body": "Ignorar divergências pequenas porque nunca se acumulam.", "is_correct": false},
+            {"position": 4, "body": "Eliminar do sistema os itens problemáticos.", "is_correct": false},
+            {"position": 5, "body": "Substituir a contagem física por estimativa visual.", "is_correct": false}
+          ],
+          "explanation": "Inventário não é apenas correção de saldo; também detecta falhas de processo. Repetição de divergência exige análise de causa e ação preventiva.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        },
+        {
+          "statement": "Para reduzir viés na contagem física, qual prática é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Definir método de contagem, identificar unidades e apresentações corretamente e reconferir divergências antes do ajuste.", "is_correct": true},
+            {"position": 2, "body": "Alterar o saldo do sistema antes de contar para que os números coincidam.", "is_correct": false},
+            {"position": 3, "body": "Contar caixas e unidades avulsas como se fossem a mesma unidade de medida.", "is_correct": false},
+            {"position": 4, "body": "Somar produtos de concentrações diferentes como um único item.", "is_correct": false},
+            {"position": 5, "body": "Desconsiderar lotes e validade durante toda a conferência.", "is_correct": false}
+          ],
+          "explanation": "Inventário exige unidade de medida consistente, identificação correta e reconferência de discrepâncias. Misturar apresentações ou ajustar antes de contar mascara problemas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        },
+        {
+          "statement": "Um item de alto consumo é inventariado apenas uma vez por ano, enquanto divergências aparecem mensalmente. Qual estratégia pode melhorar o controle?",
+          "options": [
+            {"position": 1, "body": "Adotar contagens cíclicas mais frequentes para itens críticos ou com histórico de divergência, além do inventário geral.", "is_correct": true},
+            {"position": 2, "body": "Parar de registrar saídas até o inventário anual.", "is_correct": false},
+            {"position": 3, "body": "Aumentar artificialmente o saldo para compensar perdas futuras.", "is_correct": false},
+            {"position": 4, "body": "Excluir o item dos relatórios por apresentar alto consumo.", "is_correct": false},
+            {"position": 5, "body": "Dispensar sem registro para evitar novas diferenças.", "is_correct": false}
+          ],
+          "explanation": "Contagem cíclica direcionada a itens críticos, de alto giro ou com divergência recorrente ajuda a identificar problemas mais cedo e melhora acurácia.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        },
+        {
+          "statement": "O inventário físico identifica medicamento vencido ainda contabilizado como disponível. Qual deve ser o efeito sobre o controle de estoque?",
+          "options": [
+            {"position": 1, "body": "O item deve ser segregado do estoque utilizável e sua situação registrada conforme o procedimento, para que o saldo disponível reflita apenas o que pode ser usado.", "is_correct": true},
+            {"position": 2, "body": "O vencido deve permanecer disponível até acabar o estoque.", "is_correct": false},
+            {"position": 3, "body": "A data de validade pode ser alterada no sistema para evitar perda.", "is_correct": false},
+            {"position": 4, "body": "O item deve continuar sendo contado como disponível porque existe fisicamente.", "is_correct": false},
+            {"position": 5, "body": "Basta retirar a embalagem externa e manter o conteúdo em uso.", "is_correct": false}
+          ],
+          "explanation": "Estoque físico total e estoque disponível para uso não são equivalentes quando há itens vencidos ou não conformes. A segregação precisa refletir-se no controle.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        },
+        {
+          "statement": "Após inventário, o saldo físico coincide com o sistema, mas vários lotes estão sem localização registrada e misturados. É correto concluir que o controle está plenamente adequado?",
+          "options": [
+            {"position": 1, "body": "Não; acurácia quantitativa não substitui organização e rastreabilidade por lote e localização quando essas informações são necessárias ao controle.", "is_correct": true},
+            {"position": 2, "body": "Sim; se a quantidade total coincide, nenhum outro aspecto importa.", "is_correct": false},
+            {"position": 3, "body": "Sim; lotes nunca são relevantes após o recebimento.", "is_correct": false},
+            {"position": 4, "body": "Não, mas apenas porque inventário físico é proibido.", "is_correct": false},
+            {"position": 5, "body": "Sim; localização e validade podem ser estimadas posteriormente sem registros.", "is_correct": false}
+          ],
+          "explanation": "Controle adequado inclui quantidade e rastreabilidade. Mistura de lotes pode dificultar recolhimento, controle de validade e investigação de divergências mesmo com saldo total correto.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        }
+      ]
+    }
+  ]
+}
