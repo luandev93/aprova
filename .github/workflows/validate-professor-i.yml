@@ -4,6 +4,14 @@ on:
   push:
     branches:
       - feat/professor-i-anos-iniciais-trindade-2026
+  pull_request:
+    branches:
+      - claude/aprova-app-structure-build-sjjy5p
+    paths:
+      - 'content/**'
+      - 'apps/api/internal/contentimport/**'
+      - 'apps/api/cmd/content-import/**'
+      - '.github/workflows/validate-professor-i.yml'
   workflow_dispatch:
 
 permissions:
@@ -29,6 +37,9 @@ jobs:
 
       - name: Build Professor I manifest
         run: node content/tools/build-professor-i-anos-iniciais-manifest.mjs
+
+      - name: Apply official additive bank
+        run: node content/tools/apply-professor-i-official-additions.mjs
 
       - name: Verify generated totals
         shell: bash
@@ -71,7 +82,7 @@ jobs:
         run: go run ./cmd/content-import -file ../../content/professor-i-anos-iniciais-trindade-pe-2026-v3.json -dry-run
 
       - name: Commit generated Professor I content
-        if: github.event_name == 'push' && github.actor != 'github-actions[bot]'
+        if: github.event_name == 'pull_request'
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
