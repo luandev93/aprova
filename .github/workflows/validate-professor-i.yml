@@ -4,6 +4,14 @@ on:
   push:
     branches:
       - feat/professor-i-anos-iniciais-trindade-2026
+  pull_request:
+    branches:
+      - claude/aprova-app-structure-build-sjjy5p
+    paths:
+      - 'content/**'
+      - 'apps/api/internal/contentimport/**'
+      - 'apps/api/cmd/content-import/**'
+      - '.github/workflows/validate-professor-i.yml'
   workflow_dispatch:
 
 permissions:
