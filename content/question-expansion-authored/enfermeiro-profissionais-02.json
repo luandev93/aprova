@@ -5,162 +5,684 @@
   "batches": [
     {
       "topic_title": "Acompanhamento de pessoas com hipertensão e diabetes",
-      "required_new_hard_questions": 1,
+      "required_new_hard_questions": 3,
       "questions": [
         {
           "statement": "Uma pessoa com diabetes apresenta ferida plantar pequena, sem dor, mas com área de hiperqueratose ao redor e redução da sensibilidade protetora. Qual conduta é mais adequada?",
           "options": [
-            {"position": 1, "body": "Considerar a ausência de dor como sinal de baixo risco e orientar apenas observação domiciliar.", "is_correct": false},
-            {"position": 2, "body": "Avaliar a lesão, sinais de infecção, perfusão e fatores de pressão, orientar proteção do pé e organizar seguimento ou referência conforme o risco.", "is_correct": true},
-            {"position": 3, "body": "Prescrever antibiótico sistêmico para qualquer ferida plantar, independentemente de sinais infecciosos.", "is_correct": false},
-            {"position": 4, "body": "Remover toda a hiperqueratose com instrumento cortante sem avaliação adicional.", "is_correct": false},
-            {"position": 5, "body": "Recomendar caminhar descalço para reduzir umidade e melhorar a cicatrização.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Considerar a ausência de dor como sinal de baixo risco e orientar apenas observação domiciliar.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Avaliar a lesão, sinais de infecção, perfusão e fatores de pressão, orientar proteção do pé e organizar seguimento ou referência conforme o risco.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Prescrever antibiótico sistêmico para qualquer ferida plantar, independentemente de sinais infecciosos.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Remover toda a hiperqueratose com instrumento cortante sem avaliação adicional.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Recomendar caminhar descalço para reduzir umidade e melhorar a cicatrização.",
+              "is_correct": false
+            }
           ],
           "explanation": "Neuropatia pode reduzir a percepção dolorosa e mascarar gravidade. A avaliação estruturada deve considerar ferida, perfusão, infecção, pressão e necessidade de encaminhamento, além de proteção do pé.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-11"]
+          "topic_keys": [
+            "edital-11"
+          ]
+        },
+        {
+          "statement": "Ao organizar a linha de cuidado das condições crônicas no território, a equipe padroniza a técnica de verificação da pressão arterial e a avaliação de risco. Analise as afirmativas a seguir.\n\nI. O manguito deve ter largura e comprimento adequados à circunferência do braço, pois manguito estreito para o braço tende a superestimar os valores.\nII. O diagnóstico de hipertensão não se faz por aferição isolada, exigindo confirmação em medidas repetidas e, quando indicado, por métodos complementares de monitorização.\nIII. A avaliação dos pés da pessoa com diabetes deve ser reservada aos casos que já apresentam úlcera, não integrando o exame periódico.\n\nAssinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "apenas II e III",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "apenas I e III",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "apenas I e II",
+              "is_correct": true
+            },
+            {
+              "position": 4,
+              "body": "I, II e III",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "apenas I",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Manguito inadequado é fonte clássica de erro, e o estreito para o braço superestima a pressão (I); o diagnóstico exige confirmação e não se sustenta em medida única (II). O item III é falso: o exame periódico dos pés é justamente o que permite identificar perda de sensibilidade e risco antes do aparecimento da úlcera.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-11"
+          ]
+        },
+        {
+          "statement": "Um usuário com diabetes tipo 2 há oito anos, em uso regular de metformina, relata que abandonou a caminhada diária e a dieta porque, segundo ele, o medicamento já controla a doença. A hemoglobina glicada mais recente subiu em relação à anterior. Considerando o cuidado das condições crônicas na Atenção Básica, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "O apoio ao autocuidado é indicado apenas na fase inicial do diagnóstico, perdendo utilidade após anos de tratamento.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "O usuário deve ser advertido de que perderá o acesso ao medicamento caso não retome a dieta e a atividade física.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "A elevação da hemoglobina glicada, isoladamente, indica a necessidade de encaminhamento imediato à endocrinologia, sem abordagem na unidade.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A abordagem deve articular educação em saúde, apoio ao autocuidado e plano de cuidado construído com o usuário, reconhecendo que o tratamento medicamentoso não substitui as mudanças de estilo de vida.",
+              "is_correct": true
+            },
+            {
+              "position": 5,
+              "body": "A conduta deve limitar-se ao ajuste de dose do medicamento, pois o comportamento do usuário não é objeto da consulta de enfermagem.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O tratamento das condições crônicas combina medicamento e mudança de comportamento, e o apoio ao autocuidado é ação contínua, não restrita ao diagnóstico. A resposta adequada é construir plano de cuidado compartilhado; condicionar o acesso ao medicamento ao comportamento do usuário é inaceitável no SUS.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-11"
+          ]
         }
       ]
     },
     {
       "topic_title": "Prevenção, controle e acompanhamento de doenças e agravos",
-      "required_new_hard_questions": 5,
+      "required_new_hard_questions": 7,
       "questions": [
         {
           "statement": "Em uma microárea, três pessoas da mesma rua desenvolvem quadro compatível com agravo transmissível em intervalo curto. Antes de concluir que se trata de surto, a equipe deve prioritariamente:",
           "options": [
-            {"position": 1, "body": "Divulgar os nomes dos casos para que moradores identifiquem contatos.", "is_correct": false},
-            {"position": 2, "body": "Verificar definição de caso, vínculo temporal e espacial, qualidade dos dados e ocorrência esperada, comunicando a vigilância conforme o fluxo.", "is_correct": true},
-            {"position": 3, "body": "Esperar confirmação laboratorial de todos os casos antes de qualquer comunicação.", "is_correct": false},
-            {"position": 4, "body": "Considerar automaticamente coincidência por se tratar da mesma rua.", "is_correct": false},
-            {"position": 5, "body": "Interromper todas as atividades da unidade até identificar o agente etiológico.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Divulgar os nomes dos casos para que moradores identifiquem contatos.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Verificar definição de caso, vínculo temporal e espacial, qualidade dos dados e ocorrência esperada, comunicando a vigilância conforme o fluxo.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Esperar confirmação laboratorial de todos os casos antes de qualquer comunicação.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Considerar automaticamente coincidência por se tratar da mesma rua.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Interromper todas as atividades da unidade até identificar o agente etiológico.",
+              "is_correct": false
+            }
           ],
           "explanation": "A suspeita de surto exige análise do padrão observado em relação ao esperado, definição de caso e qualidade dos dados, com comunicação e resposta oportunas sem exposição indevida de pessoas.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-12"]
+          "topic_keys": [
+            "edital-12"
+          ]
         },
         {
           "statement": "Uma pessoa interrompeu tratamento de doença transmissível porque perdeu o emprego, mudou temporariamente de endereço e não tinha dinheiro para transporte. Qual abordagem favorece maior efetividade?",
           "options": [
-            {"position": 1, "body": "Classificar o caso apenas como falta de adesão e encerrar o acompanhamento.", "is_correct": false},
-            {"position": 2, "body": "Investigar as barreiras concretas, reconstruir vínculo, articular alternativas de acesso e retomar o seguimento segundo o protocolo.", "is_correct": true},
-            {"position": 3, "body": "Condicionar a retomada do cuidado a termo de responsabilidade assinado.", "is_correct": false},
-            {"position": 4, "body": "Divulgar o diagnóstico à vizinhança para facilitar localização.", "is_correct": false},
-            {"position": 5, "body": "Aguardar procura espontânea para preservar autonomia.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Classificar o caso apenas como falta de adesão e encerrar o acompanhamento.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Investigar as barreiras concretas, reconstruir vínculo, articular alternativas de acesso e retomar o seguimento segundo o protocolo.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Condicionar a retomada do cuidado a termo de responsabilidade assinado.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Divulgar o diagnóstico à vizinhança para facilitar localização.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Aguardar procura espontânea para preservar autonomia.",
+              "is_correct": false
+            }
           ],
           "explanation": "Continuidade do cuidado depende de compreender determinantes do abandono e construir resposta proporcional, preservando confidencialidade e seguindo as medidas específicas do agravo.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-12"]
+          "topic_keys": [
+            "edital-12"
+          ]
         },
         {
           "statement": "Após uma notificação compulsória ter sido registrada, o quadro clínico do usuário piora significativamente no mesmo dia. A equipe deve:",
           "options": [
-            {"position": 1, "body": "Limitar-se ao registro já realizado, pois a notificação encerra a responsabilidade assistencial.", "is_correct": false},
-            {"position": 2, "body": "Reavaliar e prestar o cuidado necessário, atualizar informações pertinentes e articular vigilância e rede assistencial conforme a evolução.", "is_correct": true},
-            {"position": 3, "body": "Cancelar a notificação inicial e emitir outra somente após alta.", "is_correct": false},
-            {"position": 4, "body": "Encaminhar sem qualquer comunicação porque a vigilância já possui os dados iniciais.", "is_correct": false},
-            {"position": 5, "body": "Adiar medidas clínicas até resposta formal da vigilância.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Limitar-se ao registro já realizado, pois a notificação encerra a responsabilidade assistencial.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Reavaliar e prestar o cuidado necessário, atualizar informações pertinentes e articular vigilância e rede assistencial conforme a evolução.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Cancelar a notificação inicial e emitir outra somente após alta.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Encaminhar sem qualquer comunicação porque a vigilância já possui os dados iniciais.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Adiar medidas clínicas até resposta formal da vigilância.",
+              "is_correct": false
+            }
           ],
           "explanation": "Notificação e assistência são processos complementares. Mudança relevante do quadro exige cuidado imediato e atualização do fluxo quando aplicável.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-12"]
+          "topic_keys": [
+            "edital-12"
+          ]
         },
         {
           "statement": "Ao recomendar medida de controle que restringe temporariamente atividades de uma pessoa, qual conjunto de critérios melhor sustenta uma conduta ética e segura?",
           "options": [
-            {"position": 1, "body": "Conveniência administrativa, duração indefinida e ausência de reavaliação.", "is_correct": false},
-            {"position": 2, "body": "Base normativa, necessidade, proporcionalidade, duração limitada ao necessário e proteção de direitos.", "is_correct": true},
-            {"position": 3, "body": "Preferência individual do profissional e comunicação apenas verbal.", "is_correct": false},
-            {"position": 4, "body": "Aplicação igual a qualquer agravo, independentemente da via de transmissão.", "is_correct": false},
-            {"position": 5, "body": "Exposição pública da pessoa para aumentar a adesão comunitária.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Conveniência administrativa, duração indefinida e ausência de reavaliação.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Base normativa, necessidade, proporcionalidade, duração limitada ao necessário e proteção de direitos.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Preferência individual do profissional e comunicação apenas verbal.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Aplicação igual a qualquer agravo, independentemente da via de transmissão.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Exposição pública da pessoa para aumentar a adesão comunitária.",
+              "is_correct": false
+            }
           ],
           "explanation": "Medidas de controle devem ser justificadas pelo risco e pela norma aplicável, usar a menor restrição necessária e preservar direitos e confidencialidade.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-12"]
+          "topic_keys": [
+            "edital-12"
+          ]
         },
         {
           "statement": "Um indicador mostra redução das notificações de determinado agravo, enquanto a unidade observa aumento de atendimentos compatíveis. Antes de concluir que a incidência diminuiu, o enfermeiro deve considerar:",
           "options": [
-            {"position": 1, "body": "Possível subnotificação, mudanças no acesso, definição de caso e qualidade do registro.", "is_correct": true},
-            {"position": 2, "body": "Que menos notificações sempre significam menos doença.", "is_correct": false},
-            {"position": 3, "body": "Que dados assistenciais não podem ser comparados com vigilância.", "is_correct": false},
-            {"position": 4, "body": "Que somente exames laboratoriais podem revelar tendência epidemiológica.", "is_correct": false},
-            {"position": 5, "body": "Que o aumento de atendimentos deve ser descartado por não constar do indicador oficial.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Possível subnotificação, mudanças no acesso, definição de caso e qualidade do registro.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Que menos notificações sempre significam menos doença.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Que dados assistenciais não podem ser comparados com vigilância.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Que somente exames laboratoriais podem revelar tendência epidemiológica.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Que o aumento de atendimentos deve ser descartado por não constar do indicador oficial.",
+              "is_correct": false
+            }
           ],
           "explanation": "Queda de notificações pode refletir mudança real ou problema de captação e registro. A interpretação exige confrontar fontes, critérios e qualidade dos dados.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-12"]
+          "topic_keys": [
+            "edital-12"
+          ]
+        },
+        {
+          "statement": "Diante de um caso confirmado de tuberculose pulmonar bacilífera em residência com cinco moradores, dois deles crianças, a equipe organiza as ações no território. Considerando as medidas de prevenção e controle indicadas, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "O tratamento diretamente observado está contraindicado na Atenção Básica, por exigir ambiente hospitalar.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Os contatos devem receber tratamento completo para tuberculose ativa, independentemente de avaliação clínica e de exames.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "A conduta deve limitar-se ao tratamento do caso índice, uma vez que a investigação de contatos compete exclusivamente à vigilância estadual.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A investigação de contatos só deve ser iniciada após a conclusão do tratamento do caso índice.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A equipe deve tratar o caso índice e realizar a avaliação de todos os contatos domiciliares, com atenção especial às crianças, articulando o acompanhamento e o tratamento diretamente observado quando indicado.",
+              "is_correct": true
+            }
+          ],
+          "explanation": "O controle da tuberculose combina tratamento do caso índice e avaliação de contatos domiciliares, com prioridade para crianças e pessoas com imunossupressão, o que orienta a decisão entre tratamento de infecção latente e investigação de doença ativa. Tratar todos os contatos como doentes é inadequado, e o tratamento diretamente observado é estratégia própria da Atenção Básica.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-12"
+          ]
+        },
+        {
+          "statement": "Em reunião de equipe, discute-se a organização das ações de prevenção e controle de agravos no território a partir dos níveis de prevenção. Analise as afirmativas a seguir.\n\nI. A prevenção primária atua antes da instalação da doença, reduzindo a exposição a fatores de risco ou aumentando a resistência do hospedeiro, como na imunização.\nII. O rastreamento de agravo em pessoa assintomática, com o objetivo de detecção precoce, caracteriza prevenção secundária.\nIII. A reabilitação de sequelas e a redução de incapacidade em pessoa já adoecida caracterizam prevenção primária.\n\nAssinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "apenas I e II",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "apenas II e III",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "apenas I e III",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "apenas I",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "I, II e III",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Prevenção primária antecede a doença e inclui a imunização (I); o rastreamento em assintomáticos para detecção precoce é prevenção secundária (II). O item III é falso: reabilitação e redução de incapacidade em quem já adoeceu correspondem à prevenção terciária.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-12"
+          ]
         }
       ]
     },
     {
       "topic_title": "Vacinação e ações de imunização",
-      "required_new_hard_questions": 5,
+      "required_new_hard_questions": 9,
       "questions": [
         {
           "statement": "Durante conferência de rotina, a equipe identifica excursão de temperatura na câmara de vacinas durante a madrugada, mas os frascos permanecem visualmente íntegros. A conduta mais segura é:",
           "options": [
-            {"position": 1, "body": "Aplicar os imunobiológicos porque a aparência não mudou.", "is_correct": false},
-            {"position": 2, "body": "Segregar os produtos afetados, registrar o evento e seguir o fluxo técnico de avaliação antes de qualquer uso.", "is_correct": true},
-            {"position": 3, "body": "Descartar todo o estoque sem avaliação da duração e magnitude do desvio.", "is_correct": false},
-            {"position": 4, "body": "Retornar os frascos ao estoque utilizável após duas horas em temperatura adequada.", "is_correct": false},
-            {"position": 5, "body": "Usar primeiro os frascos mais caros para reduzir perdas financeiras.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Aplicar os imunobiológicos porque a aparência não mudou.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Segregar os produtos afetados, registrar o evento e seguir o fluxo técnico de avaliação antes de qualquer uso.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Descartar todo o estoque sem avaliação da duração e magnitude do desvio.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Retornar os frascos ao estoque utilizável após duas horas em temperatura adequada.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Usar primeiro os frascos mais caros para reduzir perdas financeiras.",
+              "is_correct": false
+            }
           ],
           "explanation": "Desvio de temperatura exige rastreabilidade e avaliação conforme normas de conservação. Aparência íntegra não comprova potência preservada.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-13"]
+          "topic_keys": [
+            "edital-13"
+          ]
         },
         {
           "statement": "Uma pessoa adulta apresenta caderneta incompleta e relata ter recebido algumas vacinas em outra cidade, sem comprovante. Qual é a melhor abordagem?",
           "options": [
-            {"position": 1, "body": "Reiniciar automaticamente todos os esquemas desde a primeira dose.", "is_correct": false},
-            {"position": 2, "body": "Avaliar registros disponíveis, histórico confiável e normas vigentes para definir quais doses podem ser consideradas e quais precisam ser administradas.", "is_correct": true},
-            {"position": 3, "body": "Não vacinar até que a pessoa localize todos os comprovantes antigos.", "is_correct": false},
-            {"position": 4, "body": "Aplicar todas as vacinas disponíveis no mesmo dia sem verificar indicações ou intervalos.", "is_correct": false},
-            {"position": 5, "body": "Considerar qualquer relato verbal como comprovante documental definitivo.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Reiniciar automaticamente todos os esquemas desde a primeira dose.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Avaliar registros disponíveis, histórico confiável e normas vigentes para definir quais doses podem ser consideradas e quais precisam ser administradas.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Não vacinar até que a pessoa localize todos os comprovantes antigos.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Aplicar todas as vacinas disponíveis no mesmo dia sem verificar indicações ou intervalos.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Considerar qualquer relato verbal como comprovante documental definitivo.",
+              "is_correct": false
+            }
           ],
           "explanation": "Esquemas atrasados ou registros incompletos exigem análise conforme normas vigentes, evitando tanto reinício automático quanto oportunidades perdidas de vacinação.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-13"]
+          "topic_keys": [
+            "edital-13"
+          ]
         },
         {
           "statement": "Logo após a aplicação de uma vacina, o profissional percebe que utilizou produto diferente do indicado para aquela situação. Qual sequência é mais adequada?",
           "options": [
-            {"position": 1, "body": "Ocultar o erro se não houver sintoma imediato.", "is_correct": false},
-            {"position": 2, "body": "Avaliar a pessoa, comunicar de forma transparente, registrar/notificar conforme fluxo e definir correção e seguimento segundo a norma.", "is_correct": true},
-            {"position": 3, "body": "Aplicar imediatamente uma segunda dose de qualquer vacina para compensar.", "is_correct": false},
-            {"position": 4, "body": "Apagar o registro anterior e substituir pelo produto correto no sistema.", "is_correct": false},
-            {"position": 5, "body": "Solicitar que a pessoa retorne apenas se apresentar reação.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Ocultar o erro se não houver sintoma imediato.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Avaliar a pessoa, comunicar de forma transparente, registrar/notificar conforme fluxo e definir correção e seguimento segundo a norma.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Aplicar imediatamente uma segunda dose de qualquer vacina para compensar.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Apagar o registro anterior e substituir pelo produto correto no sistema.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Solicitar que a pessoa retorne apenas se apresentar reação.",
+              "is_correct": false
+            }
           ],
           "explanation": "Erro de imunização requer avaliação, transparência, rastreabilidade e decisão técnica sobre necessidade de correção e acompanhamento.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-13"]
+          "topic_keys": [
+            "edital-13"
+          ]
         },
         {
           "statement": "Durante uma campanha, a equipe pretende aumentar cobertura sem gerar registros duplicados. Qual estratégia é mais adequada?",
           "options": [
-            {"position": 1, "body": "Registrar somente o total diário, dispensando identificação individual.", "is_correct": false},
-            {"position": 2, "body": "Conferir identidade e situação vacinal, registrar cada dose com produto, lote, data e demais dados exigidos e reconciliar inconsistências.", "is_correct": true},
-            {"position": 3, "body": "Anotar apenas em papel e lançar no sistema ao fim do mês.", "is_correct": false},
-            {"position": 4, "body": "Criar novo cadastro sempre que houver dúvida sobre nome abreviado.", "is_correct": false},
-            {"position": 5, "body": "Omitir lote para agilizar o atendimento.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Registrar somente o total diário, dispensando identificação individual.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Conferir identidade e situação vacinal, registrar cada dose com produto, lote, data e demais dados exigidos e reconciliar inconsistências.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Anotar apenas em papel e lançar no sistema ao fim do mês.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Criar novo cadastro sempre que houver dúvida sobre nome abreviado.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Omitir lote para agilizar o atendimento.",
+              "is_correct": false
+            }
           ],
           "explanation": "Campanhas não reduzem exigências de identificação e rastreabilidade. Registro individual completo evita duplicidade e permite investigação de eventos ou desvios.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-13"]
+          "topic_keys": [
+            "edital-13"
+          ]
         },
         {
           "statement": "Um usuário procura a unidade por outro motivo e a equipe identifica doses vacinais em atraso. Não há contraindicação naquele momento. A conduta que melhor reduz oportunidades perdidas é:",
           "options": [
-            {"position": 1, "body": "Orientar retorno exclusivo em dia de campanha.", "is_correct": false},
-            {"position": 2, "body": "Avaliar o esquema e oferecer atualização conforme as recomendações vigentes durante o contato oportuno.", "is_correct": true},
-            {"position": 3, "body": "Aguardar o usuário solicitar espontaneamente a vacinação.", "is_correct": false},
-            {"position": 4, "body": "Adiar toda vacinação quando a consulta não foi agendada para esse fim.", "is_correct": false},
-            {"position": 5, "body": "Reiniciar esquemas interrompidos sem considerar doses válidas anteriores.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Orientar retorno exclusivo em dia de campanha.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Avaliar o esquema e oferecer atualização conforme as recomendações vigentes durante o contato oportuno.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Aguardar o usuário solicitar espontaneamente a vacinação.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Adiar toda vacinação quando a consulta não foi agendada para esse fim.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Reiniciar esquemas interrompidos sem considerar doses válidas anteriores.",
+              "is_correct": false
+            }
           ],
           "explanation": "A avaliação da situação vacinal em contatos pertinentes amplia cobertura e continuidade, respeitando indicações, intervalos e contraindicações reais.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-13"]
+          "topic_keys": [
+            "edital-13"
+          ]
+        },
+        {
+          "statement": "Durante conferência da sala de vacina, a enfermeira verifica o termômetro de máxima e mínima da câmara refrigerada e encontra registro de temperatura mínima de 1 °C nas últimas 24 horas, com temperatura atual de 5 °C. Considerando as normas de conservação de imunobiológicos, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "A temperatura mínima registrada é irrelevante, bastando o controle da temperatura no momento da conferência.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Houve desvio de qualidade, pois a exposição a temperatura abaixo de +2 °C exige suspender o uso dos imunobiológicos, identificá-los, mantê-los sob refrigeração adequada e comunicar a instância responsável para avaliação.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Como o congelamento afeta apenas vacinas de agentes vivos atenuados, as demais podem continuar em uso sem avaliação.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Os imunobiológicos devem ser imediatamente descartados no lixo comum, sem necessidade de comunicação.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Nenhuma providência é necessária, pois a temperatura atual está dentro da faixa recomendada de +2 °C a +8 °C.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A faixa de conservação é +2 °C a +8 °C, e o termômetro de máxima e mínima existe para detectar exposições ocorridas fora do momento da leitura. Registro de 1 °C caracteriza desvio: suspende-se o uso, identificam-se os produtos e comunica-se a instância responsável, que avalia o aproveitamento. Descarte imediato sem avaliação e no lixo comum é inadequado, e a exposição ao congelamento atinge especialmente vacinas adsorvidas inativadas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-13"
+          ]
+        },
+        {
+          "statement": "Uma criança de 15 meses chega à sala de vacina com quadro de coriza e febre de 37,6 °C, em uso de amoxicilina por otite, e com atraso vacinal. A mãe teme que a vacinação seja contraindicada. Analise as afirmativas a seguir.\n\nI. Doença febril leve e uso de antibiótico não constituem contraindicação à vacinação e não justificam adiamento.\nII. A situação de atraso vacinal deve ser resolvida com aplicação simultânea das vacinas indicadas para a idade, conforme o calendário e as orientações de intervalo.\nIII. A presença de qualquer elevação de temperatura corporal contraindica a administração de vacinas de agentes vivos atenuados.\n\nAssinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "I, II e III",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "apenas I e III",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "apenas I e II",
+              "is_correct": true
+            },
+            {
+              "position": 4,
+              "body": "apenas I",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "apenas II e III",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Doença leve, com ou sem febre baixa, e uso de antibiótico são falsas contraindicações (I); a oportunidade deve ser aproveitada para a atualização do calendário, com aplicação simultânea quando indicada (II). O item III é falso: o que recomenda adiamento é doença febril grave ou moderada, não qualquer elevação de temperatura.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-13"
+          ]
+        },
+        {
+          "statement": "Um usuário de 30 anos, em tratamento imunossupressor por doença autoimune, procura a unidade para atualizar a caderneta. A equipe avalia quais imunobiológicos podem ser administrados. Considerando as contraindicações gerais, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "Todas as vacinas estão contraindicadas em pessoas em uso de imunossupressores, inclusive as inativadas.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "A contraindicação a vacinas de agentes vivos atenuados aplica-se apenas a gestantes, não a imunodeprimidos.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "A condição clínica é irrelevante para a decisão, bastando observar a idade prevista no calendário.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "As vacinas de agentes vivos atenuados são, em regra, contraindicadas em imunodeprimidos, enquanto as inativadas podem ser administradas, com avaliação da resposta imunológica esperada.",
+              "is_correct": true
+            },
+            {
+              "position": 5,
+              "body": "As vacinas de agentes vivos atenuados são preferíveis nesse caso, por induzirem resposta mais robusta.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A regra geral é a contraindicação de vacinas de agentes vivos atenuados em imunodeprimidos, pelo risco de doença vacinal, mantendo-se a indicação das inativadas, ainda que a resposta possa ser reduzida. A contraindicação aos agentes vivos atenuados alcança também a gestação, mas não se restringe a ela.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-13"
+          ]
+        },
+        {
+          "statement": "Ao aplicar a vacina BCG em recém-nascido, a técnica pergunta à enfermeira sobre via, dose e local de aplicação, e sobre a orientação a ser dada à família quanto à evolução esperada da lesão vacinal. Considerando a técnica de administração da BCG, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "A via é intramuscular, no vasto lateral da coxa, devendo a família ser orientada a comprimir o local em caso de secreção.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "A aplicação deve ser precedida de antissepsia com álcool no local e cobertura oclusiva por sete dias.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "A via é intradérmica, mas a evolução com pústula caracteriza evento adverso grave de notificação imediata.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A via é subcutânea, na região escapular, e qualquer secreção local indica infecção secundária a ser tratada com antibiótico tópico.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A via é intradérmica, na inserção inferior do músculo deltoide do braço direito, e a evolução com nódulo, pústula, crosta e cicatriz é esperada, não exigindo cobertura nem uso de antissépticos no local.",
+              "is_correct": true
+            }
+          ],
+          "explanation": "A BCG é aplicada por via intradérmica, na inserção inferior do deltoide direito. A evolução local por nódulo, pústula, crosta e cicatriz é a resposta esperada e não deve ser coberta, comprimida nem tratada com antissépticos ou antibióticos tópicos — orientar a família sobre isso previne condutas que prejudicam a lesão vacinal.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-13"
+          ]
         }
       ]
     },
@@ -171,15 +693,37 @@
         {
           "statement": "Durante visita domiciliar, o enfermeiro encontra uma pessoa idosa sozinha, com dispneia intensa, confusão recente e medicamentos espalhados sem identificação. Qual prioridade deve orientar a conduta?",
           "options": [
-            {"position": 1, "body": "Organizar primeiro todos os medicamentos antes de avaliar o estado clínico.", "is_correct": false},
-            {"position": 2, "body": "Avaliar rapidamente a gravidade, iniciar medidas cabíveis, acionar suporte de urgência quando indicado e depois estruturar o seguimento e a conciliação do cuidado.", "is_correct": true},
-            {"position": 3, "body": "Concluir a visita educativa e reavaliar na semana seguinte.", "is_correct": false},
-            {"position": 4, "body": "Retirar todos os medicamentos do domicílio sem consentimento.", "is_correct": false},
-            {"position": 5, "body": "Registrar apenas as condições ambientais porque a visita ocorreu fora da unidade.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Organizar primeiro todos os medicamentos antes de avaliar o estado clínico.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Avaliar rapidamente a gravidade, iniciar medidas cabíveis, acionar suporte de urgência quando indicado e depois estruturar o seguimento e a conciliação do cuidado.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Concluir a visita educativa e reavaliar na semana seguinte.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Retirar todos os medicamentos do domicílio sem consentimento.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Registrar apenas as condições ambientais porque a visita ocorreu fora da unidade.",
+              "is_correct": false
+            }
           ],
           "explanation": "Sinais de possível instabilidade têm precedência sobre tarefas programadas. Após proteger a pessoa e articular o atendimento necessário, a equipe organiza continuidade, conciliação e rede de apoio.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-14"]
+          "topic_keys": [
+            "edital-14"
+          ]
         }
       ]
     },
@@ -190,15 +734,37 @@
         {
           "statement": "Uma atividade sobre uso correto de medicamentos teve grande presença, mas avaliação posterior mostrou que a maioria não conseguiu explicar as orientações principais. O que melhor qualifica a próxima ação?",
           "options": [
-            {"position": 1, "body": "Repetir a mesma palestra, pois presença elevada comprova aprendizagem.", "is_correct": false},
-            {"position": 2, "body": "Rever objetivos, linguagem e método, incorporar participação e verificar compreensão por estratégias de retorno ou demonstração.", "is_correct": true},
-            {"position": 3, "body": "Eliminar a avaliação para evitar resultado desfavorável.", "is_correct": false},
-            {"position": 4, "body": "Aumentar a quantidade de termos técnicos para tornar o conteúdo mais completo.", "is_correct": false},
-            {"position": 5, "body": "Substituir toda interação por entrega de folhetos sem adaptação ao público.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Repetir a mesma palestra, pois presença elevada comprova aprendizagem.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Rever objetivos, linguagem e método, incorporar participação e verificar compreensão por estratégias de retorno ou demonstração.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Eliminar a avaliação para evitar resultado desfavorável.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Aumentar a quantidade de termos técnicos para tornar o conteúdo mais completo.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Substituir toda interação por entrega de folhetos sem adaptação ao público.",
+              "is_correct": false
+            }
           ],
           "explanation": "Presença é indicador de processo, não de aprendizagem. Educação em saúde deve ser dialogada, adequada ao público e avaliada quanto à compreensão e possibilidade de aplicação.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-15"]
+          "topic_keys": [
+            "edital-15"
+          ]
         }
       ]
     },
@@ -209,15 +775,37 @@
         {
           "statement": "Uma lista de faltosos inclui pessoa que deixou de comparecer porque passou a trabalhar em horário incompatível com o funcionamento da unidade. Qual resposta representa busca ativa qualificada?",
           "options": [
-            {"position": 1, "body": "Telefonar repetidamente até que a pessoa compareça no horário padrão.", "is_correct": false},
-            {"position": 2, "body": "Avaliar risco e motivo da ausência, pactuar alternativa viável de acesso e acompanhar se o cuidado necessário foi efetivamente retomado.", "is_correct": true},
-            {"position": 3, "body": "Classificar automaticamente a pessoa como não aderente.", "is_correct": false},
-            {"position": 4, "body": "Compartilhar o diagnóstico com o empregador para justificar a falta.", "is_correct": false},
-            {"position": 5, "body": "Excluir o usuário da população acompanhada após duas ausências.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Telefonar repetidamente até que a pessoa compareça no horário padrão.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Avaliar risco e motivo da ausência, pactuar alternativa viável de acesso e acompanhar se o cuidado necessário foi efetivamente retomado.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Classificar automaticamente a pessoa como não aderente.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Compartilhar o diagnóstico com o empregador para justificar a falta.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Excluir o usuário da população acompanhada após duas ausências.",
+              "is_correct": false
+            }
           ],
           "explanation": "Busca ativa efetiva considera risco, barreiras e desfecho assistencial. O objetivo é recuperar continuidade com respeito à privacidade e às condições concretas de vida.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-16"]
+          "topic_keys": [
+            "edital-16"
+          ]
         }
       ]
     },
@@ -228,15 +816,37 @@
         {
           "statement": "Após perceber que registrou um procedimento no prontuário eletrônico do paciente errado, o enfermeiro identifica que o sistema não permite apagar definitivamente a anotação. A conduta adequada é:",
           "options": [
-            {"position": 1, "body": "Deixar a informação incorreta para não chamar atenção ao erro.", "is_correct": false},
-            {"position": 2, "body": "Utilizar o mecanismo institucional de retificação, preservando autoria e trilha de auditoria, e garantir o registro correto no prontuário devido.", "is_correct": true},
-            {"position": 3, "body": "Solicitar a outro profissional que sobrescreva o registro com sua senha.", "is_correct": false},
-            {"position": 4, "body": "Criar nova anotação sem indicar que se trata de correção.", "is_correct": false},
-            {"position": 5, "body": "Imprimir o prontuário e rasurar manualmente o documento.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Deixar a informação incorreta para não chamar atenção ao erro.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Utilizar o mecanismo institucional de retificação, preservando autoria e trilha de auditoria, e garantir o registro correto no prontuário devido.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Solicitar a outro profissional que sobrescreva o registro com sua senha.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Criar nova anotação sem indicar que se trata de correção.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Imprimir o prontuário e rasurar manualmente o documento.",
+              "is_correct": false
+            }
           ],
           "explanation": "Correções em registro clínico devem ser rastreáveis, preservar histórico e autoria e não criar ocultação do evento original.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-17"]
+          "topic_keys": [
+            "edital-17"
+          ]
         }
       ]
     },
@@ -247,15 +857,37 @@
         {
           "statement": "A unidade identifica repetidas perdas de materiais por vencimento, apesar de não haver excesso aparente em uma única compra. Qual análise é mais útil?",
           "options": [
-            {"position": 1, "body": "Verificar apenas o último pedido realizado.", "is_correct": false},
-            {"position": 2, "body": "Examinar padrão de consumo, níveis de estoque, distribuição, reposição, validade e organização física para localizar a causa das perdas.", "is_correct": true},
-            {"position": 3, "body": "Misturar itens vencidos aos válidos até o próximo inventário.", "is_correct": false},
-            {"position": 4, "body": "Aumentar indiscriminadamente o estoque de segurança.", "is_correct": false},
-            {"position": 5, "body": "Retirar etiquetas de validade para facilitar o rodízio.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Verificar apenas o último pedido realizado.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Examinar padrão de consumo, níveis de estoque, distribuição, reposição, validade e organização física para localizar a causa das perdas.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Misturar itens vencidos aos válidos até o próximo inventário.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Aumentar indiscriminadamente o estoque de segurança.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Retirar etiquetas de validade para facilitar o rodízio.",
+              "is_correct": false
+            }
           ],
           "explanation": "Perdas recorrentes exigem análise do processo completo de gestão de estoque. Validade, consumo, reposição e organização precisam ser conectados para identificar a causa real.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-18"]
+          "topic_keys": [
+            "edital-18"
+          ]
         }
       ]
     },
@@ -266,15 +898,37 @@
         {
           "statement": "Após campanha de rastreamento, a equipe contabiliza grande número de participantes, mas não sabe quantas pessoas com resultado alterado chegaram ao cuidado indicado. Qual melhoria é mais importante?",
           "options": [
-            {"position": 1, "body": "Usar somente o número de participantes como indicador de sucesso.", "is_correct": false},
-            {"position": 2, "body": "Vincular a ação a indicadores de seguimento e desfecho, acompanhando encaminhamentos, pendências e continuidade do cuidado.", "is_correct": true},
-            {"position": 3, "body": "Evitar registrar resultados alterados para reduzir demanda futura.", "is_correct": false},
-            {"position": 4, "body": "Repetir a campanha sem revisar o fluxo pós-atividade.", "is_correct": false},
-            {"position": 5, "body": "Considerar a campanha encerrada no momento da coleta.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Usar somente o número de participantes como indicador de sucesso.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Vincular a ação a indicadores de seguimento e desfecho, acompanhando encaminhamentos, pendências e continuidade do cuidado.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Evitar registrar resultados alterados para reduzir demanda futura.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Repetir a campanha sem revisar o fluxo pós-atividade.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Considerar a campanha encerrada no momento da coleta.",
+              "is_correct": false
+            }
           ],
           "explanation": "Ação coletiva efetiva não termina na captação. Indicadores de continuidade e desfecho mostram se pessoas que necessitavam de cuidado realmente o receberam.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-19"]
+          "topic_keys": [
+            "edital-19"
+          ]
         }
       ]
     },
@@ -285,15 +939,37 @@
         {
           "statement": "Em reunião de equipe, dois profissionais propõem orientações incompatíveis para a mesma família e cada um pretende registrar apenas seu próprio plano. Qual resposta melhor expressa trabalho multiprofissional integrado?",
           "options": [
-            {"position": 1, "body": "Manter orientações distintas e deixar a família escolher qual seguir.", "is_correct": false},
-            {"position": 2, "body": "Discutir evidências, competências e objetivos comuns, pactuar um plano coerente, definir responsabilidades e comunicar a decisão à família.", "is_correct": true},
-            {"position": 3, "body": "Transferir toda a decisão ao profissional com maior tempo de serviço.", "is_correct": false},
-            {"position": 4, "body": "Evitar registrar divergências mesmo quando influenciam o cuidado.", "is_correct": false},
-            {"position": 5, "body": "Dividir o caso por profissão e impedir qualquer compartilhamento de informações relevantes.", "is_correct": false}
+            {
+              "position": 1,
+              "body": "Manter orientações distintas e deixar a família escolher qual seguir.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Discutir evidências, competências e objetivos comuns, pactuar um plano coerente, definir responsabilidades e comunicar a decisão à família.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Transferir toda a decisão ao profissional com maior tempo de serviço.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Evitar registrar divergências mesmo quando influenciam o cuidado.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Dividir o caso por profissão e impedir qualquer compartilhamento de informações relevantes.",
+              "is_correct": false
+            }
           ],
           "explanation": "Integração multiprofissional exige objetivos comuns, comunicação, respeito às competências e responsabilização compartilhada, produzindo um plano compreensível e contínuo.",
           "difficulty": "DIFICIL",
-          "topic_keys": ["edital-20"]
+          "topic_keys": [
+            "edital-20"
+          ]
         }
       ]
     }

@@ -281,14 +281,31 @@ não crescimento.
 4. Rode as travas da seção 8;
 5. Confirme que nenhuma contagem caiu (seção 9.4).
 
-**ACE, Farmacêutico ou Técnico:** edite `content/module-source/<curso>/<arquivo>.json`.
-Saiba que o manifesto **não será reescrito** enquanto o curso estiver congelado —
-para que o conteúdo chegue ao manifesto é preciso decidir uma das saídas da seção 11.
+**ACE, Farmacêutico ou Técnico:** depende do que você está acrescentando.
 
-**Professor I:** edite o bank correspondente em `content/professor-i/` (`portugues-`,
-`legislacao-`, `profissionais-` ou `pedagogicos-bank.json`). O gerador monta as
-questões a partir de `truths`, `myths` e `igeduc_focus` de cada aula, exigindo no
-mínimo 5 verdadeiras e 5 falsas. Não edite o staging do Professor I: ele é sobrescrito.
+- **Questões novas chegam ao manifesto mesmo com o curso congelado.** Escreva-as em
+  `content/question-expansion-authored/` (seção 9.5) — `apply-authored-question-expansion.mjs`
+  insere direto no manifesto e não depende do builder.
+- **Teoria de aula (`content_markdown`) não chega.** Editar
+  `content/module-source/<curso>/<arquivo>.json` mantém a fonte em dia, mas o manifesto
+  **não será reescrito** enquanto o curso estiver congelado; para isso é preciso decidir
+  uma das saídas da seção 11.
+
+**Professor I:** há três caminhos, com finalidades distintas.
+
+- **Questão inédita nova:** use `content/question-expansion-authored/professor-*.json`
+  (seção 9.5). É o caminho normal.
+- **Teoria e base generativa:** edite o bank correspondente em `content/professor-i/`
+  (`portugues-`, `legislacao-`, `profissionais-` ou `pedagogicos-bank.json`). O gerador
+  monta as questões a partir de `truths`, `myths` e `igeduc_focus` de cada aula,
+  exigindo no mínimo 5 verdadeiras e 5 falsas. Não edite o staging do Professor I: ele
+  é sobrescrito.
+- **`content/professor-i/official-questions-additive.json` não serve para questão
+  inédita.** Sua política é `official_questions_only: true`, e
+  `apply-professor-i-official-additions.mjs` exige `source_type` oficial
+  (`OFICIAL_IGEDUC` ou `OFICIAL_OUTRA_BANCA`) com `board`, `exam_title`,
+  `organization`, `exam_year`, `question_ref` e `source_url` preenchidos. É o canal de
+  questão oficial com fonte verificável, não de autoria própria.
 
 ### 9.2. Criar uma aula nova (tópico novo do edital)
 
@@ -330,12 +347,15 @@ Pisos atuais, que **nunca** podem baixar:
 
 | Curso | Piso |
 |---|---:|
-| ACS | 1023 |
-| Enfermeiro | 923 |
-| Professor I | 858 |
+| ACS | 1039 |
+| Enfermeiro | 1003 |
+| Professor I | 922 |
 | ACE | 832 |
 | Técnico | 767 |
 | Farmacêutico | 624 |
+
+Atualize esta tabela sempre que um lote novo entrar — o piso é o total **depois** do
+lote, não antes.
 
 E, contra o commit anterior, nenhum enunciado pode desaparecer:
 
@@ -352,6 +372,60 @@ PY
 ```
 
 ---
+
+### 9.5. Escrever no canal autoral (`question-expansion-authored/`)
+
+É o canal de maior alcance: chega aos **seis** cursos, inclusive ACE, Farmacêutico e
+Técnico, cujos manifestos estão congelados. Use-o para toda questão inédita nova.
+
+Um arquivo por par (curso, disciplina), com esta forma:
+
+```json
+{
+  "version": 1,
+  "course_slug": "enfermeiro-trindade-pe-2026",
+  "subject_title": "Saúde Pública",
+  "batches": [
+    {
+      "topic_title": "Vigilância epidemiológica",
+      "required_new_hard_questions": 8,
+      "questions": [
+        {
+          "statement": "...",
+          "options": [{ "position": 1, "body": "...", "is_correct": false }],
+          "explanation": "...",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-14"]
+        }
+      ]
+    }
+  ]
+}
+```
+
+Regras que o aplicador impõe, cada uma capaz de abortar a aplicação:
+
+- `subject_title` e `topic_title` precisam bater (por normalização) com a disciplina e
+  com o **tópico raiz** do manifesto — descubra os títulos exatos lendo o manifesto, não
+  o edital;
+- **um lote por tópico.** Para acrescentar questões a um tópico que já tem lote,
+  **estenda o array `questions` do lote existente** e atualize
+  `required_new_hard_questions` para o novo total. Dois lotes para o mesmo tópico são
+  rejeitados;
+- toda questão precisa ser `DIFICIL`, com exatamente 5 alternativas de corpos distintos
+  (após normalização) e gabarito único;
+- `topic_keys[0]` precisa resolver para o mesmo tópico raiz do lote;
+- não preencha `source`: o aplicador sobrescreve com o marcador
+  `[EXPANSAO_DIFICIL_30] [AUTORIA_CURADA]`.
+
+**O comportamento que mais surpreende:** ao aplicar um lote, o aplicador **remove todas
+as questões marcadas daquele tópico** e insere as do lote. Questão de baseline (sem
+marcador) nunca é tocada — mas questão autoral anterior que você não repetir no lote
+**desaparece sem aviso**. Daí a regra de estender o lote em vez de substituí-lo.
+
+Calibre o lote por `docs/igeduc-question-calibration.md` e rode o verificador de lote
+que está na seção "Como validar um lote novo" daquele documento — inclusive a conferência
+de distribuição do gabarito entre A e E.
 
 ## 10. Levar à produção
 
@@ -456,12 +530,19 @@ passo 1 é o caminho de volta.
 
 ## 11. Pendências conhecidas
 
-1. **ACE e Técnico não recebem conteúdo novo no manifesto.** São congelados por
-   `question-expansion-baseline.json`. Saídas possíveis: (a) permitir rebuild
-   controlado desses cursos e reaplicar a camada autoral por cima; (b) migrar a camada
-   aditiva para o formato de `question-expansion-authored/`; (c) eliminar a duplicação
-   `module-source` e fazer os três lerem `content/staging/`. A (c) é a que resolve a
-   causa raiz.
+1. **ACE, Farmacêutico e Técnico não recebem teoria nova no manifesto.** São
+   congelados por `question-expansion-baseline.json`, e o builder apenas valida seus
+   manifestos em vez de reconstruí-los.
+
+   **Questões já não são afetadas:** a saída (b) — escrever pelo formato de
+   `content/question-expansion-authored/` — foi verificada e funciona, porque
+   `apply-authored-question-expansion.mjs` grava direto no manifesto, sem passar pelo
+   builder. O que continua bloqueado é **`content_markdown` de aula**, que só é
+   reescrito por rebuild.
+
+   Saídas para a parte que resta: (a) permitir rebuild controlado desses cursos e
+   reaplicar a camada autoral por cima; (c) eliminar a duplicação `module-source` e
+   fazer os três lerem `content/staging/`. A (c) é a que resolve a causa raiz.
 
 2. **`exam_weight_percent` guarda a proporção de questões, não o peso na nota.**
    Gravamos 20/20/30/30 (10/10/15/15 de 50 questões). O item 3.1.5 do edital define
