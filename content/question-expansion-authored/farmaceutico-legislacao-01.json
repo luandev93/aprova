@@ -118,15 +118,15 @@
       "required_new_hard_questions": 2,
       "questions": [
         {
-          "statement": "Considere as afirmações sobre a Lei nº 8.142/1990: I. O Conselho de Saúde é permanente e deliberativo. II. A Conferência de Saúde deve avaliar a situação de saúde e propor diretrizes. III. A representação dos usuários é paritária em relação ao conjunto dos demais segmentos. Está correto o que se afirma em:",
+          "statement": "Em determinado município, o Conselho de Saúde funciona de modo contínuo e delibera sobre a política sanitária. Periodicamente, uma Conferência examina o quadro de saúde e formula orientações gerais, e os usuários ocupam número de assentos equivalente à soma das demais representações. À luz da Lei nº 8.142/1990, qual conclusão é correta?",
           "options": [
-            {"position": 1, "body": "I, II e III.", "is_correct": true},
-            {"position": 2, "body": "I, apenas.", "is_correct": false},
-            {"position": 3, "body": "II, apenas.", "is_correct": false},
-            {"position": 4, "body": "I e II, apenas.", "is_correct": false},
-            {"position": 5, "body": "II e III, apenas.", "is_correct": false}
+            {"position": 1, "body": "O desenho descrito é compatível com as atribuições das duas instâncias e com a regra de equilíbrio da representação dos usuários prevista em lei.", "is_correct": true},
+            {"position": 2, "body": "O Conselho deveria existir apenas nos períodos em que a Conferência estivesse reunida.", "is_correct": false},
+            {"position": 3, "body": "A Conferência substitui o Conselho e assume suas deliberações cotidianas.", "is_correct": false},
+            {"position": 4, "body": "Os usuários devem ocupar menos assentos que o conjunto dos demais segmentos.", "is_correct": false},
+            {"position": 5, "body": "O Conselho pode ser apenas consultivo, sem participação no acompanhamento da política de saúde.", "is_correct": false}
           ],
-          "explanation": "As três proposições correspondem à estrutura legal de participação social: Conselho permanente e deliberativo, Conferência com função avaliativa/propositiva e representação paritária dos usuários em relação aos demais segmentos.",
+          "explanation": "A Lei nº 8.142/1990 prevê Conselho de Saúde com atuação contínua e função deliberativa, Conferência periódica voltada ao exame da situação sanitária e à formulação de diretrizes, além de paridade da representação dos usuários em relação ao conjunto dos demais segmentos.",
           "difficulty": "DIFICIL",
           "topic_keys": ["edital-02"]
         },
