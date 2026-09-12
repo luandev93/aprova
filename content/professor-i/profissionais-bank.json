@@ -1,0 +1,574 @@
+{
+  "version": 1,
+  "role": "Professor I dos Anos Iniciais (1º ao 5º Ano)",
+  "subject": "Conhecimentos Profissionais",
+  "generation_policy": {
+    "questions_per_topic": 10,
+    "minimum_questions_per_lesson": 10,
+    "source_type": "INEDITA_APROVA_VALIDADA",
+    "style": "IGEDUC",
+    "rule": "Cada aula deve gerar no mínimo 10 questões estritamente ligadas ao tópico do edital. As questões inéditas devem reproduzir o padrão de raciocínio e de distratores observado em provas oficiais IGEDUC, sem serem classificadas como oficiais."
+  },
+  "lessons": [
+    {
+      "topic_position": 1,
+      "title": "Planejamento das atividades pedagógicas para os anos iniciais",
+      "summary": "Planejamento intencional para turmas do 1º ao 5º ano, articulando objetivos de aprendizagem, conhecimentos prévios, atividades, recursos, tempo, intervenções e avaliação.",
+      "core_points": [
+        "O planejamento parte de objetivos claros e do diagnóstico da turma, não de uma lista isolada de tarefas.",
+        "Objetivos, conteúdos, metodologias, recursos e avaliação devem manter coerência entre si.",
+        "Sequências didáticas organizam atividades encadeadas com progressão e retomadas.",
+        "O planejamento é flexível e pode ser revisto a partir das evidências de aprendizagem.",
+        "Nos anos iniciais, diferentes áreas podem ser articuladas sem apagar seus objetivos específicos."
+      ],
+      "igeduc_focus": ["coerência entre objetivos, atividades e avaliação", "sequência didática", "planejamento flexível"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q34", "Pão de Açúcar/AL 2026 — Professor — Q41", "Pão de Açúcar/AL 2026 — Professor — Q60"],
+      "truths": [
+        "Um planejamento consistente relaciona objetivos de aprendizagem, atividades propostas e formas de avaliação.",
+        "Conhecimentos prévios e resultados diagnósticos podem orientar a escolha das intervenções pedagógicas.",
+        "A sequência didática pressupõe encadeamento e progressão entre atividades voltadas a um objetivo de aprendizagem.",
+        "Replanejar a aula diante de evidências de dificuldade dos estudantes é compatível com a intencionalidade pedagógica.",
+        "Planejamento não elimina a autonomia docente; organiza decisões pedagógicas de modo fundamentado."
+      ],
+      "myths": [
+        "Planejar significa cumprir rigidamente todas as atividades previstas, mesmo quando a turma demonstra não ter compreendido o conteúdo.",
+        "O planejamento deve começar pela escolha de exercícios, deixando objetivos e avaliação para o final.",
+        "Uma sequência didática é apenas um conjunto de atividades independentes reunidas no mesmo dia.",
+        "A avaliação não deve interferir no planejamento porque serve exclusivamente para atribuir notas.",
+        "Nos anos iniciais, o planejamento adequado dispensa considerar diferenças de ritmo e conhecimentos prévios."
+      ]
+    },
+    {
+      "topic_position": 2,
+      "title": "Organização da rotina diária em sala de aula",
+      "summary": "Estruturação do tempo, dos espaços, das transições e das atividades cotidianas de forma previsível, flexível e pedagogicamente intencional.",
+      "core_points": [
+        "Rotina favorece previsibilidade, autonomia e melhor uso do tempo escolar.",
+        "Momentos de acolhida, explicação, trabalho individual ou coletivo, intervalos e fechamento podem ser organizados com intencionalidade.",
+        "A rotina deve equilibrar estabilidade e flexibilidade.",
+        "Transições bem planejadas reduzem dispersão e tempo ocioso.",
+        "Organização de espaço e materiais integra a gestão pedagógica da sala."
+      ],
+      "igeduc_focus": ["tempo e espaço", "previsibilidade com flexibilidade", "gestão das transições"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q36"],
+      "truths": [
+        "Uma rotina conhecida pelos estudantes pode favorecer autonomia e participação.",
+        "A organização do tempo deve considerar duração e complexidade das atividades e necessidades da turma.",
+        "Rotina pedagógica pode ser ajustada quando uma situação de aprendizagem exige mais tempo ou outra estratégia.",
+        "Planejar transições entre atividades ajuda a diminuir períodos improdutivos e desorganização.",
+        "A disposição do espaço pode ser alterada conforme a finalidade da atividade, como trabalho individual, em duplas ou em grupos."
+      ],
+      "myths": [
+        "Uma boa rotina é imutável e deve ser cumprida no mesmo formato independentemente da situação da turma.",
+        "A organização do espaço físico é apenas questão estética e não interfere nas interações pedagógicas.",
+        "Quanto mais tempo o professor fala, mais organizada é necessariamente a rotina escolar.",
+        "Transições entre atividades não precisam ser planejadas porque não fazem parte do tempo pedagógico.",
+        "Autonomia dos estudantes exige ausência de combinados e de previsibilidade na rotina."
+      ]
+    },
+    {
+      "topic_position": 3,
+      "title": "Alfabetização e desenvolvimento da leitura e da escrita",
+      "summary": "Ensino do sistema de escrita alfabética articulado às práticas sociais de leitura e escrita, com intervenções adequadas às hipóteses e aos conhecimentos dos estudantes.",
+      "core_points": [
+        "Alfabetização envolve apropriação do sistema de escrita alfabética e desenvolvimento de leitura e produção escrita.",
+        "Letramento amplia o uso competente da leitura e da escrita em práticas sociais significativas.",
+        "Consciência fonológica pode apoiar a compreensão das relações entre fala e escrita.",
+        "Contato com textos reais e variados deve coexistir com reflexão sistemática sobre o sistema de escrita.",
+        "Erros e hipóteses dos estudantes fornecem evidências para intervenção pedagógica."
+      ],
+      "igeduc_focus": ["alfabetização e letramento", "sistema de escrita alfabética", "hipóteses de escrita"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q31", "Pão de Açúcar/AL 2026 — Professor — Q39"],
+      "truths": [
+        "Alfabetizar implica promover a compreensão do funcionamento do sistema de escrita e ampliar práticas de leitura e produção textual.",
+        "A leitura pelo professor pode ampliar repertório e compreensão mesmo quando parte da turma ainda não lê com autonomia.",
+        "Produções espontâneas dos estudantes podem revelar hipóteses sobre a escrita e orientar intervenções.",
+        "Atividades de consciência fonológica podem contribuir para a reflexão sobre segmentos sonoros da fala.",
+        "A aprendizagem da escrita ganha sentido quando vinculada também a gêneros e situações reais de comunicação."
+      ],
+      "myths": [
+        "O estudante só deve ter contato com textos completos depois de dominar todas as correspondências entre letras e sons.",
+        "Alfabetização e letramento são processos incompatíveis e devem ocorrer em etapas totalmente separadas.",
+        "Erros de escrita devem apenas ser apagados, pois não oferecem informações sobre o pensamento do estudante.",
+        "A memorização do nome das letras, isoladamente, garante compreensão do sistema de escrita alfabética.",
+        "Nos anos iniciais, leitura e escrita devem ser trabalhadas exclusivamente por cópia e repetição."
+      ]
+    },
+    {
+      "topic_position": 4,
+      "title": "Desenvolvimento da compreensão e interpretação de textos",
+      "summary": "Formação de leitores capazes de localizar informações, inferir sentidos, relacionar partes do texto, reconhecer finalidade, posicionamento e efeitos de sentido.",
+      "core_points": [
+        "Compreensão textual mobiliza informações explícitas e inferências.",
+        "Estratégias antes, durante e depois da leitura ajudam a construir sentidos.",
+        "Título, imagens, suporte, autoria e gênero podem orientar expectativas de leitura.",
+        "Inferência precisa ser sustentada por pistas textuais e conhecimento de mundo pertinente.",
+        "Releitura e discussão de interpretações fortalecem monitoramento da compreensão."
+      ],
+      "igeduc_focus": ["informação explícita versus inferência", "finalidade e gênero", "pistas textuais"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q31"],
+      "truths": [
+        "Interpretar um texto envolve articular informações explícitas com inferências sustentadas por pistas do próprio texto.",
+        "Antecipar o assunto a partir de título, imagens e gênero pode ser estratégia legítima antes da leitura.",
+        "Perguntas de leitura podem exigir localização, inferência, comparação e avaliação de informações.",
+        "A releitura é uma estratégia útil quando o leitor percebe quebra de compreensão.",
+        "Conhecer a finalidade comunicativa do gênero contribui para compreender escolhas de linguagem do texto."
+      ],
+      "myths": [
+        "Toda interpretação é igualmente válida, mesmo quando contradiz informações explícitas do texto.",
+        "Compreensão leitora se reduz à capacidade de pronunciar corretamente todas as palavras.",
+        "Inferir significa inventar uma informação sem apoio em pistas textuais.",
+        "O gênero textual não interfere na forma como o leitor constrói expectativas de sentido.",
+        "Reler um trecho demonstra fracasso e deve ser evitado por leitores proficientes."
+      ]
+    },
+    {
+      "topic_position": 5,
+      "title": "Ensino da produção e organização de textos",
+      "summary": "Produção escrita como processo de planejamento, textualização, revisão e edição, considerando gênero, destinatário, finalidade, coerência e coesão.",
+      "core_points": [
+        "Escrever envolve planejar o que dizer, para quem e com qual finalidade.",
+        "Gênero e situação comunicativa orientam estrutura e escolhas linguísticas.",
+        "Revisão pode abranger conteúdo, organização, coesão, ortografia e pontuação.",
+        "Reescrita faz parte do processo de produção textual.",
+        "Critérios de avaliação devem ser conhecidos e compatíveis com os objetivos da proposta."
+      ],
+      "igeduc_focus": ["processo de escrita", "gênero e finalidade", "revisão e reescrita"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q31", "Pão de Açúcar/AL 2026 — Professor — Q39"],
+      "truths": [
+        "Uma proposta de produção textual deve explicitar ou tornar compreensíveis finalidade, gênero e possível destinatário.",
+        "Planejar, escrever, revisar e reescrever são etapas que podem compor o processo de produção textual.",
+        "Revisar um texto não se limita a corrigir ortografia; também pode envolver coerência, coesão e adequação ao gênero.",
+        "A leitura de bons modelos do gênero pode apoiar a produção dos estudantes sem transformar a atividade em simples cópia.",
+        "A devolutiva docente é mais formativa quando indica aspectos a manter e pontos concretos a melhorar."
+      ],
+      "myths": [
+        "A primeira versão de um texto deve ser considerada definitiva para preservar a espontaneidade do estudante.",
+        "Produção textual nos anos iniciais deve ser avaliada apenas pela quantidade de linhas escritas.",
+        "Reescrita é punição para textos com erros e não integra um processo normal de escrita.",
+        "O destinatário e a finalidade são irrelevantes quando a atividade ocorre dentro da escola.",
+        "Corrigir exclusivamente ortografia é suficiente para avaliar a qualidade global de qualquer texto."
+      ]
+    },
+    {
+      "topic_position": 6,
+      "title": "Desenvolvimento do raciocínio lógico e das habilidades matemáticas",
+      "summary": "Aprendizagem matemática baseada em compreensão de conceitos, resolução de problemas, argumentação, diferentes estratégias e uso criterioso de representações e materiais.",
+      "core_points": [
+        "Problemas devem mobilizar raciocínio, não apenas indicar mecanicamente a operação.",
+        "Diferentes estratégias de resolução podem ser comparadas e discutidas.",
+        "Cálculo mental, estimativa, algoritmos e materiais são recursos complementares.",
+        "Erro pode revelar estratégia de pensamento e orientar intervenção.",
+        "Comunicar como resolveu favorece argumentação e compreensão matemática."
+      ],
+      "igeduc_focus": ["resolução de problemas", "estratégias variadas", "construção do número"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q22", "Pão de Açúcar/AL 2026 — Professor — Q32"],
+      "truths": [
+        "Resolver problemas envolve compreender a situação, selecionar estratégias, executar procedimentos e verificar resultados.",
+        "Comparar estratégias de estudantes pode ampliar o repertório de raciocínio matemático da turma.",
+        "Materiais manipuláveis são úteis quando empregados para apoiar a construção de conceitos e representações.",
+        "Estimativa pode ser usada para antecipar a ordem de grandeza e avaliar a plausibilidade de uma resposta.",
+        "O professor pode explorar um erro de cálculo para identificar o raciocínio utilizado e planejar intervenção."
+      ],
+      "myths": [
+        "Todo problema matemático deve indicar explicitamente qual operação o estudante deve usar.",
+        "Existe uma única estratégia aceitável para resolver uma situação-problema nos anos iniciais.",
+        "Materiais concretos substituem a necessidade de representar e sistematizar ideias matemáticas.",
+        "O cálculo mental atrapalha a aprendizagem porque somente o algoritmo escrito desenvolve raciocínio.",
+        "Erros matemáticos devem ser apenas marcados como incorretos, sem análise do procedimento adotado."
+      ]
+    },
+    {
+      "topic_position": 7,
+      "title": "Utilização de jogos e atividades lúdicas no processo de aprendizagem",
+      "summary": "Uso pedagógico de jogos, brincadeiras e desafios com objetivos definidos, regras compreensíveis, participação ativa e mediação docente.",
+      "core_points": [
+        "Ludicidade pode favorecer engajamento, interação, imaginação e resolução de problemas.",
+        "Jogo pedagógico precisa estar relacionado a um objetivo de aprendizagem.",
+        "Mediação do professor ajuda a transformar experiência lúdica em reflexão e aprendizagem.",
+        "Regras podem desenvolver autorregulação, negociação e respeito ao outro.",
+        "Após o jogo, sistematizar estratégias e aprendizagens aumenta o valor pedagógico da atividade."
+      ],
+      "igeduc_focus": ["intencionalidade pedagógica", "jogo simbólico", "mediação docente"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q30"],
+      "truths": [
+        "Jogos podem ser utilizados como recurso de aprendizagem quando articulados a objetivos e intervenções pedagógicas.",
+        "A mediação docente durante e após um jogo pode provocar explicitação de estratégias e reflexão.",
+        "Brincadeiras e jogos podem favorecer interação social, imaginação e resolução de problemas.",
+        "O cumprimento e a negociação de regras podem contribuir para autonomia e convivência.",
+        "Uma atividade lúdica pode ser prazerosa e, ao mesmo tempo, cognitivamente desafiadora."
+      ],
+      "myths": [
+        "Para ser lúdica, a atividade deve ocorrer sem qualquer objetivo pedagógico definido.",
+        "Jogos devem ser usados somente como recompensa depois que o conteúdo já foi ensinado.",
+        "A presença de diversão impede que uma atividade produza aprendizagem sistemática.",
+        "O professor não deve intervir em jogos pedagógicos porque qualquer mediação elimina a autonomia dos estudantes.",
+        "Todo jogo é automaticamente adequado a qualquer turma e objetivo de aprendizagem."
+      ]
+    },
+    {
+      "topic_position": 8,
+      "title": "Preparação e aplicação de atividades de acordo com o nível de aprendizagem dos alunos",
+      "summary": "Planejamento de propostas desafiadoras e acessíveis a partir de avaliação diagnóstica, conhecimentos prévios e evidências de aprendizagem.",
+      "core_points": [
+        "Avaliação diagnóstica ajuda a identificar o que a turma já sabe e o que precisa aprender.",
+        "A mesma habilidade pode ser trabalhada com diferentes apoios e níveis de complexidade.",
+        "Desafio adequado evita tanto atividade inalcançável quanto tarefa sem exigência cognitiva.",
+        "Agrupamentos produtivos podem ser usados de forma temporária e flexível.",
+        "Acompanhamento contínuo permite ajustar intervenções."
+      ],
+      "igeduc_focus": ["diagnóstico", "desafio adequado", "agrupamentos flexíveis"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q33", "Pão de Açúcar/AL 2026 — Professor — Q36"],
+      "truths": [
+        "Conhecer o nível atual de aprendizagem ajuda o professor a selecionar desafios possíveis e produtivos.",
+        "A diferenciação pode alterar apoios, mediações ou complexidade sem abandonar o objetivo de aprendizagem.",
+        "Agrupamentos temporários podem ser reorganizados conforme a finalidade da atividade e as evidências de progresso.",
+        "Atividades excessivamente fáceis podem limitar avanços, enquanto propostas muito distantes do nível do estudante podem exigir apoios adicionais.",
+        "O acompanhamento durante a atividade permite intervir antes de uma avaliação final."
+      ],
+      "myths": [
+        "Adequar uma atividade ao nível da turma significa reduzir permanentemente os objetivos para os estudantes com dificuldade.",
+        "Todos os estudantes devem realizar exatamente a mesma tarefa, com os mesmos apoios e no mesmo tempo, para garantir equidade.",
+        "A avaliação diagnóstica serve principalmente para atribuir uma nota inicial.",
+        "Agrupamentos por desempenho devem ser fixos durante todo o ano letivo.",
+        "O professor só deve modificar uma atividade depois do encerramento do bimestre."
+      ]
+    },
+    {
+      "topic_position": 9,
+      "title": "Adaptação de atividades para diferentes ritmos e necessidades de aprendizagem",
+      "summary": "Adequação de estratégias, recursos, formas de participação e apoios para garantir acesso ao currículo, participação e aprendizagem, especialmente diante da diversidade da turma.",
+      "core_points": [
+        "Equidade pode exigir apoios diferentes para alcançar objetivos comuns de aprendizagem.",
+        "Adaptação deve partir de barreiras concretas observadas na participação e aprendizagem.",
+        "Recursos visuais, organizadores, tempo adicional, mediação e diferentes formas de resposta podem ampliar acesso.",
+        "A inclusão ocorre prioritariamente na classe comum com os apoios necessários.",
+        "Adaptação não deve resultar em exclusão sistemática do estudante das experiências da turma."
+      ],
+      "igeduc_focus": ["barreiras à aprendizagem", "apoios e acessibilidade", "equidade versus uniformidade"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q37", "Pão de Açúcar/AL 2026 — Professor — Q57"],
+      "truths": [
+        "Adaptar uma atividade pode envolver mudar recursos, mediação ou forma de resposta para remover barreiras de acesso.",
+        "Equidade educacional não exige que todos recebam exatamente o mesmo apoio.",
+        "A necessidade de adaptação deve ser acompanhada e revista conforme a resposta do estudante.",
+        "Diferentes ritmos de aprendizagem podem ser considerados sem rotular estudantes como incapazes.",
+        "A participação do estudante nas atividades da turma deve ser preservada sempre que possível com os apoios necessários."
+      ],
+      "myths": [
+        "Adaptação pedagógica significa sempre oferecer conteúdo mais simples e sem relação com o currículo da turma.",
+        "Equidade exige que todos os estudantes recebam o mesmo recurso e o mesmo tempo em qualquer situação.",
+        "O estudante com necessidade específica deve realizar atividades paralelas e isoladas em todas as aulas.",
+        "Depois de definida uma adaptação, ela não deve ser revista ao longo do ano.",
+        "Considerar ritmos diferentes impede que a turma trabalhe objetivos comuns de aprendizagem."
+      ]
+    },
+    {
+      "topic_position": 10,
+      "title": "Correção e acompanhamento das atividades escolares dos alunos",
+      "summary": "Correção como parte do processo formativo, produzindo devolutivas úteis, análise de erros, retomadas e acompanhamento contínuo do progresso.",
+      "core_points": [
+        "Corrigir é mais do que marcar certo e errado; envolve interpretar evidências de aprendizagem.",
+        "Feedback deve ser específico, compreensível e relacionado ao objetivo da tarefa.",
+        "Erros recorrentes ajudam a identificar necessidades de retomada.",
+        "Autocorreção e revisão orientada podem desenvolver autonomia.",
+        "Registros de acompanhamento permitem observar progressos ao longo do tempo."
+      ],
+      "igeduc_focus": ["feedback formativo", "erro como evidência", "retomada pedagógica"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q21", "Pão de Açúcar/AL 2026 — Professor — Q33"],
+      "truths": [
+        "Uma correção formativa indica ao estudante o que conseguiu realizar e o que precisa rever.",
+        "Erros recorrentes de vários estudantes podem sinalizar necessidade de reensino ou mudança de estratégia.",
+        "Permitir revisão após feedback pode transformar a correção em oportunidade de aprendizagem.",
+        "O acompanhamento deve considerar progresso ao longo do tempo, e não apenas um resultado isolado.",
+        "Critérios claros ajudam professor e estudante a compreender a qualidade esperada na atividade."
+      ],
+      "myths": [
+        "A correção mais eficiente é aquela que apenas informa a nota, sem indicar aspectos do desempenho.",
+        "Todo erro deve ser tratado como falta de atenção, independentemente do raciocínio apresentado.",
+        "Depois de corrigida uma atividade, não há finalidade pedagógica em retomá-la.",
+        "Feedback formativo deve se limitar a elogios genéricos para evitar frustração.",
+        "Uma única atividade é suficiente para definir de forma permanente o nível de aprendizagem do estudante."
+      ]
+    },
+    {
+      "topic_position": 11,
+      "title": "Elaboração e aplicação de avaliações da aprendizagem",
+      "summary": "Construção e uso de avaliações diagnósticas, formativas e somativas coerentes com objetivos, critérios e práticas de ensino.",
+      "core_points": [
+        "Avaliação diagnóstica identifica conhecimentos prévios e necessidades.",
+        "Avaliação formativa acompanha o processo e orienta intervenções.",
+        "Avaliação somativa sintetiza resultados em determinado momento.",
+        "Instrumentos variados ampliam as evidências sobre a aprendizagem.",
+        "Itens e tarefas devem avaliar o que foi efetivamente ensinado e os objetivos definidos."
+      ],
+      "igeduc_focus": ["diagnóstica versus formativa versus somativa", "coerência do instrumento", "uso pedagógico dos resultados"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q21", "Pão de Açúcar/AL 2026 — Professor — Q33", "Pão de Açúcar/AL 2026 — Professor — Q58"],
+      "truths": [
+        "A escolha do instrumento de avaliação deve estar relacionada aos objetivos de aprendizagem que se pretende verificar.",
+        "Avaliação formativa produz informações para ajustar ensino e aprendizagem durante o processo.",
+        "Portfólios, observações, produções e provas podem fornecer evidências complementares.",
+        "Critérios de correção previamente definidos favorecem maior consistência na análise das respostas.",
+        "Os resultados de uma avaliação podem orientar retomadas, intervenções e replanejamento."
+      ],
+      "myths": [
+        "Avaliação formativa ocorre apenas no fim do bimestre, quando são fechadas as notas.",
+        "Uma prova escrita é o único instrumento capaz de avaliar aprendizagem com validade pedagógica.",
+        "A função principal de qualquer avaliação é classificar os estudantes do melhor para o pior.",
+        "É adequado avaliar conteúdos e habilidades que não foram objeto de ensino ou de orientação prévia.",
+        "Depois de atribuída a nota, os resultados da avaliação não devem alterar o planejamento docente."
+      ]
+    },
+    {
+      "topic_position": 12,
+      "title": "Registro e acompanhamento do desenvolvimento individual dos alunos",
+      "summary": "Produção de registros objetivos e úteis sobre avanços, dificuldades, intervenções e respostas dos estudantes para apoiar decisões pedagógicas.",
+      "core_points": [
+        "Registros devem ser regulares, objetivos e vinculados a aspectos observáveis da aprendizagem.",
+        "Portfólios podem mostrar evolução de produções ao longo do tempo.",
+        "Anotações de observação ajudam a acompanhar processos que uma prova isolada não mostra.",
+        "Comparar o estudante com seu próprio percurso evita uso indevido de rótulos.",
+        "Registros devem respeitar confidencialidade e finalidade pedagógica."
+      ],
+      "igeduc_focus": ["portfólio", "observação sistemática", "evolução individual"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q21", "Pão de Açúcar/AL 2026 — Professor — Q33"],
+      "truths": [
+        "Registros sistemáticos permitem acompanhar mudanças no desempenho do estudante ao longo do tempo.",
+        "Um portfólio pode reunir evidências de diferentes momentos e favorecer análise de progresso.",
+        "A observação pedagógica é mais útil quando registra comportamentos ou produções concretas e sua relação com objetivos de aprendizagem.",
+        "Registros individuais podem apoiar reuniões pedagógicas e comunicação responsável com famílias.",
+        "O acompanhamento individual deve subsidiar intervenções e não apenas arquivar resultados."
+      ],
+      "myths": [
+        "Registro individual deve conter apenas a média bimestral, pois observações qualitativas não têm utilidade pedagógica.",
+        "Portfólio é apenas uma coleção de trabalhos escolhidos por aparência, sem necessidade de critérios.",
+        "Rótulos como preguiçoso ou fraco são adequados porque resumem objetivamente o desenvolvimento do estudante.",
+        "Acompanhamento individual significa comparar permanentemente cada aluno com o colega de melhor desempenho.",
+        "Os registros de aprendizagem não devem influenciar intervenções futuras para preservar a neutralidade docente."
+      ]
+    },
+    {
+      "topic_position": 13,
+      "title": "Utilização de materiais didáticos e recursos pedagógicos em sala de aula",
+      "summary": "Seleção e uso de livros, materiais manipuláveis, recursos visuais, digitais e outros suportes conforme objetivos, acessibilidade e contexto da turma.",
+      "core_points": [
+        "Recurso pedagógico é meio para atingir objetivos, não finalidade em si.",
+        "Adequação etária, clareza, acessibilidade e qualidade da informação devem orientar a escolha.",
+        "Materiais concretos precisam ser relacionados a representações e conceitos.",
+        "Tecnologias digitais requerem intencionalidade pedagógica e análise crítica.",
+        "O mesmo recurso pode ser usado de modos diferentes conforme a mediação proposta."
+      ],
+      "igeduc_focus": ["intencionalidade", "adequação do recurso", "tecnologia com mediação"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q40", "Pão de Açúcar/AL 2026 — Professor — Q48"],
+      "truths": [
+        "A seleção de um recurso deve considerar o objetivo de aprendizagem e as características da turma.",
+        "Materiais manipuláveis podem apoiar a aprendizagem quando articulados à reflexão e à representação conceitual.",
+        "Recursos digitais não dispensam mediação e critérios de qualidade da informação.",
+        "Um material acessível pode ampliar a participação de estudantes com diferentes necessidades.",
+        "Livro didático pode ser importante, mas não precisa ser a única fonte de situações de aprendizagem."
+      ],
+      "myths": [
+        "Quanto mais tecnológico for o recurso, maior será automaticamente a aprendizagem.",
+        "Materiais concretos garantem compreensão mesmo quando não há discussão ou sistematização dos conceitos.",
+        "O recurso pedagógico deve ser escolhido antes de definir o objetivo da aula.",
+        "Acessibilidade de materiais interessa somente ao estudante que possui laudo médico.",
+        "O livro didático deve ser seguido integralmente, mesmo quando não corresponde às necessidades observadas na turma."
+      ]
+    },
+    {
+      "topic_position": 14,
+      "title": "Organização do ambiente e dos materiais utilizados nas atividades escolares",
+      "summary": "Organização funcional, segura, acessível e flexível dos espaços e materiais para favorecer autonomia, interação e diferentes formas de trabalho.",
+      "core_points": [
+        "Materiais de uso frequente devem ter localização previsível e acesso adequado.",
+        "O espaço pode ser reorganizado conforme a dinâmica da atividade.",
+        "Segurança e circulação precisam ser consideradas na disposição da sala.",
+        "Ambiente alfabetizador expõe textos e referências com função pedagógica, não apenas decorativa.",
+        "Participação dos estudantes na organização pode desenvolver autonomia e responsabilidade."
+      ],
+      "igeduc_focus": ["espaço como elemento pedagógico", "autonomia", "segurança e acessibilidade"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q36"],
+      "truths": [
+        "A disposição do mobiliário pode variar de acordo com a proposta de interação e trabalho prevista para a aula.",
+        "Materiais organizados e acessíveis podem favorecer autonomia dos estudantes e reduzir interrupções.",
+        "A organização do ambiente deve considerar circulação, segurança e participação.",
+        "Cartazes e produções expostos são mais úteis quando têm função de consulta, memória ou comunicação para a turma.",
+        "Envolver os estudantes em combinados de conservação pode contribuir para responsabilidade coletiva."
+      ],
+      "myths": [
+        "A melhor organização da sala é sempre em fileiras, independentemente da atividade prevista.",
+        "Materiais pedagógicos devem permanecer fora do alcance dos estudantes para evitar perda de controle.",
+        "O ambiente escolar não interfere nas interações e, portanto, sua organização é exclusivamente administrativa.",
+        "Quanto mais informações visuais houver nas paredes, maior será necessariamente a aprendizagem.",
+        "A responsabilidade de conservar materiais é exclusivamente do professor e não deve envolver os estudantes."
+      ]
+    },
+    {
+      "topic_position": 15,
+      "title": "Desenvolvimento de atividades de leitura, escrita, matemática e conhecimentos gerais",
+      "summary": "Integração de práticas de linguagem, matemática, ciências humanas e da natureza em experiências significativas, preservando objetivos de aprendizagem de cada área.",
+      "core_points": [
+        "Integração curricular pode partir de problemas, temas, projetos ou gêneros sem dissolver conhecimentos específicos.",
+        "Leitura e escrita são práticas que atravessam várias áreas do conhecimento.",
+        "Matemática pode ser mobilizada em situações reais de medida, organização de dados e resolução de problemas.",
+        "Ciências e estudos sociais podem envolver observação, investigação, fontes e argumentação.",
+        "Atividades integradas precisam manter critérios de aprendizagem claros."
+      ],
+      "igeduc_focus": ["integração sem perda de especificidade", "leitura e matemática em contexto", "investigação"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q22", "Q23", "Q27", "Q28", "Q31"],
+      "truths": [
+        "Um projeto interdisciplinar pode articular áreas diferentes desde que mantenha objetivos de aprendizagem identificáveis.",
+        "Ler gráficos em uma investigação pode integrar competências de leitura e de matemática.",
+        "Produzir um relato de experimento mobiliza conhecimentos de linguagem e de ciências.",
+        "Problemas do cotidiano podem servir de contexto para matemática sem eliminar a necessidade de sistematizar conceitos.",
+        "Fontes, mapas, relatos e observações podem ser usados para construir conhecimentos sobre tempo, espaço e sociedade."
+      ],
+      "myths": [
+        "Interdisciplinaridade exige eliminar as diferenças entre as áreas do conhecimento.",
+        "Leitura e escrita pertencem somente à disciplina de Língua Portuguesa e não devem aparecer em outras áreas.",
+        "Contextualizar matemática significa dispensar conceitos e procedimentos matemáticos formais.",
+        "Atividades integradas podem ser avaliadas sem critérios porque envolvem muitas áreas simultaneamente.",
+        "Conhecimentos gerais nos anos iniciais devem se limitar à memorização de fatos e definições."
+      ]
+    },
+    {
+      "topic_position": 16,
+      "title": "Condução de atividades individuais, em duplas e em grupos",
+      "summary": "Escolha intencional de formas de agrupamento conforme objetivo, participação, interação e necessidade de acompanhamento.",
+      "core_points": [
+        "Trabalho individual permite observar autonomia e desempenho próprio.",
+        "Duplas podem favorecer troca de estratégias e cooperação.",
+        "Grupos exigem tarefa estruturada, responsabilidades e mediação.",
+        "Agrupamentos devem ser flexíveis e variar conforme objetivo.",
+        "Cooperação não significa que um estudante execute a tarefa pelos demais."
+      ],
+      "igeduc_focus": ["finalidade do agrupamento", "cooperação", "mediação"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q36"],
+      "truths": [
+        "A escolha entre atividade individual, em dupla ou em grupo deve considerar o objetivo pedagógico.",
+        "Agrupamentos heterogêneos podem favorecer troca de estratégias em determinadas tarefas.",
+        "Trabalho em grupo requer orientações e condições para participação de todos.",
+        "Atividade individual pode ser útil para observar procedimentos que o estudante realiza sem ajuda dos colegas.",
+        "Os agrupamentos podem mudar ao longo do processo, evitando rótulos fixos."
+      ],
+      "myths": [
+        "Toda atividade deve ser feita em grupo porque o trabalho individual é incompatível com aprendizagem significativa.",
+        "Formar grupos basta para garantir cooperação, mesmo sem tarefa comum ou responsabilidades claras.",
+        "Duplas devem ser permanentes durante todo o ano para evitar mudanças na dinâmica da turma.",
+        "No trabalho cooperativo, é adequado que o estudante mais rápido faça a maior parte da tarefa pelos colegas.",
+        "A forma de agrupamento é apenas questão disciplinar e não tem relação com o objetivo de aprendizagem."
+      ]
+    },
+    {
+      "topic_position": 17,
+      "title": "Manejo da rotina, da disciplina e da convivência em sala de aula",
+      "summary": "Construção de ambiente seguro e respeitoso por meio de combinados claros, prevenção de conflitos, autoridade pedagógica, diálogo e intervenções proporcionais.",
+      "core_points": [
+        "Regras de convivência devem ser claras, compreensíveis e coerentes.",
+        "Autoridade pedagógica não se confunde com autoritarismo.",
+        "Intervenções preventivas incluem rotina previsível, engajamento e organização do espaço.",
+        "Conflitos podem ser tratados com escuta, responsabilização e mediação.",
+        "Práticas humilhantes ou violentas são incompatíveis com ambiente educativo."
+      ],
+      "igeduc_focus": ["autoridade versus autoritarismo", "mediação de conflitos", "convivência democrática"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q29", "Q45", "Q50", "Q59"],
+      "truths": [
+        "Combinados claros e consistentes ajudam os estudantes a compreender expectativas de convivência.",
+        "A autoridade docente pode ser exercida com firmeza e respeito, sem humilhação.",
+        "Mediar um conflito inclui ouvir envolvidos, reconstruir fatos e buscar responsabilização e reparação adequadas.",
+        "A prevenção de indisciplina também depende de propostas pedagógicas organizadas e participação dos estudantes.",
+        "Consequências educativas devem ser proporcionais e relacionadas à situação, preservando a dignidade do estudante."
+      ],
+      "myths": [
+        "Manter disciplina exige constranger publicamente o estudante para servir de exemplo aos demais.",
+        "Autoridade pedagógica e autoritarismo são expressões equivalentes.",
+        "Conflitos devem ser ignorados porque qualquer intervenção do professor reduz a autonomia da turma.",
+        "Regras são mais eficazes quando mudam frequentemente e não precisam ser explicadas aos estudantes.",
+        "A convivência escolar depende apenas do comportamento individual dos alunos e não é influenciada pela organização pedagógica."
+      ]
+    },
+    {
+      "topic_position": 18,
+      "title": "Identificação de dificuldades de aprendizagem e adoção de estratégias pedagógicas",
+      "summary": "Observação e análise de dificuldades persistentes, diferenciação entre evidência pedagógica e diagnóstico clínico, intervenção, monitoramento e articulação com equipe escolar.",
+      "core_points": [
+        "Professor identifica sinais e padrões de dificuldade, mas não deve produzir diagnóstico clínico sem competência profissional para isso.",
+        "Antes de rotular, é necessário analisar ensino oferecido, frequência, contexto e respostas às intervenções.",
+        "Intervenção pedagógica deve ser específica à dificuldade observada.",
+        "Monitorar a resposta à intervenção permite decidir sobre novas estratégias.",
+        "Quando necessário, equipe escolar e serviços especializados podem participar do encaminhamento e suporte."
+      ],
+      "igeduc_focus": ["dificuldade versus diagnóstico", "intervenção baseada em evidências", "TDAH e inclusão sem rotulação"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q55", "Pão de Açúcar/AL 2026 — Professor — Q57"],
+      "truths": [
+        "A identificação pedagógica de uma dificuldade deve se apoiar em observações e produções do estudante ao longo do tempo.",
+        "O professor pode ajustar estratégia e intensidade de apoio antes de concluir que o estudante é incapaz de aprender.",
+        "Uma dificuldade persistente pode justificar discussão com coordenação e outros profissionais, respeitando os fluxos da escola.",
+        "Diagnóstico clínico não deve ser inferido apenas a partir de uma nota baixa ou de comportamento isolado.",
+        "A resposta do estudante às intervenções fornece informação importante para o acompanhamento pedagógico."
+      ],
+      "myths": [
+        "O professor pode diagnosticar TDAH apenas observando que o estudante conversa e se movimenta durante a aula.",
+        "Dificuldade de aprendizagem é sempre consequência de falta de esforço do estudante.",
+        "Quando um aluno apresenta dificuldade, a única estratégia adequada é repetir exatamente a mesma explicação mais vezes.",
+        "Encaminhar para avaliação especializada elimina a responsabilidade da escola pelo ensino do estudante.",
+        "Uma nota baixa em uma única prova é suficiente para definir uma dificuldade permanente de aprendizagem."
+      ]
+    },
+    {
+      "topic_position": 19,
+      "title": "Comunicação com famílias sobre o desenvolvimento e a rotina escolar dos alunos",
+      "summary": "Parceria escola-família baseada em informação objetiva, escuta, respeito, confidencialidade e foco no desenvolvimento do estudante.",
+      "core_points": [
+        "Comunicação deve apresentar evidências e exemplos concretos, evitando rótulos.",
+        "Famílias precisam conhecer rotinas, critérios, avanços e necessidades relevantes.",
+        "Escuta da família pode oferecer informações importantes sobre o estudante.",
+        "Questões confidenciais não devem ser expostas publicamente.",
+        "Parceria não transfere integralmente à família a responsabilidade pedagógica da escola."
+      ],
+      "igeduc_focus": ["parceria família-escola", "comunicação objetiva", "corresponsabilidade"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q35"],
+      "truths": [
+        "Relatar avanços e dificuldades com exemplos concretos tende a tornar a comunicação com a família mais útil.",
+        "A escuta da família pode complementar informações sobre hábitos, necessidades e mudanças percebidas no estudante.",
+        "A comunicação deve preservar a dignidade e a confidencialidade do estudante.",
+        "Escola e família podem construir estratégias de apoio mantendo claras as responsabilidades próprias de cada uma.",
+        "Orientações sobre rotina escolar e critérios de acompanhamento favorecem uma parceria mais transparente."
+      ],
+      "myths": [
+        "A escola deve procurar a família somente quando houver problema disciplinar ou nota baixa.",
+        "Expor publicamente o desempenho de um estudante é forma adequada de garantir transparência às famílias.",
+        "Rótulos como desinteressado ou incapaz são suficientes para comunicar uma dificuldade de aprendizagem.",
+        "A participação da família permite transferir a ela toda responsabilidade pelo progresso acadêmico do estudante.",
+        "Informações trazidas pela família não têm valor para o planejamento pedagógico porque pertencem ao ambiente doméstico."
+      ]
+    },
+    {
+      "topic_position": 20,
+      "title": "Trabalho integrado com a coordenação pedagógica e demais profissionais da escola",
+      "summary": "Atuação colaborativa entre professor, coordenação, gestão e demais profissionais para planejamento, acompanhamento, inclusão e resolução de problemas pedagógicos.",
+      "core_points": [
+        "Coordenação pedagógica apoia planejamento, formação e acompanhamento do trabalho docente.",
+        "Reuniões pedagógicas devem utilizar evidências e objetivos concretos.",
+        "Responsabilidades são compartilhadas sem apagar funções profissionais específicas.",
+        "Casos de aprendizagem e inclusão podem exigir articulação multiprofissional.",
+        "Coerência entre ações da equipe favorece continuidade do acompanhamento."
+      ],
+      "igeduc_focus": ["trabalho colaborativo", "papéis institucionais", "coordenação pedagógica"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q47"],
+      "truths": [
+        "O trabalho com a coordenação pedagógica pode apoiar análise de resultados e replanejamento das ações de ensino.",
+        "A colaboração entre profissionais é mais efetiva quando responsabilidades e encaminhamentos ficam claros.",
+        "Compartilhar evidências de aprendizagem pode ajudar a equipe a construir intervenções coerentes.",
+        "A inclusão escolar pode demandar articulação entre professor, AEE, coordenação, família e outros profissionais conforme a necessidade.",
+        "Reuniões pedagógicas podem ser espaços de estudo, avaliação das práticas e construção coletiva de estratégias."
+      ],
+      "myths": [
+        "Trabalho integrado significa que todos os profissionais possuem as mesmas atribuições e responsabilidades funcionais.",
+        "A coordenação pedagógica deve limitar-se a fiscalizar o preenchimento de documentos dos professores.",
+        "Dificuldades de aprendizagem devem ser tratadas exclusivamente pelo professor da turma, sem diálogo com outros profissionais.",
+        "Compartilhar dados de aprendizagem com a equipe pedagógica é desnecessário porque cada aula é responsabilidade individual e isolada.",
+        "Reuniões pedagógicas não devem discutir práticas de ensino para preservar a autonomia absoluta de cada docente."
+      ]
+    }
+  ]
+}
