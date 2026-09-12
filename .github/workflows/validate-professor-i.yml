@@ -4,14 +4,6 @@ on:
   push:
     branches:
       - feat/professor-i-anos-iniciais-trindade-2026
-  pull_request:
-    branches:
-      - claude/aprova-app-structure-build-sjjy5p
-    paths:
-      - 'content/**'
-      - 'apps/api/internal/contentimport/**'
-      - 'apps/api/cmd/content-import/**'
-      - '.github/workflows/validate-professor-i.yml'
   workflow_dispatch:
 
 permissions:
@@ -79,7 +71,7 @@ jobs:
         run: go run ./cmd/content-import -file ../../content/professor-i-anos-iniciais-trindade-pe-2026-v3.json -dry-run
 
       - name: Commit generated Professor I content
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'push' && github.actor != 'github-actions[bot]'
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
