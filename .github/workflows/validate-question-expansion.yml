@@ -36,14 +36,14 @@ jobs:
       - name: Commit frozen baseline if created
         shell: bash
         run: |
-          if git diff --quiet -- content/question-expansion-baseline.json; then
-            echo "Baseline already frozen."
-          else
+          if [ -n "$(git status --porcelain -- content/question-expansion-baseline.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add content/question-expansion-baseline.json
             git commit -m "chore: registra baseline de questões por módulo"
             git push origin HEAD:feat/expand-hard-questions-30pct
+          else
+            echo "Baseline already frozen."
           fi
 
       - name: Verify manifests remain schema v3 compatible
