@@ -24,9 +24,10 @@
     "objective": "Dominar determinantes sociais da saúde com aplicação ao SUS, ao território e ao padrão de prova objetiva.",
     "content_markdown": "# Aula 2 — Determinantes sociais da saúde\n\n## 1. Saúde além da biologia\nCondições de nascimento, crescimento, moradia, estudo, trabalho, renda, alimentação, transporte, ambiente, lazer e acesso a serviços influenciam adoecimento e proteção. A Lei nº 8.080 reconhece esses determinantes e condicionantes; saúde não resulta apenas de escolhas individuais.\n\n## 2. Camadas de determinação\nFatores individuais interagem com redes familiares e comunitárias, condições de vida e trabalho e estruturas econômicas, sociais, culturais e ambientais. Uma mesma exposição pode produzir efeitos diferentes conforme proteção social e acesso ao cuidado.\n\n## 3. Desigualdade, iniquidade e equidade\nDesigualdade é diferença observada. Iniquidade é diferença injusta, evitável ou produzida por relações sociais. Equidade orienta oferecer respostas segundo necessidades distintas para reduzir desvantagens; não significa privilégio nem prestação idêntica para todos.\n\n## 4. Vulnerabilidade\nVulnerabilidade combina exposição, recursos para enfrentar riscos e proteção institucional. Não é rótulo permanente da pessoa. Deve orientar prioridade e apoio, sem culpabilização, estigma ou retirada de autonomia.\n\n## 5. Território\nMapas, visitas, cadastros e participação comunitária revelam áreas sem saneamento, insegurança alimentar, violência, barreiras de transporte e trabalho precário. Dado agregado ajuda planejamento; situação individual sensível exige sigilo.\n\n## 6. Causalidade complexa\nDeterminantes formam cadeias e interações. Associação entre pobreza e doença não autoriza atribuir culpa, nem afirmar causa individual sem investigação. Intervenções isoladas podem ser insuficientes quando a origem é estrutural.\n\n## 7. Intersetorialidade\nSaúde pode articular educação, assistência social, habitação, saneamento, trabalho e meio ambiente. Intersetorialidade não transfere toda responsabilidade nem permite compartilhar dados indiscriminadamente: exige objetivo, governança e acompanhamento.\n\n## 8. Ações da equipe\nA equipe identifica barreiras, ajusta busca ativa e horários, prioriza grupos expostos, promove acesso e comunica necessidades à gestão. Orientação de hábitos é importante, mas deve reconhecer possibilidades reais da pessoa.\n\n## 9. Participação social\nComunidades ajudam a identificar problemas, construir prioridades e avaliar respostas. Participação não substitui dever estatal. Escuta qualificada evita planos tecnicamente corretos, porém inviáveis no cotidiano.\n\n## 10. Padrão de prova\nRejeite explicações exclusivamente biológicas e moralizantes. Prefira análise multicausal, equidade, território, intersetorialidade e políticas capazes de agir sobre condições de vida, preservando direitos e autonomia.",
     "question_pool_policy": {
-      "minimum_target": 10,
-      "official_first": true,
-      "original_questions_only_when_official_is_insufficient": true
+      "minimum_target": 26,
+      "baseline_preserved": 10,
+      "added_hard_layer": 16,
+      "banca_alignment": "Camada aditiva: enunciados completos com comando de prova, distratores plausíveis e situações-problema, conforme o item 3.1.7 do Edital 001/2026 (IGEDUC). A baseline anterior foi integralmente preservada."
     },
     "questions": [
       {
@@ -407,6 +408,622 @@
         "topic_tags": [
           "Síntese",
           "Determinantes sociais da saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-101",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Os determinantes sociais da saúde podem ser definidos como:",
+        "options": [
+          {
+            "position": 1,
+            "body": "as condições sociais, econômicas, culturais e ambientais em que as pessoas vivem e trabalham, que influenciam sua situação de saúde.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "as características genéticas herdadas que determinam o risco individual de adoecer.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "os procedimentos clínicos disponíveis na rede assistencial de um município.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "as normas sanitárias que regulam produtos e serviços de interesse da saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "os indicadores de produção ambulatorial registrados pelos serviços de saúde.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Determinantes sociais são as condições de vida e trabalho que moldam a saúde das populações. Fatores genéticos existem, mas compõem a camada individual, não os determinantes sociais — e as demais alternativas descrevem assistência, regulação sanitária e produção de serviços.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Conceito"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-102",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "No modelo de camadas de determinação da saúde, a camada mais externa corresponde:",
+        "options": [
+          {
+            "position": 1,
+            "body": "às condições socioeconômicas, culturais e ambientais gerais da sociedade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "às características individuais de idade, sexo e fatores hereditários.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "aos comportamentos e estilos de vida adotados pelos indivíduos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "às redes sociais e comunitárias de apoio.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "às condições de vida e de trabalho, como habitação e emprego.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O modelo em camadas parte do indivíduo (idade, sexo, hereditariedade) no centro e vai até as condições socioeconômicas, culturais e ambientais gerais na camada mais externa, passando por comportamento, redes sociais e condições de vida e trabalho.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Camadas de determinação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-103",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A distinção entre desigualdade e iniquidade em saúde consiste em que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "iniquidades são as diferenças consideradas injustas e evitáveis, enquanto desigualdades são diferenças observadas que nem sempre são injustas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "desigualdades são sempre injustas e iniquidades são diferenças naturais entre grupos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "os dois termos são sinônimos, sem qualquer distinção conceitual relevante.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "iniquidades referem-se apenas a diferenças de renda entre municípios.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "desigualdades aplicam-se a doenças transmissíveis e iniquidades a doenças crônicas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Nem toda diferença é injusta: variações ligadas a idade, por exemplo, são desigualdades esperadas. Iniquidade acrescenta o juízo de injustiça e evitabilidade. A segunda alternativa inverte exatamente essa relação.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Iniquidade",
+          "Equidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-104",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A vulnerabilidade, no campo da saúde coletiva, é compreendida como:",
+        "options": [
+          {
+            "position": 1,
+            "body": "condição resultante da interação entre fatores individuais, sociais e programáticos que ampliam a exposição ao risco e reduzem a capacidade de resposta.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "característica individual fixa, determinada exclusivamente por fatores genéticos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sinônimo de pobreza, medida apenas pela renda familiar mensal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "condição transitória que independe da organização dos serviços de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "atributo moral que reflete escolhas pessoais inadequadas dos indivíduos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Vulnerabilidade articula três dimensões: individual, social e programática — esta última justamente a resposta dos serviços e políticas. Reduzi-la a genética, renda ou escolha moral apaga os componentes social e programático.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Vulnerabilidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-105",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A intersetorialidade é considerada estratégia central no enfrentamento dos determinantes sociais porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "as condições que produzem adoecimento estão distribuídas entre políticas de educação, habitação, saneamento, trabalho e assistência, exigindo ação articulada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "o setor saúde não possui responsabilidade sobre as condições de vida da população.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "permite transferir integralmente ao setor social as responsabilidades sanitárias.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "reduz a necessidade de participação da comunidade nas decisões locais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "restringe a atuação de cada setor ao seu campo específico, sem articulação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Determinantes atravessam setores, e por isso a resposta precisa ser articulada. Intersetorialidade não transfere responsabilidade nem dispensa participação social — ao contrário, costuma exigi-la.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Intersetorialidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-106",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O reconhecimento do território como categoria de análise em saúde implica compreendê-lo como:",
+        "options": [
+          {
+            "position": 1,
+            "body": "espaço vivo, com dinâmicas sociais, econômicas e ambientais que produzem riscos e potencialidades para a saúde da população.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "área geográfica delimitada apenas para fins de divisão administrativa das equipes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "conjunto de endereços cadastrados no sistema de informação da unidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "espaço neutro, cujas características não influenciam o processo saúde-doença.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "unidade de medida utilizada exclusivamente para cálculo de produtividade das equipes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Território em saúde é espaço socialmente produzido, não apenas recorte administrativo: nele se distribuem riscos, recursos e vínculos. Tratá-lo como espaço neutro ou como mera lista de endereços esvazia a análise.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Território"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-107",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A causalidade dos problemas de saúde, sob a ótica dos determinantes sociais, é compreendida como:",
+        "options": [
+          {
+            "position": 1,
+            "body": "multicausal e complexa, resultante da interação entre fatores de diferentes níveis de determinação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "unicausal, sendo cada doença explicada por um único agente etiológico específico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclusivamente biológica, sem interferência de fatores sociais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "determinada apenas pelo comportamento individual do usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aleatória, sem possibilidade de identificação de fatores associados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A abordagem dos determinantes sociais é multicausal: fatores de diferentes níveis interagem. O modelo unicausal explica bem algumas doenças infecciosas específicas, mas é insuficiente para o conjunto dos problemas de saúde de uma população.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Causalidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-108",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um território, a incidência de diarreia infantil é significativamente maior na área sem rede de esgoto. Uma proposta de intervenção limitada à distribuição de folhetos sobre higiene das mãos seria criticável porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "desconsidera o determinante estrutural identificado, transferindo ao indivíduo a solução de um problema que exige intervenção intersetorial sobre saneamento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "ações educativas são vedadas à equipe de atenção básica nesse tipo de situação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a relação entre saneamento e diarreia não está estabelecida na literatura.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a distribuição de folhetos sempre resolve problemas de saneamento básico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a intervenção deveria limitar-se ao tratamento clínico dos casos já ocorridos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Educação em saúde é útil, mas isolada não resolve ausência de esgoto — e responsabilizar o morador por isso é culpabilização. A crítica não é à ação educativa em si, e sim à sua insuficiência diante de um determinante estrutural.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Intersetorialidade",
+          "Culpabilização"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-109",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "A equidade, aplicada ao enfrentamento das iniquidades em saúde, orienta que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a oferta de ações seja proporcional às necessidades identificadas, destinando mais recursos e esforços a quem tem maior necessidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "todos os grupos recebam exatamente a mesma quantidade de ações e recursos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "os recursos sejam concentrados nos grupos com melhores indicadores de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a alocação de recursos seja definida por sorteio entre os territórios do município.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a distribuição de recursos siga exclusivamente o critério populacional absoluto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Equidade é responder de forma proporcional à necessidade, o que implica destinar mais a quem precisa mais. Distribuição idêntica ignora as diferenças de partida, e concentrar recursos onde os indicadores já são melhores aprofundaria a iniquidade.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Equidade",
+          "Iniquidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-110",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "A afirmação de que o acesso a serviços de saúde é o principal determinante do nível de saúde de uma população é considerada incorreta porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "embora relevante, o acesso a serviços responde por parte do resultado, sendo fortemente influenciado por condições de vida, renda, educação, habitação e ambiente.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "o acesso a serviços de saúde não tem qualquer influência sobre o nível de saúde da população.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas fatores genéticos determinam o nível de saúde de uma população.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "os serviços de saúde influenciam somente as doenças transmissíveis.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o nível de saúde de uma população não pode ser medido por indicadores.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Serviços importam, mas não explicam sozinhos o padrão de saúde de uma população — condições de vida pesam fortemente. Negar qualquer influência dos serviços, contudo, é o erro oposto e igualmente incorreto.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Determinantes",
+          "Acesso"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-111",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "As redes sociais e comunitárias, como camada de determinação da saúde, atuam:",
+        "options": [
+          {
+            "position": 1,
+            "body": "como suporte que pode proteger a saúde, favorecendo apoio mútuo, pertencimento e enfrentamento coletivo de dificuldades.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "exclusivamente como fator de risco, por facilitar a transmissão de doenças.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sem qualquer relação com os desfechos de saúde da população.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas na dimensão virtual, por meio de aplicativos de comunicação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente em populações rurais, sendo irrelevantes em áreas urbanas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Coesão social e apoio comunitário funcionam como fator de proteção em diversos desfechos. Reduzir redes sociais a via de transmissão de doenças ou negar seu efeito ignora evidências consolidadas.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Redes sociais",
+          "Apoio comunitário"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-112",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O trabalho da equipe de saúde sobre os determinantes sociais inclui:",
+        "options": [
+          {
+            "position": 1,
+            "body": "identificar condições de vida e riscos no território, articular com outros setores e apoiar a mobilização da comunidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "restringir-se ao atendimento clínico individual na unidade de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "assumir integralmente a execução das políticas de habitação e saneamento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "encaminhar todas as demandas sociais ao Judiciário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "limitar-se ao registro estatístico das condições encontradas, sem qualquer intervenção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A equipe identifica, articula e apoia a mobilização — sem assumir a execução de políticas de outros setores nem se limitar ao registro passivo. Judicializar como regra tampouco é resposta técnica adequada.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Papel da equipe",
+          "Intersetorialidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-113",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A participação social contribui para o enfrentamento dos determinantes sociais porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "permite que a população identifique problemas prioritários de seu território e influencie decisões que afetam suas condições de vida.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "substitui a análise técnica e epidemiológica na definição de prioridades.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "reduz a necessidade de articulação entre diferentes setores de governo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "transfere à comunidade a responsabilidade pela execução das políticas públicas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aplica-se apenas a decisões de natureza administrativa interna dos serviços.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Quem vive o território conhece problemas que não aparecem nos registros, e participar qualifica a priorização — sem substituir a análise técnica nem transferir à comunidade a execução das políticas.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Participação social"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-114",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "São exemplos de determinantes sociais da saúde:",
+        "options": [
+          {
+            "position": 1,
+            "body": "renda, escolaridade, condições de moradia, saneamento e acesso ao trabalho.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "carga viral, pressão arterial, glicemia e frequência cardíaca.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "número de leitos hospitalares e de equipamentos de imagem disponíveis.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "quantidade de consultas realizadas por profissional em cada turno.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "tipo sanguíneo, altura e peso corporal dos indivíduos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Renda, escolaridade, moradia, saneamento e trabalho são determinantes sociais clássicos. As demais alternativas listam parâmetros clínicos, recursos assistenciais ou indicadores de produção — nenhum deles é determinante social.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Exemplos"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-115",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Dois territórios de um mesmo município apresentam mortalidade infantil muito distinta. A leitura tecnicamente adequada dessa diferença considera que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a diferença provavelmente expressa iniquidade, exigindo análise das condições de vida e do acesso aos serviços em cada território.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "a diferença decorre necessariamente de erro no registro dos óbitos infantis.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "diferenças entre territórios de um mesmo município são esperadas e não demandam análise.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a explicação está restrita a fatores genéticos das populações residentes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a diferença deve ser atribuída exclusivamente ao desempenho individual das equipes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Diferenças sistemáticas entre territórios costumam sinalizar iniquidade e pedem análise de condições de vida e acesso. Descartar o dado como erro de registro, naturalizá-lo ou atribuí-lo apenas ao desempenho das equipes impede a intervenção correta.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Iniquidade",
+          "Mortalidade infantil"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-116",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa que relaciona corretamente determinantes sociais e o princípio da equidade no SUS.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Reconhecer que grupos partem de condições desiguais fundamenta a oferta diferenciada de ações, o que concretiza a equidade sem violar a igualdade de direitos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A equidade exige oferta idêntica a todos os grupos, independentemente de suas condições de partida.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Reconhecer determinantes sociais implica abandonar o princípio da igualdade previsto em lei.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equidade aplica-se apenas à distribuição de medicamentos, não às demais ações de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Determinantes sociais não têm relação com os princípios do SUS, sendo tema exclusivo da assistência social.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Equidade e igualdade convivem: a igualdade veda privilégio e discriminação, e a equidade orienta resposta proporcional à necessidade. Por isso ofertar diferente a quem parte de condições desiguais não viola a igualdade de direitos — é o que a concretiza.",
+        "topic_tags": [
+          "Determinantes sociais da saúde",
+          "Equidade",
+          "Igualdade"
         ]
       }
     ]

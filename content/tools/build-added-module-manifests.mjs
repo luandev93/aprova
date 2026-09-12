@@ -13,7 +13,10 @@ const configs = [
     curriculum: "agente-endemias-trindade-pe-2026-curriculum.json",
     sourceDir: path.join(contentDir, "module-source", "ace"),
     output: "agente-endemias-trindade-pe-2026-v3.json",
-    moduleSlug: "ace",
+    // O módulo criado pela migration 000017 e já existente em produção é
+    // "agente-endemias". Gerar "ace" aqui faz a importação falhar com
+    // "module slug does not exist".
+    moduleSlug: "agente-endemias",
   },
   {
     courseSlug: "farmaceutico-trindade-pe-2026",

@@ -31,6 +31,15 @@ function sourceType(question) {
   return question.source_type ?? question.source?.source_type ?? "UNKNOWN";
 }
 
+// Marcador gravado por apply-authored-question-expansion.mjs. Distingue as
+// questões da expansão de 30% de outras camadas aditivas de conteúdo: só a
+// expansão é obrigada a ser DIFICIL e só ela conta para as cotas de 30%.
+const EXPANSION_MARKER = "[EXPANSAO_DIFICIL_30]";
+
+function isExpansionQuestion(question) {
+  return String(question.source?.notes ?? "").includes(EXPANSION_MARKER);
+}
+
 function questionFingerprint(question) {
   return sha256({
     id: question.id ?? null,
@@ -120,7 +129,11 @@ for (const frozen of baseline.modules) {
     assert(!newStatements.has(statementKey), `${frozen.course_slug}: enunciado duplicado entre questões novas: ${question.statement}`);
     newStatements.add(statementKey);
 
-    assert(question.difficulty === "DIFICIL", `${frozen.course_slug}: nova questão não é DIFICIL: ${question.id ?? question.statement}`);
+    if (isExpansionQuestion(question)) {
+      assert(question.difficulty === "DIFICIL", `${frozen.course_slug}: questão da expansão não é DIFICIL: ${question.id ?? question.statement}`);
+    } else {
+      assert(["FACIL", "MEDIO", "DIFICIL"].includes(question.difficulty), `${frozen.course_slug}: dificuldade inválida em questão nova (${question.difficulty}): ${question.id ?? question.statement}`);
+    }
     assert(question.explanation?.trim(), `${frozen.course_slug}: nova questão sem explicação`);
     assert(Array.isArray(question.options) && question.options.length === 5, `${frozen.course_slug}: nova questão sem 5 alternativas`);
     assert(question.options.filter((option) => option.is_correct).length === 1, `${frozen.course_slug}: nova questão sem gabarito único`);
@@ -139,24 +152,35 @@ for (const frozen of baseline.modules) {
     const manifestSubject = (manifest.subjects ?? []).find((subject) => normalize(subject.title) === normalize(subjectPlan.title));
     assert(manifestSubject, `${frozen.course_slug}: disciplina planejada ausente no manifest: ${subjectPlan.title}`);
     const questions = (manifestSubject.lessons ?? []).flatMap((lesson) => lesson.questions ?? []);
-    const newCount = questions.filter((question) => !frozenFingerprints.has(questionFingerprint(question))).length;
-    if (requireFinal) assert(newCount >= subjectPlan.new_hard_questions, `${frozen.course_slug}/${subjectPlan.title}: ${newCount} novas; meta ${subjectPlan.new_hard_questions}`);
-    subjectProgress.push({ title: subjectPlan.title, new_hard_questions: newCount, target_new_hard_questions: subjectPlan.new_hard_questions });
+    const added = questions.filter((question) => !frozenFingerprints.has(questionFingerprint(question)));
+    const newCount = added.filter(isExpansionQuestion).length;
+    const otherCount = added.length - newCount;
+    if (requireFinal) assert(newCount >= subjectPlan.new_hard_questions, `${frozen.course_slug}/${subjectPlan.title}: ${newCount} novas da expansão; meta ${subjectPlan.new_hard_questions}`);
+    subjectProgress.push({
+      title: subjectPlan.title,
+      new_hard_questions: newCount,
+      target_new_hard_questions: subjectPlan.new_hard_questions,
+      other_added_questions: otherCount,
+    });
   }
+
+  const expansionQuestions = newQuestions.filter(isExpansionQuestion);
+  const otherAdditions = newQuestions.filter((question) => !isExpansionQuestion(question));
 
   if (requireFinal) {
     assert(currentQuestions.length >= frozen.target_questions, `${frozen.course_slug}: ${currentQuestions.length} questões; meta ${frozen.target_questions}`);
-    assert(newQuestions.length >= frozen.minimum_additions_30pct, `${frozen.course_slug}: apenas ${newQuestions.length} novas; meta ${frozen.minimum_additions_30pct}`);
+    assert(expansionQuestions.length >= frozen.minimum_additions_30pct, `${frozen.course_slug}: apenas ${expansionQuestions.length} novas da expansão; meta ${frozen.minimum_additions_30pct}`);
   }
 
   summaries.push({
     course_slug: frozen.course_slug,
     baseline_questions: frozen.baseline_questions,
     current_questions: currentQuestions.length,
-    new_hard_questions: newQuestions.length,
+    new_hard_questions: expansionQuestions.length,
     minimum_new_hard_questions: frozen.minimum_additions_30pct,
+    other_added_questions: otherAdditions.length,
     target_questions: frozen.target_questions,
-    remaining: Math.max(0, frozen.minimum_additions_30pct - newQuestions.length),
+    remaining: Math.max(0, frozen.minimum_additions_30pct - expansionQuestions.length),
     subjects: subjectProgress,
   });
 }

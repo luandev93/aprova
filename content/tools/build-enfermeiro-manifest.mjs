@@ -168,8 +168,11 @@ const totals = subjects.reduce((acc, subject) => {
 
 assert(totals.subjects === 4, `esperadas 4 disciplinas, encontradas ${totals.subjects}`);
 assert(totals.lessons === 57, `esperadas 57 aulas, encontradas ${totals.lessons}`);
-assert(totals.questions === 574, `esperadas 574 questões, encontradas ${totals.questions}`);
-assert(totals.options === 2870, `esperadas 2870 alternativas, encontradas ${totals.options}`);
+// Piso, não igualdade: a política de conteúdo é aditiva, então o risco a
+// barrar é perda. Crescer acima do piso é esperado quando camadas novas de
+// questões entram no staging compartilhado.
+assert(totals.questions >= 574, `esperadas ao menos 574 questões, encontradas ${totals.questions}`);
+assert(totals.options === totals.questions * 5, `esperadas ${totals.questions * 5} alternativas, encontradas ${totals.options}`);
 
 const manifest = {
   schema_version: 3,

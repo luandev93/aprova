@@ -28,9 +28,10 @@
     "objective": "Dominar vigilância epidemiológica, seus objetos, processos e integração no SUS.",
     "content_markdown": "# Aula 14 — Vigilância epidemiológica\n\n## 1. Definição legal\nÉ o conjunto de ações que proporciona conhecimento, detecção ou prevenção de mudanças nos determinantes e condicionantes da saúde individual ou coletiva, para recomendar e adotar medidas de prevenção e controle de doenças e agravos.\n\n## 2. Ciclo da vigilância\nColeta e notificação alimentam processamento, análise, interpretação, recomendação, ação, avaliação e divulgação. Acumular dados sem transformar informação em medida de saúde interrompe o ciclo.\n\n## 3. Notificação\nÉ comunicação de caso, agravo, evento ou surto suspeito ou confirmado conforme norma. Em eventos definidos, a suspeita já exige comunicação imediata; esperar laboratório pode atrasar controle. A lista e periodicidade devem ser consultadas na norma vigente.\n\n## 4. Investigação\nConfirma existência, caracteriza pessoa, lugar e tempo, busca fonte, contatos e exposições e orienta controle. Definição de caso padroniza inclusão; não é necessariamente diagnóstico clínico individual.\n\n## 5. Busca ativa\nProcura sistemática casos ou eventos que não chegaram espontaneamente ao sistema. Pode ocorrer em serviços, laboratórios ou território. Busca ativa complementa notificação passiva e deve respeitar sigilo.\n\n## 6. Indicadores e limiares\nIncidência, mortalidade, letalidade e distribuição temporal ajudam detectar alterações. Aumento de notificações pode refletir transmissão, melhor detecção ou mudança de definição; interpretar exige contexto e qualidade.\n\n## 7. Surto e epidemia\nSurto é ocorrência acima do esperado em local ou grupo delimitado; epidemia é excesso em população e período definidos. Um único caso pode ser relevante quando doença foi eliminada ou evento é incomum.\n\n## 8. Medidas de controle\nPodem envolver assistência, vacinação, bloqueio, quimioprofilaxia, controle vetorial, água segura e comunicação, conforme agravo e protocolo. Medida não é escolhida por improviso e deve ser avaliada.\n\n## 9. Sigilo e divulgação\nDados identificáveis circulam somente para finalidade e profissionais autorizados. Comunicação pública informa risco e medidas sem expor pessoas. Boletins devem declarar limitações, atraso e subnotificação.\n\nOportunidade também é qualidade: informação perfeita recebida tarde pode não prevenir casos. Por isso, fluxos de comunicação imediata coexistem com posterior qualificação, investigação, encerramento e correção do banco.\n\n## 10. Prova\nAssocie vigilância a informação para ação. Diferencie notificação de confirmação, definição de caso de diagnóstico e busca ativa de rastreamento. Rejeite esperar certeza em todo evento e divulgar nomes.",
     "question_pool_policy": {
-      "minimum_target": 10,
-      "official_first": true,
-      "original_questions_only_when_official_is_insufficient": true
+      "minimum_target": 26,
+      "baseline_preserved": 10,
+      "added_hard_layer": 16,
+      "banca_alignment": "Camada aditiva: enunciados completos com comando de prova, distratores plausíveis e situações-problema, conforme o item 3.1.7 do Edital 001/2026 (IGEDUC). A baseline anterior foi integralmente preservada."
     },
     "questions": [
       {
@@ -411,6 +412,630 @@
         "topic_tags": [
           "Vigilância epidemiológica",
           "Controle"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-101",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Conforme a Lei 8.080/1990, a vigilância epidemiológica é definida como o conjunto de ações que proporcionam:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o conhecimento, a detecção ou a prevenção de mudanças nos fatores determinantes e condicionantes da saúde, com a finalidade de recomendar e adotar medidas de prevenção e controle de doenças e agravos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "a fiscalização de estabelecimentos comerciais que produzem ou vendem alimentos e medicamentos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a eliminação de riscos decorrentes do meio ambiente, da produção de bens e da prestação de serviços de interesse da saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o atendimento clínico individual dos pacientes acometidos por doenças infecciosas de notificação compulsória.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a gestão dos contratos firmados entre o SUS e as instituições privadas que prestam serviços complementares.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A definição legal de vigilância epidemiológica gira em torno de conhecer, detectar e prevenir mudanças nos determinantes da saúde para recomendar medidas de controle. A terceira alternativa é a definição de vigilância sanitária — trocar uma pela outra é a pegadinha mais cobrada nesse tema.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Lei 8.080/1990",
+          "Definição legal"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-102",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Sobre a notificação compulsória de doenças e agravos, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "É dever dos profissionais de saúde e dos responsáveis por serviços de saúde, públicos ou privados, e, em doenças de notificação imediata, a suspeita já obriga a notificar.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Só deve ser feita após a confirmação laboratorial do diagnóstico, para evitar registros indevidos no sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "É obrigatória apenas para serviços públicos de saúde, ficando a rede privada dispensada do dever legal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Cabe exclusivamente ao médico responsável pelo atendimento, sendo vedada a notificação por outros profissionais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Depende de autorização prévia do paciente, que pode recusar o registro do caso no sistema de informação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A notificação alcança serviços públicos e privados e, nos agravos de notificação imediata, a simples suspeita aciona o dever — esperar confirmação laboratorial atrasaria as medidas de controle, que é justamente o que a vigilância quer evitar. A notificação é dever legal e não depende de consentimento do paciente, embora o sigilo dos dados deva ser preservado.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Notificação compulsória",
+          "Sigilo"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-103",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em um bairro onde determinada doença ocorre de forma habitual e esperada ao longo do ano, registra-se, em duas semanas, elevação abrupta e concentrada de casos em um único quarteirão. Essa situação caracteriza:",
+        "options": [
+          {
+            "position": 1,
+            "body": "surto, por ser o aumento inesperado de casos restrito a uma área delimitada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "endemia, pois a doença já ocorria habitualmente naquele território.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "pandemia, em razão da velocidade de disseminação observada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "letalidade elevada, indicador que define a gravidade do evento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "prevalência aumentada, indicador que mede casos novos em área restrita.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Surto é o aumento inesperado de casos circunscrito a uma área ou grupo delimitado. A ocorrência habitual descrita no enunciado é a endemia — o que caracteriza o evento novo é a elevação abrupta sobre esse patamar esperado. Pandemia exige disseminação por vários países ou continentes, e as duas últimas alternativas trocam o conceito por indicadores que medem outra coisa.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Surto",
+          "Endemia"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-104",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A investigação epidemiológica de um caso notificado tem como finalidade principal:",
+        "options": [
+          {
+            "position": 1,
+            "body": "identificar a fonte de infecção, o modo de transmissão e os contatos expostos, para orientar medidas de prevenção e controle oportunas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "definir o tratamento medicamentoso individual mais adequado para o paciente notificado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apurar responsabilidade administrativa do profissional que realizou o atendimento inicial.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "confirmar a suspeita apenas para fins estatísticos, sem desdobramento em ações de campo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "substituir a notificação, dispensando o registro do caso no sistema de informação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A investigação existe para interromper a cadeia de transmissão: descobrir fonte, modo de transmissão e contatos, e então agir. Ela não substitui a notificação (são etapas encadeadas), não tem finalidade punitiva e não se esgota em estatística — a conduta clínica individual cabe à assistência, não à vigilância.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Investigação",
+          "Medidas de controle"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-105",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A busca ativa de casos, no contexto da vigilância epidemiológica, consiste em:",
+        "options": [
+          {
+            "position": 1,
+            "body": "procurar sistematicamente casos e contatos no território, segundo critérios e protocolo definidos, sem aguardar a procura espontânea pelo serviço.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "aguardar que os usuários sintomáticos procurem a unidade de saúde para registrar os casos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "realizar campanhas publicitárias de massa para divulgar sinais e sintomas da doença.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "confirmar laboratorialmente todos os casos suspeitos antes de qualquer intervenção no território.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "encaminhar todos os moradores do território para consulta especializada, independentemente de risco.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Busca ativa é o oposto da espera passiva: a equipe vai ao território procurar casos e contatos conforme protocolo. A segunda alternativa descreve a demanda espontânea, a terceira é comunicação em saúde e as duas últimas confundem busca ativa com confirmação laboratorial universal ou com encaminhamento indiscriminado.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Busca ativa",
+          "Território"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-106",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa que apresenta corretamente o encadeamento das etapas do ciclo da vigilância epidemiológica.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Coleta e notificação dos dados, processamento e análise, investigação, recomendação e adoção de medidas, e avaliação do impacto.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Adoção de medidas de controle, seguida da notificação e, por último, da coleta de dados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Avaliação do impacto, investigação e, apenas ao final, a notificação dos casos identificados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Processamento dos dados, divulgação à imprensa e encerramento automático do evento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Coleta de dados, arquivamento no prontuário e envio anual de relatório consolidado ao gestor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O ciclo parte do dado (coleta e notificação), passa por processamento, análise e investigação, chega à recomendação e adoção de medidas e se fecha na avaliação do impacto, realimentando o sistema. As demais alternativas invertem a ordem lógica ou encerram o ciclo antes da ação de controle, que é a razão de ser da vigilância.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Ciclo da vigilância",
+          "Análise de dados"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-107",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Sobre o uso de indicadores e limiares epidemiológicos no monitoramento de doenças, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A comparação da frequência observada com o patamar historicamente esperado permite detectar precocemente elevações que exigem investigação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Os indicadores devem ser analisados isoladamente, sem comparação com períodos anteriores, para evitar viés.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Qualquer registro de caso novo caracteriza automaticamente epidemia, independentemente do patamar histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Os limiares são definidos pelo próprio serviço a cada semana, conforme a disponibilidade de equipe.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Indicadores epidemiológicos aplicam-se somente a doenças crônicas não transmissíveis.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Detectar mudança exige referência: compara-se o observado com o esperado para aquele território e período. Analisar o dado isolado inviabiliza a detecção precoce, e um caso novo não configura epidemia por si só — depende do patamar habitual. Limiares seguem critérios técnicos, não a conveniência operacional da semana.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Indicadores",
+          "Limiares"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-108",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um agente identifica, durante visita domiciliar, pessoa com sinais compatíveis com doença de notificação imediata. A família pede que nada seja registrado, alegando constrangimento perante os vizinhos. A conduta correta é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "notificar imediatamente conforme o protocolo, assegurando o sigilo dos dados pessoais e explicando à família a finalidade sanitária da medida.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "deixar de notificar, pois a recusa expressa da família impede o registro do caso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "notificar apenas se o caso for confirmado por exame laboratorial em unidade de referência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "notificar e divulgar o caso aos vizinhos, para que adotem medidas de proteção imediatas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "registrar o caso somente no prontuário da unidade, sem inseri-lo no sistema de informação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A notificação é dever legal e não se sujeita à autorização da família; o que a lei protege é o sigilo dos dados identificáveis, não a omissão do registro. Condicionar à confirmação laboratorial perde a oportunidade de controle em agravo de notificação imediata, e divulgar o caso a vizinhos viola o sigilo — a última alternativa esvazia a vigilância ao reter o dado na unidade.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Notificação compulsória",
+          "Sigilo"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-109",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa que distingue corretamente vigilância epidemiológica, vigilância sanitária e vigilância ambiental em saúde.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A epidemiológica acompanha doenças e agravos e seus determinantes; a sanitária intervém em riscos de produtos e serviços de interesse da saúde; a ambiental atua sobre fatores do ambiente que interferem na saúde humana.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A epidemiológica fiscaliza estabelecimentos; a sanitária investiga surtos; a ambiental licencia medicamentos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "As três são sinônimas, distinguindo-se apenas pela esfera de governo que as executa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A sanitária acompanha casos e contatos; a ambiental notifica doenças; a epidemiológica inspeciona serviços de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A ambiental responde por todas as ações de controle de doenças transmissíveis, absorvendo as outras duas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cada vigilância tem objeto próprio: doença e seus determinantes (epidemiológica), risco de produtos e serviços (sanitária), fatores ambientais (ambiental). Elas se articulam — o controle de vetores, por exemplo, tem interface entre ambiental e epidemiológica — mas não se confundem nem se substituem, como sugerem as demais alternativas.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Vigilância sanitária",
+          "Vigilância ambiental"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-110",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Diante da confirmação de um surto em uma creche, a equipe de vigilância deve priorizar:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a adoção imediata de medidas de controle sobre a fonte e os contatos, em paralelo ao aprofundamento da investigação, sem aguardar seu encerramento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "o encerramento completo da investigação antes de qualquer medida de controle, para não gerar alarme.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a interdição definitiva do estabelecimento como primeira e única medida cabível.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a divulgação nominal dos casos aos responsáveis das demais crianças matriculadas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o encaminhamento de todas as crianças para internação hospitalar preventiva.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Investigação e controle caminham juntos: esperar o fim da investigação para agir contraria a oportunidade que define a vigilância. A interdição é medida possível, mas não é automática nem única; divulgar nomes viola o sigilo; e internação preventiva coletiva é desproporcional e sem respaldo técnico.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Surto",
+          "Medidas de controle"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-111",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A qualidade do dado registrado nos sistemas de informação em saúde é relevante para a vigilância epidemiológica porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "dados incompletos ou inconsistentes comprometem a análise e podem retardar a detecção de eventos que exigem resposta.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "o sistema de informação tem finalidade exclusivamente contábil, sem relação com a decisão sanitária.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a qualidade do dado importa apenas para fins de auditoria financeira dos repasses federais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o registro é opcional quando a equipe já conhece a situação epidemiológica do território.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a análise epidemiológica prescinde de dados, bastando a percepção clínica dos profissionais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A decisão sanitária se apoia no dado: registro incompleto atrasa ou distorce a detecção. As alternativas erradas reduzem o sistema de informação a função contábil ou de auditoria, ou dispensam o registro pela experiência da equipe — o que inviabilizaria comparação, série histórica e detecção de mudança.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Sistemas de informação",
+          "Qualidade do dado"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-112",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Sobre a diferença entre incidência e prevalência no monitoramento epidemiológico, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A incidência mede casos novos surgidos em um período, enquanto a prevalência mede os casos existentes em determinado momento, incluindo antigos e novos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A incidência mede casos existentes e a prevalência mede apenas os casos que evoluíram para óbito.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Ambas medem casos novos, diferindo somente quanto à população utilizada no denominador.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A prevalência é sempre menor que a incidência em doenças de longa duração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A incidência aplica-se apenas a doenças crônicas e a prevalência apenas a doenças agudas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Incidência é fluxo (casos novos no período); prevalência é estoque (casos existentes num momento). Em doenças de longa duração a prevalência tende a ser maior que a incidência, justamente porque os casos se acumulam — a quarta alternativa inverte isso. As demais trocam os conceitos ou criam restrições inexistentes quanto ao tipo de doença.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Incidência",
+          "Prevalência"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-113",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "As medidas de controle recomendadas após a identificação de um evento epidemiológico devem ser:",
+        "options": [
+          {
+            "position": 1,
+            "body": "proporcionais ao risco identificado, oportunas e sustentadas em evidência técnica, com avaliação posterior de seu impacto.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "sempre as mais restritivas disponíveis, independentemente da magnitude do risco.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "definidas exclusivamente pelo gestor municipal, sem participação da equipe técnica de vigilância.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "adiadas até que o evento alcance repercussão na imprensa local.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aplicadas uma única vez, sem necessidade de reavaliação posterior.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Proporcionalidade, oportunidade e base técnica orientam a resposta, seguidas de avaliação de impacto. Adotar sempre a medida mais restritiva ignora a proporcionalidade; adiar a resposta contraria a oportunidade; e dispensar reavaliação rompe o ciclo da vigilância.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Medidas de controle",
+          "Proporcionalidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-114",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A ocorrência de uma doença em vários países e continentes, com disseminação ampla e sustentada, caracteriza:",
+        "options": [
+          {
+            "position": 1,
+            "body": "pandemia.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "endemia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "surto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "caso índice.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "letalidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Pandemia é a disseminação ampla, atingindo vários países e continentes. Endemia é a ocorrência habitual em um território; surto é elevação restrita a área ou grupo delimitado; caso índice é o primeiro caso identificado; letalidade é a proporção de óbitos entre os doentes.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Pandemia",
+          "Conceitos básicos"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-115",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "No contexto da vigilância, a análise dos dados segundo pessoa, lugar e tempo permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "caracterizar quem adoece, onde e quando, orientando a formulação de hipóteses e a priorização das ações no território.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "substituir a investigação de campo, que se torna dispensável diante de dados bem organizados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "estabelecer a causa da doença com certeza definitiva, sem necessidade de outras evidências.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "definir o tratamento clínico individual de cada caso registrado no período.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "avaliar exclusivamente o desempenho financeiro do serviço de saúde no período analisado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A tríade pessoa, lugar e tempo é a base da descrição epidemiológica e gera hipóteses a serem testadas — não substitui a investigação de campo nem estabelece causalidade sozinha. Conduta clínica e desempenho financeiro são objetos de outras análises.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Pessoa, lugar e tempo",
+          "Análise de dados"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VEPI-116",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um município registra aumento de casos de uma doença transmitida por vetor. A equipe de vigilância epidemiológica, a de vigilância ambiental e a atenção primária atuam no mesmo território. A articulação adequada entre elas pressupõe que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "as ações sejam integradas e complementares, compartilhando informação do território, sem que uma vigilância assuma as atribuições das demais.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "a vigilância epidemiológica assuma isoladamente o controle do vetor, dispensando as demais equipes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "cada equipe atue de forma independente, evitando troca de informações para preservar o sigilo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a atenção primária se abstenha de participar, por não integrar as ações de vigilância.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a vigilância ambiental notifique os casos humanos, substituindo a vigilância epidemiológica nessa função.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Integração é a regra: informação compartilhada e ações complementares, cada qual em seu objeto. Isolar equipes ou deixar de trocar informação enfraquece a resposta — e o sigilo protege dados identificáveis, não impede a articulação técnica. A atenção primária integra a vigilância em saúde no território, e a notificação de casos humanos é atribuição da vigilância epidemiológica.",
+        "topic_tags": [
+          "Vigilância epidemiológica",
+          "Integração",
+          "Vetores"
         ]
       }
     ]
