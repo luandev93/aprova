@@ -36,6 +36,9 @@ jobs:
       - name: Validate final 30 percent expansion
         run: node content/tools/validate-question-expansion.mjs --final
 
+      - name: Audit expansion editorial integrity
+        run: node content/tools/audit-question-expansion-integrity.mjs
+
       - name: Audit expansion editorial quality
         run: node content/tools/audit-question-expansion-quality.mjs
 
@@ -87,12 +90,12 @@ jobs:
       - name: Commit expanded manifests and audit artifacts
         shell: bash
         run: |
-          if [ -n "$(git status --porcelain -- content/*-v3.json content/question-expansion-priority-matrix.json content/question-expansion-quality-report.json)" ]; then
+          if [ -n "$(git status --porcelain -- content/*-v3.json content/question-expansion-priority-matrix.json content/question-expansion-quality-report.json content/question-expansion-integrity-report.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add content/*-v3.json content/question-expansion-priority-matrix.json content/question-expansion-quality-report.json
-            git commit -m "content: materializa auditoria da expansão difícil"
+            git add content/*-v3.json content/question-expansion-priority-matrix.json content/question-expansion-quality-report.json content/question-expansion-integrity-report.json
+            git commit -m "content: materializa auditorias da expansão difícil"
             git push origin HEAD:feat/expand-hard-questions-30pct
           else
-            echo "Expanded content and audit already materialized."
+            echo "Expanded content and audit artifacts already materialized."
           fi
