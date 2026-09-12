@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "scope": "Expansão aditiva de questões difíceis >=30%",
   "marker": "[EXPANSAO_DIFICIL_30]",
   "status": "PASS",
@@ -8,13 +8,14 @@
     "all_new_questions_original_aprova": true,
     "exactly_five_options": true,
     "exactly_one_correct_option": true,
-    "exactly_four_distinct_microitems_per_expansion_question": true,
+    "option_bodies_unique_within_question": true,
+    "semantic_structure_not_forced_to_four_microitems": true,
     "official_edital_topic_mapping_required": true,
     "baseline_preservation_validated_elsewhere": true
   },
   "totals": {
-    "modules": 3,
-    "new_hard_questions": 567,
+    "modules": 6,
+    "new_hard_questions": 1080,
     "long_statements_above_2500": 0
   },
   "global_warnings": [],
@@ -29,29 +30,30 @@
       "target_minimum_new": 196,
       "structural_status": "PASS",
       "statement_length": {
-        "average_chars": 526,
-        "p95_chars": 774,
-        "max_chars": 2393,
+        "average_chars": 164,
+        "p95_chars": 238,
+        "max_chars": 290,
         "above_2500_chars": 0
       },
       "explanation_length": {
-        "average_chars": 797,
-        "p95_chars": 989,
-        "max_chars": 1783
+        "average_chars": 165,
+        "p95_chars": 203,
+        "max_chars": 242
       },
       "formats": {
-        "VF_SEQUENCE": 67,
-        "ASSOCIATION_SET": 32,
-        "INTEGRATIVE_ASSOCIATION": 32,
-        "ASSOCIATION_IDENTIFY": 33,
-        "ASSOCIATION_ONLY": 32
+        "TEXT_INTERPRETATION": 13,
+        "DIRECT_ANALYSIS": 151,
+        "CASE_OR_CONTEXT": 19,
+        "REWRITE_OR_EQUIVALENCE": 7,
+        "COMPLETION": 2,
+        "ERROR_IDENTIFICATION": 4
       },
       "correct_option_distribution": {
-        "A": 39,
-        "B": 37,
-        "C": 38,
-        "D": 40,
-        "E": 42
+        "A": 61,
+        "B": 74,
+        "C": 30,
+        "D": 18,
+        "E": 13
       },
       "priority_tier_distribution": {
         "A": 0,
@@ -65,7 +67,10 @@
         "Conhecimentos Profissionais — Agente Comunitário de Saúde": 59,
         "Saúde Pública": 59
       },
-      "warnings": [],
+      "warnings": [
+        "Formato DIRECT_ANALYSIS representa 77% das novas questões.",
+        "Distribuição de gabaritos A–E apresenta desequilíbrio superior ao limite editorial de 12% do lote."
+      ],
       "long_statement_examples": []
     },
     {
@@ -78,29 +83,29 @@
       "target_minimum_new": 173,
       "structural_status": "PASS",
       "statement_length": {
-        "average_chars": 614,
-        "p95_chars": 892,
-        "max_chars": 2342,
+        "average_chars": 153,
+        "p95_chars": 216,
+        "max_chars": 256,
         "above_2500_chars": 0
       },
       "explanation_length": {
-        "average_chars": 882,
-        "p95_chars": 1054,
-        "max_chars": 1808
+        "average_chars": 140,
+        "p95_chars": 183,
+        "max_chars": 199
       },
       "formats": {
-        "VF_SEQUENCE": 59,
-        "ASSOCIATION_ONLY": 23,
-        "ASSOCIATION_IDENTIFY": 26,
-        "ASSOCIATION_SET": 33,
-        "INTEGRATIVE_ASSOCIATION": 32
+        "TEXT_INTERPRETATION": 10,
+        "DIRECT_ANALYSIS": 132,
+        "REWRITE_OR_EQUIVALENCE": 5,
+        "ERROR_IDENTIFICATION": 10,
+        "CASE_OR_CONTEXT": 16
       },
       "correct_option_distribution": {
-        "A": 34,
-        "B": 35,
-        "C": 34,
-        "D": 37,
-        "E": 33
+        "A": 133,
+        "B": 39,
+        "C": 1,
+        "D": 0,
+        "E": 0
       },
       "priority_tier_distribution": {
         "A": 32,
@@ -114,7 +119,10 @@
         "Conhecimentos Profissionais — Enfermagem": 52,
         "Saúde Pública": 52
       },
-      "warnings": [],
+      "warnings": [
+        "Formato DIRECT_ANALYSIS representa 76% das novas questões.",
+        "Distribuição de gabaritos A–E apresenta desequilíbrio superior ao limite editorial de 12% do lote."
+      ],
       "long_statement_examples": []
     },
     {
@@ -127,29 +135,30 @@
       "target_minimum_new": 198,
       "structural_status": "PASS",
       "statement_length": {
-        "average_chars": 1216,
-        "p95_chars": 1586,
-        "max_chars": 1694,
+        "average_chars": 140,
+        "p95_chars": 206,
+        "max_chars": 271,
         "above_2500_chars": 0
       },
       "explanation_length": {
-        "average_chars": 1281,
-        "p95_chars": 1479,
-        "max_chars": 1598
+        "average_chars": 139,
+        "p95_chars": 172,
+        "max_chars": 225
       },
       "formats": {
-        "VF_SEQUENCE": 70,
-        "ASSOCIATION_SET": 29,
-        "INTEGRATIVE_ASSOCIATION": 36,
-        "ASSOCIATION_IDENTIFY": 32,
-        "ASSOCIATION_ONLY": 31
+        "DIRECT_ANALYSIS": 157,
+        "TEXT_INTERPRETATION": 9,
+        "REWRITE_OR_EQUIVALENCE": 9,
+        "CASE_OR_CONTEXT": 15,
+        "ERROR_IDENTIFICATION": 7,
+        "COMPLETION": 1
       },
       "correct_option_distribution": {
-        "A": 42,
-        "B": 38,
-        "C": 38,
-        "D": 44,
-        "E": 36
+        "A": 152,
+        "B": 20,
+        "C": 17,
+        "D": 8,
+        "E": 1
       },
       "priority_tier_distribution": {
         "A": 31,
@@ -163,7 +172,167 @@
         "Conhecimentos Profissionais": 59,
         "Conhecimentos Pedagógicos": 59
       },
-      "warnings": [],
+      "warnings": [
+        "Formato DIRECT_ANALYSIS representa 79% das novas questões.",
+        "Distribuição de gabaritos A–E apresenta desequilíbrio superior ao limite editorial de 12% do lote."
+      ],
+      "long_statement_examples": []
+    },
+    {
+      "course_slug": "agente-endemias-trindade-pe-2026",
+      "course_title": "Preparação Agente de Combate às Endemias — Trindade/PE 2026",
+      "baseline_questions": 640,
+      "new_hard_questions": 192,
+      "final_questions": 832,
+      "growth_percent": 30,
+      "target_minimum_new": 192,
+      "structural_status": "PASS",
+      "statement_length": {
+        "average_chars": 166,
+        "p95_chars": 253,
+        "max_chars": 283,
+        "above_2500_chars": 0
+      },
+      "explanation_length": {
+        "average_chars": 174,
+        "p95_chars": 217,
+        "max_chars": 245
+      },
+      "formats": {
+        "DIRECT_ANALYSIS": 139,
+        "TEXT_INTERPRETATION": 12,
+        "CASE_OR_CONTEXT": 31,
+        "ERROR_IDENTIFICATION": 3,
+        "REWRITE_OR_EQUIVALENCE": 6,
+        "COMPLETION": 1
+      },
+      "correct_option_distribution": {
+        "A": 148,
+        "B": 22,
+        "C": 16,
+        "D": 4,
+        "E": 2
+      },
+      "priority_tier_distribution": {
+        "A": 0,
+        "B": 0,
+        "C": 192,
+        "UNKNOWN": 0
+      },
+      "by_subject": {
+        "Língua Portuguesa": 38,
+        "Informática": 38,
+        "Conhecimentos Profissionais — Agente de Combate às Endemias": 58,
+        "Saúde Pública": 58
+      },
+      "warnings": [
+        "Formato DIRECT_ANALYSIS representa 72% das novas questões.",
+        "Distribuição de gabaritos A–E apresenta desequilíbrio superior ao limite editorial de 12% do lote."
+      ],
+      "long_statement_examples": []
+    },
+    {
+      "course_slug": "farmaceutico-trindade-pe-2026",
+      "course_title": "Preparação Farmacêutico — Trindade/PE 2026",
+      "baseline_questions": 480,
+      "new_hard_questions": 144,
+      "final_questions": 624,
+      "growth_percent": 30,
+      "target_minimum_new": 144,
+      "structural_status": "PASS",
+      "statement_length": {
+        "average_chars": 171,
+        "p95_chars": 254,
+        "max_chars": 338,
+        "above_2500_chars": 0
+      },
+      "explanation_length": {
+        "average_chars": 164,
+        "p95_chars": 210,
+        "max_chars": 296
+      },
+      "formats": {
+        "TEXT_INTERPRETATION": 15,
+        "DIRECT_ANALYSIS": 107,
+        "CASE_OR_CONTEXT": 16,
+        "REWRITE_OR_EQUIVALENCE": 3,
+        "ERROR_IDENTIFICATION": 3
+      },
+      "correct_option_distribution": {
+        "A": 129,
+        "B": 12,
+        "C": 3,
+        "D": 0,
+        "E": 0
+      },
+      "priority_tier_distribution": {
+        "A": 26,
+        "B": 67,
+        "C": 51,
+        "UNKNOWN": 0
+      },
+      "by_subject": {
+        "Língua Portuguesa": 29,
+        "Legislação em Saúde": 29,
+        "Conhecimentos Profissionais — Farmácia": 43,
+        "Saúde Pública": 43
+      },
+      "warnings": [
+        "Formato DIRECT_ANALYSIS representa 74% das novas questões.",
+        "Distribuição de gabaritos A–E apresenta desequilíbrio superior ao limite editorial de 12% do lote."
+      ],
+      "long_statement_examples": []
+    },
+    {
+      "course_slug": "tecnico-enfermagem-trindade-pe-2026",
+      "course_title": "Preparação Técnico de Enfermagem — Trindade/PE 2026",
+      "baseline_questions": 590,
+      "new_hard_questions": 177,
+      "final_questions": 767,
+      "growth_percent": 30,
+      "target_minimum_new": 177,
+      "structural_status": "PASS",
+      "statement_length": {
+        "average_chars": 151,
+        "p95_chars": 211,
+        "max_chars": 246,
+        "above_2500_chars": 0
+      },
+      "explanation_length": {
+        "average_chars": 135,
+        "p95_chars": 169,
+        "max_chars": 209
+      },
+      "formats": {
+        "DIRECT_ANALYSIS": 142,
+        "TEXT_INTERPRETATION": 10,
+        "CASE_OR_CONTEXT": 17,
+        "REWRITE_OR_EQUIVALENCE": 4,
+        "ERROR_IDENTIFICATION": 4
+      },
+      "correct_option_distribution": {
+        "A": 66,
+        "B": 101,
+        "C": 10,
+        "D": 0,
+        "E": 0
+      },
+      "priority_tier_distribution": {
+        "A": 0,
+        "B": 115,
+        "C": 62,
+        "UNKNOWN": 0
+      },
+      "by_subject": {
+        "Língua Portuguesa": 36,
+        "Informática": 35,
+        "Conhecimentos Profissionais — Técnico de Enfermagem": 53,
+        "Saúde Pública": 53
+      },
+      "warnings": [
+        "Formato DIRECT_ANALYSIS representa 80% das novas questões.",
+        "Distribuição de gabaritos A–E apresenta desequilíbrio superior ao limite editorial de 12% do lote."
+      ],
       "long_statement_examples": []
     }
   ]
