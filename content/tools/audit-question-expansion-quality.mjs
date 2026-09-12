@@ -52,19 +52,15 @@ function rootTopic(subject, key) {
 }
 
 function classifyFormat(statement) {
-  if (/sequ[eê]ncia correta/i.test(statement) && /\bV\b.*\bF\b|verdadeiras? \(V\)/is.test(statement)) return "VF_SEQUENCE";
-  if (/assinale o conjunto correto/i.test(statement)) return "ASSOCIATION_SET";
-  if (/est[aã]o adequadamente relacionadas apenas/i.test(statement)) return "ASSOCIATION_ONLY";
-  if (/identifique quais rela[cç][oõ]es est[aã]o corretas/i.test(statement)) return "ASSOCIATION_IDENTIFY";
-  if (/quest[aã]o integradora|julgue as associa[cç][oõ]es/i.test(statement)) return "INTEGRATIVE_ASSOCIATION";
-  return "OTHER";
-}
-
-function romanAssociationLines(statement) {
-  return String(statement)
-    .split("\n")
-    .map((line) => line.trim())
-    .filter((line) => /^(I|II|III|IV)\.\s/.test(line));
+  const text = String(statement ?? "");
+  const romanLines = text.split("\n").filter((line) => /^(I|II|III|IV)\.\s/.test(line.trim())).length;
+  if (romanLines >= 2 || /assertivas?\s+[IVX]/i.test(text)) return "MULTI_ASSERTION";
+  if (/\btexto\b|\btrecho\b|\bleia\b|infere-se|pode-se inferir|sentido/i.test(text)) return "TEXT_INTERPRETATION";
+  if (/situa[cç][aã]o|cen[aá]rio|durante|ao revisar|ao analisar|em uma visita|em um relat[oó]rio/i.test(text)) return "CASE_OR_CONTEXT";
+  if (/preencha|complete|lacuna/i.test(text)) return "COMPLETION";
+  if (/incorreta|inadequada|erro|desvio/i.test(text)) return "ERROR_IDENTIFICATION";
+  if (/reescrita|substitui[cç][aã]o|mant[eé]m|preserva/i.test(text)) return "REWRITE_OR_EQUIVALENCE";
+  return "DIRECT_ANALYSIS";
 }
 
 function optionPosition(question) {
@@ -116,13 +112,12 @@ for (const frozen of baseline.modules) {
     assert(question.explanation?.trim(), `${frozen.course_slug}: expansão sem explicação`);
     assert(root?.title, `${frozen.course_slug}: expansão sem tópico-raiz válido`);
 
-    const lines = romanAssociationLines(question.statement);
-    assert(lines.length === 4, `${frozen.course_slug}/${lesson.title}: questão de expansão deve integrar exatamente 4 microitens`);
-    assert(new Set(lines.map(normalize)).size === 4, `${frozen.course_slug}/${lesson.title}: microitens repetidos na mesma questão`);
+    const optionBodies = question.options.map((option) => normalize(option.body));
+    assert(optionBodies.every(Boolean), `${frozen.course_slug}/${lesson.title}: alternativa vazia`);
+    assert(new Set(optionBodies).size === 5, `${frozen.course_slug}/${lesson.title}: alternativas duplicadas`);
 
     const format = classifyFormat(question.statement);
     formatCounts[format] = (formatCounts[format] ?? 0) + 1;
-    assert(format !== "OTHER", `${frozen.course_slug}: formato de expansão não reconhecido`);
 
     const position = optionPosition(question);
     assert(position, `${frozen.course_slug}: gabarito ausente`);
@@ -150,9 +145,11 @@ for (const frozen of baseline.modules) {
   const dominantFormat = Object.entries(formatCounts).sort((a, b) => b[1] - a[1])[0] ?? ["NONE", 0];
   const dominantShare = newItems.length ? dominantFormat[1] / newItems.length : 0;
   if (dominantShare > 0.60) warnings.push(`Formato ${dominantFormat[0]} representa ${Math.round(dominantShare * 100)}% das novas questões.`);
+  if (Object.keys(formatCounts).length < 3) warnings.push("Lote apresenta menos de três famílias de formato; ampliar diversidade editorial.");
+
   const longCount = statementLengths.filter((length) => length > 2500).length;
   if (longCount > 0) warnings.push(`${longCount} questão(ões) têm enunciado acima de 2.500 caracteres; revisar legibilidade em tela pequena.`);
-  if (Math.max(...statementLengths) > 8000) warnings.push(`Há enunciado acima de 8.000 caracteres; prioridade alta de revisão editorial.`);
+  if (Math.max(...statementLengths) > 8000) warnings.push("Há enunciado acima de 8.000 caracteres; prioridade alta de revisão editorial.");
 
   const positionValues = Object.values(correctPositionCounts);
   const maxPosition = Math.max(...positionValues);
@@ -191,7 +188,7 @@ for (const frozen of baseline.modules) {
 if (globalLong > 0) globalWarnings.push(`${globalLong} de ${globalNew} questões novas excedem 2.500 caracteres; são válidas estruturalmente, mas merecem revisão de legibilidade.`);
 
 const report = {
-  version: 1,
+  version: 2,
   scope: "Expansão aditiva de questões difíceis >=30%",
   marker,
   status: globalWarnings.length ? "PASS_WITH_EDITORIAL_WARNINGS" : "PASS",
@@ -200,7 +197,8 @@ const report = {
     all_new_questions_original_aprova: true,
     exactly_five_options: true,
     exactly_one_correct_option: true,
-    exactly_four_distinct_microitems_per_expansion_question: true,
+    option_bodies_unique_within_question: true,
+    semantic_structure_not_forced_to_four_microitems: true,
     official_edital_topic_mapping_required: true,
     baseline_preservation_validated_elsewhere: true,
   },
@@ -221,6 +219,7 @@ console.log(JSON.stringify({
     course_slug: module.course_slug,
     growth_percent: module.growth_percent,
     new_hard_questions: module.new_hard_questions,
+    formats: module.formats,
     p95_statement_chars: module.statement_length.p95_chars,
     long_statements: module.statement_length.above_2500_chars,
     warnings: module.warnings.length,
