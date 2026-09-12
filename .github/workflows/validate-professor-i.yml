@@ -15,15 +15,17 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   validate:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Checkout
+      - name: Checkout feature branch
         uses: actions/checkout@v4
+        with:
+          ref: feat/professor-i-anos-iniciais-trindade-2026
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -72,3 +74,20 @@ jobs:
       - name: Dry-run schema v3 importer
         working-directory: apps/api
         run: go run ./cmd/content-import -file ../../content/professor-i-anos-iniciais-trindade-pe-2026-v3.json -dry-run
+
+      - name: Commit generated Professor I content
+        if: github.event_name == 'pull_request'
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/professor-i-anos-iniciais-trindade-pe-2026-v3.json
+          git add content/staging/professor-legislacao-*.json
+          git add content/staging/professor-profissionais-*.json
+          git add content/staging/professor-pedagogicos-*.json
+          if git diff --cached --quiet; then
+            echo "Generated content already materialized."
+          else
+            git commit -m "content: materializa curso Professor I Trindade 2026"
+            git push origin HEAD:feat/professor-i-anos-iniciais-trindade-2026
+          fi
