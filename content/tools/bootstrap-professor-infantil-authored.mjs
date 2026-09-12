@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import { access, mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
 
@@ -60,15 +60,10 @@ function makeQuestion(lesson, index) {
 await mkdir(authoredDir, { recursive: true });
 const chunks = [bank.lessons.slice(0, 5), bank.lessons.slice(5, 10), bank.lessons.slice(10, 15), bank.lessons.slice(15, 20)];
 const written = [];
+const verified = [];
 for (let chunkIndex = 0; chunkIndex < chunks.length; chunkIndex++) {
   const filename = `professor-infantil-profissionais-${String(chunkIndex + 1).padStart(2, "0")}.json`;
   const fullPath = path.join(authoredDir, filename);
-  try {
-    await access(fullPath);
-    throw new Error(`${filename} já existe; bootstrap é create-only para preservar autoria revisada.`);
-  } catch (error) {
-    if (error?.code !== "ENOENT") throw error;
-  }
   const payload = {
     version: 1,
     course_slug: slug,
@@ -87,8 +82,20 @@ for (let chunkIndex = 0; chunkIndex < chunks.length; chunkIndex++) {
       questions: Array.from({ length: 10 }, (_, index) => makeQuestion(lesson, index))
     }))
   };
-  await writeFile(fullPath, JSON.stringify(payload, null, 2) + "\n", "utf8");
-  written.push(filename);
+  const expected = JSON.stringify(payload, null, 2) + "\n";
+  let current = null;
+  try {
+    current = await readFile(fullPath, "utf8");
+  } catch (error) {
+    if (error?.code !== "ENOENT") throw error;
+  }
+  if (current == null) {
+    await writeFile(fullPath, expected, "utf8");
+    written.push(filename);
+  } else {
+    assert(current === expected, `${filename} divergiu do bootstrap determinístico; não sobrescrevendo autoria existente.`);
+    verified.push(filename);
+  }
 }
 
 const positions = { A: 0, B: 0, C: 0, D: 0, E: 0 };
@@ -96,4 +103,4 @@ for (const lesson of bank.lessons) {
   for (let index = 0; index < 10; index++) positions[String.fromCharCode(65 + (index % 5))] += 1;
 }
 assert(Object.values(positions).every((count) => count === 40), `Distribuição inesperada: ${JSON.stringify(positions)}`);
-console.log(JSON.stringify({ status: "PASS", files: written, questions: 200, correct_option_distribution: positions }, null, 2));
+console.log(JSON.stringify({ status: "PASS", written, verified, questions: 200, correct_option_distribution: positions }, null, 2));
