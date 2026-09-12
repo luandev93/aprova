@@ -132,7 +132,7 @@ async function buildSubject({subject, bank, subjectCode, supplements}) {
       topic_keys:[key], questions,
     });
   }
-  return { title:subject.title, position:subject.position, exam_weight_percent:Math.round((subject.exam_question_count/50)*100), topics, lessons };
+  return { title:subject.title, position:subject.position, topics, lessons };
 }
 
 const [baseCurriculum, ptBank, legBank, profBank, pedBank, supplements] = await Promise.all([
