@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "mode": "ADDITIVE_ONLY",
+  "course_slug": "professor-i-anos-iniciais-trindade-pe-2026",
+  "baseline_minimum_questions": 660,
+  "policy": {
+    "preserve_existing_questions": true,
+    "never_replace_or_remove_existing": true,
+    "official_questions_only": true,
+    "require_five_options": true,
+    "require_single_correct_answer": true,
+    "require_verifiable_official_source": true,
+    "annulled_questions_allowed": false,
+    "note": "Questões oficiais são sempre acrescentadas ao banco já validado. As 660 questões INEDITA_APROVA_VALIDADA permanecem como base mínima do curso."
+  },
+  "benchmark": {
+    "reference_file": "content/reference/igeduc-pao-de-acucar-al-2026-professor-educacao-infantil-1a5.json",
+    "board": "IGEDUC",
+    "organization": "Prefeitura de Pão de Açúcar - AL",
+    "exam_title": "Concurso Público nº 001/2026 — Professor de Educação Infantil e do 1º ao 5º Ano",
+    "exam_year": 2026,
+    "official_exam_pdf": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/129/anexos/3aebe257-7dd9-42fe-a464-d12b615b2e27.pdf",
+    "official_final_answer_key_pdf": "https://anexos-r2.selecao.net.br/uploads/797/concursos/129/anexos/b04fbc55-ce1f-4a54-b4f9-d2958153f97b.pdf",
+    "excluded": [
+      "Q8 — anulada no gabarito definitivo",
+      "Q11–Q20 — conteúdo local de Pão de Açúcar/AL, fora do edital específico de Trindade/PE"
+    ]
+  },
+  "questions": []
+}
