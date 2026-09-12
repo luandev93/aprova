@@ -1,0 +1,573 @@
+{
+  "version": 1,
+  "role": "Professor I dos Anos Iniciais (1º ao 5º Ano)",
+  "subject": "Conhecimentos Pedagógicos",
+  "generation_policy": {
+    "questions_per_topic": 10,
+    "minimum_questions_per_lesson": 10,
+    "source_type": "INEDITA_APROVA_VALIDADA",
+    "style": "IGEDUC",
+    "rule": "Cada aula deve ter no mínimo 10 questões estritamente vinculadas ao tópico do edital. Teorias e autores devem ser cobrados por conceitos, implicações pedagógicas, comparações e situações práticas, preservando a autoria correta."
+  },
+  "lessons": [
+    {
+      "topic_position": 1,
+      "title": "Avaliação da aprendizagem",
+      "summary": "Avaliação como processo de produção de evidências para conhecer a aprendizagem, orientar intervenções e, quando necessário, sintetizar resultados, distinguindo funções diagnóstica, formativa e somativa.",
+      "core_points": [
+        "Avaliação diagnóstica identifica conhecimentos prévios e necessidades antes ou no início de uma etapa.",
+        "Avaliação formativa acompanha o processo e retroalimenta ensino e aprendizagem.",
+        "Avaliação somativa sintetiza resultados em determinado momento, sem impedir usos pedagógicos posteriores.",
+        "Diversidade de instrumentos amplia as evidências disponíveis.",
+        "Critérios claros e feedback específico aumentam a utilidade pedagógica da avaliação."
+      ],
+      "igeduc_focus": ["diagnóstica, formativa e somativa", "instrumentos e critérios", "uso dos resultados"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q21", "Q33", "Q58"],
+      "truths": [
+        "Avaliação formativa é utilizada durante o processo para orientar decisões de ensino e aprendizagem.",
+        "Avaliação diagnóstica pode revelar conhecimentos prévios e dificuldades antes de uma nova sequência de ensino.",
+        "Provas, portfólios, observações e produções podem fornecer evidências diferentes e complementares.",
+        "Feedback efetivo é relacionado ao objetivo e indica possibilidades concretas de avanço.",
+        "Resultados avaliativos podem levar o professor a retomar conteúdos ou modificar estratégias."
+      ],
+      "myths": [
+        "Avaliação formativa ocorre apenas depois do encerramento do período letivo.",
+        "Avaliar significa necessariamente atribuir nota numérica ao estudante.",
+        "Uma única prova é suficiente para representar todas as dimensões da aprendizagem.",
+        "O erro deve ser descartado porque não oferece informações sobre o processo de aprendizagem.",
+        "Depois de aplicada a avaliação, o planejamento não deve ser alterado para manter igualdade entre as turmas."
+      ]
+    },
+    {
+      "topic_position": 2,
+      "title": "Currículo escolar",
+      "summary": "Currículo como seleção e organização cultural e pedagógica de conhecimentos, experiências e aprendizagens, articulado às normas nacionais e ao contexto escolar.",
+      "core_points": [
+        "Currículo não se reduz a lista de conteúdos ou ao livro didático.",
+        "BNCC é referência normativa para aprendizagens essenciais, não currículo local completo.",
+        "Currículos incorporam decisões sobre conhecimentos, práticas, valores e experiências educativas.",
+        "Contextualização local pode coexistir com direitos e objetivos comuns de aprendizagem.",
+        "Currículo praticado envolve decisões de planejamento e mediação realizadas na escola."
+      ],
+      "igeduc_focus": ["BNCC versus currículo", "currículo formal e prática", "contextualização"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q25", "Q48", "Q60"],
+      "truths": [
+        "A BNCC define aprendizagens essenciais e serve de referência para elaboração dos currículos das redes e escolas.",
+        "Currículo escolar envolve seleção e organização de conhecimentos e experiências formativas.",
+        "Contextualizar o currículo não significa abandonar as aprendizagens previstas nas referências normativas.",
+        "O modo como conteúdos são ensinados também participa da concretização curricular.",
+        "Currículo pode incorporar diversidade cultural e realidade local de maneira pedagogicamente intencional."
+      ],
+      "myths": [
+        "A BNCC é um currículo único e fechado que proíbe qualquer contextualização local.",
+        "Currículo escolar é sinônimo de sumário do livro didático adotado pela escola.",
+        "Questões culturais e sociais não pertencem ao currículo porque ele trata apenas de conteúdos acadêmicos.",
+        "O currículo se realiza integralmente no documento escrito, independentemente das práticas da escola.",
+        "Adaptar estratégias pedagógicas implica alterar necessariamente os direitos de aprendizagem previstos para a turma."
+      ]
+    },
+    {
+      "topic_position": 3,
+      "title": "Desenvolvimento cognitivo e aprendizagem em Jean Piaget",
+      "summary": "Concepção construtivista piagetiana de desenvolvimento, ação do sujeito, assimilação, acomodação, equilibração e transformações qualitativas das estruturas cognitivas.",
+      "core_points": [
+        "Conhecimento é construído na interação entre sujeito e objeto, não recebido passivamente.",
+        "Assimilação incorpora novas experiências a esquemas existentes.",
+        "Acomodação modifica esquemas diante de exigências que eles não explicam adequadamente.",
+        "Equilibração expressa processo de reorganização entre assimilação e acomodação.",
+        "Nos anos iniciais, operações concretas favorecem raciocínio lógico apoiado em situações e objetos compreensíveis."
+      ],
+      "igeduc_focus": ["assimilação e acomodação", "estágios", "ação do sujeito"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q32"],
+      "truths": [
+        "Para Piaget, o sujeito participa ativamente da construção do conhecimento.",
+        "Assimilação ocorre quando uma experiência é integrada a estruturas cognitivas já disponíveis.",
+        "Acomodação envolve transformação dos esquemas para responder a novas características da experiência.",
+        "O desenvolvimento cognitivo apresenta reorganizações qualitativas ao longo dos estágios descritos por Piaget.",
+        "Situações que provocam conflito cognitivo podem favorecer reorganização de conhecimentos quando adequadamente mediadas."
+      ],
+      "myths": [
+        "Piaget explica aprendizagem como simples cópia mental de informações transmitidas pelo adulto.",
+        "Assimilação e acomodação são processos idênticos e significam apenas memorização.",
+        "Os estágios piagetianos dependem exclusivamente do treinamento escolar e podem ser antecipados por repetição mecânica.",
+        "Na perspectiva piagetiana, o erro não revela raciocínio e deve ser evitado a qualquer custo.",
+        "A teoria de Piaget sustenta que o professor deve permanecer totalmente passivo diante da construção do estudante."
+      ]
+    },
+    {
+      "topic_position": 4,
+      "title": "Desenvolvimento sociocultural da aprendizagem em Lev Vygotsky",
+      "summary": "Aprendizagem e desenvolvimento mediados social e culturalmente, com papel central da linguagem, dos signos, da interação e da zona de desenvolvimento proximal.",
+      "core_points": [
+        "Funções psicológicas superiores desenvolvem-se por processos mediados culturalmente.",
+        "Linguagem tem papel decisivo na mediação e organização do pensamento.",
+        "Zona de desenvolvimento proximal relaciona desempenho independente e possibilidades com ajuda competente.",
+        "Interação com adultos e pares pode criar condições para novas aprendizagens.",
+        "Mediação não significa oferecer respostas prontas, mas organizar apoios produtivos."
+      ],
+      "igeduc_focus": ["mediação", "zona de desenvolvimento proximal", "linguagem e interação"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q30", "Q38"],
+      "truths": [
+        "Na perspectiva histórico-cultural, aprendizagem humana é influenciada por relações sociais e instrumentos culturais.",
+        "A zona de desenvolvimento proximal ajuda a compreender o que o estudante consegue realizar com apoio além do desempenho independente atual.",
+        "A linguagem funciona como instrumento de mediação e participa da organização do pensamento.",
+        "Interações entre pares podem ter valor pedagógico quando favorecem colaboração e elaboração de estratégias.",
+        "O apoio docente pode ser ajustado e gradualmente retirado conforme aumenta a autonomia do estudante."
+      ],
+      "myths": [
+        "Vygotsky considera que o desenvolvimento cognitivo ocorre isoladamente, sem influência social ou cultural.",
+        "Zona de desenvolvimento proximal corresponde apenas ao que o estudante já consegue fazer sozinho.",
+        "Mediação pedagógica significa fornecer a resposta correta antes que o estudante tente resolver a tarefa.",
+        "A linguagem exerce papel secundário e externo ao desenvolvimento das funções psicológicas superiores.",
+        "A teoria vygotskiana defende que somente adultos podem participar de interações relevantes para a aprendizagem."
+      ]
+    },
+    {
+      "topic_position": 5,
+      "title": "Didática e organização do ensino em José Carlos Libâneo",
+      "summary": "Didática como mediação entre finalidades educacionais, conteúdos, métodos, condições de ensino e aprendizagem, destacando planejamento e organização consciente do trabalho docente.",
+      "core_points": [
+        "Didática articula objetivos, conteúdos, métodos, formas de organização e avaliação.",
+        "Ensino é atividade intencional que busca criar condições para apropriação de conhecimentos e desenvolvimento de capacidades.",
+        "Planejamento relaciona finalidades sociais e educacionais às condições concretas da turma.",
+        "Método não é técnica neutra e deve corresponder a objetivos e natureza do conteúdo.",
+        "Professor exerce mediação ativa entre estudante e conhecimento."
+      ],
+      "igeduc_focus": ["componentes do processo didático", "planejamento", "mediação"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q54", "Q60"],
+      "truths": [
+        "Na organização didática, objetivos, conteúdos, métodos e avaliação devem manter relações coerentes.",
+        "O ensino é intencional e requer decisões sobre como criar condições para aprendizagem de conhecimentos sistematizados.",
+        "Planejamento didático considera tanto finalidades educacionais quanto características concretas dos estudantes e do contexto.",
+        "Métodos de ensino devem ser escolhidos em função dos objetivos e dos conteúdos trabalhados.",
+        "A mediação docente organiza a relação do estudante com o objeto de conhecimento sem substituir sua atividade intelectual."
+      ],
+      "myths": [
+        "Didática é apenas um conjunto de técnicas universais aplicáveis da mesma forma em qualquer situação.",
+        "Objetivos educacionais são dispensáveis quando o professor domina bem o conteúdo.",
+        "Planejamento é documento burocrático que não deve ser modificado em resposta à aprendizagem da turma.",
+        "Método de ensino independe da natureza do conteúdo e do objetivo pretendido.",
+        "Mediação docente significa transmitir informações para serem repetidas sem elaboração pelo estudante."
+      ]
+    },
+    {
+      "topic_position": 6,
+      "title": "Educação e pedagogia crítica em Paulo Freire",
+      "summary": "Educação dialógica e problematizadora, leitura crítica do mundo, autonomia, respeito aos saberes dos educandos e rejeição da educação bancária, sem negar responsabilidade docente pelo ensino.",
+      "core_points": [
+        "Educação bancária é criticada por reduzir o estudante a receptor passivo de depósitos de conteúdo.",
+        "Diálogo é relação epistemológica e ética, não conversa sem objetivo.",
+        "Problematização relaciona conhecimento e realidade para promover compreensão crítica.",
+        "Saberes dos educandos são ponto de diálogo e não substituem o conhecimento sistematizado.",
+        "Autonomia se desenvolve com responsabilidade, participação e reflexão."
+      ],
+      "igeduc_focus": ["educação bancária versus problematizadora", "diálogo", "autonomia"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q46", "Q49"],
+      "truths": [
+        "Paulo Freire critica uma educação em que o estudante é tratado apenas como receptor passivo de informações.",
+        "O diálogo freireano participa da construção do conhecimento e exige respeito aos sujeitos envolvidos.",
+        "Problematizar permite relacionar conteúdos com situações do mundo e promover reflexão crítica.",
+        "Valorizar saberes prévios dos estudantes não significa abandonar o ensino de conhecimentos sistematizados.",
+        "A autonomia do educando é incompatível com práticas de humilhação e autoritarismo."
+      ],
+      "myths": [
+        "Paulo Freire defende que o professor não deve ensinar conteúdos nem exercer qualquer responsabilidade pedagógica.",
+        "Educação problematizadora consiste em substituir estudo sistemático por conversas livres sem objetivos.",
+        "Na educação bancária criticada por Freire, o estudante é considerado protagonista crítico da construção do conhecimento.",
+        "O diálogo pedagógico exige que professor e estudante tenham exatamente os mesmos papéis institucionais.",
+        "Respeitar os saberes dos educandos significa aceitar toda afirmação prévia como verdadeira e suficiente."
+      ]
+    },
+    {
+      "topic_position": 7,
+      "title": "Educação inclusiva e diversidade",
+      "summary": "Garantia de acesso, participação, aprendizagem e pertencimento em ambiente comum, com remoção de barreiras, acessibilidade, apoios e valorização da diversidade humana.",
+      "core_points": [
+        "Inclusão desloca o foco da suposta inadequação do estudante para a identificação e remoção de barreiras.",
+        "AEE complementa ou suplementa a escolarização do público da educação especial e não substitui a classe comum.",
+        "Currículo e avaliação podem exigir estratégias acessíveis e apoios diferenciados.",
+        "Diversidade abrange diferenças sociais, culturais, linguísticas, étnico-raciais, de gênero, deficiência e outras dimensões humanas.",
+        "Expectativas altas e apoios adequados são compatíveis."
+      ],
+      "igeduc_focus": ["barreiras", "AEE", "equidade e acessibilidade"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q37", "Q55", "Q57"],
+      "truths": [
+        "Educação inclusiva busca garantir participação e aprendizagem no ensino comum com os apoios necessários.",
+        "O AEE não substitui a escolarização na classe comum.",
+        "Acessibilidade pode envolver recursos físicos, comunicacionais, pedagógicos e tecnológicos.",
+        "A adaptação pedagógica deve responder a barreiras concretas sem presumir incapacidade do estudante.",
+        "Valorizar a diversidade implica combater discriminação e promover pertencimento no ambiente escolar."
+      ],
+      "myths": [
+        "Inclusão adequada exige separar permanentemente estudantes com deficiência para que não atrasem a turma.",
+        "O AEE substitui as aulas regulares para estudantes que necessitam apoio especializado.",
+        "Acessibilidade é responsabilidade exclusiva do professor do atendimento especializado.",
+        "Equidade significa oferecer exatamente o mesmo apoio a todos os estudantes em qualquer situação.",
+        "Uma dificuldade de aprendizagem autoriza reduzir automaticamente todas as expectativas curriculares do estudante."
+      ]
+    },
+    {
+      "topic_position": 8,
+      "title": "Gestão democrática da escola",
+      "summary": "Participação coletiva e institucionalizada na definição, acompanhamento e avaliação das decisões escolares, com transparência, colegiados e responsabilidades claramente definidas.",
+      "core_points": [
+        "Gestão democrática é princípio do ensino público previsto no ordenamento educacional.",
+        "PPP, conselhos e outros espaços colegiados favorecem participação da comunidade.",
+        "Democracia não elimina funções e responsabilidades próprias de direção e profissionais.",
+        "Transparência e acesso à informação qualificam participação.",
+        "Conflitos podem ser tratados por diálogo, mediação e procedimentos institucionais."
+      ],
+      "igeduc_focus": ["participação", "colegiados", "responsabilidade institucional"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q29", "Q47", "Q50"],
+      "truths": [
+        "Gestão democrática envolve participação da comunidade escolar em processos previstos pelas normas do sistema.",
+        "O projeto político-pedagógico pode funcionar como instrumento de construção coletiva de prioridades da escola.",
+        "Conselhos escolares ampliam participação sem substituir automaticamente todas as atribuições da direção.",
+        "Transparência sobre decisões e critérios favorece participação informada.",
+        "Mediação de conflitos é compatível com gestão democrática e convivência respeitosa."
+      ],
+      "myths": [
+        "Gestão democrática significa que toda decisão administrativa deve ser tomada por votação direta de todos os estudantes.",
+        "A participação da comunidade elimina responsabilidades funcionais da equipe gestora.",
+        "Conselhos escolares possuem poder ilimitado acima das leis e normas do sistema de ensino.",
+        "Transparência é desnecessária quando a direção acredita estar agindo em benefício da escola.",
+        "Conflitos são incompatíveis com democracia e devem ser ocultados para preservar a imagem institucional."
+      ]
+    },
+    {
+      "topic_position": 9,
+      "title": "Interdisciplinaridade na educação em Ivani Fazenda",
+      "summary": "Interdisciplinaridade como atitude e prática de diálogo entre saberes e sujeitos, superando fragmentações sem eliminar a identidade das disciplinas.",
+      "core_points": [
+        "Interdisciplinaridade pressupõe diálogo e articulação entre campos de conhecimento.",
+        "Não equivale a misturar conteúdos sem problema ou objetivo comum.",
+        "As disciplinas mantêm identidade e contribuições próprias.",
+        "Atitude interdisciplinar envolve abertura, parceria, reflexão e reciprocidade.",
+        "Planejamento conjunto é condição importante para integração com sentido."
+      ],
+      "igeduc_focus": ["diálogo entre saberes", "não dissolução das disciplinas", "planejamento integrado"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q21 como referência de integração de práticas"],
+      "truths": [
+        "Interdisciplinaridade busca relações significativas entre conhecimentos de diferentes áreas.",
+        "A perspectiva interdisciplinar não exige eliminar as disciplinas escolares.",
+        "Planejamento conjunto ajuda a evitar que um projeto interdisciplinar seja apenas justaposição de tarefas.",
+        "Problemas complexos podem mobilizar contribuições de diferentes campos de conhecimento.",
+        "Em Ivani Fazenda, a atitude interdisciplinar envolve diálogo, abertura e colaboração entre sujeitos e saberes."
+      ],
+      "myths": [
+        "Interdisciplinaridade consiste em extinguir disciplinas e ensinar todos os conteúdos como um único campo indiferenciado.",
+        "Basta usar o mesmo tema em duas disciplinas para garantir interdisciplinaridade, mesmo sem articulação conceitual.",
+        "A interdisciplinaridade impede aprofundamento de conhecimentos específicos de cada área.",
+        "Planejamento coletivo é incompatível com interdisciplinaridade porque cada professor deve trabalhar isoladamente.",
+        "Interdisciplinaridade se reduz a atividades comemorativas realizadas em datas especiais."
+      ]
+    },
+    {
+      "topic_position": 10,
+      "title": "Legislação educacional brasileira",
+      "summary": "Visão articulada dos principais marcos normativos da educação brasileira, com destaque para Constituição, LDB, ECA, PNE, normas de inclusão e direitos educacionais.",
+      "core_points": [
+        "Constituição estabelece direito à educação, princípios e deveres do Estado.",
+        "LDB organiza a educação nacional e distribui competências entre entes e sistemas.",
+        "ECA assegura direitos educacionais de crianças e adolescentes.",
+        "PNE estabelece objetivos e metas nacionais em horizonte decenal.",
+        "Normas devem ser interpretadas de forma articulada e conforme sua hierarquia e competência."
+      ],
+      "igeduc_focus": ["articulação normativa", "direitos educacionais", "competências"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q26", "Q37"],
+      "truths": [
+        "A Constituição reconhece a educação como direito de todos e dever do Estado e da família.",
+        "A LDB disciplina a organização da educação nacional e a atuação dos sistemas de ensino.",
+        "O ECA assegura, entre outros, igualdade de condições para acesso e permanência na escola.",
+        "O PNE estabelece planejamento educacional nacional de duração decenal.",
+        "A escola deve observar simultaneamente normas nacionais, do sistema de ensino e regras institucionais válidas."
+      ],
+      "myths": [
+        "A LDB substitui a Constituição e pode contrariar livremente os princípios constitucionais da educação.",
+        "O ECA trata apenas de medidas protetivas e não contém direitos relacionados à educação.",
+        "O Plano Nacional de Educação tem duração anual e substitui os currículos escolares.",
+        "Norma interna da escola pode afastar direito educacional previsto em lei federal.",
+        "Legislação educacional interessa somente à direção escolar e não produz implicações para a prática docente."
+      ]
+    },
+    {
+      "topic_position": 11,
+      "title": "Planejamento de ensino",
+      "summary": "Organização antecipada e flexível do ensino em diferentes níveis, articulando diagnóstico, objetivos, conteúdos, metodologias, recursos, tempo e avaliação.",
+      "core_points": [
+        "Planejamento pode ocorrer em níveis institucional, curricular, de unidade/sequência e de aula.",
+        "Objetivos orientam seleção de conteúdos, atividades e critérios de avaliação.",
+        "Diagnóstico da turma informa decisões de ensino.",
+        "Planejamento é processo contínuo, não apenas documento inicial.",
+        "Avaliação retroalimenta e pode exigir replanejamento."
+      ],
+      "igeduc_focus": ["coerência interna", "diagnóstico", "flexibilidade"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q34", "Q54", "Q60"],
+      "truths": [
+        "Planejamento de ensino articula objetivos, conteúdos, estratégias, recursos e avaliação.",
+        "Resultados diagnósticos podem orientar prioridades e sequência das atividades.",
+        "Replanejar com base em evidências de aprendizagem é parte do trabalho docente.",
+        "O tempo previsto para uma atividade deve ser compatível com sua complexidade e com as condições da turma.",
+        "Critérios de avaliação devem guardar relação com os objetivos propostos."
+      ],
+      "myths": [
+        "Planejamento é completo quando lista conteúdos, sendo desnecessário definir objetivos ou avaliação.",
+        "Um plano de ensino de qualidade nunca pode ser modificado depois de iniciado o bimestre.",
+        "Diagnóstico da turma é irrelevante porque o planejamento deve ser idêntico para todas as classes.",
+        "A escolha de recursos deve ocorrer antes da definição do que se pretende ensinar.",
+        "Avaliação deve ser planejada separadamente para não influenciar as decisões metodológicas."
+      ]
+    },
+    {
+      "topic_position": 12,
+      "title": "Políticas públicas educacionais",
+      "summary": "Ações, programas, normas e mecanismos de financiamento e cooperação voltados à garantia do direito à educação, com formulação, implementação, monitoramento e avaliação.",
+      "core_points": [
+        "Política pública envolve decisões estatais e arranjos institucionais para enfrentar problemas coletivos.",
+        "Educação brasileira é organizada em regime federativo e requer colaboração entre entes.",
+        "Financiamento, acesso, permanência, qualidade, valorização profissional e equidade são dimensões recorrentes.",
+        "Indicadores podem apoiar monitoramento, mas exigem interpretação contextualizada.",
+        "Participação e controle social aparecem em diferentes políticas educacionais."
+      ],
+      "igeduc_focus": ["ciclo de políticas", "regime de colaboração", "equidade e qualidade"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q45 como referência a fatores institucionais e sociais"],
+      "truths": [
+        "Políticas educacionais podem combinar legislação, financiamento, programas, formação e mecanismos de avaliação.",
+        "Regime de colaboração é relevante porque União, Estados, Distrito Federal e Municípios possuem responsabilidades educacionais próprias.",
+        "Monitorar uma política permite verificar implementação e resultados e pode orientar ajustes.",
+        "Equidade em política educacional pode demandar atenção diferenciada a grupos e territórios mais vulneráveis.",
+        "Controle social e transparência fortalecem acompanhamento de recursos e ações públicas."
+      ],
+      "myths": [
+        "Política pública educacional se resume à publicação de uma lei e não envolve implementação ou financiamento.",
+        "Como a educação é direito nacional, apenas a União possui responsabilidades pela oferta educacional.",
+        "Indicadores educacionais explicam sozinhos todas as causas dos resultados escolares.",
+        "Equidade exige distribuir exatamente os mesmos recursos a todas as situações, independentemente das necessidades.",
+        "Participação social é incompatível com políticas educacionais porque decisões públicas são exclusivamente técnicas."
+      ]
+    },
+    {
+      "topic_position": 13,
+      "title": "Projeto Político-Pedagógico (PPP)",
+      "summary": "Documento e processo coletivo que explicita identidade, princípios, diagnóstico, objetivos, prioridades e formas de ação da escola, orientando o trabalho pedagógico.",
+      "core_points": [
+        "PPP é político porque envolve escolhas, participação e compromisso social; é pedagógico porque orienta ensino e aprendizagem.",
+        "Sua construção deve envolver profissionais e comunidade conforme normas de gestão democrática.",
+        "Diagnóstico institucional sustenta prioridades e metas realistas.",
+        "PPP precisa dialogar com legislação e currículo do sistema.",
+        "Acompanhamento e revisão periódica evitam que se torne documento meramente burocrático."
+      ],
+      "igeduc_focus": ["construção coletiva", "diagnóstico e identidade", "documento vivo"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q47 como referência a papéis institucionais"],
+      "truths": [
+        "O PPP expressa identidade, princípios e prioridades pedagógicas da escola.",
+        "Construção coletiva do PPP é coerente com princípios de gestão democrática.",
+        "Diagnóstico da realidade escolar ajuda a definir objetivos e ações do projeto.",
+        "O PPP deve estar em consonância com normas educacionais e orientações curriculares válidas.",
+        "Avaliar e revisar o PPP permite atualizar ações diante de resultados e mudanças do contexto."
+      ],
+      "myths": [
+        "O PPP deve ser elaborado exclusivamente pela direção para evitar conflitos de opinião.",
+        "Depois de aprovado, o PPP não pode ser revisto durante sua vigência.",
+        "O PPP substitui o currículo e pode afastar normas educacionais superiores.",
+        "A dimensão política do PPP significa vinculação obrigatória da escola a um partido político.",
+        "O PPP serve apenas para cumprir exigência administrativa e não deve orientar o planejamento pedagógico."
+      ]
+    },
+    {
+      "topic_position": 14,
+      "title": "Psicologia da educação",
+      "summary": "Contribuições da psicologia para compreender desenvolvimento, aprendizagem, motivação, afetividade, interação, diferenças individuais e processos de escolarização.",
+      "core_points": [
+        "Desenvolvimento humano envolve dimensões cognitivas, afetivas, sociais e culturais inter-relacionadas.",
+        "Diferentes teorias psicológicas explicam aprendizagem a partir de pressupostos distintos.",
+        "Motivação e emoção influenciam participação, mas não substituem condições pedagógicas de ensino.",
+        "Diferenças individuais não devem ser convertidas em rótulos ou determinismos.",
+        "Conhecimento psicológico pode orientar observação e intervenção pedagógica sem transformar professor em profissional clínico."
+      ],
+      "igeduc_focus": ["desenvolvimento integral", "afetividade", "limites do diagnóstico docente"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q38", "Q42", "Q43", "Q44", "Q51", "Q53"],
+      "truths": [
+        "Aspectos cognitivos, emocionais e sociais podem interagir no processo de aprendizagem.",
+        "Teorias psicológicas oferecem diferentes modelos explicativos e não devem ser tratadas como sinônimos.",
+        "Conhecer desenvolvimento infantil pode ajudar o professor a planejar desafios adequados sem transformar etapas em rótulos rígidos.",
+        "Afetividade e qualidade das interações podem influenciar engajamento e relação com a aprendizagem.",
+        "O professor pode observar sinais e necessidades pedagógicas sem realizar diagnóstico clínico para o qual não esteja habilitado."
+      ],
+      "myths": [
+        "Psicologia da educação permite prever de forma exata o desempenho de cada criança apenas pela idade cronológica.",
+        "Dificuldade escolar é sempre consequência de um transtorno individual do estudante.",
+        "Emoções não interferem em atenção, participação ou memória no contexto escolar.",
+        "Todas as teorias psicológicas explicam aprendizagem pelos mesmos mecanismos.",
+        "O professor pode substituir avaliação clínica especializada ao observar comportamentos em sala de aula."
+      ]
+    },
+    {
+      "topic_position": 15,
+      "title": "Tendências pedagógicas na educação brasileira em Dermeval Saviani",
+      "summary": "Leitura crítica das concepções pedagógicas brasileiras, distinguindo teorias não críticas, crítico-reprodutivistas e a proposta histórico-crítica associada a Saviani, com valorização do conhecimento sistematizado e da prática social.",
+      "core_points": [
+        "Saviani analisa tendências pedagógicas em relação às concepções de educação e sociedade.",
+        "Teorias não críticas tendem a tratar a educação como relativamente autônoma em relação aos condicionantes sociais.",
+        "Teorias crítico-reprodutivistas enfatizam mecanismos de reprodução social, mas são criticadas por limitar possibilidades de ação pedagógica transformadora.",
+        "Pedagogia histórico-crítica valoriza apropriação do conhecimento sistematizado pelas classes populares.",
+        "A prática educativa é compreendida em relação à prática social e às condições históricas."
+      ],
+      "igeduc_focus": ["não críticas", "crítico-reprodutivistas", "histórico-crítica"],
+      "truths": [
+        "Saviani relaciona concepções pedagógicas a diferentes compreensões sobre educação e sociedade.",
+        "A pedagogia histórico-crítica atribui importância à socialização do conhecimento sistematizado.",
+        "Teorias crítico-reprodutivistas evidenciam condicionantes sociais da escola, mas não constituem a própria pedagogia histórico-crítica.",
+        "Na perspectiva histórico-crítica, prática educativa e prática social possuem relação histórica e dialética.",
+        "A crítica ao ensino tradicional não implica rejeitar a relevância dos conhecimentos produzidos historicamente."
+      ],
+      "myths": [
+        "Saviani identifica pedagogia histórico-crítica e teoria da reprodução como a mesma proposta pedagógica.",
+        "A pedagogia histórico-crítica defende que conhecimentos sistematizados são instrumentos de dominação e devem ser excluídos da escola.",
+        "As tendências pedagógicas podem ser compreendidas sem qualquer relação com concepções de sociedade.",
+        "A pedagogia histórico-crítica reduz o trabalho docente à livre expressão espontânea dos estudantes.",
+        "Para Saviani, toda escola apenas reproduz a sociedade e nenhuma prática educativa possui possibilidade de intervenção histórica."
+      ]
+    },
+    {
+      "topic_position": 16,
+      "title": "Teorias da aprendizagem",
+      "summary": "Comparação de diferentes explicações para a aprendizagem, reconhecendo pressupostos, conceitos e implicações pedagógicas de perspectivas comportamentais, cognitivas, construtivistas e histórico-culturais.",
+      "core_points": [
+        "Behaviorismo enfatiza relações entre comportamento, estímulos, consequências e condições ambientais.",
+        "Cognitivismo investiga processos mentais como memória, atenção e organização da informação.",
+        "Construtivismo destaca atividade do sujeito na construção do conhecimento.",
+        "Perspectiva histórico-cultural enfatiza mediação, linguagem e interação social.",
+        "Teorias não devem ser misturadas como se utilizassem os mesmos conceitos e explicações."
+      ],
+      "igeduc_focus": ["comparação conceitual", "implicações pedagógicas", "não confundir autores"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q30", "Q32", "Q38", "Q42", "Q51", "Q53"],
+      "truths": [
+        "Diferentes teorias da aprendizagem podem explicar o mesmo fenômeno a partir de mecanismos distintos.",
+        "Perspectivas comportamentais analisam efeitos de contingências e condições ambientais sobre comportamentos.",
+        "Perspectivas cognitivas atribuem relevância a processos internos de processamento e organização de informações.",
+        "Teorias construtivistas rejeitam a ideia de estudante como simples receptor passivo de conhecimento pronto.",
+        "Na abordagem histórico-cultural, interação social e mediação simbólica têm papel central no desenvolvimento das funções psicológicas superiores."
+      ],
+      "myths": [
+        "Todas as teorias da aprendizagem concordam que aprender é exclusivamente memorizar informações transmitidas.",
+        "Behaviorismo e construtivismo utilizam os mesmos conceitos centrais e diferem apenas na terminologia.",
+        "Cognitivismo ignora completamente memória e atenção por considerar apenas comportamento observável.",
+        "A perspectiva histórico-cultural explica a aprendizagem sem considerar linguagem ou relações sociais.",
+        "Comparar teorias exige escolher uma como verdadeira e considerar todas as demais sem qualquer contribuição."
+      ]
+    },
+    {
+      "topic_position": 17,
+      "title": "Tecnologias educacionais no processo de ensino-aprendizagem",
+      "summary": "Uso crítico, ético, acessível e intencional de tecnologias digitais e não digitais como meios de criação, investigação, comunicação, colaboração e aprendizagem.",
+      "core_points": [
+        "Tecnologia é meio pedagógico e não garante aprendizagem por si só.",
+        "Objetivos de aprendizagem devem orientar escolha de ferramentas.",
+        "Educação midiática inclui verificar fontes, autoria, evidências e vieses.",
+        "Privacidade, segurança e proteção de dados precisam ser consideradas.",
+        "Acessibilidade e desigualdade de acesso interferem no planejamento tecnológico."
+      ],
+      "igeduc_focus": ["intencionalidade", "educação midiática", "uso crítico e seguro"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q40", "Q48", "Q52"],
+      "truths": [
+        "A escolha de tecnologia educacional deve partir do objetivo pedagógico e das condições reais de acesso.",
+        "Educação midiática envolve analisar criticamente autoria, fonte, evidências e intenção de conteúdos digitais.",
+        "Ferramentas digitais podem favorecer colaboração e produção autoral quando utilizadas com mediação adequada.",
+        "Privacidade e segurança de dados são critérios relevantes no uso escolar de plataformas digitais.",
+        "Planejamento inclusivo deve prever alternativas quando parte dos estudantes não dispõe do mesmo acesso tecnológico."
+      ],
+      "myths": [
+        "A simples presença de tablets ou computadores torna uma aula automaticamente inovadora e eficaz.",
+        "Quanto mais aplicativos usados na mesma aula, maior será necessariamente a aprendizagem.",
+        "Educação midiática consiste em aceitar conteúdos publicados na internet desde que tenham aparência profissional.",
+        "Privacidade dos estudantes é irrelevante quando a ferramenta digital é gratuita.",
+        "Atividades digitais devem substituir integralmente práticas presenciais e materiais não digitais."
+      ]
+    },
+    {
+      "topic_position": 18,
+      "title": "Trabalho pedagógico e interdisciplinaridade",
+      "summary": "Organização colaborativa do trabalho docente para integrar objetivos e conhecimentos de diferentes áreas em torno de problemas, projetos ou objetos comuns sem perder rigor conceitual.",
+      "core_points": [
+        "Interdisciplinaridade exige articulação real, não simples coexistência de tarefas.",
+        "Planejamento coletivo ajuda a definir contribuições específicas de cada área.",
+        "Projetos podem organizar investigação e produção com múltiplos conhecimentos.",
+        "Avaliação deve reconhecer objetivos comuns e específicos envolvidos.",
+        "Trabalho pedagógico integrado exige comunicação e corresponsabilidade entre profissionais."
+      ],
+      "igeduc_focus": ["planejamento coletivo", "articulação entre áreas", "projetos"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q21", "Q40"],
+      "truths": [
+        "Um projeto interdisciplinar pode mobilizar conceitos de diferentes áreas para investigar um problema comum.",
+        "Planejamento conjunto permite explicitar o que cada área contribui para a aprendizagem pretendida.",
+        "Interdisciplinaridade preserva a necessidade de rigor conceitual dos conhecimentos envolvidos.",
+        "Avaliação de projeto integrado pode considerar tanto produto coletivo quanto aprendizagens específicas.",
+        "Trabalho pedagógico colaborativo requer comunicação entre professores e outros profissionais envolvidos."
+      ],
+      "myths": [
+        "Interdisciplinaridade ocorre sempre que duas disciplinas usam a mesma palavra-tema, mesmo sem relação entre objetivos.",
+        "Projetos interdisciplinares dispensam planejamento porque devem surgir espontaneamente dos estudantes.",
+        "Trabalho interdisciplinar elimina a necessidade de conhecimentos específicos de cada área.",
+        "Avaliação não é compatível com projetos interdisciplinares porque diferentes áreas não podem ter critérios.",
+        "Planejamento coletivo reduz a autonomia docente e por isso deve ser evitado."
+      ]
+    },
+    {
+      "topic_position": 19,
+      "title": "Construtivismo na educação em Emília Ferreiro",
+      "summary": "Contribuições da psicogênese da língua escrita para compreender como a criança formula e reconstrói hipóteses sobre o sistema de escrita, sem transformar a teoria em método único de alfabetização.",
+      "core_points": [
+        "Emília Ferreiro e Ana Teberosky investigaram conceitualizações infantis sobre a escrita.",
+        "A criança produz hipóteses e interpreta regularidades do sistema, não apenas imita modelos.",
+        "Produções não convencionais podem revelar modos de pensar sobre quantidade, variedade e relação entre fala e escrita.",
+        "Intervenções pedagógicas devem considerar o conhecimento atual do estudante e provocar avanços.",
+        "Psicogênese não é sinônimo de método de alfabetização que dispensa ensino sistemático."
+      ],
+      "igeduc_focus": ["hipóteses de escrita", "sujeito ativo", "psicogênese não é método"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q39"],
+      "truths": [
+        "A psicogênese da língua escrita estuda hipóteses construídas pela criança sobre o funcionamento da escrita.",
+        "Produções infantis podem ser analisadas para compreender critérios e relações que a criança está construindo.",
+        "A criança é considerada sujeito ativo que procura compreender regularidades do sistema de escrita.",
+        "Intervenções docentes podem partir das hipóteses apresentadas e propor desafios que favoreçam sua reorganização.",
+        "Conhecer a psicogênese não elimina a necessidade de ensinar leitura e escrita de forma intencional e sistemática."
+      ],
+      "myths": [
+        "Emília Ferreiro criou um método fechado de alfabetização com sequência obrigatória de exercícios.",
+        "Na psicogênese, qualquer escrita produzida pela criança deve ser considerada convencional e nunca receber intervenção.",
+        "A teoria considera a criança receptora passiva que aprende principalmente por copiar palavras adultas.",
+        "Hipóteses de escrita são rótulos permanentes e devem definir grupos fixos de estudantes durante todo o ano.",
+        "A psicogênese sustenta que correspondências entre sons e letras não têm relevância para compreender o sistema alfabético."
+      ]
+    },
+    {
+      "topic_position": 20,
+      "title": "Avaliação mediadora em Jussara Hoffmann",
+      "summary": "Concepção de avaliação contínua e mediadora que acompanha trajetórias, interpreta manifestações de aprendizagem, promove diálogo e orienta intervenções em lugar de reduzir avaliação à classificação.",
+      "core_points": [
+        "Avaliação mediadora acompanha processos e busca compreender o estudante em sua trajetória.",
+        "Erro pode indicar hipóteses e caminhos de pensamento.",
+        "Professor observa, interpreta, questiona e intervém para favorecer novos avanços.",
+        "Registros e devolutivas ajudam a acompanhar desenvolvimento qualitativo.",
+        "Classificação e nota isolada não esgotam a função pedagógica da avaliação."
+      ],
+      "igeduc_focus": ["mediação", "erro como pista", "avaliação versus classificação"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q21", "Q58"],
+      "truths": [
+        "Na avaliação mediadora, observar e interpretar produções do estudante serve para planejar intervenções que favoreçam aprendizagem.",
+        "O erro pode ser analisado como manifestação de uma hipótese ou estratégia em construção.",
+        "Acompanhamento contínuo permite perceber avanços que uma medida isolada pode não revelar.",
+        "Diálogo e devolutivas fazem parte da mediação avaliativa quando ajudam o estudante a compreender seu percurso.",
+        "Avaliar de forma mediadora não elimina critérios; exige critérios que apoiem interpretação e intervenção pedagógica."
+      ],
+      "myths": [
+        "Avaliação mediadora significa não corrigir erros nem estabelecer qualquer critério de qualidade.",
+        "A nota final é suficiente para cumprir toda a função da avaliação mediadora.",
+        "Erros devem ser contabilizados apenas para classificar estudantes e não precisam ser interpretados.",
+        "Acompanhamento contínuo é incompatível com registros porque a avaliação mediadora deve ser exclusivamente informal.",
+        "Na perspectiva mediadora, o professor não deve intervir depois de observar uma dificuldade para não interferir na autonomia do estudante."
+      ]
+    }
+  ]
+}
