@@ -24,6 +24,14 @@ function normalize(value) {
     .trim();
 }
 
+function normalizeOptionBody(value) {
+  return String(value ?? "")
+    .normalize("NFC")
+    .toLowerCase()
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function isExpansion(question) {
   return String(question.source?.notes ?? "").includes(marker);
 }
@@ -112,7 +120,7 @@ for (const frozen of baseline.modules) {
     assert(question.explanation?.trim(), `${frozen.course_slug}: expansão sem explicação`);
     assert(root?.title, `${frozen.course_slug}: expansão sem tópico-raiz válido`);
 
-    const optionBodies = question.options.map((option) => normalize(option.body));
+    const optionBodies = question.options.map((option) => normalizeOptionBody(option.body));
     assert(optionBodies.every(Boolean), `${frozen.course_slug}/${lesson.title}: alternativa vazia`);
     assert(new Set(optionBodies).size === 5, `${frozen.course_slug}/${lesson.title}: alternativas duplicadas`);
 
