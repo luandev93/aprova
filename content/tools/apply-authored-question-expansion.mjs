@@ -40,9 +40,12 @@ function rootTopic(subject, key) {
   return current ?? null;
 }
 
-function optionBodiesUnique(question) {
+function optionBodyAudit(question) {
   const bodies = (question.options ?? []).map((option) => normalize(option.body));
-  return bodies.length === 5 && bodies.every(Boolean) && new Set(bodies).size === 5;
+  return {
+    bodies,
+    valid: bodies.length === 5 && bodies.every(Boolean) && new Set(bodies).size === 5,
+  };
 }
 
 const moduleBySlug = new Map(baseline.modules.map((module) => [module.course_slug, module]));
@@ -79,7 +82,6 @@ for (const [courseSlug, entries] of grouped) {
       const topicKey = `${normalize(subject.title)}::${normalize(batch.topic_title)}`;
       assert(!touchedTopics.has(topicKey), `${file}: tópico duplicado em lotes autorais: ${batch.topic_title}`);
       touchedTopics.add(topicKey);
-
       assert(Array.isArray(batch.questions), `${file}/${batch.topic_title}: questions ausente`);
       assert(batch.questions.length === batch.required_new_hard_questions, `${file}/${batch.topic_title}: ${batch.questions.length} questões; cota ${batch.required_new_hard_questions}`);
 
@@ -90,15 +92,11 @@ for (const [courseSlug, entries] of grouped) {
       assert(targetLessons.length > 0, `${file}/${batch.topic_title}: nenhuma aula vinculada ao tópico`);
 
       for (const lesson of targetLessons) {
-        const before = lesson.questions ?? [];
         const kept = [];
-        for (const question of before) {
+        for (const question of lesson.questions ?? []) {
           const qRoot = rootTopic(subject, question.topic_keys?.[0]);
-          if (isExpansion(question) && normalize(qRoot?.title) === normalize(batch.topic_title)) {
-            removedSynthetic += 1;
-          } else {
-            kept.push(question);
-          }
+          if (isExpansion(question) && normalize(qRoot?.title) === normalize(batch.topic_title)) removedSynthetic += 1;
+          else kept.push(question);
         }
         lesson.questions = kept;
       }
@@ -113,8 +111,9 @@ for (const [courseSlug, entries] of grouped) {
         assert(question.statement?.trim(), `${file}/${batch.topic_title}: enunciado vazio`);
         assert(question.explanation?.trim(), `${file}/${batch.topic_title}: explicação vazia`);
         assert(question.difficulty === "DIFICIL", `${file}/${batch.topic_title}: questão não DIFICIL`);
-        assert(optionBodiesUnique(question), `${file}/${batch.topic_title}: alternativas inválidas ou duplicadas`);
-        assert(question.options.filter((option) => option.is_correct).length === 1, `${file}/${batch.topic_title}: gabarito deve ser único`);
+        const optionAudit = optionBodyAudit(question);
+        assert(optionAudit.valid, `${file}/${batch.topic_title}: alternativas inválidas ou duplicadas | enunciado=${JSON.stringify(question.statement)} | normalizadas=${JSON.stringify(optionAudit.bodies)}`);
+        assert(question.options.filter((option) => option.is_correct).length === 1, `${file}/${batch.topic_title}: gabarito deve ser único | enunciado=${JSON.stringify(question.statement)}`);
         assert(Array.isArray(question.topic_keys) && question.topic_keys.length > 0, `${file}/${batch.topic_title}: topic_keys ausente`);
         const qRoot = rootTopic(subject, question.topic_keys[0]);
         assert(normalize(qRoot?.title) === normalize(batch.topic_title), `${file}/${batch.topic_title}: topic_keys apontam para ${qRoot?.title ?? "tópico inexistente"}`);
