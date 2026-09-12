@@ -24,6 +24,14 @@ function normalize(value) {
     .trim();
 }
 
+function normalizeOptionBody(value) {
+  return String(value ?? "")
+    .normalize("NFC")
+    .toLowerCase()
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function isExpansion(question) {
   return String(question.source?.notes ?? "").includes(marker);
 }
@@ -41,7 +49,7 @@ function rootTopic(subject, key) {
 }
 
 function optionBodyAudit(question) {
-  const bodies = (question.options ?? []).map((option) => normalize(option.body));
+  const bodies = (question.options ?? []).map((option) => normalizeOptionBody(option.body));
   return {
     bodies,
     valid: bodies.length === 5 && bodies.every(Boolean) && new Set(bodies).size === 5,
