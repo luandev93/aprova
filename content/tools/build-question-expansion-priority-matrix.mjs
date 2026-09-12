@@ -23,11 +23,7 @@ function normalize(value) {
 }
 
 function evidenceCount(topic) {
-  const candidates = [
-    topic.official_igeduc_evidence,
-    topic.igeduc_evidence,
-    topic.evidence,
-  ];
+  const candidates = [topic.official_igeduc_evidence, topic.igeduc_evidence, topic.evidence];
   for (const value of candidates) {
     if (Array.isArray(value)) return value.length;
   }
@@ -53,47 +49,50 @@ function topicWeight(topic) {
 function apportion(total, entries, weightOf) {
   assert(Number.isInteger(total) && total >= 0, `Total inválido para rateio: ${total}`);
   assert(entries.length > 0, "Rateio exige ao menos uma entrada");
-
   const weights = entries.map((entry) => Math.max(0, Number(weightOf(entry)) || 0));
   const sum = weights.reduce((a, b) => a + b, 0);
   assert(sum > 0, "Soma dos pesos deve ser positiva");
-
   const raw = weights.map((weight) => (total * weight) / sum);
   const allocation = raw.map(Math.floor);
-  let remaining = total - allocation.reduce((a, b) => a + b, 0);
-
+  const remaining = total - allocation.reduce((a, b) => a + b, 0);
   const order = raw
     .map((value, index) => ({ index, remainder: value - Math.floor(value) }))
     .sort((a, b) => b.remainder - a.remainder || a.index - b.index);
-
   for (let i = 0; i < remaining; i++) allocation[order[i % order.length].index] += 1;
   return allocation;
 }
 
 function apportionTopics(total, topics) {
-  assert(topics.length > 0, "Disciplina sem tópicos no currículo");
+  assert(topics.length > 0, "Disciplina sem tópicos oficiais no currículo");
   const allocation = new Array(topics.length).fill(0);
-
-  // Toda unidade oficial recebe pelo menos uma questão difícil nova sempre que
-  // a cota da disciplina comporta isso; o excedente concentra-se nos temas de
-  // maior evidência/recorrência IGEDUC.
   if (total >= topics.length) {
     allocation.fill(1);
     total -= topics.length;
   }
-
   if (total > 0) {
     const extra = apportion(total, topics, topicWeight);
     for (let i = 0; i < allocation.length; i++) allocation[i] += extra[i];
   }
-
   return allocation;
 }
 
 function normalizeBlueprint(curriculum) {
   if (Array.isArray(curriculum.exam_blueprint)) return curriculum.exam_blueprint;
   if (Array.isArray(curriculum.exam_blueprint?.subjects)) return curriculum.exam_blueprint.subjects;
-  throw new Error(`${curriculum.course_slug ?? curriculum.title}: exam_blueprint não reconhecido`);
+  if (Array.isArray(curriculum.subjects)) {
+    return curriculum.subjects.map((subject) => ({
+      subject: subject.title,
+      question_count: subject.exam_question_count,
+      weight_percent: subject.exam_question_count && curriculum.source?.exam_questions
+        ? (subject.exam_question_count / curriculum.source.exam_questions) * 100
+        : null,
+    }));
+  }
+  throw new Error(`${curriculum.course_slug ?? curriculum.title}: distribuição da prova não reconhecida`);
+}
+
+function officialTopics(subject) {
+  return (subject.topics ?? []).filter((topic) => String(topic.priority ?? "OFICIAL").toUpperCase() !== "COMPLEMENTAR");
 }
 
 const baseline = JSON.parse(await readFile(baselinePath, "utf8"));
@@ -120,11 +119,10 @@ for (const frozen of baseline.modules) {
 
   const subjectAllocations = apportion(frozen.minimum_additions_30pct, subjectInputs, (entry) => entry.weight);
   const subjectPlans = subjectInputs.map((entry, index) => {
-    const topics = entry.curriculumSubject.topics ?? [];
+    const topics = officialTopics(entry.curriculumSubject);
     assert(topics.length > 0, `${frozen.course_slug}/${entry.baselineSubject.title}: sem tópicos oficiais`);
     const quota = subjectAllocations[index];
     const topicAllocations = apportionTopics(quota, topics);
-
     const topicPlans = topics.map((topic, topicIndex) => ({
       position: topic.position,
       title: topic.title,
@@ -134,15 +132,14 @@ for (const frozen of baseline.modules) {
       priority_score: topicWeight(topic),
       new_hard_questions: topicAllocations[topicIndex],
     }));
-
     assert(topicPlans.reduce((sum, topic) => sum + topic.new_hard_questions, 0) === quota, `${frozen.course_slug}/${entry.baselineSubject.title}: cota de tópicos inconsistente`);
-
     return {
       title: entry.baselineSubject.title,
       exam_weight_percent: Number(entry.bp?.weight_percent ?? 0) || null,
       baseline_questions: entry.baselineSubject.questions,
       new_hard_questions: quota,
       projected_questions: entry.baselineSubject.questions + quota,
+      official_topics_count: topics.length,
       topics: topicPlans,
     };
   });
@@ -166,6 +163,8 @@ const output = {
     minimum_growth_percent: 30,
     new_questions_difficulty: "DIFICIL",
     source_default: "INEDITA_APROVA_VALIDADA",
+    official_edital_only: true,
+    exclude_complementary_topics: true,
     priority_basis: [
       "peso da disciplina no edital",
       "evidência de recorrência IGEDUC registrada no currículo",
@@ -189,6 +188,6 @@ console.log(JSON.stringify({
     baseline_questions: module.baseline_questions,
     new_hard_questions: module.minimum_new_hard_questions,
     target_questions: module.target_questions,
-    subject_quotas: module.subjects.map((subject) => ({ title: subject.title, new_hard_questions: subject.new_hard_questions })),
+    subject_quotas: module.subjects.map((subject) => ({ title: subject.title, new_hard_questions: subject.new_hard_questions, official_topics: subject.official_topics_count })),
   })),
 }, null, 2));
