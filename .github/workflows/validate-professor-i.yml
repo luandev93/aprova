@@ -38,6 +38,9 @@ jobs:
       - name: Build Professor I manifest
         run: node content/tools/build-professor-i-anos-iniciais-manifest.mjs
 
+      - name: Remove benchmark references from public content
+        run: node content/tools/sanitize-professor-i-public-references.mjs
+
       - name: Apply official additive bank
         run: node content/tools/apply-professor-i-official-additions.mjs
 
@@ -60,6 +63,10 @@ jobs:
           if (below.length) throw new Error(`aulas abaixo de 10: ${below.map(l => l.title).join(', ')}`);
           for (const q of questions) {
             if (q.options.filter(o => o.is_correct).length !== 1) throw new Error(`gabarito inválido: ${q.statement}`);
+          }
+          const publicMarkdown = lessons.map(l => l.content_markdown ?? '').join('\n');
+          if (/Pão de Açúcar\s*\/\s*AL|Pão de Açúcar\s*-\s*AL|Prefeitura de Pão de Açúcar/i.test(publicMarkdown)) {
+            throw new Error('referência pública ao benchmark Pão de Açúcar/AL encontrada');
           }
           console.log(JSON.stringify({subjects:m.subjects.length, lessons:lessons.length, questions:questions.length, options:options.length, minimumQuestionsPerLesson:Math.min(...lessons.map(l=>l.questions.length))}, null, 2));
           NODE
