@@ -34,7 +34,6 @@ jobs:
         run: node content/tools/apply-hard-question-expansion.mjs
 
       - name: Replace synthetic expansion with authored batches
-        id: authored_apply
         shell: bash
         run: |
           set +e
@@ -57,6 +56,15 @@ jobs:
 
       - name: Audit expansion editorial integrity
         run: node content/tools/audit-question-expansion-integrity.mjs
+
+      - name: Upload integrity report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: question-expansion-integrity-${{ github.run_id }}
+          path: content/question-expansion-integrity-report.json
+          if-no-files-found: ignore
+          retention-days: 1
 
       - name: Audit expansion editorial quality
         run: node content/tools/audit-question-expansion-quality.mjs
