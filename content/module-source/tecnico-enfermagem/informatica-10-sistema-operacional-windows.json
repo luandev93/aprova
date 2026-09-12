@@ -1,0 +1,410 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic": "Sistema operacional Windows",
+    "position": 10,
+    "source_section": "II.F",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa atualizada em documentação técnica primária e busca de cobrança IGEDUC; nenhum ID ou gabarito foi registrado sem confirmação inequívoca.",
+  "normative_references": [
+    {
+      "title": "Microsoft Support — Windows",
+      "url": "https://support.microsoft.com/en-us/windows"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 10 — Sistema operacional Windows",
+    "objective": "Dominar sistema operacional windows em conceitos, operações e situações práticas de prova.",
+    "content_markdown": "# Aula 10 — Sistema operacional Windows\n\n## 1. Função do sistema operacional\nO Windows gerencia processador, memória, arquivos, dispositivos, usuários e aplicativos. Ele oferece interface gráfica e serviços de sistema. Aplicativo não é sistema operacional; driver traduz operações para hardware específico; firmware inicia e controla funções básicas do equipamento.\n\n## 2. Área de trabalho e janelas\nÁrea de trabalho reúne plano de fundo, ícones, barra de tarefas e menu Iniciar. Minimizar envia a janela à barra sem encerrá-la; maximizar ocupa a área disponível; restaurar retorna ao tamanho anterior; fechar encerra a janela e pode finalizar o aplicativo. Alt+Tab alterna entre janelas abertas.\n\n## 3. Explorador de Arquivos\nO Explorador navega por unidades, pastas e arquivos. Caminho indica localização hierárquica. Arquivo tem nome e extensão; extensão auxilia associação ao programa, mas pode estar ocultada e não garante conteúdo seguro. Barra de endereços, pesquisa, painel de navegação e modos de exibição têm funções diferentes.\n\n## 4. Operações com arquivos\nCopiar mantém o original; mover transfere a localização; renomear altera o nome; excluir envia normalmente à Lixeira quando a origem e configuração permitem. Shift+Delete tende a ignorar a Lixeira. Arrastar pode copiar ou mover conforme origem, destino e teclas modificadoras; confirme o resultado.\n\n## 5. Lixeira\nRestaurar devolve o item ao local original quando possível. Esvaziar remove os itens da Lixeira, mas não é método garantido de destruição irrecuperável. Arquivos de certas unidades removíveis, rede ou muito grandes podem não passar por ela.\n\n## 6. Configurações e Painel de Controle\nConfigurações concentra opções modernas de sistema, dispositivos, rede, contas, privacidade e atualização. Painel de Controle mantém ferramentas tradicionais. Alterar conta, firewall ou programa pode exigir privilégios administrativos; executar como administrador deve ser excepcional.\n\n## 7. Processos e desempenho\nGerenciador de Tarefas mostra aplicativos, processos e uso de CPU, memória, disco e rede. Finalizar tarefa pode perder dados. Inicialização lista programas carregados no login. Alto uso momentâneo não prova infecção; deve ser interpretado com contexto.\n\n## 8. Atualização e segurança\nWindows Update distribui correções e drivers. Microsoft Defender reúne proteção antimalware; Firewall filtra tráfego. Atualização, backup e conta sem privilégio excessivo compõem defesa em camadas. Antivírus não torna seguro qualquer download.\n\n## 9. Usuários, bloqueio e energia\nBloquear preserva a sessão e exige autenticação para retomada; sair encerra a sessão do usuário; suspender mantém estado com baixo consumo; reiniciar encerra e carrega novamente o sistema. Desligar durante atualização pode causar falha. Contas diferentes isolam preferências e permissões.\n\n## 10. Estratégia de prova\nDiferencie minimizar/fechar, bloquear/sair, copiar/mover, Lixeira/destruição definitiva e Configurações/Painel. Observe que caminhos e nomes podem variar entre Windows 10 e 11, mas os conceitos permanecem.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-INF-WIN-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Minimizar uma janela:",
+        "options": [
+          {
+            "position": 1,
+            "body": "fecha aplicativo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "mantém a janela aberta na barra de tarefas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apaga arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "bloqueia usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reinicia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Minimizar não encerra o programa.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Janelas"
+        ]
+      },
+      {
+        "id": "APROVA-INF-WIN-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Explorador de Arquivos serve para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "editar BIOS.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "gerenciar arquivos e pastas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "criar CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substituir firewall.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "enviar e-mail somente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É o gerenciador de arquivos do Windows.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Explorador"
+        ]
+      },
+      {
+        "id": "APROVA-INF-WIN-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Restaurar na Lixeira normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apaga.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "devolve ao local original.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "compacta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "renomeia unidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "formata.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A restauração reverte a exclusão lógica.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Lixeira"
+        ]
+      },
+      {
+        "id": "APROVA-INF-WIN-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Copiar um arquivo:",
+        "options": [
+          {
+            "position": 1,
+            "body": "remove origem.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "mantém original e cria cópia no destino.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "sempre envia à Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "troca extensão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fecha janela.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Copiar difere de mover.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Arquivos"
+        ]
+      },
+      {
+        "id": "APROVA-INF-WIN-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Alt+Tab normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "salva.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "alterna entre janelas abertas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "imprime.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "abre Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "bloqueia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É atalho de alternância de tarefas.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Atalhos"
+        ]
+      },
+      {
+        "id": "APROVA-INF-WIN-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Gerenciador de Tarefas permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "formatar papel.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "examinar processos e recursos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "editar firmware.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "criar domínio.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "criptografar sempre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Exibe processos e consumo.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Processos"
+        ]
+      },
+      {
+        "id": "APROVA-INF-WIN-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Bloquear o Windows:",
+        "options": [
+          {
+            "position": 1,
+            "body": "encerra todos os programas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "protege a sessão sem encerrá-la.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "desinstala apps.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "reinicia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apaga senha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A sessão continua ativa.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Sessão"
+        ]
+      },
+      {
+        "id": "APROVA-INF-WIN-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Shift+Delete tende a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "copiar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "excluir sem usar a Lixeira.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "renomear.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "abrir propriedades.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "desfazer.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O atalho ignora a recuperação comum pela Lixeira.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Exclusão"
+        ]
+      },
+      {
+        "id": "APROVA-INF-WIN-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Uso alto de CPU prova malware?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Não; há várias causas e é preciso contexto.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Somente com SSD.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se houver rede.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Sempre no boot.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Carga legítima também eleva o uso.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Diagnóstico"
+        ]
+      },
+      {
+        "id": "APROVA-INF-WIN-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Executar tudo como administrador é recomendado?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Não; viola menor privilégio.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Só navegadores.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sem senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se offline.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Privilégio elevado amplia impacto de falhas.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Segurança"
+        ]
+      }
+    ]
+  }
+}

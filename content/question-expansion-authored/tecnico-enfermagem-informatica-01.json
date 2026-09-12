@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "course_slug": "tecnico-enfermagem-trindade-pe-2026",
+  "subject_title": "Informática",
+  "batches": [
+    {
+      "topic_title": "Aplicativos de edição de texto",
+      "lesson_title": "Aula 01 — Aplicativos de edição de texto",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Uma equipe precisa revisar um protocolo sem perder o histórico das mudanças propostas. O documento deve permitir identificar alterações de diferentes revisores e aceitar ou rejeitar cada modificação posteriormente. Qual recurso é o mais adequado?",
+          "options": [
+            {"position": 1, "body": "Converter o documento em imagem antes da revisão.", "is_correct": false},
+            {"position": 2, "body": "Ativar o controle de alterações do editor de texto.", "is_correct": true},
+            {"position": 3, "body": "Usar apenas o corretor ortográfico automático.", "is_correct": false},
+            {"position": 4, "body": "Bloquear o arquivo para qualquer edição.", "is_correct": false},
+            {"position": 5, "body": "Substituir o arquivo por uma apresentação de slides.", "is_correct": false}
+          ],
+          "explanation": "O controle de alterações registra inserções, exclusões e outras modificações, permitindo posterior aceitação ou rejeição e identificação do processo de revisão.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Um documento longo possui dezenas de títulos e subtítulos. A equipe quer que qualquer alteração no padrão dos títulos seja aplicada de modo uniforme e que um sumário automático possa ser atualizado depois. A prática mais adequada é:",
+          "options": [
+            {"position": 1, "body": "Formatar manualmente cada título com tamanho de fonte semelhante.", "is_correct": false},
+            {"position": 2, "body": "Aplicar estilos de título estruturados aos níveis do documento.", "is_correct": true},
+            {"position": 3, "body": "Inserir cada título como uma imagem.", "is_correct": false},
+            {"position": 4, "body": "Usar espaços em branco para simular hierarquia.", "is_correct": false},
+            {"position": 5, "body": "Criar uma tabela diferente para cada seção.", "is_correct": false}
+          ],
+          "explanation": "Estilos estruturados permitem padronização, alteração centralizada de aparência e geração de recursos automáticos como sumário.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Ao exportar um relatório para PDF, o usuário percebe que o conteúdo permanece visualmente estável, mas recursos de edição do formato original deixam de estar disponíveis. Isso ocorre porque o PDF é usado principalmente como:",
+          "options": [
+            {"position": 1, "body": "Formato voltado à preservação da apresentação para distribuição e leitura.", "is_correct": true},
+            {"position": 2, "body": "Formato obrigatório para edição colaborativa em tempo real.", "is_correct": false},
+            {"position": 3, "body": "Substituto de banco de dados relacional.", "is_correct": false},
+            {"position": 4, "body": "Formato que elimina qualquer possibilidade de cópia ou alteração.", "is_correct": false},
+            {"position": 5, "body": "Arquivo executável destinado a instalar fontes.", "is_correct": false}
+          ],
+          "explanation": "O PDF é adequado para preservar layout e facilitar distribuição. Isso não significa proteção absoluta contra cópia ou alteração por ferramentas específicas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Armazenamento em nuvem",
+      "lesson_title": "Aula 02 — Armazenamento em nuvem",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Uma pasta local sincronizada com a nuvem contém um arquivo que é apagado por engano. Em seguida, a sincronização ocorre normalmente. Qual conclusão é mais correta?",
+          "options": [
+            {"position": 1, "body": "Sincronização é sempre equivalente a backup imutável e impede qualquer perda.", "is_correct": false},
+            {"position": 2, "body": "A exclusão pode ser propagada aos dispositivos sincronizados; por isso, sincronização não substitui necessariamente uma estratégia de backup com histórico ou versões.", "is_correct": true},
+            {"position": 3, "body": "Arquivos em nuvem nunca podem ser excluídos por usuários.", "is_correct": false},
+            {"position": 4, "body": "A sincronização ocorre apenas em um sentido, do servidor para o computador.", "is_correct": false},
+            {"position": 5, "body": "A única forma de evitar perdas é impedir qualquer acesso remoto.", "is_correct": false}
+          ],
+          "explanation": "Sincronização replica alterações, inclusive exclusões. Serviços podem oferecer lixeira e versionamento, mas isso não torna toda sincronização equivalente a um backup independente.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Um arquivo na nuvem deve ser enviado a um grupo que poderá consultar seu conteúdo, mas não modificar a versão original. Qual configuração atende melhor à necessidade?",
+          "options": [
+            {"position": 1, "body": "Conceder permissão de proprietário a todos.", "is_correct": false},
+            {"position": 2, "body": "Compartilhar com permissão somente de visualização.", "is_correct": true},
+            {"position": 3, "body": "Publicar a senha da conta junto com o link.", "is_correct": false},
+            {"position": 4, "body": "Mover o arquivo para a lixeira antes do compartilhamento.", "is_correct": false},
+            {"position": 5, "body": "Desativar qualquer autenticação do serviço.", "is_correct": false}
+          ],
+          "explanation": "Permissão de visualização preserva o arquivo contra edições pelos destinatários, sem exigir compartilhamento de credenciais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Uma equipe acessa o mesmo documento em diferentes computadores. Um deles fica temporariamente sem internet e recebe alterações locais. Quando a conexão retorna, o sistema detecta mudanças concorrentes. Essa situação demonstra que:",
+          "options": [
+            {"position": 1, "body": "Serviços de nuvem podem precisar reconciliar versões ou conflitos de edição após períodos offline.", "is_correct": true},
+            {"position": 2, "body": "O armazenamento em nuvem impede qualquer trabalho sem conexão.", "is_correct": false},
+            {"position": 3, "body": "A existência de conflito prova que o arquivo foi infectado por malware.", "is_correct": false},
+            {"position": 4, "body": "Toda edição offline substitui automaticamente a versão mais recente sem aviso.", "is_correct": false},
+            {"position": 5, "body": "A sincronização elimina a necessidade de controle de versões.", "is_correct": false}
+          ],
+          "explanation": "Edições concorrentes podem gerar conflitos quando dispositivos voltam a sincronizar, exigindo comparação ou escolha entre versões conforme o serviço utilizado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Backup de dados",
+      "lesson_title": "Aula 03 — Backup de dados",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Uma organização realiza backup completo aos domingos e incremental nos demais dias. Para restaurar o estado de quinta-feira após perda total do sistema, em regra será necessário:",
+          "options": [
+            {"position": 1, "body": "Apenas o incremental de quinta-feira.", "is_correct": false},
+            {"position": 2, "body": "O backup completo de domingo e a sequência de incrementais posteriores até quinta-feira.", "is_correct": true},
+            {"position": 3, "body": "Somente o backup completo do domingo seguinte.", "is_correct": false},
+            {"position": 4, "body": "Nenhum backup, pois incrementais não permitem restauração.", "is_correct": false},
+            {"position": 5, "body": "Apenas o primeiro incremental feito após o completo.", "is_correct": false}
+          ],
+          "explanation": "No modelo incremental, cada backup registra alterações desde o último backup. A restauração exige o completo de referência e os incrementais subsequentes até o ponto desejado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Uma unidade mantém todos os backups em um disco externo permanentemente conectado ao mesmo computador. Essa estratégia ainda apresenta risco relevante porque:",
+          "options": [
+            {"position": 1, "body": "O disco externo não pode armazenar arquivos comuns.", "is_correct": false},
+            {"position": 2, "body": "Falhas, ransomware ou eventos físicos podem atingir simultaneamente dados originais e cópias conectadas.", "is_correct": true},
+            {"position": 3, "body": "Backups só podem ser feitos em mídia óptica.", "is_correct": false},
+            {"position": 4, "body": "Arquivos copiados para disco externo perdem automaticamente suas extensões.", "is_correct": false},
+            {"position": 5, "body": "Discos externos funcionam apenas quando conectados à internet.", "is_correct": false}
+          ],
+          "explanation": "Cópias permanentemente conectadas podem ser atingidas pelo mesmo incidente lógico ou físico. Separação de mídia/local reduz risco de perda simultânea.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Uma rotina de backup é executada diariamente e os relatórios indicam sucesso, mas nenhuma restauração de teste é realizada há anos. O principal problema dessa prática é:",
+          "options": [
+            {"position": 1, "body": "Backups não precisam ser testados quando o software informa sucesso.", "is_correct": false},
+            {"position": 2, "body": "Não há garantia prática de que os dados possam ser recuperados corretamente quando necessários.", "is_correct": true},
+            {"position": 3, "body": "Restaurações de teste apagam obrigatoriamente o backup original.", "is_correct": false},
+            {"position": 4, "body": "Apenas backups manuais podem ser restaurados.", "is_correct": false},
+            {"position": 5, "body": "O teste serve somente para medir velocidade da internet.", "is_correct": false}
+          ],
+          "explanation": "Uma política de backup deve incluir verificação de integridade e testes de restauração, pois a existência da cópia não garante recuperabilidade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Conceitos básicos de hardware e software",
+      "lesson_title": "Aula 04 — Conceitos básicos de hardware e software",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Um computador apresenta lentidão intensa ao alternar entre vários programas, mas possui espaço livre suficiente no SSD. Qual componente está mais diretamente relacionado à manutenção simultânea de dados e programas em uso?",
+          "options": [
+            {"position": 1, "body": "Memória RAM.", "is_correct": true},
+            {"position": 2, "body": "Monitor.", "is_correct": false},
+            {"position": 3, "body": "Impressora.", "is_correct": false},
+            {"position": 4, "body": "Scanner.", "is_correct": false},
+            {"position": 5, "body": "Gabinete, independentemente dos componentes internos.", "is_correct": false}
+          ],
+          "explanation": "A RAM mantém temporariamente dados e programas em execução. Pouca memória pode aumentar uso de memória virtual e degradar a multitarefa mesmo com espaço livre no SSD.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "Assinale a relação correta entre software de sistema e software aplicativo.",
+          "options": [
+            {"position": 1, "body": "O sistema operacional gerencia recursos do computador; um editor de texto executa uma tarefa específica para o usuário.", "is_correct": true},
+            {"position": 2, "body": "Um editor de texto controla diretamente todos os componentes físicos e substitui o sistema operacional.", "is_correct": false},
+            {"position": 3, "body": "Software de sistema é necessariamente um componente físico instalado na placa-mãe.", "is_correct": false},
+            {"position": 4, "body": "Aplicativos funcionam sem qualquer interação com serviços do sistema operacional.", "is_correct": false},
+            {"position": 5, "body": "Sistema operacional e memória RAM são ambos softwares de aplicação.", "is_correct": false}
+          ],
+          "explanation": "O sistema operacional é software de sistema responsável por gerenciar recursos e oferecer serviços; editores de texto são aplicativos voltados a tarefas do usuário.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Correio eletrônico (e-mail)",
+      "lesson_title": "Aula 05 — Correio eletrônico (e-mail)",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Um servidor precisa enviar uma mensagem a vários destinatários externos sem revelar os endereços de uns aos outros. Qual campo deve ser usado para esses destinatários?",
+          "options": [
+            {"position": 1, "body": "Para.", "is_correct": false},
+            {"position": 2, "body": "Cc.", "is_correct": false},
+            {"position": 3, "body": "Cco/Bcc.", "is_correct": true},
+            {"position": 4, "body": "Assunto.", "is_correct": false},
+            {"position": 5, "body": "Responder a todos.", "is_correct": false}
+          ],
+          "explanation": "Cco/Bcc oculta a lista desses destinatários entre si, ao contrário de Para e Cc.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Chega um e-mail com aparência de mensagem institucional, mas o endereço do remetente possui domínio semelhante ao oficial, porém com uma letra trocada, e o link solicita login imediato. A ação mais segura é:",
+          "options": [
+            {"position": 1, "body": "Abrir o link e verificar a autenticidade apenas depois de digitar a senha.", "is_correct": false},
+            {"position": 2, "body": "Responder com a senha para confirmar identidade.", "is_correct": false},
+            {"position": 3, "body": "Não usar o link; acessar o serviço por endereço conhecido e confirmar a mensagem por canal confiável.", "is_correct": true},
+            {"position": 4, "body": "Encaminhar a mensagem a todos os colegas para que testem o link.", "is_correct": false},
+            {"position": 5, "body": "Desativar o antivírus para evitar bloqueio indevido.", "is_correct": false}
+          ],
+          "explanation": "Domínio adulterado e urgência são sinais de phishing. O acesso deve ocorrer por canal conhecido e independente da mensagem suspeita.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Ferramentas de planilhas eletrônicas",
+      "lesson_title": "Aula 06 — Ferramentas de planilhas eletrônicas",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Em uma planilha, a célula C2 contém a fórmula '=A2*$F$1'. Ao copiar a fórmula para C3, qual resultado de referência é esperado?",
+          "options": [
+            {"position": 1, "body": "=A3*$F$1", "is_correct": true},
+            {"position": 2, "body": "=A2*$F$2", "is_correct": false},
+            {"position": 3, "body": "=$A$3*F1", "is_correct": false},
+            {"position": 4, "body": "=A3*F2", "is_correct": false},
+            {"position": 5, "body": "=A2*$F$1, sem qualquer alteração", "is_correct": false}
+          ],
+          "explanation": "A2 é referência relativa e muda para A3 ao copiar uma linha abaixo; $F$1 é absoluta e permanece fixa.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Uma planilha registra valores nas células B2:B20 e o usuário deseja contar apenas quantas células possuem valor numérico maior que 10. Qual abordagem é conceitualmente adequada?",
+          "options": [
+            {"position": 1, "body": "Usar uma função de contagem condicional com critério '>10'.", "is_correct": true},
+            {"position": 2, "body": "Somar todas as células e dividir obrigatoriamente por 10.", "is_correct": false},
+            {"position": 3, "body": "Ordenar as células e considerar que a ordenação já produz a contagem.", "is_correct": false},
+            {"position": 4, "body": "Aplicar apenas formatação em negrito aos valores maiores.", "is_correct": false},
+            {"position": 5, "body": "Converter a planilha em PDF e contar manualmente.", "is_correct": false}
+          ],
+          "explanation": "Funções de contagem condicional permitem contar células que atendem a um critério sem alterar os dados originais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Ao filtrar uma tabela para exibir apenas registros de um determinado setor, o que normalmente acontece com as linhas que não atendem ao critério?",
+          "options": [
+            {"position": 1, "body": "São excluídas definitivamente da planilha.", "is_correct": false},
+            {"position": 2, "body": "Ficam temporariamente ocultas na visualização, permanecendo nos dados.", "is_correct": true},
+            {"position": 3, "body": "São automaticamente movidas para outro arquivo.", "is_correct": false},
+            {"position": 4, "body": "Têm seus valores substituídos por zero.", "is_correct": false},
+            {"position": 5, "body": "Perdem as fórmulas e mantêm apenas texto.", "is_correct": false}
+          ],
+          "explanation": "Filtros alteram a visualização do conjunto, ocultando temporariamente registros fora do critério sem apagá-los.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Formatação de documentos",
+      "lesson_title": "Aula 07 — Formatação de documentos",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Um documento possui títulos visualmente iguais, porém formatados manualmente de formas diferentes. Ao alterar a fonte de um título, os demais não acompanham. Qual solução melhora consistência e manutenção?",
+          "options": [
+            {"position": 1, "body": "Aplicar um estilo comum aos títulos e modificar o estilo quando necessário.", "is_correct": true},
+            {"position": 2, "body": "Inserir espaços adicionais antes de cada título.", "is_correct": false},
+            {"position": 3, "body": "Converter cada título em imagem.", "is_correct": false},
+            {"position": 4, "body": "Usar uma fonte diferente em cada página.", "is_correct": false},
+            {"position": 5, "body": "Duplicar o documento para cada título.", "is_correct": false}
+          ],
+          "explanation": "Estilos padronizam elementos e permitem mudanças globais de aparência sem reformatação individual.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Um relatório precisa ter numeração automática de páginas e identificação do documento repetida em todas elas. Qual combinação de recursos é mais apropriada?",
+          "options": [
+            {"position": 1, "body": "Cabeçalho ou rodapé com campo automático de número de página.", "is_correct": true},
+            {"position": 2, "body": "Inserir manualmente o número no corpo de cada página.", "is_correct": false},
+            {"position": 3, "body": "Criar uma tabela diferente para cada número.", "is_correct": false},
+            {"position": 4, "body": "Usar apenas o recurso de localizar e substituir.", "is_correct": false},
+            {"position": 5, "body": "Salvar cada página como arquivo separado.", "is_correct": false}
+          ],
+          "explanation": "Cabeçalhos e rodapés permitem repetição automática e campos de numeração que se atualizam conforme a paginação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Uma tabela extensa ultrapassa a largura da página em orientação retrato. Sem reduzir excessivamente a fonte, uma solução de formatação possível é:",
+          "options": [
+            {"position": 1, "body": "Alterar a orientação da página para paisagem quando apropriado.", "is_correct": true},
+            {"position": 2, "body": "Remover todas as margens e ocultar parte das colunas.", "is_correct": false},
+            {"position": 3, "body": "Transformar obrigatoriamente o documento em áudio.", "is_correct": false},
+            {"position": 4, "body": "Inserir quebras de linha aleatórias dentro dos números.", "is_correct": false},
+            {"position": 5, "body": "Aplicar sublinhado a todas as células para aumentar espaço horizontal.", "is_correct": false}
+          ],
+          "explanation": "A orientação paisagem amplia a área horizontal útil e pode acomodar tabelas largas sem comprometer tanto a legibilidade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "version": 1,
+  "course_slug": "agente-endemias-trindade-pe-2026",
+  "subject_title": "Conhecimentos Profissionais — Agente de Combate às Endemias",
+  "batches": [
+    {
+      "topic_title": "Registro das visitas, inspeções, focos encontrados e medidas adotadas",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Em uma visita, o ACE encontrou um foco, eliminou o recipiente e orientou o morador. Ao preencher o registro, considera anotar apenas 'visita realizada'. Qual é a principal perda decorrente desse registro incompleto?",
+          "options": [
+            {"position": 1, "body": "A equipe deixa de saber o achado, a intervenção realizada e a necessidade de eventual acompanhamento, prejudicando análise e continuidade.", "is_correct": true},
+            {"position": 2, "body": "Nenhuma, porque o simples registro da presença substitui todas as informações de campo.", "is_correct": false},
+            {"position": 3, "body": "Apenas o nome do morador deixa de constar, sem impacto na vigilância.", "is_correct": false},
+            {"position": 4, "body": "O sistema automaticamente reconstrói todos os detalhes omitidos.", "is_correct": false},
+            {"position": 5, "body": "A visita passa a valer como consulta clínica.", "is_correct": false}
+          ],
+          "explanation": "O registro deve refletir o que ocorreu: achado, medida, orientação, pendência e necessidade de retorno. Informação resumida demais compromete indicadores e continuidade das ações.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-11"]
+        },
+        {
+          "statement": "Um agente percebe que marcou por engano 'sem foco' em um imóvel onde havia sido coletada amostra. Qual princípio deve orientar a correção do registro?",
+          "options": [
+            {"position": 1, "body": "Corrigir o dado pelo procedimento disponível, mantendo coerência com o ocorrido e evitando criar informação fictícia para fechar a produção.", "is_correct": true},
+            {"position": 2, "body": "Manter o erro para não alterar estatísticas já lançadas.", "is_correct": false},
+            {"position": 3, "body": "Apagar toda a visita, inclusive os dados corretos.", "is_correct": false},
+            {"position": 4, "body": "Criar um segundo imóvel fictício para compensar o lançamento.", "is_correct": false},
+            {"position": 5, "body": "Registrar qualquer resultado, pois o sistema de vigilância independe da qualidade do dado.", "is_correct": false}
+          ],
+          "explanation": "Qualidade do dado exige correção transparente do erro pelo fluxo apropriado. Manter informação sabidamente falsa compromete a vigilância e pode gerar decisões inadequadas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-11"]
+        },
+        {
+          "statement": "Uma área não pôde ser inspecionada, mas o restante do imóvel estava sem foco. Como o registro deve tratar essa situação?",
+          "options": [
+            {"position": 1, "body": "Distinguir a parte inspecionada da pendência, sem transformar inspeção parcial em resultado completo.", "is_correct": true},
+            {"position": 2, "body": "Registrar o imóvel inteiro como negativo porque a maior parte foi vistoriada.", "is_correct": false},
+            {"position": 3, "body": "Omitir a visita porque houve limitação.", "is_correct": false},
+            {"position": 4, "body": "Registrar automaticamente foco confirmado na área não vista.", "is_correct": false},
+            {"position": 5, "body": "Eliminar qualquer necessidade de retorno.", "is_correct": false}
+          ],
+          "explanation": "Registro fiel separa achado de ausência de observação. A pendência deve permanecer visível para que a equipe possa organizar retorno e interpretar corretamente a cobertura.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-11"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Preenchimento e atualização de formulários e sistemas de informação de vigilância em saúde",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Dois agentes registram o mesmo imóvel com endereços ligeiramente diferentes, gerando duplicidade no sistema. Qual medida ajuda mais a prevenir esse problema?",
+          "options": [
+            {"position": 1, "body": "Padronizar identificação e conferência dos dados cadastrais antes de criar novo registro.", "is_correct": true},
+            {"position": 2, "body": "Criar um cadastro novo a cada visita, mesmo que o imóvel já exista.", "is_correct": false},
+            {"position": 3, "body": "Remover campos de endereço dos formulários.", "is_correct": false},
+            {"position": 4, "body": "Usar nomes fictícios para facilitar o preenchimento.", "is_correct": false},
+            {"position": 5, "body": "Evitar atualização de cadastros antigos.", "is_correct": false}
+          ],
+          "explanation": "Sistemas de vigilância dependem de identificação consistente dos registros. Conferir cadastro existente e padronizar dados reduz duplicidades e melhora a análise territorial.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-12"]
+        },
+        {
+          "statement": "Um sistema fica temporariamente indisponível durante o trabalho de campo. Qual conduta preserva melhor a qualidade da informação?",
+          "options": [
+            {"position": 1, "body": "Registrar os dados pelo fluxo contingencial autorizado e lançá-los posteriormente, preservando data, origem e conteúdo do ocorrido.", "is_correct": true},
+            {"position": 2, "body": "Inventar dados aproximados quando o sistema voltar.", "is_correct": false},
+            {"position": 3, "body": "Descartar todas as informações coletadas no período.", "is_correct": false},
+            {"position": 4, "body": "Marcar todos os imóveis como sem foco para acelerar o lançamento posterior.", "is_correct": false},
+            {"position": 5, "body": "Duplicar registros para garantir que algum deles seja salvo.", "is_correct": false}
+          ],
+          "explanation": "Indisponibilidade tecnológica não elimina a necessidade de rastreabilidade. Um fluxo contingencial permite preservar o dado real até sua inserção no sistema oficial.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-12"]
+        },
+        {
+          "statement": "Por que a atualização tempestiva dos sistemas de vigilância é relevante para o planejamento?",
+          "options": [
+            {"position": 1, "body": "Porque dados atuais permitem reconhecer mudanças de risco, priorizar áreas e avaliar ações com menor defasagem.", "is_correct": true},
+            {"position": 2, "body": "Porque o sistema substitui integralmente a observação de campo.", "is_correct": false},
+            {"position": 3, "body": "Porque somente dados antigos podem ser comparados entre territórios.", "is_correct": false},
+            {"position": 4, "body": "Porque atualização frequente dispensa validação dos registros.", "is_correct": false},
+            {"position": 5, "body": "Porque formulários servem apenas para controle administrativo sem função epidemiológica.", "is_correct": false}
+          ],
+          "explanation": "Dados recentes e confiáveis retroalimentam o planejamento, permitindo detectar mudanças e orientar prioridades. Sistemas não substituem o campo; organizam e tornam analisáveis as informações produzidas nele.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-12"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Utilização adequada de equipamentos, materiais e produtos empregados no controle de endemias",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Antes de iniciar uma atividade, o ACE percebe que um equipamento necessário está danificado e pode produzir leitura incorreta ou risco durante o uso. Qual conduta é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Retirar o equipamento de uso e comunicar a necessidade de avaliação, manutenção ou substituição antes da atividade correspondente.", "is_correct": true},
+            {"position": 2, "body": "Usá-lo normalmente até ocorrer falha completa.", "is_correct": false},
+            {"position": 3, "body": "Improvisar peças sem orientação para manter a meta diária.", "is_correct": false},
+            {"position": 4, "body": "Omitir o defeito para evitar registro de ocorrência.", "is_correct": false},
+            {"position": 5, "body": "Transferir o equipamento a um morador para que faça o teste.", "is_correct": false}
+          ],
+          "explanation": "Equipamento danificado pode comprometer segurança e qualidade do trabalho. A conduta adequada é interromper seu uso e seguir o fluxo de manutenção ou substituição.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-13"]
+        },
+        {
+          "statement": "Um material de campo é utilizado para finalidade diferente daquela prevista, embora exista procedimento específico para seu uso correto. Qual risco essa prática introduz?",
+          "options": [
+            {"position": 1, "body": "Pode comprometer eficácia, rastreabilidade e segurança, além de afastar a atividade do procedimento padronizado.", "is_correct": true},
+            {"position": 2, "body": "Nenhum, porque qualquer material pode ser usado para qualquer finalidade.", "is_correct": false},
+            {"position": 3, "body": "Apenas risco estético, sem impacto operacional.", "is_correct": false},
+            {"position": 4, "body": "O uso improvisado sempre melhora a eficiência.", "is_correct": false},
+            {"position": 5, "body": "A padronização só é necessária em atividades administrativas.", "is_correct": false}
+          ],
+          "explanation": "Uso correto de materiais e equipamentos faz parte da segurança e da qualidade. Improvisação pode alterar desempenho, expor pessoas e dificultar a repetibilidade das ações.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-13"]
+        },
+        {
+          "statement": "Ao final da atividade com determinado equipamento reutilizável, qual princípio deve orientar seu cuidado?",
+          "options": [
+            {"position": 1, "body": "Seguir o procedimento de limpeza, conservação, guarda e verificação correspondente ao equipamento, evitando contaminação e deterioração.", "is_correct": true},
+            {"position": 2, "body": "Guardar imediatamente ainda sujo para não alterar o material.", "is_correct": false},
+            {"position": 3, "body": "Compartilhar o equipamento sem qualquer verificação entre atividades incompatíveis.", "is_correct": false},
+            {"position": 4, "body": "Descartar todo equipamento reutilizável após um único uso.", "is_correct": false},
+            {"position": 5, "body": "Deixar o equipamento exposto ao ambiente para facilitar acesso.", "is_correct": false}
+          ],
+          "explanation": "Conservação adequada reduz dano, contaminação e falhas. O procedimento deve ser compatível com o tipo de equipamento e com as orientações de segurança do serviço.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-13"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Uso correto de equipamentos de proteção individual durante as atividades de campo",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Um agente usa o EPI indicado, mas o equipamento está rasgado e não oferece a proteção esperada. Qual interpretação é correta?",
+          "options": [
+            {"position": 1, "body": "O simples uso formal não basta; o EPI precisa estar adequado à atividade, em condição de uso e corretamente utilizado.", "is_correct": true},
+            {"position": 2, "body": "Qualquer EPI danificado mantém integralmente sua proteção.", "is_correct": false},
+            {"position": 3, "body": "O dano é irrelevante se a atividade for rápida.", "is_correct": false},
+            {"position": 4, "body": "O agente deve compensar o defeito aumentando a dose do produto utilizado.", "is_correct": false},
+            {"position": 5, "body": "EPI serve apenas para cumprir registro burocrático.", "is_correct": false}
+          ],
+          "explanation": "Proteção depende da seleção adequada, integridade e uso correto do EPI. Equipamento danificado pode não cumprir sua função e deve ser substituído ou tratado conforme o fluxo do serviço.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-14"]
+        },
+        {
+          "statement": "Durante atividade de campo, surge risco não previsto para o qual o agente não dispõe do EPI necessário. Qual conduta é mais segura?",
+          "options": [
+            {"position": 1, "body": "Interromper ou adiar a tarefa específica até que haja condição segura e comunicar a necessidade de proteção adequada.", "is_correct": true},
+            {"position": 2, "body": "Prosseguir sem proteção para evitar perda de produtividade.", "is_correct": false},
+            {"position": 3, "body": "Substituir qualquer EPI por peça de roupa comum sem avaliação.", "is_correct": false},
+            {"position": 4, "body": "Pedir ao morador que execute a tarefa de risco.", "is_correct": false},
+            {"position": 5, "body": "Ocultar a existência do risco no registro.", "is_correct": false}
+          ],
+          "explanation": "Quando faltam condições seguras, a tarefa de risco não deve ser executada de forma improvisada. Segurança do trabalhador prevalece sobre a meta operacional.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-14"]
+        },
+        {
+          "statement": "Por que EPI não deve ser entendido como substituto das demais medidas de segurança?",
+          "options": [
+            {"position": 1, "body": "Porque a prevenção também depende de planejamento, procedimento, controle da fonte de risco e organização segura do trabalho.", "is_correct": true},
+            {"position": 2, "body": "Porque EPI não possui qualquer utilidade em campo.", "is_correct": false},
+            {"position": 3, "body": "Porque somente medidas administrativas protegem trabalhadores.", "is_correct": false},
+            {"position": 4, "body": "Porque usar EPI aumenta obrigatoriamente a exposição.", "is_correct": false},
+            {"position": 5, "body": "Porque o EPI deve ser usado apenas após um acidente.", "is_correct": false}
+          ],
+          "explanation": "EPI é uma camada de proteção. Segurança efetiva combina organização da atividade, eliminação ou controle do risco quando possível, procedimentos e proteção individual adequada.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-14"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Armazenamento, transporte e utilização segura de produtos destinados ao controle de vetores",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Um produto de controle foi retirado da embalagem original e colocado em recipiente sem identificação. Qual é o problema mais grave dessa prática?",
+          "options": [
+            {"position": 1, "body": "Perde-se informação essencial de identificação e segurança, aumentando risco de uso incorreto, exposição e confusão com outros produtos.", "is_correct": true},
+            {"position": 2, "body": "Nenhum, desde que o recipiente seja menor.", "is_correct": false},
+            {"position": 3, "body": "A troca de recipiente sempre melhora a estabilidade do produto.", "is_correct": false},
+            {"position": 4, "body": "O único efeito é tornar o transporte mais rápido.", "is_correct": false},
+            {"position": 5, "body": "Produtos de controle não precisam ser identificados durante armazenamento.", "is_correct": false}
+          ],
+          "explanation": "Identificação e acondicionamento correto são barreiras de segurança. Recipiente sem rótulo favorece troca, uso indevido e exposição, além de dificultar resposta a incidentes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-15"]
+        },
+        {
+          "statement": "Durante transporte, um produto é colocado junto a alimentos e objetos de uso pessoal. Qual avaliação é mais adequada?",
+          "options": [
+            {"position": 1, "body": "A prática é insegura; produtos destinados ao controle devem ser transportados de modo a evitar contato, contaminação e exposição indevida.", "is_correct": true},
+            {"position": 2, "body": "A prática é adequada se o trajeto for curto.", "is_correct": false},
+            {"position": 3, "body": "Alimentos podem ser usados para estabilizar o produto durante o transporte.", "is_correct": false},
+            {"position": 4, "body": "A separação só é necessária após a abertura da embalagem.", "is_correct": false},
+            {"position": 5, "body": "Não há risco porque produtos de controle são sempre inofensivos.", "is_correct": false}
+          ],
+          "explanation": "Transporte seguro exige evitar mistura com itens de consumo ou uso pessoal e prevenir vazamento, contaminação e acesso indevido.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-15"]
+        },
+        {
+          "statement": "Um produto apresenta vazamento durante o armazenamento. O que deve orientar a primeira resposta do ACE?",
+          "options": [
+            {"position": 1, "body": "Preservar a segurança, isolar o risco conforme o procedimento e comunicar o incidente para manejo adequado, evitando contato improvisado.", "is_correct": true},
+            {"position": 2, "body": "Espalhar o produto para acelerar a evaporação.", "is_correct": false},
+            {"position": 3, "body": "Transferir o conteúdo com as mãos desprotegidas para qualquer recipiente disponível.", "is_correct": false},
+            {"position": 4, "body": "Ignorar o vazamento se ainda houver produto suficiente para uso.", "is_correct": false},
+            {"position": 5, "body": "Misturar o vazamento com outro produto para neutralizá-lo sem orientação.", "is_correct": false}
+          ],
+          "explanation": "Incidentes com produtos exigem resposta orientada por segurança e procedimento. Improvisação pode ampliar exposição e dano ambiental.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-15"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Participação em campanhas e ações de prevenção e controle de endemias",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Uma campanha de controle concentra grande esforço em um único dia, mas a área apresenta recorrência de criadouros nas semanas seguintes. Qual conclusão é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Campanhas podem intensificar ações, mas precisam articular-se com vigilância e acompanhamento contínuos para reduzir recorrência.", "is_correct": true},
+            {"position": 2, "body": "Uma campanha isolada elimina definitivamente qualquer necessidade de monitoramento.", "is_correct": false},
+            {"position": 3, "body": "Recorrência após campanha prova que educação e inspeção nunca funcionam.", "is_correct": false},
+            {"position": 4, "body": "O território deve ficar sem novas visitas até a campanha seguinte.", "is_correct": false},
+            {"position": 5, "body": "Registros de campanha não devem ser comparados com dados posteriores.", "is_correct": false}
+          ],
+          "explanation": "Campanhas são instrumentos de mobilização e intensificação, não substitutos do processo contínuo de vigilância, registro e monitoramento territorial.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-16"]
+        },
+        {
+          "statement": "Durante ação coletiva, diferentes equipes recebem orientações divergentes sobre como registrar os imóveis visitados. Qual providência melhora a qualidade da campanha?",
+          "options": [
+            {"position": 1, "body": "Padronizar previamente critérios, fluxo de registro e comunicação para que os dados produzidos sejam comparáveis e confiáveis.", "is_correct": true},
+            {"position": 2, "body": "Permitir que cada agente invente seus próprios critérios.", "is_correct": false},
+            {"position": 3, "body": "Eliminar os registros e avaliar a campanha apenas por percepção visual.", "is_correct": false},
+            {"position": 4, "body": "Substituir todos os formulários por mensagens informais sem identificação.", "is_correct": false},
+            {"position": 5, "body": "Registrar apenas os imóveis onde houve recusa.", "is_correct": false}
+          ],
+          "explanation": "Ações coletivas precisam de critérios comuns para que resultados possam ser somados, comparados e usados no planejamento. Padronização reduz inconsistência entre equipes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-16"]
+        },
+        {
+          "statement": "Qual indicador operacional, isoladamente, é insuficiente para avaliar a efetividade de uma campanha?",
+          "options": [
+            {"position": 1, "body": "Somente o número bruto de imóveis visitados, sem considerar achados, cobertura, medidas adotadas e evolução do risco.", "is_correct": true},
+            {"position": 2, "body": "A combinação entre cobertura, focos encontrados, medidas executadas e acompanhamento posterior.", "is_correct": false},
+            {"position": 3, "body": "A análise de pendências e recusas junto com os resultados territoriais.", "is_correct": false},
+            {"position": 4, "body": "A comparação entre situação anterior e posterior à ação.", "is_correct": false},
+            {"position": 5, "body": "O registro das áreas que exigem continuidade.", "is_correct": false}
+          ],
+          "explanation": "Volume de visitas mede atividade, não necessariamente resultado. Efetividade exige interpretar cobertura, achados, intervenções, pendências e evolução do risco.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-16"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Comunicação à equipe de saúde sobre situações de risco e ocorrências identificadas no território",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "O ACE identifica aumento incomum de focos em uma área e vários moradores relatam sintomas compatíveis com agravo de interesse da vigilância. Qual comunicação é mais útil à equipe?",
+          "options": [
+            {"position": 1, "body": "Informar oportunamente os achados ambientais, localização, extensão observada, relatos relevantes e medidas já adotadas, sem transformar o relato em diagnóstico clínico.", "is_correct": true},
+            {"position": 2, "body": "Aguardar obrigatoriamente o fechamento mensal para evitar comunicação precoce.", "is_correct": false},
+            {"position": 3, "body": "Comunicar apenas que 'há problema', sem localização ou descrição.", "is_correct": false},
+            {"position": 4, "body": "Confirmar diagnóstico dos moradores antes de avisar a equipe.", "is_correct": false},
+            {"position": 5, "body": "Divulgar nomes e endereços em rede social pública.", "is_correct": false}
+          ],
+          "explanation": "Comunicação útil é tempestiva e objetiva, com contexto territorial e distinção entre achado ambiental, relato e diagnóstico. Isso permite resposta da equipe sem extrapolar a competência do ACE.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-17"]
+        },
+        {
+          "statement": "Uma ocorrência de campo parece pequena isoladamente, mas se repete em vários imóveis da mesma área. Por que comunicar o padrão agregado é importante?",
+          "options": [
+            {"position": 1, "body": "Porque a repetição pode indicar mudança territorial relevante que não seria percebida ao analisar cada evento separadamente.", "is_correct": true},
+            {"position": 2, "body": "Porque eventos repetidos devem ser excluídos do sistema.", "is_correct": false},
+            {"position": 3, "body": "Porque toda repetição confirma automaticamente epidemia.", "is_correct": false},
+            {"position": 4, "body": "Porque a equipe só pode atuar quando todos os imóveis tiverem o mesmo achado.", "is_correct": false},
+            {"position": 5, "body": "Porque comunicação substitui a necessidade de registro individual.", "is_correct": false}
+          ],
+          "explanation": "Vigilância territorial depende de reconhecer padrões. Repetição em área delimitada pode aumentar prioridade, mas não autoriza conclusões diagnósticas sem análise adequada.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-17"]
+        },
+        {
+          "statement": "Qual característica torna uma comunicação de risco mais acionável para a equipe?",
+          "options": [
+            {"position": 1, "body": "Ser específica quanto ao local, achado, momento, extensão, medidas tomadas e pendências.", "is_correct": true},
+            {"position": 2, "body": "Ser genérica e sem referência temporal.", "is_correct": false},
+            {"position": 3, "body": "Omitir limitações da inspeção para parecer mais conclusiva.", "is_correct": false},
+            {"position": 4, "body": "Incluir apenas opinião pessoal sem observação objetiva.", "is_correct": false},
+            {"position": 5, "body": "Ser feita somente após desaparecer o risco.", "is_correct": false}
+          ],
+          "explanation": "Informação acionável permite localizar e compreender o problema, saber o que já foi feito e o que falta. Isso facilita priorização e continuidade do cuidado e da vigilância.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-17"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Orientação da comunidade sobre eliminação de recipientes e ambientes favoráveis à proliferação de vetores",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Uma comunidade realiza mutirão para retirar recipientes, mas os materiais removidos ficam acumulados em terreno aberto e voltam a reter água. Qual falha ocorreu?",
+          "options": [
+            {"position": 1, "body": "Houve retirada sem destinação adequada, deslocando o risco em vez de eliminá-lo.", "is_correct": true},
+            {"position": 2, "body": "Nenhuma, porque mover o recipiente para outro terreno elimina automaticamente o risco.", "is_correct": false},
+            {"position": 3, "body": "A única falha foi não aplicar medicamento aos moradores.", "is_correct": false},
+            {"position": 4, "body": "O mutirão deveria manter todos os recipientes cheios para facilitar a inspeção.", "is_correct": false},
+            {"position": 5, "body": "Ambientes externos não participam do ciclo de controle vetorial.", "is_correct": false}
+          ],
+          "explanation": "Eliminação efetiva inclui destinação que impeça o objeto de continuar funcionando como criadouro. Apenas deslocar o material pode transferir o problema.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-18"]
+        },
+        {
+          "statement": "Ao orientar sobre recipientes úteis que não podem ser descartados, qual abordagem é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Ensinar como mantê-los protegidos, vedados, secos ou manejados na frequência adequada ao risco identificado.", "is_correct": true},
+            {"position": 2, "body": "Exigir descarte de todo objeto útil sem considerar necessidade ou alternativa segura.", "is_correct": false},
+            {"position": 3, "body": "Recomendar deixar água acumulada para observar o vetor.", "is_correct": false},
+            {"position": 4, "body": "Orientar somente após ocorrer doença na residência.", "is_correct": false},
+            {"position": 5, "body": "Aplicar sempre produto químico doméstico, sem protocolo.", "is_correct": false}
+          ],
+          "explanation": "Recipientes úteis exigem manejo preventivo compatível com sua função. O objetivo é impedir que se tornem criadouros sem criar uma orientação inviável ou insegura.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-18"]
+        },
+        {
+          "statement": "Por que a orientação deve incluir ambientes e estruturas fixas, e não apenas pequenos recipientes descartáveis?",
+          "options": [
+            {"position": 1, "body": "Porque calhas, reservatórios, ralos e outras estruturas também podem criar condições favoráveis quando mal mantidos ou desprotegidos.", "is_correct": true},
+            {"position": 2, "body": "Porque estruturas fixas são sempre focos confirmados.", "is_correct": false},
+            {"position": 3, "body": "Porque pequenos recipientes nunca apresentam risco.", "is_correct": false},
+            {"position": 4, "body": "Porque toda estrutura fixa deve ser removida pelo ACE.", "is_correct": false},
+            {"position": 5, "body": "Porque apenas estruturas fixas entram nos registros de vigilância.", "is_correct": false}
+          ],
+          "explanation": "Prevenção precisa considerar todos os pontos do ambiente capazes de acumular água ou favorecer vetores. Foco não depende de o recipiente ser descartável ou fixo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-18"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Participação em ações integradas de vigilância epidemiológica, ambiental e sanitária",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Em determinada área, há aumento de doença transmitida por vetor, acúmulo de resíduos e estabelecimento com condição sanitária irregular. Qual abordagem expressa melhor uma ação integrada?",
+          "options": [
+            {"position": 1, "body": "Articular informações e competências das vigilâncias epidemiológica, ambiental e sanitária, evitando tratar problemas relacionados como eventos isolados.", "is_correct": true},
+            {"position": 2, "body": "Encaminhar todos os problemas exclusivamente ao ACE, sem participação de outros setores.", "is_correct": false},
+            {"position": 3, "body": "Ignorar resíduos e condições sanitárias porque apenas o vetor importa.", "is_correct": false},
+            {"position": 4, "body": "Substituir investigação territorial por diagnóstico clínico feito em campo pelo ACE.", "is_correct": false},
+            {"position": 5, "body": "Manter cada informação em sistema isolado e impedir comunicação entre equipes.", "is_correct": false}
+          ],
+          "explanation": "Integração de vigilâncias permite compreender relações entre agravos, ambiente e condições sanitárias, com cada área atuando segundo sua competência e compartilhando informação útil.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-19"]
+        },
+        {
+          "statement": "Qual é uma vantagem operacional da integração entre vigilâncias no território?",
+          "options": [
+            {"position": 1, "body": "Reduzir duplicidade de esforços e combinar diferentes tipos de evidência para priorizar respostas mais completas.", "is_correct": true},
+            {"position": 2, "body": "Eliminar a necessidade de registrar a origem de cada informação.", "is_correct": false},
+            {"position": 3, "body": "Permitir que qualquer profissional execute qualquer atribuição sem limite de competência.", "is_correct": false},
+            {"position": 4, "body": "Impedir comunicação com a atenção básica.", "is_correct": false},
+            {"position": 5, "body": "Transformar todo risco ambiental em infração sanitária automaticamente.", "is_correct": false}
+          ],
+          "explanation": "Integração não elimina competências específicas; ela melhora coordenação, compartilhamento de dados e uso dos recursos quando problemas se sobrepõem no território.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-19"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Trabalho integrado com a equipe de saúde nas ações de prevenção, controle e monitoramento de endemias",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "O ACE identifica repetidamente, em visitas, famílias com dificuldade de aderir às medidas preventivas e uma área com aumento de risco ambiental. Qual é a melhor contribuição do trabalho em equipe?",
+          "options": [
+            {"position": 1, "body": "Compartilhar os achados de forma estruturada para que ações educativas, acompanhamento territorial e medidas de vigilância sejam planejadas conjuntamente.", "is_correct": true},
+            {"position": 2, "body": "Manter os dados somente com o agente para evitar interferência de outros profissionais.", "is_correct": false},
+            {"position": 3, "body": "Transferir toda responsabilidade às famílias e encerrar o acompanhamento.", "is_correct": false},
+            {"position": 4, "body": "Substituir as ações de vigilância por prescrição medicamentosa feita pelo ACE.", "is_correct": false},
+            {"position": 5, "body": "Excluir do planejamento as informações ambientais e trabalhar apenas com consultas clínicas.", "is_correct": false}
+          ],
+          "explanation": "Integração com a equipe permite combinar leitura ambiental, educação, atenção e monitoramento. O ACE contribui com informação territorial sem ultrapassar sua competência clínica.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-20"]
+        },
+        {
+          "statement": "Em reunião de equipe, o ACE apresenta apenas o número total de visitas, sem mencionar focos recorrentes, recusas ou áreas pendentes. Qual informação adicional é mais importante para transformar a produção em planejamento?",
+          "options": [
+            {"position": 1, "body": "Distribuição territorial dos achados, recorrências, pendências, medidas adotadas e situações que exigem continuidade.", "is_correct": true},
+            {"position": 2, "body": "Somente a quantidade de quilômetros percorridos pelo agente.", "is_correct": false},
+            {"position": 3, "body": "A cor dos formulários utilizados.", "is_correct": false},
+            {"position": 4, "body": "A ordem alfabética dos moradores visitados, sem relação com risco.", "is_correct": false},
+            {"position": 5, "body": "A exclusão de todos os imóveis que geraram pendência.", "is_correct": false}
+          ],
+          "explanation": "Planejamento precisa de qualidade e distribuição do dado, não apenas volume. Saber onde estão focos, recorrências e pendências permite definir prioridades e responsabilidades da equipe.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-20"]
+        }
+      ]
+    }
+  ]
+}

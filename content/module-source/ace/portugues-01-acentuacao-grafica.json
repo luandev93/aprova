@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic": "Acentuação gráfica",
+    "position": 1,
+    "source_section": "II.F",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [
+    {
+      "question_ref": "Q4231869",
+      "board": "IGEDUC",
+      "organization": "Prefeitura de Salgueiro - PE",
+      "role": "Agente Comunitário de Saúde",
+      "year": 2026,
+      "definitive_answer": "D",
+      "source_url": "https://www.qconcursos.com/questoes-de-concursos/questoes/ccdaf634-96",
+      "status": "OFICIAL_REFERENCIADA",
+      "note": "Questão oficial encontrada e catalogada; texto integral não duplicado neste staging." 
+    },
+    {
+      "question_ref": "Q3148346",
+      "board": "IGEDUC",
+      "organization": "Prefeitura de Calumbi - PE",
+      "role": "Agente Comunitário de Saúde",
+      "year": 2025,
+      "source_url": "https://www.qconcursos.com/questoes-de-concursos/questoes",
+      "status": "OFICIAL_REFERENCIADA",
+      "note": "Questão oficial encontrada sobre identificação de erros de acentuação." 
+    },
+    {
+      "question_ref": "Q2122078",
+      "board": "IGEDUC",
+      "organization": "Prefeitura de Santa Maria do Cambucá - PE",
+      "role": "Agente Comunitário de Saúde",
+      "year": 2023,
+      "source_url": "https://www.qconcursos.com/questoes-de-concursos/questoes",
+      "status": "OFICIAL_REFERENCIADA",
+      "note": "Questão oficial sobre acentuação de paroxítonas terminadas em ditongo." 
+    },
+    {
+      "question_ref": "Q2122074",
+      "board": "IGEDUC",
+      "organization": "Prefeitura de Santa Maria do Cambucá - PE",
+      "role": "Agente Comunitário de Saúde",
+      "year": 2023,
+      "source_url": "https://www.qconcursos.com/questoes-de-concursos/questoes",
+      "status": "OFICIAL_REFERENCIADA",
+      "note": "Questão oficial em formato de julgamento sobre regras de acentuação de paroxítonas." 
+    }
+  ],
+  "lesson": {
+    "title": "Aula 01 — Acentuação gráfica",
+    "objective": "Dominar as regras de acentuação cobradas em nível médio, com atenção aos contrastes e pegadinhas já observados em questões oficiais IGEDUC.",
+    "content_markdown": "# Aula 01 — Acentuação gráfica\n\n## 1. Oxítonas\nSão acentuadas as oxítonas terminadas em -a(s), -e(s), -o(s), -em e -ens, como café, cipó, também e parabéns.\n\n## 2. Paroxítonas\nA regra geral é não acentuar paroxítonas terminadas em -a, -e, -o, -em e -ens; há acentuação em várias terminações específicas, além dos casos tradicionais de palavras terminadas em ditongo, como história e série.\n\n## 3. Proparoxítonas\nTodas as proparoxítonas são acentuadas: lâmpada, público, matemática.\n\n## 4. Hiato\nRecebem acento, em regra, i e u tônicos em hiato quando atendidas as condições ortográficas: saída, saúde, baú, país.\n\n## 5. Ditongos abertos\nEm palavras oxítonas e monossílabos tônicos, os ditongos abertos éi, éu e ói recebem acento: papéis, céu, herói.\n\n## 6. Acento diferencial\nPermanece, entre outros, em pôde (passado) para distinguir de pode (presente), e em pôr para distinguir de por.\n\n## 7. Reforma ortográfica\nAlgumas palavras deixaram de receber acento: ideia, assembleia e heroico.\n\n### Atenção para a IGEDUC\nAs questões localizadas mostram cobrança objetiva de palavras acentuadas, identificação de erros e comparação entre regras próximas. O foco da aula deve ser reconhecer rapidamente a regra aplicada e detectar alterações indevidas em palavras.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-PORT-ACENT-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa em que todas as palavras estão corretamente acentuadas segundo a norma-padrão.",
+        "options": [
+          {"position": 1, "body": "cafe, lâmpada, público, também", "is_correct": false},
+          {"position": 2, "body": "café, lâmpada, público, também", "is_correct": true},
+          {"position": 3, "body": "café, lampada, público, tambem", "is_correct": false},
+          {"position": 4, "body": "café, lâmpada, publico, também", "is_correct": false},
+          {"position": 5, "body": "cafe, lâmpada, publico, tambem", "is_correct": false}
+        ],
+        "explanation": "Café é oxítona terminada em e; lâmpada e público são proparoxítonas; também é oxítona terminada em em. Todas devem receber acento.",
+        "topic_tags": ["Acentuação gráfica", "Oxítonas", "Proparoxítonas"]
+      },
+      {
+        "id": "APROVA-PORT-ACENT-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Qual alternativa apresenta somente palavras que são proparoxítonas e, por isso, recebem acento gráfico?",
+        "options": [
+          {"position": 1, "body": "médico, lâmpada, público", "is_correct": true},
+          {"position": 2, "body": "café, médico, também", "is_correct": false},
+          {"position": 3, "body": "saúde, país, baú", "is_correct": false},
+          {"position": 4, "body": "herói, céu, papéis", "is_correct": false},
+          {"position": 5, "body": "história, café, lâmpada", "is_correct": false}
+        ],
+        "explanation": "Médico, lâmpada e público são proparoxítonas; todas as proparoxítonas recebem acento gráfico.",
+        "topic_tags": ["Acentuação gráfica", "Proparoxítonas"]
+      },
+      {
+        "id": "APROVA-PORT-ACENT-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que a palavra está corretamente escrita após a aplicação das regras atuais de acentuação.",
+        "options": [
+          {"position": 1, "body": "idéia", "is_correct": false},
+          {"position": 2, "body": "assembléia", "is_correct": false},
+          {"position": 3, "body": "heroíco", "is_correct": false},
+          {"position": 4, "body": "ideia", "is_correct": true},
+          {"position": 5, "body": "heróico", "is_correct": false}
+        ],
+        "explanation": "Após o Acordo Ortográfico, palavras paroxítonas com os ditongos abertos ei e oi perderam o acento: ideia, assembleia e heroico.",
+        "topic_tags": ["Acentuação gráfica", "Reforma ortográfica", "Ditongos"]
+      },
+      {
+        "id": "APROVA-PORT-ACENT-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em qual alternativa o acento diferencial está empregado corretamente?",
+        "options": [
+          {"position": 1, "body": "Ontem ele pode comparecer à reunião.", "is_correct": false},
+          {"position": 2, "body": "Hoje ele pôde comparecer à reunião.", "is_correct": false},
+          {"position": 3, "body": "Ontem ele pôde comparecer à reunião.", "is_correct": true},
+          {"position": 4, "body": "Hoje ele pôde comparecido à reunião.", "is_correct": false},
+          {"position": 5, "body": "Ontem ele podeu comparecer à reunião.", "is_correct": false}
+        ],
+        "explanation": "Pôde indica a forma do pretérito perfeito; pode corresponde ao presente. A frase usa corretamente pôde para indicar que isso ocorreu ontem.",
+        "topic_tags": ["Acentuação gráfica", "Acento diferencial", "Pode/Pôde"]
+      },
+      {
+        "id": "APROVA-PORT-ACENT-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que todas as palavras recebem acento pela mesma regra principal: posição tônica e terminação.",
+        "options": [
+          {"position": 1, "body": "café, cipó, também", "is_correct": true},
+          {"position": 2, "body": "lâmpada, café, médico", "is_correct": false},
+          {"position": 3, "body": "saúde, baú, médico", "is_correct": false},
+          {"position": 4, "body": "herói, céu, lâmpada", "is_correct": false},
+          {"position": 5, "body": "história, série, café", "is_correct": false}
+        ],
+        "explanation": "Café, cipó e também são oxítonas acentuadas por terminarem, respectivamente, em e, o e em.",
+        "topic_tags": ["Acentuação gráfica", "Oxítonas"]
+      },
+      {
+        "id": "APROVA-PORT-ACENT-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Qual alternativa contém apenas palavras que apresentam hiato com i ou u tônico acentuado?",
+        "options": [
+          {"position": 1, "body": "saúde, país, baú", "is_correct": true},
+          {"position": 2, "body": "café, país, baú", "is_correct": false},
+          {"position": 3, "body": "herói, saúde, céu", "is_correct": false},
+          {"position": 4, "body": "lâmpada, saída, café", "is_correct": false},
+          {"position": 5, "body": "médico, saúde, também", "is_correct": false}
+        ],
+        "explanation": "Saúde, país e baú apresentam hiato com vogal tônica i ou u em contexto que admite acento gráfico.",
+        "topic_tags": ["Acentuação gráfica", "Hiato"]
+      },
+      {
+        "id": "APROVA-PORT-ACENT-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que todos os vocábulos são monossílabos tônicos ou oxítonas com ditongo aberto acentuado.",
+        "options": [
+          {"position": 1, "body": "céu, herói, papéis", "is_correct": true},
+          {"position": 2, "body": "médico, céu, público", "is_correct": false},
+          {"position": 3, "body": "saúde, herói, lâmpada", "is_correct": false},
+          {"position": 4, "body": "série, papéis, médico", "is_correct": false},
+          {"position": 5, "body": "também, céu, lâmpada", "is_correct": false}
+        ],
+        "explanation": "Céu é monossílabo tônico com ditongo aberto; herói e papéis são oxítonas com ditongo aberto tônico.",
+        "topic_tags": ["Acentuação gráfica", "Ditongos abertos"]
+      },
+      {
+        "id": "APROVA-PORT-ACENT-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa que apresenta somente grafias corretas segundo as regras atuais de acentuação.",
+        "options": [
+          {"position": 1, "body": "órgão, história, ideia", "is_correct": true},
+          {"position": 2, "body": "orgão, história, idéia", "is_correct": false},
+          {"position": 3, "body": "órgão, historia, idéia", "is_correct": false},
+          {"position": 4, "body": "orgão, história, ideia", "is_correct": false},
+          {"position": 5, "body": "órgão, historia, idéia", "is_correct": false}
+        ],
+        "explanation": "Órgão e história recebem acento; ideia perdeu o acento após a reforma ortográfica. Portanto, a alternativa A é a única inteiramente correta.",
+        "topic_tags": ["Acentuação gráfica", "Paroxítonas", "Reforma ortográfica"]
+      },
+      {
+        "id": "APROVA-PORT-ACENT-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Sobre a oposição entre pode e pôde, assinale a afirmativa correta.",
+        "options": [
+          {"position": 1, "body": "As duas formas são equivalentes e o acento é opcional.", "is_correct": false},
+          {"position": 2, "body": "Pode indica passado e pôde indica presente.", "is_correct": false},
+          {"position": 3, "body": "Pôde é forma do pretérito perfeito, enquanto pode pertence ao presente do indicativo.", "is_correct": true},
+          {"position": 4, "body": "Pôde é plural de pode.", "is_correct": false},
+          {"position": 5, "body": "Pôde só pode ser usado antes de vogal.", "is_correct": false}
+        ],
+        "explanation": "O acento diferencial distingue pôde, forma de passado, de pode, forma de presente.",
+        "topic_tags": ["Acentuação gráfica", "Acento diferencial"]
+      },
+      {
+        "id": "APROVA-PORT-ACENT-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa em que há erro de acentuação.",
+        "options": [
+          {"position": 1, "body": "parabéns", "is_correct": false},
+          {"position": 2, "body": "lâmpada", "is_correct": false},
+          {"position": 3, "body": "saúde", "is_correct": false},
+          {"position": 4, "body": "ideia", "is_correct": false},
+          {"position": 5, "body": "papeis", "is_correct": true}
+        ],
+        "explanation": "Papéis é a grafia correta. O erro está em papeis, que deve receber acento no ditongo aberto tônico da oxítona.",
+        "topic_tags": ["Acentuação gráfica", "Ditongos abertos", "Oxítonas"]
+      }
+    ]
+  }
+}

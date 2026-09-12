@@ -1,0 +1,606 @@
+{
+  "version": 1,
+  "course_slug": "agente-endemias-trindade-pe-2026",
+  "subject_title": "Informática",
+  "batches": [
+    {
+      "topic_title": "Aplicativos de edição de texto",
+      "lesson_title": "Aula 01 — Aplicativos de edição de texto",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Um relatório está sendo revisado por três servidores. É necessário preservar o texto original, identificar inserções e exclusões de cada revisor e decidir posteriormente quais alterações serão incorporadas à versão final. Qual combinação de recursos atende melhor a essa necessidade?",
+          "options": [
+            {"position": 1, "body": "Salvar como PDF e proteger o arquivo contra impressão.", "is_correct": false},
+            {"position": 2, "body": "Ativar o controle de alterações e usar comentários para observações que não devam modificar diretamente o texto.", "is_correct": true},
+            {"position": 3, "body": "Aplicar somente o corretor ortográfico e bloquear o teclado após cada revisão.", "is_correct": false},
+            {"position": 4, "body": "Converter todo o documento em imagem antes de distribuí-lo aos revisores.", "is_correct": false},
+            {"position": 5, "body": "Substituir o documento por uma planilha e registrar cada parágrafo em uma célula.", "is_correct": false}
+          ],
+          "explanation": "O controle de alterações registra inserções, exclusões e outras modificações para posterior aceitação ou rejeição; comentários permitem observações sem alterar diretamente o conteúdo. PDF ou imagem dificultariam justamente a revisão estruturada.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Um usuário aplicou manualmente fonte, tamanho e espaçamento a dezenas de títulos. Depois recebeu a ordem de mudar todos os títulos para outro padrão, mantendo o corpo do texto intacto. Qual prática teria tornado a alteração global mais eficiente e consistente?",
+          "options": [
+            {"position": 1, "body": "Inserir cada título como uma figura independente.", "is_correct": false},
+            {"position": 2, "body": "Usar um estilo de título comum e alterar a definição desse estilo.", "is_correct": true},
+            {"position": 3, "body": "Digitar os títulos em letras maiúsculas sem qualquer formatação.", "is_correct": false},
+            {"position": 4, "body": "Criar uma cópia diferente do arquivo para cada título.", "is_correct": false},
+            {"position": 5, "body": "Aplicar a ferramenta localizar apenas às palavras dos títulos, sem relação com formatação.", "is_correct": false}
+          ],
+          "explanation": "Estilos permitem centralizar a formatação de elementos equivalentes. Alterando a definição do estilo, todos os títulos associados podem ser atualizados de forma coerente, sem edição manual individual.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Durante a edição de um documento, um servidor precisa inserir uma lista de nomes em várias páginas e garantir que um mesmo cabeçalho institucional apareça automaticamente no topo de todas elas, sem ser redigitado a cada página. A solução mais adequada é:",
+          "options": [
+            {"position": 1, "body": "Inserir o cabeçalho na área própria de cabeçalho do documento.", "is_correct": true},
+            {"position": 2, "body": "Criar uma caixa de texto diferente no início de cada página.", "is_correct": false},
+            {"position": 3, "body": "Usar localizar e substituir para repetir o cabeçalho em todo parágrafo.", "is_correct": false},
+            {"position": 4, "body": "Converter o arquivo em PDF antes de inserir o cabeçalho.", "is_correct": false},
+            {"position": 5, "body": "Inserir várias quebras de linha até que o cabeçalho alcance todas as páginas.", "is_correct": false}
+          ],
+          "explanation": "A área de cabeçalho é destinada a conteúdo repetido automaticamente no topo das páginas. Redigitar ou usar caixas independentes aumenta o risco de inconsistência e manutenção manual.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Armazenamento em nuvem",
+      "lesson_title": "Aula 02 — Armazenamento em nuvem",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Uma pasta sincronizada com a nuvem é usada em um computador e em um notebook. Um arquivo é excluído no computador e, após a sincronização, também desaparece do notebook. Qual conclusão é tecnicamente mais adequada?",
+          "options": [
+            {"position": 1, "body": "A sincronização funcionou como projetado; sincronização não equivale necessariamente a uma cópia de backup imutável.", "is_correct": true},
+            {"position": 2, "body": "A exclusão prova que nenhum arquivo havia sido armazenado na nuvem.", "is_correct": false},
+            {"position": 3, "body": "O notebook sofreu obrigatoriamente uma infecção por malware.", "is_correct": false},
+            {"position": 4, "body": "Arquivos sincronizados jamais podem ser excluídos em mais de um dispositivo.", "is_correct": false},
+            {"position": 5, "body": "A nuvem transforma automaticamente todo arquivo em somente leitura.", "is_correct": false}
+          ],
+          "explanation": "Sincronização replica o estado dos arquivos entre locais vinculados, inclusive alterações e exclusões. Por isso, uma pasta sincronizada, isoladamente, não deve ser confundida com uma estratégia de backup protegida contra exclusões.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Um arquivo de trabalho deve ser compartilhado com uma equipe que pode sugerir correções, mas não deve poder apagar o original nem alterar definitivamente seu conteúdo sem aprovação do responsável. Entre as opções abaixo, qual é a mais coerente com o princípio do menor privilégio?",
+          "options": [
+            {"position": 1, "body": "Conceder acesso irrestrito de proprietário a todos os integrantes.", "is_correct": false},
+            {"position": 2, "body": "Publicar o arquivo na internet sem autenticação.", "is_correct": false},
+            {"position": 3, "body": "Conceder apenas a permissão necessária para comentar ou sugerir, se o serviço oferecer esse nível de acesso.", "is_correct": true},
+            {"position": 4, "body": "Compartilhar a senha da conta principal com toda a equipe.", "is_correct": false},
+            {"position": 5, "body": "Desabilitar qualquer histórico de versões para evitar rastreamento.", "is_correct": false}
+          ],
+          "explanation": "O princípio do menor privilégio recomenda conceder somente as permissões necessárias. Se a tarefa é sugerir ou comentar, não há justificativa para entregar privilégios de proprietário ou edição irrestrita.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Um servidor editou um documento na nuvem e percebeu posteriormente que uma alteração legítima havia sido sobrescrita. Qual recurso, quando disponível no serviço, é o mais diretamente relacionado à recuperação de uma versão anterior do mesmo arquivo?",
+          "options": [
+            {"position": 1, "body": "Histórico ou controle de versões.", "is_correct": true},
+            {"position": 2, "body": "Compactação sem perdas.", "is_correct": false},
+            {"position": 3, "body": "Modo de navegação privada do navegador.", "is_correct": false},
+            {"position": 4, "body": "Desfragmentação do disco local.", "is_correct": false},
+            {"position": 5, "body": "Limpeza do cache DNS.", "is_correct": false}
+          ],
+          "explanation": "O histórico de versões registra estados anteriores do arquivo e pode permitir restauração ou consulta de versões precedentes. Os demais recursos não têm essa finalidade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Backup de dados",
+      "lesson_title": "Aula 03 — Backup de dados",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Uma unidade faz backup completo aos domingos e backup incremental nos demais dias. Na quinta-feira ocorre perda total dos dados antes do backup daquele dia. Para restaurar o estado ao final de quarta-feira, em regra será necessário utilizar:",
+          "options": [
+            {"position": 1, "body": "Apenas o incremental de quarta-feira.", "is_correct": false},
+            {"position": 2, "body": "O completo de domingo e os incrementais de segunda, terça e quarta-feira.", "is_correct": true},
+            {"position": 3, "body": "Somente o completo do domingo seguinte.", "is_correct": false},
+            {"position": 4, "body": "Qualquer um dos incrementais, pois cada incremental contém necessariamente todos os dados.", "is_correct": false},
+            {"position": 5, "body": "Apenas os arquivos que estavam abertos no momento da falha.", "is_correct": false}
+          ],
+          "explanation": "No modelo incremental, cada backup diário guarda as alterações desde o backup anterior. Para reconstruir o estado até quarta-feira, parte-se do último backup completo e aplicam-se, em sequência, os incrementais posteriores.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Uma organização mantém o arquivo original e uma cópia de backup no mesmo disco físico, em pastas diferentes. Qual risco permanece essencialmente sem mitigação?",
+          "options": [
+            {"position": 1, "body": "Falha física do próprio disco pode inutilizar simultaneamente original e cópia.", "is_correct": true},
+            {"position": 2, "body": "O sistema operacional deixa de reconhecer extensões de arquivo.", "is_correct": false},
+            {"position": 3, "body": "A cópia deixa automaticamente de possuir permissões de leitura.", "is_correct": false},
+            {"position": 4, "body": "O backup passa a ser obrigatoriamente criptografado.", "is_correct": false},
+            {"position": 5, "body": "O processador perde a capacidade de executar programas.", "is_correct": false}
+          ],
+          "explanation": "Separar pastas no mesmo dispositivo não protege contra falha física, roubo ou dano que atinja o disco inteiro. Uma estratégia de backup robusta deve considerar cópias em meios ou locais independentes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Um administrador confirma diariamente que a tarefa de backup terminou sem erro, mas nunca testa a restauração. Qual é a principal fragilidade dessa prática?",
+          "options": [
+            {"position": 1, "body": "Um backup só pode ser considerado confiável se houver certeza de que os dados podem ser efetivamente restaurados.", "is_correct": true},
+            {"position": 2, "body": "Todo teste de restauração apaga definitivamente o backup existente.", "is_correct": false},
+            {"position": 3, "body": "Backups que terminam sem erro são sempre cópias vazias.", "is_correct": false},
+            {"position": 4, "body": "A restauração é desnecessária quando o backup é automático.", "is_correct": false},
+            {"position": 5, "body": "Testes de restauração servem apenas para medir velocidade de internet.", "is_correct": false}
+          ],
+          "explanation": "O sucesso da rotina de cópia não garante, por si só, que o conteúdo esteja íntegro e restaurável. Testes periódicos de restauração verificam se o backup cumpre sua finalidade real.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Conceitos básicos de hardware e software",
+      "lesson_title": "Aula 04 — Conceitos básicos de hardware e software",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Um computador possui espaço livre no SSD, mas começa a ficar muito lento quando vários programas são abertos ao mesmo tempo. Ao fechar alguns programas, o desempenho melhora imediatamente. Qual componente está mais diretamente relacionado a esse cenário de execução simultânea?",
+          "options": [
+            {"position": 1, "body": "Memória RAM.", "is_correct": true},
+            {"position": 2, "body": "Scanner.", "is_correct": false},
+            {"position": 3, "body": "Monitor.", "is_correct": false},
+            {"position": 4, "body": "Gabinete, exclusivamente.", "is_correct": false},
+            {"position": 5, "body": "Impressora.", "is_correct": false}
+          ],
+          "explanation": "A RAM mantém temporariamente dados e instruções dos programas em execução. Pouca memória disponível pode provocar paginação e perda de desempenho quando muitos aplicativos permanecem abertos simultaneamente.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "Considere as afirmações: I. O sistema operacional é software. II. Um SSD é hardware. III. Um navegador de internet é, em regra, software de aplicação. IV. A memória RAM preserva permanentemente seu conteúdo mesmo sem energia. Assinale a alternativa correta.",
+          "options": [
+            {"position": 1, "body": "Apenas I e II estão corretas.", "is_correct": false},
+            {"position": 2, "body": "Apenas II e IV estão corretas.", "is_correct": false},
+            {"position": 3, "body": "Apenas I, II e III estão corretas.", "is_correct": true},
+            {"position": 4, "body": "Apenas I, III e IV estão corretas.", "is_correct": false},
+            {"position": 5, "body": "I, II, III e IV estão corretas.", "is_correct": false}
+          ],
+          "explanation": "Sistema operacional e navegador são software; SSD é hardware. A RAM é memória volátil e não mantém seu conteúdo de trabalho após a perda de energia, portanto IV é falsa.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "Após substituir um HD mecânico por um SSD, o computador passa a iniciar o sistema e abrir arquivos mais rapidamente, sem alteração no processador. A explicação mais adequada é que:",
+          "options": [
+            {"position": 1, "body": "O SSD reduz o tempo de acesso e de leitura/escrita do armazenamento em comparação com um HD mecânico típico.", "is_correct": true},
+            {"position": 2, "body": "O SSD transforma automaticamente qualquer processador em um modelo mais potente.", "is_correct": false},
+            {"position": 3, "body": "O SSD substitui a memória RAM e elimina sua necessidade.", "is_correct": false},
+            {"position": 4, "body": "O SSD é um software de otimização executado na inicialização.", "is_correct": false},
+            {"position": 5, "body": "O SSD aumenta diretamente a resolução física do monitor.", "is_correct": false}
+          ],
+          "explanation": "SSD e HD são dispositivos de armazenamento, mas o SSD tende a oferecer menor latência e maior velocidade de leitura/escrita. Isso pode acelerar inicialização e carregamento de arquivos sem modificar a CPU.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Correio eletrônico (e-mail)",
+      "lesson_title": "Aula 05 — Correio eletrônico (e-mail)",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Um servidor precisa enviar a mesma mensagem a diversos destinatários externos sem revelar os endereços de e-mail de uns aos outros. Qual campo é o mais apropriado para inserir esses destinatários?",
+          "options": [
+            {"position": 1, "body": "CCO/BCC.", "is_correct": true},
+            {"position": 2, "body": "CC, obrigatoriamente.", "is_correct": false},
+            {"position": 3, "body": "Assunto.", "is_correct": false},
+            {"position": 4, "body": "Responder a todos.", "is_correct": false},
+            {"position": 5, "body": "Anexo.", "is_correct": false}
+          ],
+          "explanation": "CCO/BCC envia cópia oculta: os destinatários não veem os endereços inseridos nesse campo. É apropriado quando a privacidade dos endereços precisa ser preservada em um envio coletivo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Uma mensagem recebida aparenta vir de um serviço conhecido e solicita clique imediato em um link para evitar bloqueio da conta. O endereço visível do remetente parece plausível, mas o domínio real do link é diferente do oficial. Qual conduta é mais segura?",
+          "options": [
+            {"position": 1, "body": "Clicar no link, pois o nome exibido do remetente é suficiente para confirmar a autenticidade.", "is_correct": false},
+            {"position": 2, "body": "Responder à mensagem com a senha para confirmar a identidade.", "is_correct": false},
+            {"position": 3, "body": "Evitar o link e acessar o serviço por endereço conhecido ou aplicativo oficial para verificar a situação.", "is_correct": true},
+            {"position": 4, "body": "Encaminhar a mensagem a todos os contatos antes de verificar sua origem.", "is_correct": false},
+            {"position": 5, "body": "Desativar o antivírus para impedir que ele bloqueie o acesso ao link.", "is_correct": false}
+          ],
+          "explanation": "Diferença entre o domínio legítimo e o domínio do link é sinal de risco. A verificação deve ocorrer por canal independente e conhecido, não pelo próprio link suspeito nem pelo envio de credenciais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Em uma conversa de e-mail há dez destinatários. Um usuário seleciona 'Responder' em vez de 'Responder a todos'. Em regra, qual efeito deve esperar?",
+          "options": [
+            {"position": 1, "body": "A resposta será enviada apenas ao remetente da mensagem recebida, salvo comportamento específico do serviço.", "is_correct": true},
+            {"position": 2, "body": "A resposta será obrigatoriamente enviada a todos os destinatários originais.", "is_correct": false},
+            {"position": 3, "body": "A mensagem será apagada da caixa de entrada de todos.", "is_correct": false},
+            {"position": 4, "body": "Todos os anexos serão automaticamente publicados na internet.", "is_correct": false},
+            {"position": 5, "body": "O campo de assunto será transformado em senha.", "is_correct": false}
+          ],
+          "explanation": "Responder normalmente direciona a mensagem ao remetente; Responder a todos inclui os demais destinatários pertinentes. A distinção é importante para evitar envio indevido ou perda de comunicação necessária.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Ferramentas de planilhas eletrônicas",
+      "lesson_title": "Aula 06 — Ferramentas de planilhas eletrônicas",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Na célula C2 existe a fórmula =A2*$B$1. Ela é copiada para C3. Considerando referências relativas e absolutas, qual fórmula deve resultar em C3?",
+          "options": [
+            {"position": 1, "body": "=A3*$B$1", "is_correct": true},
+            {"position": 2, "body": "=A2*$B$2", "is_correct": false},
+            {"position": 3, "body": "=$A$3*B1", "is_correct": false},
+            {"position": 4, "body": "=A3*B2", "is_correct": false},
+            {"position": 5, "body": "=$A$2*$B$2", "is_correct": false}
+          ],
+          "explanation": "A referência A2 é relativa e muda para A3 quando a fórmula é copiada uma linha abaixo. $B$1 é absoluta em coluna e linha, permanecendo inalterada.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Uma planilha contém valores em B2:B11. O usuário deseja calcular a média apenas das células que atendem a um determinado critério registrado em A2:A11. Qual tipo de função é conceitualmente mais adequado?",
+          "options": [
+            {"position": 1, "body": "Uma função de média condicional, que aplique o critério a um intervalo e calcule a média dos valores correspondentes.", "is_correct": true},
+            {"position": 2, "body": "Uma função de concatenação de textos.", "is_correct": false},
+            {"position": 3, "body": "Uma função destinada exclusivamente a alterar a cor das células.", "is_correct": false},
+            {"position": 4, "body": "Um comando para ocultar todas as linhas da planilha.", "is_correct": false},
+            {"position": 5, "body": "Uma função de impressão sem qualquer referência a intervalos.", "is_correct": false}
+          ],
+          "explanation": "Quando a média depende de uma condição aplicada a outro intervalo, utiliza-se uma função de média condicional, como MÉDIASE/AVERAGEIF em suítes que adotem esses nomes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Em uma lista com centenas de registros, é necessário exibir temporariamente apenas as linhas em que a coluna 'Bairro' contém um valor específico, sem apagar os demais registros. Qual recurso é o mais indicado?",
+          "options": [
+            {"position": 1, "body": "Filtro.", "is_correct": true},
+            {"position": 2, "body": "Excluir permanentemente todas as linhas que não interessam.", "is_correct": false},
+            {"position": 3, "body": "Mesclar todas as células da tabela.", "is_correct": false},
+            {"position": 4, "body": "Alterar o formato do arquivo para imagem.", "is_correct": false},
+            {"position": 5, "body": "Inserir uma quebra de página após cada registro.", "is_correct": false}
+          ],
+          "explanation": "O filtro permite restringir a visualização conforme critérios sem eliminar os dados subjacentes. Excluir linhas, ao contrário, altera permanentemente o conjunto de registros.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Formatação de documentos",
+      "lesson_title": "Aula 07 — Formatação de documentos",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Um documento deve ter orientação retrato nas páginas iniciais, uma tabela muito larga em uma página paisagem e voltar a retrato nas páginas seguintes. Qual recurso estrutural costuma ser necessário para permitir essa mudança apenas em parte do documento?",
+          "options": [
+            {"position": 1, "body": "Quebras de seção, configurando a orientação de cada seção conforme necessário.", "is_correct": true},
+            {"position": 2, "body": "Somente várias quebras de linha.", "is_correct": false},
+            {"position": 3, "body": "Aplicar negrito à tabela.", "is_correct": false},
+            {"position": 4, "body": "Converter a tabela em comentário.", "is_correct": false},
+            {"position": 5, "body": "Usar localizar e substituir para trocar a palavra retrato por paisagem.", "is_correct": false}
+          ],
+          "explanation": "Mudanças de configuração de página que devem valer apenas para parte do documento são normalmente controladas por seções. Uma quebra de linha não cria esse isolamento de configuração.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Um relatório precisa apresentar parágrafos alinhados pelas duas margens, enquanto seus títulos devem permanecer à esquerda. Qual procedimento preserva melhor essa diferenciação?",
+          "options": [
+            {"position": 1, "body": "Aplicar alinhamento justificado aos parágrafos do corpo e alinhamento à esquerda aos títulos, preferencialmente por estilos distintos.", "is_correct": true},
+            {"position": 2, "body": "Inserir espaços repetidos no início e no fim de cada linha.", "is_correct": false},
+            {"position": 3, "body": "Converter todas as páginas em imagens e reposicioná-las manualmente.", "is_correct": false},
+            {"position": 4, "body": "Usar tabulações aleatórias até que as margens pareçam iguais.", "is_correct": false},
+            {"position": 5, "body": "Aplicar centralização ao documento inteiro e depois aumentar a fonte.", "is_correct": false}
+          ],
+          "explanation": "Alinhamento é uma propriedade de parágrafo; corpo e títulos podem ter propriedades distintas. Estilos tornam a aplicação consistente e evitam alinhamento manual com espaços ou tabulações.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Ao formatar uma lista numerada, o usuário pressiona Enter após cada item e o editor continua automaticamente a numeração. Ele deseja inserir um parágrafo explicativo sem número entre os itens e depois retomar a sequência. Qual princípio é mais adequado?",
+          "options": [
+            {"position": 1, "body": "Controlar a lista pelo recurso de numeração do editor, interrompendo e retomando a lista quando necessário, em vez de digitar números manualmente.", "is_correct": true},
+            {"position": 2, "body": "Apagar toda a lista e transformar cada item em imagem.", "is_correct": false},
+            {"position": 3, "body": "Digitar espaços até o parágrafo ficar visualmente fora da numeração.", "is_correct": false},
+            {"position": 4, "body": "Usar apenas o cabeçalho da página para todos os itens.", "is_correct": false},
+            {"position": 5, "body": "Substituir os números por cores, pois listas não podem ser retomadas.", "is_correct": false}
+          ],
+          "explanation": "A numeração automática mantém a estrutura lógica da lista e permite interromper ou continuar sequências conforme os recursos do editor. Digitação manual aumenta erros e dificulta futuras alterações.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Internet e navegação em navegadores",
+      "lesson_title": "Aula 08 — Internet e navegação em navegadores",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Um usuário acessa https://exemplo.gov.br e observa o indicador de conexão segura do navegador. Qual conclusão é correta sobre o uso de HTTPS?",
+          "options": [
+            {"position": 1, "body": "O tráfego entre navegador e servidor pode ser protegido por criptografia, mas isso não garante, por si só, que todo conteúdo do site seja verdadeiro ou seguro.", "is_correct": true},
+            {"position": 2, "body": "HTTPS garante que o site jamais possa conter informação falsa.", "is_correct": false},
+            {"position": 3, "body": "HTTPS impede qualquer tipo de fraude praticada pelo usuário do site.", "is_correct": false},
+            {"position": 4, "body": "HTTPS significa que o site funciona sem conexão com a internet.", "is_correct": false},
+            {"position": 5, "body": "HTTPS substitui completamente antivírus, atualizações e autenticação.", "is_correct": false}
+          ],
+          "explanation": "HTTPS protege a comunicação em trânsito e auxilia na autenticação do servidor por certificado, mas não atesta a veracidade de todo o conteúdo nem elimina outros riscos de segurança.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Dois usuários acessam o mesmo site. Um deles apaga cookies e precisa autenticar-se novamente, embora o histórico visual de páginas ainda possa permanecer. Esse fato mostra que cookies e histórico:",
+          "options": [
+            {"position": 1, "body": "São mecanismos distintos; cookies podem armazenar dados de sessão e preferências, enquanto o histórico registra páginas visitadas.", "is_correct": true},
+            {"position": 2, "body": "São exatamente o mesmo arquivo com nomes diferentes.", "is_correct": false},
+            {"position": 3, "body": "Existem somente quando o computador está desligado.", "is_correct": false},
+            {"position": 4, "body": "São componentes físicos instalados na placa-mãe.", "is_correct": false},
+            {"position": 5, "body": "Servem exclusivamente para impedir downloads.", "is_correct": false}
+          ],
+          "explanation": "Cookies e histórico têm finalidades diferentes. Cookies podem manter identificadores de sessão e preferências; histórico registra endereços ou páginas visitadas. Apagar um não implica necessariamente apagar o outro.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Um usuário abre uma janela de navegação privada e conclui que suas atividades ficaram invisíveis para o provedor de internet e para o site acessado. Essa conclusão é:",
+          "options": [
+            {"position": 1, "body": "Incorreta, porque o modo privado reduz principalmente registros locais da sessão, mas não torna o tráfego invisível ao site, à rede ou ao provedor.", "is_correct": true},
+            {"position": 2, "body": "Correta, pois o modo privado fornece anonimato absoluto na internet.", "is_correct": false},
+            {"position": 3, "body": "Correta somente quando o navegador possui favoritos.", "is_correct": false},
+            {"position": 4, "body": "Incorreta apenas porque o modo privado impede qualquer conexão HTTPS.", "is_correct": false},
+            {"position": 5, "body": "Correta, pois o modo privado altera fisicamente o endereço da placa de rede.", "is_correct": false}
+          ],
+          "explanation": "Navegação privada limita principalmente o armazenamento local de histórico, cookies persistentes e dados similares após a sessão. Ela não equivale a anonimato de rede e não oculta automaticamente o acesso do servidor ou provedor.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Noções de segurança da informação",
+      "lesson_title": "Aula 09 — Noções de segurança da informação",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Uma planilha com dados sensíveis é alterada por pessoa não autorizada, mas continua disponível aos usuários legítimos. Qual propriedade clássica da segurança da informação foi diretamente violada pela alteração indevida?",
+          "options": [
+            {"position": 1, "body": "Integridade.", "is_correct": true},
+            {"position": 2, "body": "Disponibilidade, exclusivamente.", "is_correct": false},
+            {"position": 3, "body": "Confidencialidade, exclusivamente, ainda que ninguém tenha lido os dados.", "is_correct": false},
+            {"position": 4, "body": "Compactação.", "is_correct": false},
+            {"position": 5, "body": "Paginação.", "is_correct": false}
+          ],
+          "explanation": "Integridade diz respeito à preservação da exatidão e ausência de alteração não autorizada. O fato de o arquivo continuar acessível indica que disponibilidade não é a propriedade diretamente comprometida pelo cenário descrito.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        },
+        {
+          "statement": "Um sistema exige senha e, adicionalmente, um código temporário gerado em aplicativo autenticador. A principal vantagem dessa configuração é:",
+          "options": [
+            {"position": 1, "body": "Adicionar um segundo fator, reduzindo o risco de acesso indevido quando apenas a senha é comprometida.", "is_correct": true},
+            {"position": 2, "body": "Eliminar a necessidade de proteger a senha.", "is_correct": false},
+            {"position": 3, "body": "Impedir qualquer ataque possível, inclusive falhas físicas do equipamento.", "is_correct": false},
+            {"position": 4, "body": "Transformar automaticamente todos os arquivos em públicos.", "is_correct": false},
+            {"position": 5, "body": "Substituir a necessidade de atualizações de segurança do sistema.", "is_correct": false}
+          ],
+          "explanation": "Autenticação multifator combina fatores independentes. Se a senha vazar, o atacante ainda precisa do segundo fator. Isso reduz risco, mas não elimina a necessidade de outras medidas de segurança.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Sistema operacional Windows",
+      "lesson_title": "Aula 10 — Sistema operacional Windows",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Um programa deixou de responder, mas os demais aplicativos continuam funcionando. Antes de reiniciar todo o computador, qual ferramenta do Windows é adequada para verificar o processo e, se necessário, encerrá-lo?",
+          "options": [
+            {"position": 1, "body": "Gerenciador de Tarefas.", "is_correct": true},
+            {"position": 2, "body": "Lixeira.", "is_correct": false},
+            {"position": 3, "body": "Bloco de Notas usado como antivírus.", "is_correct": false},
+            {"position": 4, "body": "Calculadora.", "is_correct": false},
+            {"position": 5, "body": "Área de Transferência como substituta do processo.", "is_correct": false}
+          ],
+          "explanation": "O Gerenciador de Tarefas permite visualizar aplicativos e processos em execução, consumo de recursos e encerrar uma tarefa sem necessariamente reiniciar todo o sistema.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        },
+        {
+          "statement": "Um arquivo é enviado para a Lixeira do Windows e ainda não foi esvaziada. Em condições normais, qual afirmação é correta?",
+          "options": [
+            {"position": 1, "body": "O arquivo pode ser restaurado para seu local anterior por meio da Lixeira.", "is_correct": true},
+            {"position": 2, "body": "O conteúdo foi necessariamente sobrescrito fisicamente no mesmo instante.", "is_correct": false},
+            {"position": 3, "body": "O arquivo passa automaticamente a ser um programa executável.", "is_correct": false},
+            {"position": 4, "body": "A Lixeira converte o arquivo em atalho sem manter referência à origem.", "is_correct": false},
+            {"position": 5, "body": "Nenhuma operação de restauração é possível antes de esvaziar a Lixeira.", "is_correct": false}
+          ],
+          "explanation": "Enquanto permanecer na Lixeira e não houver situação especial que contorne esse mecanismo, o arquivo pode ser restaurado ao local anterior. Esvaziar a Lixeira altera esse cenário.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Softwares de apresentação",
+      "lesson_title": "Aula 11 — Softwares de apresentação",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Uma apresentação possui cinquenta slides com o mesmo logotipo e rodapé. O logotipo precisa ser reposicionado em todos eles de forma consistente. Qual recurso tende a ser mais apropriado do que editar slide por slide?",
+          "options": [
+            {"position": 1, "body": "Slide mestre ou recurso equivalente de modelo/layout global.", "is_correct": true},
+            {"position": 2, "body": "Animação diferente em cada caractere do logotipo.", "is_correct": false},
+            {"position": 3, "body": "Excluir todos os layouts existentes.", "is_correct": false},
+            {"position": 4, "body": "Transformar cada slide em uma planilha independente.", "is_correct": false},
+            {"position": 5, "body": "Usar exclusivamente o corretor ortográfico.", "is_correct": false}
+          ],
+          "explanation": "O slide mestre e mecanismos equivalentes controlam elementos e formatações compartilhadas por vários slides, permitindo alterações globais e consistentes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-11"]
+        },
+        {
+          "statement": "Durante a preparação de uma apresentação, um usuário aplica efeito a um objeto dentro do slide e também define um efeito para a passagem de um slide ao seguinte. Esses dois recursos correspondem, respectivamente, a:",
+          "options": [
+            {"position": 1, "body": "Animação e transição.", "is_correct": true},
+            {"position": 2, "body": "Transição e cabeçalho.", "is_correct": false},
+            {"position": 3, "body": "Rodapé e hiperlink.", "is_correct": false},
+            {"position": 4, "body": "Mala direta e animação.", "is_correct": false},
+            {"position": 5, "body": "Filtro e classificação.", "is_correct": false}
+          ],
+          "explanation": "Animações atuam sobre objetos do slide; transições controlam a passagem entre slides. A distinção é conceitual e recorrente em softwares de apresentação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-11"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Teclas de atalho",
+      "lesson_title": "Aula 12 — Teclas de atalho",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Em muitos aplicativos do Windows, um usuário seleciona um trecho, pressiona Ctrl+X, posiciona o cursor em outro ponto e pressiona Ctrl+V. Qual sequência de operações foi realizada?",
+          "options": [
+            {"position": 1, "body": "Recortar e colar.", "is_correct": true},
+            {"position": 2, "body": "Copiar e desfazer.", "is_correct": false},
+            {"position": 3, "body": "Salvar e imprimir.", "is_correct": false},
+            {"position": 4, "body": "Selecionar tudo e fechar.", "is_correct": false},
+            {"position": 5, "body": "Renomear e atualizar.", "is_correct": false}
+          ],
+          "explanation": "Ctrl+X é o atalho usual de recortar e Ctrl+V o de colar. A combinação move logicamente o conteúdo selecionado para outro ponto, diferentemente de Ctrl+C, que copia.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-12"]
+        },
+        {
+          "statement": "Um usuário deseja desfazer a última edição e, logo depois, percebe que a ação desfeita deveria ser restaurada. Em muitos aplicativos compatíveis com os padrões usuais de atalhos, quais comandos correspondem, respectivamente, a desfazer e refazer?",
+          "options": [
+            {"position": 1, "body": "Ctrl+Z e Ctrl+Y.", "is_correct": true},
+            {"position": 2, "body": "Ctrl+P e Ctrl+S.", "is_correct": false},
+            {"position": 3, "body": "Ctrl+C e Ctrl+X.", "is_correct": false},
+            {"position": 4, "body": "Alt+F4 e Ctrl+N.", "is_correct": false},
+            {"position": 5, "body": "Ctrl+A e Ctrl+F.", "is_correct": false}
+          ],
+          "explanation": "Ctrl+Z é amplamente usado para desfazer e Ctrl+Y para refazer em muitos programas. O comportamento pode variar em aplicações específicas, mas essa é a associação padrão cobrada em informática básica.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-12"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Uso de periféricos (impressora, scanner, teclado e mouse)",
+      "lesson_title": "Aula 13 — Uso de periféricos (impressora, scanner, teclado e mouse)",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Um documento existe apenas em papel e precisa ser inserido no computador como arquivo de imagem para arquivamento digital. Qual periférico realiza diretamente a captura óptica do documento?",
+          "options": [
+            {"position": 1, "body": "Scanner.", "is_correct": true},
+            {"position": 2, "body": "Impressora sem função de digitalização.", "is_correct": false},
+            {"position": 3, "body": "Teclado.", "is_correct": false},
+            {"position": 4, "body": "Mouse.", "is_correct": false},
+            {"position": 5, "body": "Caixa de som.", "is_correct": false}
+          ],
+          "explanation": "O scanner é periférico de entrada usado para digitalizar documentos e imagens em papel. Uma impressora simples realiza o fluxo inverso: leva conteúdo digital ao papel.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-13"]
+        },
+        {
+          "statement": "Considere: I. teclado — entrada; II. mouse — entrada; III. impressora — saída; IV. scanner — entrada. Qual alternativa classifica corretamente os periféricos quanto ao fluxo principal de dados?",
+          "options": [
+            {"position": 1, "body": "I, II, III e IV estão corretas.", "is_correct": true},
+            {"position": 2, "body": "Apenas I e III estão corretas.", "is_correct": false},
+            {"position": 3, "body": "Apenas II e IV estão corretas.", "is_correct": false},
+            {"position": 4, "body": "Somente III está correta.", "is_correct": false},
+            {"position": 5, "body": "Todas estão incorretas.", "is_correct": false}
+          ],
+          "explanation": "Teclado, mouse e scanner fornecem dados ao computador e são classificados como periféricos de entrada; a impressora produz saída física a partir de dados digitais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-13"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Uso de pastas e gerenciamento de arquivos",
+      "lesson_title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Em uma mesma unidade de armazenamento, um usuário move um arquivo da pasta A para a pasta B. Qual descrição melhor diferencia essa operação de uma cópia comum?",
+          "options": [
+            {"position": 1, "body": "Ao mover, o arquivo deixa de permanecer em A e passa a estar em B; ao copiar, o original permanece e uma segunda cópia é criada no destino.", "is_correct": true},
+            {"position": 2, "body": "Mover sempre cria duas cópias idênticas e copiar sempre apaga o original.", "is_correct": false},
+            {"position": 3, "body": "Mover converte obrigatoriamente o arquivo em pasta.", "is_correct": false},
+            {"position": 4, "body": "Copiar só funciona com arquivos vazios.", "is_correct": false},
+            {"position": 5, "body": "Não existe diferença lógica entre mover e copiar.", "is_correct": false}
+          ],
+          "explanation": "Mover altera a localização lógica do item; copiar preserva o original e cria uma reprodução no destino. A implementação interna pode variar conforme origem e destino, mas o efeito lógico para o usuário é esse.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-14"]
+        },
+        {
+          "statement": "Dois arquivos chamados relatorio.pdf não podem coexistir na mesma pasta com exatamente o mesmo nome. Entretanto, podem existir simultaneamente em pastas distintas. Isso ocorre porque:",
+          "options": [
+            {"position": 1, "body": "A identificação de um arquivo considera seu caminho/localização, e diretórios distintos constituem espaços de nomes diferentes.", "is_correct": true},
+            {"position": 2, "body": "A extensão .pdf impede qualquer distinção entre diretórios.", "is_correct": false},
+            {"position": 3, "body": "Pastas não fazem parte do sistema de arquivos.", "is_correct": false},
+            {"position": 4, "body": "Todo arquivo recebe obrigatoriamente um nome globalmente único em todo o computador.", "is_correct": false},
+            {"position": 5, "body": "Arquivos com o mesmo nome só podem existir se tiverem conteúdo idêntico.", "is_correct": false}
+          ],
+          "explanation": "O caminho inclui a hierarquia de diretórios. Assim, nomes iguais podem existir em diretórios diferentes, enquanto dentro de um mesmo diretório o sistema normalmente exige nomes distintos para os itens equivalentes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-14"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Vírus e malware",
+      "lesson_title": "Aula 15 — Vírus e malware",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Um código malicioso criptografa documentos do usuário e exige pagamento para fornecer uma chave de recuperação. Esse comportamento caracteriza principalmente:",
+          "options": [
+            {"position": 1, "body": "Ransomware.", "is_correct": true},
+            {"position": 2, "body": "Editor de texto.", "is_correct": false},
+            {"position": 3, "body": "Firewall físico, obrigatoriamente.", "is_correct": false},
+            {"position": 4, "body": "Cookie de preferência.", "is_correct": false},
+            {"position": 5, "body": "Driver de impressora.", "is_correct": false}
+          ],
+          "explanation": "Ransomware bloqueia ou criptografa dados e exige resgate. A defesa inclui atualização, cautela com arquivos e links, proteção antimalware e backups que não possam ser comprometidos pela mesma infecção.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-15"]
+        },
+        {
+          "statement": "Uma estação possui antivírus atualizado, mas o usuário executa um anexo suspeito recebido de remetente desconhecido e autoriza manualmente sua execução. Qual conclusão é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Antivírus reduz riscos, mas não torna desnecessária a conduta segura do usuário nem garante detecção de toda ameaça.", "is_correct": true},
+            {"position": 2, "body": "Antivírus atualizado garante que todo arquivo executado seja seguro.", "is_correct": false},
+            {"position": 3, "body": "A ação do usuário é irrelevante sempre que houver antivírus instalado.", "is_correct": false},
+            {"position": 4, "body": "Anexos de e-mail não podem conter código malicioso.", "is_correct": false},
+            {"position": 5, "body": "A única forma de malware existente é o vírus de boot.", "is_correct": false}
+          ],
+          "explanation": "Soluções antimalware são uma camada de defesa, não garantia absoluta. Engenharia social, ameaças novas e autorizações indevidas do próprio usuário podem contornar ou reduzir a eficácia da proteção.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-15"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais — Agente Comunitário de Saúde",
+    "topic": "Orientação dos usuários sobre os serviços disponíveis na unidade de saúde",
+    "position": 5,
+    "source_section": "II.F",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [
+    {
+      "question_id": "Q3949976",
+      "year": 2026,
+      "board": "IGEDUC",
+      "organization": "Prefeitura de Serraria - PB",
+      "role": "Agente Comunitário de Saúde",
+      "discipline": "Direito Sanitário",
+      "topic_tags": [
+        "Atribuições do ACS",
+        "Promoção da saúde",
+        "Ações territoriais"
+      ],
+      "official_answer": "D",
+      "source_url": "https://www.qconcursos.com/questoes-de-concursos/provas/igeduc-2026-prefeitura-de-serraria-pb-agente-comunitario-de-saude/questoes",
+      "note": "Referência de padrão legal; texto integral não reproduzido no staging."
+    }
+  ],
+  "reference_note": "A IGEDUC cobra a atuação do ACS como agente de promoção, prevenção e articulação territorial, contraposta a diagnóstico/prescrição ou atuação exclusivamente interna.",
+  "normative_references": [
+    {
+      "title": "Qual é o papel do ACS?",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/esf/equipe-saude-da-familia/faq/qual-e-o-papel-do-agente-comunitario-de-saude",
+      "usage": "Papel de elo, orientação e prevenção."
+    },
+    {
+      "title": "Atenção Primária à Saúde",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps",
+      "usage": "Escopo e papel da APS."
+    },
+    {
+      "title": "Lei nº 13.595/2018",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13595.htm",
+      "usage": "Atribuições e ampliação do acesso."
+    }
+  ],
+  "lesson": {
+    "title": "Aula 05 — Orientação sobre os serviços disponíveis",
+    "objective": "Orientar usuários com informação atualizada, acessível e equânime, reconhecendo urgências e preservando a coordenação do cuidado pela APS.",
+    "content_markdown": "# Aula 05 — Orientação dos usuários sobre os serviços disponíveis na unidade de saúde\n\n## 1. ACS como elo de acesso\nOrientar sobre serviços concretiza o papel de ligação entre população e equipe. O ACS precisa conhecer funcionamento da unidade, ações do território e fluxos da rede para oferecer informação correta, compreensível e atualizada. Orientação não é promessa de vaga nem criação de regra própria.\n\n## 2. Conhecer a oferta real\nHorários, formas de acolhimento, vacinação, consultas, procedimentos, dispensação, grupos, ações programadas e canais de contato podem variar localmente. Antes de orientar, o agente deve usar informação institucional vigente. Se houver dúvida, confirma com a equipe em vez de improvisar.\n\n## 3. Porta de entrada e acolhimento\nA APS é o primeiro nível de atenção e coordena o cuidado. A unidade não atende apenas pessoas já doentes: realiza promoção, prevenção, diagnóstico, tratamento, reabilitação, redução de danos e manutenção da saúde. Demanda espontânea e ações programadas coexistem.\n\n## 4. Orientar sem criar barreiras\nCadastro territorial qualifica o vínculo, mas sua recusa não autoriza negar atendimento. O ACS não deve desencorajar procura por urgência, exigir pagamento, favorecer conhecidos ou impor condição inexistente. Deve explicar documentos e rotinas sem transformar orientação em obstáculo.\n\n## 5. Classificar a necessidade sem diagnosticar\nO agente pode reconhecer sinais de alerta e indicar o canal apropriado conforme protocolos, mas não realiza triagem clínica definitiva. Situação urgente segue fluxo imediato; necessidade não urgente pode ser acolhida e organizada pela unidade; emergência não deve aguardar visita agendada.\n\n## 6. Rede e coordenação do cuidado\nQuando o usuário precisa de outro ponto da rede, a APS continua responsável por coordenar e acompanhar. Encaminhar não significa transferir toda responsabilidade ao serviço especializado. O ACS orienta o fluxo formal e ajuda a identificar barreiras ao comparecimento e ao retorno.\n\n## 7. Comunicação acessível\nUse linguagem simples, confirme compreensão e adapte a orientação a alfabetização, deficiência, idioma, cultura e contexto. Evite siglas sem explicar. A técnica de pedir ao usuário que repita com suas palavras ajuda a verificar entendimento sem constranger.\n\n## 8. Equidade e prioridade\nTratar com equidade é ajustar apoio às necessidades, não privilegiar por amizade. Pessoas com barreiras de mobilidade, comunicação ou vulnerabilidade podem precisar de orientação adicional para acessar o mesmo direito.\n\n## 9. Informação segura\nNão exponha agenda, diagnóstico ou encaminhamento de outro usuário. Mensagens e grupos devem seguir regras institucionais. Mudança de horário ou suspensão de serviço precisa ser comunicada com fonte confirmada e alternativa disponível quando houver.\n\n## 10. Padrão IGEDUC e estratégia\nA banca recente contrapõe o ACS territorial, educativo e articulador a alternativas que o transformam em prescritor ou simples encaminhador. Pergunte se a conduta amplia acesso, respeita fluxo, preserva equidade e mantém coordenação pela APS.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-ACS-SERV-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Para orientar corretamente, o ACS deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "usar horários antigos de memória.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "conhecer a oferta e os fluxos vigentes da unidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "prometer atendimento imediato.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "criar regras próprias.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "orientar somente conhecidos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Informação deve refletir a organização institucional atual.",
+        "topic_tags": [
+          "Orientação sobre serviços",
+          "Acesso à APS"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-SERV-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A APS caracteriza-se por:",
+        "options": [
+          {
+            "position": 1,
+            "body": "atender apenas doenças já diagnosticadas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ser primeiro nível e oferecer ações integrais individuais e coletivas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "substituir toda atenção especializada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "funcionar somente com consulta marcada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "excluir prevenção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A APS inclui promoção, prevenção, cuidado e coordenação.",
+        "topic_tags": [
+          "Orientação sobre serviços",
+          "Acesso à APS"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-SERV-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Diante de dúvida sobre horário, o ACS deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "inventar resposta provável.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "confirmar com a equipe ou fonte institucional.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "mandar o usuário desistir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "divulgar horários diferentes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "prometer encaixe.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Confirmar evita desinformação e perda de acesso.",
+        "topic_tags": [
+          "Orientação sobre serviços",
+          "Acesso à APS"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-SERV-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A recusa ao cadastro permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "negar atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "cobrar pelo serviço.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "orientar sobre o direito ao atendimento e seguir o fluxo aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "excluir o cidadão do território.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "divulgar a recusa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cadastro não pode ser barreira absoluta ao cuidado.",
+        "topic_tags": [
+          "Orientação sobre serviços",
+          "Coordenação do cuidado"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-SERV-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Ao reconhecer possível emergência, o ACS deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "aguardar consulta programada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "seguir orientação de acesso imediato ao serviço adequado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "diagnosticar e prescrever.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "marcar grupo educativo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "prometer visita no mês seguinte.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Situação urgente não deve aguardar rotina programada.",
+        "topic_tags": [
+          "Orientação sobre serviços",
+          "Coordenação do cuidado"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-SERV-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Encaminhamento para especialista significa que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a APS perde toda responsabilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "o ACS decide o tratamento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a APS mantém coordenação e acompanhamento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "o usuário deixa de pertencer ao território.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não é necessário retorno.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Coordenação do cuidado articula pontos da rede.",
+        "topic_tags": [
+          "Orientação sobre serviços",
+          "Coordenação do cuidado"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-SERV-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Uma comunicação acessível inclui:",
+        "options": [
+          {
+            "position": 1,
+            "body": "usar somente siglas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "falar rapidamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "usar linguagem simples e confirmar compreensão.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "entregar informação sem explicação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "culpar quem não entende.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Clareza e verificação de entendimento reduzem barreiras.",
+        "topic_tags": [
+          "Orientação sobre serviços",
+          "Coordenação do cuidado"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-SERV-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Equidade na orientação significa:",
+        "options": [
+          {
+            "position": 1,
+            "body": "favorecer amigos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "oferecer apoio proporcional às barreiras e necessidades.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "atender por ordem de influência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "omitir serviços de grupos vulneráveis.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aplicar solução idêntica sem considerar barreiras.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Equidade busca acesso justo conforme necessidades.",
+        "topic_tags": [
+          "Orientação sobre serviços",
+          "Equidade e comunicação"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-SERV-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Sobre dados de usuários, o ACS deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "expor agenda em grupo aberto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "comentar diagnóstico de vizinho.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "preservar sigilo e usar canais autorizados.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "publicar encaminhamentos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "compartilhar qualquer informação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Orientação não elimina dever de sigilo.",
+        "topic_tags": [
+          "Orientação sobre serviços",
+          "Equidade e comunicação"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-SERV-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Uma mudança de horário deve ser divulgada:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sem confirmação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "com fonte institucional e orientação alternativa quando disponível.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apenas a conhecidos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "depois de o usuário comparecer.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "como boato.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Informação atualizada e alternativa protegem o acesso.",
+        "topic_tags": [
+          "Orientação sobre serviços",
+          "Equidade e comunicação"
+        ]
+      }
+    ]
+  }
+}

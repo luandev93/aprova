@@ -1,0 +1,410 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Saúde Pública",
+    "topic": "Modelos de atenção à saúde",
+    "position": 6,
+    "source_section": "II.I",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC atualizada realizada; padrão conceitual identificado, sem anexar ID ou gabarito não confirmado de modo inequívoco.",
+  "normative_references": [
+    {
+      "title": "Diretrizes para organização das Redes de Atenção à Saúde",
+      "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/articulacao-interfederativa/cit/pautas-de-reunioes-e-resumos/2010/dezembro/2-b-documento-de-diretrizes-para-organiza-o-das-redes-de-aten-o-sa-de-do-sus.pdf/%40%40download/file"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 6 — Modelos de atenção à saúde",
+    "objective": "Dominar modelos de atenção à saúde no SUS e em situações objetivas de prova.",
+    "content_markdown": "# Aula 6 — Modelos de atenção à saúde\n\n## 1. Conceito\nModelo de atenção é a forma como sistema, serviços e práticas se organizam para responder às necessidades de saúde. Expressa visão do processo saúde-doença, prioridades, tecnologias, divisão do trabalho, financiamento e relação com usuários.\n\n## 2. Biomédico e curativista\nCentraliza doença, diagnóstico, procedimento e hospital, frequentemente de modo fragmentado. A clínica é indispensável; o problema surge quando o cuidado ignora prevenção, contexto, continuidade e determinantes sociais.\n\n## 3. Campanhista\nMobiliza recursos verticalmente contra problema específico e pode obter resultado rápido. Porém, quando isolado, fragmenta serviços e enfraquece continuidade. Campanhas devem integrar rotina e rede.\n\n## 4. Vigilância em saúde\nArticula promoção, prevenção, assistência e vigilâncias a partir de território, risco e determinantes. Usa epidemiologia e planejamento para intervir sobre problemas, sem reduzir vigilância a notificação.\n\n## 5. Atenção Primária e Saúde da Família\nA APS coordena o cuidado e a ESF reorganiza práticas por território, população adscrita, equipe multiprofissional e participação. Busca longitudinalidade, integralidade e orientação comunitária.\n\n## 6. Redes de Atenção\nPontos com diferentes densidades tecnológicas cooperam em rede, tendo a APS como coordenadora. Rede não é pirâmide rígida nem conjunto de serviços sem comunicação; precisa de fluxos, sistemas logísticos e governança.\n\n## 7. Condições agudas e crônicas\nAgudos exigem resposta oportuna e estabilização; crônicos demandam acompanhamento contínuo, autocuidado apoiado e estratificação de risco. Um sistema voltado só a episódios agudos falha diante de condições crônicas.\n\n## 8. Tecnologias do cuidado\nTecnologias duras incluem equipamentos; leve-duras, saberes estruturados; leves, vínculo, comunicação e acolhimento. Alta qualidade combina tipos conforme necessidade, sem fetichizar equipamento nem desprezar ciência.\n\n## 9. Mudança de modelo\nAlterar nome da unidade ou criar programa não basta. É preciso mudar processo, acesso, agenda, integração, informação, participação e avaliação. Modelo deve responder ao perfil epidemiológico e social.\n\n## 10. Prova\nIdentifique foco e organização: procedimento fragmentado aponta modelo biomédico; ação vertical, campanhista; território e integração, vigilância; vínculo e coordenação, APS/ESF; continuidade entre pontos, RAS.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-SP-MOD-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Modelo de atenção é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "prédio.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "forma de organizar respostas às necessidades.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "somente protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "lista de cargos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "equipamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O conceito articula práticas e organização.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Conceito"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Modelo biomédico enfatiza:",
+        "options": [
+          {
+            "position": 1,
+            "body": "território.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "doença e procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "participação social.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "intersetorialidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "determinantes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Seu foco clássico é biológico e curativo.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Biomédico"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Campanha isolada pode:",
+        "options": [
+          {
+            "position": 1,
+            "body": "garantir longitudinalidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "fragmentar continuidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "substituir rede.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "eliminar rotina.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "resolver determinantes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ações verticais precisam integrar o cuidado.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Campanhista"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Vigilância em saúde articula:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente notificação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "território, prevenção, promoção e assistência.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "hospital apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "mercado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "um agravo sem contexto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É abordagem integrada dos problemas.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Vigilância"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Na RAS, a APS:",
+        "options": [
+          {
+            "position": 1,
+            "body": "é dispensável.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "coordena cuidado e comunicação entre pontos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "faz tudo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "subordina hospitais administrativamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "encerra referência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Coordenação é função central da APS.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "RAS"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Condição crônica requer:",
+        "options": [
+          {
+            "position": 1,
+            "body": "episódio único.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "seguimento e autocuidado apoiado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "somente urgência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "campanha anual apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "alta sem plano.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Crônicos exigem continuidade.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Crônicos"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Tecnologia leve é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "tomógrafo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "vínculo e comunicação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "medicamento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "laboratório.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "software apenas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Relações compõem tecnologias leves.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Tecnologias"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Mudar placa da unidade:",
+        "options": [
+          {
+            "position": 1,
+            "body": "muda o modelo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "não basta sem alterar processos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "elimina fragmentação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "garante rede.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "cria vínculo automático.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mudança real envolve organização do trabalho.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Mudança"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Serviços sem comunicação:",
+        "options": [
+          {
+            "position": 1,
+            "body": "formam rede plena.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "permanecem fragmentados.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "garantem integralidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "coordenam cuidado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reduzem repetição.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Rede exige integração funcional.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Fragmentação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Território, adscrição e equipe indicam:",
+        "options": [
+          {
+            "position": 1,
+            "body": "modelo hospitalocêntrico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "orientação pela APS/ESF.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "campanha isolada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "mercado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "procedimento sem vínculo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Esses elementos caracterizam Saúde da Família.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Síntese"
+        ]
+      }
+    ]
+  }
+}

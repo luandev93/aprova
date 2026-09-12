@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "course_slug": "tecnico-enfermagem-trindade-pe-2026",
+  "subject_title": "Conhecimentos Profissionais — Técnico de Enfermagem",
+  "batches": [
+    {
+      "topic_title": "Atendimento e acolhimento de pacientes na unidade de saúde",
+      "lesson_title": "Aula 01 — Atendimento e acolhimento na unidade de saúde",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Uma pessoa chega à unidade para retirar documento, mas durante o contato apresenta fala arrastada e assimetria facial iniciadas há cerca de vinte minutos. A conduta do técnico deve priorizar:",
+          "options": [
+            {"position": 1, "body": "Concluir primeiro a demanda administrativa e orientar retorno se os sintomas persistirem.", "is_correct": false},
+            {"position": 2, "body": "Reconhecer possível urgência, acionar imediatamente o enfermeiro e o fluxo de atendimento, obtendo dados iniciais sem atrasar a resposta.", "is_correct": true},
+            {"position": 3, "body": "Definir diagnóstico e prescrever tratamento antes de comunicar a equipe.", "is_correct": false},
+            {"position": 4, "body": "Pedir que a pessoa aguarde em fila comum para preservar a ordem de chegada.", "is_correct": false},
+            {"position": 5, "body": "Solicitar apenas assinatura de termo de ciência e liberar a pessoa.", "is_correct": false}
+          ],
+          "explanation": "Acolhimento inclui reconhecer sinais de alerta e priorizar segurança. O técnico não diagnostica nem prescreve, mas coleta dados pertinentes, comunica e aciona o fluxo de urgência.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Durante o acolhimento, uma usuária pede que informações sobre seu atendimento não sejam discutidas diante de familiares. O acompanhante insiste em permanecer e responder por ela. A melhor conduta é:",
+          "options": [
+            {"position": 1, "body": "Ignorar a manifestação da usuária, pois familiares têm acesso irrestrito às informações.", "is_correct": false},
+            {"position": 2, "body": "Buscar condições seguras de privacidade, respeitar a autonomia da usuária e comunicar a equipe quando houver necessidade de proteção ou avaliação adicional.", "is_correct": true},
+            {"position": 3, "body": "Expulsar imediatamente o acompanhante sem avaliar contexto ou segurança.", "is_correct": false},
+            {"position": 4, "body": "Registrar apenas a opinião do acompanhante, porque ele chegou com a usuária.", "is_correct": false},
+            {"position": 5, "body": "Divulgar o caso ao restante da unidade para obter testemunhas.", "is_correct": false}
+          ],
+          "explanation": "Privacidade, autonomia e segurança orientam o acolhimento. Situações potencialmente coercitivas exigem abordagem prudente, comunicação à equipe e registro objetivo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Verificação e registro de sinais vitais dos pacientes",
+      "lesson_title": "Aula 02 — Verificação e registro de sinais vitais",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Uma pressão arterial muito elevada é obtida logo após o paciente subir escadas, falando durante a medida e com manguito aparentemente pequeno. Ele está assintomático. A conduta mais segura é:",
+          "options": [
+            {"position": 1, "body": "Registrar o valor como definitivo e medicar por conta própria.", "is_correct": false},
+            {"position": 2, "body": "Rever técnica e condições da medida, permitir repouso quando cabível, repetir com equipamento adequado e comunicar resultados relevantes ao enfermeiro.", "is_correct": true},
+            {"position": 3, "body": "Apagar o primeiro valor para que não conste no prontuário.", "is_correct": false},
+            {"position": 4, "body": "Considerar a pressão normal porque o paciente não tem sintomas.", "is_correct": false},
+            {"position": 5, "body": "Usar qualquer manguito disponível, pois o tamanho não interfere na medida.", "is_correct": false}
+          ],
+          "explanation": "Condições inadequadas podem distorcer a medida. O técnico deve validar o dado, sem ignorar valores relevantes nem tomar decisão medicamentosa autônoma.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Em observação, os sinais vitais permanecem dentro de faixas usuais, porém o paciente apresenta queda progressiva do nível de consciência e respiração mais superficial. O técnico deve:",
+          "options": [
+            {"position": 1, "body": "Aguardar que algum número ultrapasse um limite antes de comunicar.", "is_correct": false},
+            {"position": 2, "body": "Valorizar a deterioração clínica, reavaliar parâmetros e acionar prontamente o enfermeiro/equipe responsável.", "is_correct": true},
+            {"position": 3, "body": "Registrar apenas os números e omitir a mudança clínica por ser subjetiva.", "is_correct": false},
+            {"position": 4, "body": "Administrar estimulante sem prescrição para testar resposta.", "is_correct": false},
+            {"position": 5, "body": "Encerrar a observação porque os sinais vitais não estão fora da faixa.", "is_correct": false}
+          ],
+          "explanation": "Avaliação clínica não se reduz a limites numéricos. Mudanças de consciência e padrão respiratório podem indicar deterioração e exigem comunicação imediata.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Administração de medicamentos conforme prescrição e orientação da equipe de enfermagem",
+      "lesson_title": "Aula 03 — Administração segura de medicamentos",
+      "required_new_hard_questions": 7,
+      "questions": [
+        {
+          "statement": "Ao preparar medicação, o técnico encontra duas prescrições ativas com doses diferentes para o mesmo medicamento e horário, sem indicação clara de qual substitui a anterior. A conduta correta é:",
+          "options": [
+            {"position": 1, "body": "Escolher a dose menor por parecer mais segura.", "is_correct": false},
+            {"position": 2, "body": "Interromper o preparo e esclarecer a discrepância com o enfermeiro e o fluxo responsável antes de administrar.", "is_correct": true},
+            {"position": 3, "body": "Administrar as duas doses para contemplar ambas as prescrições.", "is_correct": false},
+            {"position": 4, "body": "Usar a prescrição com letra mais legível, independentemente do horário.", "is_correct": false},
+            {"position": 5, "body": "Pedir ao paciente que escolha a dose habitual.", "is_correct": false}
+          ],
+          "explanation": "Prescrições conflitantes constituem barreira de segurança. O técnico não resolve por inferência; deve esclarecer antes da administração.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Antes da administração, o paciente informa já ter recebido o mesmo medicamento minutos antes em outro setor, embora ainda não haja registro no sistema. O técnico deve:",
+          "options": [
+            {"position": 1, "body": "Administrar novamente porque o sistema ainda não mostra a dose.", "is_correct": false},
+            {"position": 2, "body": "Suspender temporariamente o processo e confirmar a informação pelo fluxo assistencial antes de administrar.", "is_correct": true},
+            {"position": 3, "body": "Ignorar o relato porque o paciente não é fonte válida de informação.", "is_correct": false},
+            {"position": 4, "body": "Duplicar o registro sem verificar se a dose ocorreu.", "is_correct": false},
+            {"position": 5, "body": "Administrar metade da dose como compromisso.", "is_correct": false}
+          ],
+          "explanation": "Possível duplicidade precisa ser esclarecida antes da administração. O relato do paciente é dado de segurança e não deve ser descartado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Uma medicação prescrita por via oral é entregue ao técnico, mas o paciente passou a apresentar rebaixamento de consciência e dificuldade de deglutição. A conduta é:",
+          "options": [
+            {"position": 1, "body": "Administrar rapidamente antes que a consciência diminua mais.", "is_correct": false},
+            {"position": 2, "body": "Não administrar pela via insegura, comunicar imediatamente a alteração e aguardar reavaliação/conduta da equipe responsável.", "is_correct": true},
+            {"position": 3, "body": "Triturar qualquer medicamento e administrar sem avaliação.", "is_correct": false},
+            {"position": 4, "body": "Solicitar que familiar force a deglutição.", "is_correct": false},
+            {"position": 5, "body": "Trocar autonomamente a via oral por intravenosa.", "is_correct": false}
+          ],
+          "explanation": "Mudança clínica pode tornar a via oral insegura. O técnico comunica e interrompe o processo até definição adequada, sem alterar via por conta própria.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Ao conferir um frasco, o nome do medicamento corresponde à prescrição, mas a concentração é diferente da usual e a dose exige cálculo. O técnico deve:",
+          "options": [
+            {"position": 1, "body": "Usar automaticamente o mesmo volume habitual.", "is_correct": false},
+            {"position": 2, "body": "Confirmar concentração, realizar o cálculo conforme protocolo e buscar dupla checagem quando indicada antes da administração.", "is_correct": true},
+            {"position": 3, "body": "Descartar o frasco apenas porque a concentração é diferente.", "is_correct": false},
+            {"position": 4, "body": "Modificar a dose prescrita para coincidir com o volume habitual.", "is_correct": false},
+            {"position": 5, "body": "Perguntar ao paciente qual volume costuma receber e seguir sua resposta.", "is_correct": false}
+          ],
+          "explanation": "Concentrações diferentes alteram o volume necessário. Cálculo, conferência e dupla checagem conforme protocolo reduzem erros.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Após administrar medicamento, o técnico percebe imediatamente que selecionou o paciente errado, ainda sem sintomas aparentes. Qual sequência é mais segura?",
+          "options": [
+            {"position": 1, "body": "Ocultar o erro se não houver sintomas e corrigir apenas o registro.", "is_correct": false},
+            {"position": 2, "body": "Avaliar o paciente, comunicar imediatamente o erro, acionar medidas de redução de dano e registrar/notificar conforme protocolo.", "is_correct": true},
+            {"position": 3, "body": "Esperar sinais clínicos antes de informar a equipe.", "is_correct": false},
+            {"position": 4, "body": "Administrar o mesmo medicamento ao paciente correto antes de qualquer comunicação.", "is_correct": false},
+            {"position": 5, "body": "Apagar a identificação do medicamento para evitar responsabilização.", "is_correct": false}
+          ],
+          "explanation": "Após erro, a prioridade é segurança do paciente: avaliação, comunicação rápida e mitigação de dano, seguidas de registro e notificação conforme fluxo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Uma prescrição determina 'administrar se glicemia capilar abaixo de determinado valor'. O aparelho exibe mensagem de erro repetida e o paciente está sintomático. O técnico deve:",
+          "options": [
+            {"position": 1, "body": "Inventar um valor aproximado com base nos sintomas.", "is_correct": false},
+            {"position": 2, "body": "Tratar o dado como não confiável, repetir/verificar técnica e equipamento conforme protocolo e comunicar prontamente a situação clínica.", "is_correct": true},
+            {"position": 3, "body": "Administrar a medicação condicionada sem obter dado válido.", "is_correct": false},
+            {"position": 4, "body": "Ignorar sintomas até o aparelho funcionar.", "is_correct": false},
+            {"position": 5, "body": "Registrar o código de erro como se fosse o resultado da glicemia.", "is_correct": false}
+          ],
+          "explanation": "Decisões condicionadas a parâmetro clínico exigem dado confiável. Sintomas também precisam ser valorizados e comunicados sem atraso.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Durante a checagem prévia, o paciente relata reação grave anterior ao mesmo fármaco, mas a prescrição permanece ativa e não há alerta eletrônico. Qual é a conduta correta?",
+          "options": [
+            {"position": 1, "body": "Administrar porque a prescrição substitui qualquer relato verbal.", "is_correct": false},
+            {"position": 2, "body": "Interromper a administração, confirmar o relato e comunicar imediatamente ao enfermeiro/equipe responsável antes de nova exposição.", "is_correct": true},
+            {"position": 3, "body": "Reduzir a dose pela metade sem autorização.", "is_correct": false},
+            {"position": 4, "body": "Administrar e observar apenas após o término da dose.", "is_correct": false},
+            {"position": 5, "body": "Pedir ao paciente para assinar autorização e prosseguir.", "is_correct": false}
+          ],
+          "explanation": "História de reação grave é informação crítica de segurança. Ausência de alerta no sistema não justifica exposição sem esclarecimento.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Realização de curativos e cuidados com feridas",
+      "lesson_title": "Aula 04 — Curativos e cuidados com feridas",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Durante troca de curativo, o técnico observa aumento importante de eritema ao redor da ferida, dor crescente e exsudato com mudança de aspecto. A conduta mais adequada é:",
+          "options": [
+            {"position": 1, "body": "Cobrir rapidamente e omitir os achados para não alarmar o paciente.", "is_correct": false},
+            {"position": 2, "body": "Registrar objetivamente os achados, comunicar o enfermeiro e seguir a conduta/protocolo definido para reavaliação.", "is_correct": true},
+            {"position": 3, "body": "Prescrever antibiótico tópico por conta própria.", "is_correct": false},
+            {"position": 4, "body": "Desbridar amplamente sem avaliação ou autorização.", "is_correct": false},
+            {"position": 5, "body": "Considerar toda mudança normal até o próximo mês.", "is_correct": false}
+          ],
+          "explanation": "Mudanças locais potencialmente relevantes exigem documentação, comunicação e reavaliação. O técnico não prescreve tratamento nem extrapola sua competência.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "Ao iniciar curativo estéril, a luva utilizada para manipular o campo toca superfície não estéril. A ação correta é:",
+          "options": [
+            {"position": 1, "body": "Continuar, pois o contato foi breve.", "is_correct": false},
+            {"position": 2, "body": "Reconhecer a quebra de técnica e substituir o item contaminado, reorganizando o procedimento conforme protocolo.", "is_correct": true},
+            {"position": 3, "body": "Aplicar álcool na luva e considerá-la novamente estéril.", "is_correct": false},
+            {"position": 4, "body": "Apenas registrar depois, sem corrigir a quebra durante o procedimento.", "is_correct": false},
+            {"position": 5, "body": "Usar a mesma luva, evitando tocar diretamente a ferida.", "is_correct": false}
+          ],
+          "explanation": "Contato com superfície não estéril rompe a barreira. A segurança exige correção imediata da técnica, não simples desinfecção improvisada.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Preparação e organização de materiais para procedimentos de enfermagem",
+      "lesson_title": "Aula 05 — Preparação e organização de materiais",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Antes de um procedimento, o técnico encontra embalagem estéril dentro da validade, porém com pequeno rasgo na barreira externa. A conduta é:",
+          "options": [
+            {"position": 1, "body": "Usar o material porque a validade ainda está vigente.", "is_correct": false},
+            {"position": 2, "body": "Considerar a integridade comprometida e substituir o material por outro adequado.", "is_correct": true},
+            {"position": 3, "body": "Fechar o rasgo com fita adesiva e manter esterilidade.", "is_correct": false},
+            {"position": 4, "body": "Usar apenas se o paciente autorizar.", "is_correct": false},
+            {"position": 5, "body": "Molhar a embalagem para testar se há passagem de líquido.", "is_correct": false}
+          ],
+          "explanation": "Esterilidade depende também da integridade da barreira, não apenas do prazo de validade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "O equipamento previsto para um procedimento apresenta falha no autoteste. Há outro modelo disponível, mas o técnico não foi capacitado para utilizá-lo. A conduta mais segura é:",
+          "options": [
+            {"position": 1, "body": "Improvisar o uso do modelo desconhecido para evitar atraso.", "is_correct": false},
+            {"position": 2, "body": "Comunicar a falha e buscar solução com profissional capacitado, sem executar técnica para a qual não possui treinamento.", "is_correct": true},
+            {"position": 3, "body": "Ocultar a falha e realizar o procedimento sem equipamento.", "is_correct": false},
+            {"position": 4, "body": "Pedir instrução rápida ao paciente e prosseguir.", "is_correct": false},
+            {"position": 5, "body": "Desativar o autoteste do equipamento substituto.", "is_correct": false}
+          ],
+          "explanation": "Segurança inclui equipamento funcional e competência para uso. O técnico não deve improvisar além de sua capacitação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Coleta de materiais para exames laboratoriais",
+      "lesson_title": "Aula 06 — Coleta de materiais para exames laboratoriais",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Duas amostras são coletadas em pacientes distintos, mas os tubos chegam à bancada sem identificação e lado a lado. O profissional acredita lembrar qual pertence a cada paciente. A conduta correta é:",
+          "options": [
+            {"position": 1, "body": "Identificar pela memória para evitar nova punção.", "is_correct": false},
+            {"position": 2, "body": "Tratar a situação como perda de rastreabilidade e seguir o fluxo de não conformidade/recoleta, sem presumir a origem.", "is_correct": true},
+            {"position": 3, "body": "Misturar as amostras e dividir novamente em dois tubos.", "is_correct": false},
+            {"position": 4, "body": "Enviar os tubos sem identificação e deixar o laboratório decidir.", "is_correct": false},
+            {"position": 5, "body": "Perguntar a outro profissional qual tubo parece pertencer a cada paciente.", "is_correct": false}
+          ],
+          "explanation": "A identificação inequívoca é condição de segurança. Memória ou aparência não restauram rastreabilidade de uma amostra sem identificação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Após coleta sanguínea, o técnico percebe que utilizou tubo inadequado para o exame solicitado, antes do envio ao laboratório. A melhor conduta é:",
+          "options": [
+            {"position": 1, "body": "Transferir o sangue de um tubo para outro para evitar nova coleta.", "is_correct": false},
+            {"position": 2, "body": "Reconhecer a não conformidade, verificar critérios do exame e providenciar nova coleta quando necessária conforme protocolo.", "is_correct": true},
+            {"position": 3, "body": "Enviar assim mesmo, pois todos os tubos têm a mesma função.", "is_correct": false},
+            {"position": 4, "body": "Alterar no sistema o exame solicitado para combinar com o tubo usado.", "is_correct": false},
+            {"position": 5, "body": "Adicionar manualmente qualquer anticoagulante disponível.", "is_correct": false}
+          ],
+          "explanation": "Tubos podem conter aditivos distintos e atender exames específicos. Transferências improvisadas podem contaminar ou alterar a amostra.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Realização de testes e procedimentos de enfermagem conforme as atribuições profissionais",
+      "lesson_title": "Aula 07 — Testes e procedimentos de enfermagem",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Um teste rápido apresenta linha de controle ausente e linha de teste visível. Como o resultado deve ser tratado?",
+          "options": [
+            {"position": 1, "body": "Positivo, porque existe linha na área de teste.", "is_correct": false},
+            {"position": 2, "body": "Inválido, pois a ausência do controle impede interpretar o ensaio, exigindo repetição conforme instrução/protocolo.", "is_correct": true},
+            {"position": 3, "body": "Negativo, porque a linha de controle não apareceu.", "is_correct": false},
+            {"position": 4, "body": "Conclusivo se o paciente estiver sintomático.", "is_correct": false},
+            {"position": 5, "body": "Válido desde que o técnico assine o resultado.", "is_correct": false}
+          ],
+          "explanation": "O controle valida o funcionamento do teste. Sem controle, não se classifica o resultado como reagente ou não reagente.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Durante procedimento previsto no protocolo, o técnico percebe que uma etapa passou a exigir equipamento para o qual não recebeu capacitação. A conduta é:",
+          "options": [
+            {"position": 1, "body": "Executar a etapa pela primeira vez diretamente no paciente.", "is_correct": false},
+            {"position": 2, "body": "Informar o limite de capacitação e solicitar reorganização/supervisão antes de prosseguir.", "is_correct": true},
+            {"position": 3, "body": "Omitir a etapa e registrar como realizada.", "is_correct": false},
+            {"position": 4, "body": "Pedir ao paciente que opere o equipamento.", "is_correct": false},
+            {"position": 5, "body": "Usar tutorial não oficial como única validação de competência.", "is_correct": false}
+          ],
+          "explanation": "Atribuição profissional também exige capacitação e condições seguras. O técnico deve comunicar limites e trabalhar sob supervisão adequada.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Auxílio em consultas, exames e demais procedimentos de enfermagem",
+      "lesson_title": "Aula 08 — Auxílio em consultas, exames e procedimentos",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Antes de exame, o paciente informa ter ingerido alimento apesar de orientação de jejum. O técnico deve:",
+          "options": [
+            {"position": 1, "body": "Omitir a informação para não perder a vaga.", "is_correct": false},
+            {"position": 2, "body": "Comunicar a condição e verificar pelo protocolo/equipe responsável se o exame deve ser mantido, adaptado ou reagendado.", "is_correct": true},
+            {"position": 3, "body": "Declarar jejum no sistema porque o exame já foi agendado.", "is_correct": false},
+            {"position": 4, "body": "Cancelar definitivamente todo seguimento do paciente.", "is_correct": false},
+            {"position": 5, "body": "Administrar medicamento para neutralizar o alimento sem prescrição.", "is_correct": false}
+          ],
+          "explanation": "Preparo inadequado pode afetar segurança ou validade. A informação deve ser comunicada e a decisão seguir protocolo e profissional responsável.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Durante auxílio a procedimento, o técnico percebe divergência entre nome completo do paciente e identificação da solicitação. A conduta correta é:",
+          "options": [
+            {"position": 1, "body": "Prosseguir se o paciente reconhecer o profissional.", "is_correct": false},
+            {"position": 2, "body": "Interromper o fluxo e resolver a identificação pelo procedimento institucional antes de iniciar.", "is_correct": true},
+            {"position": 3, "body": "Corrigir o nome manualmente sem confirmar outros identificadores.", "is_correct": false},
+            {"position": 4, "body": "Usar apenas o número do leito como identificador.", "is_correct": false},
+            {"position": 5, "body": "Realizar o procedimento e conferir a identificação depois.", "is_correct": false}
+          ],
+          "explanation": "Divergência de identificação deve ser resolvida antes do procedimento; número de leito ou reconhecimento informal não substituem identificação segura.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Acompanhamento dos pacientes durante o atendimento e período de observação",
+      "lesson_title": "Aula 09 — Acompanhamento durante o atendimento e observação",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Paciente em observação torna-se progressivamente agitado após período de sonolência, tenta retirar dispositivos e não reconhece o local. A conduta prioritária do técnico é:",
+          "options": [
+            {"position": 1, "body": "Classificar o comportamento como desobediência e deixá-lo sozinho.", "is_correct": false},
+            {"position": 2, "body": "Proteger contra dano, avaliar mudanças observáveis, acionar o enfermeiro e investigar causas pelo fluxo assistencial.", "is_correct": true},
+            {"position": 3, "body": "Conter fisicamente de imediato como primeira medida em qualquer agitação.", "is_correct": false},
+            {"position": 4, "body": "Administrar sedativo sem prescrição.", "is_correct": false},
+            {"position": 5, "body": "Dar alta para reduzir estímulos do ambiente.", "is_correct": false}
+          ],
+          "explanation": "Alteração aguda de comportamento pode indicar deterioração clínica. Segurança, avaliação, comunicação e busca de causa precedem medidas restritivas, que não são automáticas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        },
+        {
+          "statement": "Durante observação após medicação, o paciente relata tontura e apresenta queda progressiva da pressão em medidas tecnicamente válidas. O técnico deve:",
+          "options": [
+            {"position": 1, "body": "Considerar efeito esperado e aguardar sozinho até o fim do período.", "is_correct": false},
+            {"position": 2, "body": "Manter segurança, reavaliar, comunicar prontamente a tendência e executar medidas autorizadas conforme orientação/protocolo.", "is_correct": true},
+            {"position": 3, "body": "Estimular o paciente a caminhar para elevar a pressão.", "is_correct": false},
+            {"position": 4, "body": "Apagar a primeira medida para evitar discrepância no prontuário.", "is_correct": false},
+            {"position": 5, "body": "Administrar volume intravenoso sem prescrição ou protocolo.", "is_correct": false}
+          ],
+          "explanation": "Tendência de piora associada a sintomas deve ser comunicada e manejada segundo competência e protocolo, com prevenção de quedas e outras complicações.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Cuidados de higiene, conforto, alimentação e mobilidade dos pacientes",
+      "lesson_title": "Aula 10 — Higiene, conforto, alimentação e mobilidade",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Paciente com mobilidade reduzida possui acesso venoso, sonda e dreno. Antes de transferi-lo da cama para a cadeira, a conduta mais segura é:",
+          "options": [
+            {"position": 1, "body": "Desconectar todos os dispositivos para facilitar a transferência.", "is_correct": false},
+            {"position": 2, "body": "Planejar a transferência, avaliar necessidade de ajuda, organizar dispositivos e monitorar sinais de intolerância durante o movimento.", "is_correct": true},
+            {"position": 3, "body": "Puxar o paciente pelos braços para reduzir o tempo da manobra.", "is_correct": false},
+            {"position": 4, "body": "Realizar a transferência sozinho independentemente do peso ou estado clínico.", "is_correct": false},
+            {"position": 5, "body": "Suspender permanentemente qualquer mobilização por possuir dispositivos.", "is_correct": false}
+          ],
+          "explanation": "Mobilização segura exige planejamento, apoio suficiente, proteção dos dispositivos e avaliação contínua da tolerância.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        },
+        {
+          "statement": "Durante oferta de dieta, um paciente passa a tossir, apresenta voz úmida e queda de saturação. A ação imediata mais adequada é:",
+          "options": [
+            {"position": 1, "body": "Insistir em pequenas quantidades para testar adaptação.", "is_correct": false},
+            {"position": 2, "body": "Interromper a oferta, manter segurança, avaliar e acionar a equipe diante de possível aspiração.", "is_correct": true},
+            {"position": 3, "body": "Deitar o paciente totalmente e continuar a alimentação.", "is_correct": false},
+            {"position": 4, "body": "Oferecer líquido para empurrar o alimento sem avaliação.", "is_correct": false},
+            {"position": 5, "body": "Registrar apenas após terminar toda a refeição.", "is_correct": false}
+          ],
+          "explanation": "Sinais de deglutição insegura e alteração respiratória exigem interrupção imediata e avaliação, não insistência na oferta.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        }
+      ]
+    }
+  ]
+}

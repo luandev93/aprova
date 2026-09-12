@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Saúde Pública",
+    "topic": "Determinantes sociais da saúde",
+    "position": 2,
+    "source_section": "II.I",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC atualizada realizada; a incidência conceitual foi analisada, sem anexar ID ou gabarito que não pôde ser confirmado de forma inequívoca.",
+  "normative_references": [
+    {
+      "title": "Lei nº 8.080/1990",
+      "url": "https://www.gov.br/saude/pt-br/sus/legislacao/lei-no-8-080-de-19-de-setembro-de-1990"
+    },
+    {
+      "title": "Equidade em Saúde — Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/equidade-em-saude"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 2 — Determinantes sociais da saúde",
+    "objective": "Dominar determinantes sociais da saúde com aplicação ao SUS, ao território e ao padrão de prova objetiva.",
+    "content_markdown": "# Aula 2 — Determinantes sociais da saúde\n\n## 1. Saúde além da biologia\nCondições de nascimento, crescimento, moradia, estudo, trabalho, renda, alimentação, transporte, ambiente, lazer e acesso a serviços influenciam adoecimento e proteção. A Lei nº 8.080 reconhece esses determinantes e condicionantes; saúde não resulta apenas de escolhas individuais.\n\n## 2. Camadas de determinação\nFatores individuais interagem com redes familiares e comunitárias, condições de vida e trabalho e estruturas econômicas, sociais, culturais e ambientais. Uma mesma exposição pode produzir efeitos diferentes conforme proteção social e acesso ao cuidado.\n\n## 3. Desigualdade, iniquidade e equidade\nDesigualdade é diferença observada. Iniquidade é diferença injusta, evitável ou produzida por relações sociais. Equidade orienta oferecer respostas segundo necessidades distintas para reduzir desvantagens; não significa privilégio nem prestação idêntica para todos.\n\n## 4. Vulnerabilidade\nVulnerabilidade combina exposição, recursos para enfrentar riscos e proteção institucional. Não é rótulo permanente da pessoa. Deve orientar prioridade e apoio, sem culpabilização, estigma ou retirada de autonomia.\n\n## 5. Território\nMapas, visitas, cadastros e participação comunitária revelam áreas sem saneamento, insegurança alimentar, violência, barreiras de transporte e trabalho precário. Dado agregado ajuda planejamento; situação individual sensível exige sigilo.\n\n## 6. Causalidade complexa\nDeterminantes formam cadeias e interações. Associação entre pobreza e doença não autoriza atribuir culpa, nem afirmar causa individual sem investigação. Intervenções isoladas podem ser insuficientes quando a origem é estrutural.\n\n## 7. Intersetorialidade\nSaúde pode articular educação, assistência social, habitação, saneamento, trabalho e meio ambiente. Intersetorialidade não transfere toda responsabilidade nem permite compartilhar dados indiscriminadamente: exige objetivo, governança e acompanhamento.\n\n## 8. Ações da equipe\nA equipe identifica barreiras, ajusta busca ativa e horários, prioriza grupos expostos, promove acesso e comunica necessidades à gestão. Orientação de hábitos é importante, mas deve reconhecer possibilidades reais da pessoa.\n\n## 9. Participação social\nComunidades ajudam a identificar problemas, construir prioridades e avaliar respostas. Participação não substitui dever estatal. Escuta qualificada evita planos tecnicamente corretos, porém inviáveis no cotidiano.\n\n## 10. Padrão de prova\nRejeite explicações exclusivamente biológicas e moralizantes. Prefira análise multicausal, equidade, território, intersetorialidade e políticas capazes de agir sobre condições de vida, preservando direitos e autonomia.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-SP-DSS-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "É determinante social da saúde:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas genética.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "moradia, renda e trabalho.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "somente diagnóstico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "tipo sanguíneo apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exclusivamente idade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Condições sociais e econômicas influenciam saúde.",
+        "topic_tags": [
+          "Conceito",
+          "Determinantes sociais da saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Equidade significa:",
+        "options": [
+          {
+            "position": 1,
+            "body": "oferta idêntica sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "resposta proporcional às diferentes necessidades.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "privilégio pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exclusão de grupos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fim da universalidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Equidade busca justiça no acesso e nos resultados.",
+        "topic_tags": [
+          "Equidade",
+          "Determinantes sociais da saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Iniquidade é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "qualquer diferença natural.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "diferença injusta e evitável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "diversidade cultural.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "todo risco biológico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "mera variação estatística.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O conceito envolve injustiça social e evitabilidade.",
+        "topic_tags": [
+          "Iniquidade",
+          "Determinantes sociais da saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Vulnerabilidade deve orientar:",
+        "options": [
+          {
+            "position": 1,
+            "body": "estigma.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "prioridade e proteção sem retirar autonomia.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "culpabilização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exposição nominal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "negação de cuidado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Vulnerabilidade é base para apoio, não rótulo moral.",
+        "topic_tags": [
+          "Vulnerabilidade",
+          "Determinantes sociais da saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Intersetorialidade ocorre quando:",
+        "options": [
+          {
+            "position": 1,
+            "body": "saúde age isoladamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "setores articulam respostas a problema comum.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dados são divulgados livremente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "responsabilidade é abandonada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas hospitais participam.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Problemas complexos exigem coordenação entre políticas.",
+        "topic_tags": [
+          "Intersetorialidade",
+          "Determinantes sociais da saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A falta de transporte pode:",
+        "options": [
+          {
+            "position": 1,
+            "body": "não afetar saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "criar barreira de acesso e continuidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "ser apenas escolha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "eliminar adscrição.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "substituir diagnóstico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Condições materiais interferem no uso dos serviços.",
+        "topic_tags": [
+          "Acesso",
+          "Determinantes sociais da saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Uma associação estatística:",
+        "options": [
+          {
+            "position": 1,
+            "body": "prova culpa individual.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "não basta, sozinha, para afirmar causalidade individual.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dispensa investigação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "autoriza estigma.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é sempre falsa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Determinação social é complexa e multicausal.",
+        "topic_tags": [
+          "Causalidade",
+          "Determinantes sociais da saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Ofertar o mesmo horário a grupos com barreiras distintas pode:",
+        "options": [
+          {
+            "position": 1,
+            "body": "garantir equidade automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "manter desigualdades de acesso.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "eliminar vulnerabilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "resolver transporte.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "substituir participação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Igualdade formal pode ser insuficiente diante de necessidades diferentes.",
+        "topic_tags": [
+          "Aplicação",
+          "Determinantes sociais da saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "A participação comunitária:",
+        "options": [
+          {
+            "position": 1,
+            "body": "substitui o Estado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "qualifica diagnóstico e prioridades sem retirar dever público.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dispensa técnica.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "autoriza quebra de sigilo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "serve apenas para divulgação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Participação e responsabilidade estatal são complementares.",
+        "topic_tags": [
+          "Participação",
+          "Determinantes sociais da saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-DSS-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "A abordagem mais adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "culpar hábitos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "combinar cuidado individual e ação sobre condições de vida.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "ignorar território.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "tratar somente sintomas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "excluir outros setores.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A resposta atua em múltiplos níveis.",
+        "topic_tags": [
+          "Síntese",
+          "Determinantes sociais da saúde"
+        ]
+      }
+    ]
+  }
+}

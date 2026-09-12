@@ -1,0 +1,391 @@
+{
+  "version": 1,
+  "course_slug": "acs-trindade-pe-2026",
+  "subject_title": "Saúde Pública",
+  "batches": [
+    {
+      "topic_title":"Políticas públicas de saúde",
+      "required_new_hard_questions":2,
+      "questions":[
+        {
+          "statement":"Uma política nacional prevê redução de mortalidade materna. Em determinado território, a equipe identifica distância geográfica, transporte irregular e baixa vinculação pré-natal como principais barreiras. A implementação local mais coerente é:",
+          "options":[
+            {"position":1,"body":"Repetir ações genéricas sem considerar as barreiras identificadas.","is_correct":false},
+            {"position":2,"body":"Adaptar estratégias territoriais para enfrentar as barreiras, mantendo os objetivos e diretrizes da política.","is_correct":true},
+            {"position":3,"body":"Abandonar a política por haver particularidades locais.","is_correct":false},
+            {"position":4,"body":"Responsabilizar exclusivamente as gestantes pelos resultados.","is_correct":false},
+            {"position":5,"body":"Substituir todo acompanhamento por campanhas pontuais sem continuidade.","is_correct":false}
+          ],
+          "explanation":"Políticas públicas precisam ser implementadas considerando necessidades territoriais, sem perder seus objetivos, direitos e mecanismos de avaliação.",
+          "difficulty":"DIFICIL","topic_keys":["edital-08"]
+        },
+        {
+          "statement":"Um município acompanha apenas o número de atividades realizadas por uma política de saúde e conclui que ela é efetiva. Qual crítica é mais adequada?",
+          "options":[
+            {"position":1,"body":"Quantidade de atividades mede produção, mas não demonstra sozinha cobertura, qualidade, equidade ou resultado sanitário.","is_correct":true},
+            {"position":2,"body":"Nenhum indicador de produção pode ser utilizado em gestão.","is_correct":false},
+            {"position":3,"body":"Efetividade depende apenas da satisfação dos profissionais.","is_correct":false},
+            {"position":4,"body":"Resultados em saúde nunca podem ser avaliados.","is_correct":false},
+            {"position":5,"body":"O monitoramento deve ocorrer somente após o encerramento definitivo da política.","is_correct":false}
+          ],
+          "explanation":"Monitoramento adequado combina indicadores de processo, cobertura e resultado; produção isolada não permite inferir efetividade.",
+          "difficulty":"DIFICIL","topic_keys":["edital-08"]
+        }
+      ]
+    },
+    {
+      "topic_title":"Prevenção e promoção da saúde",
+      "required_new_hard_questions":2,
+      "questions":[
+        {
+          "statement":"Em área com alta incidência de hipertensão, a equipe organiza aferição periódica, grupos de atividade física, articulação para acesso a alimentos saudáveis e orientação sobre tabagismo. O conjunto demonstra que:",
+          "options":[
+            {"position":1,"body":"Promoção e prevenção podem atuar de forma complementar sobre riscos individuais e condições de vida.","is_correct":true},
+            {"position":2,"body":"Apenas a aferição de pressão pode ser considerada ação de saúde.","is_correct":false},
+            {"position":3,"body":"Promoção exclui qualquer ação dirigida a fatores de risco.","is_correct":false},
+            {"position":4,"body":"Prevenção só ocorre depois que a doença produz sequela.","is_correct":false},
+            {"position":5,"body":"Ações sobre alimentação e atividade física não pertencem à saúde pública.","is_correct":false}
+          ],
+          "explanation":"Promoção amplia condições favoráveis à saúde; prevenção atua sobre riscos e agravos específicos. Na prática, ambas se articulam.",
+          "difficulty":"DIFICIL","topic_keys":["edital-09"]
+        },
+        {
+          "statement":"Uma campanha afirma que a dengue persiste porque moradores 'não colaboram', embora o território tenha coleta irregular de resíduos e abastecimento intermitente de água. Qual abordagem é mais adequada?",
+          "options":[
+            {"position":1,"body":"Manter a culpabilização individual como única estratégia.","is_correct":false},
+            {"position":2,"body":"Integrar orientação domiciliar a ações intersetoriais sobre condições ambientais que favorecem criadouros.","is_correct":true},
+            {"position":3,"body":"Suspender educação em saúde até resolver todos os problemas urbanos.","is_correct":false},
+            {"position":4,"body":"Considerar saneamento irrelevante para doenças vetoriais.","is_correct":false},
+            {"position":5,"body":"Transferir ao ACS a responsabilidade exclusiva pelo abastecimento de água.","is_correct":false}
+          ],
+          "explanation":"Promoção e prevenção efetivas reconhecem determinantes ambientais e sociais; educação comunitária não substitui responsabilidades intersetoriais.",
+          "difficulty":"DIFICIL","topic_keys":["edital-09"]
+        }
+      ]
+    },
+    {
+      "topic_title":"Programas de saúde pública",
+      "required_new_hard_questions":2,
+      "questions":[
+        {
+          "statement":"Em programa de acompanhamento de pessoas com diabetes, a cobertura registrada é alta, mas muitos usuários não realizam seguimento após resultados alterados. Qual fragilidade deve ser priorizada?",
+          "options":[
+            {"position":1,"body":"Continuidade do cuidado entre identificação, avaliação e acompanhamento.","is_correct":true},
+            {"position":2,"body":"Quantidade de cartazes produzidos pelo programa.","is_correct":false},
+            {"position":3,"body":"Excesso de territorialização.","is_correct":false},
+            {"position":4,"body":"Uso de qualquer indicador de cobertura.","is_correct":false},
+            {"position":5,"body":"Existência de equipes de atenção primária.","is_correct":false}
+          ],
+          "explanation":"Programa efetivo não termina na captação; precisa garantir seguimento e conexão com os serviços necessários.",
+          "difficulty":"DIFICIL","topic_keys":["edital-10"]
+        },
+        {
+          "statement":"Uma busca ativa identifica pessoa elegível para programa de saúde, mas ela recusa participação após esclarecimento. O ACS deve:",
+          "options":[
+            {"position":1,"body":"Respeitar a decisão, registrar conforme fluxo, esclarecer dúvidas e manter possibilidade de novo contato e acesso ao cuidado.","is_correct":true},
+            {"position":2,"body":"Coagir a participação porque o programa é público.","is_correct":false},
+            {"position":3,"body":"Excluir a pessoa de todos os serviços da unidade.","is_correct":false},
+            {"position":4,"body":"Omitir a recusa para não reduzir o indicador.","is_correct":false},
+            {"position":5,"body":"Divulgar a recusa a vizinhos para estimular adesão.","is_correct":false}
+          ],
+          "explanation":"Busca ativa não elimina autonomia. O papel do ACS inclui orientação e facilitação do acesso, não coerção ou exposição do usuário.",
+          "difficulty":"DIFICIL","topic_keys":["edital-10"]
+        }
+      ]
+    },
+    {
+      "topic_title":"Rede de atenção à saúde",
+      "required_new_hard_questions":2,
+      "questions":[
+        {
+          "statement":"Após encaminhamento ao especialista, uma usuária retorna sem relatório e diz que não entendeu a nova conduta. Para favorecer a rede, o ACS deve:",
+          "options":[
+            {"position":1,"body":"Orientar a usuária a abandonar a APS e procurar somente o especialista.","is_correct":false},
+            {"position":2,"body":"Comunicar a equipe de referência e favorecer o retorno das informações para continuidade do acompanhamento.","is_correct":true},
+            {"position":3,"body":"Interpretar e alterar a prescrição especializada por conta própria.","is_correct":false},
+            {"position":4,"body":"Considerar encerrada sua atuação após o encaminhamento.","is_correct":false},
+            {"position":5,"body":"Guardar a informação sem registrá-la ou comunicá-la.","is_correct":false}
+          ],
+          "explanation":"Referência não rompe vínculo com a APS. O ACS contribui com continuidade ao comunicar a equipe e facilitar fluxo de informação e seguimento.",
+          "difficulty":"DIFICIL","topic_keys":["edital-11"]
+        },
+        {
+          "statement":"Uma pessoa precisa de serviço inexistente no município, disponível em referência regional. Qual princípio de organização da RAS permite responder a essa necessidade sem exigir que cada município tenha todos os serviços?",
+          "options":[
+            {"position":1,"body":"Regionalização articulada a fluxos de referência e retorno.","is_correct":true},
+            {"position":2,"body":"Isolamento municipal absoluto.","is_correct":false},
+            {"position":3,"body":"Substituição da APS pelo hospital regional.","is_correct":false},
+            {"position":4,"body":"Proibição de deslocamento entre territórios.","is_correct":false},
+            {"position":5,"body":"Encerramento do cuidado após o primeiro encaminhamento.","is_correct":false}
+          ],
+          "explanation":"A regionalização organiza capacidades entre territórios e depende de acesso pactuado, logística e continuidade do cuidado.",
+          "difficulty":"DIFICIL","topic_keys":["edital-11"]
+        }
+      ]
+    },
+    {
+      "topic_title":"Sistema Único de Saúde (SUS)",
+      "required_new_hard_questions":6,
+      "questions":[
+        {
+          "statement":"Uma família recém-chegada ao município procura a unidade e é informada de que só poderá ser atendida após seis meses de residência. Essa barreira contraria principalmente:",
+          "options":[
+            {"position":1,"body":"Universalidade do acesso, pois organização territorial não pode eliminar o direito à atenção necessária.","is_correct":true},
+            {"position":2,"body":"Apenas participação social.","is_correct":false},
+            {"position":3,"body":"Somente vigilância sanitária.","is_correct":false},
+            {"position":4,"body":"A existência de prontuário eletrônico.","is_correct":false},
+            {"position":5,"body":"A possibilidade de regionalização.","is_correct":false}
+          ],
+          "explanation":"Territorialização organiza responsabilidade e vínculo, mas não deve ser convertida em exclusão incompatível com o acesso universal.",
+          "difficulty":"DIFICIL","topic_keys":["edital-12"]
+        },
+        {
+          "statement":"Uma área rural com maiores barreiras recebe mais visitas e estratégias específicas de acesso do que região central bem assistida. A decisão é coerente com:",
+          "options":[
+            {"position":1,"body":"Equidade, porque recursos e esforços podem variar conforme necessidades diferentes.","is_correct":true},
+            {"position":2,"body":"Violação obrigatória da universalidade.","is_correct":false},
+            {"position":3,"body":"Centralização federal.","is_correct":false},
+            {"position":4,"body":"Privatização da atenção.","is_correct":false},
+            {"position":5,"body":"Exclusão da integralidade.","is_correct":false}
+          ],
+          "explanation":"Equidade busca reduzir desigualdades injustas oferecendo intensidade diferente conforme a necessidade, dentro do direito universal.",
+          "difficulty":"DIFICIL","topic_keys":["edital-12"]
+        },
+        {
+          "statement":"Um usuário com doença crônica necessita prevenção de complicações, tratamento, reabilitação e apoio social articulado. Qual princípio do SUS melhor sustenta essa resposta ampla?",
+          "options":[
+            {"position":1,"body":"Integralidade.","is_correct":true},
+            {"position":2,"body":"Seleção por capacidade de pagamento.","is_correct":false},
+            {"position":3,"body":"Fragmentação assistencial.","is_correct":false},
+            {"position":4,"body":"Centralização hospitalar.","is_correct":false},
+            {"position":5,"body":"Atendimento exclusivamente por demanda espontânea.","is_correct":false}
+          ],
+          "explanation":"Integralidade considera múltiplas necessidades e articula promoção, prevenção, tratamento e reabilitação ao longo da rede.",
+          "difficulty":"DIFICIL","topic_keys":["edital-12"]
+        },
+        {
+          "statement":"No SUS descentralizado, é correto afirmar que:",
+          "options":[
+            {"position":1,"body":"União, estados e municípios possuem responsabilidades articuladas, com direção única em cada esfera.","is_correct":true},
+            {"position":2,"body":"Municípios passam a ser os únicos responsáveis por toda política de saúde.","is_correct":false},
+            {"position":3,"body":"A União deixa de participar de financiamento e coordenação.","is_correct":false},
+            {"position":4,"body":"Estados não podem organizar redes regionais.","is_correct":false},
+            {"position":5,"body":"Descentralização significa apenas transferência física de unidades.","is_correct":false}
+          ],
+          "explanation":"Descentralização distribui competências sem eliminar cooperação e responsabilidades interfederativas.",
+          "difficulty":"DIFICIL","topic_keys":["edital-12"]
+        },
+        {
+          "statement":"A participação da comunidade no SUS ocorre de forma institucional, entre outros espaços, por meio de:",
+          "options":[
+            {"position":1,"body":"Conselhos e Conferências de Saúde, sem excluir outros canais participativos.","is_correct":true},
+            {"position":2,"body":"Somente eleições municipais.","is_correct":false},
+            {"position":3,"body":"Decisões exclusivas de prestadores privados.","is_correct":false},
+            {"position":4,"body":"Autorização individual do conselho para cada consulta.","is_correct":false},
+            {"position":5,"body":"Proibição de ouvidorias e manifestações dos usuários.","is_correct":false}
+          ],
+          "explanation":"Conselhos e conferências são instâncias centrais de participação e controle social, complementadas por outros canais legítimos.",
+          "difficulty":"DIFICIL","topic_keys":["edital-12"]
+        },
+        {
+          "statement":"Quando a capacidade pública é insuficiente e há participação complementar de prestador privado, o ACS deve compreender que:",
+          "options":[
+            {"position":1,"body":"O prestador integra um fluxo regulado, sem transformar o atendimento em favor privado nem eliminar princípios do SUS.","is_correct":true},
+            {"position":2,"body":"O usuário perde automaticamente seus direitos no SUS.","is_correct":false},
+            {"position":3,"body":"A gestão pública deixa de ter responsabilidade sobre a rede complementar.","is_correct":false},
+            {"position":4,"body":"Todo atendimento passa a exigir cobrança direta do paciente.","is_correct":false},
+            {"position":5,"body":"A complementaridade substitui definitivamente a rede pública.","is_correct":false}
+          ],
+          "explanation":"Participação privada complementar permanece subordinada às regras, contratos e princípios do sistema público.",
+          "difficulty":"DIFICIL","topic_keys":["edital-12"]
+        }
+      ]
+    },
+    {
+      "topic_title":"Vigilância ambiental em saúde",
+      "required_new_hard_questions":2,
+      "questions":[
+        {
+          "statement":"Moradores relatam odor forte e mortandade de peixes próximos a ponto de descarte industrial, além de sintomas irritativos em algumas pessoas. O ACS deve:",
+          "options":[
+            {"position":1,"body":"Registrar e comunicar a situação à equipe/fluxo de vigilância, sem tentar identificar sozinho a substância ou atribuir causalidade definitiva.","is_correct":true},
+            {"position":2,"body":"Declarar publicamente qual empresa causou os sintomas antes de investigação.","is_correct":false},
+            {"position":3,"body":"Ignorar porque problemas ambientais não pertencem à saúde.","is_correct":false},
+            {"position":4,"body":"Coletar amostras químicas por conta própria sem protocolo ou equipamento.","is_correct":false},
+            {"position":5,"body":"Orientar moradores a manter exposição até haver laudo final.","is_correct":false}
+          ],
+          "explanation":"O ACS reconhece risco ambiental e comunica o fluxo competente, contribuindo com informação territorial sem extrapolar sua função técnica.",
+          "difficulty":"DIFICIL","topic_keys":["edital-13"]
+        },
+        {
+          "statement":"Após período de estiagem, famílias armazenam água em recipientes improvisados e surgem problemas de qualidade e vetores. Uma resposta territorial adequada articula:",
+          "options":[
+            {"position":1,"body":"Orientação às famílias, vigilância da água e medidas ambientais/intersetoriais para reduzir exposição e criadouros.","is_correct":true},
+            {"position":2,"body":"Somente distribuição de panfletos, independentemente da disponibilidade de água.","is_correct":false},
+            {"position":3,"body":"Culpabilização de moradores sem considerar abastecimento.","is_correct":false},
+            {"position":4,"body":"Suspensão de visitas até retorno das chuvas.","is_correct":false},
+            {"position":5,"body":"Tratamento clínico como única resposta ambiental.","is_correct":false}
+          ],
+          "explanation":"Vigilância ambiental e promoção da saúde exigem combinar orientação, monitoramento e enfrentamento de condições estruturais que moldam a exposição.",
+          "difficulty":"DIFICIL","topic_keys":["edital-13"]
+        }
+      ]
+    },
+    {
+      "topic_title":"Vigilância epidemiológica",
+      "required_new_hard_questions":6,
+      "questions":[
+        {
+          "statement":"Durante visitas em uma rua, o ACS identifica várias pessoas com sintomas semelhantes iniciados na mesma semana. Mesmo sem diagnóstico confirmado, a melhor conduta é:",
+          "options":[
+            {"position":1,"body":"Comunicar prontamente o padrão à equipe para avaliação e possível investigação, registrando informações conforme fluxo.","is_correct":true},
+            {"position":2,"body":"Esperar confirmação laboratorial de todos antes de mencionar o evento.","is_correct":false},
+            {"position":3,"body":"Divulgar nomes dos moradores nas redes sociais.","is_correct":false},
+            {"position":4,"body":"Definir sozinho a doença responsável e iniciar tratamento.","is_correct":false},
+            {"position":5,"body":"Ignorar agrupamentos por não serem parte da vigilância territorial.","is_correct":false}
+          ],
+          "explanation":"Identificação precoce de agregados incomuns no território pode apoiar vigilância e resposta; o ACS comunica, não diagnostica ou investiga isoladamente.",
+          "difficulty":"DIFICIL","topic_keys":["edital-14"]
+        },
+        {
+          "statement":"Uma doença de notificação compulsória exige comunicação de caso suspeito segundo o fluxo vigente. O ACS toma conhecimento de situação compatível durante visita. Deve:",
+          "options":[
+            {"position":1,"body":"Levar a informação à equipe/autoridade de saúde conforme o fluxo, sem aguardar confirmação que não seja exigida para notificação inicial.","is_correct":true},
+            {"position":2,"body":"Guardar a informação por sigilo absoluto, mesmo quando há dever de comunicação sanitária.","is_correct":false},
+            {"position":3,"body":"Comunicar apenas se houver óbito.","is_correct":false},
+            {"position":4,"body":"Publicar o caso para obter confirmação comunitária.","is_correct":false},
+            {"position":5,"body":"Prescrever exames para confirmar antes de informar a equipe.","is_correct":false}
+          ],
+          "explanation":"Notificação e vigilância possuem fluxos próprios e podem partir de suspeita; sigilo deve ser preservado, mas não impede comunicações sanitárias legítimas.",
+          "difficulty":"DIFICIL","topic_keys":["edital-14"]
+        },
+        {
+          "statement":"Ao comparar bairros, um apresenta 20 casos em 500 moradores e outro 30 casos em 3.000. Qual cuidado evita interpretação equivocada?",
+          "options":[
+            {"position":1,"body":"Relacionar casos ao tamanho da população e ao período, em vez de comparar apenas números absolutos.","is_correct":true},
+            {"position":2,"body":"Considerar automaticamente o bairro com 30 casos como de maior risco.","is_correct":false},
+            {"position":3,"body":"Ignorar denominadores porque sempre distorcem a vigilância.","is_correct":false},
+            {"position":4,"body":"Usar apenas a quantidade de residências visitadas.","is_correct":false},
+            {"position":5,"body":"Concluir que incidência e prevalência são sinônimos.","is_correct":false}
+          ],
+          "explanation":"Indicadores proporcionais permitem comparação mais adequada entre populações de tamanhos diferentes.",
+          "difficulty":"DIFICIL","topic_keys":["edital-14"]
+        },
+        {
+          "statement":"Uma redução brusca de casos notificados coincide com falha prolongada no sistema de registro. A equipe deve considerar primeiro a possibilidade de:",
+          "options":[
+            {"position":1,"body":"Subnotificação ou atraso de dados antes de atribuir a queda a melhora real.","is_correct":true},
+            {"position":2,"body":"Erradicação automática da doença.","is_correct":false},
+            {"position":3,"body":"Aumento obrigatório da imunidade coletiva.","is_correct":false},
+            {"position":4,"body":"Inutilidade de todos os sistemas de informação.","is_correct":false},
+            {"position":5,"body":"Necessidade de suspender qualquer vigilância até o sistema voltar.","is_correct":false}
+          ],
+          "explanation":"Qualidade, completude e oportunidade dos dados condicionam interpretação de tendências epidemiológicas.",
+          "difficulty":"DIFICIL","topic_keys":["edital-14"]
+        },
+        {
+          "statement":"Durante investigação, o ACS é solicitado a apoiar identificação de contatos de um caso, seguindo orientação da equipe. Sua atuação deve priorizar:",
+          "options":[
+            {"position":1,"body":"Confidencialidade, registro conforme protocolo e comunicação à equipe, sem exposição pública da pessoa fonte.","is_correct":true},
+            {"position":2,"body":"Divulgação do nome do caso para acelerar a busca.","is_correct":false},
+            {"position":3,"body":"Coleta de dados sem qualquer finalidade definida.","is_correct":false},
+            {"position":4,"body":"Diagnóstico clínico dos contatos durante a visita.","is_correct":false},
+            {"position":5,"body":"Recusa em participar de qualquer ação de vigilância territorial.","is_correct":false}
+          ],
+          "explanation":"Busca de contatos pode integrar vigilância, mas deve respeitar finalidade, sigilo, atribuições profissionais e fluxo definido pela equipe.",
+          "difficulty":"DIFICIL","topic_keys":["edital-14"]
+        },
+        {
+          "statement":"Uma comunicação pública sobre surto precisa orientar a população sem gerar identificação indevida de famílias afetadas. A melhor prática é:",
+          "options":[
+            {"position":1,"body":"Divulgar informações necessárias sobre risco e medidas de proteção, preservando dados pessoais e identificadores desnecessários.","is_correct":true},
+            {"position":2,"body":"Publicar endereços completos de todos os casos.","is_correct":false},
+            {"position":3,"body":"Omitir qualquer orientação para preservar sigilo.","is_correct":false},
+            {"position":4,"body":"Compartilhar prontuários em grupos comunitários.","is_correct":false},
+            {"position":5,"body":"Usar rumores não verificados para acelerar a mensagem.","is_correct":false}
+          ],
+          "explanation":"Comunicação de risco e confidencialidade coexistem: informa-se o necessário para proteção coletiva sem exposição indevida de pessoas.",
+          "difficulty":"DIFICIL","topic_keys":["edital-14"]
+        }
+      ]
+    },
+    {
+      "topic_title":"Vigilância sanitária",
+      "required_new_hard_questions":6,
+      "questions":[
+        {
+          "statement":"Em visita, uma família mostra medicamento adquirido informalmente sem identificação de origem, lote ou validade. O ACS deve:",
+          "options":[
+            {"position":1,"body":"Orientar sobre o risco e comunicar a situação à equipe/fluxo competente, sem validar o produto por aparência.","is_correct":true},
+            {"position":2,"body":"Testar o medicamento em outro morador.","is_correct":false},
+            {"position":3,"body":"Afirmar que é seguro porque a embalagem parece íntegra.","is_correct":false},
+            {"position":4,"body":"Prescrever dose menor para reduzir risco.","is_correct":false},
+            {"position":5,"body":"Revender o produto em local autorizado.","is_correct":false}
+          ],
+          "explanation":"Produtos sem rastreabilidade podem representar risco sanitário. O ACS orienta e comunica, sem assumir funções de fiscalização técnica ou prescrição.",
+          "difficulty":"DIFICIL","topic_keys":["edital-15"]
+        },
+        {
+          "statement":"Moradores relatam alimento comercializado com forte alteração de odor e vários episódios de sintomas após consumo. Qual encaminhamento é mais adequado?",
+          "options":[
+            {"position":1,"body":"Comunicar à equipe e ao fluxo de vigilância para investigação do possível risco, preservando informações úteis sobre local, produto e ocorrência.","is_correct":true},
+            {"position":2,"body":"Determinar sozinho o fechamento definitivo do estabelecimento.","is_correct":false},
+            {"position":3,"body":"Desconsiderar porque alimentos não pertencem à vigilância sanitária.","is_correct":false},
+            {"position":4,"body":"Orientar todos a consumir nova amostra para confirmar a relação.","is_correct":false},
+            {"position":5,"body":"Divulgar acusação pública antes de avaliação.","is_correct":false}
+          ],
+          "explanation":"Alimentos e estabelecimentos relacionados podem ser objeto de vigilância sanitária; o ACS contribui reconhecendo e comunicando riscos do território.",
+          "difficulty":"DIFICIL","topic_keys":["edital-15"]
+        },
+        {
+          "statement":"Um produto possui registro regular, mas surgem novos relatos de defeito que podem comprometer segurança. É correto afirmar que:",
+          "options":[
+            {"position":1,"body":"O registro não impede monitoramento pós-mercado e adoção de medidas quando surgem riscos relevantes.","is_correct":true},
+            {"position":2,"body":"Produto registrado nunca mais pode ser fiscalizado.","is_correct":false},
+            {"position":3,"body":"Somente o fabricante pode receber relatos de problemas.","is_correct":false},
+            {"position":4,"body":"Risco só existe após grande número de óbitos.","is_correct":false},
+            {"position":5,"body":"Vigilância sanitária atua apenas antes da comercialização.","is_correct":false}
+          ],
+          "explanation":"O controle sanitário continua após regularização, podendo incluir monitoramento, investigação, alertas e recolhimento conforme o risco.",
+          "difficulty":"DIFICIL","topic_keys":["edital-15"]
+        },
+        {
+          "statement":"Uma comunidade relata descarte irregular de resíduos de serviço de saúde em área acessível a crianças. A situação exige:",
+          "options":[
+            {"position":1,"body":"Comunicação imediata ao fluxo responsável, devido ao risco sanitário e ambiental, evitando manipulação insegura pelo ACS.","is_correct":true},
+            {"position":2,"body":"Que o ACS recolha perfurocortantes com as mãos para limpar o local.","is_correct":false},
+            {"position":3,"body":"Ignorar porque resíduos deixam de ser risco fora do serviço.","is_correct":false},
+            {"position":4,"body":"Orientar crianças a separar os resíduos recicláveis.","is_correct":false},
+            {"position":5,"body":"Enterrar os materiais sem comunicar a equipe.","is_correct":false}
+          ],
+          "explanation":"Resíduos de serviços podem envolver riscos biológicos, químicos e perfurocortantes; a resposta deve seguir o fluxo competente e preservar segurança do trabalhador e comunidade.",
+          "difficulty":"DIFICIL","topic_keys":["edital-15"]
+        },
+        {
+          "statement":"Ao receber denúncia de condições inadequadas em estabelecimento, qual informação territorial do ACS pode qualificar o encaminhamento sem substituir a inspeção sanitária?",
+          "options":[
+            {"position":1,"body":"Descrição objetiva do local, natureza do relato, período e possíveis pessoas afetadas, preservando dados e encaminhando ao setor competente.","is_correct":true},
+            {"position":2,"body":"Sentença definitiva sobre culpabilidade do estabelecimento.","is_correct":false},
+            {"position":3,"body":"Prescrição de sanção administrativa.","is_correct":false},
+            {"position":4,"body":"Coleta clandestina de materiais sem protocolo.","is_correct":false},
+            {"position":5,"body":"Exposição pública dos denunciantes.","is_correct":false}
+          ],
+          "explanation":"O ACS pode fornecer informação territorial qualificada e objetiva, mas fiscalização, coleta oficial e sanções pertencem às autoridades competentes.",
+          "difficulty":"DIFICIL","topic_keys":["edital-15"]
+        },
+        {
+          "statement":"Um evento envolve alimento suspeito, pessoas adoecidas e descarte inadequado de resíduos. A resposta de vigilância mais adequada é:",
+          "options":[
+            {"position":1,"body":"Articular vigilâncias sanitária, epidemiológica e ambiental conforme as dimensões do evento.","is_correct":true},
+            {"position":2,"body":"Escolher apenas uma vigilância e impedir comunicação com as demais.","is_correct":false},
+            {"position":3,"body":"Atuar somente sobre sintomas individuais.","is_correct":false},
+            {"position":4,"body":"Investigar somente o produto e ignorar os casos humanos.","is_correct":false},
+            {"position":5,"body":"Aguardar que o evento termine espontaneamente antes de comunicar.","is_correct":false}
+          ],
+          "explanation":"Problemas complexos frequentemente atravessam competências e exigem integração das vigilâncias para compreender fonte, adoecimento e exposição ambiental.",
+          "difficulty":"DIFICIL","topic_keys":["edital-15"]
+        }
+      ]
+    }
+  ]
+}
