@@ -20,9 +20,10 @@
     "objective": "Dominar participação e controle social na saúde no SUS, distinguindo conceitos próximos e aplicações práticas.",
     "content_markdown": "# Aula 7 — Participação e controle social na saúde\n\n## 1. Democracia sanitária\nParticipação da comunidade é diretriz do SUS. Controle social é a atuação organizada da sociedade na formulação, acompanhamento e fiscalização da política pública, inclusive nos aspectos econômicos e financeiros. Não se confunde com controle estatal sobre cidadãos.\n\n## 2. Lei nº 8.142/1990\nA lei disciplina participação por Conferências e Conselhos de Saúde e transferências intergovernamentais. As duas instâncias existem em cada esfera, com organização definida em regimento, e não substituem eleições, Legislativo, ouvidorias ou atuação cotidiana da comunidade.\n\n## 3. Conselho de Saúde\nÉ órgão colegiado permanente e deliberativo. Reúne governo, prestadores, trabalhadores e usuários, atua na formulação de estratégias e no controle da execução da política. Suas decisões são homologadas pelo chefe do poder legalmente constituído na esfera correspondente.\n\n## 4. Paridade\nA representação dos usuários é paritária em relação ao conjunto dos demais segmentos. Em referência usual: 50% usuários, 25% trabalhadores e 25% governo/prestadores. Paridade não significa 25% para cada um dos quatro segmentos.\n\n## 5. Conferência de Saúde\nReúne-se ordinariamente a cada quatro anos, com representação dos segmentos sociais, para avaliar a situação de saúde e propor diretrizes. Pode haver convocação extraordinária. Conferência não é permanente nem executa rotineiramente a política.\n\n## 6. Diferenças essenciais\nConselho: permanente, deliberativo, acompanhamento contínuo. Conferência: periódica, avaliação ampla e proposição de diretrizes. Ambos têm participação social e representação de usuários paritária em relação aos demais segmentos.\n\n## 7. Transparência e informação\nParticipação efetiva exige linguagem acessível, dados de orçamento, metas, indicadores, atas e retorno sobre decisões. Publicar grande volume de dados incompreensíveis não garante transparência; informação pessoal continua protegida.\n\n## 8. Papel da comunidade e do ACS\nO ACS informa sobre canais legítimos, escuta demandas e favorece participação sem dirigir voto, falar em nome da comunidade inteira ou usar cadastros para mobilização político-partidária.\n\n## 9. Outras formas\nOuvidorias, audiências, consultas, associações e movimentos complementam as instâncias legais. Ouvidoria recebe manifestações e produz informação para gestão, mas não substitui Conselho ou Conferência.\n\n## 10. Prova\nMemorize: Conselho permanente e deliberativo; Conferência a cada quatro anos; usuários paritários perante os demais juntos. Rejeite que conselho seja consultivo apenas ou que conferência administre serviços.",
     "question_pool_policy": {
-      "minimum_target": 10,
-      "official_first": true,
-      "original_questions_only_when_official_is_insufficient": true
+      "minimum_target": 26,
+      "baseline_preserved": 10,
+      "added_hard_layer": 16,
+      "banca_alignment": "Camada aditiva: enunciados completos com comando de prova, distratores plausíveis e situações-problema, conforme o item 3.1.7 do Edital 001/2026 (IGEDUC). A baseline anterior foi integralmente preservada."
     },
     "questions": [
       {
@@ -403,6 +404,629 @@
         "topic_tags": [
           "Participação e controle social na saúde",
           "Papel do ACS"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-101",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A participação da comunidade na gestão do SUS está prevista:",
+        "options": [
+          {
+            "position": 1,
+            "body": "na Constituição Federal, como diretriz do SUS, e regulamentada pela Lei 8.142/1990.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "apenas em normas internas das secretarias municipais de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclusivamente na Lei 8.080/1990, sem previsão constitucional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente em resoluções do Conselho Nacional de Saúde, sem base legal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "em nenhum instrumento normativo, tratando-se de prática voluntária.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A participação da comunidade é diretriz constitucional (art. 198, III) e foi regulamentada pela Lei 8.142/1990, que criou conselhos e conferências. Não se trata de prática voluntária nem de matéria meramente regulamentar.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Lei 8.142/1990",
+          "Constituição Federal"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-102",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O Conselho de Saúde caracteriza-se por ser órgão:",
+        "options": [
+          {
+            "position": 1,
+            "body": "colegiado, de caráter permanente e deliberativo, que atua na formulação de estratégias e no controle da execução da política de saúde.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "temporário e consultivo, reunido apenas em situações de emergência sanitária.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "técnico-administrativo subordinado ao gabinete do gestor de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "judicial, responsável por julgar irregularidades cometidas por prestadores.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "privado, composto por representantes de entidades prestadoras de serviços.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 1º, § 2º, da Lei 8.142/1990 define o conselho como colegiado permanente e deliberativo, com atuação na formulação de estratégias e no controle da execução da política, inclusive em aspectos econômicos e financeiros. Não é órgão consultivo, subordinado nem judicial.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Conselho de Saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-103",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A composição do Conselho de Saúde inclui representantes de quais segmentos?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Governo, prestadores de serviço, profissionais de saúde e usuários.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Apenas governo e profissionais de saúde da rede pública.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Somente usuários, para garantir independência em relação ao Estado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Exclusivamente entidades sindicais e associações de moradores.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas gestores municipais e vereadores da comissão de saúde.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "São quatro segmentos: governo, prestadores, profissionais e usuários — com representação dos usuários paritária em relação ao conjunto dos demais. Restringir a composição a um ou dois segmentos desfigura o arranjo previsto na lei.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Conselho de Saúde",
+          "Composição"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-104",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A paridade prevista na Lei 8.142/1990 significa que os usuários:",
+        "options": [
+          {
+            "position": 1,
+            "body": "têm representação equivalente ao conjunto dos demais segmentos somados, o que corresponde, na prática, a metade das vagas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "ocupam um quarto das vagas, uma para cada segmento representado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ocupam dois terços das vagas, garantindo maioria qualificada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "têm representação definida livremente pelo gestor em cada esfera.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "participam sem direito a voto, apenas com direito a voz nas reuniões.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Paridade aqui é usuários versus todos os demais somados: metade das vagas. A alternativa de um quarto confunde paridade com divisão igual entre os quatro segmentos — erro clássico. Usuários também têm direito a voto.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Paridade",
+          "Conselho de Saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-105",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A Conferência de Saúde distingue-se do Conselho de Saúde porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "reúne-se a cada quatro anos para avaliar a situação de saúde e propor diretrizes, enquanto o conselho atua permanentemente no controle da execução da política.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "reúne-se mensalmente, enquanto o conselho se reúne a cada quatro anos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "tem caráter deliberativo permanente, enquanto o conselho é apenas consultivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é composta exclusivamente por gestores, enquanto o conselho inclui usuários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "substitui o conselho durante o período em que este não estiver instalado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Conferência é periódica (quatro anos) e propositiva de diretrizes; conselho é permanente e deliberativo no acompanhamento da política. A segunda e a terceira alternativas invertem esses atributos — troca frequentemente cobrada.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Conferência de Saúde",
+          "Conselho de Saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-106",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A atuação do Conselho de Saúde sobre os aspectos econômicos e financeiros da política de saúde significa que ele pode:",
+        "options": [
+          {
+            "position": 1,
+            "body": "acompanhar e fiscalizar a aplicação dos recursos, apreciando relatórios de gestão e prestação de contas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "executar diretamente os pagamentos e contratos da secretaria de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "definir unilateralmente a folha de pagamento dos servidores da saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substituir os órgãos de controle externo na auditoria das contas públicas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas receber informações, sem qualquer competência de apreciação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O conselho acompanha, fiscaliza e apreciar contas e relatórios de gestão — é controle social, não execução administrativa nem substituição dos tribunais de contas. Reduzi-lo a mero receptor de informação contraria seu caráter deliberativo.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Fiscalização",
+          "Prestação de contas"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-107",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Além de conselhos e conferências, constituem formas de participação e controle social no SUS:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ouvidorias do SUS, audiências públicas, plenárias populares e canais de manifestação do usuário.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "apenas as eleições municipais realizadas a cada quatro anos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclusivamente as auditorias internas realizadas pela própria secretaria.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente as ações judiciais propostas individualmente pelos usuários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "unicamente as reuniões internas das equipes de saúde da família.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A participação se expressa também por ouvidorias, audiências e plenárias, que ampliam os canais de escuta. Voto, auditoria interna e judicialização não são, em si, instrumentos de controle social no desenho do SUS.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Ouvidoria",
+          "Participação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-108",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um gestor municipal deixa de submeter o plano de saúde à apreciação do Conselho Municipal de Saúde, alegando urgência administrativa. Sobre essa conduta, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A conduta contraria a competência deliberativa do conselho, que deve apreciar o plano de saúde como instrumento de controle social da política.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A conduta é regular, pois o conselho tem caráter meramente consultivo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A conduta é regular, desde que o plano seja publicado no diário oficial do município.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A conduta é irregular apenas se houver denúncia formal de algum conselheiro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A conduta é regular, pois o plano de saúde é documento de natureza exclusivamente técnica.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Apreciar o plano de saúde integra a competência deliberativa do conselho — urgência administrativa não afasta o controle social. Publicar em diário oficial dá publicidade, mas não substitui a apreciação, e a irregularidade independe de denúncia.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Conselho de Saúde",
+          "Plano de saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-109",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "A afirmação de que o controle social no SUS se limita a fiscalizar irregularidades é insuficiente porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a participação social abrange também a formulação de estratégias, a definição de prioridades e o acompanhamento da execução da política de saúde.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "o controle social não possui qualquer função fiscalizatória.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a formulação da política compete exclusivamente ao corpo técnico da secretaria.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a participação social restringe-se à eleição dos representantes dos usuários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o acompanhamento da execução compete apenas aos órgãos de controle externo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle social é participação na política, não apenas denúncia: inclui formular estratégias e definir prioridades, além de acompanhar a execução. Negar a função fiscalizatória, porém, seria o erro oposto.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Participação",
+          "Formulação da política"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-110",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante visita domiciliar, um morador relata insatisfação com o atendimento recebido na unidade e desconhece os canais de participação existentes. A conduta mais adequada do profissional é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "registrar a manifestação, orientar sobre ouvidoria, conselho local e conferência, e encaminhar a questão pelos fluxos institucionais do serviço.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "orientar o morador a não formalizar a queixa, para evitar constrangimento à equipe.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "afirmar que reclamações devem ser feitas apenas por meio de processo judicial.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "registrar a queixa e mantê-la restrita ao conhecimento da própria equipe.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "informar que o controle social é exclusivo de representantes de entidades organizadas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Informar sobre os canais e encaminhar a manifestação fortalece o controle social. Desestimular a queixa, restringi-la à equipe ou condicioná-la à representação por entidade contraria a lógica participativa do SUS.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Ouvidoria",
+          "Papel do profissional"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-111",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A transparência e o acesso à informação em saúde relacionam-se ao controle social porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sem informação acessível e compreensível, a participação social torna-se formal e pouco efetiva.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "a informação em saúde deve ser restrita aos gestores, para evitar interpretações equivocadas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a divulgação de dados compete exclusivamente aos órgãos de imprensa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o acesso à informação é incompatível com o sigilo dos dados pessoais dos usuários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a transparência aplica-se apenas aos contratos com prestadores privados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Participar exige saber: informação acessível é condição da efetividade do controle social. Transparência sobre a política convive com o sigilo de dados pessoais identificáveis — as duas coisas não se excluem.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Transparência",
+          "Informação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-112",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "As decisões do Conselho de Saúde, por seu caráter deliberativo, devem ser:",
+        "options": [
+          {
+            "position": 1,
+            "body": "homologadas pelo chefe do poder legalmente constituído em cada esfera de governo, integrando-se à política de saúde.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "consideradas meras sugestões, sem qualquer repercussão sobre a gestão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "submetidas à aprovação prévia do Ministério da Saúde em todos os casos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "aplicadas somente quando houver concordância unânime de todos os segmentos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "revistas anualmente pelo Ministério Público antes de produzirem efeitos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O caráter deliberativo se completa com a homologação pelo chefe do poder legalmente constituído na esfera correspondente. Tratar as decisões como sugestões esvazia a lei; exigir unanimidade ou chancela federal cria requisitos inexistentes.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Conselho de Saúde",
+          "Deliberação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-113",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A representação dos usuários nos conselhos deve ser exercida por:",
+        "options": [
+          {
+            "position": 1,
+            "body": "entidades e movimentos representativos de usuários, escolhidos conforme critérios definidos em regimento e legislação aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "servidores da secretaria de saúde designados pelo gestor local.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "profissionais de saúde que atuam na rede pública do município.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "prestadores de serviços contratados pelo SUS na região de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "qualquer cidadão indicado diretamente pelo chefe do executivo municipal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Usuários são representados por entidades e movimentos que os representam, com escolha regida por regimento e legislação — e não por indicação do gestor, o que comprometeria a independência do segmento. As demais alternativas confundem usuários com outros segmentos do conselho.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Representação",
+          "Usuários"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-114",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A convocação da Conferência de Saúde cabe:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ao Poder Executivo da esfera correspondente ou, extraordinariamente, ao próprio Conselho de Saúde.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "exclusivamente ao Ministério da Saúde, em todas as esferas de governo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "somente ao Poder Legislativo municipal, mediante projeto de lei.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas ao Ministério Público, na função de fiscal da ordem jurídica.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a qualquer cidadão, mediante requerimento individual protocolado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 8.142/1990 atribui a convocação ao Poder Executivo da esfera correspondente e, extraordinariamente, ao Conselho de Saúde. As demais alternativas deslocam a competência para órgãos que não a detêm.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Conferência de Saúde",
+          "Convocação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-115",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um conselho municipal aprova prioridades que contrariam a proposta inicial da secretaria de saúde. A partir do desenho legal do controle social, conclui-se que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a deliberação do conselho integra o processo decisório da política de saúde e deve ser observada, cabendo ao gestor implementá-la nos termos legais.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "a proposta técnica da secretaria prevalece automaticamente sobre a deliberação do conselho.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "o conselho extrapolou sua competência, que se limita a acompanhar a execução orçamentária.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a deliberação só produz efeitos se ratificada por referendo popular no município.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a divergência anula a deliberação, devendo o tema ser retirado de pauta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O conselho delibera sobre estratégias e prioridades da política — divergir da proposta inicial da secretaria é exercício legítimo dessa competência, não excesso. Não há prevalência automática da proposta técnica nem exigência de referendo.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Deliberação",
+          "Competências"
+        ]
+      },
+      {
+        "id": "APROVA-SP-CS-116",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa que distingue corretamente controle social e controle interno ou externo da administração pública em saúde.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O controle social é exercido pela sociedade por meio de conselhos e conferências; os controles interno e externo são exercidos por órgãos da própria administração e por tribunais de contas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Controle social e controle externo são sinônimos, ambos exercidos pelos tribunais de contas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O controle social é exercido pela auditoria interna da secretaria de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O controle externo é exercido pelos conselhos de saúde, que substituem os tribunais de contas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não há distinção entre essas formas de controle no âmbito do SUS.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "São instâncias distintas e complementares: sociedade organizada nos conselhos e conferências, de um lado; órgãos administrativos e tribunais de contas, de outro. Conselhos não substituem controle externo nem se confundem com auditoria interna.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Controle social",
+          "Controle externo"
         ]
       }
     ]
