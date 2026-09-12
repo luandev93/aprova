@@ -58,6 +58,30 @@ function sourceFor(question) {
   return { source_type: question.source_type ?? "INEDITA_APROVA_VALIDADA" };
 }
 
+async function frozenSlugs() {
+  try {
+    const baseline = JSON.parse(await readFile(path.join(contentDir, "question-expansion-baseline.json"), "utf8"));
+    return new Set((baseline.modules ?? []).map((module) => module.course_slug));
+  } catch (error) {
+    if (error?.code === "ENOENT") return new Set();
+    throw error;
+  }
+}
+
+async function validateFrozenManifest(config) {
+  const manifest = JSON.parse(await readFile(path.join(contentDir, config.output), "utf8"));
+  assert(manifest.schema_version === 3, `${config.output}: schema_version inválido`);
+  assert(manifest.course?.slug === config.courseSlug, `${config.output}: course.slug divergente`);
+  return {
+    course_slug: config.courseSlug,
+    output: config.output,
+    status: "PRESERVED_FROZEN_BASELINE",
+    subjects: manifest.subjects?.length ?? 0,
+    lessons: (manifest.subjects ?? []).reduce((sum, subject) => sum + (subject.lessons?.length ?? 0), 0),
+    questions: (manifest.subjects ?? []).reduce((sum, subject) => sum + (subject.lessons ?? []).reduce((subtotal, lesson) => subtotal + (lesson.questions?.length ?? 0), 0), 0),
+  };
+}
+
 async function buildModule(config) {
   const curriculum = JSON.parse(await readFile(path.join(contentDir, config.curriculum), "utf8"));
   assert(curriculum.course_slug === config.courseSlug, `${config.curriculum}: course_slug inesperado`);
@@ -171,7 +195,7 @@ async function buildModule(config) {
     course: {
       title: curriculum.title,
       slug: config.courseSlug,
-      description: `Curso completo conforme o Edital nº 001/2026 de Trindade/PE. Conteúdo congelado para auditoria e expansão aditiva de questões difíceis.`,
+      description: "Curso completo conforme o Edital nº 001/2026 de Trindade/PE. Conteúdo congelado para auditoria e expansão aditiva de questões difíceis.",
       is_published: false,
       module_slug: config.moduleSlug,
     },
@@ -183,6 +207,7 @@ async function buildModule(config) {
   return {
     course_slug: config.courseSlug,
     output: config.output,
+    status: "BUILT_FOR_BASELINE_FREEZE",
     subjects: subjects.length,
     lessons: totalLessons,
     questions: totalQuestions,
@@ -190,6 +215,10 @@ async function buildModule(config) {
   };
 }
 
+const frozen = await frozenSlugs();
 const reports = [];
-for (const config of configs) reports.push(await buildModule(config));
+for (const config of configs) {
+  if (frozen.has(config.courseSlug)) reports.push(await validateFrozenManifest(config));
+  else reports.push(await buildModule(config));
+}
 console.log(JSON.stringify({ status: "PASS", modules: reports }, null, 2));
