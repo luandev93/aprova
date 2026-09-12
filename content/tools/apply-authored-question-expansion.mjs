@@ -109,9 +109,10 @@ for (const [courseSlug, entries] of grouped) {
         lesson.questions = kept;
       }
 
-      const targetLesson = batch.lesson_title
+      let targetLesson = batch.lesson_title
         ? targetLessons.find((lesson) => normalize(lesson.title) === normalize(batch.lesson_title))
         : targetLessons[0];
+      if (!targetLesson && targetLessons.length === 1) targetLesson = targetLessons[0];
       assert(targetLesson, `${file}/${batch.topic_title}: aula alvo não encontrada: ${batch.lesson_title}`);
 
       for (const raw of batch.questions) {
