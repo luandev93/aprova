@@ -180,7 +180,7 @@ if (stats.options !== stats.questions * 5) fail(`alternativas=${stats.options}; 
 if (stats.minimumQuestionsPerLesson < 10) fail(`mínimo por aula=${stats.minimumQuestionsPerLesson}`);
 
 const report = {
-  audited_at: new Date().toISOString(),
+  audit_version: 1,
   course: manifest.course?.title,
   status: failures.length === 0 ? "APPROVED" : "FAILED",
   rules: {
