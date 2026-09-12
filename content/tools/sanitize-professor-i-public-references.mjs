@@ -3,6 +3,7 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
+import { buildProfessorEnsinoInfantil } from "./build-professor-ensino-infantil-module.mjs";
 
 const root = process.cwd();
 const contentDir = path.join(root, "content");
@@ -51,10 +52,17 @@ for (const name of stagingFiles) {
   });
 }
 
+// O módulo de Educação Infantil reutiliza apenas as três disciplinas realmente
+// compartilhadas com o Professor I. Ele é materializado aqui, depois da
+// sanitização do manifesto-base, para não herdar referências editoriais que
+// não devem aparecer para o aluno. Conhecimentos Profissionais é específico.
+const professorInfantil = await buildProfessorEnsinoInfantil({ root, contentDir });
+
 console.log(JSON.stringify({
   sanitized: true,
   manifest: path.relative(root, manifestPath),
   stagingFiles: stagingFiles.length,
   publicOfficialLabel: "Já caiu em prova",
   provenanceMetadataPreserved: true,
+  professorEnsinoInfantil: professorInfantil,
 }, null, 2));
