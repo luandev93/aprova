@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "scope": "Expansão aditiva de questões difíceis >=30%",
+  "marker": "[EXPANSAO_DIFICIL_30]",
+  "status": "PASS",
+  "invariants": {
+    "all_new_questions_difficult": true,
+    "all_new_questions_original_aprova": true,
+    "exactly_five_options": true,
+    "exactly_one_correct_option": true,
+    "exactly_four_distinct_microitems_per_expansion_question": true,
+    "official_edital_topic_mapping_required": true,
+    "baseline_preservation_validated_elsewhere": true
+  },
+  "totals": {
+    "modules": 3,
+    "new_hard_questions": 567,
+    "long_statements_above_2500": 0
+  },
+  "global_warnings": [],
+  "modules": [
+    {
+      "course_slug": "acs-trindade-pe-2026",
+      "course_title": "Preparação ACS — Trindade-PE 2026",
+      "baseline_questions": 651,
+      "new_hard_questions": 196,
+      "final_questions": 847,
+      "growth_percent": 30.11,
+      "target_minimum_new": 196,
+      "structural_status": "PASS",
+      "statement_length": {
+        "average_chars": 526,
+        "p95_chars": 774,
+        "max_chars": 2393,
+        "above_2500_chars": 0
+      },
+      "explanation_length": {
+        "average_chars": 797,
+        "p95_chars": 989,
+        "max_chars": 1783
+      },
+      "formats": {
+        "VF_SEQUENCE": 67,
+        "ASSOCIATION_SET": 32,
+        "INTEGRATIVE_ASSOCIATION": 32,
+        "ASSOCIATION_IDENTIFY": 33,
+        "ASSOCIATION_ONLY": 32
+      },
+      "correct_option_distribution": {
+        "A": 39,
+        "B": 37,
+        "C": 38,
+        "D": 40,
+        "E": 42
+      },
+      "priority_tier_distribution": {
+        "A": 0,
+        "B": 141,
+        "C": 55,
+        "UNKNOWN": 0
+      },
+      "by_subject": {
+        "Língua Portuguesa": 39,
+        "Informática": 39,
+        "Conhecimentos Profissionais — Agente Comunitário de Saúde": 59,
+        "Saúde Pública": 59
+      },
+      "warnings": [],
+      "long_statement_examples": []
+    },
+    {
+      "course_slug": "enfermeiro-trindade-pe-2026",
+      "course_title": "Preparação Enfermeiro — Trindade/PE 2026",
+      "baseline_questions": 574,
+      "new_hard_questions": 173,
+      "final_questions": 747,
+      "growth_percent": 30.14,
+      "target_minimum_new": 173,
+      "structural_status": "PASS",
+      "statement_length": {
+        "average_chars": 614,
+        "p95_chars": 892,
+        "max_chars": 2342,
+        "above_2500_chars": 0
+      },
+      "explanation_length": {
+        "average_chars": 882,
+        "p95_chars": 1054,
+        "max_chars": 1808
+      },
+      "formats": {
+        "VF_SEQUENCE": 59,
+        "ASSOCIATION_ONLY": 23,
+        "ASSOCIATION_IDENTIFY": 26,
+        "ASSOCIATION_SET": 33,
+        "INTEGRATIVE_ASSOCIATION": 32
+      },
+      "correct_option_distribution": {
+        "A": 34,
+        "B": 35,
+        "C": 34,
+        "D": 37,
+        "E": 33
+      },
+      "priority_tier_distribution": {
+        "A": 32,
+        "B": 89,
+        "C": 52,
+        "UNKNOWN": 0
+      },
+      "by_subject": {
+        "Língua Portuguesa": 35,
+        "Legislação em Saúde": 34,
+        "Conhecimentos Profissionais — Enfermagem": 52,
+        "Saúde Pública": 52
+      },
+      "warnings": [],
+      "long_statement_examples": []
+    },
+    {
+      "course_slug": "professor-i-anos-iniciais-trindade-pe-2026",
+      "course_title": "Preparação Professor I dos Anos Iniciais (1º ao 5º Ano) — Trindade/PE 2026",
+      "baseline_questions": 660,
+      "new_hard_questions": 198,
+      "final_questions": 858,
+      "growth_percent": 30,
+      "target_minimum_new": 198,
+      "structural_status": "PASS",
+      "statement_length": {
+        "average_chars": 1216,
+        "p95_chars": 1586,
+        "max_chars": 1694,
+        "above_2500_chars": 0
+      },
+      "explanation_length": {
+        "average_chars": 1281,
+        "p95_chars": 1479,
+        "max_chars": 1598
+      },
+      "formats": {
+        "VF_SEQUENCE": 70,
+        "ASSOCIATION_SET": 29,
+        "INTEGRATIVE_ASSOCIATION": 36,
+        "ASSOCIATION_IDENTIFY": 32,
+        "ASSOCIATION_ONLY": 31
+      },
+      "correct_option_distribution": {
+        "A": 42,
+        "B": 38,
+        "C": 38,
+        "D": 44,
+        "E": 36
+      },
+      "priority_tier_distribution": {
+        "A": 31,
+        "B": 132,
+        "C": 35,
+        "UNKNOWN": 0
+      },
+      "by_subject": {
+        "Língua Portuguesa": 40,
+        "Legislação para Professores": 40,
+        "Conhecimentos Profissionais": 59,
+        "Conhecimentos Pedagógicos": 59
+      },
+      "warnings": [],
+      "long_statement_examples": []
+    }
+  ]
+}
