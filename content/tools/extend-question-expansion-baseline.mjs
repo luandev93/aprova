@@ -38,11 +38,18 @@ function inc(obj, key, amount = 1) {
   obj[key] = (obj[key] ?? 0) + amount;
 }
 
+// Ordenado pelo corpo e sem a posição: ver content/tools/rebalance-answer-key.mjs.
+function normalizeOptionsForFingerprint(options) {
+  return [...options]
+    .map((option) => ({ body: option.body, is_correct: option.is_correct }))
+    .sort((a, b) => a.body.localeCompare(b.body));
+}
+
 function questionFingerprint(question) {
   return sha256({
     id: question.id ?? null,
     statement: question.statement,
-    options: question.options,
+    options: normalizeOptionsForFingerprint(question.options),
     explanation: question.explanation,
     difficulty: question.difficulty,
     source_type: sourceType(question),

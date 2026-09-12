@@ -266,3 +266,56 @@ Os dois lotes cumprem os alvos de extensão, mas **ficaram acima da faixa de mul
 registrada acima. Lotes seguintes devem voltar à proporção de cerca de 4 multi-item a
 cada 16 questões. A mediana também segue abaixo da real (377 e 348 contra 530): a
 margem de melhoria está em alongar o preâmbulo das questões mais curtas do lote.
+
+## Auditoria de vício de gabarito em toda a base (todos os módulos)
+
+O parágrafo acima registrava a correção de gabarito como resolvida ("distribuição
+rebalanceada para 13/13/13/13/12") a partir da amostra dos dois lotes de 64 questões.
+Uma auditoria posterior, cobrindo as ~5.187 questões dos 6 manifestos finais
+(`content/*-v3.json`), mostrou que a correção **não se propagou** além dessas duas
+aulas específicas: o resto da própria camada `[EXPANSAO_DIFICIL_30]` e toda a baseline
+legada continuavam com o mesmo vício, em alguns casos pior (100% das questões de uma
+disciplina inteira na mesma letra — ex.: Saúde Pública do Agente de Combate às
+Endemias, Conhecimentos Profissionais do Farmacêutico).
+
+Antes da correção, concentração máxima de letra por disciplina (24 disciplinas em 6
+cursos):
+
+| Curso | Pior disciplina | Concentração |
+|---|---|---:|
+| ACS | Informática | 84% |
+| Agente Endemias | Informática | 97% |
+| Enfermeiro | Saúde Pública | 59% |
+| Farmacêutico | Saúde Pública | 82% |
+| Professor I | Conhecimentos Profissionais | 37% |
+| Técnico Enfermagem | Informática | 95% |
+
+Um segundo vício, independente do gabarito, apareceu junto: em 5 dos 6 cursos a
+alternativa **correta** tinha em média 28–37 caracteres a mais que as erradas — outro
+atalho explorável sem saber o conteúdo.
+
+### A correção aplicada
+
+`content/tools/rebalance-answer-key.mjs` (novo, seção 4 do
+`docs/content-authoring-handoff.md`) reordena as 5 alternativas de cada questão —
+**sem tocar** em enunciado, explicação ou corpo de alternativa — para que o gabarito
+fique perto de 20% por letra em cada disciplina, com a ordem das alternativas erradas
+também embaralhada para não deixar padrão previsível. Duas questões cujo enunciado ou
+explicação cita uma letra especificamente (ex.: "a alternativa A é a única correta")
+foram propositalmente deixadas de fora, porque reordenar quebraria a referência ao
+texto.
+
+Resultado, depois da correção, em todas as 24 disciplinas dos 6 cursos: concentração
+máxima de letra em **20–21%** (antes: 23–100%). Verificado por
+`node content/tools/audit-answer-key-balance.mjs`, novo item da tabela de travas.
+
+O vício de comprimento da alternativa correta **não foi corrigido** — corrigi-lo exigiria
+reescrever o corpo das alternativas erradas, e a regra aditiva veda reescrever questão
+existente (`docs/content-authoring-handoff.md`, seções 1 e 11). Fica como aviso
+(não bloqueia build) em `audit-answer-key-balance.mjs`, e como diretriz para conteúdo
+**novo**: ver regra 5 mais acima (alternativas com mediana de ~85 caracteres).
+
+Como a posição das alternativas passou a ser uma propriedade mutável (só a correção
+importa para o schema v3, não a ordem), o fingerprint que a trava de baseline usa para
+provar "nada foi removido" precisou parar de depender da ordem do array `options` —
+detalhe completo em `docs/content-authoring-handoff.md`, seção 8.

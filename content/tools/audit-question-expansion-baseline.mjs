@@ -38,11 +38,22 @@ function inc(obj, key, amount = 1) {
   obj[key] = (obj[key] ?? 0) + amount;
 }
 
+// A posição das alternativas (campo "position") é deliberadamente mutável desde
+// content/tools/rebalance-answer-key.mjs — corrige o vício de gabarito concentrado
+// numa letra. O fingerprint por isso ordena as alternativas pelo corpo e descarta a
+// posição: duas questões com o mesmo texto/gabarito em ordens diferentes são a mesma
+// questão para efeito de baseline. Ver docs/content-authoring-handoff.md, seção 8.
+function normalizeOptionsForFingerprint(options) {
+  return [...options]
+    .map((option) => ({ body: option.body, is_correct: option.is_correct }))
+    .sort((a, b) => a.body.localeCompare(b.body));
+}
+
 function questionFingerprint(question) {
   return sha256({
     id: question.id ?? null,
     statement: question.statement,
-    options: question.options,
+    options: normalizeOptionsForFingerprint(question.options),
     explanation: question.explanation,
     difficulty: question.difficulty,
     source_type: sourceType(question),

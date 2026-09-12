@@ -88,7 +88,8 @@ node content/tools/build-enfermeiro-manifest.mjs
 node content/tools/build-added-module-manifests.mjs
 node content/tools/build-professor-i-anos-iniciais-manifest.mjs
 node content/tools/sanitize-professor-i-public-references.mjs
-node content/tools/apply-authored-question-expansion.mjs   # SEMPRE por último
+node content/tools/apply-authored-question-expansion.mjs   # sempre depois dos builds
+node content/tools/rebalance-answer-key.mjs                # SEMPRE por último
 ```
 
 `apply-authored-question-expansion.mjs` remove as questões marcadas
@@ -100,6 +101,14 @@ O passo `sanitize-professor-i-public-references.mjs` é obrigatório depois do g
 Professor I: o build injeta no markdown as evidências de calibração (incluindo
 referências a prova de outro município) e o sanitize as remove do conteúdo público.
 Rodar o build sem o sanitize publica essas referências para o aluno.
+
+`rebalance-answer-key.mjs` corrige o vício de gabarito concentrado numa letra
+(ver seção 8, trava "Equilíbrio de gabarito"): reordena as 5 alternativas de cada
+questão — sem tocar em enunciado, explicação ou corpo de alternativa — para que o
+gabarito fique perto de 20% por letra em cada disciplina. É determinístico (mesma
+entrada produz a mesma saída) e por isso precisa ser o **último** passo: qualquer
+gerador ou aplicador que rode depois dele reintroduz questões na ordem original e
+desfaz o rebalanceamento delas.
 
 ---
 
@@ -238,8 +247,25 @@ demais cursos é responsabilidade de quem escreve.
 | Integridade editorial | `node content/tools/audit-question-expansion-integrity.mjs` | Zero reuso textual, zero fragmento copiado, zero linguagem de meta |
 | Qualidade editorial | `node content/tools/audit-question-expansion-quality.mjs` | Enunciados degenerados, alternativas duplicadas |
 | Baseline congelada | `node content/tools/audit-question-expansion-baseline.mjs` | Recalcula o retrato da baseline |
+| Equilíbrio de gabarito | `node content/tools/audit-answer-key-balance.mjs` | Nenhuma disciplina com letra concentrando mais de 30% do gabarito; avisa (sem falhar) sobre alternativa correta sistematicamente mais longa |
 | Importador | `cd apps/api && go test ./internal/contentimport` | Validação de schema v3 |
 | Dry-run | `go run ./cmd/content-import -file ../../content/<curso>-v3.json -dry-run` | Manifesto válido, sem tocar o banco |
+
+### O fingerprint da baseline não depende mais da ordem das alternativas
+
+`validate-question-expansion.mjs`, `audit-question-expansion-baseline.mjs` e
+`extend-question-expansion-baseline.mjs` identificam "isto é uma questão da baseline
+congelada" por um hash (`questionFingerprint`) do conteúdo da questão. Antes da
+correção do vício de gabarito (ver `content/tools/rebalance-answer-key.mjs`), esse hash
+incluía o array `options` na ordem em que aparecia no arquivo — então reordenar as
+alternativas de uma questão da baseline, mesmo sem mudar uma letra de texto, fazia a
+trava acusar "questão removida ou alterada". O hash agora ordena as alternativas pelo
+corpo e descarta a posição antes de calcular — a mesma questão em qualquer ordem produz
+o mesmo fingerprint. `content/question-expansion-baseline.json` foi migrado para o novo
+formato uma única vez, batendo 1:1 com o conteúdo pré-migração (verificado por curso:
+651/574/660/640/480/590 fingerprints, zero sem correspondência). Se você tiver um script
+próprio que recalcule fingerprint de questão fora desses três arquivos, ele também
+precisa ignorar a posição das alternativas.
 
 ### A regra das duas camadas no validador
 
@@ -575,6 +601,18 @@ passo 1 é o caminho de volta.
 5. **Camada aditiva de Saúde Pública incompleta:** 11 das 15 aulas. Faltam educação em
    saúde, políticas públicas, programas de saúde pública e vigilância ambiental.
 
+6. **Alternativa correta sistematicamente mais longa que as erradas.** Em 5 dos 6
+   cursos, a alternativa certa tem em média 28–37 caracteres a mais que as erradas
+   (Professor I: +13) — outro atalho explorável por quem não sabe o conteúdo, medido por
+   `content/tools/audit-answer-key-balance.mjs` (aviso, não bloqueia build). Diferente do
+   vício de posição do gabarito (seção 8, corrigido por `rebalance-answer-key.mjs`
+   reordenando alternativas sem tocar texto), corrigir este exige reescrever o corpo de
+   alternativas erradas — o que a regra aditiva veda para questão existente (item 4
+   acima trata do mesmo limite para enunciado fraco). Fica como diretriz apenas para
+   conteúdo **novo**: escreva distratores com extensão comparável à da alternativa
+   correta (calibração IGEDUC, regra 5: mediana de ~85 caracteres, sem cauda maior na
+   correta).
+
 ---
 
 ## 12. Armadilhas já pagas
@@ -599,6 +637,13 @@ Não repita:
   sem erro nenhum.
 - **Build do Professor I sem o sanitize** publica referências de calibração de prova
   de outro município no conteúdo do aluno.
+- **Rodar `rebalance-answer-key.mjs` antes de outro gerador/aplicador** desfaz o
+  rebalanceamento: cada passo posterior reescreve o array `options` na ordem original
+  de autoria. Ele é sempre o último da seção 4.
+- **Recalcular fingerprint de questão sem ignorar a posição da alternativa** volta a
+  acusar toda a baseline como "removida ou alterada" assim que `rebalance-answer-key.mjs`
+  reordenar qualquer coisa — foi exatamente o que quebrou `validate-question-expansion.mjs`
+  e `audit-question-expansion-baseline.mjs` na primeira aplicação da correção (seção 8).
 
 ---
 
