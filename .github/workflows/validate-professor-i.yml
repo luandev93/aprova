@@ -20,7 +20,7 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Checkout feature branch
         uses: actions/checkout@v4
@@ -61,6 +61,9 @@ jobs:
           console.log(JSON.stringify({subjects:m.subjects.length, lessons:lessons.length, questions:questions.length, options:options.length, minimumQuestionsPerLesson:Math.min(...lessons.map(l=>l.questions.length))}, null, 2));
           NODE
 
+      - name: Run editorial audit
+        run: node content/tools/audit-professor-i-editorial.mjs
+
       - name: Setup Go
         uses: actions/setup-go@v5
         with:
@@ -82,12 +85,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/professor-i-anos-iniciais-trindade-pe-2026-v3.json
+          git add content/professor-i/editorial-audit-report.json
+          git add content/staging/professor-portugues-*.json
           git add content/staging/professor-legislacao-*.json
           git add content/staging/professor-profissionais-*.json
           git add content/staging/professor-pedagogicos-*.json
           if git diff --cached --quiet; then
             echo "Generated content already materialized."
           else
-            git commit -m "content: materializa curso Professor I Trindade 2026"
+            git commit -m "content: materializa auditoria Professor I Trindade 2026"
             git push origin HEAD:feat/professor-i-anos-iniciais-trindade-2026
           fi
