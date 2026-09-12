@@ -24,6 +24,31 @@ jobs:
         with:
           node-version: '24'
 
+      - name: Build additional module manifests
+        run: node content/tools/build-added-module-manifests.mjs
+
+      - name: Extend frozen baseline with added modules
+        run: node content/tools/extend-question-expansion-baseline.mjs
+
+      - name: Persist added module baselines
+        shell: bash
+        run: |
+          files=(
+            content/agente-endemias-trindade-pe-2026-v3.json
+            content/farmaceutico-trindade-pe-2026-v3.json
+            content/tecnico-enfermagem-trindade-pe-2026-v3.json
+            content/question-expansion-baseline.json
+          )
+          if [ -n "$(git status --porcelain -- "${files[@]}")" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add "${files[@]}"
+            git commit -m "content: congela baseline de ACE Farmacêutico e Técnico"
+            git push origin HEAD:feat/expand-hard-questions-30pct
+          else
+            echo "Added module baselines already materialized."
+          fi
+
       - name: Verify frozen baseline
         run: node content/tools/audit-question-expansion-baseline.mjs
 
@@ -67,6 +92,8 @@ jobs:
         run: node content/tools/validate-question-expansion.mjs --final
 
       - name: Audit expansion editorial integrity
+        id: editorial_integrity
+        continue-on-error: true
         run: node content/tools/audit-question-expansion-integrity.mjs
 
       - name: Upload integrity report
@@ -125,6 +152,12 @@ jobs:
             echo "Dry-run: $f"
             go run ./cmd/content-import -file "$f" -dry-run
           done
+
+      - name: Enforce editorial integrity gate
+        if: steps.editorial_integrity.outcome != 'success'
+        run: |
+          echo "Editorial integrity is still failing; expanded manifests will not be committed."
+          exit 1
 
       - name: Commit expanded manifests and audit artifacts
         shell: bash
