@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais — Agente Comunitário de Saúde",
+    "topic": "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+    "position": 7,
+    "source_section": "II.F",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Provas IGEDUC 2026 confirmam cobrança de registro, comunicação de riscos e apoio ao planejamento; nenhum ID/gabarito foi anexado sem confirmação inequívoca.",
+  "normative_references": [
+    {
+      "title": "Lei nº 11.350/2006",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11350.htm",
+      "usage": "Atribuições legais."
+    },
+    {
+      "title": "Lei nº 13.595/2018",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13595.htm",
+      "usage": "Integração, risco ambiental e segurança."
+    }
+  ],
+  "lesson": {
+    "title": "Aula 07 — Comunicação de problemas e necessidades à equipe",
+    "objective": "Comunicar achados de modo oportuno, objetivo, sigiloso e útil à decisão da equipe.",
+    "content_markdown": "# Aula 07 — Comunicação à equipe sobre problemas e necessidades identificados\n\n## 1. Comunicação como parte do cuidado\nIdentificar sem comunicar pode interromper o cuidado. O ACS leva à equipe informações do território e devolve à comunidade orientações pactuadas, funcionando como elo — não como mensageiro informal ou substituto dos profissionais responsáveis pela decisão clínica.\n\n## 2. Oportunidade\nA urgência define o canal e o tempo. Risco imediato exige comunicação imediata; situação relevante não urgente pode seguir reunião, prontuário ou fluxo definido. Registrar no sistema não basta quando a equipe precisa agir antes de consultar o histórico.\n\n## 3. Conteúdo objetivo\nUma boa comunicação informa quem está envolvido, o que foi relatado ou observado, quando ocorreu, contexto relevante, providências tomadas e resposta necessária. Diferencie relato do usuário, observação direta e hipótese. Evite diagnósticos improvisados e adjetivos vagos.\n\n## 4. Estrutura prática\nUse uma sequência semelhante a situação–contexto–avaliação do achado–solicitação: “Gestante cadastrada, relata sangramento iniciado hoje; foi orientada conforme fluxo; necessito apoio imediato da enfermagem”. O ACS descreve o achado e a necessidade, sem se atribuir diagnóstico.\n\n## 5. Sigilo e mínimo necessário\nCompartilhe somente com profissionais e canais autorizados, na extensão necessária ao cuidado. Grupos pessoais, corredores e conversas com vizinhos não são canais assistenciais. Sigilo não impede comunicação profissional necessária.\n\n## 6. Comunicação escrita\nO registro deve ser legível, verdadeiro, datado e pertinente. Não apague histórico para ocultar erro; siga o mecanismo de correção. Evite copiar texto antigo sem conferir e não use abreviações ambíguas.\n\n## 7. Reunião de equipe\nReuniões permitem discutir padrões do território, priorizar famílias, planejar ações e acompanhar pendências. O ACS deve levar dados e contexto, ouvir outros profissionais e registrar decisões relevantes ao seu trabalho.\n\n## 8. Retorno e fechamento do ciclo\nComunicação eficaz inclui confirmar recebimento em situações críticas e acompanhar a providência. Também é preciso oferecer retorno possível ao usuário, sem divulgar discussão interna ou prometer resultado que depende de outro profissional.\n\n## 9. Barreiras\nFalha de internet, ausência momentânea de profissional ou dificuldade de linguagem exigem canal alternativo previsto, não omissão. Se a primeira tentativa falhar diante de risco, escale conforme protocolo.\n\n## 10. Padrão IGEDUC\nQuestões recentes afirmam que o ACS registra informações relevantes, comunica riscos e apoia a organização das ações. Elimine alternativas que silenciam achados, expõem dados ou atribuem ao agente decisão clínica definitiva.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-ACS-COM-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Uma situação de risco imediato deve ser comunicada:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas na reunião mensal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "imediatamente pelo fluxo previsto.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "somente por anotação futura.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "aos vizinhos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "quando houver diagnóstico fechado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O tempo da comunicação acompanha a urgência.",
+        "topic_tags": [
+          "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-COM-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Boa comunicação distingue:",
+        "options": [
+          {
+            "position": 1,
+            "body": "boato e certeza como iguais.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "relato, observação e interpretação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "opinião e diagnóstico como iguais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "sigilo e omissão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "registro e fofoca.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A fonte da informação melhora a decisão.",
+        "topic_tags": [
+          "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-COM-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Qual mensagem é mais objetiva?",
+        "options": [
+          {
+            "position": 1,
+            "body": "família difícil.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "usuário parece estranho.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "idoso relata queda hoje, com dor; equipe avisada.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "caso ruim.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "algo aconteceu.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Pessoa, evento, tempo e providência tornam a comunicação acionável.",
+        "topic_tags": [
+          "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-COM-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Registrar no sistema:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sempre substitui aviso urgente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "é importante, mas não substitui comunicação imediata quando necessária.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dispensa sigilo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "autoriza copiar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "elimina reunião.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Registro e aviso têm funções complementares.",
+        "topic_tags": [
+          "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+          "Conduta profissional"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-COM-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Sigilo profissional significa:",
+        "options": [
+          {
+            "position": 1,
+            "body": "nunca falar com a equipe.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "compartilhar o necessário em canal autorizado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "contar aos vizinhos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "usar grupo pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "omitir risco.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A comunicação assistencial necessária é compatível com sigilo.",
+        "topic_tags": [
+          "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+          "Conduta profissional"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-COM-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Na reunião, o ACS contribui com:",
+        "options": [
+          {
+            "position": 1,
+            "body": "prescrição.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "dados do território e acompanhamento de pendências.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "laudo médico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "informação sem fonte.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "decisão isolada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Seu conhecimento territorial qualifica o planejamento.",
+        "topic_tags": [
+          "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+          "Conduta profissional"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-COM-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Após comunicação crítica, é adequado:",
+        "options": [
+          {
+            "position": 1,
+            "body": "presumir recebimento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "confirmar recebimento e seguir a pendência.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apagar o registro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "prometer cura.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "divulgar o caso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Fechar o ciclo reduz perda de informação.",
+        "topic_tags": [
+          "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+          "Conduta profissional"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-COM-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Falha de internet diante de urgência:",
+        "options": [
+          {
+            "position": 1,
+            "body": "justifica omissão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "exige canal alternativo previsto.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "obriga esperar dias.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "permite rede social pública.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "dispensa a equipe.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Contingência deve preservar oportunidade e sigilo.",
+        "topic_tags": [
+          "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+          "Análise de situação"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-COM-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "O ACS deve evitar:",
+        "options": [
+          {
+            "position": 1,
+            "body": "informar tempo do evento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "descrever providência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "emitir diagnóstico definitivo fora de sua competência.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "identificar necessidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "registrar achado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A decisão clínica cabe ao profissional habilitado.",
+        "topic_tags": [
+          "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+          "Análise de situação"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-COM-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Retorno ao usuário deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "prometer resultado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ser compatível com o fluxo e preservar dados internos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "expor outros casos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substituir atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ocorrer só por vizinhos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Transparência responsável não cria promessa indevida.",
+        "topic_tags": [
+          "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+          "Análise de situação"
+        ]
+      }
+    ]
+  }
+}

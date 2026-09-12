@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic": "Noções de segurança da informação",
+    "position": 9,
+    "source_section": "Anexo — Informática",
+    "course_slug": "tecnico-enfermagem-trindade-pe-2026"
+  },
+  "lesson": {
+    "title": "Aula 09 — Noções de segurança da informação",
+    "objective": "Compreender conceitos básicos de segurança da informação: senhas, atualizações, backup e proteção de dados pessoais.",
+    "content_markdown": "# Aula 09 — Noções de segurança da informação\n\n## 1. Senhas seguras\nUma senha segura deve ser longa, combinar letras maiúsculas, minúsculas, números e símbolos, e ser diferente para cada serviço — reutilizar a mesma senha em vários lugares aumenta o risco em caso de vazamento de um deles.\n\n## 2. Autenticação em duas etapas\nÉ um recurso de segurança adicional que exige, além da senha, uma segunda confirmação (como um código enviado por SMS ou aplicativo), dificultando o acesso não autorizado mesmo que a senha seja descoberta.\n\n## 3. Atualizações de software\nManter sistemas operacionais e aplicativos atualizados é importante porque atualizações frequentemente corrigem vulnerabilidades de segurança conhecidas, que poderiam ser exploradas por pessoas mal-intencionadas.\n\n## 4. Proteção de dados pessoais\nDados pessoais (como CPF, endereço, dados de saúde coletados em visitas) devem ser tratados com cuidado, evitando compartilhamento desnecessário e seguindo as políticas de proteção de dados aplicáveis ao trabalho.\n\n## 5. Backup como parte da segurança\nManter backups regulares é também uma medida de segurança da informação, protegendo contra perda de dados por ataques (como sequestro de dados/ransomware), falhas técnicas ou erro humano.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-TEC-INFO-SEG-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Uma senha segura deve, entre outras características:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Ser longa e combinar letras maiúsculas, minúsculas, números e símbolos",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Ser curta e composta apenas por números sequenciais",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Ser idêntica em todos os serviços utilizados pelo usuário",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Conter exclusivamente o próprio nome do usuário",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Ser compartilhada abertamente com colegas de trabalho",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Uma senha segura deve ser longa e combinar diferentes tipos de caracteres.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-SEG-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Reutilizar a mesma senha em vários serviços diferentes é uma prática que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Aumenta o risco de segurança, pois o vazamento de um serviço compromete todos os demais",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "É recomendada por especialistas em segurança da informação",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Não tem qualquer impacto sobre a segurança dos dados",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Elimina a necessidade de autenticação em duas etapas",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "É exigida por todos os serviços online atualmente",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Reutilizar senha em vários serviços aumenta o risco: o vazamento de um compromete todos os demais.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-SEG-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A autenticação em duas etapas tem como finalidade:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Exigir uma segunda confirmação além da senha, dificultando acesso não autorizado",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Eliminar completamente a necessidade de senha",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Reduzir a segurança da conta do usuário",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Substituir a necessidade de backup dos dados",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Aumentar automaticamente o espaço de armazenamento disponível",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A autenticação em duas etapas exige confirmação adicional, dificultando acesso não autorizado mesmo com a senha descoberta.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-SEG-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Manter sistemas operacionais e aplicativos atualizados é importante, principalmente, porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "As atualizações costumam corrigir vulnerabilidades de segurança conhecidas",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Atualizar nunca traz benefício algum de segurança",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Isso serve apenas para mudar a aparência visual do sistema",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "As atualizações eliminam automaticamente todos os arquivos do usuário",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Isso é relevante apenas para jogos e entretenimento",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Atualizações corrigem vulnerabilidades de segurança que poderiam ser exploradas por pessoas mal-intencionadas.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-SEG-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Dados pessoais coletados durante visitas de campo, como endereço e dados de saúde, devem ser tratados:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Com cuidado, evitando compartilhamento desnecessário e seguindo as políticas de proteção de dados aplicáveis",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Sem qualquer cuidado especial, podendo ser compartilhados livremente",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Apenas de forma verbal, nunca registrados digitalmente",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Exclusivamente por meio de redes sociais pessoais do profissional",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "De forma irrelevante para a segurança da informação",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Dados pessoais coletados no trabalho devem ser tratados com cuidado, evitando compartilhamento desnecessário.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-SEG-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "O ataque conhecido como ransomware (sequestro de dados) é um exemplo de risco que reforça a importância de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Manter backups regulares dos dados, protegendo contra a perda causada por esse tipo de ataque",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Nunca realizar qualquer backup dos dados",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Compartilhar a senha da conta com o máximo de pessoas possível",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Desativar completamente qualquer sistema de segurança do computador",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Evitar qualquer atualização do sistema operacional",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O backup regular protege contra a perda de dados causada por ataques de ransomware, entre outros riscos.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-SEG-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A segurança da informação, no exercício profissional, envolve principalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Proteger dados e sistemas contra acesso não autorizado, perda ou uso indevido",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Aumentar exclusivamente a velocidade de processamento do computador",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Reduzir a quantidade de dados armazenados, independentemente da relevância",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Eliminar completamente a necessidade de senhas",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Substituir integralmente a necessidade de backup",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Segurança da informação envolve proteger dados e sistemas contra acesso não autorizado, perda ou uso indevido.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-SEG-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Compartilhar a senha de acesso a um sistema institucional com um colega de trabalho, sem autorização formal, é uma prática que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Compromete a segurança da informação e a rastreabilidade de ações no sistema",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "É sempre recomendada para agilizar o trabalho da equipe",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Não tem qualquer impacto sobre a segurança dos dados",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Aumenta automaticamente a proteção da conta",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "É exigida por qualquer política de segurança da informação",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Compartilhar senhas compromete a segurança e a rastreabilidade de quem realizou cada ação no sistema.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-SEG-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Além de senhas fortes e backups, a segurança da informação também depende do comportamento do usuário, como:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Evitar clicar em links suspeitos e não fornecer dados sensíveis sem verificação",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Clicar em qualquer link recebido, independentemente da origem",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Fornecer dados sensíveis a qualquer solicitação recebida por e-mail",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Ignorar completamente qualquer atualização de segurança recebida",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Desativar toda proteção de senha dos dispositivos",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O comportamento do usuário, como evitar links suspeitos, é parte essencial da segurança da informação.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-SEG-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O conhecimento sobre noções de segurança da informação é relevante, entre outros contextos, para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Proteger dados institucionais e pessoais coletados no exercício das atividades",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Uma finalidade exclusivamente de entretenimento",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Situações restritas ao uso doméstico",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Contextos sem qualquer relação com o trabalho de campo",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas atividades de lazer digital",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O conhecimento sobre segurança da informação é relevante para proteger dados coletados no trabalho.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ]
+      }
+    ]
+  }
+}

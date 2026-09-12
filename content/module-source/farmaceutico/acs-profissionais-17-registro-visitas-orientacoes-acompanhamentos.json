@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais — Agente Comunitário de Saúde",
+    "topic": "Registro de visitas, orientações e acompanhamentos",
+    "position": 17,
+    "source_section": "II.F",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC atualizada realizada; o padrão de atribuições, trabalho territorial e integração foi identificado, sem registrar ID ou gabarito que não pôde ser confirmado de forma inequívoca.",
+  "normative_references": [
+    {
+      "title": "Papel do Agente Comunitário de Saúde",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/esf/equipe-saude-da-familia/faq/qual-e-o-papel-do-agente-comunitario-de-saude"
+    },
+    {
+      "title": "Estratégia Saúde da Família",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/esf"
+    },
+    {
+      "title": "Lei nº 13.595/2018 — atribuições e atuação integrada",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/legislacao/lei-no-13-595-de-5-de-janeiro-de-2018"
+    },
+    {
+      "title": "Manual e-SUS APS",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/deaps/publicacoes/manual-e-sus-aps"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 17 — Registro de visitas, orientações e acompanhamentos",
+    "objective": "Dominar registro de visitas, orientações e acompanhamentos no trabalho territorial do ACS, com planejamento, ética, registro e atuação integrada.",
+    "content_markdown": "# Aula 17 — Registro de visitas, orientações e acompanhamentos\n\n## 1. Registro é parte do cuidado\nRegistrar não é burocracia separada da assistência. O dado documenta o contato, sustenta continuidade, permite busca ativa, orienta planejamento e dá rastreabilidade. Atividade realizada e não registrada pode ficar invisível para a equipe.\n\n## 2. Qualidades do bom registro\nO registro deve ser verdadeiro, objetivo, completo na medida necessária, legível, oportuno e feito no sistema ou instrumento oficial. Deve responder quando, onde, com quem, por quê, o que foi observado ou relatado, qual orientação ocorreu e qual providência foi adotada.\n\n## 3. Fato, relato e interpretação\n“Usuário relata febre desde ontem” identifica a fonte. “Temperatura medida conforme protocolo” descreve observação. “Paciente irresponsável” é julgamento e não ajuda o cuidado. O ACS não registra diagnóstico próprio nem atribui causa sem evidência.\n\n## 4. Motivo e desfecho\nSelecionar corretamente motivo da visita e desfecho qualifica indicadores. Visita ausente, recusada, realizada ou reagendada não são equivalentes. Orientação, encaminhamento e comunicação à equipe devem aparecer quando ocorrerem.\n\n## 5. Oportunidade\nRegistre o mais próximo possível da atividade. Atraso favorece esquecimento, duplicidade e decisão baseada em dado desatualizado. Se o sistema estiver indisponível, siga contingência local e faça lançamento posterior sem duplicar.\n\n## 6. Correção e atualização\nErros devem ser corrigidos pelo mecanismo previsto, preservando rastreabilidade. Não se apaga evento verdadeiro para melhorar indicador. Mudança de endereço, telefone, composição familiar ou condição acompanhada exige atualização no campo apropriado.\n\n## 7. Sigilo e minimização\nColete apenas o necessário para finalidade assistencial. Não mantenha caderno paralelo, foto de tela ou planilha pessoal sem autorização. Credencial é individual e dados não devem circular em grupos abertos.\n\n## 8. Eventos prioritários\nSinal de alerta, risco social, suspeita de agravo ou necessidade urgente exige comunicação imediata; o registro não substitui a comunicação. Depois, documente quando, a quem e o que foi informado.\n\n## 9. Uso pela equipe\nRegistros consistentes revelam faltosos, áreas descobertas, grupos vulneráveis e resultados. A equipe deve discutir qualidade do dado e corrigir processos, sem transformar metas em incentivo a registros fictícios.\n\n## 10. Estratégia de prova\nEscolha precisão, oportunidade, sistema oficial, sigilo e rastreabilidade. Rejeite diagnóstico pelo ACS, julgamento moral, preenchimento retrospectivo inventado, compartilhamento de senha e alteração de dado para cumprir meta.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-ACS-REG-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O registro da visita deve ser:",
+        "options": [
+          {
+            "position": 1,
+            "body": "feito apenas se houver doença.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "objetivo, oportuno e no instrumento oficial.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "baseado em memória mensal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "compartilhado publicamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "substituído por mensagem pessoal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Qualidade e oportunidade tornam o dado útil.",
+        "topic_tags": [
+          "Qualidade do dado",
+          "Registro de visitas, orientações e acompanhamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-REG-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A frase mais adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "“usuário irresponsável”.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "“usuário relata que faltou por ausência de transporte”.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "“não quis cuidar-se”.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "“diagnóstico confirmado por mim”.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "“família problemática”.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O registro separa relato de julgamento.",
+        "topic_tags": [
+          "Objetividade",
+          "Registro de visitas, orientações e acompanhamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-REG-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Sinal de alerta identificado exige:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente lançamento futuro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "comunicação imediata e posterior registro da providência.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "espera pela reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exclusão do cadastro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "foto em grupo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Registrar não substitui resposta urgente.",
+        "topic_tags": [
+          "Comunicação",
+          "Registro de visitas, orientações e acompanhamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-REG-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Se o sistema estiver indisponível, o ACS deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "inventar lançamento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "seguir contingência local e evitar duplicidade ao lançar depois.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "usar conta de colega.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "abandonar o registro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "publicar os dados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Contingência preserva informação e segurança.",
+        "topic_tags": [
+          "Contingência",
+          "Registro de visitas, orientações e acompanhamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-REG-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Correção de erro deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apagar qualquer rastro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "usar o mecanismo previsto e preservar rastreabilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "criar novo usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "alterar indicador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ser omitida.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Rastreabilidade protege a confiabilidade.",
+        "topic_tags": [
+          "Correção",
+          "Registro de visitas, orientações e acompanhamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-REG-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A credencial do sistema é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "da equipe inteira.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "individual e intransferível.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "da comunidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "dispensável.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "anotada em local público.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Autoria e sigilo dependem de acesso individual.",
+        "topic_tags": [
+          "Segurança",
+          "Registro de visitas, orientações e acompanhamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-REG-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Visita recusada e visita realizada:",
+        "options": [
+          {
+            "position": 1,
+            "body": "são iguais.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "têm desfechos distintos e devem ser registradas corretamente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "devem ser ambas excluídas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "podem ser inventadas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não afetam planejamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O desfecho correto evita distorção.",
+        "topic_tags": [
+          "Desfecho",
+          "Registro de visitas, orientações e acompanhamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-REG-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Por que o registro tardio é arriscado?",
+        "options": [
+          {
+            "position": 1,
+            "body": "porque aumenta detalhes.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "porque favorece esquecimento, duplicidade e decisão desatualizada.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "porque protege sigilo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "porque melhora indicadores.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "porque substitui comunicação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A oportunidade é dimensão da qualidade.",
+        "topic_tags": [
+          "Oportunidade",
+          "Registro de visitas, orientações e acompanhamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-REG-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Qual prática viola minimização de dados?",
+        "options": [
+          {
+            "position": 1,
+            "body": "registrar o necessário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "manter fotos nominais em telefone pessoal sem autorização.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "usar sistema oficial.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "proteger senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "descrever providência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cópias pessoais ampliam exposição sem finalidade legítima.",
+        "topic_tags": [
+          "Privacidade",
+          "Registro de visitas, orientações e acompanhamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-REG-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Registro de qualidade serve para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas fiscalização.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "continuidade, planejamento e avaliação do território.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "diagnóstico autônomo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exposição comunitária.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "substituir atendimento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O dado apoia cuidado e gestão.",
+        "topic_tags": [
+          "Uso da informação",
+          "Registro de visitas, orientações e acompanhamentos"
+        ]
+      }
+    ]
+  }
+}
