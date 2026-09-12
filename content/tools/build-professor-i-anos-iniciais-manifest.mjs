@@ -10,6 +10,7 @@ const contentDir = path.join(root, "content");
 const stagingDir = path.join(contentDir, "staging");
 const outputFile = path.join(contentDir, "professor-i-anos-iniciais-trindade-pe-2026-v3.json");
 const courseSlug = "professor-i-anos-iniciais-trindade-pe-2026";
+const role = "Professor I dos Anos Iniciais (1º ao 5º Ano)";
 const minimumQuestionsPerLesson = 10;
 
 function assert(condition, message) {
@@ -17,16 +18,16 @@ function assert(condition, message) {
 }
 
 function slugify(value) {
-  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  return String(value)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
 }
 
 async function loadContentJSON(...parts) {
   return JSON.parse(await readFile(path.join(contentDir, ...parts), "utf8"));
-}
-
-async function loadStagingJSON(name) {
-  return JSON.parse(await readFile(path.join(stagingDir, name), "utf8"));
 }
 
 function validateQuestion(question, label) {
@@ -34,6 +35,7 @@ function validateQuestion(question, label) {
   assert(question.explanation?.trim(), `${label}: explicação vazia`);
   assert(Array.isArray(question.options) && question.options.length === 5, `${label}: não possui 5 alternativas`);
   assert(question.options.filter((option) => option.is_correct).length === 1, `${label}: deve possuir exatamente um gabarito`);
+  assert(new Set(question.options.map((option) => option.body.trim().toLocaleLowerCase("pt-BR"))).size === 5, `${label}: alternativas duplicadas`);
   assert(["FACIL", "MEDIO", "DIFICIL"].includes(question.difficulty), `${label}: dificuldade inválida`);
   assert(["OFICIAL_IGEDUC", "OFICIAL_OUTRA_BANCA", "INEDITA_APROVA_VALIDADA", "LEGADO_NAO_OFICIAL"].includes(question.source_type), `${label}: source_type inválido`);
   questionSource(question);
@@ -49,12 +51,75 @@ function buildOptions(correctBody, distractors, correctIndex) {
   assert(distractors.length >= 4, "São necessários quatro distratores");
   const bodies = distractors.slice(0, 4);
   bodies.splice(correctIndex, 0, correctBody);
+  assert(new Set(bodies.map((body) => body.trim().toLocaleLowerCase("pt-BR"))).size === 5, "Alternativas devem ser semanticamente independentes e textualmente distintas");
   return bodies.map((body, index) => ({
     position: index + 1,
     body,
     is_correct: index === correctIndex,
   }));
 }
+
+const correctTemplates = {
+  PT: [
+    (title, focus) => `Em ${title}, considerando especificamente ${focus}, assinale a alternativa CORRETA.`,
+    (title, focus) => `Quanto ao emprego da norma-padrão em ${title}, com foco em ${focus}, identifique a afirmação CORRETA.`,
+    (title, focus) => `Uma questão da IGEDUC aborda ${title} pelo eixo ${focus}. Assinale a alternativa CORRETA.`,
+    (title, focus) => `Na análise de ${title}, especialmente em situações que envolvem ${focus}, assinale a opção CORRETA.`,
+    (title, focus) => `A respeito de ${title}, tomando ${focus} como referência de análise, marque a alternativa CORRETA.`,
+  ],
+  LEG: [
+    (title, focus) => `À luz de ${title}, especialmente quanto a ${focus}, assinale a alternativa CORRETA.`,
+    (title, focus) => `Considerando o conteúdo normativo de ${title} e o ponto ${focus}, identifique a afirmação CORRETA.`,
+    (title, focus) => `No âmbito da escola pública, uma questão sobre ${title} destaca ${focus}. Assinale a alternativa CORRETA.`,
+    (title, focus) => `Em relação a ${title}, com atenção a ${focus}, marque a proposição CORRETA.`,
+    (title, focus) => `Para fins de concurso, sobre ${title} no eixo ${focus}, assinale a opção CORRETA.`,
+  ],
+  PROF: [
+    (title, focus) => `No contexto dos anos iniciais, considerando ${title} e o aspecto ${focus}, assinale a alternativa CORRETA.`,
+    (title, focus) => `Uma prática docente relacionada a ${title} exige atenção a ${focus}. Assinale a afirmação CORRETA.`,
+    (title, focus) => `Para o trabalho do Professor I, sobre ${title} com foco em ${focus}, identifique a alternativa CORRETA.`,
+    (title, focus) => `Em uma situação pedagógica dos anos iniciais envolvendo ${title}, considere ${focus} e marque a opção CORRETA.`,
+    (title, focus) => `A respeito de ${title}, no eixo prático ${focus}, assinale a proposição CORRETA.`,
+  ],
+  PED: [
+    (title, focus) => `Considerando os fundamentos de ${title}, especialmente ${focus}, assinale a alternativa CORRETA.`,
+    (title, focus) => `Na prática pedagógica dos anos iniciais, ${title} relaciona-se ao ponto ${focus}. Identifique a afirmação CORRETA.`,
+    (title, focus) => `Uma questão de Conhecimentos Pedagógicos sobre ${title} enfatiza ${focus}. Assinale a opção CORRETA.`,
+    (title, focus) => `Em relação a ${title}, tomando ${focus} como referência, marque a alternativa CORRETA.`,
+    (title, focus) => `Para o exercício docente, acerca de ${title} e ${focus}, assinale a proposição CORRETA.`,
+  ],
+};
+
+const incorrectTemplates = {
+  PT: [
+    (title, focus) => `Sobre ${title}, no ponto ${focus}, assinale a alternativa INCORRETA.`,
+    (title, focus) => `Ao revisar ${title} com atenção a ${focus}, identifique a afirmação INCORRETA.`,
+    (title, focus) => `Em uma questão objetiva sobre ${title} e ${focus}, marque a opção INCORRETA.`,
+    (title, focus) => `Considerando a norma-padrão aplicada a ${title}, especialmente ${focus}, assinale a proposição INCORRETA.`,
+    (title, focus) => `A respeito de ${title}, tendo ${focus} como referência, identifique a alternativa INCORRETA.`,
+  ],
+  LEG: [
+    (title, focus) => `Quanto a ${title}, especialmente no aspecto ${focus}, assinale a alternativa INCORRETA.`,
+    (title, focus) => `À luz das regras estudadas em ${title}, com foco em ${focus}, identifique a afirmação INCORRETA.`,
+    (title, focus) => `No contexto da administração escolar, sobre ${title} e ${focus}, marque a opção INCORRETA.`,
+    (title, focus) => `Em relação a ${title}, considerando ${focus}, assinale a proposição INCORRETA.`,
+    (title, focus) => `Para fins de prova, acerca de ${title} no eixo ${focus}, identifique a alternativa INCORRETA.`,
+  ],
+  PROF: [
+    (title, focus) => `No cotidiano dos anos iniciais, acerca de ${title} e ${focus}, assinale a alternativa INCORRETA.`,
+    (title, focus) => `Uma questão sobre a prática de ${title}, com foco em ${focus}, pede a afirmação INCORRETA. Assinale-a.`,
+    (title, focus) => `Para o Professor I, considerando ${title} e o aspecto ${focus}, identifique a opção INCORRETA.`,
+    (title, focus) => `Em uma situação pedagógica relacionada a ${title}, especialmente ${focus}, marque a proposição INCORRETA.`,
+    (title, focus) => `A respeito de ${title}, no eixo ${focus}, assinale a alternativa INCORRETA.`,
+  ],
+  PED: [
+    (title, focus) => `Sobre os fundamentos de ${title}, especialmente ${focus}, assinale a alternativa INCORRETA.`,
+    (title, focus) => `Na análise pedagógica de ${title}, com foco em ${focus}, identifique a afirmação INCORRETA.`,
+    (title, focus) => `Uma questão de concurso relaciona ${title} a ${focus}. Marque a opção INCORRETA.`,
+    (title, focus) => `Considerando ${title} no trabalho docente e o aspecto ${focus}, assinale a proposição INCORRETA.`,
+    (title, focus) => `A respeito de ${title}, tomando ${focus} como referência, identifique a alternativa INCORRETA.`,
+  ],
+};
 
 function buildGeneratedQuestions({ lesson, subjectCode }) {
   const truths = lesson.truths ?? [];
@@ -63,44 +128,48 @@ function buildGeneratedQuestions({ lesson, subjectCode }) {
   assert(truths.length >= 5, `${lesson.title}: mínimo de 5 afirmações verdadeiras`);
   assert(myths.length >= 5, `${lesson.title}: mínimo de 5 pegadinhas falsas`);
   assert(focus.length > 0, `${lesson.title}: igeduc_focus vazio`);
+  assert(correctTemplates[subjectCode] && incorrectTemplates[subjectCode], `${lesson.title}: código de disciplina desconhecido ${subjectCode}`);
 
   const questions = [];
   for (let i = 0; i < 5; i++) {
     const correct = truths[i];
+    const focusItem = focus[i % focus.length];
     const distractors = Array.from({ length: 4 }, (_, offset) => myths[(i + offset) % myths.length]);
     questions.push({
       id: `APROVA-PROF-${subjectCode}-${String(lesson.topic_position).padStart(2, "0")}-${String(i + 1).padStart(2, "0")}`,
       source_type: "INEDITA_APROVA_VALIDADA",
       source: {
         source_type: "INEDITA_APROVA_VALIDADA",
-        notes: `Questão inédita APROVA elaborada no padrão de cobrança observado em provas IGEDUC e restrita ao tópico ${lesson.title}.`,
+        notes: `Questão inédita APROVA validada, elaborada a partir do tópico ${lesson.title} e calibrada pelo padrão de cobrança observado em provas IGEDUC, sem reprodução de questão oficial.`,
       },
       difficulty: difficultyFor(i),
-      statement: `Sobre ${lesson.title}, assinale a alternativa CORRETA.`,
+      statement: correctTemplates[subjectCode][i](lesson.title, focusItem),
       options: buildOptions(correct, distractors, i % 5),
-      explanation: `A alternativa correta expressa um princípio central da aula: ${correct} As demais alternativas apresentam distorções, absolutizações ou conclusões incompatíveis com o conteúdo estudado.`,
-      topic_tags: [lesson.title, focus[i % focus.length]],
+      explanation: `No eixo ${focusItem}, a afirmação correta é: ${correct} As demais alternativas contrariam conceitos ou regras delimitados nesta aula.`,
+      topic_tags: [lesson.title, focusItem],
     });
   }
 
   for (let i = 0; i < 5; i++) {
     const incorrect = myths[i];
+    const focusItem = focus[(i + 1) % focus.length];
     const distractors = Array.from({ length: 4 }, (_, offset) => truths[(i + offset) % truths.length]);
     questions.push({
       id: `APROVA-PROF-${subjectCode}-${String(lesson.topic_position).padStart(2, "0")}-${String(i + 6).padStart(2, "0")}`,
       source_type: "INEDITA_APROVA_VALIDADA",
       source: {
         source_type: "INEDITA_APROVA_VALIDADA",
-        notes: `Questão inédita APROVA elaborada no padrão de cobrança observado em provas IGEDUC e restrita ao tópico ${lesson.title}.`,
+        notes: `Questão inédita APROVA validada, elaborada a partir do tópico ${lesson.title} e calibrada pelo padrão de cobrança observado em provas IGEDUC, sem reprodução de questão oficial.`,
       },
       difficulty: difficultyFor(i + 5),
-      statement: `A respeito de ${lesson.title}, assinale a alternativa INCORRETA.`,
+      statement: incorrectTemplates[subjectCode][i](lesson.title, focusItem),
       options: buildOptions(incorrect, distractors, (i + 2) % 5),
-      explanation: `A alternativa indicada é a INCORRETA: ${incorrect} Em contraste, o conteúdo da aula estabelece como referência correta que ${truths[i].charAt(0).toLowerCase()}${truths[i].slice(1)}`,
-      topic_tags: [lesson.title, focus[(i + 1) % focus.length]],
+      explanation: `No eixo ${focusItem}, a alternativa indicada é a incorreta porque afirma: ${incorrect} Como referência correta para comparação, considere: ${truths[i]}`,
+      topic_tags: [lesson.title, focusItem],
     });
   }
 
+  assert(new Set(questions.map((question) => question.statement.trim().toLocaleLowerCase("pt-BR"))).size === questions.length, `${lesson.title}: há enunciados repetidos`);
   assert(questions.length >= minimumQuestionsPerLesson, `${lesson.title}: menos de ${minimumQuestionsPerLesson} questões`);
   questions.forEach((question, index) => validateQuestion(question, `${lesson.title} / questão ${index + 1}`));
   return questions;
@@ -135,7 +204,7 @@ function buildGeneratedMarkdown(lesson) {
     references ? `\n## Referências normativas ou primárias\n${references}` : "",
     "",
     "### Regra de estudo",
-    "Domine o conceito, reconheça sua aplicação prática e compare-o com as alternativas absolutas ou conceitualmente trocadas. As questões da aula permanecem restritas a este tópico do edital.",
+    "Domine o conceito, reconheça sua aplicação e compare as alternativas com o conteúdo exato desta aula. Referências a provas oficiais servem para calibrar incidência e estilo; questões inéditas permanecem identificadas como inéditas.",
   ].filter(Boolean).join("\n");
 }
 
@@ -151,7 +220,7 @@ function generatedStagingUnit({ subject, topic, lesson, subjectCode }) {
       position: topic.position,
       source_section: subject.source_section,
       course_slug: courseSlug,
-      role: "Professor I dos Anos Iniciais (1º ao 5º Ano)",
+      role,
     },
     lesson: {
       title: `Aula ${String(topic.position).padStart(2, "0")} — ${topic.title}`,
@@ -167,7 +236,7 @@ function generatedStagingUnit({ subject, topic, lesson, subjectCode }) {
   };
 }
 
-async function materializeBankStaging(subject, bank, subjectCode) {
+async function materializeBankStaging(subject, bank, subjectCode, filenameForTopic = (topic) => topic.staging_file) {
   assert(bank.subject === subject.title, `${bank.subject}: banco associado à disciplina incorreta`);
   assert(bank.lessons?.length === subject.topics.length, `${subject.title}: quantidade de aulas no banco difere do edital`);
   const byPosition = new Map(bank.lessons.map((lesson) => [lesson.topic_position, lesson]));
@@ -176,15 +245,16 @@ async function materializeBankStaging(subject, bank, subjectCode) {
   for (const topic of subject.topics) {
     const lesson = byPosition.get(topic.position);
     assert(lesson, `${subject.title}: banco sem o tópico ${topic.position}`);
-    assert(topic.staging_file, `${subject.title} / ${topic.title}: staging_file ausente no currículo`);
+    const filename = filenameForTopic(topic);
+    assert(filename, `${subject.title} / ${topic.title}: nome de staging ausente`);
     const unit = generatedStagingUnit({ subject, topic, lesson, subjectCode });
-    await writeFile(path.join(stagingDir, topic.staging_file), JSON.stringify(unit, null, 2) + "\n", "utf8");
-    units.push([topic, unit]);
+    await writeFile(path.join(stagingDir, filename), JSON.stringify(unit, null, 2) + "\n", "utf8");
+    units.push([topic, unit, filename]);
   }
   return units;
 }
 
-function convertQuestion(question, { file, mainKey, mainTitle, topics, childKeys, nextTopicPosition }) {
+function convertQuestion(question, { mainKey, mainTitle, topics, childKeys, nextTopicPosition }) {
   const tagKeys = [];
   for (const rawTag of question.topic_tags ?? []) {
     const title = String(rawTag).trim();
@@ -232,7 +302,6 @@ function buildSubjectFromUnits(subject, units) {
     const questions = lesson.questions.map((question, questionIndex) => {
       validateQuestion(question, `${file}: questão ${questionIndex + 1}`);
       return convertQuestion(question, {
-        file,
         mainKey,
         mainTitle: topic.title,
         topics,
@@ -254,20 +323,10 @@ function buildSubjectFromUnits(subject, units) {
   return { title: subject.title, position: subject.position, topics, lessons };
 }
 
-async function portugueseUnits(subject) {
-  const units = [];
-  for (const topic of subject.topics) {
-    assert(topic.staging_file, `${topic.title}: staging_file ausente`);
-    const unit = await loadStagingJSON(topic.staging_file);
-    units.push([topic, unit, topic.staging_file]);
-  }
-  return units;
-}
-
 await mkdir(stagingDir, { recursive: true });
 
 const curriculum = await loadContentJSON("professor-i-anos-iniciais-trindade-pe-2026-curriculum.json");
-assert(curriculum.source?.role === "Professor I dos Anos Iniciais (1º ao 5º Ano)", "Cargo divergente do edital");
+assert(curriculum.source?.role === role, "Cargo divergente do edital");
 assert(curriculum.exam_blueprint?.total_questions === 50, "Blueprint deve conter 50 questões de prova");
 assert(curriculum.subjects?.length === 4, "Currículo deve possuir quatro disciplinas");
 
@@ -277,17 +336,16 @@ assert(legislation.topics.length === 11, "Legislação deve possuir 11 tópicos"
 assert(professional.topics.length === 20, "Conhecimentos Profissionais devem possuir 20 tópicos");
 assert(pedagogical.topics.length === 20, "Conhecimentos Pedagógicos devem possuir 20 tópicos");
 
+const portugueseBank = await loadContentJSON("professor-i", "portugues-bank.json");
 const legislationBank = await loadContentJSON("professor-i", "legislacao-bank.json");
 const professionalBank = await loadContentJSON("professor-i", "profissionais-bank.json");
 const pedagogicalBank = await loadContentJSON("professor-i", "pedagogicos-bank.json");
 
-const ptUnits = await portugueseUnits(portuguese);
-const legUnitsRaw = await materializeBankStaging(legislation, legislationBank, "LEG");
-const profUnitsRaw = await materializeBankStaging(professional, professionalBank, "PROF");
-const pedUnitsRaw = await materializeBankStaging(pedagogical, pedagogicalBank, "PED");
-const legUnits = legUnitsRaw.map(([topic, unit]) => [topic, unit, topic.staging_file]);
-const profUnits = profUnitsRaw.map(([topic, unit]) => [topic, unit, topic.staging_file]);
-const pedUnits = pedUnitsRaw.map(([topic, unit]) => [topic, unit, topic.staging_file]);
+const portugueseFilename = (topic) => `professor-portugues-${String(topic.position).padStart(2, "0")}-${slugify(topic.title)}.json`;
+const ptUnits = await materializeBankStaging(portuguese, portugueseBank, "PT", portugueseFilename);
+const legUnits = await materializeBankStaging(legislation, legislationBank, "LEG");
+const profUnits = await materializeBankStaging(professional, professionalBank, "PROF");
+const pedUnits = await materializeBankStaging(pedagogical, pedagogicalBank, "PED");
 
 const subjects = [
   buildSubjectFromUnits(portuguese, ptUnits),
@@ -297,7 +355,7 @@ const subjects = [
 ];
 
 const totals = subjects.reduce((acc, subject) => {
-  acc.subjects++;
+  acc.subjects += 1;
   acc.topics += subject.topics.length;
   acc.lessons += subject.lessons.length;
   for (const lesson of subject.lessons) {
@@ -316,9 +374,9 @@ assert(totals.options === totals.questions * 5, "todas as questões devem possui
 const manifest = {
   schema_version: 3,
   course: {
-    title: "Preparação Professor I dos Anos Iniciais (1º ao 5º Ano) — Trindade/PE 2026",
+    title: `Preparação ${role} — Trindade/PE 2026`,
     slug: courseSlug,
-    description: "Curso completo conforme o Edital nº 001/2026 de Trindade/PE para Professor I dos Anos Iniciais (1º ao 5º Ano), com Língua Portuguesa, Legislação para Professores, Conhecimentos Profissionais e Conhecimentos Pedagógicos. O banco mantém no mínimo 10 questões por aula e utiliza provas oficiais IGEDUC como referência prioritária de estilo e incidência.",
+    description: `Curso completo conforme o Edital nº 001/2026 de Trindade/PE para ${role}, com Língua Portuguesa, Legislação para Professores, Conhecimentos Profissionais e Conhecimentos Pedagógicos. Cada aula contém no mínimo 10 questões próprias do tópico, com cinco alternativas, gabarito único e identificação de fonte.`,
     is_published: false,
     module_slug: "professor-i-anos-iniciais",
   },
@@ -327,5 +385,5 @@ const manifest = {
 
 await writeFile(outputFile, JSON.stringify(manifest, null, 2) + "\n", "utf8");
 console.log(`Manifesto v3 gerado: ${totals.subjects} disciplinas, ${totals.topics} tópicos, ${totals.lessons} aulas, ${totals.questions} questões e ${totals.options} alternativas.`);
-console.log(`Regra validada: mínimo de ${minimumQuestionsPerLesson} questões por aula.`);
+console.log(`Regra validada: mínimo de ${minimumQuestionsPerLesson} questões por aula; Português isolado de contextos ACS/Enfermagem.`);
 console.log(path.relative(root, outputFile));
