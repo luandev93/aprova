@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic": "Conceitos básicos de hardware e software",
+    "position": 4,
+    "source_section": "Anexo — Informática",
+    "course_slug": "tecnico-enfermagem-trindade-pe-2026"
+  },
+  "lesson": {
+    "title": "Aula 04 — Conceitos básicos de hardware e software",
+    "objective": "Distinguir hardware e software e reconhecer os principais componentes de um computador.",
+    "content_markdown": "# Aula 04 — Conceitos básicos de hardware e software\n\n## 1. O que é hardware\nHardware é a parte física do computador — tudo que pode ser tocado: processador, memória RAM, disco de armazenamento, placa-mãe, monitor, teclado, mouse.\n\n## 2. O que é software\nSoftware é o conjunto de programas e instruções que fazem o hardware funcionar e executar tarefas — desde o sistema operacional até aplicativos como editores de texto e navegadores.\n\n## 3. Componentes básicos de hardware\nProcessador (CPU): executa as instruções e cálculos. Memória RAM: armazena dados temporariamente enquanto o computador está ligado, sendo apagada ao desligar. Disco de armazenamento (HD ou SSD): guarda os dados permanentemente, mesmo com o computador desligado.\n\n## 4. Software de sistema versus software de aplicação\nSoftware de sistema (como o sistema operacional) gerencia os recursos do computador e permite que outros programas funcionem. Software de aplicação (como editores de texto, planilhas, navegadores) executa tarefas específicas para o usuário.\n\n## 5. Periféricos\nPeriféricos são dispositivos de hardware conectados ao computador para entrada ou saída de dados: teclado e mouse (entrada), monitor e impressora (saída), pendrive (entrada e saída).",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-TEC-INFO-HW-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Hardware pode ser definido como:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A parte física do computador, tudo que pode ser tocado",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O conjunto de programas instalados no computador",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Exclusivamente a conexão com a internet",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Apenas o sistema operacional instalado",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Um tipo específico de vírus de computador",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Hardware é a parte física do computador, tudo que pode ser tocado.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-HW-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Software pode ser definido como:",
+        "options": [
+          {
+            "position": 1,
+            "body": "O conjunto de programas e instruções que fazem o hardware funcionar",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Exclusivamente a parte física do computador",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Apenas o monitor e o teclado",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Somente o processador do computador",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Um tipo de periférico de entrada",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Software é o conjunto de programas e instruções que fazem o hardware funcionar.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-HW-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A memória RAM de um computador tem como característica:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Armazenar dados temporariamente enquanto o computador está ligado, sendo apagada ao desligar",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Armazenar dados permanentemente, mesmo com o computador desligado",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Ser um dispositivo de saída de dados",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Executar exclusivamente cálculos matemáticos",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Substituir integralmente a necessidade de um disco de armazenamento",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A memória RAM armazena dados temporariamente, sendo apagada ao desligar o computador.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-HW-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O disco de armazenamento (HD ou SSD) de um computador tem como função principal:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Guardar os dados permanentemente, mesmo com o computador desligado",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Apagar automaticamente todos os dados ao desligar o computador",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Executar as instruções e cálculos do processador",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Funcionar exclusivamente como periférico de entrada",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Substituir a necessidade de qualquer sistema operacional",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O disco de armazenamento guarda os dados permanentemente, mesmo com o computador desligado.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-HW-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O processador (CPU) de um computador tem como função principal:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Executar as instruções e cálculos necessários ao funcionamento do computador",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Armazenar dados permanentemente",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Funcionar exclusivamente como dispositivo de saída de dados",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Substituir integralmente a necessidade de software",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Conectar o computador fisicamente à internet",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O processador executa as instruções e cálculos necessários ao funcionamento do computador.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-HW-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A diferença entre software de sistema e software de aplicação está em que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "O de sistema gerencia os recursos do computador; o de aplicação executa tarefas específicas para o usuário",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Os dois tipos são exatamente idênticos, sem qualquer distinção prática",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O software de aplicação sempre gerencia os recursos do computador",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O software de sistema executa exclusivamente cálculos financeiros",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas o software de sistema pode ser instalado em um computador",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O software de sistema gerencia os recursos do computador; o de aplicação executa tarefas específicas para o usuário.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-HW-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "São exemplos de periféricos de entrada de dados:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Teclado e mouse",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Exclusivamente o monitor",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Apenas a impressora",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Somente caixas de som",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Exclusivamente o processador",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Teclado e mouse são periféricos de entrada de dados, usados para inserir comandos e informações.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-HW-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O monitor e a impressora são classificados como periféricos de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Saída de dados",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Entrada de dados exclusivamente",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Armazenamento permanente exclusivamente",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Processamento de dados",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Software de sistema",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Monitor e impressora são periféricos de saída, exibindo ou imprimindo informações processadas.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-HW-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Um pendrive pode ser considerado um periférico de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Entrada e saída de dados, pois permite gravar e ler informações",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Processamento exclusivo de cálculos",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Exibição visual de imagens, apenas",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Impressão de documentos",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Software de sistema operacional",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O pendrive é periférico de entrada e saída, pois permite tanto gravar quanto ler informações.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-HW-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O conhecimento básico sobre hardware e software é relevante, entre outros contextos, para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Utilizar adequadamente os equipamentos de informática no exercício profissional",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Uma finalidade exclusivamente de entretenimento",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Situações restritas ao uso doméstico",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Contextos sem qualquer relação com o trabalho de campo",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas atividades de lazer digital",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O conhecimento sobre hardware e software é relevante para utilizar adequadamente os equipamentos de informática no trabalho.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ]
+      }
+    ]
+  }
+}
