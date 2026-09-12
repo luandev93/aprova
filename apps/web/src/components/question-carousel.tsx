@@ -6,18 +6,14 @@ import { AwardIcon, ChevronLeftIcon, ChevronRightIcon } from "@/components/icons
 import type { MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
-// Every question gets a visible provenance label: real IGEDUC/other-board
-// questions are referenced by organization + year so students know they're
-// training on real exam material, and in-house questions are named just as
-// clearly instead of being left unmarked.
+// A origem detalhada continua preservada nos metadados para auditoria,
+// mas a interface do aluno mostra apenas se a questão já caiu em prova.
 function describeSource(source: QuestionSource | null): { label: string; official: boolean } {
   if (!source) return { label: "Questão inédita APROVA", official: false };
-  const place = [source.organization, source.year].filter(Boolean).join(" · ");
   switch (source.type) {
     case "OFICIAL_IGEDUC":
-      return { label: place ? `IGEDUC · ${place}` : "IGEDUC", official: true };
     case "OFICIAL_OUTRA_BANCA":
-      return { label: [source.board ?? "Banca oficial", place].filter(Boolean).join(" · "), official: true };
+      return { label: "Já caiu em prova", official: true };
     case "LEGADO_NAO_OFICIAL":
       return { label: "Questão de referência (não oficial)", official: false };
     default:
