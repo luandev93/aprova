@@ -20,6 +20,12 @@ type Props = {
   availableCatalogNames?: string[];
 };
 
+const digitalStudyDescription =
+  "Trilha de estudos 100% digital, baseada no edital, com aulas pragmáticas e questões relacionadas aos temas mais recorrentes em provas.";
+
+const digitalAccessDescription =
+  "Todo o conteúdo é acessado diretamente pela plataforma, sem videoaulas e sem necessidade de downloads.";
+
 function normalize(value: string) {
   return value
     .normalize("NFD")
@@ -59,12 +65,14 @@ function buildShareText(role: ContestRole, coupon: PartnerCoupon | null, ready: 
     `🎓 Requisito: ${role.requirements}`,
     `📝 Prova: ${role.exam}`,
     `💳 Taxa de inscrição: ${role.fee}`,
+    `📚 ${digitalStudyDescription}`,
+    `📱 ${digitalAccessDescription}`,
   ];
 
   if (ready) {
-    lines.push("📚 Preparatório APROVA disponível a pronta entrega.");
+    lines.push("✅ Preparatório APROVA disponível a pronta entrega.");
   } else {
-    lines.push("📚 Preparatório APROVA sob encomenda: disponibilização em até 48h após a confirmação do pagamento.");
+    lines.push("🕒 Preparatório APROVA sob encomenda: disponibilização em até 48h após a confirmação do pagamento.");
   }
 
   if (coupon?.code) {
@@ -159,6 +167,11 @@ export function PartnerContestGuide({ availableCatalogNames = [] }: Props) {
         <a href={TRINDADE_2026_OFFICIAL_PAGE} target="_blank" rel="noreferrer" className="inline-flex w-fit items-center justify-center rounded-lg border border-blue-600 px-4 py-2 text-sm font-semibold text-blue-700 transition hover:bg-blue-500/5 dark:text-blue-300">
           Edital e página oficial ↗
         </a>
+      </div>
+
+      <div className="rounded-xl border border-blue-500/25 bg-blue-500/[0.04] p-4">
+        <strong className="text-sm text-blue-800 dark:text-blue-200">Como apresentar o APROVA</strong>
+        <p className="mt-1 text-sm leading-6 opacity-80">{digitalStudyDescription} {digitalAccessDescription}</p>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
