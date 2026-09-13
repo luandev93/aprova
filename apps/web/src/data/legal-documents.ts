@@ -42,7 +42,7 @@ export const termsUser: LegalDocumentContent = {
         "A conta é pessoal e individual. O usuário é responsável por manter suas credenciais em segurança.",
         "Não é permitido compartilhar, ceder, revender ou disponibilizar o acesso da conta a terceiros.",
         "Somente módulos e cursos efetivamente liberados para a conta ficam disponíveis ao usuário.",
-        "O prazo de acesso aplicável ao produto deve ser informado ao comprador antes da contratação e integra a oferta comercial correspondente. Enquanto não houver prazo específico informado na oferta, o APROVA não deve divulgar um período de acesso por suposição.",
+        "O acesso ao preparatório permanece disponível até 31 de dezembro do ano correspondente ao concurso vinculado ao produto. Para os preparatórios do Concurso de Trindade/PE 2026, o acesso vai até 31/12/2026.",
       ],
     },
     {
@@ -144,10 +144,11 @@ export const termsPartner: LegalDocumentContent = {
       ],
     },
     {
-      title: "4. Pronta entrega e cursos sob encomenda",
+      title: "4. Pronta entrega, prazo de acesso e cursos sob encomenda",
       items: [
         "Curso exibido no catálogo como disponível pode ser apresentado como pronta entrega.",
         "Cargo que ainda não estiver disponível deve ser apresentado como sob encomenda.",
+        "O acesso do cliente ao preparatório permanece disponível até 31 de dezembro do ano correspondente ao concurso vinculado ao produto.",
         "Para preparatórios sob encomenda, o prazo é de até 48 horas e começa a contar a partir do envio do comprovante de pagamento pelo cliente.",
         "O parceiro não deve antecipar, reduzir ou substituir esse prazo sem autorização expressa do APROVA.",
       ],
