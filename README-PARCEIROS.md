@@ -6,6 +6,17 @@ Branch de desenvolvimento: `feat/programa-parceiros-aprova`.
 
 A implementação é aditiva. Não alterar acessos, progresso, cursos ou usuários já existentes. **Nenhuma migration desta feature deve ser aplicada em produção e nenhum deploy deve ser realizado sem autorização explícita.**
 
+Status geral em 13/09/2026: **MVP comercial em desenvolvimento, sem deploy desta feature em produção**.
+
+## Legenda de status
+
+- ✅ **IMPLEMENTADO** — código criado na branch atual;
+- 🟡 **PARCIAL** — estrutura existe, mas ainda falta fechar o fluxo;
+- ⏳ **PLANEJADO** — aprovado para implementação;
+- 🕒 **POR ÚLTIMO** — aprovado, mas deliberadamente deixado para o fim do roadmap atual;
+- ⏸️ **ADIADO** — não aplicar por enquanto;
+- ❌ **NÃO FAZER** — removido do roadmap por decisão de produto.
+
 ## Objetivo do MVP
 
 Criar uma área comercial simples para parceiros do APROVA, permitindo:
@@ -20,7 +31,8 @@ Criar uma área comercial simples para parceiros do APROVA, permitindo:
 - responder dúvidas frequentes de potenciais compradores por meio de FAQ;
 - disponibilizar os dados oficiais de pagamento PIX do APROVA ao parceiro;
 - acompanhar indicações pendentes e deferidas;
-- preparar aceite versionado dos Termos de Uso, Política de Privacidade e Termos do Parceiro.
+- preparar aceite versionado dos Termos de Uso, Política de Privacidade e Termos do Parceiro;
+- evoluir para um fluxo formal de oferta → pedido → pagamento → produção/liberação de acesso.
 
 ## Regras comerciais já definidas
 
@@ -37,7 +49,60 @@ Criar uma área comercial simples para parceiros do APROVA, permitindo:
 - cartão de crédito está planejado para uma fase posterior, preferencialmente por checkout hospedado do **Asaas**, e **não deve ser oferecido enquanto a integração não estiver ativa**;
 - o APROVA não promete aprovação, classificação, convocação ou nomeação.
 
+## Decisão arquitetural — ofertas comerciais para cargos ainda sem curso
+
+Os cargos do edital podem existir comercialmente **antes de existir um módulo acadêmico pronto**.
+
+Para o Edital nº 001/2026 de Trindade/PE, os **43 cargos já mapeados** poderão originar cards/ofertas comerciais. Não devem ser criados 43 módulos acadêmicos vazios apenas para viabilizar a venda.
+
+Fluxo aprovado:
+
+```text
+cargo do edital
+      ↓
+oferta comercial
+      ↓
+PRONTA_ENTREGA ─────→ módulo/curso publicado existente
+      │
+      └ SOB_ENCOMENDA → pedido pago/comprovante recebido
+                         ↓
+                   EM_PREPARACAO
+                         ↓
+                  criar/vincular módulo
+                         ↓
+                   PRONTA_ENTREGA
+                         ↓
+                  liberar ao comprador
+```
+
+Estados comerciais previstos:
+
+- `SOB_ENCOMENDA` — card pode ser vendido, mas o preparatório ainda precisa ser produzido;
+- `EM_PREPARACAO` — já existe pedido válido e o conteúdo está sendo produzido;
+- `PRONTA_ENTREGA` — módulo/curso já existe, está publicado e pode ser liberado imediatamente após o pagamento;
+- `INDISPONIVEL` — oferta não pode ser vendida naquele momento.
+
+A mudança de estado comercial **não deve reutilizar o status acadêmico do módulo**. Oferta comercial e módulo acadêmico são conceitos separados.
+
+Estrutura planejada:
+
+```text
+trindade2026Roles
+      ↓
+commercial_offers
+      ↓
+orders
+      ↓
+payments
+      ↓
+module_access
+```
+
+A oferta comercial deverá apontar para um `module_id` quando houver módulo pronto. Para um cargo sob encomenda, esse vínculo pode ser nulo até a produção ser concluída.
+
 ## Configuração comercial central
+
+Status: ✅ **IMPLEMENTADO**.
 
 Arquivo:
 
@@ -55,15 +120,23 @@ Dados de pagamento atuais:
 
 A chave PIX acima é um dado comercial destinado a ser compartilhado com compradores. Ela é diferente da `pix_key` cadastrada no perfil de cada parceiro, que deve permanecer reservada para futuros repasses/comissões ao parceiro.
 
+No roadmap aprovado, essa configuração deve futuramente sair do código e ser administrável pelo painel Admin, sem exigir novo commit/deploy para alterar preço, desconto, PIX ou parâmetros comerciais.
+
 ## Cadastro e autenticação do parceiro
+
+Status: ✅ **IMPLEMENTADO**.
 
 Tela administrativa: `/admin/partners`.
 
 Campos: nome, celular, login/e-mail, senha e chave PIX opcional. O cadastro é editável. A autenticação usa Firebase Auth; a senha não é armazenada no PostgreSQL do APROVA.
 
+A `pix_key` do parceiro não é a chave usada para receber vendas do APROVA; ela permanece reservada para um futuro fluxo de repasses/comissões.
+
 ## Área do parceiro — `/parceiro`
 
 ### 1. Cupom pessoal
+
+Status: ✅ **IMPLEMENTADO** para geração e vínculo; 🟡 **PARCIAL** financeiramente, pois ainda não existe checkout integrado.
 
 O parceiro pode gerar um único cupom pessoal com desconto fixo de **10%**.
 
@@ -75,9 +148,11 @@ O parceiro pode gerar um único cupom pessoal com desconto fixo de **10%**.
 - o código permanece vinculado ao parceiro;
 - botão de cópia rápida disponível no painel.
 
-A geração e o vínculo estão implementados. A aplicação financeira do cupom no checkout ainda depende do futuro fluxo de venda/pagamento.
+A aplicação financeira automática do cupom depende do futuro fluxo de pedido/pagamento.
 
 ### 2. Dados para pagamento
+
+Status: ✅ **IMPLEMENTADO**.
 
 Componente:
 
@@ -95,21 +170,23 @@ A área do parceiro mostra um cartão próprio para recebimentos do APROVA com:
 - reforço de que as 48h de pedidos sob encomenda começam a partir do envio do comprovante;
 - aviso separado de que cartão via Asaas está planejado, mas ainda não pode ser oferecido.
 
-A interface também deixa explícito que a chave PIX do APROVA não é a mesma chave PIX opcional cadastrada no perfil do parceiro.
-
 ### 3. Catálogo APROVA
 
-O catálogo é somente leitura e deriva automaticamente de módulos ativos que possuam ao menos um curso publicado. Não existe tabela comercial duplicada.
+Status atual: ✅ **IMPLEMENTADO** para cursos publicados; ⏳ **PLANEJADO** para evoluir ao modelo `commercial_offers` com todos os cargos vendáveis.
+
+O catálogo atual é somente leitura e deriva automaticamente de módulos ativos que possuam ao menos um curso publicado. Não existe tabela comercial duplicada.
 
 - curso no catálogo: `Disponível agora`;
 - cargo fora do catálogo: pode ser oferecido **sob encomenda**;
 - prazo obrigatório informado ao cliente: **até 48h contadas a partir do envio do comprovante de pagamento**.
 
+Próxima evolução aprovada: os cards dos 43 cargos do edital serão tratados como ofertas comerciais, mesmo quando ainda não houver módulo acadêmico pronto.
+
 ### 4. Guia comercial do Edital nº 001/2026 — Trindade/PE
 
-Foi compilado um guia baseado no edital oficial do Município de Trindade/PE.
+Status: ✅ **IMPLEMENTADO**.
 
-Base oficial utilizada:
+Base oficial compilada:
 
 - **353 vagas**;
 - **43 cargos efetivos**;
@@ -120,8 +197,6 @@ Base oficial utilizada:
 - eliminação abaixo de 50 pontos ou com nota zero em disciplina, conforme edital;
 - página oficial: `https://igeduc.selecao.net.br/informacoes/188/`.
 
-O guia exibe os cargos em ordem alfabética e permite busca e filtros por cargo/requisito, nível, remuneração e quantidade de vagas. Também mostra remuneração, vagas AC/PCD, jornada, taxa, requisito para posse, horário da prova, etapas complementares, páginas do edital e detalhamento de ACS por UBS.
-
 Arquivos de dados:
 
 - `apps/web/src/data/trindade-2026-magisterio.ts`
@@ -129,7 +204,11 @@ Arquivos de dados:
 - `apps/web/src/data/trindade-2026-medio.ts`
 - `apps/web/src/data/trindade-2026-edital.ts`
 
+O guia exibe os cargos em ordem alfabética e permite busca e filtros por cargo/requisito, nível, remuneração e quantidade de vagas. Também mostra remuneração, vagas AC/PCD, jornada, taxa, requisito para posse, horário da prova, etapas complementares, páginas do edital e detalhamento de ACS por UBS.
+
 ### 5. Material de divulgação e compartilhamento rápido
+
+Status: ✅ **IMPLEMENTADO**.
 
 Cada cargo possui:
 
@@ -148,77 +227,27 @@ Para cursos sob encomenda, o texto comercial informa expressamente que as até 4
 
 ### 6. Apresentação detalhada das funcionalidades do APROVA
 
+Status: ✅ **IMPLEMENTADO**.
+
 Componente:
 
 - `apps/web/src/components/partner-product-features.tsx`
 
 Possui `Copiar apresentação completa` e `Compartilhar`.
 
-A apresentação completa já inclui as instruções atuais de pagamento via PIX, de modo que o parceiro possa compartilhar produto, preço, desconto, prazo e dados de pagamento em uma única mensagem.
+A apresentação completa inclui produto, preço, desconto, prazo de acesso, prazo sob encomenda e instruções atuais de pagamento via PIX.
 
-#### Conteúdo e organização
+Principais grupos cobertos:
 
-- trilha 100% digital baseada no edital;
-- módulos, cursos, disciplinas, tópicos e aulas;
-- aulas pragmáticas em texto;
-- questões relacionadas às aulas;
-- mapeamento com o edital quando disponível;
-- estudo por curso ou matéria;
-- marcação/ocultação de aulas concluídas;
-- ocultação de questões já respondidas.
-
-#### Questões, correção e revisão
-
-- correção imediata;
-- explicação da resposta;
-- identificação de questão oficial que já caiu em prova;
-- distinção entre correta, errada, pulada e não respondida;
-- revisão de questões;
-- reset de respostas da aula;
-- resumo da rodada;
-- recomendação de revisão conforme desempenho.
-
-#### Progresso e planejamento
-
-- progresso por módulo e disciplina;
-- aulas concluídas e pendentes;
-- questões respondidas e acertos;
-- percentual de aproveitamento;
-- acertos e erros por matéria;
-- contagem regressiva até a prova;
-- metas diárias de aulas e questões;
-- progresso separado por módulo.
-
-#### Simulados
-
-- completo;
-- por matéria;
-- revisão de erros;
-- dificuldade fácil/média/difícil/todas;
-- 10, 20, 30, 50 ou 80 questões;
-- 30, 60, 90 ou 120 minutos ou sem limite;
-- prioridade para questões ainda não vistas quando repetição estiver desligada;
-- repetição opcional;
-- histórico;
-- continuação de simulado não finalizado.
-
-#### Acesso e oferta comercial
-
-- navegador em celular/computador compatível;
-- PWA em dispositivos compatíveis;
-- sem videoaulas e sem downloads obrigatórios;
-- aulas, questões, correções, progresso e simulados no mesmo ambiente;
-- conta individual;
-- múltiplos preparatórios na mesma conta;
-- acesso até **31 de dezembro do ano correspondente ao concurso**;
-- preço atual de R$ 150,00;
-- R$ 135,00 com cupom de 10%, quando aplicável;
-- pagamento atual via PIX direto para o APROVA;
-- pronta entrega quando publicado;
-- sob encomenda em até 48h a partir do envio do comprovante;
-- ausência de promessa de aprovação.
+- conteúdo e organização do estudo;
+- questões, correção e revisão;
+- progresso e planejamento;
+- simulados personalizados;
+- acesso, formato e oferta comercial.
 
 ### 7. FAQ do comprador
+
+Status: ✅ **IMPLEMENTADO**.
 
 Componente:
 
@@ -226,15 +255,30 @@ Componente:
 
 Categorias: `Valores`, `Como funciona`, `Acesso` e `Disponibilidade`, com botão `Copiar resposta`.
 
-O FAQ cobre preço, desconto, forma de pagamento via PIX, titular/chave, situação ainda indisponível do cartão, produto recebido, ausência de videoaula, ausência de downloads obrigatórios, relação com edital, questões, ausência de garantia de aprovação, acesso pelo celular, **prazo de acesso até 31 de dezembro do ano do concurso**, pronta entrega, sob encomenda, início da contagem das 48h e referência às fontes oficiais.
+O FAQ cobre preço, desconto, forma de pagamento via PIX, titular/chave, situação ainda indisponível do cartão, produto recebido, ausência de videoaula, ausência de downloads obrigatórios, relação com edital, questões, ausência de garantia de aprovação, acesso pelo celular, prazo de acesso, pronta entrega, sob encomenda, início da contagem das 48h e referência às fontes oficiais.
 
 ### 8. Pendentes e deferidos
 
+Status: ✅ **IMPLEMENTADO** no backend e no Admin; parceiro permanece somente leitura.
+
 O parceiro visualiza suas indicações separadas entre `PENDENTE` e `DEFERIDO`.
 
-Ainda falta implementar o fluxo administrativo para criar a indicação e efetuar a transição `PENDENTE → DEFERIDO`.
+O Admin já possui fluxo para:
+
+- listar indicações de um parceiro;
+- criar indicação como `PENDENTE`;
+- efetuar a transição `PENDENTE → DEFERIDO`;
+- registrar `deferred_at`.
+
+Endpoints administrativos:
+
+- `GET /api/admin/partners/{partnerID}/referrals`
+- `POST /api/admin/partners/{partnerID}/referrals`
+- `POST /api/admin/partners/{partnerID}/referrals/{referralID}/defer`
 
 ### 9. Regras do programa
+
+Status: ✅ **IMPLEMENTADO** no painel e nas minutas operacionais.
 
 O painel reforça:
 
@@ -251,7 +295,9 @@ O painel reforça:
 
 ## Cartão de crédito — plano de integração
 
-O cartão será implementado somente depois que a conta Asaas estiver criada e pronta para integração.
+Status: ⏳ **PLANEJADO**, aguardando criação/configuração da conta Asaas.
+
+O cartão será implementado somente depois que a conta Asaas estiver pronta para integração.
 
 Arquitetura planejada:
 
@@ -260,17 +306,17 @@ Arquitetura planejada:
 3. cliente informa os dados do cartão diretamente no ambiente seguro do intermediador;
 4. o APROVA não armazena número do cartão, validade ou CVV;
 5. confirmação financeira chega ao backend por webhook;
-6. backend confere cobrança, valor, curso e cupom/parceiro;
+6. backend confere cobrança, valor, curso/oferta e cupom/parceiro;
 7. pagamento aprovado registra a venda e poderá liberar o acesso automaticamente;
 8. eventos duplicados devem ser tratados de forma idempotente.
 
-Nenhuma chave de API do Asaas deve ser salva no repositório. Quando essa etapa começar, as credenciais devem ser cadastradas como secret/variável protegida do Cloud Run. Antes de produção, a integração deve ser validada em sandbox.
+Nenhuma chave de API do Asaas deve ser salva no repositório. As credenciais deverão ser cadastradas como secret/variável protegida no Cloud Run/Secret Manager. Antes de produção, a integração deve ser validada em sandbox.
 
 ## Termos, privacidade e aceite versionado
 
 ### Estrutura técnica
 
-A estrutura de aceite legal está implementada na branch, mas **não foi aplicada em produção**.
+Status: ✅ **IMPLEMENTADO NA BRANCH**, mas **não ativado em produção**.
 
 Migration:
 
@@ -302,34 +348,43 @@ Frontend:
 
 O login expõe links públicos para leitura dos documentos. Após autenticação, o `LegalGate` consulta a versão aplicável e exige checkbox explícito para cada documento pendente antes de liberar o restante da aplicação. Consentimento promocional não é misturado com os aceites obrigatórios.
 
-Os Termos de Uso e os Termos do Parceiro v1.0 já registram a regra de acesso até **31 de dezembro do ano correspondente ao concurso**. Para Trindade/PE 2026, isso significa acesso até **31/12/2026**.
+Os Termos de Uso e os Termos do Parceiro v1.0 já registram:
+
+- acesso até 31 de dezembro do ano correspondente ao concurso;
+- pagamento atual por PIX oficial do APROVA;
+- separação da chave PIX do parceiro;
+- cartão somente após ativação oficial do checkout;
+- regra de até 48h a partir do envio do comprovante para sob encomenda.
 
 ### Estado jurídico
 
-Os textos v1.0 são **minutas operacionais** para estruturar o produto e o registro técnico de aceite. Antes de ativar a exigência em produção, é necessário revisar juridicamente e completar dados institucionais/canais formais aplicáveis.
+Os textos v1.0 são **minutas operacionais** para estruturar o produto e o registro técnico de aceite. Não considerar documentos juridicamente finalizados.
 
-Pontos ainda pendentes antes de considerar os documentos definitivos:
+Itens que continuam pendentes, porém alguns foram deliberadamente adiados no roadmap de produto:
 
-- identificação jurídica completa do responsável/controlador (razão social ou responsável, CNPJ/CPF quando aplicável, endereço/canal formal);
-- canal formal de privacidade/LGPD e suporte;
-- política comercial final de cancelamento/reembolso;
-- integração futura do cartão/checkout;
-- regra de dispositivos/uso simultâneo, se houver limitação;
-- política final de atualização após retificação do edital.
+- identificação jurídica completa do responsável/controlador;
+- revisão jurídica final;
+- regra de dispositivos/uso simultâneo, se houver;
+- política final de atualização após retificação do edital;
+- canal formal de privacidade/LGPD e suporte — ⏸️ **ADIADO por enquanto**;
+- política comercial final de cancelamento/reembolso — ⏸️ **ADIADA por enquanto**.
 
 ## Banco de dados e API — feature Parceiros
 
-Migrations:
+Migrations atuais:
 
 - `000020_partners.up.sql` / `000020_partners.down.sql`
 - `000021_partner_coupon.up.sql` / `000021_partner_coupon.down.sql`
 - `000022_legal_acceptances.up.sql` / `000022_legal_acceptances.down.sql`
 
-Endpoints:
+Endpoints atuais:
 
 - `GET /api/admin/partners`
 - `POST /api/admin/partners`
 - `PUT /api/admin/partners/{partnerID}`
+- `GET /api/admin/partners/{partnerID}/referrals`
+- `POST /api/admin/partners/{partnerID}/referrals`
+- `POST /api/admin/partners/{partnerID}/referrals/{referralID}/defer`
 - `GET /api/partner/me`
 - `GET /api/partner/catalog`
 - `GET /api/partner/referrals`
@@ -338,25 +393,66 @@ Endpoints:
 - `GET /api/legal/status`
 - `POST /api/legal/accept`
 
-## Próximos gaps funcionais
+## Roadmap aprovado e status
 
-1. fechar o ciclo de indicação `PENDENTE → DEFERIDO` no admin;
-2. revisar juridicamente os documentos v1.0;
-3. concluir política de cancelamento/reembolso;
-4. definir regra de dispositivos/uso simultâneo, se houver;
-5. criar conta Asaas e, somente depois, implementar sandbox + checkout hospedado + webhook;
-6. futuramente integrar checkout/cupom à atribuição automática da venda ao parceiro.
+A ordem abaixo substitui a lista anterior de sugestões e representa a prioridade oficial atual.
 
-## Fora do escopo atual
+| Ordem | Entrega | Status | Observação |
+|---:|---|---|---|
+| 1 | `commercial_offers` + `orders` | ⏳ PLANEJADO — próximo | Base para vender cargos prontos e sob encomenda sem criar módulos vazios. |
+| 2 | Registro do comprovante e `proof_received_at` | ⏳ PLANEJADO | Deve iniciar formalmente a contagem das até 48h e permitir calcular `delivery_due_at`. |
+| 3 | PIX com QR Code / Copia e Cola | ⏳ PLANEJADO | Evolução do PIX atual; manter a chave oficial existente. |
+| 4 | Link individual do parceiro por oferta/cargo | ⏳ PLANEJADO | Ex.: link com referência/cupom já aplicado e atribuição automática ao parceiro. |
+| 5 | Checkout simples | ⏳ PLANEJADO | Nome, e-mail, telefone e oferta; evitar cadastro longo antes da compra. |
+| 6 | Estrutura Asaas | ⏳ PLANEJADO | Só iniciar após conta Asaas pronta; checkout hospedado. |
+| 7 | Webhook seguro e idempotente | ⏳ PLANEJADO | Persistir evento, evitar processamento duplicado e liberar acesso somente após confirmação válida. |
+| 8 | Secrets do pagamento no Cloud Run/Secret Manager | ⏳ PLANEJADO | Nenhuma chave de API financeira no GitHub/frontend. |
+| 9 | Separar indicação, venda, pagamento, acesso e comissão | ⏳ PLANEJADO | Status independentes para evitar confundir `DEFERIDO` com venda/pagamento. |
+| 10 | Política operacional de comissão | ⏳ PLANEJADO | Definir percentual, elegibilidade, liberação e pagamento antes de automatizar repasses. |
+| 11 | Configurações comerciais no Admin | ⏳ PLANEJADO | Migrar preço, desconto, PIX e parâmetros do arquivo TS para configuração administrativa. |
+| 12 | Próxima melhor ação para o aluno | ⏳ PLANEJADO | Recomendar estudo com base em progresso e pendências. |
+| 13 | Desempenho por tópico | ⏳ PLANEJADO | Evoluir indicadores de disciplina para granularidade de tópico. |
+| 14 | Painel operacional de vendas | ⏳ PLANEJADO | Pedido → comprovante → pago → preparação → acesso liberado. |
+| 15 | RBAC real (`STUDENT` / `PARTNER` / `ADMIN`) | ⏳ PLANEJADO | Substituir dependência de admin por e-mail fixo. |
+| 16 | Favoritos, marcações e notas | ⏳ PLANEJADO | Área de revisão pessoal do aluno. |
+| 17 | Notificações úteis via PWA | ⏳ PLANEJADO | Lembretes de estudo e pendências; evitar spam. |
+| 18 | Depoimentos e métricas reais | ⏳ PLANEJADO | Somente após existirem dados e autorizações reais. |
+| 19 | Página pública de venda por cargo | 🕒 POR ÚLTIMO | Aprovada, mas executar somente depois das etapas anteriores. |
 
-- cartão ativo antes da criação/configuração da conta Asaas;
-- checkout e aplicação financeira automática do cupom;
-- comissão/extrato financeiro;
-- pagamento ao parceiro;
-- ranking e métricas de conversão;
-- link público automático de indicação;
-- ativação dos termos em produção antes de revisão/autorização.
+## Itens deliberadamente adiados ou removidos
+
+- ⏸️ **ADIADO — diagnóstico inicial do aluno** (antigo item 14 da pesquisa de melhorias);
+- ⏸️ **ADIADO — prazo de acesso individual por produto** (antigo item 13); manter por enquanto a regra global de acesso até 31 de dezembro do ano do concurso;
+- ⏸️ **ADIADO — Simulado Oficial APROVA específico** (antigo item 17);
+- ⏸️ **ADIADO — política final de cancelamento/reembolso** (antigo item 20);
+- ⏸️ **ADIADO — canal formal de privacidade/LGPD e suporte** (antigo item 21);
+- ❌ **NÃO FAZER — combos de cursos** (antigo item 26).
+
+## Próximo marco técnico
+
+O próximo marco aprovado é criar a camada de venda sem alterar a arquitetura acadêmica existente:
+
+1. migration para `commercial_offers`;
+2. migration para `orders`;
+3. gerar/sincronizar ofertas a partir dos 43 cargos do dataset de Trindade/PE;
+4. identificar automaticamente ofertas com módulo publicado como `PRONTA_ENTREGA`;
+5. manter demais ofertas vendáveis como `SOB_ENCOMENDA`;
+6. vincular pedido a oferta, comprador, parceiro/cupom e valores;
+7. não criar módulo acadêmico vazio para cargo ainda não produzido;
+8. não publicar nem aplicar migration em produção sem autorização explícita.
+
+## Validação e produção
+
+- migrations `000020`, `000021` e `000022`: **não aplicadas em produção**;
+- integração Asaas: **não implementada**;
+- conta Asaas: aguardando criação/configuração pelo responsável;
+- checkout de cartão: **não ativo**;
+- PIX comercial: **configurado na branch**;
+- fluxo admin de indicações: **implementado na branch**;
+- termos: **minutas**, não finalizados juridicamente;
+- build/CI completo após todas as últimas alterações: **ainda precisa ser validado**;
+- deploy: **não autorizado**.
 
 ## Última atualização
 
-13/09/2026 — pagamento do MVP consolidado em PIX direto para o APROVA, com configuração comercial central, cartão `Dados para pagamento` na área do parceiro, botões para copiar chave/instruções e FAQ/material comercial atualizados. A chave do APROVA permanece separada da chave PIX opcional de cada parceiro. Cartão está documentado como integração futura via Asaas e não pode ser oferecido enquanto o checkout não estiver ativo. Mantidos preço padrão de R$ 150,00, cupom de 10%, acesso até o fim do ano do concurso e sob encomenda em até 48 horas contadas do envio do comprovante. Nenhum deploy/migration de produção foi autorizado.
+13/09/2026 — README consolidado com status oficiais do Programa de Parceiros, fluxo administrativo de indicações marcado como implementado, configuração PIX e regras comerciais atualizadas, arquitetura futura de cartão via Asaas mantida como planejada e roadmap reordenado. Decidido que os 43 cargos do edital poderão existir como ofertas comerciais antes de haver módulo acadêmico pronto, usando `commercial_offers` + `orders`; cargos sem conteúdo serão vendidos como `SOB_ENCOMENDA`, e módulos acadêmicos vazios não deverão ser criados apenas para habilitar venda. Página pública de venda por cargo ficou por último. Diagnóstico inicial, prazo individual por produto, Simulado Oficial, política final de reembolso e canal formal LGPD/suporte foram adiados. Combos de cursos foram removidos do roadmap. Nenhum deploy ou migration de produção foi autorizado.
