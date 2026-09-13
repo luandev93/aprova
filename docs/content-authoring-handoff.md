@@ -601,17 +601,32 @@ passo 1 é o caminho de volta.
 5. **Camada aditiva de Saúde Pública incompleta:** 11 das 15 aulas. Faltam educação em
    saúde, políticas públicas, programas de saúde pública e vigilância ambiental.
 
-6. **Alternativa correta sistematicamente mais longa que as erradas.** Em 5 dos 6
-   cursos, a alternativa certa tem em média 28–37 caracteres a mais que as erradas
-   (Professor I: +13) — outro atalho explorável por quem não sabe o conteúdo, medido por
-   `content/tools/audit-answer-key-balance.mjs` (aviso, não bloqueia build). Diferente do
-   vício de posição do gabarito (seção 8, corrigido por `rebalance-answer-key.mjs`
-   reordenando alternativas sem tocar texto), corrigir este exige reescrever o corpo de
-   alternativas erradas — o que a regra aditiva veda para questão existente (item 4
-   acima trata do mesmo limite para enunciado fraco). Fica como diretriz apenas para
-   conteúdo **novo**: escreva distratores com extensão comparável à da alternativa
-   correta (calibração IGEDUC, regra 5: mediana de ~85 caracteres, sem cauda maior na
-   correta).
+6. **Alternativa correta sistematicamente mais longa que as erradas — parcialmente
+   corrigido.** Medido por questão (não só por disciplina), 780 das 5.187 questões da
+   base (15%) tinham a correta com mais de 2,5× o tamanho médio das erradas — o caso
+   mais explorável, onde "chutar a alternativa mais comprida" batia direto no gabarito.
+   Diferente do vício de posição (seção 8, puro reordenamento sem tocar texto), este
+   exigia reescrever texto de questão existente, o que a regra aditiva veda por padrão
+   (item 4 acima trata do mesmo limite para enunciado fraco) — mas o dono do produto deu
+   decisão editorial explícita para esse recorte específico. A correção aplicada, por
+   autorização expressa, reescreveu **apenas 1 das 4 alternativas erradas por questão**
+   (a mais curta), como distrator "quase certo": mesma estrutura sintática da correta,
+   comprimento entre 70–110% dela, mudando um fato/conceito-chave para ficar
+   inequivocamente errada — nunca tocando enunciado, alternativa correta ou as outras 3
+   erradas. Resultado: questões com razão >2,5× caíram de 780 para 37 (0,7%); a razão
+   média da base caiu de 1,74 para 1,57. Como a mudança altera texto real de ~706
+   questões que pertenciam à baseline congelada (não só ordem), os fingerprints dessas
+   questões específicas em `content/question-expansion-baseline.json` foram migrados
+   pontualmente para o novo conteúdo — mesmo mecanismo da seção 8, mas desta vez
+   reconhecendo uma alteração de conteúdo real, deliberada e verificada, não uma
+   reordenação neutra.
+
+   As ~2.100 questões restantes com razão entre 1,5× e 2,5× permanecem como pendência:
+   o mesmo tipo de correção (reescrever 1 alternativa por questão) resolveria, mas em
+   volume maior — decisão de fazer ou não fica para quando houver orçamento editorial
+   para isso. Diretriz para conteúdo **novo** continua valendo: escreva distratores com
+   extensão comparável à da alternativa correta (calibração IGEDUC, regra 5: mediana de
+   ~85 caracteres, sem cauda maior na correta).
 
 ---
 

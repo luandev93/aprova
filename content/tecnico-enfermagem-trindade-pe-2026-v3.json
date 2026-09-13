@@ -1756,7 +1756,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "Um erro de coerência textual",
+                  "body": "Coesão por elipse, omitindo o termo repetido sem usar palavra equivalente alguma",
                   "is_correct": false
                 },
                 {
@@ -8369,7 +8369,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "Apenas em e-mails curtos",
+                  "body": "Documentos muito curtos, já que título e data cabem confortavelmente no espaço de uma única página",
                   "is_correct": false
                 },
                 {
@@ -10342,7 +10342,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "Somente enviar e-mails",
+                  "body": "Formatar documentos de texto extensos, inserindo cabeçalho, rodapé e numeração automática de páginas",
                   "is_correct": false
                 }
               ],
@@ -14383,7 +14383,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "Apenas a ordem de chegada.",
+                  "body": "Nome do paciente, horário de chegada e número da senha de atendimento, sem detalhar queixa, condutas ou comunicação realizada.",
                   "is_correct": false
                 },
                 {
@@ -14553,7 +14553,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "registrar apenas “normal” ou “alterada”.",
+                  "body": "informar ao paciente que a respiração está sendo cronometrada, permitindo que ele coopere conscientemente durante a contagem.",
                   "is_correct": false
                 },
                 {
@@ -14763,7 +14763,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "liberar sem registro.",
+                  "body": "orientar o paciente a procurar diretamente o médico, sem repetir a aferição nem registrar o valor obtido no prontuário.",
                   "is_correct": false
                 },
                 {
@@ -14820,7 +14820,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "pedir que o paciente caminhe.",
+                  "body": "aguardar o término do procedimento em andamento, anotar as alterações observadas e só então comunicar ao enfermeiro no fim do turno.",
                   "is_correct": false
                 }
               ],
@@ -14852,7 +14852,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "“O paciente não está bem”.",
+                  "body": "Informar apenas que o plantão foi tranquilo, sem citar identificação, valores ou ações realizadas.",
                   "is_correct": false
                 },
                 {
@@ -14894,7 +14894,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "registrar o menor número como definitivo.",
+                  "body": "presumir que o valor baixo já é definitivo, comunicando a alteração somente ao final do plantão, sem repetir a aferição.",
                   "is_correct": false
                 },
                 {
@@ -15032,7 +15032,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "somente o horário.",
+                  "body": "apenas o número do leito, sem verificar dose, via ou histórico de alergias.",
                   "is_correct": false
                 },
                 {
@@ -15101,7 +15101,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "antes do preparo.",
+                  "body": "no início do plantão, independente do horário real da administração.",
                   "is_correct": false
                 },
                 {
@@ -15153,7 +15153,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "administrar dose teste.",
+                  "body": "presumir engano do paciente e prosseguir com a administração normalmente, sem registrar o relato.",
                   "is_correct": false
                 },
                 {
@@ -15201,7 +15201,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "confiar apenas na memória.",
+                  "body": "estimar a dose de cabeça com base na experiência anterior, sem checar novamente unidades ou concentração disponível.",
                   "is_correct": false
                 },
                 {
@@ -15238,7 +15238,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "administrar rapidamente.",
+                  "body": "concluir a administração mesmo sem certeza sobre a identificação, confiando na provável sequência do preparo.",
                   "is_correct": false
                 },
                 {
@@ -15271,7 +15271,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "ocultar em alimento.",
+                  "body": "insistir repetidamente até o paciente aceitar, sem registrar a recusa nem comunicar o enfermeiro.",
                   "is_correct": false
                 },
                 {
@@ -15329,7 +15329,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "apenas registrar.",
+                  "body": "aguardar a evolução espontânea do quadro antes de qualquer comunicação, concluindo o registro somente ao final do plantão.",
                   "is_correct": false
                 },
                 {
@@ -15357,7 +15357,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "esperar sintomas.",
+                  "body": "aguardar o surgimento de sintomas antes de comunicar, adiando qualquer medida até haver confirmação clínica.",
                   "is_correct": false
                 },
                 {
@@ -15400,7 +15400,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "alterar o limite.",
+                  "body": "ampliar o limite estabelecido na prescrição para viabilizar a administração imediata, sem nova medição.",
                   "is_correct": false
                 },
                 {
@@ -15662,7 +15662,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "Ignorar sintomas até o aparelho funcionar.",
+                  "body": "Aguardar que o aparelho normalize sozinho, postergando a comunicação da situação clínica até obter um valor numérico.",
                   "is_correct": false
                 }
               ],
@@ -15753,7 +15753,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "apenas a cor do curativo.",
+                  "body": "apenas o nome do produto utilizado no curativo anterior, sem descrever a ferida propriamente dita.",
                   "is_correct": false
                 }
               ],
@@ -15795,7 +15795,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "dispensar higiene das mãos.",
+                  "body": "escolher qualquer material disponível, sem avaliar antes a ferida ou o histórico do paciente.",
                   "is_correct": false
                 }
               ],
@@ -15912,7 +15912,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "deixar sempre exposta.",
+                  "body": "manter a mesma cobertura oclusiva, sem revisar umidade ou proteção da pele.",
                   "is_correct": false
                 },
                 {
@@ -15987,7 +15987,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "considerar evolução normal.",
+                  "body": "atribuir a piora à cicatrização natural, adiando a comunicação para a próxima troca de curativo agendada.",
                   "is_correct": false
                 },
                 {
@@ -16030,7 +16030,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "atribuir culpa ao usuário.",
+                  "body": "manter o mesmo plano terapêutico, presumindo que o tempo por si resolverá a lesão.",
                   "is_correct": false
                 },
                 {
@@ -16093,7 +16093,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "dispensa avaliação de perfusão.",
+                  "body": "pode ser realizado independentemente de prescrição, prevalecendo sempre o julgamento isolado do técnico sobre o do enfermeiro.",
                   "is_correct": false
                 }
               ],
@@ -16125,7 +16125,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "apenas assinatura.",
+                  "body": "apenas a data da próxima troca agendada, sem descrever achados ou intervenção realizada.",
                   "is_correct": false
                 },
                 {
@@ -16263,7 +16263,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "usar somente o primeiro nome.",
+                  "body": "confirmar a pessoa apenas pelo número do quarto, sem consultar nenhum outro identificador.",
                   "is_correct": false
                 },
                 {
@@ -16310,7 +16310,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "somente após retirar luvas.",
+                  "body": "apenas quando as mãos aparentam sujeira visível, dispensando-a nos demais momentos indicados.",
                   "is_correct": false
                 }
               ],
@@ -16342,7 +16342,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "repor itens sem conferir validade.",
+                  "body": "repor o estoque imediatamente, sem antes descartar resíduos ou registrar o procedimento realizado.",
                   "is_correct": false
                 },
                 {
@@ -16504,7 +16504,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "substituir protocolo pela memória.",
+                  "body": "dispensar a conferência prévia de materiais, confiando exclusivamente na lembrança da última utilização.",
                   "is_correct": false
                 },
                 {
@@ -16557,7 +16557,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "aguardar sintomas.",
+                  "body": "aguardar o final do plantão para relatar o ocorrido, adiando qualquer avaliação de risco.",
                   "is_correct": false
                 },
                 {
@@ -16595,7 +16595,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "descartar sinais e sintomas.",
+                  "body": "confiar apenas no número exibido, mesmo quando contraria completamente a avaliação clínica.",
                   "is_correct": false
                 },
                 {
@@ -16638,7 +16638,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "ocultar a falta.",
+                  "body": "prosseguir com o procedimento usando qualquer item disponível, sem comunicar a indisponibilidade real.",
                   "is_correct": false
                 },
                 {
@@ -16809,7 +16809,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "somente no laboratório.",
+                  "body": "em qualquer momento do turno, mesmo distante do paciente e sem seguir o protocolo institucional.",
                   "is_correct": false
                 },
                 {
@@ -16899,7 +16899,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "enviar sem identificação.",
+                  "body": "presumir a origem pela ordem da bandeja e enviar ao laboratório sem qualquer nova conferência.",
                   "is_correct": false
                 },
                 {
@@ -16947,7 +16947,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "liberar imediatamente.",
+                  "body": "concluir a coleta rapidamente e liberar o paciente sem avaliar o risco de queda.",
                   "is_correct": false
                 },
                 {
@@ -17086,7 +17086,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "adicionar desinfetante.",
+                  "body": "aceitar o recipiente sem qualquer avaliação, presumindo que o volume coletado é o único critério relevante.",
                   "is_correct": false
                 }
               ],
@@ -17109,7 +17109,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "cobrir sem observar.",
+                  "body": "aplicar curativo compressivo e liberar o paciente sem reavaliar o sangramento nem comunicar o enfermeiro.",
                   "is_correct": false
                 },
                 {
@@ -17157,7 +17157,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "ocultar para evitar registro.",
+                  "body": "realizar apenas o cuidado local, dispensando comunicação imediata e o fluxo de avaliação ocupacional.",
                   "is_correct": false
                 },
                 {
@@ -17305,7 +17305,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "usar qualquer kit disponível.",
+                  "body": "usar o primeiro kit disponível na bandeja, sem conferir validade, lote ou compatibilidade com o teste.",
                   "is_correct": false
                 }
               ],
@@ -17333,7 +17333,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "pode ser lido em qualquer momento.",
+                  "body": "pode ser interpretado antes do tempo mínimo indicado, sem prejuízo para a validade do resultado.",
                   "is_correct": false
                 },
                 {
@@ -17386,7 +17386,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "deixar na bandeja.",
+                  "body": "guardar temporariamente na bandeja para descarte posterior, ao final do procedimento.",
                   "is_correct": false
                 },
                 {
@@ -17414,7 +17414,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "registrar como negativo.",
+                  "body": "presumir que a ausência do controle equivale a um resultado negativo válido para liberação.",
                   "is_correct": false
                 },
                 {
@@ -17467,7 +17467,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "ignorar os sintomas.",
+                  "body": "considerar apenas o alerta técnico do aparelho, desconsiderando totalmente os sintomas relatados pelo paciente.",
                   "is_correct": false
                 },
                 {
@@ -17510,7 +17510,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "realizar sem avisar.",
+                  "body": "insistir repetidamente na explicação até obter concordância, sem aceitar a recusa inicial do paciente.",
                   "is_correct": false
                 },
                 {
@@ -17548,7 +17548,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "apenas a palavra realizado.",
+                  "body": "apenas a impressão automática do aparelho, sem identificação do paciente ou do profissional responsável.",
                   "is_correct": false
                 },
                 {
@@ -17606,7 +17606,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "esperar sintomas.",
+                  "body": "concluir todas as coletas pendentes antes de comunicar a exposição ocorrida durante o procedimento.",
                   "is_correct": false
                 }
               ],
@@ -17649,7 +17649,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "anunciar o diagnóstico publicamente.",
+                  "body": "declarar imediatamente o diagnóstico definitivo ao paciente e aos familiares presentes, dispensando qualquer seguimento confirmatório previsto no protocolo institucional.",
                   "is_correct": false
                 }
               ],
@@ -17672,7 +17672,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "prosseguir por memória.",
+                  "body": "seguir apenas a etapa que parece mais familiar, sem consultar enfermeiro ou responsável técnico.",
                   "is_correct": false
                 },
                 {
@@ -17868,7 +17868,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "prescrever medicamentos.",
+                  "body": "definir sozinho a conduta terapêutica, substituindo a avaliação do enfermeiro e da equipe médica.",
                   "is_correct": false
                 }
               ],
@@ -17934,7 +17934,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "registrar que foi realizado.",
+                  "body": "presumir que o preparo foi feito parcialmente e prosseguir sem comunicar a divergência encontrada.",
                   "is_correct": false
                 },
                 {
@@ -17977,7 +17977,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "deixar o paciente sozinho.",
+                  "body": "concluir o procedimento em andamento antes de avaliar a piora clínica observada.",
                   "is_correct": false
                 },
                 {
@@ -18083,7 +18083,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "ser feito antes do atendimento.",
+                  "body": "atribuir ao técnico procedimentos privativos de outro profissional da equipe, apenas para simplificar o preenchimento do registro final.",
                   "is_correct": false
                 }
               ],
@@ -18164,7 +18164,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "concluir rapidamente.",
+                  "body": "finalizar o procedimento sem comunicar a falha, presumindo que a contaminação não trará consequências.",
                   "is_correct": false
                 },
                 {
@@ -18192,7 +18192,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "executar para não atrasar.",
+                  "body": "executar a etapa solicitada mesmo sem capacitação, priorizando o cumprimento imediato da ordem recebida.",
                   "is_correct": false
                 },
                 {
@@ -18383,7 +18383,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "apagar o dado anterior.",
+                  "body": "registrar apenas o dado mais recente, substituindo o valor anterior sem explicação.",
                   "is_correct": false
                 },
                 {
@@ -18411,7 +18411,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "feito antecipadamente.",
+                  "body": "resumido e genérico, elaborado antes mesmo de concluir a observação do paciente.",
                   "is_correct": false
                 },
                 {
@@ -18454,7 +18454,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "mandar o paciente dormir.",
+                  "body": "orientar repouso imediato sem avaliar características da dor ou verificar parâmetros pertinentes.",
                   "is_correct": false
                 },
                 {
@@ -18497,7 +18497,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "repetir a medicação.",
+                  "body": "administrar nova dose do mesmo medicamento, supondo que os sintomas indicam dose insuficiente.",
                   "is_correct": false
                 },
                 {
@@ -18545,7 +18545,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "ignorar a solicitação.",
+                  "body": "adiar o atendimento à solicitação até a próxima rodada programada de rondas do plantão.",
                   "is_correct": false
                 },
                 {
@@ -18588,7 +18588,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "somente o diagnóstico.",
+                  "body": "apenas o número do leito e o nome do médico responsável, sem mencionar riscos ou pendências.",
                   "is_correct": false
                 },
                 {
@@ -18646,7 +18646,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "aguardar a alta.",
+                  "body": "considerar o paciente estável apenas pelos números registrados, postergando qualquer nova avaliação.",
                   "is_correct": false
                 }
               ],
@@ -18669,7 +18669,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "ameaçar o paciente.",
+                  "body": "conter fisicamente o paciente de imediato, sem investigar causas ou considerar medidas menos restritivas.",
                   "is_correct": false
                 },
                 {
@@ -18717,7 +18717,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "comentar apenas com familiares.",
+                  "body": "repassar a informação apenas verbalmente a um colega, sem confirmar dados nem registrar o recebimento.",
                   "is_correct": false
                 },
                 {
@@ -18865,7 +18865,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "dispensar higiene das mãos.",
+                  "body": "iniciar o banho imediatamente após o atendimento anterior, sem organizar previamente os materiais necessários.",
                   "is_correct": false
                 }
               ],
@@ -18898,7 +18898,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "deixar o piso molhado.",
+                  "body": "levantar o paciente imediatamente, sem avaliar previamente força ou tontura.",
                   "is_correct": false
                 },
                 {
@@ -18994,7 +18994,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "deitar completamente.",
+                  "body": "reclinar totalmente o encosto e continuar oferecendo a mesma quantidade de alimento.",
                   "is_correct": false
                 }
               ],
@@ -19080,7 +19080,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "puxar pelos braços.",
+                  "body": "forçar a transferência sozinho, tracionando o paciente pelos braços com firmeza.",
                   "is_correct": false
                 }
               ],
@@ -19118,7 +19118,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "forçar o banho.",
+                  "body": "insistir fisicamente até concluir o banho, ignorando a recusa manifestada pelo paciente.",
                   "is_correct": false
                 },
                 {
@@ -19156,7 +19156,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "realizar sozinho rapidamente.",
+                  "body": "reposicionar o paciente sozinho e rapidamente, sem conferir previamente cateteres ou drenos.",
                   "is_correct": false
                 },
                 {
@@ -19199,7 +19199,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "usar objeto improvisado.",
+                  "body": "posicionar o paciente em decúbito dorsal completo, dispensando avaliação prévia do risco de aspiração.",
                   "is_correct": false
                 },
                 {
@@ -19252,7 +19252,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "oferecer alimento.",
+                  "body": "concluir a mudança de posição já planejada, adiando a avaliação da dor torácica relatada pelo paciente.",
                   "is_correct": false
                 }
               ],
@@ -20394,7 +20394,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "Registrar o erro como glicemia normal.",
+                  "body": "Presumir que a mensagem de erro representa um valor normal, dispensando qualquer nova medição ou comunicação.",
                   "is_correct": false
                 },
                 {
@@ -20489,7 +20489,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "Pedir que aguarde sentado até a dor passar.",
+                  "body": "Orientar respiração profunda e aguardar melhora espontânea da dor, sem acionar qualquer fluxo de emergência.",
                   "is_correct": false
                 },
                 {
@@ -20594,7 +20594,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "'Paciente ruim; avisado.'",
+                  "body": "Registro de que 'o paciente piorou', sem qualquer horário, parâmetro ou nome do profissional comunicado.",
                   "is_correct": false
                 },
                 {
@@ -25628,7 +25628,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "tratar só a doença.",
+                  "body": "restringir a resposta ao diagnóstico, sem considerar outras necessidades.",
                   "is_correct": false
                 },
                 {
@@ -25728,7 +25728,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "eliminar rede.",
+                  "body": "dispensar qualquer planejamento territorial de ações.",
                   "is_correct": false
                 }
               ],
@@ -26213,7 +26213,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "estigma.",
+                  "body": "cobrança pública e exposição do usuário.",
                   "is_correct": false
                 },
                 {
@@ -26318,7 +26318,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "é sempre falsa.",
+                  "body": "basta, isoladamente, para provar causalidade individual.",
                   "is_correct": false
                 },
                 {
@@ -26413,7 +26413,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "dispensa técnica.",
+                  "body": "dispensa a técnica na formulação das prioridades.",
                   "is_correct": false
                 },
                 {
@@ -26438,7 +26438,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "culpar hábitos.",
+                  "body": "atribuir a doença apenas aos hábitos individuais da pessoa.",
                   "is_correct": false
                 },
                 {
@@ -27298,7 +27298,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "usar slides.",
+                  "body": "apresentar slides longos aos participantes.",
                   "is_correct": false
                 },
                 {
@@ -27388,7 +27388,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "exclusão.",
+                  "body": "vocabulário técnico extenso sem checagem.",
                   "is_correct": false
                 },
                 {
@@ -27538,7 +27538,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "exposição.",
+                  "body": "apenas palestra expositiva, sem debate.",
                   "is_correct": false
                 },
                 {
@@ -27683,7 +27683,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "favor.",
+                  "body": "gentileza eventual, a critério da equipe.",
                   "is_correct": false
                 },
                 {
@@ -27833,7 +27833,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "fim da gestão.",
+                  "body": "participação sem qualquer atribuição definida.",
                   "is_correct": false
                 },
                 {
@@ -27883,7 +27883,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "propaganda.",
+                  "body": "decoração cara, sem relação com o cuidado.",
                   "is_correct": false
                 },
                 {
@@ -27913,7 +27913,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "expõe.",
+                  "body": "ignora e nunca justifica a resposta.",
                   "is_correct": false
                 },
                 {
@@ -28283,7 +28283,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "prédio.",
+                  "body": "somente a estrutura física do serviço.",
                   "is_correct": false
                 },
                 {
@@ -28408,7 +28408,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "mercado.",
+                  "body": "apenas fiscalização de estabelecimento comercial.",
                   "is_correct": false
                 },
                 {
@@ -28863,7 +28863,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "sem voto.",
+                  "body": "minoritária perante os demais segmentos juntos.",
                   "is_correct": false
                 },
                 {
@@ -28908,7 +28908,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "prescrevendo.",
+                  "body": "somente na aprovação orçamentária anual.",
                   "is_correct": false
                 }
               ],
@@ -28983,7 +28983,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "censura.",
+                  "body": "gestor decidir sozinho a política pública.",
                   "is_correct": false
                 },
                 {
@@ -29172,7 +29172,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "Universalidade excessiva.",
+                  "body": "Descentralização insuficiente da gestão municipal, concentrando decisões apenas na esfera estadual.",
                   "is_correct": false
                 },
                 {
@@ -29378,7 +29378,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "um evento.",
+                  "body": "iniciativa isolada e pontual sem continuidade.",
                   "is_correct": false
                 },
                 {
@@ -29633,7 +29633,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "beneficiar amigos.",
+                  "body": "eliminar por completo a política universal existente.",
                   "is_correct": false
                 },
                 {
@@ -30198,7 +30198,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "é rastreamento.",
+                  "body": "refere-se ao local do serviço, não à fase da doença.",
                   "is_correct": false
                 },
                 {
@@ -30443,7 +30443,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "punição.",
+                  "body": "identificação e notificação obrigatória à polícia.",
                   "is_correct": false
                 },
                 {
@@ -30533,7 +30533,7 @@
                 },
                 {
                   "position": 4,
-                  "body": "prova qualidade.",
+                  "body": "deve ser aceita sem qualquer outra análise.",
                   "is_correct": false
                 },
                 {
@@ -30638,7 +30638,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "gerar punição.",
+                  "body": "ser ignorada e substituída por nova tentativa forçada.",
                   "is_correct": false
                 },
                 {
@@ -30738,7 +30738,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "isola serviços.",
+                  "body": "separa totalmente prevenção, assistência e vigilância.",
                   "is_correct": false
                 }
               ],
@@ -31128,7 +31128,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "é ideal.",
+                  "body": "indica eficiência da comunicação entre os serviços.",
                   "is_correct": false
                 },
                 {
@@ -31423,7 +31423,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "somente cura.",
+                  "body": "ações isoladas, apenas curativas.",
                   "is_correct": false
                 },
                 {
@@ -31628,7 +31628,7 @@
                 },
                 {
                   "position": 3,
-                  "body": "privilégio.",
+                  "body": "tratar necessidades iguais sem qualquer critério.",
                   "is_correct": false
                 },
                 {
@@ -31678,7 +31678,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "apenas vacinação.",
+                  "body": "somente atendimento ambulatorial de rotina, sem outras áreas.",
                   "is_correct": false
                 }
               ],
@@ -32678,7 +32678,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "é sempre erro.",
+                  "body": "indica sempre falha de digitação no sistema.",
                   "is_correct": false
                 },
                 {
@@ -32778,7 +32778,7 @@
                 },
                 {
                   "position": 5,
-                  "body": "nunca.",
+                  "body": "o evento é comum e já amplamente esperado.",
                   "is_correct": false
                 }
               ],
@@ -33128,7 +33128,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "apenas clima.",
+                  "body": "somente condições meteorológicas da região.",
                   "is_correct": false
                 },
                 {
@@ -33173,7 +33173,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "desnecessária.",
+                  "body": "o único instrumento de regulação do risco.",
                   "is_correct": false
                 },
                 {
@@ -33288,7 +33288,7 @@
               "options": [
                 {
                   "position": 1,
-                  "body": "ser arbitrário.",
+                  "body": "dispensar base legal quando a urgência justificar.",
                   "is_correct": false
                 },
                 {
@@ -33333,7 +33333,7 @@
                 },
                 {
                   "position": 2,
-                  "body": "omitir sempre.",
+                  "body": "aplicar apenas quando já houver certeza científica plena sobre o risco.",
                   "is_correct": false
                 },
                 {

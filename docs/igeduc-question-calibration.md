@@ -309,11 +309,23 @@ Resultado, depois da correção, em todas as 24 disciplinas dos 6 cursos: concen
 máxima de letra em **20–21%** (antes: 23–100%). Verificado por
 `node content/tools/audit-answer-key-balance.mjs`, novo item da tabela de travas.
 
-O vício de comprimento da alternativa correta **não foi corrigido** — corrigi-lo exigiria
-reescrever o corpo das alternativas erradas, e a regra aditiva veda reescrever questão
-existente (`docs/content-authoring-handoff.md`, seções 1 e 11). Fica como aviso
-(não bloqueia build) em `audit-answer-key-balance.mjs`, e como diretriz para conteúdo
-**novo**: ver regra 5 mais acima (alternativas com mediana de ~85 caracteres).
+O vício de comprimento da alternativa correta foi **parcialmente corrigido**, por decisão
+editorial explícita do dono do produto — reescrever o corpo de alternativa errada é vedado
+por padrão pela regra aditiva (`docs/content-authoring-handoff.md`, seções 1 e 11), mas
+essa correção específica foi autorizada expressamente. Medido por questão (não por
+disciplina): 780 das 5.187 questões da base (15%) tinham a correta com mais de 2,5× o
+tamanho médio das erradas — o recorte mais explorável do vício. Para cada uma dessas 780,
+reescreveu-se **apenas a alternativa errada mais curta** (não as outras 3), como distrator
+"quase certo": mesma estrutura sintática da correta, 70–110% do seu comprimento, mudando
+um fato/conceito-chave para permanecer inequivocamente errada. Enunciado, alternativa
+correta e as outras 3 erradas de cada questão não foram tocados.
+
+Resultado: questões com razão >2,5× caíram de 780 para 37 (0,7% da base); razão média
+caiu de 1,74 para 1,57. As ~2.100 questões na faixa 1,5×–2,5× continuam sem correção —
+fica como pendência dimensionada, não silenciosa (`docs/content-authoring-handoff.md`,
+seção 11, item 6). Segue como diretriz para conteúdo **novo**: ver regra 5 mais acima
+(alternativas com mediana de ~85 caracteres). `audit-answer-key-balance.mjs` continua
+só avisando (não bloqueia build) sobre o que resta.
 
 Como a posição das alternativas passou a ser uma propriedade mutável (só a correção
 importa para o schema v3, não a ordem), o fingerprint que a trava de baseline usa para
