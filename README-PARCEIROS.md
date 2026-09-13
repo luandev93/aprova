@@ -10,7 +10,7 @@ A implementação é aditiva e não deve alterar acessos, progresso, cursos ou u
 
 Criar uma área nativa e simples para parceiros do APROVA.
 
-O administrador cadastra e edita parceiros. O parceiro autenticado consulta os cargos disponíveis a pronta entrega e acompanha apenas suas indicações pendentes e deferidas.
+O administrador cadastra e edita parceiros. O parceiro autenticado consulta os cargos disponíveis a pronta entrega, acompanha suas indicações pendentes e deferidas, consulta as regras do programa e utiliza material oficial de divulgação pronto para copiar e colar.
 
 ## Cadastro do parceiro
 
@@ -38,7 +38,7 @@ A senha nunca é armazenada no PostgreSQL do APROVA. Ela é criada/alterada dire
 
 Rota: `/parceiro`.
 
-A tela é deliberadamente simples e possui três blocos:
+A tela é deliberadamente simples e possui cinco blocos:
 
 ### 1. Catálogo
 
@@ -51,8 +51,6 @@ Não existe cadastro duplicado de catálogo. Um cargo aparece automaticamente qu
 
 O catálogo mostra o nome do cargo e a indicação `Disponível agora`.
 
-Nesta primeira versão não há preço, comissão, checkout, botão de venda, material de divulgação ou edição pelo parceiro.
-
 ### 2. Pendentes
 
 Lista de pessoas indicadas pelo parceiro cuja situação ainda é `PENDENTE`.
@@ -60,6 +58,33 @@ Lista de pessoas indicadas pelo parceiro cuja situação ainda é `PENDENTE`.
 ### 3. Deferidos
 
 Lista de pessoas indicadas pelo parceiro cuja situação já é `DEFERIDO`.
+
+### 4. Regras do programa
+
+O painel exibe regras objetivas de atuação do parceiro, incluindo:
+
+- divulgar apenas cargos disponíveis no catálogo;
+- usar informações e materiais oficiais do APROVA;
+- não prometer aprovação, classificação, nomeação ou resultado;
+- não inventar benefícios, descontos, bônus ou condições;
+- não alterar preço, escopo, prazo ou condições sem autorização;
+- considerar a indicação confirmada somente quando constar como `DEFERIDO` no painel.
+
+### 5. Material de divulgação
+
+O material é gerado por cargo disponível no catálogo e deve estar pronto para uso imediato.
+
+Para cada cargo, o painel fornece:
+
+- **WhatsApp:** mensagem pronta para copiar e colar em conversa individual ou grupo;
+- **Status:** texto curto pronto para copiar e colar no Status do WhatsApp;
+- botão `Copiar para WhatsApp`;
+- botão `Copiar para Status`;
+- contador de caracteres no texto de Status.
+
+O modelo de Status usa limite interno conservador de **500 caracteres**, para manter o texto curto e reduzir risco de corte ou perda de legibilidade. Esse teto é uma decisão de produto do APROVA, não uma afirmação sobre o limite técnico máximo do WhatsApp.
+
+Os textos são oficiais do APROVA e usam automaticamente o nome do cargo correspondente. O parceiro não precisa montar a divulgação do zero.
 
 O menu `Parceiro APROVA` aparece somente para conta habilitada e com parceiro ativo.
 
@@ -109,6 +134,8 @@ Migration:
 
 `/api/partner/catalog` deriva os cargos diretamente de `modules` + `courses`, sem tabela comercial paralela.
 
+As regras e os textos de divulgação desta primeira versão ficam no frontend da área de parceiros e usam o catálogo real para gerar o material por cargo.
+
 ## Frontend implementado
 
 ### `/admin/partners`
@@ -126,7 +153,11 @@ Migration:
 
 - catálogo de cargos disponíveis a pronta entrega;
 - indicações pendentes;
-- indicações deferidas.
+- indicações deferidas;
+- regras do programa;
+- material por cargo para WhatsApp;
+- material por cargo para Status;
+- cópia direta dos textos.
 
 ## Fora do escopo desta primeira versão
 
@@ -135,12 +166,10 @@ Permanecem para evolução posterior, se necessários:
 - link/código de indicação automático;
 - captação pública de lead;
 - preço no catálogo;
-- comissão de 33%;
-- extrato financeiro;
+- comissão de 33% e extrato financeiro;
 - pagamentos ao parceiro;
 - ranking;
 - métricas de conversão;
-- textos comerciais prontos;
 - checkout próprio;
 - termos jurídicos versionados.
 
@@ -148,4 +177,4 @@ A arquitetura atual não impede essas evoluções, mas elas não são requisito 
 
 ## Última atualização
 
-13/09/2026 — cadastro/editabilidade do parceiro, tela simples de pendentes/deferidos e catálogo somente leitura de cargos a pronta entrega incorporados à branch de parceiros.
+13/09/2026 — cadastro/editabilidade do parceiro, catálogo a pronta entrega, pendentes/deferidos, regras do programa e materiais oficiais por cargo para WhatsApp e Status incorporados à branch de parceiros.
