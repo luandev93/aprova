@@ -12,6 +12,8 @@ Criar uma área nativa e simples para parceiros do APROVA.
 
 O administrador cadastra e edita parceiros. O parceiro autenticado consulta os cargos disponíveis a pronta entrega, acompanha suas indicações pendentes e deferidas, consulta as regras do programa e utiliza material oficial de divulgação pronto para copiar e colar.
 
+Também fica definido que cargos ainda não disponíveis no catálogo podem ser oferecidos **sob encomenda**, com disponibilização em **até 48 horas após a confirmação do pagamento**.
+
 ## Cadastro do parceiro
 
 Tela administrativa: `/admin/partners`.
@@ -51,6 +53,10 @@ Não existe cadastro duplicado de catálogo. Um cargo aparece automaticamente qu
 
 O catálogo mostra o nome do cargo e a indicação `Disponível agora`.
 
+Logo no bloco de catálogo deve existir destaque informando que, caso o potencial cliente deseje estudar para um cargo que ainda não esteja disponível, o APROVA pode preparar o preparatório **sob encomenda**, com disponibilização em **até 48 horas após a confirmação do pagamento**.
+
+Essa modalidade deve ser claramente diferenciada de `pronta entrega`.
+
 ### 2. Pendentes
 
 Lista de pessoas indicadas pelo parceiro cuja situação ainda é `PENDENTE`.
@@ -63,7 +69,10 @@ Lista de pessoas indicadas pelo parceiro cuja situação já é `DEFERIDO`.
 
 O painel exibe regras objetivas de atuação do parceiro, incluindo:
 
-- divulgar apenas cargos disponíveis no catálogo;
+- cargos exibidos no catálogo estão disponíveis a pronta entrega;
+- cargo fora do catálogo pode ser solicitado sob encomenda;
+- para cargo sob encomenda, informar sempre o prazo de **até 48 horas após a confirmação do pagamento**;
+- nunca apresentar cargo ainda não disponível como pronta entrega;
 - usar informações e materiais oficiais do APROVA;
 - não prometer aprovação, classificação, nomeação ou resultado;
 - não inventar benefícios, descontos, bônus ou condições;
@@ -82,9 +91,16 @@ Para cada cargo, o painel fornece:
 - botão `Copiar para Status`;
 - contador de caracteres no texto de Status.
 
+Além dos materiais dos cargos a pronta entrega, existe um bloco separado **Cargo sob encomenda**, também com:
+
+- mensagem pronta para WhatsApp;
+- texto curto pronto para Status;
+- botão de cópia para cada formato;
+- destaque expresso de que a disponibilização ocorre em **até 48 horas após a confirmação do pagamento**.
+
 O modelo de Status usa limite interno conservador de **500 caracteres**, para manter o texto curto e reduzir risco de corte ou perda de legibilidade. Esse teto é uma decisão de produto do APROVA, não uma afirmação sobre o limite técnico máximo do WhatsApp.
 
-Os textos são oficiais do APROVA e usam automaticamente o nome do cargo correspondente. O parceiro não precisa montar a divulgação do zero.
+Os textos são oficiais do APROVA. O parceiro não precisa montar a divulgação do zero nem improvisar o prazo de entrega.
 
 O menu `Parceiro APROVA` aparece somente para conta habilitada e com parceiro ativo.
 
@@ -152,11 +168,13 @@ As regras e os textos de divulgação desta primeira versão ficam no frontend d
 ### `/parceiro`
 
 - catálogo de cargos disponíveis a pronta entrega;
+- aviso destacado para cargo sob encomenda em até 48h após confirmação do pagamento;
 - indicações pendentes;
 - indicações deferidas;
 - regras do programa;
 - material por cargo para WhatsApp;
 - material por cargo para Status;
+- material genérico para cargo sob encomenda;
 - cópia direta dos textos.
 
 ## Fora do escopo desta primeira versão
@@ -177,4 +195,4 @@ A arquitetura atual não impede essas evoluções, mas elas não são requisito 
 
 ## Última atualização
 
-13/09/2026 — cadastro/editabilidade do parceiro, catálogo a pronta entrega, pendentes/deferidos, regras do programa e materiais oficiais por cargo para WhatsApp e Status incorporados à branch de parceiros.
+13/09/2026 — cadastro/editabilidade do parceiro, catálogo a pronta entrega, cargos sob encomenda com prazo de até 48h após confirmação do pagamento, pendentes/deferidos, regras do programa e materiais oficiais para WhatsApp e Status incorporados à branch de parceiros.
