@@ -78,6 +78,11 @@ const faqItems: FAQItem[] = [
     answer: "Sim. O APROVA foi pensado para uso digital e pode ser acessado pelo navegador em dispositivos compatíveis, inclusive celular.",
   },
   {
+    category: "ACESSO",
+    question: "Até quando tenho acesso ao preparatório?",
+    answer: "O acesso ao preparatório fica disponível até 31 de dezembro do ano correspondente ao concurso. Para o Concurso de Trindade/PE 2026, o acesso vai até 31/12/2026.",
+  },
+  {
     category: "ENTREGA",
     question: "Meu cargo está disponível imediatamente?",
     answer: "Se o cargo aparecer como disponível no catálogo APROVA, o preparatório está a pronta entrega. O parceiro deve conferir o catálogo antes de prometer acesso imediato.",
