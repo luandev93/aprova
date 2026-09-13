@@ -72,7 +72,7 @@ function buildShareText(role: ContestRole, coupon: PartnerCoupon | null, ready: 
   if (ready) {
     lines.push("✅ Preparatório APROVA disponível a pronta entrega.");
   } else {
-    lines.push("🕒 Preparatório APROVA sob encomenda: disponibilização em até 48h após a confirmação do pagamento.");
+    lines.push("🕒 Preparatório APROVA sob encomenda: disponibilização em até 48h, contadas a partir do envio do comprovante de pagamento.");
   }
 
   if (coupon?.code) {
@@ -183,7 +183,7 @@ export function PartnerContestGuide({ availableCatalogNames = [] }: Props) {
       </div>
 
       <div className="rounded-xl border border-blue-500/25 bg-blue-500/[0.04] p-4 text-sm leading-6">
-        <strong>{trindade2026Facts.questions}.</strong> O edital prevê eliminação abaixo de <strong>50 pontos</strong> ou com nota zero em qualquer disciplina. Para cargos ainda sem preparatório disponível, informe o prazo de <strong>até 48h após a confirmação do pagamento</strong>.
+        <strong>{trindade2026Facts.questions}.</strong> O edital prevê eliminação abaixo de <strong>50 pontos</strong> ou com nota zero em qualquer disciplina. Para cargos ainda sem preparatório disponível, informe o prazo de <strong>até 48h, contadas a partir do envio do comprovante de pagamento</strong>.
         {coupon?.code && <span> Material compartilhado por esta tela já inclui automaticamente o cupom <strong>{coupon.code}</strong> de 10%.</span>}
       </div>
 
