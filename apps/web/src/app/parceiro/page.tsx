@@ -37,7 +37,9 @@ type CatalogItem = {
 };
 
 const partnerRules = [
-  "Divulgue somente cargos que aparecem no catálogo como disponíveis.",
+  "Cargos exibidos no catálogo estão disponíveis a pronta entrega.",
+  "Se o potencial cliente quiser estudar para um cargo que ainda não esteja no catálogo, informe que o APROVA pode preparar o curso sob encomenda, com disponibilização em até 48 horas após a confirmação do pagamento.",
+  "Nunca apresente um cargo ainda não disponível como pronta entrega; nesses casos, destaque claramente o prazo de até 48 horas após a confirmação do pagamento.",
   "Use as informações e materiais oficiais do APROVA como referência da oferta.",
   "Não prometa aprovação, classificação, nomeação ou qualquer resultado em concurso.",
   "Não invente benefícios, descontos, bônus ou condições que não tenham sido autorizados pelo APROVA.",
@@ -53,6 +55,9 @@ function buildStatusText(role: string) {
   const text = `Preparatório APROVA disponível para ${role}. Conteúdo direcionado para concurso público, com material de estudo e questões. Interessados podem falar comigo para receber as informações de acesso.`;
   return text.slice(0, 500);
 }
+
+const customOrderWhatsAppText = "O cargo que você procura ainda não está disponível a pronta entrega no APROVA, mas podemos preparar o preparatório sob encomenda. Após a confirmação do pagamento, o prazo para disponibilização é de até 48 horas. Se quiser, fale comigo para solicitar.";
+const customOrderStatusText = "Seu cargo ainda não está disponível no APROVA? Também preparamos sob encomenda. Após a confirmação do pagamento, o preparatório é disponibilizado em até 48h. Fale comigo para solicitar.".slice(0, 500);
 
 function ReferralList({ items, empty }: { items: Referral[]; empty: string }) {
   if (items.length === 0) {
@@ -156,8 +161,15 @@ export default function PartnerPage() {
                 <span className="rounded-full bg-blue-500/10 px-3 py-1 text-sm font-semibold text-blue-700 dark:text-blue-300">{catalog.length}</span>
               </div>
 
+              <div className="rounded-xl border border-blue-500/30 bg-blue-500/5 p-4">
+                <strong className="text-sm text-blue-800 dark:text-blue-200">Cargo não disponível no momento?</strong>
+                <p className="mt-1 text-sm leading-6 opacity-80">
+                  O potencial cliente também pode solicitar outro cargo. Nesses casos, informe que o preparatório será disponibilizado em <strong>até 48 horas após a confirmação do pagamento</strong>.
+                </p>
+              </div>
+
               {catalog.length === 0 ? (
-                <div className="rounded-xl border border-dashed border-black/15 p-5 text-sm opacity-60 dark:border-white/20">Nenhum cargo disponível a pronta entrega neste momento.</div>
+                <div className="rounded-xl border border-dashed border-black/15 p-5 text-sm opacity-60 dark:border-white/20">Nenhum cargo disponível a pronta entrega neste momento. Outros cargos podem ser preparados sob encomenda em até 48 horas após a confirmação do pagamento.</div>
               ) : (
                 <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                   {catalog.map((item) => (
@@ -218,8 +230,48 @@ export default function PartnerPage() {
                 <p className="text-xs opacity-60">Material oficial por cargo, pronto para copiar e colar.</p>
               </div>
 
+              <article className="rounded-xl border-2 border-blue-500/25 bg-blue-500/[0.03] p-4">
+                <div>
+                  <span className="inline-flex rounded-full bg-blue-500/10 px-2 py-1 text-[11px] font-semibold uppercase tracking-wide text-blue-700 dark:text-blue-300">Cargo sob encomenda</span>
+                  <h3 className="mt-2 font-semibold">Quando o cargo ainda não estiver disponível</h3>
+                  <p className="mt-1 text-xs opacity-60">Use estes textos para informar corretamente o prazo de até 48h após a confirmação do pagamento.</p>
+                </div>
+
+                <div className="mt-4 grid gap-4 lg:grid-cols-2">
+                  <div>
+                    <div className="flex items-center justify-between gap-3">
+                      <strong className="text-sm">WhatsApp</strong>
+                      <span className="text-[11px] opacity-50">Mensagem pronta</span>
+                    </div>
+                    <p className="mt-2 whitespace-pre-line rounded-lg bg-black/[0.03] p-3 text-sm leading-6 dark:bg-white/[0.04]">{customOrderWhatsAppText}</p>
+                    <button
+                      type="button"
+                      onClick={() => void copyText("custom-whatsapp", customOrderWhatsAppText)}
+                      className="mt-3 w-full rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-blue-700"
+                    >
+                      {copied === "custom-whatsapp" ? "Copiado" : "Copiar para WhatsApp"}
+                    </button>
+                  </div>
+
+                  <div>
+                    <div className="flex items-center justify-between gap-3">
+                      <strong className="text-sm">Status</strong>
+                      <span className="text-[11px] opacity-50">{customOrderStatusText.length}/500 caracteres</span>
+                    </div>
+                    <p className="mt-2 whitespace-pre-line rounded-lg bg-black/[0.03] p-3 text-sm leading-6 dark:bg-white/[0.04]">{customOrderStatusText}</p>
+                    <button
+                      type="button"
+                      onClick={() => void copyText("custom-status", customOrderStatusText)}
+                      className="mt-3 w-full rounded-lg border border-blue-600 px-4 py-2 text-sm font-semibold text-blue-700 transition hover:bg-blue-500/5 dark:text-blue-300"
+                    >
+                      {copied === "custom-status" ? "Copiado" : "Copiar para Status"}
+                    </button>
+                  </div>
+                </div>
+              </article>
+
               {catalog.length === 0 ? (
-                <div className="rounded-xl border border-dashed border-black/15 p-5 text-sm opacity-60 dark:border-white/20">Os materiais aparecerão quando houver cargo disponível no catálogo.</div>
+                <div className="rounded-xl border border-dashed border-black/15 p-5 text-sm opacity-60 dark:border-white/20">Os materiais específicos por cargo aparecerão quando houver cargo disponível no catálogo.</div>
               ) : (
                 <div className="space-y-4">
                   {catalog.map((item) => {
