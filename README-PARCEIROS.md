@@ -29,8 +29,9 @@ Criar uma área comercial simples para parceiros do APROVA, permitindo:
 - cargo ainda indisponível: pode ser oferecido sob encomenda;
 - para curso sob encomenda, o prazo é de **até 48 horas e começa a contar a partir do envio do comprovante de pagamento pelo cliente**;
 - não usar a expressão "48h após confirmação do pagamento" como marco inicial;
-- o APROVA não promete aprovação, classificação, convocação ou nomeação;
-- prazo total de acesso do aluno ao produto **ainda precisa de definição comercial** e não deve ser inventado no atendimento.
+- acesso ao preparatório: **até 31 de dezembro do ano correspondente ao concurso**;
+- para o Concurso de Trindade/PE 2026, o acesso vai até **31/12/2026**;
+- o APROVA não promete aprovação, classificação, convocação ou nomeação.
 
 ## Cadastro e autenticação do parceiro
 
@@ -165,6 +166,7 @@ Possui `Copiar apresentação completa` e `Compartilhar`.
 - aulas, questões, correções, progresso e simulados no mesmo ambiente;
 - conta individual;
 - múltiplos preparatórios na mesma conta;
+- acesso até **31 de dezembro do ano correspondente ao concurso**;
 - preço atual de R$ 150,00;
 - R$ 135,00 com cupom de 10%, quando aplicável;
 - pronta entrega quando publicado;
@@ -179,7 +181,7 @@ Componente:
 
 Categorias: `Valores`, `Como funciona`, `Acesso` e `Disponibilidade`, com botão `Copiar resposta`.
 
-O FAQ cobre preço, desconto, produto recebido, ausência de videoaula, ausência de downloads obrigatórios, relação com edital, questões, ausência de garantia de aprovação, acesso pelo celular, pronta entrega, sob encomenda, início da contagem das 48h e referência às fontes oficiais.
+O FAQ cobre preço, desconto, produto recebido, ausência de videoaula, ausência de downloads obrigatórios, relação com edital, questões, ausência de garantia de aprovação, acesso pelo celular, **prazo de acesso até 31 de dezembro do ano do concurso**, pronta entrega, sob encomenda, início da contagem das 48h e referência às fontes oficiais.
 
 ### 7. Pendentes e deferidos
 
@@ -235,6 +237,8 @@ Frontend:
 
 O login expõe links públicos para leitura dos documentos. Após autenticação, o `LegalGate` consulta a versão aplicável e exige checkbox explícito para cada documento pendente antes de liberar o restante da aplicação. Consentimento promocional não é misturado com os aceites obrigatórios.
 
+Os Termos de Uso e os Termos do Parceiro v1.0 já registram a regra de acesso até **31 de dezembro do ano correspondente ao concurso**. Para Trindade/PE 2026, isso significa acesso até **31/12/2026**.
+
 ### Estado jurídico
 
 Os textos v1.0 são **minutas operacionais** para estruturar o produto e o registro técnico de aceite. Antes de ativar a exigência em produção, é necessário revisar juridicamente e completar dados institucionais/canais formais aplicáveis.
@@ -243,7 +247,6 @@ Pontos ainda pendentes antes de considerar os documentos definitivos:
 
 - identificação jurídica completa do responsável/controlador (razão social ou responsável, CNPJ/CPF quando aplicável, endereço/canal formal);
 - canal formal de privacidade/LGPD e suporte;
-- prazo total de acesso ao curso;
 - política comercial final de cancelamento/reembolso;
 - formas de pagamento e eventual checkout;
 - regra de dispositivos/uso simultâneo, se houver limitação;
@@ -273,10 +276,10 @@ Endpoints:
 ## Próximos gaps funcionais
 
 1. fechar o ciclo de indicação `PENDENTE → DEFERIDO` no admin;
-2. definir o prazo de acesso do comprador;
-3. revisar juridicamente os documentos v1.0;
-4. concluir política de pagamento/reembolso;
-5. futuramente integrar checkout/cupom à atribuição automática da venda.
+2. revisar juridicamente os documentos v1.0;
+3. concluir política de pagamento/reembolso;
+4. definir regra de dispositivos/uso simultâneo, se houver;
+5. futuramente integrar checkout/cupom à atribuição automática da venda ao parceiro.
 
 ## Fora do escopo atual
 
@@ -289,4 +292,4 @@ Endpoints:
 
 ## Última atualização
 
-13/09/2026 — material comercial consolidado com funcionalidades detalhadas, FAQ, preço padrão de R$ 150,00, cupom de 10% e regra de sob encomenda em que as até 48 horas começam no envio do comprovante. Estrutura de Termos de Uso, Política de Privacidade e Termos do Parceiro criada em versão 1.0, com aceite versionado, data/hora, IP e user agent. Documentos permanecem como minutas e nenhum deploy/migration de produção foi autorizado.
+13/09/2026 — prazo comercial de acesso definido: o preparatório permanece disponível até 31 de dezembro do ano correspondente ao concurso; para Trindade/PE 2026, até 31/12/2026. Regra propagada para FAQ, material detalhado de divulgação e minutas dos Termos de Uso/Parceiro. Mantidos preço padrão de R$ 150,00, cupom de 10% e sob encomenda em até 48 horas contadas do envio do comprovante. Nenhum deploy/migration de produção foi autorizado.
