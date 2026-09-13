@@ -28,7 +28,7 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 		// course's content (GET /{courseID}); this used to also be registered
 		// inline here, which duplicated the same route.
 		r.Mount("/courses",courseStudyRouter(pool)); r.Mount("/student",studentExperienceRouter(pool)); r.Mount("/student/mock-exams",mockExamsRouter(pool))
-		r.Mount("/partner", partnerRouter(pool))
+		r.Mount("/partner", partnerAreaRouter(pool))
 		r.Route("/admin",func(r chi.Router){r.Use(adminOnly);r.Mount("/",adminRouter(pool,q,verifier))})
 	})
 	return r
