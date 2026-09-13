@@ -75,6 +75,7 @@ const featureGroups: FeatureGroup[] = [
       "Aulas, questões, correções, progresso e simulados reunidos no mesmo ambiente.",
       "Conta individual: somente os módulos e cursos liberados para aquele usuário ficam disponíveis.",
       "Possibilidade de ter mais de um preparatório liberado na mesma conta.",
+      "Acesso ao preparatório até 31 de dezembro do ano correspondente ao concurso.",
       "Valor padrão do preparatório: R$ 150,00.",
       "Cupom pessoal do parceiro: 10% de desconto quando autorizado, reduzindo o valor de R$ 150,00 para R$ 135,00.",
       "Preparatórios já publicados ficam disponíveis a pronta entrega.",
@@ -95,6 +96,7 @@ const commercialPresentation = [
   ...featureGroups.flatMap((group) => [group.title + ":", ...group.items.map((item) => `• ${item}`), ""]),
   "Valor padrão: R$ 150,00.",
   "Com cupom do parceiro de 10%, quando aplicável: R$ 135,00.",
+  "Prazo de acesso: até 31 de dezembro do ano correspondente ao concurso.",
   "Cursos sob encomenda: até 48 horas contadas a partir do envio do comprovante de pagamento.",
 ].join("\n");
 
@@ -180,7 +182,7 @@ export function PartnerProductFeatures() {
         })}
       </div>
 
-      <div className="grid gap-3 sm:grid-cols-3">
+      <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
         <div className="rounded-xl border border-black/10 p-4 dark:border-white/20">
           <span className="text-xs opacity-55">Valor padrão</span>
           <strong className="mt-1 block text-xl">R$ 150,00</strong>
@@ -188,6 +190,10 @@ export function PartnerProductFeatures() {
         <div className="rounded-xl border border-black/10 p-4 dark:border-white/20">
           <span className="text-xs opacity-55">Com cupom de 10%</span>
           <strong className="mt-1 block text-xl text-blue-700 dark:text-blue-300">R$ 135,00</strong>
+        </div>
+        <div className="rounded-xl border border-black/10 p-4 dark:border-white/20">
+          <span className="text-xs opacity-55">Prazo de acesso</span>
+          <strong className="mt-1 block text-sm">Até 31 de dezembro do ano do concurso</strong>
         </div>
         <div className="rounded-xl border border-black/10 p-4 dark:border-white/20">
           <span className="text-xs opacity-55">Sob encomenda</span>
