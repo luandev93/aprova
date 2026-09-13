@@ -22,6 +22,7 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 	r.Get("/health", healthHandler(pool))
 	r.Route("/api", func(r chi.Router) {
 		r.Use(verifier.Middleware); r.Use(syncUserMiddleware(pool)); r.Get("/me", meHandler)
+		r.Mount("/legal", legalRouter(pool))
 		r.Get("/student/modules", studentModulesHandler(pool))
 		r.Get("/student/subjects/{subjectID}", studentSubjectHandler(pool))
 		// courseStudyRouter owns both course listing (GET /) and a single
