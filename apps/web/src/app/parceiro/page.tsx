@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import type { User } from "firebase/auth";
 
 import { AppShell } from "@/components/app-shell";
@@ -36,13 +36,6 @@ type CatalogItem = {
   slug: string;
 };
 
-type Material = {
-  id: string;
-  title: string;
-  description: string;
-  text: string;
-};
-
 const partnerRules = [
   "Divulgue somente cargos que aparecem no catálogo como disponíveis.",
   "Use as informações e materiais oficiais do APROVA como referência da oferta.",
@@ -51,6 +44,15 @@ const partnerRules = [
   "Não altere preço, escopo, prazo ou condições da oferta por conta própria.",
   "A indicação só é considerada deferida quando aparecer como DEFERIDO no painel.",
 ];
+
+function buildWhatsAppText(role: string) {
+  return `Olá! O APROVA está com preparatório disponível para ${role}. O curso é voltado para quem está estudando para concurso público, com conteúdo organizado e questões para estudo. Se tiver interesse, fale comigo que eu te passo as informações de acesso.`;
+}
+
+function buildStatusText(role: string) {
+  const text = `Preparatório APROVA disponível para ${role}. Conteúdo direcionado para concurso público, com material de estudo e questões. Interessados podem falar comigo para receber as informações de acesso.`;
+  return text.slice(0, 500);
+}
 
 function ReferralList({ items, empty }: { items: Referral[]; empty: string }) {
   if (items.length === 0) {
@@ -122,37 +124,10 @@ export default function PartnerPage() {
     };
   }, [user]);
 
-  const materials = useMemo<Material[]>(() => {
-    const roleList = catalog.length > 0
-      ? catalog.map((item) => item.name).join(", ")
-      : "os cargos disponíveis no catálogo APROVA";
-
-    return [
-      {
-        id: "status",
-        title: "Status / Stories",
-        description: "Texto curto para divulgação rápida.",
-        text: `Preparatórios APROVA disponíveis para ${roleList}. Conteúdo direcionado para concurso público e estudo online. Fale comigo para saber como acessar.`,
-      },
-      {
-        id: "grupo",
-        title: "Grupos",
-        description: "Texto para grupos de WhatsApp ou comunidades.",
-        text: `Estão disponíveis no APROVA preparatórios para ${roleList}. A plataforma reúne conteúdo de estudo e questões voltadas para concurso público. Quem tiver interesse pode falar comigo para receber as informações de acesso.`,
-      },
-      {
-        id: "direto",
-        title: "Mensagem direta",
-        description: "Texto para conversa individual.",
-        text: `Olá! O APROVA está com preparatórios disponíveis para ${roleList}. Se você estiver estudando para um desses cargos, posso te passar as informações de acesso ao curso.`,
-      },
-    ];
-  }, [catalog]);
-
-  async function copyMaterial(material: Material) {
-    await navigator.clipboard.writeText(material.text);
-    setCopied(material.id);
-    window.setTimeout(() => setCopied((current) => (current === material.id ? null : current)), 1800);
+  async function copyText(key: string, text: string) {
+    await navigator.clipboard.writeText(text);
+    setCopied(key);
+    window.setTimeout(() => setCopied((current) => (current === key ? null : current)), 1800);
   }
 
   if (authLoading) return <LoadingScreen />;
@@ -240,24 +215,58 @@ export default function PartnerPage() {
             <section className="space-y-3">
               <div>
                 <h2 className="text-lg font-semibold">Material de divulgação</h2>
-                <p className="text-xs opacity-60">Textos oficiais prontos para copiar e usar.</p>
+                <p className="text-xs opacity-60">Material oficial por cargo, pronto para copiar e colar.</p>
               </div>
-              <div className="grid gap-3 lg:grid-cols-3">
-                {materials.map((material) => (
-                  <article key={material.id} className="flex flex-col rounded-xl border border-black/10 p-4 dark:border-white/20">
-                    <h3 className="font-semibold">{material.title}</h3>
-                    <p className="mt-1 text-xs opacity-55">{material.description}</p>
-                    <p className="mt-4 flex-1 whitespace-pre-line rounded-lg bg-black/[0.03] p-3 text-sm leading-6 dark:bg-white/[0.04]">{material.text}</p>
-                    <button
-                      type="button"
-                      onClick={() => void copyMaterial(material)}
-                      className="mt-3 rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-blue-700"
-                    >
-                      {copied === material.id ? "Copiado" : "Copiar texto"}
-                    </button>
-                  </article>
-                ))}
-              </div>
+
+              {catalog.length === 0 ? (
+                <div className="rounded-xl border border-dashed border-black/15 p-5 text-sm opacity-60 dark:border-white/20">Os materiais aparecerão quando houver cargo disponível no catálogo.</div>
+              ) : (
+                <div className="space-y-4">
+                  {catalog.map((item) => {
+                    const whatsappText = buildWhatsAppText(item.name);
+                    const statusText = buildStatusText(item.name);
+                    const whatsappKey = `${item.id}-whatsapp`;
+                    const statusKey = `${item.id}-status`;
+
+                    return (
+                      <article key={item.id} className="rounded-xl border border-black/10 p-4 dark:border-white/20">
+                        <h3 className="font-semibold">{item.name}</h3>
+                        <div className="mt-4 grid gap-4 lg:grid-cols-2">
+                          <div>
+                            <div className="flex items-center justify-between gap-3">
+                              <strong className="text-sm">WhatsApp</strong>
+                              <span className="text-[11px] opacity-50">Mensagem pronta</span>
+                            </div>
+                            <p className="mt-2 whitespace-pre-line rounded-lg bg-black/[0.03] p-3 text-sm leading-6 dark:bg-white/[0.04]">{whatsappText}</p>
+                            <button
+                              type="button"
+                              onClick={() => void copyText(whatsappKey, whatsappText)}
+                              className="mt-3 w-full rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-blue-700"
+                            >
+                              {copied === whatsappKey ? "Copiado" : "Copiar para WhatsApp"}
+                            </button>
+                          </div>
+
+                          <div>
+                            <div className="flex items-center justify-between gap-3">
+                              <strong className="text-sm">Status</strong>
+                              <span className="text-[11px] opacity-50">{statusText.length}/500 caracteres</span>
+                            </div>
+                            <p className="mt-2 whitespace-pre-line rounded-lg bg-black/[0.03] p-3 text-sm leading-6 dark:bg-white/[0.04]">{statusText}</p>
+                            <button
+                              type="button"
+                              onClick={() => void copyText(statusKey, statusText)}
+                              className="mt-3 w-full rounded-lg border border-blue-600 px-4 py-2 text-sm font-semibold text-blue-700 transition hover:bg-blue-500/5 dark:text-blue-300"
+                            >
+                              {copied === statusKey ? "Copiado" : "Copiar para Status"}
+                            </button>
+                          </div>
+                        </div>
+                      </article>
+                    );
+                  })}
+                </div>
+              )}
             </section>
           </>
         )}
