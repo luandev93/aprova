@@ -7,6 +7,7 @@ import {
   setPersistence,
   signInWithEmailAndPassword,
 } from "firebase/auth";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
@@ -223,6 +224,12 @@ export default function LoginPage() {
             <MessageCircleIcon size={16} />
             Fale com o suporte
           </a>
+
+          <div style={{ display: "flex", justifyContent: "center", flexWrap: "wrap", gap: "6px 12px", marginTop: 14, fontSize: 11.5 }}>
+            <Link href="/termos" target="_blank" style={{ color: "var(--muted)", textDecoration: "underline" }}>Termos de Uso</Link>
+            <Link href="/privacidade" target="_blank" style={{ color: "var(--muted)", textDecoration: "underline" }}>Privacidade</Link>
+            <Link href="/termos-parceiro" target="_blank" style={{ color: "var(--muted)", textDecoration: "underline" }}>Termos do Parceiro</Link>
+          </div>
         </div>
       </div>
     </main>
