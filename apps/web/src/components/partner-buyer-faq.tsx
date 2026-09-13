@@ -85,7 +85,12 @@ const faqItems: FAQItem[] = [
   {
     category: "ENTREGA",
     question: "E se meu cargo ainda não estiver disponível?",
-    answer: "O preparatório pode ser solicitado sob encomenda. Nessa situação, o prazo informado é de até 48 horas após a confirmação do pagamento.",
+    answer: "O preparatório pode ser solicitado sob encomenda. Nessa situação, a disponibilização ocorre em até 48 horas, e esse prazo começa a contar a partir do momento em que o comprovante de pagamento é enviado.",
+  },
+  {
+    category: "ENTREGA",
+    question: "Quando começa a contar o prazo de até 48 horas?",
+    answer: "O prazo começa a contar a partir do envio do comprovante de pagamento. Portanto, para pedidos sob encomenda, o cliente deve enviar o comprovante para que a contagem das até 48 horas seja iniciada.",
   },
   {
     category: "ENTREGA",
