@@ -5,6 +5,7 @@ import type { User } from "firebase/auth";
 
 import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
+import { PartnerBuyerFAQ } from "@/components/partner-buyer-faq";
 import { PartnerContestGuide } from "@/components/partner-contest-guide";
 import { PartnerCouponCard } from "@/components/partner-coupon-card";
 import { useAuth } from "@/components/auth-provider";
@@ -158,6 +159,8 @@ export default function PartnerPage() {
             </section>
 
             <PartnerContestGuide availableCatalogNames={catalog.map((item) => item.name)} />
+
+            <PartnerBuyerFAQ />
 
             <div className="grid gap-6 lg:grid-cols-2">
               <section className="space-y-3">
