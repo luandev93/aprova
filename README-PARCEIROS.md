@@ -10,7 +10,7 @@ A implementação é aditiva e não deve alterar acessos, progresso, cursos ou u
 
 Criar uma área nativa e simples para parceiros do APROVA.
 
-O administrador cadastra e edita parceiros. O parceiro autenticado consulta os cargos disponíveis a pronta entrega, acompanha suas indicações pendentes e deferidas, consulta as regras do programa e utiliza material oficial de divulgação pronto para copiar e colar.
+O administrador cadastra e edita parceiros. O parceiro autenticado consulta os cargos disponíveis a pronta entrega, acompanha suas indicações pendentes e deferidas, consulta as regras do programa, utiliza material oficial de divulgação e pode gerar seu cupom pessoal de desconto.
 
 Também fica definido que cargos ainda não disponíveis no catálogo podem ser oferecidos **sob encomenda**, com disponibilização em **até 48 horas após a confirmação do pagamento**.
 
@@ -40,9 +40,29 @@ A senha nunca é armazenada no PostgreSQL do APROVA. Ela é criada/alterada dire
 
 Rota: `/parceiro`.
 
-A tela é deliberadamente simples e possui cinco blocos:
+A tela possui os seguintes blocos principais:
 
-### 1. Catálogo
+### 1. Cupom pessoal do parceiro
+
+O parceiro pode gerar seu próprio cupom de desconto diretamente no painel.
+
+Regras:
+
+- desconto fixo de **10%**;
+- o percentual não é editável pelo parceiro;
+- o código é gerado automaticamente com base no primeiro nome do parceiro;
+- exemplo: `Luan` gera preferencialmente `LUAN10`;
+- acentos e caracteres especiais são normalizados;
+- se o código já estiver em uso, o sistema cria automaticamente uma variação única, como `LUAN10-2`;
+- cada parceiro possui apenas um cupom pessoal;
+- depois de gerado, o cupom permanece vinculado ao parceiro;
+- o painel permite copiar o código rapidamente.
+
+O banco também registra o percentual de desconto e a data de criação do cupom. A regra de banco restringe o percentual desta versão a exatamente 10%.
+
+A geração e o vínculo do cupom já fazem parte da área do parceiro. A aplicação financeira efetiva do desconto em uma compra deverá ser consumida pelo futuro fluxo de checkout/venda quando ele for implementado.
+
+### 2. Catálogo
 
 Consulta somente leitura dos **cargos disponíveis a pronta entrega**.
 
@@ -57,15 +77,15 @@ Logo no bloco de catálogo deve existir destaque informando que, caso o potencia
 
 Essa modalidade deve ser claramente diferenciada de `pronta entrega`.
 
-### 2. Pendentes
+### 3. Pendentes
 
 Lista de pessoas indicadas pelo parceiro cuja situação ainda é `PENDENTE`.
 
-### 3. Deferidos
+### 4. Deferidos
 
 Lista de pessoas indicadas pelo parceiro cuja situação já é `DEFERIDO`.
 
-### 4. Regras do programa
+### 5. Regras do programa
 
 O painel exibe regras objetivas de atuação do parceiro, incluindo:
 
@@ -79,7 +99,7 @@ O painel exibe regras objetivas de atuação do parceiro, incluindo:
 - não alterar preço, escopo, prazo ou condições sem autorização;
 - considerar a indicação confirmada somente quando constar como `DEFERIDO` no painel.
 
-### 5. Material de divulgação
+### 6. Material de divulgação
 
 O material é gerado por cargo disponível no catálogo e deve estar pronto para uso imediato.
 
@@ -106,10 +126,12 @@ O menu `Parceiro APROVA` aparece somente para conta habilitada e com parceiro at
 
 ## Banco de dados
 
-Migration:
+Migrations:
 
 - `apps/api/db/migrations/000020_partners.up.sql`
 - `apps/api/db/migrations/000020_partners.down.sql`
+- `apps/api/db/migrations/000021_partner_coupon.up.sql`
+- `apps/api/db/migrations/000021_partner_coupon.down.sql`
 
 ### `partners`
 
@@ -120,8 +142,13 @@ Migration:
 - `login_email`
 - `pix_key` opcional
 - `status`: `ATIVO`, `SUSPENSO`, `ENCERRADO`
+- `coupon_code` opcional até a primeira geração
+- `coupon_discount_percent`: fixo em `10`
+- `coupon_created_at` opcional até a primeira geração
 - `created_at`
 - `updated_at`
+
+Existe índice único case-insensitive para impedir dois parceiros de possuírem o mesmo cupom.
 
 ### `partner_referrals`
 
@@ -147,6 +174,10 @@ Migration:
 - `GET /api/partner/me`
 - `GET /api/partner/catalog`
 - `GET /api/partner/referrals`
+- `GET /api/partner/coupon`
+- `POST /api/partner/coupon`
+
+`POST /api/partner/coupon` gera o código automaticamente a partir do nome do parceiro ativo e mantém o desconto em 10%.
 
 `/api/partner/catalog` deriva os cargos diretamente de `modules` + `courses`, sem tabela comercial paralela.
 
@@ -167,6 +198,9 @@ As regras e os textos de divulgação desta primeira versão ficam no frontend d
 
 ### `/parceiro`
 
+- gerador de cupom pessoal de 10%;
+- código automático baseado no nome do parceiro;
+- cópia rápida do cupom;
 - catálogo de cargos disponíveis a pronta entrega;
 - aviso destacado para cargo sob encomenda em até 48h após confirmação do pagamento;
 - indicações pendentes;
@@ -181,18 +215,18 @@ As regras e os textos de divulgação desta primeira versão ficam no frontend d
 
 Permanecem para evolução posterior, se necessários:
 
-- link/código de indicação automático;
+- link automático de indicação independente do cupom;
 - captação pública de lead;
 - preço no catálogo;
 - comissão de 33% e extrato financeiro;
 - pagamentos ao parceiro;
 - ranking;
 - métricas de conversão;
-- checkout próprio;
+- checkout próprio e aplicação do cupom em pagamento;
 - termos jurídicos versionados.
 
 A arquitetura atual não impede essas evoluções, mas elas não são requisito do MVP definido nesta etapa.
 
 ## Última atualização
 
-13/09/2026 — cadastro/editabilidade do parceiro, catálogo a pronta entrega, cargos sob encomenda com prazo de até 48h após confirmação do pagamento, pendentes/deferidos, regras do programa e materiais oficiais para WhatsApp e Status incorporados à branch de parceiros.
+13/09/2026 — área do parceiro ampliada com cupom pessoal de 10% gerado automaticamente a partir do nome, além de catálogo a pronta entrega, cargos sob encomenda em até 48h após confirmação do pagamento, pendentes/deferidos, regras e materiais oficiais de divulgação.
