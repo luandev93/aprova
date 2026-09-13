@@ -60,6 +60,8 @@ export const termsUser: LegalDocumentContent = {
       paragraphs: [
         "O preço válido é o informado na oferta apresentada ao comprador no momento da contratação. No material comercial atual do Programa de Parceiros, o valor padrão informado é de R$ 150,00, sujeito às condições vigentes do APROVA.",
         "Quando autorizado pelo APROVA, o cupom pessoal de parceiro concede 10% de desconto. O uso do cupom está sujeito às condições da oferta e não autoriza descontos adicionais não divulgados pelo APROVA.",
+        "No fluxo atual, o pagamento pode ser realizado via PIX utilizando exclusivamente os dados oficiais do APROVA apresentados no momento da compra. Após o pagamento, o cliente deve enviar o comprovante pelos canais informados para atendimento e liberação do acesso.",
+        "Se o pagamento por cartão for disponibilizado futuramente, ele poderá ser processado por intermediador financeiro externo em ambiente seguro. O APROVA não deve solicitar nem armazenar diretamente número completo do cartão, código de segurança ou outros dados sensíveis que devam permanecer sob responsabilidade do processador de pagamento.",
       ],
     },
     {
@@ -137,10 +139,12 @@ export const termsPartner: LegalDocumentContent = {
       ],
     },
     {
-      title: "3. Preço e cupom pessoal",
+      title: "3. Preço, cupom e pagamento",
       paragraphs: [
         "O preço deve ser o valor comercial vigente exibido ou informado oficialmente pelo APROVA. No material atual, o valor padrão informado é R$ 150,00.",
         "O cupom pessoal do parceiro concede 10% de desconto quando autorizado para a oferta. O parceiro não pode modificar o percentual nem criar desconto adicional por conta própria.",
+        "Enquanto o fluxo atual de pagamento estiver em vigor, o parceiro deve encaminhar exclusivamente os dados PIX oficiais do APROVA exibidos em sua área. A chave PIX opcional cadastrada no perfil do parceiro não deve ser usada para receber pagamentos de clientes do APROVA.",
+        "Pagamento por cartão somente pode ser oferecido após ativação oficial do checkout pelo APROVA. O parceiro não deve improvisar links, maquininhas, contas de terceiros ou outros meios de pagamento em nome do APROVA sem autorização expressa.",
       ],
     },
     {
@@ -220,6 +224,7 @@ export const privacyPolicy: LegalDocumentContent = {
         "Dados de estudo, como aulas concluídas, respostas, acertos, erros, simulados, progresso e tempo de estudo.",
         "Dados comerciais e de parceiro, como telefone, chave PIX quando cadastrada, cupom, indicações e respectivos status.",
         "Dados enviados ao suporte ou em comprovantes necessários para atendimento e liberação de produtos sob encomenda.",
+        "Quando houver checkout por terceiro, identificadores de cobrança, status, valor, método de pagamento e referências de transação podem ser tratados pelo APROVA para conciliação e liberação do produto; dados sensíveis do cartão devem permanecer sob responsabilidade do processador de pagamento.",
       ],
     },
     {
@@ -231,13 +236,14 @@ export const privacyPolicy: LegalDocumentContent = {
         "Atender solicitações de suporte e questões comerciais.",
         "Administrar o Programa de Parceiros, cupons e indicações.",
         "Registrar aceites de documentos legais e manter trilha de auditoria.",
+        "Conciliar pagamentos e confirmar a liberação de produtos quando houver integração financeira.",
         "Cumprir obrigações legais, prevenir fraude e proteger direitos do APROVA e dos usuários.",
       ],
     },
     {
       title: "4. Fornecedores e compartilhamento necessário",
       paragraphs: [
-        "O APROVA pode utilizar fornecedores de infraestrutura, autenticação, hospedagem, banco de dados e outros serviços necessários ao funcionamento da plataforma. O compartilhamento deve se limitar ao necessário para a prestação do serviço, segurança, suporte ou cumprimento de obrigação legal.",
+        "O APROVA pode utilizar fornecedores de infraestrutura, autenticação, hospedagem, banco de dados, processamento de pagamentos e outros serviços necessários ao funcionamento da plataforma. O compartilhamento deve se limitar ao necessário para a prestação do serviço, segurança, suporte ou cumprimento de obrigação legal.",
         "Dados pessoais não devem ser vendidos a terceiros como produto comercial.",
       ],
     },
