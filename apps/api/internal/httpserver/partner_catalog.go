@@ -16,12 +16,14 @@ type partnerCatalogItem struct {
 	Slug string `json:"slug"`
 }
 
-// partnerAreaRouter keeps the partner experience read-only in its first
-// version. The catalog is derived from active modules that already have at
-// least one published course, so there is no second catalog to maintain.
+// partnerAreaRouter groups the partner experience. The catalog is derived
+// from active modules with at least one published course, while the coupon
+// endpoint lets each active partner generate one personal 10% coupon.
 func partnerAreaRouter(pool *pgxpool.Pool) chi.Router {
 	r := chi.NewRouter()
 	r.Get("/catalog", partnerCatalogHandler(pool))
+	r.Get("/coupon", partnerCouponGetHandler(pool))
+	r.Post("/coupon", partnerCouponCreateHandler(pool))
 	r.Mount("/", partnerRouter(pool))
 	return r
 }
