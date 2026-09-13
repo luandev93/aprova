@@ -26,6 +26,8 @@ const digitalStudyDescription =
 const digitalAccessDescription =
   "Todo o conteúdo é acessado diretamente pela plataforma, sem videoaulas e sem necessidade de downloads.";
 
+const contestAccessDeadline = "Acesso ao preparatório até 31/12/2026.";
+
 function normalize(value: string) {
   return value
     .normalize("NFD")
@@ -67,6 +69,7 @@ function buildShareText(role: ContestRole, coupon: PartnerCoupon | null, ready: 
     `💳 Taxa de inscrição: ${role.fee}`,
     `📚 ${digitalStudyDescription}`,
     `📱 ${digitalAccessDescription}`,
+    `📅 ${contestAccessDeadline}`,
   ];
 
   if (ready) {
@@ -171,7 +174,7 @@ export function PartnerContestGuide({ availableCatalogNames = [] }: Props) {
 
       <div className="rounded-xl border border-blue-500/25 bg-blue-500/[0.04] p-4">
         <strong className="text-sm text-blue-800 dark:text-blue-200">Como apresentar o APROVA</strong>
-        <p className="mt-1 text-sm leading-6 opacity-80">{digitalStudyDescription} {digitalAccessDescription}</p>
+        <p className="mt-1 text-sm leading-6 opacity-80">{digitalStudyDescription} {digitalAccessDescription} <strong>{contestAccessDeadline}</strong></p>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
@@ -183,7 +186,7 @@ export function PartnerContestGuide({ availableCatalogNames = [] }: Props) {
       </div>
 
       <div className="rounded-xl border border-blue-500/25 bg-blue-500/[0.04] p-4 text-sm leading-6">
-        <strong>{trindade2026Facts.questions}.</strong> O edital prevê eliminação abaixo de <strong>50 pontos</strong> ou com nota zero em qualquer disciplina. Para cargos ainda sem preparatório disponível, informe o prazo de <strong>até 48h, contadas a partir do envio do comprovante de pagamento</strong>.
+        <strong>{trindade2026Facts.questions}.</strong> O edital prevê eliminação abaixo de <strong>50 pontos</strong> ou com nota zero em qualquer disciplina. O acesso ao preparatório vai até <strong>31/12/2026</strong>. Para cargos ainda sem preparatório disponível, informe o prazo de <strong>até 48h, contadas a partir do envio do comprovante de pagamento</strong>.
         {coupon?.code && <span> Material compartilhado por esta tela já inclui automaticamente o cupom <strong>{coupon.code}</strong> de 10%.</span>}
       </div>
 
