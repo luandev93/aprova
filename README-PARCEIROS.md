@@ -18,7 +18,19 @@ Criar uma área comercial simples para parceiros do APROVA, permitindo:
 - gerar e compartilhar material de divulgação por cargo;
 - apresentar de forma detalhada as funcionalidades reais do APROVA;
 - responder dúvidas frequentes de potenciais compradores por meio de FAQ;
-- acompanhar indicações pendentes e deferidas.
+- acompanhar indicações pendentes e deferidas;
+- preparar aceite versionado dos Termos de Uso, Política de Privacidade e Termos do Parceiro.
+
+## Regras comerciais já definidas
+
+- valor padrão atual do preparatório: **R$ 150,00**;
+- cupom pessoal do parceiro: **10%**, resultando em **R$ 135,00** quando aplicável;
+- curso publicado no catálogo: pronta entrega;
+- cargo ainda indisponível: pode ser oferecido sob encomenda;
+- para curso sob encomenda, o prazo é de **até 48 horas e começa a contar a partir do envio do comprovante de pagamento pelo cliente**;
+- não usar a expressão "48h após confirmação do pagamento" como marco inicial;
+- o APROVA não promete aprovação, classificação, convocação ou nomeação;
+- prazo total de acesso do aluno ao produto **ainda precisa de definição comercial** e não deve ser inventado no atendimento.
 
 ## Cadastro e autenticação do parceiro
 
@@ -65,23 +77,9 @@ Base oficial utilizada:
 - eliminação abaixo de 50 pontos ou com nota zero em disciplina, conforme edital;
 - página oficial: `https://igeduc.selecao.net.br/informacoes/188/`.
 
-O guia exibe os cargos em **ordem alfabética** e permite:
+O guia exibe os cargos em ordem alfabética e permite busca e filtros por cargo/requisito, nível, remuneração e quantidade de vagas. Também mostra remuneração, vagas AC/PCD, jornada, taxa, requisito para posse, horário da prova, etapas complementares, páginas do edital e detalhamento de ACS por UBS.
 
-- busca por cargo ou requisito, por exemplo `Enfermagem`, `Pedagogia` ou `CNH`;
-- filtro por nível/grupo;
-- filtro por faixa de remuneração;
-- filtro por quantidade mínima de vagas;
-- salário/remuneração do edital;
-- vagas totais, ampla concorrência e PCD;
-- carga horária;
-- taxa de inscrição;
-- requisito resumido para posse;
-- turno/horário da prova;
-- etapas complementares aplicáveis;
-- página do edital onde constam o quadro de vagas e os requisitos;
-- detalhamento das 35 vagas de ACS por UBS.
-
-Os dados do guia estão separados por grupo para facilitar manutenção:
+Arquivos de dados:
 
 - `apps/web/src/data/trindade-2026-magisterio.ts`
 - `apps/web/src/data/trindade-2026-superior.ts`
@@ -90,128 +88,98 @@ Os dados do guia estão separados por grupo para facilitar manutenção:
 
 ### 4. Material de divulgação e compartilhamento rápido
 
-Cada cargo do guia possui ações comerciais próprias:
+Cada cargo possui:
 
 - `Ver detalhes`;
 - `Copiar`;
 - `WhatsApp`;
-- `Compartilhar` usando o compartilhamento nativo do aparelho quando disponível.
+- `Compartilhar` usando o recurso nativo do aparelho quando disponível.
 
-A apresentação oficial do produto no material comercial é:
+Apresentação oficial do produto:
 
 > **Trilha de estudos 100% digital, baseada no edital, com aulas pragmáticas e questões relacionadas aos temas mais recorrentes em provas. Todo o conteúdo é acessado diretamente pela plataforma, sem videoaulas e sem necessidade de downloads.**
 
-Essa descrição também aparece visualmente no guia do parceiro e é inserida automaticamente no texto gerado para compartilhamento.
+O texto compartilhado inclui cargo, remuneração, vagas, jornada, requisito, prova, taxa, descrição do APROVA, situação de pronta entrega/sob encomenda, cupom e link oficial do edital.
 
-O texto compartilhado por cargo inclui automaticamente:
-
-- nome do concurso e cargo;
-- remuneração;
-- número de vagas AC/PCD;
-- jornada;
-- requisito principal;
-- prova e taxa de inscrição;
-- apresentação do APROVA como trilha de estudos **100% digital**;
-- informação expressa de que o conteúdo é acessado pela plataforma, **sem videoaulas e sem downloads**;
-- situação do preparatório: pronta entrega ou sob encomenda em até 48h, contadas a partir do envio do comprovante de pagamento;
-- cupom pessoal de 10%, quando já gerado;
-- link da página oficial do edital/inscrição.
-
-O objetivo é permitir ao parceiro responder dúvidas e divulgar um cargo sem montar a mensagem manualmente.
+Para cursos sob encomenda, o texto comercial informa expressamente que as até 48h são contadas **a partir do envio do comprovante de pagamento**.
 
 ### 5. Apresentação detalhada das funcionalidades do APROVA
 
-Foi criada a seção `O que o cliente recebe no APROVA`, implementada em:
+Componente:
 
 - `apps/web/src/components/partner-product-features.tsx`
 
-A seção possui `Copiar apresentação completa` e `Compartilhar`, para que o parceiro possa enviar uma apresentação comercial detalhada sem precisar redigir a mensagem manualmente.
-
-A apresentação descreve somente funcionalidades já existentes ou regras comerciais já definidas. Os recursos estão organizados em cinco grupos:
+Possui `Copiar apresentação completa` e `Compartilhar`.
 
 #### Conteúdo e organização
 
-- trilha de estudos 100% digital baseada no edital;
+- trilha 100% digital baseada no edital;
 - módulos, cursos, disciplinas, tópicos e aulas;
 - aulas pragmáticas em texto;
 - questões relacionadas às aulas;
-- mapeamento de tópicos com o edital oficial quando disponível;
-- estudo por curso ou por matéria;
-- marcação e ocultação de aulas concluídas;
+- mapeamento com o edital quando disponível;
+- estudo por curso ou matéria;
+- marcação/ocultação de aulas concluídas;
 - ocultação de questões já respondidas.
 
 #### Questões, correção e revisão
 
 - correção imediata;
 - explicação da resposta;
-- identificação visual de questão oficial que já caiu em prova;
+- identificação de questão oficial que já caiu em prova;
 - distinção entre correta, errada, pulada e não respondida;
 - revisão de questões;
 - reset de respostas da aula;
 - resumo da rodada;
-- recomendação de revisão de acordo com o desempenho.
+- recomendação de revisão conforme desempenho.
 
 #### Progresso e planejamento
 
-- barra de progresso por módulo/disciplina;
+- progresso por módulo e disciplina;
 - aulas concluídas e pendentes;
 - questões respondidas e acertos;
 - percentual de aproveitamento;
 - acertos e erros por matéria;
-- contagem regressiva para a prova;
+- contagem regressiva até a prova;
 - metas diárias de aulas e questões;
-- progresso separado por módulo quando houver mais de um curso liberado.
+- progresso separado por módulo.
 
 #### Simulados
 
-- simulado completo;
-- simulado por matéria;
+- completo;
+- por matéria;
 - revisão de erros;
-- filtro por dificuldade;
+- dificuldade fácil/média/difícil/todas;
 - 10, 20, 30, 50 ou 80 questões;
-- tempo de 30, 60, 90 ou 120 minutos, ou sem limite;
+- 30, 60, 90 ou 120 minutos ou sem limite;
 - prioridade para questões ainda não vistas quando repetição estiver desligada;
-- opção de repetir questões;
-- histórico de simulados;
+- repetição opcional;
+- histórico;
 - continuação de simulado não finalizado.
 
 #### Acesso e oferta comercial
 
-- acesso por navegador em celular/computador compatível;
-- suporte a instalação como PWA em dispositivos compatíveis;
+- navegador em celular/computador compatível;
+- PWA em dispositivos compatíveis;
 - sem videoaulas e sem downloads obrigatórios;
-- conteúdo, questões, correções, progresso e simulados no mesmo ambiente;
-- conta individual com módulos liberados especificamente para o usuário;
-- possibilidade de múltiplos preparatórios na mesma conta;
-- preço padrão de **R$ 150,00**;
-- com cupom de 10%, quando aplicável, **R$ 135,00**;
-- pronta entrega quando o curso está publicado;
-- sob encomenda em até **48 horas contadas a partir do envio do comprovante de pagamento**;
-- ausência de promessa de aprovação/classificação/nomeação.
+- aulas, questões, correções, progresso e simulados no mesmo ambiente;
+- conta individual;
+- múltiplos preparatórios na mesma conta;
+- preço atual de R$ 150,00;
+- R$ 135,00 com cupom de 10%, quando aplicável;
+- pronta entrega quando publicado;
+- sob encomenda em até 48h a partir do envio do comprovante;
+- ausência de promessa de aprovação.
 
 ### 6. FAQ do comprador
 
-Foi criada a seção `FAQ do comprador`, implementada em:
+Componente:
 
 - `apps/web/src/components/partner-buyer-faq.tsx`
 
-As respostas ficam organizadas por `Valores`, `Como funciona`, `Acesso` e `Disponibilidade`, com botão `Copiar resposta`.
+Categorias: `Valores`, `Como funciona`, `Acesso` e `Disponibilidade`, com botão `Copiar resposta`.
 
-O FAQ já cobre, entre outras dúvidas:
-
-- quanto custa;
-- desconto com cupom;
-- o que o cliente recebe;
-- existência de videoaula;
-- necessidade de downloads;
-- relação do conteúdo com o edital;
-- foco das questões;
-- ausência de garantia de aprovação;
-- acesso por celular;
-- pronta entrega;
-- pedido sob encomenda;
-- início da contagem das 48h a partir do envio do comprovante;
-- referência às informações oficiais do concurso.
+O FAQ cobre preço, desconto, produto recebido, ausência de videoaula, ausência de downloads obrigatórios, relação com edital, questões, ausência de garantia de aprovação, acesso pelo celular, pronta entrega, sob encomenda, início da contagem das 48h e referência às fontes oficiais.
 
 ### 7. Pendentes e deferidos
 
@@ -221,23 +189,75 @@ Ainda falta implementar o fluxo administrativo para criar a indicação e efetua
 
 ### 8. Regras do programa
 
-O painel reforça, entre outras regras:
+O painel reforça:
 
 - pronta entrega somente quando o curso estiver no catálogo;
-- cargo fora do catálogo deve ser apresentado como sob encomenda, com prazo de até 48h contado do envio do comprovante;
-- cupom pessoal concede 10% e o percentual não pode ser alterado pelo parceiro;
-- não prometer aprovação, classificação ou nomeação;
-- não inventar benefícios ou condições não autorizadas;
-- usar o guia do edital e os materiais oficiais como referência.
+- cargo fora do catálogo deve ser apresentado como sob encomenda;
+- as 48h começam no envio do comprovante;
+- cupom pessoal de 10% sem alteração pelo parceiro;
+- não prometer resultado em concurso;
+- não inventar benefícios/condições;
+- usar materiais oficiais como referência.
 
-## Banco de dados e API
+## Termos, privacidade e aceite versionado
 
-Migrations da feature:
+### Estrutura técnica
+
+A estrutura de aceite legal está implementada na branch, mas **não foi aplicada em produção**.
+
+Migration:
+
+- `000022_legal_acceptances.up.sql`
+- `000022_legal_acceptances.down.sql`
+
+Backend:
+
+- `apps/api/internal/httpserver/legal.go`
+- `GET /api/legal/status`
+- `POST /api/legal/accept`
+
+O registro guarda usuário, tipo do documento, versão, data/hora, IP e user agent. Cada combinação usuário + documento + versão é única.
+
+Documentos atuais, todos em versão `1.0`:
+
+- `TERMS_USER` — Termos de Uso do APROVA;
+- `PRIVACY_POLICY` — Política de Privacidade;
+- `TERMS_PARTNER` — Termos do Programa de Parceiros, exigido adicionalmente para conta de parceiro ativo.
+
+Frontend:
+
+- `apps/web/src/data/legal-documents.ts`
+- `apps/web/src/components/legal-document-page.tsx`
+- `apps/web/src/components/legal-gate.tsx`
+- `/termos`
+- `/privacidade`
+- `/termos-parceiro`
+
+O login expõe links públicos para leitura dos documentos. Após autenticação, o `LegalGate` consulta a versão aplicável e exige checkbox explícito para cada documento pendente antes de liberar o restante da aplicação. Consentimento promocional não é misturado com os aceites obrigatórios.
+
+### Estado jurídico
+
+Os textos v1.0 são **minutas operacionais** para estruturar o produto e o registro técnico de aceite. Antes de ativar a exigência em produção, é necessário revisar juridicamente e completar dados institucionais/canais formais aplicáveis.
+
+Pontos ainda pendentes antes de considerar os documentos definitivos:
+
+- identificação jurídica completa do responsável/controlador (razão social ou responsável, CNPJ/CPF quando aplicável, endereço/canal formal);
+- canal formal de privacidade/LGPD e suporte;
+- prazo total de acesso ao curso;
+- política comercial final de cancelamento/reembolso;
+- formas de pagamento e eventual checkout;
+- regra de dispositivos/uso simultâneo, se houver limitação;
+- política final de atualização após retificação do edital.
+
+## Banco de dados e API — feature Parceiros
+
+Migrations:
 
 - `000020_partners.up.sql` / `000020_partners.down.sql`
 - `000021_partner_coupon.up.sql` / `000021_partner_coupon.down.sql`
+- `000022_legal_acceptances.up.sql` / `000022_legal_acceptances.down.sql`
 
-Endpoints atuais:
+Endpoints:
 
 - `GET /api/admin/partners`
 - `POST /api/admin/partners`
@@ -247,25 +267,26 @@ Endpoints atuais:
 - `GET /api/partner/referrals`
 - `GET /api/partner/coupon`
 - `POST /api/partner/coupon`
+- `GET /api/legal/status`
+- `POST /api/legal/accept`
 
-## Próximo gap funcional
+## Próximos gaps funcionais
 
-O próximo passo lógico é fechar o ciclo comercial da indicação:
-
-1. administrador registra ou recebe uma indicação vinculada ao parceiro;
-2. indicação nasce como `PENDENTE`;
-3. após confirmação definida pelo negócio, administrador marca como `DEFERIDO`;
-4. futuramente o uso do cupom poderá automatizar a atribuição da venda ao parceiro.
+1. fechar o ciclo de indicação `PENDENTE → DEFERIDO` no admin;
+2. definir o prazo de acesso do comprador;
+3. revisar juridicamente os documentos v1.0;
+4. concluir política de pagamento/reembolso;
+5. futuramente integrar checkout/cupom à atribuição automática da venda.
 
 ## Fora do escopo atual
 
-- checkout e aplicação financeira do cupom;
+- checkout e aplicação financeira automática do cupom;
 - comissão/extrato financeiro;
 - pagamento ao parceiro;
 - ranking e métricas de conversão;
 - link público automático de indicação;
-- termos jurídicos versionados concluídos e obrigatórios em produção.
+- ativação dos termos em produção antes de revisão/autorização.
 
 ## Última atualização
 
-13/09/2026 — área do parceiro ampliada com apresentação detalhada das funcionalidades reais do APROVA, botão para copiar/compartilhar o material completo, FAQ de compradores, preço padrão de R$ 150,00, cupom de 10% e regra comercial revisada: em pedidos sob encomenda, o prazo de até 48 horas começa a contar a partir do envio do comprovante de pagamento. Nenhum deploy ou migration desta feature foi autorizado.
+13/09/2026 — material comercial consolidado com funcionalidades detalhadas, FAQ, preço padrão de R$ 150,00, cupom de 10% e regra de sob encomenda em que as até 48 horas começam no envio do comprovante. Estrutura de Termos de Uso, Política de Privacidade e Termos do Parceiro criada em versão 1.0, com aceite versionado, data/hora, IP e user agent. Documentos permanecem como minutas e nenhum deploy/migration de produção foi autorizado.
