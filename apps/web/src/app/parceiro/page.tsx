@@ -8,6 +8,7 @@ import { LoadingScreen } from "@/components/loading-screen";
 import { PartnerBuyerFAQ } from "@/components/partner-buyer-faq";
 import { PartnerContestGuide } from "@/components/partner-contest-guide";
 import { PartnerCouponCard } from "@/components/partner-coupon-card";
+import { PartnerPaymentCard } from "@/components/partner-payment-card";
 import { PartnerProductFeatures } from "@/components/partner-product-features";
 import { useAuth } from "@/components/auth-provider";
 import { apiFetch } from "@/lib/api";
@@ -46,6 +47,8 @@ const partnerRules = [
   "Nunca apresente um cargo ainda não disponível como pronta entrega; nesses casos, destaque claramente o prazo de até 48 horas contado a partir do envio do comprovante de pagamento.",
   "Use as informações, o guia do edital e os materiais oficiais do APROVA como referência da oferta.",
   "O cupom pessoal do parceiro concede 10% de desconto ao cliente e deve ser usado sem alteração do percentual.",
+  "O pagamento atual do APROVA deve ser feito pela chave PIX oficial exibida em Dados para pagamento. A chave PIX do perfil do parceiro não deve ser usada para receber pagamentos de clientes.",
+  "Pagamento por cartão ainda não está ativo e não deve ser oferecido até a integração do checkout ser liberada.",
   "Não prometa aprovação, classificação, nomeação ou qualquer resultado em concurso.",
   "Não invente benefícios, descontos, bônus ou condições que não tenham sido autorizados pelo APROVA.",
   "A indicação só é considerada deferida quando aparecer como DEFERIDO no painel.",
@@ -129,6 +132,7 @@ export default function PartnerPage() {
         {dashboard && (
           <>
             <PartnerCouponCard />
+            <PartnerPaymentCard />
 
             <section className="space-y-3">
               <div className="flex items-end justify-between gap-4">
