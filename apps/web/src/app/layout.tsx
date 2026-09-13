@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
 import { AuthProvider } from "@/components/auth-provider";
+import { LegalGate } from "@/components/legal-gate";
 import { ThemeProvider } from "@/components/theme-provider";
 import { ServiceWorker } from "@/components/service-worker";
 import { StudyTimeTracker } from "@/components/study-time-tracker";
@@ -21,7 +22,17 @@ export const viewport: Viewport = { themeColor: "#0b4f9c", width: "device-width"
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="pt-BR" className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
-      <body><ThemeProvider><AuthProvider><ServiceWorker /><StudyTimeTracker />{children}</AuthProvider></ThemeProvider></body>
+      <body>
+        <ThemeProvider>
+          <AuthProvider>
+            <ServiceWorker />
+            <LegalGate>
+              <StudyTimeTracker />
+              {children}
+            </LegalGate>
+          </AuthProvider>
+        </ThemeProvider>
+      </body>
     </html>
   );
 }
