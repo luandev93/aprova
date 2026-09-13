@@ -670,6 +670,7 @@ Não repita:
 | `2559e6d` | Merge da expansão de 1.080 questões `DIFICIL` na branch canônica |
 | `b7a38b1` | Trava aceita camadas de dificuldade mista; correção do `module_slug` do ACE |
 | `46c53a5` | Correção do vício de gabarito concentrado numa letra em todos os módulos (`rebalance-answer-key.mjs`); fingerprint da baseline passa a ignorar a ordem das alternativas |
+| `762c3c4` | Correção do caso mais extremo do vício de comprimento de alternativa (780 questões, razão >2,5x); migração pontual de fingerprint das ~706 questões de baseline tocadas |
 
 Documentos relacionados: `docs/content-import.md` (schema v3 e uso do importador),
 `docs/question-expansion-30pct-plan.md` (plano da expansão),
