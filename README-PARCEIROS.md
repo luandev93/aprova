@@ -18,6 +18,7 @@ Criar uma área comercial simples para parceiros do APROVA, permitindo:
 - gerar e compartilhar material de divulgação por cargo;
 - apresentar de forma detalhada as funcionalidades reais do APROVA;
 - responder dúvidas frequentes de potenciais compradores por meio de FAQ;
+- disponibilizar os dados oficiais de pagamento PIX do APROVA ao parceiro;
 - acompanhar indicações pendentes e deferidas;
 - preparar aceite versionado dos Termos de Uso, Política de Privacidade e Termos do Parceiro.
 
@@ -25,13 +26,34 @@ Criar uma área comercial simples para parceiros do APROVA, permitindo:
 
 - valor padrão atual do preparatório: **R$ 150,00**;
 - cupom pessoal do parceiro: **10%**, resultando em **R$ 135,00** quando aplicável;
+- forma de pagamento ativa no MVP: **PIX direto para o APROVA**;
+- após o pagamento, o cliente deve enviar o comprovante;
 - curso publicado no catálogo: pronta entrega;
 - cargo ainda indisponível: pode ser oferecido sob encomenda;
 - para curso sob encomenda, o prazo é de **até 48 horas e começa a contar a partir do envio do comprovante de pagamento pelo cliente**;
 - não usar a expressão "48h após confirmação do pagamento" como marco inicial;
 - acesso ao preparatório: **até 31 de dezembro do ano correspondente ao concurso**;
 - para o Concurso de Trindade/PE 2026, o acesso vai até **31/12/2026**;
+- cartão de crédito está planejado para uma fase posterior, preferencialmente por checkout hospedado do **Asaas**, e **não deve ser oferecido enquanto a integração não estiver ativa**;
 - o APROVA não promete aprovação, classificação, convocação ou nomeação.
+
+## Configuração comercial central
+
+Arquivo:
+
+- `apps/web/src/data/commercial-config.ts`
+
+Esse arquivo concentra preço, desconto, prazo de acesso e dados PIX usados pelas interfaces comerciais. O objetivo é evitar repetir valores em vários componentes e reduzir inconsistências futuras.
+
+Dados de pagamento atuais:
+
+- forma: **PIX**;
+- titular: **LUAN DELMONDES FEITOSA**;
+- tipo: **chave aleatória**;
+- chave: `7e69bd3a-5ee3-4d89-8084-f22fd95381cf`;
+- cartão: `PLANEJADO` via Asaas, ainda desativado.
+
+A chave PIX acima é um dado comercial destinado a ser compartilhado com compradores. Ela é diferente da `pix_key` cadastrada no perfil de cada parceiro, que deve permanecer reservada para futuros repasses/comissões ao parceiro.
 
 ## Cadastro e autenticação do parceiro
 
@@ -55,7 +77,27 @@ O parceiro pode gerar um único cupom pessoal com desconto fixo de **10%**.
 
 A geração e o vínculo estão implementados. A aplicação financeira do cupom no checkout ainda depende do futuro fluxo de venda/pagamento.
 
-### 2. Catálogo APROVA
+### 2. Dados para pagamento
+
+Componente:
+
+- `apps/web/src/components/partner-payment-card.tsx`
+
+A área do parceiro mostra um cartão próprio para recebimentos do APROVA com:
+
+- titular do PIX;
+- chave PIX oficial;
+- botão `Copiar chave PIX`;
+- botão `Copiar instruções`;
+- valor padrão de R$ 150,00;
+- valor de R$ 135,00 com cupom de 10%;
+- aviso para envio do comprovante;
+- reforço de que as 48h de pedidos sob encomenda começam a partir do envio do comprovante;
+- aviso separado de que cartão via Asaas está planejado, mas ainda não pode ser oferecido.
+
+A interface também deixa explícito que a chave PIX do APROVA não é a mesma chave PIX opcional cadastrada no perfil do parceiro.
+
+### 3. Catálogo APROVA
 
 O catálogo é somente leitura e deriva automaticamente de módulos ativos que possuam ao menos um curso publicado. Não existe tabela comercial duplicada.
 
@@ -63,7 +105,7 @@ O catálogo é somente leitura e deriva automaticamente de módulos ativos que p
 - cargo fora do catálogo: pode ser oferecido **sob encomenda**;
 - prazo obrigatório informado ao cliente: **até 48h contadas a partir do envio do comprovante de pagamento**.
 
-### 3. Guia comercial do Edital nº 001/2026 — Trindade/PE
+### 4. Guia comercial do Edital nº 001/2026 — Trindade/PE
 
 Foi compilado um guia baseado no edital oficial do Município de Trindade/PE.
 
@@ -87,7 +129,7 @@ Arquivos de dados:
 - `apps/web/src/data/trindade-2026-medio.ts`
 - `apps/web/src/data/trindade-2026-edital.ts`
 
-### 4. Material de divulgação e compartilhamento rápido
+### 5. Material de divulgação e compartilhamento rápido
 
 Cada cargo possui:
 
@@ -104,13 +146,15 @@ O texto compartilhado inclui cargo, remuneração, vagas, jornada, requisito, pr
 
 Para cursos sob encomenda, o texto comercial informa expressamente que as até 48h são contadas **a partir do envio do comprovante de pagamento**.
 
-### 5. Apresentação detalhada das funcionalidades do APROVA
+### 6. Apresentação detalhada das funcionalidades do APROVA
 
 Componente:
 
 - `apps/web/src/components/partner-product-features.tsx`
 
 Possui `Copiar apresentação completa` e `Compartilhar`.
+
+A apresentação completa já inclui as instruções atuais de pagamento via PIX, de modo que o parceiro possa compartilhar produto, preço, desconto, prazo e dados de pagamento em uma única mensagem.
 
 #### Conteúdo e organização
 
@@ -169,11 +213,12 @@ Possui `Copiar apresentação completa` e `Compartilhar`.
 - acesso até **31 de dezembro do ano correspondente ao concurso**;
 - preço atual de R$ 150,00;
 - R$ 135,00 com cupom de 10%, quando aplicável;
+- pagamento atual via PIX direto para o APROVA;
 - pronta entrega quando publicado;
 - sob encomenda em até 48h a partir do envio do comprovante;
 - ausência de promessa de aprovação.
 
-### 6. FAQ do comprador
+### 7. FAQ do comprador
 
 Componente:
 
@@ -181,15 +226,15 @@ Componente:
 
 Categorias: `Valores`, `Como funciona`, `Acesso` e `Disponibilidade`, com botão `Copiar resposta`.
 
-O FAQ cobre preço, desconto, produto recebido, ausência de videoaula, ausência de downloads obrigatórios, relação com edital, questões, ausência de garantia de aprovação, acesso pelo celular, **prazo de acesso até 31 de dezembro do ano do concurso**, pronta entrega, sob encomenda, início da contagem das 48h e referência às fontes oficiais.
+O FAQ cobre preço, desconto, forma de pagamento via PIX, titular/chave, situação ainda indisponível do cartão, produto recebido, ausência de videoaula, ausência de downloads obrigatórios, relação com edital, questões, ausência de garantia de aprovação, acesso pelo celular, **prazo de acesso até 31 de dezembro do ano do concurso**, pronta entrega, sob encomenda, início da contagem das 48h e referência às fontes oficiais.
 
-### 7. Pendentes e deferidos
+### 8. Pendentes e deferidos
 
 O parceiro visualiza suas indicações separadas entre `PENDENTE` e `DEFERIDO`.
 
 Ainda falta implementar o fluxo administrativo para criar a indicação e efetuar a transição `PENDENTE → DEFERIDO`.
 
-### 8. Regras do programa
+### 9. Regras do programa
 
 O painel reforça:
 
@@ -197,9 +242,29 @@ O painel reforça:
 - cargo fora do catálogo deve ser apresentado como sob encomenda;
 - as 48h começam no envio do comprovante;
 - cupom pessoal de 10% sem alteração pelo parceiro;
+- pagamentos atuais de clientes devem usar a chave PIX oficial do APROVA;
+- a chave PIX do perfil do parceiro não deve ser usada para receber venda de cliente;
+- cartão não deve ser oferecido enquanto o checkout não estiver oficialmente ativo;
 - não prometer resultado em concurso;
 - não inventar benefícios/condições;
 - usar materiais oficiais como referência.
+
+## Cartão de crédito — plano de integração
+
+O cartão será implementado somente depois que a conta Asaas estiver criada e pronta para integração.
+
+Arquitetura planejada:
+
+1. cliente escolhe cartão no APROVA;
+2. APROVA cria ou obtém uma cobrança/link de checkout hospedado do Asaas;
+3. cliente informa os dados do cartão diretamente no ambiente seguro do intermediador;
+4. o APROVA não armazena número do cartão, validade ou CVV;
+5. confirmação financeira chega ao backend por webhook;
+6. backend confere cobrança, valor, curso e cupom/parceiro;
+7. pagamento aprovado registra a venda e poderá liberar o acesso automaticamente;
+8. eventos duplicados devem ser tratados de forma idempotente.
+
+Nenhuma chave de API do Asaas deve ser salva no repositório. Quando essa etapa começar, as credenciais devem ser cadastradas como secret/variável protegida do Cloud Run. Antes de produção, a integração deve ser validada em sandbox.
 
 ## Termos, privacidade e aceite versionado
 
@@ -248,7 +313,7 @@ Pontos ainda pendentes antes de considerar os documentos definitivos:
 - identificação jurídica completa do responsável/controlador (razão social ou responsável, CNPJ/CPF quando aplicável, endereço/canal formal);
 - canal formal de privacidade/LGPD e suporte;
 - política comercial final de cancelamento/reembolso;
-- formas de pagamento e eventual checkout;
+- integração futura do cartão/checkout;
 - regra de dispositivos/uso simultâneo, se houver limitação;
 - política final de atualização após retificação do edital.
 
@@ -277,12 +342,14 @@ Endpoints:
 
 1. fechar o ciclo de indicação `PENDENTE → DEFERIDO` no admin;
 2. revisar juridicamente os documentos v1.0;
-3. concluir política de pagamento/reembolso;
+3. concluir política de cancelamento/reembolso;
 4. definir regra de dispositivos/uso simultâneo, se houver;
-5. futuramente integrar checkout/cupom à atribuição automática da venda ao parceiro.
+5. criar conta Asaas e, somente depois, implementar sandbox + checkout hospedado + webhook;
+6. futuramente integrar checkout/cupom à atribuição automática da venda ao parceiro.
 
 ## Fora do escopo atual
 
+- cartão ativo antes da criação/configuração da conta Asaas;
 - checkout e aplicação financeira automática do cupom;
 - comissão/extrato financeiro;
 - pagamento ao parceiro;
@@ -292,4 +359,4 @@ Endpoints:
 
 ## Última atualização
 
-13/09/2026 — prazo comercial de acesso definido: o preparatório permanece disponível até 31 de dezembro do ano correspondente ao concurso; para Trindade/PE 2026, até 31/12/2026. Regra propagada para FAQ, material detalhado de divulgação e minutas dos Termos de Uso/Parceiro. Mantidos preço padrão de R$ 150,00, cupom de 10% e sob encomenda em até 48 horas contadas do envio do comprovante. Nenhum deploy/migration de produção foi autorizado.
+13/09/2026 — pagamento do MVP consolidado em PIX direto para o APROVA, com configuração comercial central, cartão `Dados para pagamento` na área do parceiro, botões para copiar chave/instruções e FAQ/material comercial atualizados. A chave do APROVA permanece separada da chave PIX opcional de cada parceiro. Cartão está documentado como integração futura via Asaas e não pode ser oferecido enquanto o checkout não estiver ativo. Mantidos preço padrão de R$ 150,00, cupom de 10%, acesso até o fim do ano do concurso e sob encomenda em até 48 horas contadas do envio do comprovante. Nenhum deploy/migration de produção foi autorizado.
