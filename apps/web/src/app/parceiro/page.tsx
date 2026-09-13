@@ -8,6 +8,7 @@ import { LoadingScreen } from "@/components/loading-screen";
 import { PartnerBuyerFAQ } from "@/components/partner-buyer-faq";
 import { PartnerContestGuide } from "@/components/partner-contest-guide";
 import { PartnerCouponCard } from "@/components/partner-coupon-card";
+import { PartnerProductFeatures } from "@/components/partner-product-features";
 import { useAuth } from "@/components/auth-provider";
 import { apiFetch } from "@/lib/api";
 
@@ -41,8 +42,8 @@ type CatalogItem = {
 
 const partnerRules = [
   "Cargos exibidos no catálogo estão disponíveis a pronta entrega.",
-  "Se o potencial cliente quiser estudar para um cargo que ainda não esteja disponível, informe que o APROVA pode preparar o curso sob encomenda, com disponibilização em até 48 horas após a confirmação do pagamento.",
-  "Nunca apresente um cargo ainda não disponível como pronta entrega; nesses casos, destaque claramente o prazo de até 48 horas após a confirmação do pagamento.",
+  "Se o potencial cliente quiser estudar para um cargo que ainda não esteja disponível, informe que o APROVA pode preparar o curso sob encomenda, com disponibilização em até 48 horas contadas a partir do envio do comprovante de pagamento.",
+  "Nunca apresente um cargo ainda não disponível como pronta entrega; nesses casos, destaque claramente o prazo de até 48 horas contado a partir do envio do comprovante de pagamento.",
   "Use as informações, o guia do edital e os materiais oficiais do APROVA como referência da oferta.",
   "O cupom pessoal do parceiro concede 10% de desconto ao cliente e deve ser usado sem alteração do percentual.",
   "Não prometa aprovação, classificação, nomeação ou qualquer resultado em concurso.",
@@ -140,7 +141,7 @@ export default function PartnerPage() {
 
               <div className="rounded-xl border border-blue-500/30 bg-blue-500/5 p-4">
                 <strong className="text-sm text-blue-800 dark:text-blue-200">Cargo ainda não disponível?</strong>
-                <p className="mt-1 text-sm leading-6 opacity-80">O parceiro pode oferecer o preparatório sob encomenda. O prazo informado ao cliente deve ser de <strong>até 48 horas após a confirmação do pagamento</strong>.</p>
+                <p className="mt-1 text-sm leading-6 opacity-80">O parceiro pode oferecer o preparatório sob encomenda. O prazo informado ao cliente deve ser de <strong>até 48 horas contadas a partir do envio do comprovante de pagamento</strong>.</p>
               </div>
 
               {catalog.length === 0 ? (
@@ -159,6 +160,8 @@ export default function PartnerPage() {
             </section>
 
             <PartnerContestGuide availableCatalogNames={catalog.map((item) => item.name)} />
+
+            <PartnerProductFeatures />
 
             <PartnerBuyerFAQ />
 
