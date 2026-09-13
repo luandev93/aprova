@@ -2,9 +2,7 @@
 
 import { useMemo, useState } from "react";
 
-const BASE_PRICE = 150;
-const PARTNER_DISCOUNT_PERCENT = 10;
-const DISCOUNTED_PRICE = BASE_PRICE * (1 - PARTNER_DISCOUNT_PERCENT / 100);
+import { commercialConfig, discountedPrice, formatBRL } from "@/data/commercial-config";
 
 type FAQCategory = "VALORES" | "PRODUTO" | "ACESSO" | "ENTREGA";
 
@@ -25,17 +23,27 @@ const faqItems: FAQItem[] = [
   {
     category: "VALORES",
     question: "Quanto custa o preparatório APROVA?",
-    answer: `O valor padrão do preparatório é R$ ${BASE_PRICE.toFixed(2).replace(".", ",")}.`,
+    answer: `O valor padrão do preparatório é ${formatBRL(commercialConfig.basePrice)}.`,
   },
   {
     category: "VALORES",
     question: "Tem desconto?",
-    answer: `Sim. Comprando com o cupom pessoal de um parceiro APROVA, o cliente recebe ${PARTNER_DISCOUNT_PERCENT}% de desconto. O valor passa de R$ ${BASE_PRICE.toFixed(2).replace(".", ",")} para R$ ${DISCOUNTED_PRICE.toFixed(2).replace(".", ",")}.`,
+    answer: `Sim. Comprando com o cupom pessoal de um parceiro APROVA, o cliente recebe ${commercialConfig.partnerDiscountPercent}% de desconto. O valor passa de ${formatBRL(commercialConfig.basePrice)} para ${formatBRL(discountedPrice)}.`,
   },
   {
     category: "VALORES",
     question: "O cupom pode ser usado em qualquer preparatório?",
-    answer: "O cupom pessoal do parceiro concede 10% de desconto nas ofertas em que o APROVA autorizar seu uso. O parceiro não pode alterar o percentual ou criar descontos adicionais por conta própria.",
+    answer: `O cupom pessoal do parceiro concede ${commercialConfig.partnerDiscountPercent}% de desconto nas ofertas em que o APROVA autorizar seu uso. O parceiro não pode alterar o percentual ou criar descontos adicionais por conta própria.`,
+  },
+  {
+    category: "VALORES",
+    question: "Como faço o pagamento?",
+    answer: `Neste momento, o pagamento é feito via PIX diretamente para o APROVA. Titular: ${commercialConfig.pix.holder}. ${commercialConfig.pix.keyType}: ${commercialConfig.pix.key}. Depois do pagamento, envie o comprovante.`,
+  },
+  {
+    category: "VALORES",
+    question: "Posso pagar com cartão de crédito?",
+    answer: `Ainda não. A integração de cartão está planejada via ${commercialConfig.card.provider}, mas só deve ser oferecida quando o checkout estiver oficialmente ativo no APROVA.`,
   },
   {
     category: "PRODUTO",
@@ -80,7 +88,7 @@ const faqItems: FAQItem[] = [
   {
     category: "ACESSO",
     question: "Até quando tenho acesso ao preparatório?",
-    answer: "O acesso ao preparatório fica disponível até 31 de dezembro do ano correspondente ao concurso. Para o Concurso de Trindade/PE 2026, o acesso vai até 31/12/2026.",
+    answer: `O acesso ao preparatório fica disponível até 31 de dezembro do ano correspondente ao concurso. Para o Concurso de Trindade/PE 2026, o acesso vai até ${commercialConfig.access.trindade2026}.`,
   },
   {
     category: "ENTREGA",
@@ -133,11 +141,11 @@ export function PartnerBuyerFAQ() {
         <div className="mt-2 flex flex-wrap items-end gap-x-6 gap-y-2">
           <div>
             <span className="block text-xs opacity-55">Valor padrão</span>
-            <strong className="text-2xl">R$ 150,00</strong>
+            <strong className="text-2xl">{formatBRL(commercialConfig.basePrice)}</strong>
           </div>
           <div>
-            <span className="block text-xs opacity-55">Com cupom do parceiro — 10% OFF</span>
-            <strong className="text-2xl text-blue-700 dark:text-blue-300">R$ 135,00</strong>
+            <span className="block text-xs opacity-55">Com cupom do parceiro — {commercialConfig.partnerDiscountPercent}% OFF</span>
+            <strong className="text-2xl text-blue-700 dark:text-blue-300">{formatBRL(discountedPrice)}</strong>
           </div>
         </div>
       </div>
