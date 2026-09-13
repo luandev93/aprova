@@ -355,8 +355,6 @@ Conteúdo mínimo:
 - privacidade;
 - propriedade intelectual e uso da conta.
 
-**Não esconder cláusulas relevantes em letras miúdas.** Direitos do consumidor, duração do acesso, cancelamento e limitações relevantes devem ser legíveis e acessíveis. A tela pode ser minimalista com resumo + texto integral, mas o aceite precisa ser informado e inequívoco.
-
 ## Termos do parceiro
 
 Antes de usar o Painel do Parceiro, o parceiro deve aceitar Termos do Programa de Parceiros APROVA, versionados e registrados.
