@@ -95,6 +95,12 @@ Cada cargo do guia possui ações comerciais próprias:
 - `WhatsApp`;
 - `Compartilhar` usando o compartilhamento nativo do aparelho quando disponível.
 
+A apresentação oficial do produto no material comercial é:
+
+> **Trilha de estudos 100% digital, baseada no edital, com aulas pragmáticas e questões relacionadas aos temas mais recorrentes em provas. Todo o conteúdo é acessado diretamente pela plataforma, sem videoaulas e sem necessidade de downloads.**
+
+Essa descrição também aparece visualmente no guia do parceiro e é inserida automaticamente no texto gerado para compartilhamento.
+
 O texto compartilhado inclui automaticamente:
 
 - nome do concurso e cargo;
@@ -103,6 +109,8 @@ O texto compartilhado inclui automaticamente:
 - jornada;
 - requisito principal;
 - prova e taxa de inscrição;
+- apresentação do APROVA como trilha de estudos **100% digital**;
+- informação expressa de que o conteúdo é acessado pela plataforma, **sem videoaulas e sem downloads**;
 - situação do preparatório: pronta entrega ou sob encomenda em até 48h após pagamento;
 - cupom pessoal de 10%, quando já gerado;
 - link da página oficial do edital/inscrição.
@@ -164,4 +172,4 @@ O próximo passo lógico é fechar o ciclo comercial da indicação:
 
 ## Última atualização
 
-13/09/2026 — área do parceiro ampliada com cupom pessoal de 10%, catálogo a pronta entrega, regra de 48h para cursos sob encomenda e guia comercial pesquisável dos 43 cargos do Edital nº 001/2026 de Trindade/PE, com filtros, detalhes oficiais e compartilhamento rápido por cargo.
+13/09/2026 — material comercial reforçado com a apresentação oficial do APROVA como trilha de estudos 100% digital, baseada no edital, com aulas pragmáticas e questões dos temas mais recorrentes, acessada diretamente pela plataforma, sem videoaulas e sem downloads. Mantidos cupom pessoal de 10%, catálogo a pronta entrega, regra de 48h para cursos sob encomenda e guia pesquisável dos 43 cargos do Edital nº 001/2026.
