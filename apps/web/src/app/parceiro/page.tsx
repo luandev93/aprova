@@ -5,6 +5,7 @@ import type { User } from "firebase/auth";
 
 import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
+import { PartnerCouponCard } from "@/components/partner-coupon-card";
 import { useAuth } from "@/components/auth-provider";
 import { apiFetch } from "@/lib/api";
 
@@ -152,6 +153,8 @@ export default function PartnerPage() {
 
         {dashboard && (
           <>
+            <PartnerCouponCard />
+
             <section className="space-y-3">
               <div className="flex items-end justify-between gap-4">
                 <div>
