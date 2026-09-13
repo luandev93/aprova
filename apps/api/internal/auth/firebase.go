@@ -81,8 +81,8 @@ func (v *Verifier) Middleware(next http.Handler) http.Handler {
 }
 
 // CreateUser provisions a new Firebase Auth account with the given email and
-// password (used by the admin panel to onboard a student before their first
-// login) and returns its Firebase UID.
+// password and returns its Firebase UID. Passwords are owned by Firebase and
+// are never persisted in the APROVA database.
 func (v *Verifier) CreateUser(ctx context.Context, email, password string) (string, error) {
 	params := (&auth.UserToCreate{}).Email(email).Password(password).EmailVerified(false)
 	created, err := v.client.CreateUser(ctx, params)
@@ -90,6 +90,23 @@ func (v *Verifier) CreateUser(ctx context.Context, email, password string) (stri
 		return "", err
 	}
 	return created.UID, nil
+}
+
+// UpdateUserCredentials changes the Firebase login e-mail and, when provided,
+// the password. The APROVA database never receives or stores the password.
+func (v *Verifier) UpdateUserCredentials(ctx context.Context, uid, email, password string) error {
+	params := (&auth.UserToUpdate{}).Email(email)
+	if password != "" {
+		params.Password(password)
+	}
+	_, err := v.client.UpdateUser(ctx, uid, params)
+	return err
+}
+
+// DeleteUser removes an Auth account. It is used as compensation when
+// provisioning succeeds in Firebase but the matching APROVA transaction fails.
+func (v *Verifier) DeleteUser(ctx context.Context, uid string) error {
+	return v.client.DeleteUser(ctx, uid)
 }
 
 // UserFromContext returns the authenticated user attached by Middleware.
