@@ -44,6 +44,11 @@ type partnerReferral struct {
 	DeferredAt    *time.Time `json:"deferred_at"`
 }
 
+type partnerReferralInput struct {
+	ReferredName  string `json:"referred_name"`
+	ReferredPhone string `json:"referred_phone"`
+}
+
 type partnerDashboard struct {
 	Partner  partnerRecord     `json:"partner"`
 	Pending  []partnerReferral `json:"pending"`
@@ -72,6 +77,19 @@ func normalizePartnerInput(input partnerInput, requirePassword bool) (partnerInp
 	default:
 		return input, ""
 	}
+}
+
+func scanPartnerReferral(row pgx.Row) (partnerReferral, error) {
+	var referral partnerReferral
+	err := row.Scan(
+		&referral.ID,
+		&referral.ReferredName,
+		&referral.ReferredPhone,
+		&referral.Status,
+		&referral.CreatedAt,
+		&referral.DeferredAt,
+	)
+	return referral, err
 }
 
 func adminPartnersRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
@@ -282,6 +300,119 @@ func adminPartnersRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router
 			return
 		}
 		writeJSON(w, http.StatusOK, p)
+	})
+
+	r.Get("/{partnerID}/referrals", func(w http.ResponseWriter, r *http.Request) {
+		partnerID, err := uuid.Parse(chi.URLParam(r, "partnerID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid partner id")
+			return
+		}
+
+		var exists bool
+		if err := pool.QueryRow(r.Context(), `SELECT EXISTS (SELECT 1 FROM partners WHERE id = $1)`, partnerID).Scan(&exists); err != nil {
+			writeError(w, http.StatusInternalServerError, "check partner")
+			return
+		}
+		if !exists {
+			writeError(w, http.StatusNotFound, "partner not found")
+			return
+		}
+
+		rows, err := pool.Query(r.Context(), `
+			SELECT id, referred_name, referred_phone, status, created_at, deferred_at
+			FROM partner_referrals
+			WHERE partner_id = $1
+			ORDER BY created_at DESC
+		`, partnerID)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "list partner referrals")
+			return
+		}
+		defer rows.Close()
+
+		referrals := make([]partnerReferral, 0)
+		for rows.Next() {
+			var referral partnerReferral
+			if err := rows.Scan(&referral.ID, &referral.ReferredName, &referral.ReferredPhone, &referral.Status, &referral.CreatedAt, &referral.DeferredAt); err != nil {
+				writeError(w, http.StatusInternalServerError, "decode partner referrals")
+				return
+			}
+			referrals = append(referrals, referral)
+		}
+		if err := rows.Err(); err != nil {
+			writeError(w, http.StatusInternalServerError, "iterate partner referrals")
+			return
+		}
+		writeJSON(w, http.StatusOK, referrals)
+	})
+
+	r.Post("/{partnerID}/referrals", func(w http.ResponseWriter, r *http.Request) {
+		partnerID, err := uuid.Parse(chi.URLParam(r, "partnerID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid partner id")
+			return
+		}
+
+		var input partnerReferralInput
+		if err := decodeJSON(r, &input); err != nil {
+			writeError(w, http.StatusBadRequest, "invalid body")
+			return
+		}
+		input.ReferredName = strings.TrimSpace(input.ReferredName)
+		input.ReferredPhone = strings.TrimSpace(input.ReferredPhone)
+		if input.ReferredName == "" {
+			writeError(w, http.StatusBadRequest, "referred_name is required")
+			return
+		}
+
+		referral, err := scanPartnerReferral(pool.QueryRow(r.Context(), `
+			INSERT INTO partner_referrals (partner_id, referred_name, referred_phone)
+			SELECT id, $2, NULLIF($3, '')
+			FROM partners
+			WHERE id = $1
+			RETURNING id, referred_name, referred_phone, status, created_at, deferred_at
+		`, partnerID, input.ReferredName, input.ReferredPhone))
+		if err != nil {
+			if err == pgx.ErrNoRows {
+				writeError(w, http.StatusNotFound, "partner not found")
+				return
+			}
+			writeError(w, http.StatusInternalServerError, "create partner referral")
+			return
+		}
+		writeJSON(w, http.StatusCreated, referral)
+	})
+
+	r.Post("/{partnerID}/referrals/{referralID}/defer", func(w http.ResponseWriter, r *http.Request) {
+		partnerID, err := uuid.Parse(chi.URLParam(r, "partnerID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid partner id")
+			return
+		}
+		referralID, err := uuid.Parse(chi.URLParam(r, "referralID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid referral id")
+			return
+		}
+
+		referral, err := scanPartnerReferral(pool.QueryRow(r.Context(), `
+			UPDATE partner_referrals
+			SET status = 'DEFERIDO',
+			    deferred_at = COALESCE(deferred_at, now()),
+			    updated_at = now()
+			WHERE id = $1 AND partner_id = $2
+			RETURNING id, referred_name, referred_phone, status, created_at, deferred_at
+		`, referralID, partnerID))
+		if err != nil {
+			if err == pgx.ErrNoRows {
+				writeError(w, http.StatusNotFound, "referral not found")
+				return
+			}
+			writeError(w, http.StatusInternalServerError, "defer partner referral")
+			return
+		}
+		writeJSON(w, http.StatusOK, referral)
 	})
 
 	return r
