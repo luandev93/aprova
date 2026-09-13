@@ -24,10 +24,6 @@ function TopClock() {
   const [now, setNow] = useState<Date | null>(null);
 
   useEffect(() => {
-    // The server can't know the client's clock, so `now` starts null and is
-    // set here — a deliberate second render, not the derived-state pattern
-    // this lint rule otherwise catches, and the only way to avoid a
-    // hydration mismatch on a value the server can't produce.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setNow(new Date());
     const id = window.setInterval(() => setNow(new Date()), 1000);
@@ -47,12 +43,9 @@ export function AppShell({ user, children }: { user: User; children: React.React
   const [collapsed, setCollapsed] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
+  const [isPartner, setIsPartner] = useState(false);
   const isAdmin = (user.email ?? "").toLowerCase() === adminEmail.toLowerCase();
 
-  // The sidebar chip only shows initials by default — fetch the student's
-  // uploaded photo (if any) so it actually reflects what they set on
-  // /perfil, same as the picture shown there. A 404 (no photo uploaded)
-  // is expected and just keeps the initials fallback.
   useEffect(() => {
     let objectUrl: string | null = null;
     apiFetch("/api/student/avatar")
@@ -69,18 +62,25 @@ export function AppShell({ user, children }: { user: User; children: React.React
   }, []);
 
   useEffect(() => {
-    // localStorage doesn't exist during SSR, so the server always renders
-    // collapsed=false; reading it here (rather than a lazy useState
-    // initializer) is what keeps that first client render matching the
-    // server's HTML instead of mismatching on hydration.
+    let active = true;
+    apiFetch("/api/partner/me")
+      .then((response) => {
+        if (active) setIsPartner(response.ok);
+      })
+      .catch(() => {
+        if (active) setIsPartner(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  useEffect(() => {
     const stored = window.localStorage.getItem("aprova-sidebar-collapsed");
     // eslint-disable-next-line react-hooks/set-state-in-effect
     if (stored === "true") setCollapsed(true);
   }, []);
 
-  // Close the mobile menu whenever the route changes, adjusted during
-  // render (React's documented pattern) instead of an effect, so it lands
-  // in the same commit as the navigation.
   const [renderedPathname, setRenderedPathname] = useState(pathname);
   if (pathname !== renderedPathname) {
     setRenderedPathname(pathname);
@@ -116,6 +116,10 @@ export function AppShell({ user, children }: { user: User; children: React.React
     });
   }
 
+  const visibleNav = isPartner
+    ? [...nav, { href: "/parceiro", label: "Parceiro APROVA", icon: UserIcon }]
+    : nav;
+
   return (
     <div className="app-shell">
       <header className="topbar">
@@ -149,7 +153,7 @@ export function AppShell({ user, children }: { user: User; children: React.React
           <div className="sidebar-user">
             <div className="avatar avatar-small">
               {avatarUrl ? (
-                // eslint-disable-next-line @next/next/no-img-element -- object URL from a fetched blob, not a static/remote asset next/image can optimize
+                // eslint-disable-next-line @next/next/no-img-element
                 <img src={avatarUrl} alt="" style={{ width: "100%", height: "100%", borderRadius: "50%", objectFit: "cover" }} />
               ) : (
                 (user.email?.[0] ?? "A").toUpperCase()
@@ -159,7 +163,7 @@ export function AppShell({ user, children }: { user: User; children: React.React
           </div>
 
           <nav className="side-nav" aria-label="Navegação principal">
-            {nav.map(({ href, label, icon: Icon }) => {
+            {visibleNav.map(({ href, label, icon: Icon }) => {
               const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
               return <Link key={href} href={href} onClick={() => setMobileOpen(false)} className={active ? "side-link active" : "side-link"} title={collapsed ? label : undefined}><Icon size={20}/><span>{label}</span></Link>;
             })}
