@@ -675,3 +675,107 @@ Não repita:
 Documentos relacionados: `docs/content-import.md` (schema v3 e uso do importador),
 `docs/question-expansion-30pct-plan.md` (plano da expansão),
 `docs/app-handoff.md`, `docs/infra-handoff.md`, e os handoffs por curso em `docs/`.
+
+---
+
+## 14. Canal desafio (questões novas só no simulado, sem reimportar o curso)
+
+Todos os canais das seções 2-3 e 9 acabam no manifesto schema v3, que só chega ao banco
+por `content-import`. Esse importador só sabe duas coisas: criar um curso do zero, ou
+`-replace` — que executa `DELETE FROM courses WHERE id = ...`, e por `ON DELETE CASCADE`
+apaga junto todo o histórico do aluno naquele curso (`student_answers`,
+`mock_exam_questions`, conclusão de aula — seção 10.1). Para os seis cursos, hoje já
+todos publicados e com alunos reais, isso torna `-replace` caro demais só para
+acrescentar questão nova.
+
+O canal **desafio**, em `content/desafio-simulado/<curso>.json`, resolve isso indo direto
+ao banco sem passar pelo manifesto:
+
+- `apps/api/internal/contentimport/challenge.go` (`ImportChallengeQuestions`) só faz
+  `INSERT` em `questions`/`question_options` num curso **já importado**. Nunca cria ou
+  apaga `courses`/`subjects`/`lessons`/`lesson_questions`, nunca toca questão existente.
+  Reexecução é segura: questão com o mesmo enunciado na mesma disciplina é pulada.
+- A questão nova **não** recebe linha em `lesson_questions` — de propósito. A tela de
+  aula (`course_study.go`) exige esse vínculo para mostrar uma questão; o simulado
+  (`mock_exams.go`, `selectRandomQuestionIDs`) sorteia direto por `subject_id`, sem
+  passar por `lesson_questions`. Resultado: a questão nova é invisível na aula e só
+  aparece no simulado.
+- CLI: `apps/api/cmd/insert-challenge-questions` (`-file`, `-dry-run`, `-database-url`,
+  `-timeout`, mesmo padrão do `content-import`).
+
+Formato do arquivo (um por curso, `course_slug` + `batches` por disciplina):
+
+```json
+{
+  "course_slug": "farmaceutico-trindade-pe-2026",
+  "batches": [
+    {
+      "subject_title": "Saúde Pública",
+      "questions": [
+        {
+          "statement": "...",
+          "options": [
+            {"position": 1, "body": "...", "is_correct": false},
+            {"position": 2, "body": "...", "is_correct": true},
+            {"position": 3, "body": "...", "is_correct": false},
+            {"position": 4, "body": "...", "is_correct": false},
+            {"position": 5, "body": "...", "is_correct": false}
+          ],
+          "explanation": "...",
+          "difficulty": "DIFICIL"
+        }
+      ]
+    }
+  ]
+}
+```
+
+`subject_title` precisa bater exatamente com uma disciplina já existente no curso —
+o importador só lê, nunca cria disciplina. `topic_hint` por questão é aceito no arquivo
+mas ignorado no import (é só anotação editorial de qual aula inspirou a questão).
+
+### Levar à produção
+
+Mesmo cuidado de sempre — snapshot antes, túnel IAP, conferir contagem antes/depois
+(seção 10), mas sem `-replace` e sem risco ao histórico do aluno:
+
+```bash
+cd ~/aprova/apps/api
+for f in acs agente-endemias enfermeiro farmaceutico professor-i-anos-iniciais tecnico-enfermagem; do
+  echo "########## $f ##########"
+  go run ./cmd/insert-challenge-questions -file ../../content/desafio-simulado/${f}-trindade-pe-2026.json
+done
+```
+
+### Lote de 2026-09: 1.000 questões DIFICIL, uma por curso
+
+Primeira aplicação do canal: 1.000 questões inéditas, todas `DIFICIL`, escritas já
+calibradas pelo padrão IGEDUC e sem os dois vícios das seções 8/11 (gabarito
+pré-sorteado e balanceado por disciplina antes da redação; as 5 alternativas de cada
+questão escritas com comprimento comparável entre si) — nascem corrigidas, em vez de
+precisar de correção depois.
+
+Distribuição por curso (peso 20/20/30/30 dentro de cada um, seguindo a grade oficial de
+cada edital):
+
+| Curso | Novas | Total antes | Total depois |
+|---|---:|---:|---:|
+| ACS | 90 | 1039 | 1129 |
+| Agente de Combate às Endemias | 190 | 832 | 1022 |
+| Enfermeiro | 90 | 1003 | 1093 |
+| Farmacêutico | 260 | 624 | **884 — ainda abaixo de 1.000** |
+| Professor I | 130 | 922 | 1052 |
+| Técnico de Enfermagem | 240 | 767 | 1007 |
+
+A distribuição de 1.000 seguiu pesos proporcionais entre cursos, não o cálculo de
+"quanto falta para 1.000" de cada um — por isso o Farmacêutico, que tinha o maior
+déficit (624, precisava de 376), recebeu 260 e ficou 116 questões abaixo da marca.
+Os outros cinco cruzaram 1.000. Fica como pendência: um lote extra de ~116 questões
+para o Farmacêutico, mesmo canal, fecharia isso.
+
+Verificado nas 1.000: 0 erros de schema, gabarito geral A=202/B=203/C=197/D=199/E=199
+(alvo teórico 200 cada), enunciado médio 439 caracteres (92% acima de 300, 79% acima de
+400 — dentro do padrão medido em `docs/igeduc-question-calibration.md`). Ressalva
+conhecida: no lote do Técnico de Enfermagem, 169 das 240 questões ficaram abaixo dos 400
+caracteres-alvo (a maioria 230-380) — não viola nenhuma das travas de vício, é só uma
+extensão de enunciado mais curta que o ideal.
