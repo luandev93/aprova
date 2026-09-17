@@ -43,10 +43,29 @@ type ReorderStats struct {
 	SubjectsSkipped []string
 }
 
-type existingOption struct {
+type existingOptionRow struct {
 	id        uuid.UUID
+	body      string
 	position  int32
 	isCorrect bool
+}
+
+func loadOptions(ctx context.Context, tx pgx.Tx, questionID uuid.UUID) ([]existingOptionRow, error) {
+	rows, err := tx.Query(ctx, `SELECT id, body, position, is_correct FROM question_options WHERE question_id = $1`, questionID)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+
+	var result []existingOptionRow
+	for rows.Next() {
+		var row existingOptionRow
+		if err := rows.Scan(&row.id, &row.body, &row.position, &row.isCorrect); err != nil {
+			return nil, fmt.Errorf("scan option: %w", err)
+		}
+		result = append(result, row)
+	}
+	return result, rows.Err()
 }
 
 // ReorderAnswerKey requires schema v2 or v3 manifests (questions live inside
@@ -107,11 +126,11 @@ func reorderQuestion(ctx context.Context, tx pgx.Tx, subjectID uuid.UUID, subjec
 	// baseline questions share a generic prompt ("Assinale a alternativa
 	// correta:") across unrelated questions (see
 	// docs/content-authoring-handoff.md, seção 6, "antipadrão real"). Fetch
-	// every candidate with that statement and disambiguate by comparing the
-	// five alternative bodies as a set: only the candidate whose options are
-	// exactly the manifest's five bodies is the real match. This never
-	// creates or renames anything — a question that fails to resolve this
-	// way just aborts the run for manual review instead of guessing.
+	// every candidate with that statement; only when there's more than one do
+	// we need to disambiguate, by comparing the five alternative bodies as a
+	// set. This never creates or renames anything — a question that fails to
+	// resolve this way just aborts the run for manual review instead of
+	// guessing.
 	candidateRows, err := tx.Query(ctx, `SELECT id FROM questions WHERE subject_id = $1 AND statement = $2`, subjectID, question.Statement)
 	if err != nil {
 		return fmt.Errorf("subject %q: look up question %q: %w", subjectTitle, truncate(question.Statement, 80), err)
@@ -134,71 +153,100 @@ func reorderQuestion(ctx context.Context, tx pgx.Tx, subjectID uuid.UUID, subjec
 			subjectTitle, truncate(question.Statement, 80))
 	}
 
-	wantBodies := make(map[string]bool, len(question.Options))
-	for _, option := range question.Options {
-		wantBodies[option.Body] = true
-	}
-
 	var questionID uuid.UUID
-	var existing map[string]existingOption // body -> row, for the single matched candidate
-	matches := 0
-	for _, candidateID := range candidateIDs {
-		rows, err := tx.Query(ctx, `SELECT id, body, position, is_correct FROM question_options WHERE question_id = $1`, candidateID)
+	var existingRows []existingOptionRow // full rows for the single matched candidate, in DB order
+	if len(candidateIDs) == 1 {
+		questionID = candidateIDs[0]
+		existingRows, err = loadOptions(ctx, tx, questionID)
 		if err != nil {
-			return fmt.Errorf("load options for candidate question: %w", err)
+			return fmt.Errorf("load options for question %q: %w", truncate(question.Statement, 80), err)
 		}
-		candidateOptions := map[string]existingOption{}
-		for rows.Next() {
-			var id uuid.UUID
-			var body string
-			var opt existingOption
-			if err := rows.Scan(&id, &body, &opt.position, &opt.isCorrect); err != nil {
-				rows.Close()
-				return fmt.Errorf("scan option: %w", err)
+	} else {
+		wantBodies := make(map[string]bool, len(question.Options))
+		for _, option := range question.Options {
+			wantBodies[option.Body] = true
+		}
+		matches := 0
+		for _, candidateID := range candidateIDs {
+			rows, err := loadOptions(ctx, tx, candidateID)
+			if err != nil {
+				return fmt.Errorf("load options for candidate question: %w", err)
 			}
-			opt.id = id
-			candidateOptions[body] = opt
-		}
-		rows.Close()
-		if err := rows.Err(); err != nil {
-			return fmt.Errorf("iterate options: %w", err)
-		}
-
-		if len(candidateOptions) != len(wantBodies) {
-			continue
-		}
-		sameSet := true
-		for body := range wantBodies {
-			if _, ok := candidateOptions[body]; !ok {
-				sameSet = false
-				break
+			candidateBodies := map[string]bool{}
+			for _, row := range rows {
+				candidateBodies[row.body] = true
 			}
+			if len(candidateBodies) != len(wantBodies) {
+				continue
+			}
+			sameSet := true
+			for body := range wantBodies {
+				if !candidateBodies[body] {
+					sameSet = false
+					break
+				}
+			}
+			if !sameSet {
+				continue
+			}
+			matches++
+			questionID = candidateID
+			existingRows = rows
 		}
-		if !sameSet {
-			continue
+		if matches == 0 {
+			return fmt.Errorf("subject %q: question %q — %d candidate(s) share this statement in the database but none has the manifest's five alternative bodies (content drift, not just reorder); refusing to touch this question",
+				subjectTitle, truncate(question.Statement, 80), len(candidateIDs))
 		}
-		matches++
-		questionID = candidateID
-		existing = candidateOptions
+		if matches > 1 {
+			return fmt.Errorf("subject %q: question %q — %d candidates share both this statement and this exact set of alternative bodies; cannot disambiguate safely, refusing to touch any of them",
+				subjectTitle, truncate(question.Statement, 80), matches)
+		}
 	}
 
-	if matches == 0 {
-		return fmt.Errorf("subject %q: question %q — %d candidate(s) share this statement in the database but none has the manifest's five alternative bodies (content drift, not just reorder); refusing to touch this question",
-			subjectTitle, truncate(question.Statement, 80), len(candidateIDs))
-	}
-	if matches > 1 {
-		return fmt.Errorf("subject %q: question %q — %d candidates share both this statement and this exact set of alternative bodies; cannot disambiguate safely, refusing to touch any of them",
-			subjectTitle, truncate(question.Statement, 80), matches)
-	}
-
-	positionOf := map[uuid.UUID]int32{} // option id -> current position, for the attempt remap below
-	for _, opt := range existing {
-		positionOf[opt.id] = opt.position
-	}
-
-	if len(existing) != 5 || len(question.Options) != 5 {
+	if len(existingRows) != 5 || len(question.Options) != 5 {
 		return fmt.Errorf("subject %q: question %q has %d option(s) in the database, manifest has %d — refusing to reorder",
-			subjectTitle, truncate(question.Statement, 80), len(existing), len(question.Options))
+			subjectTitle, truncate(question.Statement, 80), len(existingRows), len(question.Options))
+	}
+
+	stats.QuestionsMatched++
+
+	// Fast path, checked before requiring the five bodies to be pairwise
+	// distinct: if the database already has, position by position, the exact
+	// (body, is_correct) the manifest wants, there is nothing to reorder —
+	// true even for a question whose alternatives are not all unique text
+	// (a pre-existing authoring typo, e.g. two identical wrong alternatives),
+	// as long as it's already sitting in its target order. Only an actual
+	// change requires identifying alternatives by body below.
+	sort.Slice(existingRows, func(i, j int) bool { return existingRows[i].position < existingRows[j].position })
+	manifestByPosition := make([]Option, 5)
+	for _, option := range question.Options {
+		if option.Position < 1 || option.Position > 5 {
+			return fmt.Errorf("subject %q: question %q has an alternative with position %d outside 1-5", subjectTitle, truncate(question.Statement, 80), option.Position)
+		}
+		manifestByPosition[option.Position-1] = option
+	}
+	alreadyExact := true
+	for i, row := range existingRows {
+		want := manifestByPosition[i]
+		if row.position != want.Position || row.body != want.Body || row.isCorrect != want.IsCorrect {
+			alreadyExact = false
+			break
+		}
+	}
+	if alreadyExact {
+		stats.QuestionsUnchanged++
+		return nil
+	}
+
+	existing := map[string]existingOptionRow{} // body -> row; only needed once we know a real reorder is happening
+	positionOf := map[uuid.UUID]int32{}         // option id -> current position, for the attempt remap below
+	for _, row := range existingRows {
+		existing[row.body] = row
+		positionOf[row.id] = row.position
+	}
+	if len(existing) != 5 {
+		return fmt.Errorf("subject %q: question %q has two alternatives with identical text in the database, and its order needs to change — cannot safely tell them apart to reorder; fix the duplicate text by hand first",
+			subjectTitle, truncate(question.Statement, 80))
 	}
 
 	targetPositionByOptionID := map[uuid.UUID]int32{}
@@ -213,20 +261,6 @@ func reorderQuestion(ctx context.Context, tx pgx.Tx, subjectID uuid.UUID, subjec
 				subjectTitle, truncate(question.Statement, 80), truncate(option.Body, 60))
 		}
 		targetPositionByOptionID[row.id] = option.Position
-	}
-
-	stats.QuestionsMatched++
-
-	unchanged := true
-	for id, target := range targetPositionByOptionID {
-		if positionOf[id] != target {
-			unchanged = false
-			break
-		}
-	}
-	if unchanged {
-		stats.QuestionsUnchanged++
-		return nil
 	}
 
 	oldPositionToOptionID := map[int32]uuid.UUID{}

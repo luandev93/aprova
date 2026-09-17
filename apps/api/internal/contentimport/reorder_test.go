@@ -309,3 +309,94 @@ func TestReorderAnswerKeyRejectsContentDrift(t *testing.T) {
 		t.Fatalf("a rejected run must not write anything: A was at %d, got %d", beforeA, afterA)
 	}
 }
+
+// duplicateBodyQuestion mirrors a real production defect found while
+// building this tool: a baseline question in ACS ("Assinale a alternativa
+// que apresenta somente grafias corretas...") has two alternatives with
+// byte-identical text ("órgão, historia, idéia" at two different positions),
+// a pre-existing authoring typo unrelated to this tool.
+func duplicateBodyQuestion() Question {
+	q := validPayload().Subjects[0].Lessons[0].Questions[0] // carries Source/Difficulty/ReviewStatus/TopicKeys
+	q.Options = []Option{
+		{Body: "Duplicada", Position: 1},
+		{Body: "B", Position: 2, IsCorrect: true},
+		{Body: "C", Position: 3},
+		{Body: "D", Position: 4},
+		{Body: "Duplicada", Position: 5},
+	}
+	return q
+}
+
+// TestReorderAnswerKeySkipsUnchangedQuestionWithDuplicateBodies guards the
+// fix for that defect: a question with a pre-existing duplicate alternative
+// must not block the whole course when it doesn't actually need to move.
+func TestReorderAnswerKeySkipsUnchangedQuestionWithDuplicateBodies(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+
+	base := validPayload()
+	base.Course.Slug = "test-reorder-duplicate-body-unchanged"
+	base.Subjects[0].Lessons[0].Questions[0] = duplicateBodyQuestion()
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM courses WHERE slug = $1`, base.Course.Slug) })
+
+	if _, err := Import(ctx, pool, base, false); err != nil {
+		t.Fatalf("seed base course: %v", err)
+	}
+
+	// Same payload, same positions — nothing should need to change, and the
+	// duplicate text must not be treated as an error when it isn't moving.
+	stats, err := ReorderAnswerKey(ctx, pool, base, false)
+	if err != nil {
+		t.Fatalf("reorder of an already-correct duplicate-body question should succeed: %v", err)
+	}
+	if stats.QuestionsMatched != 1 || stats.QuestionsUnchanged != 1 || stats.QuestionsReordered != 0 {
+		t.Fatalf("expected a clean no-op, got %+v", stats)
+	}
+}
+
+// TestReorderAnswerKeyRejectsReorderOfDuplicateBodyQuestion checks the other
+// side: if such a question's order actually needs to change, the tool must
+// refuse rather than guess which physical row is which.
+func TestReorderAnswerKeyRejectsReorderOfDuplicateBodyQuestion(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+
+	base := validPayload()
+	base.Course.Slug = "test-reorder-duplicate-body-needs-move"
+	base.Subjects[0].Lessons[0].Questions[0] = duplicateBodyQuestion()
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM courses WHERE slug = $1`, base.Course.Slug) })
+
+	if _, err := Import(ctx, pool, base, false); err != nil {
+		t.Fatalf("seed base course: %v", err)
+	}
+
+	moved := base
+	moved.Subjects[0].Lessons[0].Questions[0].Options = []Option{
+		{Body: "B", Position: 1, IsCorrect: true},
+		{Body: "Duplicada", Position: 2},
+		{Body: "C", Position: 3},
+		{Body: "D", Position: 4},
+		{Body: "Duplicada", Position: 5},
+	}
+
+	if _, err := ReorderAnswerKey(ctx, pool, moved, false); err == nil {
+		t.Fatal("expected an error: cannot safely reorder a question with duplicate alternative text")
+	}
+
+	var questionID string
+	if err := pool.QueryRow(ctx, `
+		SELECT q.id FROM questions q
+		JOIN subjects s ON s.id = q.subject_id
+		JOIN courses c ON c.id = s.course_id
+		WHERE c.slug = $1
+	`, base.Course.Slug).Scan(&questionID); err != nil {
+		t.Fatalf("find seeded question: %v", err)
+	}
+	var stillFirstBody string
+	if err := pool.QueryRow(ctx, `SELECT body FROM question_options WHERE question_id = $1 AND position = 1`, questionID).Scan(&stillFirstBody); err != nil {
+		t.Fatalf("read position 1: %v", err)
+	}
+	if stillFirstBody != "Duplicada" {
+		t.Fatalf("a rejected run must not write anything: position 1 should still be %q, got %q", "Duplicada", stillFirstBody)
+	}
+}
