@@ -675,6 +675,7 @@ Não repita:
 | `762c3c4` | Correção do caso mais extremo do vício de comprimento de alternativa (780 questões, razão >2,5x); migração pontual de fingerprint das ~706 questões de baseline tocadas |
 | `4f23dc3` | Novo importador aditivo (`ImportChallengeQuestions`) para questão só-em-simulado, sem `-replace` |
 | `4836624` | 1.000 questões `DIFICIL` inéditas no canal desafio, nascidas sem os vícios de gabarito/comprimento (seção 14) |
+| `f99339c` | Correção de sequência longa de mesma letra no gabarito (`buildTargets` guloso, máx. 3 seguidas) em todos os módulos; nova trava em `audit-answer-key-balance.mjs` |
 
 Documentos relacionados: `docs/content-import.md` (schema v3 e uso do importador),
 `docs/question-expansion-30pct-plan.md` (plano da expansão),
