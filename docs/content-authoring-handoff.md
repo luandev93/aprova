@@ -51,6 +51,7 @@ Esta é a tabela que evita a maior parte dos erros:
 | Farmacêutico | `build-added-module-manifests.mjs` | `content/module-source/farmaceutico/` | **Não** (congelado) |
 | Técnico de Enfermagem | `build-added-module-manifests.mjs` | `content/module-source/tecnico-enfermagem/` | **Não** (congelado) |
 | Professor I | `build-professor-i-anos-iniciais-manifest.mjs` | `content/professor-i/*-bank.json` | Sim (e reescreve o staging) |
+| Professor Ensino Infantil | `build-professor-ensino-infantil-manifest.mjs` | `content/professor-infantil/*.json` | Sim — curso próprio, mesclado em `87a5fa1` (seção 15); já nasce sem os vícios de gabarito/comprimento, não passa pelo `rebalance-answer-key.mjs` |
 
 ### O mecanismo de congelamento
 
@@ -678,6 +679,7 @@ Não repita:
 | `f99339c` | Correção de sequência longa de mesma letra no gabarito (`buildTargets` guloso, máx. 3 seguidas) em todos os módulos; nova trava em `audit-answer-key-balance.mjs` |
 | `c7c230c` | `ReorderAnswerKey` (`reorder.go`, CLI `reorder-answer-key`): leva a correção de gabarito acima aos cursos já publicados sem apagar histórico de aluno; validado só localmente, ainda não rodou em produção (seção 15) |
 | `def3c01` | Descoberta em dry-run real contra produção: texto de produção está congelado em `4acde66` (nem `46c53a5` nem `762c3c4` chegaram lá); corrige `reorder.go` para não travar em questão com alternativa de texto duplicado quando ela não precisa mudar de posição; achado à parte: curso `professor-ensino-infantil` existe em produção fora desta branch (seção 15) |
+| `87a5fa1` | Merge de `feat/professor-ensino-infantil-trindade-2026-work` (ancestral comum `4acde66`, sem conflito): traz o 7º curso para esta branch. Auditado antes do merge — já sem vício de gabarito nem de comprimento, não precisou de correção (seção 15) |
 
 Documentos relacionados: `docs/content-import.md` (schema v3 e uso do importador),
 `docs/question-expansion-30pct-plan.md` (plano da expansão),
@@ -794,6 +796,16 @@ extensão de enunciado mais curta que o ideal.
 
 ## 15. Levar a correção de sequência de gabarito (seção 8) às questões já publicadas
 
+**Status em 2026-09-17: aplicado em produção nos 6 cursos (ACS, ACE, Enfermeiro,
+Farmacêutico, Professor I, Técnico de Enfermagem).** Snapshot do disco antes; contagens
+de questões/alternativas/tentativas idênticas antes e depois nos 7 cursos (o 7º,
+`professor-ensino-infantil`, não precisou de nada — seção abaixo); streak confirmado ao
+vivo (ex.: ACE/Informática, que tinha 97% das respostas na letra A e sequência de 124,
+ficou em ~20% por letra e sequência máxima 2). O texto abaixo documenta como se chegou
+lá e por que o manifesto do HEAD sozinho não bastou — mantido como registro, não
+repita o passo de reconstrução a partir de `4acde66` sem necessidade: os 6 cursos já
+estão corrigidos.
+
 `rebalance-answer-key.mjs` (commits `46c53a5` e a correção de sequência da seção 8) só
 reescreve `content/*-v3.json`. Os seis cursos já publicados com alunos reais mantêm, no
 banco de produção, a ordem de alternativas de quando foram importados — o
@@ -889,15 +901,35 @@ alternativas quando a questão **realmente precisa mudar de posição**; se já 
 lugar certo (como esta, que também é excluída do rebalanceamento por citar "a
 alternativa A" na explicação), passa direto.
 
-### Curso fora do escopo desta seção
+### Sétimo curso: `professor-ensino-infantil` — investigado e mesclado (2026-09-17)
 
 `professor-ensino-infantil-trindade-pe-2026` (690 questões, 0 tentativas de aluno em
-2026-09-17) existe em produção mas não tem manifesto em nenhum `content/*.json` desta
-branch — foi importado a partir de uma das branches `feat/professor-ensino-infantil-*`,
-nunca mescladas aqui. Não coberto por `rebalance-answer-key.mjs` nem por
-`reorder-answer-key` até esse conteúdo ser localizado e trazido para esta branch.
-Como não tem aluno respondendo ainda, não há urgência, mas fica pendente — não
-presumir que "os 6 cursos" cobre todo o produto.
+2026-09-17) existia em produção sem manifesto em nenhum `content/*.json` desta branch —
+foi importado a partir de `feat/professor-ensino-infantil-trindade-2026-work` (commit
+`a428fdb`, 20 commits próprios, fontes oficiais "Terra Nova", migration própria
+`000019_professor_ensino_infantil_module`), nunca mesclada aqui.
+
+**Auditado com `audit-answer-key-balance.mjs`: PASS, zero avisos.** Ao contrário dos
+outros 6 cursos, este já nasceu sem os dois vícios — distribuição de gabarito
+perfeitamente balanceada (ex.: 30/30/30/30/30 em Língua Portuguesa), sequência máxima
+de 1-2, e nem o aviso de comprimento de alternativa aparece. Confirmado por
+amostragem que o texto em produção bate byte a byte com o manifesto desta branch.
+**Não precisou de nenhuma correção de gabarito.**
+
+Mesclado nesta branch pelo merge commit `87a5fa1` — ancestral comum era `4acde66` (o
+mesmo commit onde o texto de produção dos outros 6 cursos está congelado, seção acima),
+e nenhum arquivo foi tocado nos dois lados desde então, então o merge não teve conflito.
+Traz: `content/professor-ensino-infantil-trindade-pe-2026-v3.json` e as fontes que o
+geram (`content/professor-infantil/`), as ferramentas de build/sanitização próprias, a
+migration `000019` (seed do módulo) e o workflow de CI
+`validate-professor-ensino-infantil.yml`. Agora coberto por
+`audit-answer-key-balance.mjs` e `rebalance-answer-key.mjs` (glob por
+`*-trindade-pe-2026-v3.json`) igual aos outros 6 — não precisou rodar o rebalance porque
+já passa na auditoria como está.
+
+**Curso não tocado em produção** — o merge só trouxe arquivos para o repositório; nada
+foi importado nem alterado no banco. Como já está correto, não há necessidade de rodar
+`content-import` de novo nele (rodar com `-replace` seria destrutivo e desnecessário).
 
 ### Rodar
 
