@@ -105,10 +105,12 @@ Rodar o build sem o sanitize publica essas referências para o aluno.
 `rebalance-answer-key.mjs` corrige o vício de gabarito concentrado numa letra
 (ver seção 8, trava "Equilíbrio de gabarito"): reordena as 5 alternativas de cada
 questão — sem tocar em enunciado, explicação ou corpo de alternativa — para que o
-gabarito fique perto de 20% por letra em cada disciplina. É determinístico (mesma
-entrada produz a mesma saída) e por isso precisa ser o **último** passo: qualquer
-gerador ou aplicador que rode depois dele reintroduz questões na ordem original e
-desfaz o rebalanceamento delas.
+gabarito fique perto de 20% por letra em cada disciplina **e** nenhuma letra se
+repita mais de 3 vezes seguidas na ordem aula a aula (cota balanceada sozinha não
+evita sequência longa por acaso). É determinístico (mesma entrada produz a mesma
+saída) e por isso precisa ser o **último** passo: qualquer gerador ou aplicador que
+rode depois dele reintroduz questões na ordem original e desfaz o rebalanceamento
+delas.
 
 ---
 
@@ -247,7 +249,7 @@ demais cursos é responsabilidade de quem escreve.
 | Integridade editorial | `node content/tools/audit-question-expansion-integrity.mjs` | Zero reuso textual, zero fragmento copiado, zero linguagem de meta |
 | Qualidade editorial | `node content/tools/audit-question-expansion-quality.mjs` | Enunciados degenerados, alternativas duplicadas |
 | Baseline congelada | `node content/tools/audit-question-expansion-baseline.mjs` | Recalcula o retrato da baseline |
-| Equilíbrio de gabarito | `node content/tools/audit-answer-key-balance.mjs` | Nenhuma disciplina com letra concentrando mais de 30% do gabarito; avisa (sem falhar) sobre alternativa correta sistematicamente mais longa |
+| Equilíbrio de gabarito | `node content/tools/audit-answer-key-balance.mjs` | Nenhuma disciplina com letra concentrando mais de 30% do gabarito nem com a mesma letra se repetindo mais de 3 vezes seguidas; avisa (sem falhar) sobre alternativa correta sistematicamente mais longa |
 | Importador | `cd apps/api && go test ./internal/contentimport` | Validação de schema v3 |
 | Dry-run | `go run ./cmd/content-import -file ../../content/<curso>-v3.json -dry-run` | Manifesto válido, sem tocar o banco |
 

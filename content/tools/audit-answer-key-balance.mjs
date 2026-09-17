@@ -3,11 +3,14 @@
 //
 // Falha se, em qualquer disciplina de qualquer curso, uma letra concentrar mais que
 // MAX_LETTER_SHARE das questões — o sintoma que motivou a correção (chegou a 100% em
-// disciplinas inteiras). Também mede o comprimento médio da alternativa correta contra
-// as erradas: essa pista de vício continua sem correção automática (corrigi-la exigiria
-// reescrever o texto das alternativas erradas, vedado pela política aditiva para
-// questões existentes — ver docs/content-authoring-handoff.md, seção 1 e 11), por isso
-// só gera aviso, nunca falha o build.
+// disciplinas inteiras) — ou se alguma letra se repetir mais de MAX_STREAK vezes
+// seguidas na ordem em que o aluno encontra as questões (aula a aula): concentração
+// percentual sozinha não pega isso, porque um embaralhamento balanceado ainda pode
+// produzir sequências longas por acaso. Também mede o comprimento médio da alternativa
+// correta contra as erradas: essa pista de vício continua sem correção automática
+// (corrigi-la exigiria reescrever o texto das alternativas erradas, vedado pela
+// política aditiva para questões existentes — ver docs/content-authoring-handoff.md,
+// seção 1 e 11), por isso só gera aviso, nunca falha o build.
 //
 // Uso:
 //   node content/tools/audit-answer-key-balance.mjs
@@ -20,6 +23,7 @@ const root = process.cwd();
 const contentDir = path.join(root, "content");
 const LETTERS = ["A", "B", "C", "D", "E"];
 const MAX_LETTER_SHARE = 0.3; // alvo teórico é 20%; tolerância antes de acusar vício
+const MAX_STREAK = 3; // mesma letra não pode se repetir mais que isso em sequência
 const LENGTH_BIAS_WARNING_RATIO = 1.3; // correta 30% mais longa em média já é pista de vício
 
 function assert(condition, message) {
@@ -45,6 +49,9 @@ for (const file of files) {
     let wrongLenSum = 0;
     let wrongCount = 0;
     let n = 0;
+    let maxStreak = 0;
+    let currentStreak = 0;
+    let currentLetter = -1;
 
     for (const lesson of subject.lessons ?? []) {
       for (const question of lesson.questions ?? []) {
@@ -60,6 +67,13 @@ for (const file of files) {
             wrongCount += 1;
           }
         });
+
+        if (correctIdx === currentLetter) currentStreak += 1;
+        else {
+          currentLetter = correctIdx;
+          currentStreak = 1;
+        }
+        if (currentStreak > maxStreak) maxStreak = currentStreak;
       }
     }
     if (n === 0) continue;
@@ -74,6 +88,7 @@ for (const file of files) {
       n,
       distribution: Object.fromEntries(LETTERS.map((L, i) => [L, counts[i]])),
       max_letter_share: Number(maxShare.toFixed(3)),
+      max_streak: maxStreak,
       avg_correct_length: Number(avgCorrectLen.toFixed(1)),
       avg_wrong_length: Number(avgWrongLen.toFixed(1)),
       length_ratio: Number(lengthRatio.toFixed(2)),
@@ -81,6 +96,9 @@ for (const file of files) {
 
     if (maxShare > MAX_LETTER_SHARE) {
       failures.push(`${courseSlug}/${subject.title}: letra concentra ${(maxShare * 100).toFixed(0)}% do gabarito (limite ${MAX_LETTER_SHARE * 100}%)`);
+    }
+    if (maxStreak > MAX_STREAK) {
+      failures.push(`${courseSlug}/${subject.title}: mesma letra se repete ${maxStreak}x seguidas no gabarito (limite ${MAX_STREAK}x)`);
     }
     if (lengthRatio > LENGTH_BIAS_WARNING_RATIO) {
       warnings.push(`${courseSlug}/${subject.title}: alternativa correta em média ${lengthRatio.toFixed(2)}x mais longa que as erradas`);
