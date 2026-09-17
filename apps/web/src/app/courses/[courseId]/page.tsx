@@ -155,8 +155,8 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   const [error, setError] = useState("");
   const [activeSubjectId, setActiveSubjectId] = useState("");
   const [openLessonId, setOpenLessonId] = useState("");
-  const [hideCompleted, setHideCompleted] = useState(false);
-  const [hideAnswered, setHideAnswered] = useState(false);
+  const [hideCompleted, setHideCompleted] = useState(true);
+  const [hideAnswered, setHideAnswered] = useState(true);
   // Completion starts from what the server persisted, then updates locally
   // the instant a lesson is marked done — so the "ocultar concluídas"
   // filter reacts immediately instead of waiting for a reload.

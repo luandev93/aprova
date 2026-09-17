@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
+import { ConfirmDialog } from "@/components/confirm-dialog";
 import { TargetIcon, PlayIcon, ChevronRightIcon } from "@/components/icons";
 import {
   createMockExam,
@@ -44,6 +45,9 @@ export default function SimuladosPage() {
   const [error, setError] = useState("");
   const [generating, setGenerating] = useState(false);
   const [pastExams, setPastExams] = useState<MockExamListItem[]>([]);
+  const [resetDialogOpen, setResetDialogOpen] = useState(false);
+  const [resetting, setResetting] = useState(false);
+  const [resetMessage, setResetMessage] = useState("");
 
   useEffect(() => {
     if (!user) return;
@@ -51,6 +55,30 @@ export default function SimuladosPage() {
       .then(setPastExams)
       .catch(() => undefined);
   }, [user]);
+
+  async function resetMockExams() {
+    setResetting(true);
+    setResetMessage("");
+    try {
+      const res = await apiFetch("/api/student/progress/mock-exams", { method: "DELETE" });
+      if (!res.ok) {
+        const body = await res.json().catch(() => ({}));
+        throw new Error(body.error ?? "falha ao resetar simulados");
+      }
+      const result = (await res.json()) as { attempts_deleted: number; mock_exams_deleted: number };
+      setPastExams([]);
+      setResetDialogOpen(false);
+      setResetMessage(
+        result.mock_exams_deleted > 0
+          ? "Simulados resetados. Suas respostas de aula não foram alteradas."
+          : "Não havia simulados salvos para resetar.",
+      );
+    } catch (error) {
+      setResetMessage(toUserMessage(error));
+    } finally {
+      setResetting(false);
+    }
+  }
 
   useEffect(() => {
     if (!user) return;
@@ -265,12 +293,26 @@ export default function SimuladosPage() {
         </button>
       </section>
 
-      {pastExams.length > 0 && (
+      {(pastExams.length > 0 || resetMessage) && (
         <section className="panel" style={{ marginTop: 16 }}>
           <div className="panel-title">
             <h2>Simulados anteriores</h2>
             <span>{pastExams.length}</span>
           </div>
+          <button
+            type="button"
+            className="btn-secondary"
+            style={{ color: "var(--danger)", borderColor: "var(--danger)", fontSize: 12, padding: "6px 10px", marginBottom: 10 }}
+            onClick={() => setResetDialogOpen(true)}
+            disabled={resetting}
+          >
+            {resetting ? "Resetando..." : "Resetar simulados"}
+          </button>
+          {resetMessage && (
+            <div className="notice" style={{ marginBottom: 10 }}>
+              {resetMessage}
+            </div>
+          )}
           <div style={{ display: "grid", gap: 10 }}>
             {pastExams.map((exam) => {
               const unfinished = exam.submitted_at === null;
@@ -326,6 +368,19 @@ export default function SimuladosPage() {
           </div>
         </section>
       )}
+
+      <ConfirmDialog
+        open={resetDialogOpen}
+        title="Resetar todos os simulados?"
+        description="Seus simulados e as respostas dadas neles serão apagados permanentemente. Suas respostas de aula, aulas concluídas e cursos liberados não serão alterados."
+        confirmLabel={resetting ? "Resetando..." : "Resetar simulados"}
+        onConfirm={() => {
+          if (!resetting) void resetMockExams();
+        }}
+        onCancel={() => {
+          if (!resetting) setResetDialogOpen(false);
+        }}
+      />
     </AppShell>
   );
 }

@@ -327,6 +327,53 @@ func TestResetAllAnswersEndpoint(t *testing.T) {
 	}
 }
 
+// TestResetMockExamsOnlyEndpoint guards DELETE /progress/mock-exams: it must
+// clear simulado history (mock_exams and the attempts recorded while taking
+// one) but leave lesson-practice attempts (mock_exam_id NULL) untouched —
+// resetting simulados must not force a student to redo lesson questions too.
+func TestResetMockExamsOnlyEndpoint(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+	fx := seedStudyFixture(t, pool)
+
+	if _, err := pool.Exec(ctx, `INSERT INTO user_question_attempts (user_id, question_id, selected_position, is_correct) VALUES ($1, $2, 1, true)`, fx.userID, fx.questionID); err != nil {
+		t.Fatalf("seed lesson-practice attempt: %v", err)
+	}
+	var mockExamID uuid.UUID
+	if err := pool.QueryRow(ctx, `INSERT INTO mock_exams (user_id, course_id, mode, question_count) VALUES ($1, $2, 'complete', 1) RETURNING id`, fx.userID, fx.courseID).Scan(&mockExamID); err != nil {
+		t.Fatalf("seed mock exam: %v", err)
+	}
+	if _, err := pool.Exec(ctx, `INSERT INTO user_question_attempts (user_id, question_id, selected_position, is_correct, mock_exam_id) VALUES ($1, $2, 1, true, $3)`, fx.userID, fx.questionID, mockExamID); err != nil {
+		t.Fatalf("seed mock-exam attempt: %v", err)
+	}
+
+	router := studentExperienceRouter(pool)
+	code, out := doAuthedJSONAs(t, router, fx.firebaseUID, http.MethodDelete, "/progress/mock-exams", nil)
+	if code != http.StatusOK {
+		t.Fatalf("reset mock exams: want 200, got %d (%v)", code, out)
+	}
+	if out["attempts_deleted"] != 1.0 || out["mock_exams_deleted"] != 1.0 {
+		t.Fatalf("want 1 attempt and 1 mock exam deleted, got %v", out)
+	}
+
+	var lessonAttempts, mockAttempts, examRows int
+	if err := pool.QueryRow(ctx, `SELECT count(*) FROM user_question_attempts WHERE user_id=$1 AND mock_exam_id IS NULL`, fx.userID).Scan(&lessonAttempts); err != nil {
+		t.Fatalf("check lesson-practice attempts: %v", err)
+	}
+	if err := pool.QueryRow(ctx, `SELECT count(*) FROM user_question_attempts WHERE user_id=$1 AND mock_exam_id IS NOT NULL`, fx.userID).Scan(&mockAttempts); err != nil {
+		t.Fatalf("check mock-exam attempts: %v", err)
+	}
+	if err := pool.QueryRow(ctx, `SELECT count(*) FROM mock_exams WHERE user_id=$1`, fx.userID).Scan(&examRows); err != nil {
+		t.Fatalf("check remaining mock exams: %v", err)
+	}
+	if lessonAttempts != 1 {
+		t.Fatalf("want the lesson-practice attempt preserved, got %d", lessonAttempts)
+	}
+	if mockAttempts != 0 || examRows != 0 {
+		t.Fatalf("want simulado history cleared, got %d mock attempts, %d mock exams", mockAttempts, examRows)
+	}
+}
+
 // TestDashboardAndProgressScopeByModule guards the multi-module bug: an
 // account with two modules (two different courses, exam dates and lesson
 // counts) must see each module's own numbers when module_id is passed —

@@ -389,6 +389,54 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		})
 	})
 
+	// Isolated reset: clears only simulado history (mock_exams and the
+	// attempts recorded while taking one), leaving lesson-practice
+	// attempts (user_question_attempts with mock_exam_id NULL) untouched.
+	// Deleting the attempts explicitly, rather than relying on
+	// mock_exams' ON DELETE CASCADE, matters here: user_question_attempts
+	// references mock_exams with ON DELETE SET NULL, not CASCADE, so
+	// deleting only mock_exams would strand those attempt rows with
+	// mock_exam_id set to NULL — keeping the questions marked "seen" for
+	// selectRandomQuestionIDs' avoidRepeats check instead of freeing them
+	// back up for a fresh simulado.
+	r.Delete("/progress/mock-exams", func(w http.ResponseWriter, req *http.Request) {
+		user, ok := auth.UserFromContext(req.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
+
+		var attemptsDeleted, mockExamsDeleted int
+		err := pool.QueryRow(req.Context(), `
+			WITH student AS (
+				SELECT id FROM users WHERE firebase_uid = $1
+			),
+			deleted_attempts AS (
+				DELETE FROM user_question_attempts
+				WHERE user_id IN (SELECT id FROM student) AND mock_exam_id IS NOT NULL
+				RETURNING 1
+			),
+			deleted_mock_exams AS (
+				DELETE FROM mock_exams
+				WHERE user_id IN (SELECT id FROM student)
+				RETURNING 1
+			)
+			SELECT
+				(SELECT COUNT(*) FROM deleted_attempts),
+				(SELECT COUNT(*) FROM deleted_mock_exams)`,
+			user.UID,
+		).Scan(&attemptsDeleted, &mockExamsDeleted)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "reset mock exams")
+			return
+		}
+
+		writeJSON(w, http.StatusOK, map[string]int{
+			"attempts_deleted": attemptsDeleted,
+			"mock_exams_deleted": mockExamsDeleted,
+		})
+	})
+
 	r.Get("/preferences", func(w http.ResponseWriter, req *http.Request) {
 		user, ok := auth.UserFromContext(req.Context())
 		if !ok {

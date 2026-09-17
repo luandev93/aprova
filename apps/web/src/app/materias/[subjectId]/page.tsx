@@ -38,7 +38,7 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
   const [subject, setSubject] = useState<Subject | null>(null);
   const [error, setError] = useState("");
   const [completedIds, setCompletedIds] = useState<Set<string>>(new Set());
-  const [hideAnswered, setHideAnswered] = useState(false);
+  const [hideAnswered, setHideAnswered] = useState(true);
   // Bumped per lesson on reset so QuestionCarousel's key changes and it
   // remounts with a clean slate instead of keeping stale local state.
   const [resetVersions, setResetVersions] = useState<Record<string, number>>({});
