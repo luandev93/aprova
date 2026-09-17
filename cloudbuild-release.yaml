@@ -51,6 +51,47 @@ steps:
         esac
         echo "Firebase substitutions present and look real (not printing values)."
 
+  # Incidente de 2026-09-17: uma chave com o formato certo ("AIza...") mas
+  # inventada/errada passou pela checagem acima, foi parar no build do web e
+  # derrubou o login em produção (aprova-web-00085-jgv) até o rollback manual
+  # de tráfego para a revisão anterior. A checagem de formato acima não
+  # prova que a chave é real — só que parece uma. Este passo chama a própria
+  # API do Firebase (accounts:lookup, com um idToken inválido de propósito,
+  # sem side effect nenhum) e usa a mensagem de erro para diferenciar "chave
+  # real, token inválido" (o esperado) de "chave inválida" (o que aconteceu
+  # no incidente) — só a segunda falha o build. Ver docs/infra-handoff.md,
+  # seção "Incidente de chave Firebase inválida em produção".
+  - id: verify-firebase-key-live
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk:slim
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        set -euo pipefail
+        http_code=$(curl -sS -o /tmp/firebase-check.json -w "%{http_code}" --max-time 15 \
+          -X POST "https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=${_FIREBASE_API_KEY}" \
+          -H "Content-Type: application/json" \
+          -d '{"idToken":"aprova-cloudbuild-key-validation-only"}') || {
+          echo "ERROR: could not reach identitytoolkit.googleapis.com to validate the Firebase API key (network issue, not a bad key)." >&2
+          exit 1
+        }
+        if grep -q "API key not valid" /tmp/firebase-check.json; then
+          echo "ERROR: _FIREBASE_API_KEY has the right shape but Firebase rejects it as invalid." >&2
+          echo "This is exactly the 2026-09-17 incident: a well-formed but wrong/fake key reaches" >&2
+          echo "production and breaks login for everyone. Get the real key from Firebase Console" >&2
+          echo "(Project settings > General > Your apps > Web app > SDK config), never from an" >&2
+          echo "example in a doc or chat." >&2
+          cat /tmp/firebase-check.json >&2
+          exit 1
+        fi
+        if [ "$http_code" != "400" ]; then
+          echo "WARNING: unexpected HTTP $http_code from identitytoolkit.googleapis.com (expected 400 for an invalid idToken against a valid key). Response:" >&2
+          cat /tmp/firebase-check.json >&2
+        fi
+        echo "Firebase API key verified live against identitytoolkit.googleapis.com (not printing the key)."
+    waitFor:
+      - check-firebase-config
+
   - id: build-api
     name: gcr.io/cloud-builders/docker
     args:
@@ -61,7 +102,7 @@ steps:
       - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:latest
       - apps/api
     waitFor:
-      - check-firebase-config
+      - verify-firebase-key-live
 
   - id: push-api
     name: gcr.io/cloud-builders/docker
@@ -92,7 +133,7 @@ steps:
       - NEXT_PUBLIC_FIREBASE_APP_ID=${_FIREBASE_APP_ID}
       - apps/web
     waitFor:
-      - check-firebase-config
+      - verify-firebase-key-live
 
   - id: push-web
     name: gcr.io/cloud-builders/docker

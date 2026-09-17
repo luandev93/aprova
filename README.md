@@ -273,6 +273,16 @@ gcloud builds submit \
 
 As configurações públicas do Firebase utilizadas no build do frontend são fornecidas no momento do release, em vez de ficarem duplicadas nos arquivos de pipeline.
 
+> ⚠️ **`_FIREBASE_API_KEY` e `_FIREBASE_APP_ID` nunca podem vir de um exemplo, de um
+> comando colado de outra conversa/chat, nem de um template com `...`/placeholder.**
+> Sempre do Firebase Console (⚙️ Configurações do projeto → Geral → Seus apps → app Web
+> → Config do SDK). Em 2026-09-17 um valor com o formato certo mas o conteúdo errado
+> passou pela checagem do pipeline, foi parar em produção e derrubou o login para todo
+> mundo até um rollback manual de revisão. O pipeline agora também valida a chave ao
+> vivo contra o Firebase (`verify-firebase-key-live` em `cloudbuild-release.yaml`), mas
+> isso é uma segunda trava — não substitui usar o valor real desde o início. Detalhes em
+> `docs/infra-handoff.md`, seção "Incidente de chave Firebase inválida em produção".
+
 ### GitHub Trigger
 
 O trigger `aprova-deploy`, associado à branch `claude/aprova-app-structure-build-sjjy5p`, está **desativado**. O objetivo é evitar consumo automático de Cloud Build durante o desenvolvimento e deixar o release de produção explícito.
@@ -315,6 +325,7 @@ Firebase Auth → autenticação de usuários
 5. Não reativar automações de deploy sem revisar o fluxo de publicação e retenção.
 6. Alterações de infraestrutura devem ser refletidas nos handoffs e, quando apropriado, em Terraform.
 7. Nunca registrar credenciais ou segredos reais no README ou no repositório.
+8. `_FIREBASE_API_KEY`/`_FIREBASE_APP_ID` do release sempre do Firebase Console, nunca de exemplo/template/outro chat — ver aviso na seção Release e `docs/infra-handoff.md`.
 
 ## Próximos passos
 

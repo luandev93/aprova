@@ -220,6 +220,63 @@ A resposta aplicada foi:
 
 O incidente de **crescimento descontrolado por pipeline** é considerado encerrado.
 
+## Incidente de chave Firebase inválida em produção — encerrado
+
+Em 2026-09-17, um release via `cloudbuild-release.yaml` foi submetido com um valor para
+`_FIREBASE_API_KEY` que tinha o formato certo (começava com `AIza`, passou na checagem
+de formato do pipeline) mas **não era uma chave real** — nem placeholder óbvio nem chave
+de outro projeto, apenas um valor com a forma certa e o conteúdo errado. O build passou,
+a imagem foi publicada e o Cloud Run serviu essa imagem (`aprova-web-00085-jgv`): todo
+login passou a falhar com `auth/invalid-api-key` / "API key not valid" do próprio
+Firebase, para 100% dos usuários.
+
+```text
+substituição com formato certo, conteúdo errado
+        ↓
+check-firebase-config (só valida formato) → PASS
+        ↓
+build-web empacota a chave errada no bundle estático
+        ↓
+deploy-web publica
+        ↓
+login quebrado em produção até intervenção manual
+```
+
+**Causa raiz:** a trava `check-firebase-config` original só valida a **forma** da chave
+(`AIza*`) e do App ID (`1:*:web:*`), nunca se eles são **reais**. Uma chave inventada
+mas bem-formada — por exemplo, copiada de um exemplo/template em vez do valor real —
+passa por essa trava sem alarme.
+
+**Mitigação imediata:** rollback de tráfego para a revisão anterior, sem tocar em banco
+nem apagar a revisão ruim:
+
+```bash
+gcloud run services list-revisions --service=aprova-web --region=us-central1 \
+  --project=aprova-33 --sort-by="~metadata.creationTimestamp" --limit=5
+# identifique a revisão saudável anterior, então:
+gcloud run services update-traffic aprova-web --region=us-central1 --project=aprova-33 \
+  --to-revisions=<revisão-boa>=100
+```
+
+**Correção estrutural aplicada (`cloudbuild-release.yaml`):** novo passo
+`verify-firebase-key-live`, depois de `check-firebase-config` e antes de `build-api`/
+`build-web`. Chama `identitytoolkit.googleapis.com/v1/accounts:lookup` com um `idToken`
+inválido de propósito (sem side effect — não cria nem altera nada): com chave real, a
+API responde 400 `INVALID_ID_TOKEN`; com chave inválida, responde 400 "API key not
+valid". Só a segunda falha o build. Isso pega exatamente a classe de erro deste
+incidente — chave com forma certa e conteúdo errado — que a checagem de formato sozinha
+não conseguia ver.
+
+**Regra operacional:** a chave e o App ID do Firebase **nunca** vêm de um exemplo, de um
+comando colado de outra conversa, nem de um template com `...`/placeholder — sempre do
+Firebase Console (⚙️ Configurações do projeto → Geral → Seus apps → app Web → Config do
+SDK) ou, para conferência rápida da API key, do parâmetro `key=` que o próprio navegador
+já manda em qualquer requisição a `identitytoolkit.googleapis.com` num ambiente que já
+está logando com sucesso (não é segredo — é público no bundle do cliente por design).
+
+O incidente é considerado encerrado: mitigado (rollback), corrigido estruturalmente
+(`verify-firebase-key-live`), documentado.
+
 ## Custos e recursos potencialmente faturáveis
 
 ### Recursos monitorados
@@ -256,7 +313,8 @@ Nunca:
 - abrir portas indiscriminadamente;
 - habilitar APIs, serviços ou recursos pagos sem necessidade arquitetural comprovada;
 - reativar deploy automático sem primeiro revisar o pipeline;
-- usar `cloudbuild.yaml` como pipeline de produção novamente.
+- usar `cloudbuild.yaml` como pipeline de produção novamente;
+- rodar `cloudbuild-release.yaml` com valor de `_FIREBASE_API_KEY`/`_FIREBASE_APP_ID` copiado de um exemplo, template ou outra conversa — sempre do Firebase Console (ver "Incidente de chave Firebase inválida em produção").
 
 ## Pendências reais
 
