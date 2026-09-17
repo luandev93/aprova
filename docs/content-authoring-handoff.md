@@ -765,19 +765,22 @@ cada edital):
 | ACS | 90 | 1039 | 1129 |
 | Agente de Combate às Endemias | 190 | 832 | 1022 |
 | Enfermeiro | 90 | 1003 | 1093 |
-| Farmacêutico | 260 | 624 | **884 — ainda abaixo de 1.000** |
+| Farmacêutico | 260 + 116 (complemento) | 624 | **1000** |
 | Professor I | 130 | 922 | 1052 |
 | Técnico de Enfermagem | 240 | 767 | 1007 |
 
-A distribuição de 1.000 seguiu pesos proporcionais entre cursos, não o cálculo de
-"quanto falta para 1.000" de cada um — por isso o Farmacêutico, que tinha o maior
-déficit (624, precisava de 376), recebeu 260 e ficou 116 questões abaixo da marca.
-Os outros cinco cruzaram 1.000. Fica como pendência: um lote extra de ~116 questões
-para o Farmacêutico, mesmo canal, fecharia isso.
+A distribuição inicial de 1.000 seguiu pesos proporcionais entre cursos, não o cálculo
+de "quanto falta para 1.000" de cada um — por isso o Farmacêutico, que tinha o maior
+déficit (624, precisava de 376), recebeu só 260 no primeiro lote e ficou 116 questões
+abaixo da marca. Corrigido no mesmo dia com um segundo lote de 116, mesmo processo
+(gabarito pré-balanceado, dedup contra as 884 já existentes no curso — as 624 originais
+mais as 260 do primeiro lote), mesclado no mesmo arquivo
+`content/desafio-simulado/farmaceutico-trindade-pe-2026.json`. Os outros cinco cursos já
+tinham cruzado 1.000 no primeiro lote. **Todos os 6 cursos hoje têm 1.000+ questões.**
 
-Verificado nas 1.000: 0 erros de schema, gabarito geral A=202/B=203/C=197/D=199/E=199
-(alvo teórico 200 cada), enunciado médio 439 caracteres (92% acima de 300, 79% acima de
-400 — dentro do padrão medido em `docs/igeduc-question-calibration.md`). Ressalva
-conhecida: no lote do Técnico de Enfermagem, 169 das 240 questões ficaram abaixo dos 400
+Verificado no total de 1.116 questões do canal: 0 erros de schema, gabarito geral
+próximo de 20% por letra em cada lote, enunciado médio acima de 400 caracteres — dentro
+do padrão medido em `docs/igeduc-question-calibration.md`. Ressalva conhecida: no lote
+original do Técnico de Enfermagem, 169 das 240 questões ficaram abaixo dos 400
 caracteres-alvo (a maioria 230-380) — não viola nenhuma das travas de vício, é só uma
 extensão de enunciado mais curta que o ideal.
