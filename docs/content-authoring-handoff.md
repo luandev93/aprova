@@ -787,3 +787,69 @@ do padrão medido em `docs/igeduc-question-calibration.md`. Ressalva conhecida: 
 original do Técnico de Enfermagem, 169 das 240 questões ficaram abaixo dos 400
 caracteres-alvo (a maioria 230-380) — não viola nenhuma das travas de vício, é só uma
 extensão de enunciado mais curta que o ideal.
+
+---
+
+## 15. Levar a correção de sequência de gabarito (seção 8) às questões já publicadas
+
+`rebalance-answer-key.mjs` (commits `46c53a5` e a correção de sequência da seção 8) só
+reescreve `content/*-v3.json`. Os seis cursos já publicados com alunos reais mantêm, no
+banco de produção, a ordem de alternativas de quando foram importados — o
+`content-import` não tem caminho de atualização parcial (seção 14: só cria do zero ou
+`-replace`, que apaga histórico via cascade). Até este passo rodar em produção, o
+gabarito viciado (concentração numa letra e sequências longas) que a auditoria descreve
+na seção 8 continua visível para o aluno, mesmo com o manifesto já corrigido no repositório.
+
+`apps/api/internal/contentimport/reorder.go` (`ReorderAnswerKey`) fecha essa lacuna sem
+o custo do `-replace`:
+
+- Só executa `UPDATE` em `question_options.position` e
+  `user_question_attempts.selected_position` de linhas que **já existem**. Nunca
+  `INSERT`, nunca `DELETE`, nunca toca `is_correct` (grade nunca dependeu de posição,
+  só de qual alternativa carrega `is_correct` — nota e resultado de simulado não mudam).
+- Casa questão do manifesto com questão do banco por `(subject_id, statement)`, igual
+  ao canal desafio (seção 14) — mas um punhado de questões da baseline compartilha
+  enunciado genérico ("Assinale a alternativa correta:") entre questões diferentes na
+  mesma disciplina (achado real ao validar contra os 6 manifestos: 5 pares
+  disciplina/enunciado, todos com 2-3 questões). Por isso a checagem final é por
+  enunciado **e** pelo conjunto das 5 alternativas: só reordena quando existe
+  exatamente um candidato cujas alternativas batem 1:1 com o manifesto; aborta a
+  questão (e a transação inteira) se sobrar mais de um candidato ambíguo, ou nenhum.
+- Se o corpo de uma alternativa não bate com nenhuma opção existente da questão — sinal
+  de que o "reorder" na verdade mudaria conteúdo, não só posição — aborta antes de
+  escrever qualquer coisa.
+- Remapeia `user_question_attempts.selected_position` usando a alternativa que o aluno
+  realmente escolheu (por identidade, não por número de posição), então a tela de
+  revisão (`course_study.go`, `student_subjects.go`, `mock_exams.go`) continua
+  mostrando corretamente "você marcou X" mesmo depois da reordenação.
+- Roda inteiro numa transação por curso; `-dry-run` executa as mesmas queries e faz
+  `ROLLBACK` no final, sem gravar nada — usa isso para conferir o relatório antes de
+  aplicar de verdade.
+- Idempotente: rodar de novo sem o manifesto ter mudado não move nada
+  (`QuestionsUnchanged` cobre o caso).
+
+CLI: `apps/api/cmd/reorder-answer-key` (`-file`, `-dry-run`, `-database-url`,
+`-timeout`, mesmo padrão do `content-import`).
+
+Validado localmente (Postgres 16 local, as 18 migrations reais) contra os seis
+manifestos reais: 5.187 questões processadas, 0 erro de correspondência (inclusive os 5
+pares de enunciado duplicado), posição final no banco idêntica posição a posição ao
+manifesto corrigido (comparação exaustiva, 0 divergência), tentativa de aluno simulada
+preservando corpo da alternativa escolhida e `is_correct` depois da reordenação. Também
+coberto por `apps/api/internal/contentimport/reorder_test.go` (remapeamento de
+tentativa, idempotência, rollback do dry-run, desambiguação de enunciado duplicado,
+rejeição de drift de conteúdo).
+
+**Ainda não rodou contra produção.** Antes de rodar:
+
+```bash
+cd ~/aprova/apps/api
+for f in acs agente-endemias enfermeiro farmaceutico professor-i-anos-iniciais tecnico-enfermagem; do
+  echo "########## $f ##########"
+  go run ./cmd/reorder-answer-key -file ../../content/${f}-trindade-pe-2026-v3.json -dry-run
+done
+```
+
+Conferir o relatório de cada curso, snapshot do banco antes (seção 10), janela sem
+tráfego se possível, e só então remover `-dry-run` — sempre com autorização expressa,
+igual às outras seções que tocam produção.
