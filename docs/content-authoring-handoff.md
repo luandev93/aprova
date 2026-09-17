@@ -677,6 +677,7 @@ Não repita:
 | `4836624` | 1.000 questões `DIFICIL` inéditas no canal desafio, nascidas sem os vícios de gabarito/comprimento (seção 14) |
 | `f99339c` | Correção de sequência longa de mesma letra no gabarito (`buildTargets` guloso, máx. 3 seguidas) em todos os módulos; nova trava em `audit-answer-key-balance.mjs` |
 | `c7c230c` | `ReorderAnswerKey` (`reorder.go`, CLI `reorder-answer-key`): leva a correção de gabarito acima aos cursos já publicados sem apagar histórico de aluno; validado só localmente, ainda não rodou em produção (seção 15) |
+| `def3c01` | Descoberta em dry-run real contra produção: texto de produção está congelado em `4acde66` (nem `46c53a5` nem `762c3c4` chegaram lá); corrige `reorder.go` para não travar em questão com alternativa de texto duplicado quando ela não precisa mudar de posição; achado à parte: curso `professor-ensino-infantil` existe em produção fora desta branch (seção 15) |
 
 Documentos relacionados: `docs/content-import.md` (schema v3 e uso do importador),
 `docs/question-expansion-30pct-plan.md` (plano da expansão),
@@ -841,13 +842,70 @@ coberto por `apps/api/internal/contentimport/reorder_test.go` (remapeamento de
 tentativa, idempotência, rollback do dry-run, desambiguação de enunciado duplicado,
 rejeição de drift de conteúdo).
 
-**Ainda não rodou contra produção.** Antes de rodar:
+### O texto de produção não é o texto de `content/*-v3.json` do HEAD atual
+
+Descoberto rodando o primeiro dry-run real contra produção (2026-09-17): passar o
+manifesto do HEAD direto pro `reorder-answer-key` falha em todos os 6 cursos, sempre no
+mesmo padrão — "content drift, not just reorder" na primeira questão de Língua
+Portuguesa cujo texto de alternativa `762c3c4` reescreveu. Motivo: `762c3c4` (seção 8,
+correção do vício de comprimento) reescreve o **texto** de ~780 alternativas, e essa
+mudança nunca chegou ao banco pelo mesmo motivo da seção 15 inteira — não existe
+`-replace` seguro para curso com aluno real. Conferido por amostragem (`farmaceutico`,
+disciplina "Legislação em Saúde", questão "Constitui diretriz constitucional do SUS:"):
+o texto em produção bate byte a byte com o commit `4acde66` — o baseline original,
+**anterior também** a `46c53a5` (a própria correção de posição desta seção nunca rodou
+em produção; a auditoria feita contra o HEAD subestimava o problema porque já testava
+conteúdo parcialmente corrigido). Streak real em produção antes de qualquer correção:
+até **124 respostas seguidas na mesma letra** numa única disciplina.
+
+Rodar o `reorder-answer-key` correto contra produção exige então um manifesto com **o
+texto de `4acde66`** e **a posição já corrigida** — não o `content/*-v3.json` do HEAD
+(texto novo demais) nem o `4acde66` cru (posição não corrigida). Reconstrua assim, sem
+sujar os arquivos versionados:
+
+```bash
+cd ~/aprova
+mkdir -p /tmp/prod-reorder/content
+for f in acs agente-endemias enfermeiro farmaceutico professor-i-anos-iniciais tecnico-enfermagem; do
+  git show 4acde66:content/${f}-trindade-pe-2026-v3.json > /tmp/prod-reorder/content/${f}-trindade-pe-2026-v3.json
+done
+cd /tmp/prod-reorder && node ~/aprova/content/tools/rebalance-answer-key.mjs
+node ~/aprova/content/tools/audit-answer-key-balance.mjs   # tem que sair PASS
+```
+
+Isso gera manifestos em `/tmp/prod-reorder/content/` com o texto exatamente igual ao de
+produção e a posição já balanceada + sem sequência >3. **Se a auditoria de conteúdo
+(seção 8) rodar de novo no futuro e `762c3c4` (ou equivalente) for finalmente levado à
+produção**, esse passo de reconstrução a partir de `4acde66` fica obsoleto — use direto
+`content/*-v3.json` do HEAD dali em diante.
+
+### Achado adicional: duplicata de texto pré-existente
+
+O primeiro dry-run com o manifesto reconstruído travou o curso ACS inteiro numa questão
+("Assinale a alternativa que apresenta somente grafias corretas...") com duas
+alternativas de texto idêntico — erro de digitação pré-existente, não causado por nada
+desta seção. Corrigido em `def3c01`: a ferramenta agora só exige texto único entre as 5
+alternativas quando a questão **realmente precisa mudar de posição**; se já está no
+lugar certo (como esta, que também é excluída do rebalanceamento por citar "a
+alternativa A" na explicação), passa direto.
+
+### Curso fora do escopo desta seção
+
+`professor-ensino-infantil-trindade-pe-2026` (690 questões, 0 tentativas de aluno em
+2026-09-17) existe em produção mas não tem manifesto em nenhum `content/*.json` desta
+branch — foi importado a partir de uma das branches `feat/professor-ensino-infantil-*`,
+nunca mescladas aqui. Não coberto por `rebalance-answer-key.mjs` nem por
+`reorder-answer-key` até esse conteúdo ser localizado e trazido para esta branch.
+Como não tem aluno respondendo ainda, não há urgência, mas fica pendente — não
+presumir que "os 6 cursos" cobre todo o produto.
+
+### Rodar
 
 ```bash
 cd ~/aprova/apps/api
 for f in acs agente-endemias enfermeiro farmaceutico professor-i-anos-iniciais tecnico-enfermagem; do
   echo "########## $f ##########"
-  go run ./cmd/reorder-answer-key -file ../../content/${f}-trindade-pe-2026-v3.json -dry-run
+  go run ./cmd/reorder-answer-key -file /tmp/prod-reorder/content/${f}-trindade-pe-2026-v3.json -dry-run
 done
 ```
 
