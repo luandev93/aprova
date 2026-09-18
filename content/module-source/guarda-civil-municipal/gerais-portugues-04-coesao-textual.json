@@ -102,27 +102,27 @@
         "options": [
           {
             "position": 1,
+            "body": "elimina o sujeito da primeira oração.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "retoma o referente 'o agente'.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "introduz um assunto sem relação com a frase anterior.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "estabelece uma oposição entre as orações.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "indica exclusivamente uma relação temporal.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "elimina o sujeito da primeira oração.",
+            "body": "indica exclusivamente uma relação temporal.",
             "is_correct": false
           }
         ],
@@ -141,27 +141,27 @@
         "options": [
           {
             "position": 1,
-            "body": "por causa disso.",
+            "body": "em razão de.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "por causa disso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "até o momento.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "apesar disso.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "por exemplo.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "em razão de.",
+            "body": "por exemplo.",
             "is_correct": false
           }
         ],
@@ -179,27 +179,27 @@
         "options": [
           {
             "position": 1,
-            "body": "oposição.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "consequência.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "comparação.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "condição.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "alternância.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "oposição.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "consequência.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "comparação.",
             "is_correct": false
           }
         ],
@@ -218,28 +218,28 @@
         "options": [
           {
             "position": 1,
-            "body": "retomada referencial de uma informação anterior.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "marcação de oposição.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "indicação de dúvida.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "introdução de um referente necessariamente desconhecido.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "marcação exclusiva de tempo futuro.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "retomada referencial de uma informação anterior.",
+            "is_correct": true
           }
         ],
         "explanation": "'Essa medida' retoma a ação de ampliar o atendimento, evitando repetição integral e mantendo a continuidade temática.",
@@ -256,27 +256,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A equipe se preparou e iniciou a atividade.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A equipe iniciou a atividade porque recebeu autorização.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "A equipe iniciou a atividade, porém precisou interrompê-la.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "A equipe iniciou a atividade; portanto, registrou o atendimento.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "A equipe iniciou a atividade para orientar os moradores.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equipe se preparou e iniciou a atividade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe iniciou a atividade porque recebeu autorização.",
             "is_correct": false
           }
         ],
@@ -295,27 +295,27 @@
         "options": [
           {
             "position": 1,
+            "body": "substituir o elemento destacado por qualquer palavra de sentido aproximado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "identificar qual termo ou informação o elemento destacado retoma ou antecipa.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "classificar todas as palavras do texto antes de considerar o contexto.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "ignorar os períodos anteriores ao termo destacado.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "considerar que todo pronome possui necessariamente valor temporal.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "substituir o elemento destacado por qualquer palavra de sentido aproximado.",
+            "body": "considerar que todo pronome possui necessariamente valor temporal.",
             "is_correct": false
           }
         ],
@@ -333,27 +333,27 @@
         "options": [
           {
             "position": 1,
-            "body": "estabelecer uma sequência temporal entre as ações.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "introduzir uma oposição entre município e equipes.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "retomar nominalmente o termo 'calendário'.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "indicar uma causa obrigatória para a primeira ação.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "transformar a primeira oração em pergunta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "estabelecer uma sequência temporal entre as ações.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "introduzir uma oposição entre município e equipes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "retomar nominalmente o termo 'calendário'.",
             "is_correct": false
           }
         ],
@@ -372,27 +372,27 @@
         "options": [
           {
             "position": 1,
-            "body": "O programa foi ampliado. A iniciativa alcançou novas famílias.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "O programa foi ampliado porque havia necessidade.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "O programa foi ampliado, portanto houve mais atendimentos.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "O programa foi ampliado, mas o orçamento permaneceu limitado.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "O programa foi ampliado depois da reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O programa foi ampliado. A iniciativa alcançou novas famílias.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "O programa foi ampliado porque havia necessidade.",
             "is_correct": false
           }
         ],
@@ -410,28 +410,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Coesão e coerência são sempre sinônimos perfeitos.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Coesão envolve mecanismos de ligação textual; coerência está ligada à construção global do sentido.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "Coerência depende exclusivamente do uso de pronomes.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Coesão ocorre somente entre frases consecutivas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Todo conectivo estabelece necessariamente uma relação de causa.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Coesão e coerência são sempre sinônimos perfeitos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Coesão envolve mecanismos de ligação textual; coerência está ligada à construção global do sentido.",
+            "is_correct": true
           }
         ],
         "explanation": "Os conceitos são relacionados, mas não idênticos: coesão enfatiza mecanismos linguísticos de articulação, enquanto coerência envolve a organização global do sentido.",
