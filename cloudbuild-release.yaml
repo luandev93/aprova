@@ -178,6 +178,44 @@ steps:
     waitFor:
       - push-web
 
+  # Incidente de 2026-09-17/18: o rollback manual de tráfego durante o
+  # incidente de chave Firebase inválida (ver seção "Incidente de chave
+  # Firebase inválida em produção" no docs/infra-handoff.md) fixou 100% do
+  # tráfego de aprova-web numa revisão específica (não em "latest"). Todos
+  # os deploys seguintes (release de loading screen, rótulo de matéria e
+  # markdown de aula) criaram revisões novas e saudáveis, mas nenhuma
+  # recebeu tráfego — o site continuou servindo a revisão antiga até isso
+  # ser descoberto manualmente. `gcloud run deploy` não substitui sozinho
+  # um traffic split fixado por nome de revisão, então cada release força
+  # explicitamente o tráfego para a revisão recém-implantada.
+  - id: route-traffic-api
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk
+    entrypoint: gcloud
+    args:
+      - run
+      - services
+      - update-traffic
+      - aprova-api
+      - --region=${_REGION}
+      - --quiet
+      - --to-latest
+    waitFor:
+      - deploy-api
+
+  - id: route-traffic-web
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk
+    entrypoint: gcloud
+    args:
+      - run
+      - services
+      - update-traffic
+      - aprova-web
+      - --region=${_REGION}
+      - --quiet
+      - --to-latest
+    waitFor:
+      - deploy-web
+
 options:
   logging: CLOUD_LOGGING_ONLY
 

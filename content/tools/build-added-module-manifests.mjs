@@ -32,6 +32,13 @@ const configs = [
     output: "tecnico-enfermagem-trindade-pe-2026-v3.json",
     moduleSlug: "tecnico-enfermagem",
   },
+  {
+    courseSlug: "guarda-civil-municipal-trindade-pe-2026",
+    curriculum: "guarda-civil-municipal-trindade-pe-2026-curriculum.json",
+    sourceDir: path.join(contentDir, "module-source", "guarda-civil-municipal"),
+    output: "guarda-civil-municipal-trindade-pe-2026-v3.json",
+    moduleSlug: "guarda-civil-municipal",
+  },
 ];
 
 function assert(condition, message) {
