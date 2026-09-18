@@ -64,28 +64,28 @@
         "options": [
           {
             "position": 1,
-            "body": "eliminar qualquer possibilidade de interpretação.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "obrigar todas as frases a terem o mesmo tamanho.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "substituir completamente o sentido produzido pelo contexto.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "impedir o uso de pronomes e conectivos.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "ligar linguisticamente as partes do texto e favorecer sua continuidade.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "eliminar qualquer possibilidade de interpretação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "obrigar todas as frases a terem o mesmo tamanho.",
+            "is_correct": false
           }
         ],
         "explanation": "A coesão reúne recursos linguísticos que conectam e organizam as partes do texto.",
@@ -102,28 +102,28 @@
         "options": [
           {
             "position": 1,
-            "body": "elimina o sujeito da primeira oração.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "retoma o referente 'o agente'.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "introduz um assunto sem relação com a frase anterior.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "estabelece uma oposição entre as orações.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "indica exclusivamente uma relação temporal.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "elimina o sujeito da primeira oração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "retoma o referente 'o agente'.",
+            "is_correct": true
           }
         ],
         "explanation": "O pronome retoma um referente já apresentado, estabelecendo coesão referencial.",
@@ -141,27 +141,27 @@
         "options": [
           {
             "position": 1,
-            "body": "por exemplo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "em razão de.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "por causa disso.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "até o momento.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "apesar disso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "por exemplo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "em razão de.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "por causa disso.",
             "is_correct": false
           }
         ],
@@ -179,27 +179,27 @@
         "options": [
           {
             "position": 1,
-            "body": "oposição.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "consequência.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "comparação.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "condição.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "alternância.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "oposição.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "consequência.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "comparação.",
             "is_correct": false
           }
         ],
@@ -218,28 +218,28 @@
         "options": [
           {
             "position": 1,
-            "body": "marcação de oposição.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "indicação de dúvida.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "introdução de um referente necessariamente desconhecido.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "marcação exclusiva de tempo futuro.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "retomada referencial de uma informação anterior.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "marcação de oposição.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "indicação de dúvida.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "introdução de um referente necessariamente desconhecido.",
+            "is_correct": false
           }
         ],
         "explanation": "'Essa medida' retoma a ação de ampliar o atendimento, evitando repetição integral e mantendo a continuidade temática.",
@@ -295,28 +295,28 @@
         "options": [
           {
             "position": 1,
-            "body": "identificar qual termo ou informação o elemento destacado retoma ou antecipa.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "classificar todas as palavras do texto antes de considerar o contexto.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "ignorar os períodos anteriores ao termo destacado.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "considerar que todo pronome possui necessariamente valor temporal.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "substituir o elemento destacado por qualquer palavra de sentido aproximado.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "identificar qual termo ou informação o elemento destacado retoma ou antecipa.",
+            "is_correct": true
           }
         ],
         "explanation": "A análise referencial exige localizar o referente e a relação construída pelo elemento destacado dentro do contexto.",
@@ -372,27 +372,27 @@
         "options": [
           {
             "position": 1,
-            "body": "O programa foi ampliado depois da reunião.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "O programa foi ampliado. A iniciativa alcançou novas famílias.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "O programa foi ampliado porque havia necessidade.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "O programa foi ampliado, portanto houve mais atendimentos.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "O programa foi ampliado, mas o orçamento permaneceu limitado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O programa foi ampliado depois da reunião.",
             "is_correct": false
           }
         ],
@@ -410,28 +410,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Coerência depende exclusivamente do uso de pronomes.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Coesão ocorre somente entre frases consecutivas.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Todo conectivo estabelece necessariamente uma relação de causa.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Coesão e coerência são sempre sinônimos perfeitos.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Coesão envolve mecanismos de ligação textual; coerência está ligada à construção global do sentido.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Coerência depende exclusivamente do uso de pronomes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Coesão ocorre somente entre frases consecutivas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Todo conectivo estabelece necessariamente uma relação de causa.",
+            "is_correct": false
           }
         ],
         "explanation": "Os conceitos são relacionados, mas não idênticos: coesão enfatiza mecanismos linguísticos de articulação, enquanto coerência envolve a organização global do sentido.",
@@ -489,27 +489,27 @@
         "options": [
           {
             "position": 1,
-            "body": "oposição.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "consequência.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "comparação.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "condição.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "alternância.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "oposição.",
             "is_correct": false
           }
         ],
@@ -530,27 +530,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A equipe iniciou a atividade, porém precisou interrompê-la.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "A equipe iniciou a atividade; portanto, registrou o atendimento.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "A equipe iniciou a atividade para orientar os moradores.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "A equipe se preparou e iniciou a atividade.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "A equipe iniciou a atividade porque recebeu autorização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equipe iniciou a atividade, porém precisou interrompê-la.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "A equipe iniciou a atividade; portanto, registrou o atendimento.",
             "is_correct": false
           }
         ],
@@ -571,28 +571,28 @@
         "options": [
           {
             "position": 1,
-            "body": "indicar uma causa obrigatória para a primeira ação.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "transformar a primeira oração em pergunta.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "estabelecer uma sequência temporal entre as ações.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "introduzir uma oposição entre município e equipes.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "retomar nominalmente o termo 'calendário'.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "indicar uma causa obrigatória para a primeira ação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "transformar a primeira oração em pergunta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "estabelecer uma sequência temporal entre as ações.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. 'Depois' organiza temporalmente os acontecimentos, indicando que a segunda ação ocorre posteriormente à primeira.",
@@ -612,27 +612,27 @@
         "options": [
           {
             "position": 1,
+            "body": "Coesão e coerência são sempre sinônimos perfeitos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "Coesão envolve mecanismos de ligação textual; coerência está ligada à construção global do sentido.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Coerência depende exclusivamente do uso de pronomes.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Coesão ocorre somente entre frases consecutivas.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Todo conectivo estabelece necessariamente uma relação de causa.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Coesão e coerência são sempre sinônimos perfeitos.",
+            "body": "Todo conectivo estabelece necessariamente uma relação de causa.",
             "is_correct": false
           }
         ],
@@ -649,129 +649,131 @@
         "id": "APROVA-GCM-PORT-04-016",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, em 'A equipe identificou o problema; por isso, reorganizou as visitas.', a expressão 'por isso' estabelece relação de:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, em uma questão sobre coesão referencial, a primeira providência deve ser:",
         "options": [
           {
             "position": 1,
-            "body": "oposição.",
+            "body": "ignorar os períodos anteriores ao termo destacado.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "consequência.",
-            "is_correct": true
+            "body": "considerar que todo pronome possui necessariamente valor temporal.",
+            "is_correct": false
           },
           {
             "position": 3,
-            "body": "comparação.",
+            "body": "substituir o elemento destacado por qualquer palavra de sentido aproximado.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "condição.",
-            "is_correct": false
+            "body": "identificar qual termo ou informação o elemento destacado retoma ou antecipa.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "alternância.",
+            "body": "classificar todas as palavras do texto antes de considerar o contexto.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. 'Por isso' introduz a consequência ou resultado decorrente da informação anterior.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A análise referencial exige localizar o referente e a relação construída pelo elemento destacado dentro do contexto.",
         "topic_tags": [
-          "Coesão sequencial",
-          "Conectivos",
-          "Consequência",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Coesão referencial",
+          "Estratégia de prova",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-017",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, a coesão textual contribui principalmente para:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: leia: 'O município divulgou o calendário. Depois, as equipes iniciaram a mobilização.' O termo 'Depois' contribui para a coesão ao:",
         "options": [
           {
             "position": 1,
-            "body": "obrigar todas as frases a terem o mesmo tamanho.",
+            "body": "transformar a primeira oração em pergunta.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "substituir completamente o sentido produzido pelo contexto.",
-            "is_correct": false
+            "body": "estabelecer uma sequência temporal entre as ações.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "impedir o uso de pronomes e conectivos.",
+            "body": "introduzir uma oposição entre município e equipes.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "ligar linguisticamente as partes do texto e favorecer sua continuidade.",
-            "is_correct": true
+            "body": "retomar nominalmente o termo 'calendário'.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "eliminar qualquer possibilidade de interpretação.",
+            "body": "indicar uma causa obrigatória para a primeira ação.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A coesão reúne recursos linguísticos que conectam e organizam as partes do texto.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'Depois' organiza temporalmente os acontecimentos, indicando que a segunda ação ocorre posteriormente à primeira.",
         "topic_tags": [
-          "Coesão textual",
-          "Conceito",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "Coesão sequencial",
+          "Marcador temporal",
+          "Sequência",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-018",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, assinale a expressão que funciona como marcador temporal:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, qual alternativa apresenta um mecanismo de coesão referencial por substituição nominal?",
         "options": [
           {
             "position": 1,
-            "body": "em razão de.",
+            "body": "O programa foi ampliado porque havia necessidade.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "por causa disso.",
+            "body": "O programa foi ampliado, portanto houve mais atendimentos.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "até o momento.",
-            "is_correct": true
+            "body": "O programa foi ampliado, mas o orçamento permaneceu limitado.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "apesar disso.",
+            "body": "O programa foi ampliado depois da reunião.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "por exemplo.",
-            "is_correct": false
+            "body": "O programa foi ampliado. A iniciativa alcançou novas famílias.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. 'Até o momento' situa a informação no tempo e delimita seu alcance temporal.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'A iniciativa' retoma 'o programa' por uma expressão nominal relacionada, mantendo o referente sem repetir a mesma forma.",
         "topic_tags": [
-          "Coesão sequencial",
-          "Marcador temporal",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Coesão referencial",
+          "Substituição lexical",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-019",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, sobre coesão e coerência, assinale a correta:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, sobre coesão e coerência, assinale a correta:",
         "options": [
           {
             "position": 1,
@@ -799,182 +801,231 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os conceitos são relacionados, mas não idênticos: coesão enfatiza mecanismos linguísticos de articulação, enquanto coerência envolve a organização global do sentido.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Os conceitos são relacionados, mas não idênticos: coesão enfatiza mecanismos linguísticos de articulação, enquanto coerência envolve a organização global do sentido.",
         "topic_tags": [
           "Coesão textual",
           "Coerência textual",
           "Diferença conceitual",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-020",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, em 'O agente visitou a família. Ele registrou a orientação no sistema.', o pronome 'Ele' contribui para a coesão porque:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: com base no conteúdo previsto no edital de Trindade-PE, leia: 'O município divulgou o calendário. Depois, as equipes iniciaram a mobilização.' O termo 'Depois' contribui para a coesão ao:",
         "options": [
           {
             "position": 1,
-            "body": "introduz um assunto sem relação com a frase anterior.",
+            "body": "indicar uma causa obrigatória para a primeira ação.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "estabelece uma oposição entre as orações.",
+            "body": "transformar a primeira oração em pergunta.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "indica exclusivamente uma relação temporal.",
-            "is_correct": false
+            "body": "estabelecer uma sequência temporal entre as ações.",
+            "is_correct": true
           },
           {
             "position": 4,
-            "body": "elimina o sujeito da primeira oração.",
+            "body": "introduzir uma oposição entre município e equipes.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "retoma o referente 'o agente'.",
-            "is_correct": true
+            "body": "retomar nominalmente o termo 'calendário'.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O pronome retoma um referente já apresentado, estabelecendo coesão referencial.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. 'Depois' organiza temporalmente os acontecimentos, indicando que a segunda ação ocorre posteriormente à primeira.",
         "topic_tags": [
-          "Coesão referencial",
-          "Pronomes",
-          "Retomada",
+          "Coesão sequencial",
+          "Marcador temporal",
+          "Sequência",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-021",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, qual alternativa apresenta um mecanismo de coesão referencial por substituição nominal?",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, em um exercício de consolidação inspirado no perfil das provas anexadas, a respeito de coesão e coerência, assinale a correta:",
         "options": [
           {
             "position": 1,
-            "body": "O programa foi ampliado, portanto houve mais atendimentos.",
-            "is_correct": false
+            "body": "Coesão envolve mecanismos de ligação textual; coerência está ligada à construção global do sentido.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "O programa foi ampliado, mas o orçamento permaneceu limitado.",
+            "body": "Coerência depende exclusivamente do uso de pronomes.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "O programa foi ampliado depois da reunião.",
+            "body": "Coesão ocorre somente entre frases consecutivas.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "O programa foi ampliado. A iniciativa alcançou novas famílias.",
-            "is_correct": true
+            "body": "Todo conectivo estabelece necessariamente uma relação de causa.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "O programa foi ampliado porque havia necessidade.",
+            "body": "Coesão e coerência são sempre sinônimos perfeitos.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. 'A iniciativa' retoma 'o programa' por uma expressão nominal relacionada, mantendo o referente sem repetir a mesma forma.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Os conceitos são relacionados, mas não idênticos: coesão enfatiza mecanismos linguísticos de articulação, enquanto coerência envolve a organização global do sentido.",
         "topic_tags": [
-          "Coesão referencial",
-          "Substituição lexical",
+          "Coesão textual",
+          "Coerência textual",
+          "Diferença conceitual",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-022",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: a coesão textual contribui principalmente para:",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: em uma questão sobre coesão referencial, a primeira providência deve ser:",
         "options": [
           {
             "position": 1,
-            "body": "eliminar qualquer possibilidade de interpretação.",
+            "body": "ignorar os períodos anteriores ao termo destacado.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "obrigar todas as frases a terem o mesmo tamanho.",
+            "body": "considerar que todo pronome possui necessariamente valor temporal.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "substituir completamente o sentido produzido pelo contexto.",
+            "body": "substituir o elemento destacado por qualquer palavra de sentido aproximado.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "impedir o uso de pronomes e conectivos.",
-            "is_correct": false
+            "body": "identificar qual termo ou informação o elemento destacado retoma ou antecipa.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "ligar linguisticamente as partes do texto e favorecer sua continuidade.",
-            "is_correct": true
+            "body": "classificar todas as palavras do texto antes de considerar o contexto.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A coesão reúne recursos linguísticos que conectam e organizam as partes do texto.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A análise referencial exige localizar o referente e a relação construída pelo elemento destacado dentro do contexto.",
         "topic_tags": [
-          "Coesão textual",
-          "Conceito",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Coesão referencial",
+          "Estratégia de prova",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-023",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, leia: 'O município divulgou o calendário. Depois, as equipes iniciaram a mobilização.' O termo 'Depois' contribui para a coesão ao:",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, leia: 'O município divulgou o calendário. Depois, as equipes iniciaram a mobilização.' O termo 'Depois' contribui para a coesão ao:",
         "options": [
           {
             "position": 1,
-            "body": "retomar nominalmente o termo 'calendário'.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "indicar uma causa obrigatória para a primeira ação.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "transformar a primeira oração em pergunta.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "estabelecer uma sequência temporal entre as ações.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "introduzir uma oposição entre município e equipes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "retomar nominalmente o termo 'calendário'.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. 'Depois' organiza temporalmente os acontecimentos, indicando que a segunda ação ocorre posteriormente à primeira.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'Depois' organiza temporalmente os acontecimentos, indicando que a segunda ação ocorre posteriormente à primeira.",
         "topic_tags": [
           "Coesão sequencial",
           "Marcador temporal",
           "Sequência",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, a respeito de coesão e coerência, assinale a correta:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, qual alternativa apresenta um mecanismo de coesão referencial por substituição nominal?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O programa foi ampliado porque havia necessidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O programa foi ampliado, portanto houve mais atendimentos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O programa foi ampliado, mas o orçamento permaneceu limitado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O programa foi ampliado depois da reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O programa foi ampliado. A iniciativa alcançou novas famílias.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'A iniciativa' retoma 'o programa' por uma expressão nominal relacionada, mantendo o referente sem repetir a mesma forma.",
+        "topic_tags": [
+          "Coesão referencial",
+          "Substituição lexical",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-04-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: sobre coesão e coerência, assinale a correta:",
         "options": [
           {
             "position": 1,
@@ -1002,261 +1053,222 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Os conceitos são relacionados, mas não idênticos: coesão enfatiza mecanismos linguísticos de articulação, enquanto coerência envolve a organização global do sentido.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Os conceitos são relacionados, mas não idênticos: coesão enfatiza mecanismos linguísticos de articulação, enquanto coerência envolve a organização global do sentido.",
         "topic_tags": [
           "Coesão textual",
           "Coerência textual",
           "Diferença conceitual",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-04-025",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, em uma questão sobre coesão referencial, a primeira providência deve ser:",
-        "options": [
-          {
-            "position": 1,
-            "body": "identificar qual termo ou informação o elemento destacado retoma ou antecipa.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "classificar todas as palavras do texto antes de considerar o contexto.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "ignorar os períodos anteriores ao termo destacado.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "considerar que todo pronome possui necessariamente valor temporal.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "substituir o elemento destacado por qualquer palavra de sentido aproximado.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A análise referencial exige localizar o referente e a relação construída pelo elemento destacado dentro do contexto.",
-        "topic_tags": [
-          "Coesão referencial",
-          "Estratégia de prova",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-026",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Considerando a literalidade e a aplicação do conteúdo, com base no conteúdo previsto no edital de Trindade-PE, leia: 'O município divulgou o calendário. Depois, as equipes iniciaram a mobilização.' O termo 'Depois' contribui para a coesão ao:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, em 'A equipe identificou o problema; por isso, reorganizou as visitas.', a expressão 'por isso' estabelece relação de:",
         "options": [
           {
             "position": 1,
-            "body": "indicar uma causa obrigatória para a primeira ação.",
+            "body": "comparação.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "transformar a primeira oração em pergunta.",
+            "body": "condição.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "estabelecer uma sequência temporal entre as ações.",
-            "is_correct": true
+            "body": "alternância.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "introduzir uma oposição entre município e equipes.",
+            "body": "oposição.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "retomar nominalmente o termo 'calendário'.",
-            "is_correct": false
+            "body": "consequência.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. 'Depois' organiza temporalmente os acontecimentos, indicando que a segunda ação ocorre posteriormente à primeira.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'Por isso' introduz a consequência ou resultado decorrente da informação anterior.",
         "topic_tags": [
           "Coesão sequencial",
-          "Marcador temporal",
-          "Sequência",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "Conectivos",
+          "Consequência",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-027",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Em um exercício de comparação entre regras e exceções, indique a opção em que o conectivo expressa oposição:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: em 'A unidade ampliou o atendimento. Essa medida beneficiou os usuários.', a expressão 'Essa medida' exerce função de:",
         "options": [
           {
             "position": 1,
-            "body": "A equipe iniciou a atividade para orientar os moradores.",
+            "body": "indicação de dúvida.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "A equipe se preparou e iniciou a atividade.",
+            "body": "introdução de um referente necessariamente desconhecido.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "A equipe iniciou a atividade porque recebeu autorização.",
+            "body": "marcação exclusiva de tempo futuro.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "A equipe iniciou a atividade, porém precisou interrompê-la.",
+            "body": "retomada referencial de uma informação anterior.",
             "is_correct": true
           },
           {
             "position": 5,
-            "body": "A equipe iniciou a atividade; portanto, registrou o atendimento.",
+            "body": "marcação de oposição.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. 'Porém' estabelece contraste ou oposição entre as informações conectadas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'Essa medida' retoma a ação de ampliar o atendimento, evitando repetição integral e mantendo a continuidade temática.",
         "topic_tags": [
-          "Coesão sequencial",
-          "Conectivos",
-          "Oposição",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Coesão referencial",
+          "Retomada nominal",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-028",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante uma revisão orientada para o concurso, indique a opção em que o conectivo expressa oposição:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, indique a opção em que o conectivo expressa oposição:",
         "options": [
           {
             "position": 1,
-            "body": "A equipe iniciou a atividade, porém precisou interrompê-la.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "A equipe iniciou a atividade; portanto, registrou o atendimento.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "A equipe iniciou a atividade para orientar os moradores.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "A equipe se preparou e iniciou a atividade.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "A equipe iniciou a atividade porque recebeu autorização.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A equipe iniciou a atividade, porém precisou interrompê-la.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "A equipe iniciou a atividade; portanto, registrou o atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe iniciou a atividade para orientar os moradores.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. 'Porém' estabelece contraste ou oposição entre as informações conectadas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'Porém' estabelece contraste ou oposição entre as informações conectadas.",
         "topic_tags": [
           "Coesão sequencial",
           "Conectivos",
           "Oposição",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-029",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Em uma questão contextualizada de maior complexidade, em 'A unidade ampliou o atendimento. Essa medida beneficiou os usuários.', a expressão 'Essa medida' exerce função de:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, em 'O agente visitou a família. Ele registrou a orientação no sistema.', o pronome 'Ele' contribui para a coesão porque:",
         "options": [
           {
             "position": 1,
-            "body": "marcação de oposição.",
+            "body": "elimina o sujeito da primeira oração.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "indicação de dúvida.",
-            "is_correct": false
+            "body": "retoma o referente 'o agente'.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "introdução de um referente necessariamente desconhecido.",
+            "body": "introduz um assunto sem relação com a frase anterior.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "marcação exclusiva de tempo futuro.",
+            "body": "estabelece uma oposição entre as orações.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "retomada referencial de uma informação anterior.",
-            "is_correct": true
+            "body": "indica exclusivamente uma relação temporal.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. 'Essa medida' retoma a ação de ampliar o atendimento, evitando repetição integral e mantendo a continuidade temática.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O pronome retoma um referente já apresentado, estabelecendo coesão referencial.",
         "topic_tags": [
           "Coesão referencial",
-          "Retomada nominal",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Pronomes",
+          "Retomada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-04-030",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um simulado para a GCM de Trindade-PE: em 'A equipe identificou o problema; por isso, reorganizou as visitas.', a expressão 'por isso' estabelece relação de:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: assinale a expressão que funciona como marcador temporal:",
         "options": [
           {
             "position": 1,
-            "body": "alternância.",
-            "is_correct": false
+            "body": "até o momento.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "oposição.",
+            "body": "apesar disso.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "consequência.",
-            "is_correct": true
+            "body": "por exemplo.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "comparação.",
+            "body": "em razão de.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "condição.",
+            "body": "por causa disso.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. 'Por isso' introduz a consequência ou resultado decorrente da informação anterior.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'Até o momento' situa a informação no tempo e delimita seu alcance temporal.",
         "topic_tags": [
           "Coesão sequencial",
-          "Conectivos",
-          "Consequência",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "Marcador temporal",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       }
     ]
