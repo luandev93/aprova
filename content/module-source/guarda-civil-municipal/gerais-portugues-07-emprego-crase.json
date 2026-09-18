@@ -81,27 +81,27 @@
         "options": [
           {
             "position": 1,
-            "body": "O agente entregou o relatório à ela.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A equipe iniciou à orientar as famílias.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "O usuário dirigiu-se à unidade de saúde.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "A visita foi realizada à domicílio.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Os profissionais ficaram frente à frente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O agente entregou o relatório à ela.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe iniciou à orientar as famílias.",
             "is_correct": false
           }
         ],
@@ -159,27 +159,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A equipe saiu à tarde.",
+            "body": "A ação ocorreu à medida que chegaram os moradores.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "A equipe saiu à tarde.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "O agente começou a registrar as visitas.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "O usuário retornou à unidade.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "A reunião ocorreu às nove horas.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "A ação ocorreu à medida que chegaram os moradores.",
+            "body": "A reunião ocorreu às nove horas.",
             "is_correct": false
           }
         ],
@@ -198,27 +198,27 @@
         "options": [
           {
             "position": 1,
-            "body": "a palavra 'supervisora' é feminina, e isso basta para haver crase.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "o verbo 'recorrer' exige preposição 'a', e 'supervisora' admite artigo feminino.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "o termo aparece no final da oração.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "todo objeto indireto recebe acento grave.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "o acento grave indica respeito hierárquico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a palavra 'supervisora' é feminina, e isso basta para haver crase.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o verbo 'recorrer' exige preposição 'a', e 'supervisora' admite artigo feminino.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "o termo aparece no final da oração.",
             "is_correct": false
           }
         ],
@@ -237,28 +237,28 @@
         "options": [
           {
             "position": 1,
-            "body": "à — aos",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "a — os",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "à — os",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "a — aos",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "há — aos",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "à — aos",
+            "is_correct": true
           }
         ],
         "explanation": "'Referir-se' rege 'a': a + a campanha = à campanha; a + os resultados = aos resultados.",
@@ -276,27 +276,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A reunião será às 10 horas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "O agente voltou à unidade.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "O relatório foi entregue a/à sua coordenadora.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "O profissional começou a trabalhar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "A visita ocorreu à tarde.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A reunião será às 10 horas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O agente voltou à unidade.",
             "is_correct": false
           }
         ],
@@ -315,27 +315,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Vou à Brasília, porque todo nome de cidade exige artigo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Vou a Bahia, porque nomes próprios nunca admitem artigo.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Vou à Bahia, pois se diz 'volto da Bahia'.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Vou à Recife, porque a palavra termina em 'e'.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Vou há Bahia, porque se trata de deslocamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Vou à Brasília, porque todo nome de cidade exige artigo.",
             "is_correct": false
           }
         ],
@@ -354,27 +354,27 @@
         "options": [
           {
             "position": 1,
-            "body": "À medida que a campanha avançava, a equipe atendia à população.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "A medida que a campanha avançava, a equipe atendia à população.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "À medida que a campanha avançava, a equipe atendia a população, obrigatoriamente sem artigo.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "À medida que a campanha avançava, a equipe atendia à cada família.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "A medida que a campanha avançava, a equipe atendia à ela.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "À medida que a campanha avançava, a equipe atendia à população.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "A medida que a campanha avançava, a equipe atendia à população.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "À medida que a campanha avançava, a equipe atendia a população, obrigatoriamente sem artigo.",
             "is_correct": false
           }
         ],
@@ -393,27 +393,27 @@
         "options": [
           {
             "position": 1,
-            "body": "O protocolo faz referência aquele procedimento.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "O protocolo faz referência àquele procedimento.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "O protocolo faz referência áquele procedimento.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "O protocolo faz referência háquele procedimento.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "O protocolo faz referência à aquele procedimento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O protocolo faz referência aquele procedimento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O protocolo faz referência àquele procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "O protocolo faz referência áquele procedimento.",
             "is_correct": false
           }
         ],
@@ -432,28 +432,28 @@
         "options": [
           {
             "position": 1,
-            "body": "o adjetivo 'útil' exige preposição 'a', combinada com os artigos de 'prevenção' e 'controle'.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "a crase é exigida diante de qualquer substantivo abstrato.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "o primeiro complemento é feminino e o segundo dispensa preposição.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "o acento grave foi usado apenas para manter o ritmo da frase.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "a palavra 'prevenção' recebe crase por terminar em '-ção'.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o adjetivo 'útil' exige preposição 'a', combinada com os artigos de 'prevenção' e 'controle'.",
+            "is_correct": true
           }
         ],
         "explanation": "A regência nominal de 'útil' fornece a preposição 'a'; os artigos formam 'à prevenção' e 'ao controle'.",
