@@ -114,24 +114,49 @@ func main() {
 	}
 
 	groups:=map[string][]candidate{}
-	for _,q:=range questions { groups[q.SubjectID.String()+":"+q.Fingerprint]=append(groups[q.SubjectID.String()+":"+q.Fingerprint],q) }
-	var deactivate []uuid.UUID
+	totalBySubject:=map[string]int{}
+	for _,q:=range questions {
+		groups[q.SubjectID.String()+":"+q.Fingerprint]=append(groups[q.SubjectID.String()+":"+q.Fingerprint],q)
+		totalBySubject[q.Subject]++
+	}
+	minimumActive:=map[string]int{
+		"Língua Portuguesa": 250,
+		"Informática": 250,
+		"Conhecimentos Profissionais — Guarda Civil Municipal": 321,
+		"Legislação Complementar": 321,
+	}
 	duplicateGroups:=0
-	keptBySubject:=map[string]int{}
-	disabledBySubject:=map[string]int{}
+	duplicatesBySubject:=map[string][]candidate{}
 	for _,group:=range groups {
 		sort.Slice(group,func(i,j int)bool{
 			if group[i].Attempts!=group[j].Attempts { return group[i].Attempts>group[j].Attempts }
 			if !group[i].CreatedAt.Equal(group[j].CreatedAt) { return group[i].CreatedAt.Before(group[j].CreatedAt) }
 			return group[i].ID.String()<group[j].ID.String()
 		})
-		keptBySubject[group[0].Subject]++
 		if len(group)>1 {
 			duplicateGroups++
-			for _,q:=range group[1:] { deactivate=append(deactivate,q.ID); disabledBySubject[q.Subject]++ }
+			duplicatesBySubject[group[0].Subject]=append(duplicatesBySubject[group[0].Subject],group[1:]...)
 		}
 	}
-
+	var deactivate []uuid.UUID
+	keptBySubject:=map[string]int{}
+	disabledBySubject:=map[string]int{}
+	for subject,total:=range totalBySubject {
+		floor,ok:=minimumActive[subject]
+		if !ok { log.Fatalf("missing minimum-active policy for subject %q",subject) }
+		if total<floor { log.Fatalf("subject %q has %d active questions, below required floor %d",subject,total,floor) }
+		candidates:=duplicatesBySubject[subject]
+		sort.Slice(candidates,func(i,j int)bool{
+			if candidates[i].Attempts!=candidates[j].Attempts { return candidates[i].Attempts<candidates[j].Attempts }
+			if !candidates[i].CreatedAt.Equal(candidates[j].CreatedAt) { return candidates[i].CreatedAt.After(candidates[j].CreatedAt) }
+			return candidates[i].ID.String()>candidates[j].ID.String()
+		})
+		limit:=total-floor
+		if limit>len(candidates) { limit=len(candidates) }
+		for _,q:=range candidates[:limit] { deactivate=append(deactivate,q.ID) }
+		disabledBySubject[subject]=limit
+		keptBySubject[subject]=total-limit
+	}
 	sort.Slice(deactivate,func(i,j int)bool{return deactivate[i].String()<deactivate[j].String()})
 	for _,id:=range deactivate {
 		tag,err:=tx.Exec(ctx,`
@@ -149,7 +174,7 @@ func main() {
 
 	var activeAfter int
 	if err:=tx.QueryRow(ctx,`SELECT count(*) FROM questions q JOIN subjects s ON s.id=q.subject_id WHERE s.course_id=$1 AND q.is_active=true`,courseID).Scan(&activeAfter);err!=nil{log.Fatal(err)}
-	if activeAfter!=len(groups){log.Fatalf("verification failed: %d active, expected %d",activeAfter,len(groups))}
+	expectedActive:=len(questions)-len(deactivate)\n\tif activeAfter!=expectedActive{log.Fatalf("verification failed: %d active, expected %d",activeAfter,expectedActive)}
 
 	mode:="DRY-RUN (rolled back)"
 	if *apply {
