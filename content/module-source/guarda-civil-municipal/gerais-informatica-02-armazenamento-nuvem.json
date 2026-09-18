@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "enviar dados para o serviço remoto.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "apagar local.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "imprimir.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "compactar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "trazer da nuvem.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "enviar dados para o serviço remoto.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "apagar local.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "imprimir.",
             "is_correct": false
           }
         ],
@@ -109,28 +109,28 @@
         "options": [
           {
             "position": 1,
-            "body": "propaga alterações entre locais.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "impede exclusão.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "dispensa internet sempre.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "garante versão eterna.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "é sempre backup.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "propaga alterações entre locais.",
+            "is_correct": true
           }
         ],
         "explanation": "Alterações, inclusive exclusões, podem propagar-se.",
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "não aparece no explorador.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "não pode ser baixado.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "ocupa sempre espaço completo.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "normalmente exige conexão para abrir.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "é backup offline.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não aparece no explorador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não pode ser baixado.",
             "is_correct": false
           }
         ],
@@ -185,27 +185,27 @@
         "options": [
           {
             "position": 1,
-            "body": "só visualiza.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "permite modificar conteúdo conforme regras.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "torna proprietário sempre.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "impede download necessariamente.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "é pública.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "só visualiza.",
             "is_correct": false
           }
         ],
@@ -223,28 +223,28 @@
         "options": [
           {
             "position": 1,
-            "body": "pode ser usado por quem obtiver o link.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "exige conta específica sempre.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "não pode vazar.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "expira obrigatoriamente.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "é mais restrito.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pode ser usado por quem obtiver o link.",
+            "is_correct": true
           }
         ],
         "explanation": "Seu escopo amplia risco de encaminhamento.",
@@ -261,27 +261,27 @@
         "options": [
           {
             "position": 1,
-            "body": "dispensar prazo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "compartilhar senha.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "editar para todos.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "conceder apenas acesso necessário.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "usar link público.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "dispensar prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "compartilhar senha.",
             "is_correct": false
           }
         ],
@@ -299,28 +299,28 @@
         "options": [
           {
             "position": 1,
-            "body": "impede invasão.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "elimina exclusão.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "é armazenamento local.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "substitui todo backup.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "ajuda recuperar estados anteriores, sujeito à retenção.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "impede invasão.",
+            "is_correct": false
           }
         ],
         "explanation": "É útil, mas não cobre todos os cenários.",
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "trazer da nuvem.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "enviar dados para o serviço remoto.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "apagar local.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "imprimir.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "compactar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "trazer da nuvem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "enviar dados para o serviço remoto.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "apagar local.",
             "is_correct": false
           }
         ],
@@ -453,27 +453,27 @@
         "options": [
           {
             "position": 1,
-            "body": "não aparece no explorador.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "não pode ser baixado.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "ocupa sempre espaço completo.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "normalmente exige conexão para abrir.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "é backup offline.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não aparece no explorador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não pode ser baixado.",
             "is_correct": false
           }
         ],
@@ -493,28 +493,28 @@
         "options": [
           {
             "position": 1,
-            "body": "é mais restrito.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "pode ser usado por quem obtiver o link.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "exige conta específica sempre.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "não pode vazar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "expira obrigatoriamente.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é mais restrito.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pode ser usado por quem obtiver o link.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Seu escopo amplia risco de encaminhamento.",
@@ -533,27 +533,27 @@
         "options": [
           {
             "position": 1,
-            "body": "é armazenamento local.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "substitui todo backup.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "ajuda recuperar estados anteriores, sujeito à retenção.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "impede invasão.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "elimina exclusão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é armazenamento local.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "substitui todo backup.",
             "is_correct": false
           }
         ],
@@ -573,27 +573,27 @@
         "options": [
           {
             "position": 1,
-            "body": "protege dados em contextos definidos, sem eliminar compartilhamento indevido.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "substitui senha.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "garante backup.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "torna link privado.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "impede todo erro humano.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "protege dados em contextos definidos, sem eliminar compartilhamento indevido.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "substitui senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "garante backup.",
             "is_correct": false
           }
         ],
@@ -609,288 +609,214 @@
         "id": "APROVA-GCM-INFO-02-016",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, item somente online:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, histórico de versões:",
         "options": [
           {
             "position": 1,
-            "body": "é backup offline.",
+            "body": "substitui todo backup.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "não aparece no explorador.",
-            "is_correct": false
+            "body": "ajuda recuperar estados anteriores, sujeito à retenção.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "não pode ser baixado.",
+            "body": "impede invasão.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "ocupa sempre espaço completo.",
+            "body": "elimina exclusão.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "normalmente exige conexão para abrir.",
-            "is_correct": true
+            "body": "é armazenamento local.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O conteúdo é obtido sob demanda.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. É útil, mas não cobre todos os cenários.",
         "topic_tags": [
           "Armazenamento em nuvem",
-          "Sob demanda",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Versões",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-02-017",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, upload significa:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: cota cheia pode:",
         "options": [
           {
             "position": 1,
-            "body": "trazer da nuvem.",
+            "body": "apagar vírus.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "enviar dados para o serviço remoto.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "apagar local.",
+            "body": "aumentar sincronização.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "body": "impedir novos uploads ou atualizações.",
+            "is_correct": true
+          },
+          {
             "position": 4,
-            "body": "imprimir.",
+            "body": "ativar MFA.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "compactar.",
+            "body": "criar backup.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Upload transfere do cliente para a nuvem.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Limite de armazenamento afeta operações.",
         "topic_tags": [
           "Armazenamento em nuvem",
-          "Transferência",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "Cota",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-02-018",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, sincronização:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, criptografia:",
         "options": [
           {
             "position": 1,
-            "body": "dispensa internet sempre.",
+            "body": "garante backup.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "garante versão eterna.",
+            "body": "torna link privado.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é sempre backup.",
+            "body": "impede todo erro humano.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "propaga alterações entre locais.",
+            "body": "protege dados em contextos definidos, sem eliminar compartilhamento indevido.",
             "is_correct": true
           },
           {
             "position": 5,
-            "body": "impede exclusão.",
+            "body": "substitui senha.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Alterações, inclusive exclusões, podem propagar-se.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Controles de acesso continuam necessários.",
         "topic_tags": [
           "Armazenamento em nuvem",
-          "Sincronização",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Criptografia",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-02-019",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, criptografia:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, com base no conteúdo previsto no edital de Trindade-PE, histórico de versões:",
         "options": [
           {
             "position": 1,
-            "body": "substitui senha.",
+            "body": "impede invasão.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "garante backup.",
+            "body": "elimina exclusão.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "torna link privado.",
+            "body": "é armazenamento local.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "impede todo erro humano.",
+            "body": "substitui todo backup.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "protege dados em contextos definidos, sem eliminar compartilhamento indevido.",
+            "body": "ajuda recuperar estados anteriores, sujeito à retenção.",
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Controles de acesso continuam necessários.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. É útil, mas não cobre todos os cenários.",
         "topic_tags": [
           "Armazenamento em nuvem",
-          "Criptografia",
+          "Versões",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-02-020",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, download significa:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em um exercício de consolidação inspirado no perfil das provas anexadas, criptografia:",
         "options": [
           {
             "position": 1,
-            "body": "excluir.",
-            "is_correct": false
+            "body": "protege dados em contextos definidos, sem eliminar compartilhamento indevido.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "enviar.",
+            "body": "substitui senha.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "obter da nuvem no dispositivo.",
-            "is_correct": true
+            "body": "garante backup.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "sincronizar senha.",
+            "body": "torna link privado.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "compartilhar link.",
+            "body": "impede todo erro humano.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Download realiza transferência para o cliente.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Controles de acesso continuam necessários.",
         "topic_tags": [
           "Armazenamento em nuvem",
-          "Transferência",
+          "Criptografia",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-02-021",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, cota cheia pode:",
-        "options": [
-          {
-            "position": 1,
-            "body": "aumentar sincronização.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "impedir novos uploads ou atualizações.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "ativar MFA.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "criar backup.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "apagar vírus.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Limite de armazenamento afeta operações.",
-        "topic_tags": [
-          "Armazenamento em nuvem",
-          "Cota",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-02-022",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: upload significa:",
-        "options": [
-          {
-            "position": 1,
-            "body": "apagar local.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "imprimir.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "compactar.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "trazer da nuvem.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "enviar dados para o serviço remoto.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Upload transfere do cliente para a nuvem.",
-        "topic_tags": [
-          "Armazenamento em nuvem",
-          "Transferência",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-02-023",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, histórico de versões:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, histórico de versões:",
         "options": [
           {
             "position": 1,
@@ -918,93 +844,178 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É útil, mas não cobre todos os cenários.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. É útil, mas não cobre todos os cenários.",
         "topic_tags": [
           "Armazenamento em nuvem",
           "Versões",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-02-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: cota cheia pode:",
+        "options": [
+          {
+            "position": 1,
+            "body": "criar backup.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apagar vírus.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "aumentar sincronização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "impedir novos uploads ou atualizações.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "ativar MFA.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Limite de armazenamento afeta operações.",
+        "topic_tags": [
+          "Armazenamento em nuvem",
+          "Cota",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-02-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, criptografia:",
+        "options": [
+          {
+            "position": 1,
+            "body": "impede todo erro humano.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "protege dados em contextos definidos, sem eliminar compartilhamento indevido.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "substitui senha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "garante backup.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "torna link privado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Controles de acesso continuam necessários.",
+        "topic_tags": [
+          "Armazenamento em nuvem",
+          "Criptografia",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-02-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, criptografia:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, com base no conteúdo previsto no edital de Trindade-PE, histórico de versões:",
         "options": [
           {
             "position": 1,
-            "body": "substitui senha.",
-            "is_correct": false
+            "body": "ajuda recuperar estados anteriores, sujeito à retenção.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "garante backup.",
+            "body": "impede invasão.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "torna link privado.",
+            "body": "elimina exclusão.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "impede todo erro humano.",
+            "body": "é armazenamento local.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "protege dados em contextos definidos, sem eliminar compartilhamento indevido.",
-            "is_correct": true
+            "body": "substitui todo backup.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Controles de acesso continuam necessários.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. É útil, mas não cobre todos os cenários.",
         "topic_tags": [
           "Armazenamento em nuvem",
-          "Criptografia",
+          "Versões",
           "GCM Trindade-PE",
           "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-02-025",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, menor privilégio recomenda:",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: download significa:",
         "options": [
           {
             "position": 1,
-            "body": "compartilhar senha.",
+            "body": "sincronizar senha.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "editar para todos.",
+            "body": "compartilhar link.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "conceder apenas acesso necessário.",
-            "is_correct": true
+            "body": "excluir.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "usar link público.",
+            "body": "enviar.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "dispensar prazo.",
-            "is_correct": false
+            "body": "obter da nuvem no dispositivo.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Permissão mínima reduz exposição.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Download realiza transferência para o cliente.",
         "topic_tags": [
           "Armazenamento em nuvem",
-          "Segurança",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Transferência",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       }
     ]
