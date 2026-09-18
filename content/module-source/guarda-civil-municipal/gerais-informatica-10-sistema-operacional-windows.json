@@ -71,27 +71,27 @@
         "options": [
           {
             "position": 1,
-            "body": "editar BIOS.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "gerenciar arquivos e pastas.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "criar CPU.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "substituir firewall.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "enviar e-mail somente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "editar BIOS.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "gerenciar arquivos e pastas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "criar CPU.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "formata.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "apaga.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "devolve ao local original.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "compacta.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "renomeia unidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "formata.",
             "is_correct": false
           }
         ],
@@ -147,28 +147,28 @@
         "options": [
           {
             "position": 1,
-            "body": "troca extensão.",
+            "body": "sempre envia à Lixeira.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "fecha janela.",
+            "body": "troca extensão.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "remove origem.",
+            "body": "fecha janela.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "mantém original e cria cópia no destino.",
-            "is_correct": true
+            "body": "remove origem.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "sempre envia à Lixeira.",
-            "is_correct": false
+            "body": "mantém original e cria cópia no destino.",
+            "is_correct": true
           }
         ],
         "explanation": "Copiar difere de mover.",
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "imprime.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "abre Lixeira.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "bloqueia.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "salva.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "alterna entre janelas abertas.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "imprime.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "abre Lixeira.",
+            "is_correct": false
           }
         ],
         "explanation": "É atalho de alternância de tarefas.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "examinar processos e recursos.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "editar firmware.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "criar domínio.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "criptografar sempre.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "formatar papel.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "examinar processos e recursos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "editar firmware.",
             "is_correct": false
           }
         ],
@@ -261,27 +261,27 @@
         "options": [
           {
             "position": 1,
-            "body": "encerra todos os programas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "protege a sessão sem encerrá-la.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "desinstala apps.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "reinicia.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "apaga senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "encerra todos os programas.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "desfazer.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "copiar.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "excluir sem usar a Lixeira.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "renomear.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "abrir propriedades.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "desfazer.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Se houver rede.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Sempre no boot.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Não; há várias causas e é preciso contexto.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Somente com SSD.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Se houver rede.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sempre no boot.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Sim.",
             "is_correct": false
           }
         ],
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "verificar e corrigir arquivos de sistema danificados, protegendo a integridade do Windows.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "desinstalar programas não utilizados.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "atualizar automaticamente todos os drivers instalados.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "criar um novo usuário administrador.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "formatar o disco rígido automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "verificar e corrigir arquivos de sistema danificados, protegendo a integridade do Windows.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "desinstalar programas não utilizados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "atualizar automaticamente todos os drivers instalados.",
             "is_correct": false
           }
         ],
@@ -492,28 +492,28 @@
         "options": [
           {
             "position": 1,
-            "body": "fecha janela.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "remove origem.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "mantém original e cria cópia no destino.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "sempre envia à Lixeira.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "troca extensão.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "fecha janela.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "remove origem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "mantém original e cria cópia no destino.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Copiar difere de mover.",
@@ -572,28 +572,28 @@
         "options": [
           {
             "position": 1,
-            "body": "renomear.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "abrir propriedades.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "desfazer.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "copiar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "excluir sem usar a Lixeira.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "renomear.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "abrir propriedades.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O atalho ignora a recuperação comum pela Lixeira.",
