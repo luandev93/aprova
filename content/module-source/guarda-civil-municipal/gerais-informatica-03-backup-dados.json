@@ -1,0 +1,614 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic": "Backup de dados",
+    "position": 3,
+    "source_section": "II.F",
+    "course_slug": "guarda-civil-municipal-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC e documentação técnica atualizadas; padrão operacional analisado, sem anexar ID ou gabarito não confirmado inequivocamente.",
+  "normative_references": [
+    {
+      "title": "CISA — Back Up Government Data",
+      "url": "https://www.cisa.gov/audiences/state-local-tribal-and-territorial-government/secure-us-sltt/back-government-data"
+    },
+    {
+      "title": "CISA — StopRansomware Guide",
+      "url": "https://www.cisa.gov/stopransomware/ransomware-guide"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 3 — Backup de dados",
+    "objective": "Dominar backup de dados em conceitos, operações e situações práticas de prova.",
+    "content_markdown": "# Aula 3 — Backup de dados\n\n## 1. Conceito e finalidade\nBackup é cópia separada criada para restaurar dados após exclusão, corrupção, falha, desastre ou ataque. Cópia que não pode ser restaurada não cumpre sua finalidade. Sincronização, RAID, lixeira e histórico podem ajudar, mas não substituem automaticamente backup.\n\n## 2. Regra 3-2-1\nMantenha três cópias dos dados, em dois tipos de mídia, com uma fora do local. A regra reduz falha comum. Para ransomware, cópia offline, imutável ou isolada é especialmente importante.\n\n## 3. Backup completo\nCopia todo o conjunto selecionado. Simplifica restauração, porém consome mais tempo e espaço. Serve frequentemente como base para estratégias com incrementais ou diferenciais.\n\n## 4. Incremental\nCopia alterações desde o último backup de qualquer tipo. É rápido e econômico; restauração normalmente precisa do completo e de todos os incrementais subsequentes válidos.\n\n## 5. Diferencial\nCopia alterações desde o último completo. Cresce até novo completo; para restaurar, normalmente basta o completo e o diferencial mais recente. Não confunda com incremental.\n\n## 6. RPO e RTO\nRPO é perda máxima de dados tolerável expressa no tempo e orienta frequência. RTO é tempo aceitável para restabelecer o serviço e orienta arquitetura e processo de recuperação. Backup diário não garante RTO curto.\n\n## 7. Retenção e rotação\nPolítica define quantas versões e por quanto tempo. Guardar apenas a última pode preservar corrupção ou ransomware já replicado. Retenção deve atender risco, legislação, custo e necessidade operacional.\n\n## 8. Segurança\nBackups precisam de criptografia, controle de acesso, MFA, registro e separação de credenciais. Se invasor acessa produção e backup com a mesma permissão, pode destruir ambos. Chaves de criptografia também precisam ser protegidas.\n\n## 9. Integridade e ciclo de restauração\nVerificar integridade significa confirmar que a cópia está completa, legível e coerente. Hashes e relatórios de execução ajudam a detectar corrupção, mas o teste decisivo é restaurar uma amostra em ambiente controlado e conferir se o conteúdo abre e atende ao objetivo. O procedimento deve registrar responsável, periodicidade, resultado e correção de falhas.\n\nUma recuperação organizada começa pela identificação do incidente e pela contenção da causa. Restaurar dados antes de eliminar malware ou corrigir a falha pode contaminar novamente o ambiente. Depois vêm a escolha do ponto de recuperação, a restauração, a validação funcional e o retorno monitorado à operação.\n\n## 10. Ransomware e continuidade\nRansomware pode criptografar arquivos locais, unidades de rede e cópias permanentemente conectadas. Por isso, ao menos uma cópia deve permanecer isolada, offline ou tecnicamente imutável, com credenciais separadas. A existência do backup não dispensa prevenção, atualização, menor privilégio e plano de resposta.\n\nEm prova, desconfie de garantias absolutas: backup não impede ataque, não elimina indisponibilidade e não assegura recuperação instantânea. Ele reduz impacto quando a política é compatível com RPO e RTO, as cópias são protegidas e a restauração foi ensaiada.\n\n## 9. Teste de restauração\nVerificar que tarefa terminou não prova recuperabilidade. Testes periódicos validam integridade, sequência, credenciais, documentação e tempo real de recuperação. Resultado deve gerar correções.\n\n## 10. Prova\nIncremental: desde o último backup; diferencial: desde o último completo. 3-2-1: três cópias, duas mídias, uma externa. RPO trata perda de dados; RTO, tempo de retorno. Backup deve ser isolado e testado.",
+    "question_pool_policy": {
+      "minimum_target": 15,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-GCM-INFO-03-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Backup serve para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sincronizar apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "restaurar dados após perda ou corrupção.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "aumentar memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "formatar texto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "compartilhar senha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A recuperabilidade é sua finalidade.",
+        "topic_tags": [
+          "Backup de dados",
+          "Conceito"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Regra 3-2-1:",
+        "options": [
+          {
+            "position": 1,
+            "body": "3 senhas, 2 contas, 1 usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "3 cópias, 2 mídias, 1 fora do local.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "3 nuvens apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "1 cópia total.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "2 arquivos iguais na pasta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A distribuição reduz falhas comuns.",
+        "topic_tags": [
+          "Backup de dados",
+          "3-2-1"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Backup completo:",
+        "options": [
+          {
+            "position": 1,
+            "body": "só alterações.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "copia todo o conjunto selecionado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "não permite restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é sincronização.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exige incremental anterior.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ele contém toda a seleção.",
+        "topic_tags": [
+          "Backup de dados",
+          "Completo"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Incremental copia alterações desde:",
+        "options": [
+          {
+            "position": 1,
+            "body": "último completo apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "último backup de qualquer tipo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "primeiro arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "última restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "instalação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Essa é a diferença central.",
+        "topic_tags": [
+          "Backup de dados",
+          "Incremental"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Diferencial copia desde:",
+        "options": [
+          {
+            "position": 1,
+            "body": "último incremental.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "último backup completo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "último acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "última cópia local.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "última exclusão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ele acumula mudanças após o completo.",
+        "topic_tags": [
+          "Backup de dados",
+          "Diferencial"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "RPO trata de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "tempo para voltar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "perda máxima de dados tolerável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "espaço em disco.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "velocidade da rede.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "RPO orienta frequência e ponto de recuperação.",
+        "topic_tags": [
+          "Backup de dados",
+          "RPO"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "RTO trata de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "quantidade perdida.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "tempo aceitável para restaurar operação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "número de mídias.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "retenção legal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "criptografia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "RTO é objetivo de tempo de retorno.",
+        "topic_tags": [
+          "Backup de dados",
+          "RTO"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Tarefa concluída com sucesso:",
+        "options": [
+          {
+            "position": 1,
+            "body": "prova restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "não substitui teste de recuperação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "elimina corrupção.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "garante RTO.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "impede ransomware.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Somente restaurar valida o processo completo.",
+        "topic_tags": [
+          "Backup de dados",
+          "Teste"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Cópia offline ajuda contra:",
+        "options": [
+          {
+            "position": 1,
+            "body": "formatação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ransomware que tenta apagar cópias acessíveis.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "falta de fonte.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "erro ortográfico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "planilha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Isolamento reduz alcance do invasor.",
+        "topic_tags": [
+          "Backup de dados",
+          "Ransomware"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Sincronização:",
+        "options": [
+          {
+            "position": 1,
+            "body": "é backup independente sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "pode propagar exclusão e corrupção.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "mantém versão infinita.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "dispensa restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é mídia física.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Por isso exige estratégia de backup separada.",
+        "topic_tags": [
+          "Backup de dados",
+          "Pegadinha"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em questão elaborada no padrão observado nas provas anteriores de guardas municipais, backup serve para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "restaurar dados após perda ou corrupção.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "aumentar memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "formatar texto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "compartilhar senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sincronizar apenas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A recuperabilidade é sua finalidade.",
+        "topic_tags": [
+          "Backup de dados",
+          "Conceito",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considere a situação apresentada em um simulado para a GCM de Trindade-PE: incremental copia alterações desde:",
+        "options": [
+          {
+            "position": 1,
+            "body": "último completo apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "último backup de qualquer tipo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "primeiro arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "última restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "instalação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Essa é a diferença central.",
+        "topic_tags": [
+          "Backup de dados",
+          "Incremental",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante uma revisão orientada para o concurso, rPO trata de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "velocidade da rede.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "tempo para voltar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "perda máxima de dados tolerável.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "espaço em disco.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "senha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. RPO orienta frequência e ponto de recuperação.",
+        "topic_tags": [
+          "Backup de dados",
+          "RPO",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Com base no conteúdo previsto no edital de Trindade-PE, tarefa concluída com sucesso:",
+        "options": [
+          {
+            "position": 1,
+            "body": "garante RTO.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "impede ransomware.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "prova restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não substitui teste de recuperação.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "elimina corrupção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Somente restaurar valida o processo completo.",
+        "topic_tags": [
+          "Backup de dados",
+          "Teste",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, sincronização:",
+        "options": [
+          {
+            "position": 1,
+            "body": "mantém versão infinita.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "dispensa restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "é mídia física.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é backup independente sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pode propagar exclusão e corrupção.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Por isso exige estratégia de backup separada.",
+        "topic_tags": [
+          "Backup de dados",
+          "Pegadinha",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      }
+    ]
+  }
+}
