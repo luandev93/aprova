@@ -37,27 +37,27 @@
         "options": [
           {
             "position": 1,
-            "body": "compactar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "manter serviço sempre.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "limitar acesso a autorizados.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "garantir velocidade.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "imprimir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "compactar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "manter serviço sempre.",
             "is_correct": false
           }
         ],
@@ -75,27 +75,27 @@
         "options": [
           {
             "position": 1,
+            "body": "indisponibilidade apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "alteração indevida.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "lentidão.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "falta de papel.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "zoom.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "indisponibilidade apenas.",
+            "body": "zoom.",
             "is_correct": false
           }
         ],
@@ -113,27 +113,27 @@
         "options": [
           {
             "position": 1,
-            "body": "duas senhas.",
+            "body": "dois arquivos.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "duas senhas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "fatores de categorias diferentes.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "dois usuários.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "dois navegadores.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "dois arquivos.",
+            "body": "dois navegadores.",
             "is_correct": false
           }
         ],
@@ -151,27 +151,27 @@
         "options": [
           {
             "position": 1,
-            "body": "o que o usuário autenticado pode fazer.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "a velocidade.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "a senha.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "o IP.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "quem alega ser.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o que o usuário autenticado pode fazer.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "a velocidade.",
             "is_correct": false
           }
         ],
@@ -227,27 +227,27 @@
         "options": [
           {
             "position": 1,
-            "body": "sem revisão.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "permissão eterna.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "admin para todos.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "somente acesso necessário.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "senha compartilhada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "sem revisão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "permissão eterna.",
             "is_correct": false
           }
         ],
@@ -265,27 +265,27 @@
         "options": [
           {
             "position": 1,
-            "body": "hardware apenas.",
+            "body": "formatação.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "hardware apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "urgência e confiança para obter ação.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "memória cache.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "impressora.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "formatação.",
+            "body": "impressora.",
             "is_correct": false
           }
         ],
@@ -303,27 +303,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Se houver backup.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Se usar firewall.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Não; seu foco é autenticidade e integridade.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Sempre com PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Se houver backup.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se usar firewall.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Sim.",
             "is_correct": false
           }
         ],
@@ -379,27 +379,27 @@
         "options": [
           {
             "position": 1,
-            "body": "seguir resposta definida, conter e preservar evidências.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "publicar senha.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "ignorar.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "desativar backup.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "apagar evidências.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "seguir resposta definida, conter e preservar evidências.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "publicar senha.",
             "is_correct": false
           }
         ],
@@ -417,27 +417,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Desativar o antivírus durante o uso de redes públicas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Compartilhar a senha apenas com colegas de confiança.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Usar sempre a mesma senha em todos os serviços, para não esquecer.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Implementar autenticação multifator (2FA) para acesso à conta.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Clicar em links recebidos por e-mail para verificar se são confiáveis.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Desativar o antivírus durante o uso de redes públicas.",
             "is_correct": false
           }
         ],
@@ -456,27 +456,27 @@
         "options": [
           {
             "position": 1,
-            "body": "aplicar segurança apenas após a ocorrência de um incidente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "confiar em uma única ferramenta de proteção, desde que seja robusta.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "criar várias camadas de defesa, combinando diferentes tecnologias e práticas.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "eliminar toda senha de acesso para simplificar o uso.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "restringir a proteção apenas ao perímetro da rede.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "aplicar segurança apenas após a ocorrência de um incidente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "confiar em uma única ferramenta de proteção, desde que seja robusta.",
             "is_correct": false
           }
         ],
@@ -494,27 +494,27 @@
         "options": [
           {
             "position": 1,
+            "body": "manter serviço sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "limitar acesso a autorizados.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "garantir velocidade.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "imprimir.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "compactar.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "manter serviço sempre.",
+            "body": "compactar.",
             "is_correct": false
           }
         ],
@@ -574,28 +574,28 @@
         "options": [
           {
             "position": 1,
-            "body": "permissão eterna.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "admin para todos.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "somente acesso necessário.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "senha compartilhada.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "sem revisão.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "permissão eterna.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "admin para todos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente acesso necessário.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Reduz impacto de erro e comprometimento.",
@@ -610,208 +610,294 @@
         "id": "APROVA-GCM-INFO-09-016",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, autorização define:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, assinatura digital garante sigilo do conteúdo por si só?",
         "options": [
           {
             "position": 1,
-            "body": "quem alega ser.",
+            "body": "Se usar firewall.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "o que o usuário autenticado pode fazer.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "a velocidade.",
+            "body": "Sim.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "body": "Não; seu foco é autenticidade e integridade.",
+            "is_correct": true
+          },
+          {
             "position": 4,
-            "body": "a senha.",
+            "body": "Sempre com PDF.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "o IP.",
+            "body": "Se houver backup.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Permissões vêm após autenticação.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Confidencialidade requer criptografia apropriada.",
         "topic_tags": [
           "Noções de segurança da informação",
-          "Acesso",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Assinatura",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-09-017",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, qual das práticas abaixo é mais eficaz para reduzir o risco de um ataque de phishing bem-sucedido contra a conta de um usuário?",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: ameaça e vulnerabilidade são iguais?",
         "options": [
           {
             "position": 1,
-            "body": "Clicar em links recebidos por e-mail para verificar se são confiáveis.",
+            "body": "Sim.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Desativar o antivírus durante o uso de redes públicas.",
-            "is_correct": false
+            "body": "Não; ameaça pode explorar uma fraqueza.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "Compartilhar a senha apenas com colegas de confiança.",
+            "body": "Só em malware.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Usar sempre a mesma senha em todos os serviços, para não esquecer.",
+            "body": "Se houver risco zero.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Implementar autenticação multifator (2FA) para acesso à conta.",
-            "is_correct": true
+            "body": "No e-mail.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Mesmo que a senha seja descoberta por phishing, o segundo fator de autenticação impede o acesso não autorizado.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. São componentes distintos do risco.",
         "topic_tags": [
           "Noções de segurança da informação",
-          "Phishing",
-          "Autenticação em dois fatores",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Risco",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-09-018",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, mFA exige:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, ao suspeitar de incidente institucional deve-se:",
         "options": [
           {
             "position": 1,
-            "body": "dois navegadores.",
+            "body": "publicar senha.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "dois arquivos.",
+            "body": "ignorar.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "duas senhas.",
+            "body": "desativar backup.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "fatores de categorias diferentes.",
-            "is_correct": true
+            "body": "apagar evidências.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "dois usuários.",
-            "is_correct": false
+            "body": "seguir resposta definida, conter e preservar evidências.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Conhecimento mais posse é exemplo.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Resposta coordenada reduz dano e favorece análise.",
         "topic_tags": [
           "Noções de segurança da informação",
-          "Autenticação",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Incidentes",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-09-019",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, ao suspeitar de incidente institucional deve-se:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, assinatura digital garante sigilo do conteúdo por si só?",
         "options": [
           {
             "position": 1,
-            "body": "apagar evidências.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "seguir resposta definida, conter e preservar evidências.",
+            "body": "Não; seu foco é autenticidade e integridade.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "body": "Sempre com PDF.",
+            "is_correct": false
+          },
+          {
             "position": 3,
-            "body": "publicar senha.",
+            "body": "Se houver backup.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "ignorar.",
+            "body": "Se usar firewall.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "desativar backup.",
+            "body": "Sim.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Resposta coordenada reduz dano e favorece análise.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Confidencialidade requer criptografia apropriada.",
         "topic_tags": [
           "Noções de segurança da informação",
-          "Incidentes",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Assinatura",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-09-020",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, integridade protege contra:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: ameaça e vulnerabilidade são iguais?",
         "options": [
           {
             "position": 1,
-            "body": "alteração indevida.",
-            "is_correct": true
+            "body": "Se houver risco zero.",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "lentidão.",
+            "body": "No e-mail.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "falta de papel.",
+            "body": "Sim.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "zoom.",
-            "is_correct": false
+            "body": "Não; ameaça pode explorar uma fraqueza.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "indisponibilidade apenas.",
+            "body": "Só em malware.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Preserva correção e completude.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. São componentes distintos do risco.",
         "topic_tags": [
           "Noções de segurança da informação",
-          "CIA",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Risco",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-09-021",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, ameaça e vulnerabilidade são iguais?",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, ao suspeitar de incidente institucional deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "body": "desativar backup.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apagar evidências.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "seguir resposta definida, conter e preservar evidências.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "publicar senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ignorar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Resposta coordenada reduz dano e favorece análise.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Incidentes",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: assinatura digital garante sigilo do conteúdo por si só?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Não; seu foco é autenticidade e integridade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Sempre com PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Se houver backup.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se usar firewall.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Sim.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Confidencialidade requer criptografia apropriada.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Assinatura",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, ameaça e vulnerabilidade são iguais?",
         "options": [
           {
             "position": 1,
@@ -839,173 +925,95 @@
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. São componentes distintos do risco.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. São componentes distintos do risco.",
         "topic_tags": [
           "Noções de segurança da informação",
           "Risco",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-09-022",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: confidencialidade busca:",
-        "options": [
-          {
-            "position": 1,
-            "body": "compactar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "manter serviço sempre.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "limitar acesso a autorizados.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "garantir velocidade.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "imprimir.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Protege contra divulgação indevida.",
-        "topic_tags": [
-          "Noções de segurança da informação",
-          "CIA",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-09-023",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, assinatura digital garante sigilo do conteúdo por si só?",
-        "options": [
-          {
-            "position": 1,
-            "body": "Sempre com PDF.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Se houver backup.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Se usar firewall.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Não; seu foco é autenticidade e integridade.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Confidencialidade requer criptografia apropriada.",
-        "topic_tags": [
-          "Noções de segurança da informação",
-          "Assinatura",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-09-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, durante uma revisão orientada para o concurso, menor privilégio recomenda:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, ao suspeitar de incidente institucional deve-se:",
         "options": [
           {
             "position": 1,
-            "body": "admin para todos.",
+            "body": "apagar evidências.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "somente acesso necessário.",
+            "body": "seguir resposta definida, conter e preservar evidências.",
             "is_correct": true
           },
           {
             "position": 3,
-            "body": "senha compartilhada.",
+            "body": "publicar senha.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "sem revisão.",
+            "body": "ignorar.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "permissão eterna.",
+            "body": "desativar backup.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Reduz impacto de erro e comprometimento.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Resposta coordenada reduz dano e favorece análise.",
         "topic_tags": [
           "Noções de segurança da informação",
-          "Privilégios",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "Incidentes",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-09-025",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, phishing explora frequentemente:",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: assinatura digital garante sigilo do conteúdo por si só?",
         "options": [
           {
             "position": 1,
-            "body": "formatação.",
+            "body": "Se houver backup.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "hardware apenas.",
+            "body": "Se usar firewall.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "urgência e confiança para obter ação.",
-            "is_correct": true
+            "body": "Sim.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "memória cache.",
-            "is_correct": false
+            "body": "Não; seu foco é autenticidade e integridade.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "impressora.",
+            "body": "Sempre com PDF.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É engenharia social.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Confidencialidade requer criptografia apropriada.",
         "topic_tags": [
           "Noções de segurança da informação",
-          "Phishing",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Assinatura",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       }
     ]
