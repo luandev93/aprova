@@ -77,7 +77,7 @@
             "gêneros textuais",
             "variedades linguísticas"
           ],
-          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "status": "COBERTO_COM_CONTEUDO_PROPRIO_REVISADO",
           "staging_file": "farmaceutico-portugues-01-interpretacao-analise-textual.json"
         },
         {
@@ -89,7 +89,7 @@
             "circulares",
             "protocolos"
           ],
-          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "status": "COBERTO_COM_CONTEUDO_PROPRIO_REVISADO",
           "staging_file": "farmaceutico-portugues-02-redacao-oficial.json"
         },
         {
@@ -113,9 +113,9 @@
         }
       ],
       "reuse_policy": {
-        "source_course_slug": "enfermeiro-trindade-pe-2026",
-        "rule": "Reutilizar integralmente o mesmo bloco de nível superior da área da Saúde.",
-        "status": "APLICADO_2_DE_3_TOPICOS_TOPICO_3_SINTAXE_TEVE_CONTEUDO_PROPRIO_POIS_NAO_EXISTIA_NO_ENFERMEIRO"
+        "rule": "Reuso literal de questões entre cursos é proibido. Somente taxonomia, conceitos e estrutura didática podem ser compartilhados; cada questão deve ter redação, cenário, distratores e explicação próprios.",
+        "exact_question_reuse_limit_percent": 0,
+        "status": "POLITICA_RETIFICADA"
       }
     },
     {
@@ -131,19 +131,19 @@
             "IGEDUC — Calumbi/PE — Farmacêutico — 2025",
             "IGEDUC — Triunfo/PE — Enfermeiro — 2023"
           ],
-          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "status": "COBERTO_COM_CONTEUDO_PROPRIO_REVISADO",
           "staging_file": "farmaceutico-legislacao-saude-01-lei-8080.json"
         },
         {
           "position": 2,
           "title": "Participação da comunidade na gestão do SUS — Lei Federal nº 8.142/1990",
-          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "status": "COBERTO_COM_CONTEUDO_PROPRIO_REVISADO",
           "staging_file": "farmaceutico-legislacao-saude-02-lei-8142.json"
         },
         {
           "position": 3,
           "title": "Saúde na Constituição Federal de 1988",
-          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "status": "COBERTO_COM_CONTEUDO_PROPRIO_REVISADO",
           "staging_file": "farmaceutico-legislacao-saude-03-constituicao-federal.json"
         },
         {
@@ -155,13 +155,13 @@
         {
           "position": 5,
           "title": "Política Nacional de Atenção Básica — Portaria GM/MS nº 2.436/2017",
-          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "status": "COBERTO_COM_CONTEUDO_PROPRIO_REVISADO",
           "staging_file": "farmaceutico-legislacao-saude-05-pnab.json"
         },
         {
           "position": 6,
           "title": "Política Nacional de Humanização",
-          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "status": "COBERTO_COM_CONTEUDO_PROPRIO_REVISADO",
           "staging_file": "farmaceutico-legislacao-saude-06-pnh.json"
         },
         {
@@ -171,32 +171,32 @@
             "IGEDUC — Calumbi/PE — Farmacêutico — 2025",
             "IGEDUC — Calumbi/PE — Enfermeiro — 2025"
           ],
-          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "status": "COBERTO_COM_CONTEUDO_PROPRIO_REVISADO",
           "staging_file": "farmaceutico-legislacao-saude-07-direitos-usuarios.json"
         },
         {
           "position": 8,
           "title": "Direitos das pessoas com transtorno do espectro autista — Lei Federal nº 12.764/2012",
-          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "status": "COBERTO_COM_CONTEUDO_PROPRIO_REVISADO",
           "staging_file": "farmaceutico-legislacao-saude-08-lei-12764-tea.json"
         },
         {
           "position": 9,
           "title": "Saúde Mental — Lei Federal nº 10.216/2001",
-          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "status": "COBERTO_COM_CONTEUDO_PROPRIO_REVISADO",
           "staging_file": "farmaceutico-legislacao-saude-09-lei-10216-saude-mental.json"
         },
         {
           "position": 10,
           "title": "Planos de Saúde — Lei Federal nº 9.656/1998",
-          "status": "COBERTO_VIA_REUSE_ENFERMEIRO",
+          "status": "COBERTO_COM_CONTEUDO_PROPRIO_REVISADO",
           "staging_file": "farmaceutico-legislacao-saude-10-lei-9656-planos-saude.json"
         }
       ],
       "reuse_policy": {
-        "source_course_slug": "enfermeiro-trindade-pe-2026",
-        "rule": "Reutilizar integralmente as dez aulas e questões já produzidas para a mesma seção II.E.",
-        "status": "APLICADO_9_DE_10_TOPICOS_TOPICO_4_TEM_CONTEUDO_PROPRIO"
+        "rule": "Reuso literal de questões entre cursos é proibido. Somente taxonomia, conceitos e estrutura didática podem ser compartilhados; cada questão deve ter redação, cenário, distratores e explicação próprios.",
+        "exact_question_reuse_limit_percent": 0,
+        "status": "POLITICA_RETIFICADA"
       }
     },
     {
@@ -461,9 +461,9 @@
         }
       ],
       "reuse_policy": {
-        "source_course_slug": "acs-trindade-pe-2026",
-        "rule": "O edital repete literalmente os mesmos quinze tópicos já existentes no curso ACS. Como o curso ACS ainda não tinha aulas de Saúde Pública escritas, as 15 aulas foram escritas originalmente aqui (INEDITA_APROVA_VALIDADA) e podem ser reaproveitadas pelo ACS/Enfermeiro/Técnico de Enfermagem quando suas branches forem atualizadas.",
-        "status": "COBERTO_COM_CONTEUDO_NOVO_AQUI_DISPONIVEL_PARA_REUSO_REVERSO"
+        "rule": "Reuso literal de questões entre cursos é proibido. Somente taxonomia, conceitos e estrutura didática podem ser compartilhados; cada questão deve ter redação, cenário, distratores e explicação próprios.",
+        "exact_question_reuse_limit_percent": 0,
+        "status": "POLITICA_RETIFICADA"
       }
     }
   ],
@@ -489,7 +489,26 @@
       "INEDITA_APROVA_VALIDADA"
     ],
     "official_question_policy": "Registrar metadados e URL; não reproduzir integralmente conteúdo protegido.",
-    "publication_rule": "Não importar ou publicar antes de integrar dependências, validar o schema v3 e obter autorização expressa."
+    "publication_rule": "Não importar ou publicar antes de integrar dependências, validar o schema v3 e obter autorização expressa.",
+    "cross_course_question_reuse": {
+      "exact_reuse_limit_percent": 0,
+      "allowed": "Conceitos, taxonomia, referências públicas e estrutura de aula.",
+      "forbidden": "Enunciado, conjunto de alternativas e explicação substancialmente idênticos em cursos acessíveis simultaneamente."
+    },
+    "answer_key_policy": {
+      "target_per_option_percent": 20,
+      "tolerance_percentage_points": 2,
+      "natural_same_answer_transition_percent_range": [
+        14,
+        26
+      ],
+      "maximum_streak": 3,
+      "forbidden_patterns": [
+        "alternância forçada",
+        "ciclo periódico",
+        "posição dedutível pela questão anterior"
+      ]
+    }
   },
   "coverage_model": {
     "metric": "TOPICOS_DO_EDITAL",
@@ -502,7 +521,7 @@
   },
   "editorial_audit": {
     "audited_at": "2026-09-18",
-    "current_questions": 480,
+    "current_questions": 624,
     "target_questions": 1200,
     "target_by_subject": {
       "Língua Portuguesa": 250,
@@ -511,31 +530,59 @@
       "Saúde Pública": 350
     },
     "current_by_subject": {
-      "Língua Portuguesa": 30,
-      "Legislação em Saúde": 100,
-      "Conhecimentos Profissionais — Farmácia": 200,
-      "Saúde Pública": 150
+      "Língua Portuguesa": 59,
+      "Legislação em Saúde": 129,
+      "Conhecimentos Profissionais — Farmácia": 243,
+      "Saúde Pública": 193
     },
     "findings": {
-      "all_questions_source_type": "INEDITA_APROVA_VALIDADA",
-      "difficult_questions": 74,
-      "answer_key_distribution": {
-        "A": 195,
-        "B": 230,
-        "C": 41,
-        "D": 13,
-        "E": 1
+      "effective_bank_after_cross_course_deduplication": 624,
+      "removed_exact_cross_course_reuse": 408,
+      "correct_answer_distribution_by_subject": {
+        "Língua Portuguesa": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 11
+        },
+        "Legislação em Saúde": {
+          "A": 26,
+          "B": 26,
+          "C": 26,
+          "D": 26,
+          "E": 25
+        },
+        "Conhecimentos Profissionais — Farmácia": {
+          "A": 49,
+          "B": 49,
+          "C": 49,
+          "D": 48,
+          "E": 48
+        },
+        "Saúde Pública": {
+          "A": 39,
+          "B": 39,
+          "C": 39,
+          "D": 38,
+          "E": 38
+        }
       },
-      "duplicated_option_sets": 7,
-      "exact_duplicated_statements": 0,
-      "exact_duplicated_explanations": 0
+      "same_answer_transition_percent_range_observed": [
+        14.8,
+        21.1
+      ],
+      "maximum_answer_streak_observed": 3,
+      "exact_cross_course_reuse_allowed_percent": 0
     },
     "blocking_rules": [
-      "Não publicar nem reimportar enquanto o banco não superar 1.000 questões e alcançar a meta editorial de 1.200.",
+      "Não publicar nem reimportar enquanto o banco não alcançar 1.200 questões próprias validadas.",
       "Revisar todas as aulas contra o conteúdo programático do edital de Trindade/PE.",
-      "Corrigir o viés de gabarito sem alterar o conteúdo semântico das alternativas.",
+      "Proibir questões literais ou substancialmente idênticas entre cursos acessíveis ao mesmo usuário.",
+      "Distribuir o gabarito em aproximadamente 20% por alternativa, com repetições naturais, sequência máxima de três e sem ciclos previsíveis.",
       "Manter pelo menos 250 questões nas matérias básicas e mais de 320 nas matérias de maior peso.",
       "Priorizar questões difíceis e pegadinhas compatíveis com o padrão IGEDUC, sem inventar proveniência oficial."
-    ]
+    ],
+    "remaining_to_target": 576
   }
 }
