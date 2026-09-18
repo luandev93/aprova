@@ -20,7 +20,7 @@
     "objective": "Dominar sistema operacional windows em conceitos, operações e situações práticas de prova.",
     "content_markdown": "# Aula 10 — Sistema operacional Windows\n\n## 1. Função do sistema operacional\nO Windows gerencia processador, memória, arquivos, dispositivos, usuários e aplicativos. Ele oferece interface gráfica e serviços de sistema. Aplicativo não é sistema operacional; driver traduz operações para hardware específico; firmware inicia e controla funções básicas do equipamento.\n\n## 2. Área de trabalho e janelas\nÁrea de trabalho reúne plano de fundo, ícones, barra de tarefas e menu Iniciar. Minimizar envia a janela à barra sem encerrá-la; maximizar ocupa a área disponível; restaurar retorna ao tamanho anterior; fechar encerra a janela e pode finalizar o aplicativo. Alt+Tab alterna entre janelas abertas.\n\n## 3. Explorador de Arquivos\nO Explorador navega por unidades, pastas e arquivos. Caminho indica localização hierárquica. Arquivo tem nome e extensão; extensão auxilia associação ao programa, mas pode estar ocultada e não garante conteúdo seguro. Barra de endereços, pesquisa, painel de navegação e modos de exibição têm funções diferentes.\n\n## 4. Operações com arquivos\nCopiar mantém o original; mover transfere a localização; renomear altera o nome; excluir envia normalmente à Lixeira quando a origem e configuração permitem. Shift+Delete tende a ignorar a Lixeira. Arrastar pode copiar ou mover conforme origem, destino e teclas modificadoras; confirme o resultado.\n\n## 5. Lixeira\nRestaurar devolve o item ao local original quando possível. Esvaziar remove os itens da Lixeira, mas não é método garantido de destruição irrecuperável. Arquivos de certas unidades removíveis, rede ou muito grandes podem não passar por ela.\n\n## 6. Configurações e Painel de Controle\nConfigurações concentra opções modernas de sistema, dispositivos, rede, contas, privacidade e atualização. Painel de Controle mantém ferramentas tradicionais. Alterar conta, firewall ou programa pode exigir privilégios administrativos; executar como administrador deve ser excepcional.\n\n## 7. Processos e desempenho\nGerenciador de Tarefas mostra aplicativos, processos e uso de CPU, memória, disco e rede. Finalizar tarefa pode perder dados. Inicialização lista programas carregados no login. Alto uso momentâneo não prova infecção; deve ser interpretado com contexto.\n\n## 8. Atualização e segurança\nWindows Update distribui correções e drivers. Microsoft Defender reúne proteção antimalware; Firewall filtra tráfego. Atualização, backup e conta sem privilégio excessivo compõem defesa em camadas. Antivírus não torna seguro qualquer download.\n\n## 9. Usuários, bloqueio e energia\nBloquear preserva a sessão e exige autenticação para retomada; sair encerra a sessão do usuário; suspender mantém estado com baixo consumo; reiniciar encerra e carrega novamente o sistema. Desligar durante atualização pode causar falha. Contas diferentes isolam preferências e permissões.\n\n## 10. Estratégia de prova\nDiferencie minimizar/fechar, bloquear/sair, copiar/mover, Lixeira/destruição definitiva e Configurações/Painel. Observe que caminhos e nomes podem variar entre Windows 10 e 11, mas os conceitos permanecem.",
     "question_pool_policy": {
-      "minimum_target": 15,
+      "minimum_target": 25,
       "official_first": true,
       "original_questions_only_when_official_is_insufficient": true
     },
@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "mantém a janela aberta na barra de tarefas.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "apaga arquivo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "bloqueia usuário.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "reinicia.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "fecha aplicativo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "mantém a janela aberta na barra de tarefas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "apaga arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "bloqueia usuário.",
             "is_correct": false
           }
         ],
@@ -71,27 +71,27 @@
         "options": [
           {
             "position": 1,
-            "body": "substituir firewall.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "enviar e-mail somente.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "editar BIOS.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "gerenciar arquivos e pastas.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "criar CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "substituir firewall.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "enviar e-mail somente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "editar BIOS.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apaga.",
+            "body": "formata.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "apaga.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "devolve ao local original.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "compacta.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "renomeia unidade.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "formata.",
+            "body": "renomeia unidade.",
             "is_correct": false
           }
         ],
@@ -147,28 +147,28 @@
         "options": [
           {
             "position": 1,
+            "body": "mantém original e cria cópia no destino.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "sempre envia à Lixeira.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "troca extensão.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "fecha janela.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "remove origem.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "mantém original e cria cópia no destino.",
-            "is_correct": true
           }
         ],
         "explanation": "Copiar difere de mover.",
@@ -223,28 +223,28 @@
         "options": [
           {
             "position": 1,
-            "body": "criar domínio.",
+            "body": "editar firmware.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "criptografar sempre.",
+            "body": "criar domínio.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "formatar papel.",
+            "body": "criptografar sempre.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "examinar processos e recursos.",
-            "is_correct": true
+            "body": "formatar papel.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "editar firmware.",
-            "is_correct": false
+            "body": "examinar processos e recursos.",
+            "is_correct": true
           }
         ],
         "explanation": "Exibe processos e consumo.",
@@ -261,27 +261,27 @@
         "options": [
           {
             "position": 1,
-            "body": "protege a sessão sem encerrá-la.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "desinstala apps.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "reinicia.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "apaga senha.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "encerra todos os programas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "protege a sessão sem encerrá-la.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "desinstala apps.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reinicia.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "copiar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "excluir sem usar a Lixeira.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "renomear.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "abrir propriedades.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "desfazer.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "copiar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "excluir sem usar a Lixeira.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "renomear.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "Não; há várias causas e é preciso contexto.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Somente com SSD.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Se houver rede.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Sempre no boot.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Sim.",
+            "body": "Sempre no boot.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Só navegadores.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Sem senha.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Se offline.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Sim.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Não; viola menor privilégio.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Só navegadores.",
+            "is_correct": false
           }
         ],
         "explanation": "Privilégio elevado amplia impacto de falhas.",
@@ -413,28 +413,28 @@
         "options": [
           {
             "position": 1,
-            "body": "criar um novo usuário administrador.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "formatar o disco rígido automaticamente.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "verificar e corrigir arquivos de sistema danificados, protegendo a integridade do Windows.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "desinstalar programas não utilizados.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "atualizar automaticamente todos os drivers instalados.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "criar um novo usuário administrador.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "formatar o disco rígido automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "verificar e corrigir arquivos de sistema danificados, protegendo a integridade do Windows.",
+            "is_correct": true
           }
         ],
         "explanation": "O System File Checker (SFC) varre e restaura arquivos de sistema corrompidos ou ausentes a partir de uma cópia protegida.",
@@ -492,28 +492,28 @@
         "options": [
           {
             "position": 1,
-            "body": "sempre envia à Lixeira.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "troca extensão.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "fecha janela.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "remove origem.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "mantém original e cria cópia no destino.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "sempre envia à Lixeira.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Copiar difere de mover.",
@@ -532,28 +532,28 @@
         "options": [
           {
             "position": 1,
-            "body": "criar domínio.",
+            "body": "editar firmware.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "criptografar sempre.",
+            "body": "criar domínio.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "formatar papel.",
+            "body": "criptografar sempre.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "examinar processos e recursos.",
-            "is_correct": true
+            "body": "formatar papel.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "editar firmware.",
-            "is_correct": false
+            "body": "examinar processos e recursos.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Exibe processos e consumo.",
@@ -572,27 +572,27 @@
         "options": [
           {
             "position": 1,
-            "body": "desfazer.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "copiar.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "excluir sem usar a Lixeira.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "renomear.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "abrir propriedades.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "desfazer.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "copiar.",
             "is_correct": false
           }
         ],
@@ -602,6 +602,408 @@
           "Exclusão",
           "GCM Trindade-PE",
           "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-10-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, copiar um arquivo:",
+        "options": [
+          {
+            "position": 1,
+            "body": "remove origem.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "mantém original e cria cópia no destino.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "sempre envia à Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "troca extensão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fecha janela.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Copiar difere de mover.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Arquivos",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-10-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando uma situação prática compatível com o edital, ao executar o comando \"SFC /scannow\" no prompt de comando do Windows, o sistema irá:",
+        "options": [
+          {
+            "position": 1,
+            "body": "desinstalar programas não utilizados.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "atualizar automaticamente todos os drivers instalados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "criar um novo usuário administrador.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "formatar o disco rígido automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "verificar e corrigir arquivos de sistema danificados, protegendo a integridade do Windows.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O System File Checker (SFC) varre e restaura arquivos de sistema corrompidos ou ausentes a partir de uma cópia protegida.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Prompt de comando",
+          "SFC",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-10-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em treinamento preparatório para a atuação municipal, restaurar na Lixeira normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "devolve ao local original.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "compacta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "renomeia unidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "formata.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apaga.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A restauração reverte a exclusão lógica.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Lixeira",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-10-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo estudado nesta aula, executar tudo como administrador é recomendado?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Não; viola menor privilégio.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Só navegadores.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sem senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se offline.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Privilégio elevado amplia impacto de falhas.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Segurança",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-10-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma análise de nível elevado, explorador de Arquivos serve para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "gerenciar arquivos e pastas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "criar CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "substituir firewall.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "enviar e-mail somente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "editar BIOS.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É o gerenciador de arquivos do Windows.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Explorador",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-10-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a revisão final para a prova, uso alto de CPU prova malware?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Se houver rede.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Sempre no boot.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Não; há várias causas e é preciso contexto.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Somente com SSD.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Carga legítima também eleva o uso.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Diagnóstico",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-10-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: minimizar uma janela:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apaga arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "bloqueia usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "reinicia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fecha aplicativo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "mantém a janela aberta na barra de tarefas.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Minimizar não encerra o programa.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Janelas",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-10-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, shift+Delete tende a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "abrir propriedades.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "desfazer.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "copiar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "excluir sem usar a Lixeira.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "renomear.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O atalho ignora a recuperação comum pela Lixeira.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Exclusão",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-10-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Para resolver um caso hipotético de prova, com base no conteúdo previsto no edital de Trindade-PE, shift+Delete tende a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "copiar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "excluir sem usar a Lixeira.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "renomear.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "abrir propriedades.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "desfazer.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O atalho ignora a recuperação comum pela Lixeira.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Exclusão",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-10-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma avaliação que exige atenção às exceções, bloquear o Windows:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apaga senha.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "encerra todos os programas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "protege a sessão sem encerrá-la.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "desinstala apps.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reinicia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A sessão continua ativa.",
+        "topic_tags": [
+          "Sistema operacional Windows",
+          "Sessão",
+          "GCM Trindade-PE",
+          "nível avançado"
         ]
       }
     ]
