@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "saída.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "entrada.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "processamento.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "memória RAM.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "saída.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "aumentar toner.",
+            "body": "apagar fila.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "aumentar toner.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "reconhecer texto em imagem.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "imprimir mais rápido.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "conectar Bluetooth.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "apagar fila.",
+            "body": "conectar Bluetooth.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "velocidade.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "resolução.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "número de cópias.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "energia.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "rede.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "velocidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "resolução.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "número de cópias.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "resolução.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "páginas por minuto.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "memória.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "cor.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "tamanho do papel.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "resolução.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "páginas por minuto.",
+            "is_correct": true
           }
         ],
         "explanation": "É métrica aproximada de velocidade.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "CPU.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "fila de impressão.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "OCR.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "mouse.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "CPU.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apaga fila.",
+            "body": "desliga rede.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "apaga fila.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "suspende processamento sem necessariamente cancelar trabalhos.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "desinstala driver.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "digitaliza.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "desliga rede.",
+            "body": "digitaliza.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "reduzir arquivo sempre.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "aumentar detalhes e tamanho.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "criar OCR perfeito.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "diminuir pixels.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "apagar cores.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "reduzir arquivo sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "aumentar detalhes e tamanho.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "criar OCR perfeito.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "conectado para identificar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "evitado e tratado conforme política de segurança.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "formatado no trabalho.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "usado como teclado.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "compartilhado.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "conectado para identificar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "evitado e tratado conforme política de segurança.",
+            "is_correct": true
           }
         ],
         "explanation": "Pode executar ou transportar conteúdo malicioso.",
