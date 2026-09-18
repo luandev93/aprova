@@ -12,13 +12,13 @@
     "objective": "Aplicar formas de violência, âmbito de incidência, atendimento e medidas protetivas.",
     "content_markdown": "# Aula 4 — Lei Maria da Penha\n\n## 1. Âmbito\nA lei coíbe violência doméstica e familiar contra a mulher na unidade doméstica, família ou relação íntima de afeto, independentemente de coabitação e orientação sexual.\n\n## 2. Formas de violência\nSão formas física, psicológica, sexual, patrimonial e moral. O rol legal descreve exemplos e não reduz violência a agressão corporal.\n\n## 3. Atendimento\nA atuação deve ser articulada, humanizada e evitar revitimização. A autoridade policial adota providências imediatas, registra, colhe provas e remete pedidos de proteção ao Judiciário nos prazos legais.\n\n## 4. Medidas protetivas\nPodem obrigar o agressor, como afastamento e proibição de contato, e proteger a ofendida, seus familiares e patrimônio. Podem ser concedidas de imediato e independem de tipificação penal, ação, inquérito ou boletim, nos termos atuais da lei.\n\n## 5. Descumprimento\nDescumprir decisão judicial que defere medida protetiva é crime próprio. A configuração independe da competência civil ou criminal do juiz que concedeu a medida.\n\n## 6. Vedações\nNos crimes praticados com violência doméstica e familiar, não se aplica a Lei nº 9.099/1995. É vedada pena de cesta básica ou prestação pecuniária isolada e substituição que implique apenas multa.\n\n## 7. Prova\nNão exija casamento, coabitação ou violência física. Identifique vínculo, gênero e forma de violência.",
     "question_pool_policy": {
-      "minimum_target": 15,
+      "minimum_target": 65,
       "official_first": false,
       "original_questions_only_when_official_is_insufficient": true
     },
     "questions": [
       {
-        "id": "APROVA-GCM-LEG-MP-001",
+        "id": "APROVA-GCM-LEG-04-001",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
         "statement": "A Lei Maria da Penha aplica-se à relação íntima de afeto:",
@@ -56,34 +56,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-002",
+        "id": "APROVA-GCM-LEG-04-002",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
         "statement": "Qual é forma de violência prevista na lei?",
         "options": [
           {
             "position": 1,
-            "body": "Somente violência física.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Violência patrimonial.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Divergência política.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Cobrança lícita de dívida.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Discussão sem violência de gênero.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Somente violência física.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Violência patrimonial.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Divergência política.",
             "is_correct": false
           }
         ],
@@ -94,34 +94,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-003",
+        "id": "APROVA-GCM-LEG-04-003",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
         "statement": "Reter documentos e destruir objetos da mulher pode constituir:",
         "options": [
           {
             "position": 1,
-            "body": "violência patrimonial.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "violência institucional sempre.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "contravenção sem relação doméstica.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "apenas violência física.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "ato sem relevância legal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "violência patrimonial.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "violência institucional sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "contravenção sem relação doméstica.",
             "is_correct": false
           }
         ],
@@ -132,7 +132,7 @@
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-004",
+        "id": "APROVA-GCM-LEG-04-004",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Medida protetiva de urgência pode incluir:",
@@ -170,34 +170,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-005",
+        "id": "APROVA-GCM-LEG-04-005",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "O descumprimento de medida protetiva:",
         "options": [
           {
             "position": 1,
-            "body": "depende de nova agressão física.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é permitido se houver recurso.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "constitui crime, independentemente da competência do juiz que a deferiu.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "é apenas desobediência administrativa.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "não tem sanção própria.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "depende de nova agressão física.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é permitido se houver recurso.",
             "is_correct": false
           }
         ],
@@ -208,34 +208,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-006",
+        "id": "APROVA-GCM-LEG-04-006",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Violência psicológica pode envolver:",
         "options": [
           {
             "position": 1,
-            "body": "somente ofensa pública.",
+            "body": "exclusivamente relação sexual forçada.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "somente ofensa pública.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "ameaça, constrangimento, humilhação, manipulação e controle.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "somente lesão corporal.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "apenas dano a objetos.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "exclusivamente relação sexual forçada.",
+            "body": "apenas dano a objetos.",
             "is_correct": false
           }
         ],
@@ -246,34 +246,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-007",
+        "id": "APROVA-GCM-LEG-04-007",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Relação entre duas mulheres:",
         "options": [
           {
             "position": 1,
-            "body": "depende de agressor homem.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "não configura família.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "é sempre excluída.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "pode ser alcançada pela lei, pois relações pessoais independem de orientação sexual.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "só se aplica com casamento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "depende de agressor homem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não configura família.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é sempre excluída.",
             "is_correct": false
           }
         ],
@@ -284,34 +284,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-008",
+        "id": "APROVA-GCM-LEG-04-008",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
         "statement": "Nos crimes de violência doméstica contra a mulher:",
         "options": [
           {
             "position": 1,
-            "body": "sempre cabe composição civil obrigatória.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "somente multa pode ser aplicada.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "não se aplica a Lei nº 9.099/1995.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "a vítima não pode pedir proteção.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "todo processo é privado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sempre cabe composição civil obrigatória.",
             "is_correct": false
           }
         ],
@@ -322,7 +322,7 @@
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-009",
+        "id": "APROVA-GCM-LEG-04-009",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
         "statement": "Ex-companheiro persegue e ameaça a mulher em razão da relação encerrada. A lei:",
@@ -360,35 +360,35 @@
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-010",
+        "id": "APROVA-GCM-LEG-04-010",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
         "statement": "No atendimento, a equipe deve:",
         "options": [
           {
             "position": 1,
-            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "promover reconciliação forçada.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "desacreditar relato sem apuração.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "exigir lesão visível para agir.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "divulgar dados íntimos.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
+            "is_correct": true
           }
         ],
         "explanation": "A lei estrutura atendimento protetivo e articulado.",
@@ -398,34 +398,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-011",
+        "id": "APROVA-GCM-LEG-04-011",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
         "statement": "Em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, a Lei Maria da Penha aplica-se à relação íntima de afeto:",
         "options": [
           {
             "position": 1,
-            "body": "somente durante a convivência.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "apenas em residência comum.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "independentemente de coabitação.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "somente com casamento civil.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "apenas se houver filhos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente durante a convivência.",
             "is_correct": false
           }
         ],
@@ -438,10 +438,738 @@
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-012",
+        "id": "APROVA-GCM-LEG-04-012",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Considere a situação apresentada em um treinamento operacional: medida protetiva de urgência pode incluir:",
+        "options": [
+          {
+            "position": 1,
+            "body": "condenação penal imediata.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "prisão definitiva sem processo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "perda automática de todos os bens.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "expulsão do país.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "afastamento do agressor e proibição de contato.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê medidas restritivas urgentes, não condenação antecipada.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "medidas protetivas",
+          "Trindade-PE",
+          "revisão aplicada"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante um simulado voltado à atuação da guarda municipal, violência psicológica pode envolver:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ameaça, constrangimento, humilhação, manipulação e controle.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "somente lesão corporal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas dano a objetos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exclusivamente relação sexual forçada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente ofensa pública.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A definição legal é ampla e protege autodeterminação e saúde psicológica.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "violência psicológica",
+          "Trindade-PE",
+          "revisão aplicada"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz da redação legal vigente, examine o problema: nos crimes de violência doméstica contra a mulher:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sempre cabe composição civil obrigatória.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "somente multa pode ser aplicada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "não se aplica a Lei nº 9.099/1995.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "a vítima não pode pedir proteção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "todo processo é privado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A Lei Maria da Penha afasta os Juizados Especiais Criminais.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "Lei 9.099",
+          "Trindade-PE",
+          "revisão aplicada"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em estudo de caso para o concurso de Trindade-PE, no atendimento, a equipe deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "desacreditar relato sem apuração.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "exigir lesão visível para agir.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "divulgar dados íntimos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "promover reconciliação forçada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A lei estrutura atendimento protetivo e articulado.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "atendimento",
+          "Trindade-PE",
+          "revisão aplicada"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, medida protetiva de urgência pode incluir:",
+        "options": [
+          {
+            "position": 1,
+            "body": "perda automática de todos os bens.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "expulsão do país.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "afastamento do agressor e proibição de contato.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "condenação penal imediata.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "prisão definitiva sem processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê medidas restritivas urgentes, não condenação antecipada.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "medidas protetivas",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, a Lei Maria da Penha aplica-se à relação íntima de afeto:",
+        "options": [
+          {
+            "position": 1,
+            "body": "independentemente de coabitação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "somente com casamento civil.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas se houver filhos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente durante a convivência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas em residência comum.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 5º dispensa coabitação.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "âmbito",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em treinamento preparatório para a atuação municipal, reter documentos e destruir objetos da mulher pode constituir:",
+        "options": [
+          {
+            "position": 1,
+            "body": "contravenção sem relação doméstica.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas violência física.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ato sem relevância legal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "violência patrimonial.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "violência institucional sempre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A definição patrimonial inclui retenção e destruição de objetos e documentos.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "violência patrimonial",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo estudado nesta aula, no atendimento, a equipe deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "promover reconciliação forçada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "desacreditar relato sem apuração.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exigir lesão visível para agir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "divulgar dados íntimos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei estrutura atendimento protetivo e articulado.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "atendimento",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma análise de nível elevado, qual é forma de violência prevista na lei?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Somente violência física.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Violência patrimonial.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Divergência política.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Cobrança lícita de dívida.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Discussão sem violência de gênero.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê física, psicológica, sexual, patrimonial e moral.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "formas",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a revisão final para a prova, ex-companheiro persegue e ameaça a mulher em razão da relação encerrada. A lei:",
+        "options": [
+          {
+            "position": 1,
+            "body": "pode incidir, pois a relação íntima anterior não exige coabitação atual.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "depende de patrimônio comum.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "não incide após o término.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exige residência conjunta atual.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "protege apenas esposas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O vínculo afetivo anterior pode caracterizar o âmbito doméstico e familiar.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "relação anterior",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: a Lei Maria da Penha aplica-se à relação íntima de afeto:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas se houver filhos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "somente durante a convivência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas em residência comum.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "independentemente de coabitação.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "somente com casamento civil.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 5º dispensa coabitação.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "âmbito",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, nos crimes de violência doméstica contra a mulher:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a vítima não pode pedir proteção.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "todo processo é privado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sempre cabe composição civil obrigatória.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente multa pode ser aplicada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não se aplica a Lei nº 9.099/1995.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A Lei Maria da Penha afasta os Juizados Especiais Criminais.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "Lei 9.099",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, no atendimento, a equipe deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "exigir lesão visível para agir.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "divulgar dados íntimos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "promover reconciliação forçada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "desacreditar relato sem apuração.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei estrutura atendimento protetivo e articulado.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "atendimento",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma avaliação que exige atenção às exceções, relação entre duas mulheres:",
+        "options": [
+          {
+            "position": 1,
+            "body": "é sempre excluída.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "pode ser alcançada pela lei, pois relações pessoais independem de orientação sexual.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "só se aplica com casamento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "depende de agressor homem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não configura família.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O parágrafo único do art. 5º afasta distinção por orientação sexual.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "orientação sexual",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a literalidade e a aplicação do conteúdo, à luz da redação legal vigente, examine o problema: nos crimes de violência doméstica contra a mulher:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a vítima não pode pedir proteção.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "todo processo é privado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sempre cabe composição civil obrigatória.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente multa pode ser aplicada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não se aplica a Lei nº 9.099/1995.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A Lei Maria da Penha afasta os Juizados Especiais Criminais.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "Lei 9.099",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-027",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um exercício de comparação entre regras e exceções, violência psicológica pode envolver:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ameaça, constrangimento, humilhação, manipulação e controle.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "somente lesão corporal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas dano a objetos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exclusivamente relação sexual forçada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente ofensa pública.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A definição legal é ampla e protege autodeterminação e saúde psicológica.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "violência psicológica",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-028",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante um simulado voltado à atuação da guarda municipal, violência psicológica pode envolver:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente ofensa pública.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ameaça, constrangimento, humilhação, manipulação e controle.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "somente lesão corporal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas dano a objetos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exclusivamente relação sexual forçada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A definição legal é ampla e protege autodeterminação e saúde psicológica.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "violência psicológica",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-029",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão contextualizada de maior complexidade, o descumprimento de medida protetiva:",
+        "options": [
+          {
+            "position": 1,
+            "body": "depende de nova agressão física.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "é permitido se houver recurso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "constitui crime, independentemente da competência do juiz que a deferiu.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "é apenas desobediência administrativa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não tem sanção própria.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O tipo legal protege a autoridade da decisão protetiva.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "descumprimento",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-030",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um treinamento operacional: medida protetiva de urgência pode incluir:",
         "options": [
           {
             "position": 1,
@@ -469,59 +1197,425 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê medidas restritivas urgentes, não condenação antecipada.",
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê medidas restritivas urgentes, não condenação antecipada.",
         "topic_tags": [
           "Lei nº 11.340/2006",
           "medidas protetivas",
           "Trindade-PE",
-          "revisão aplicada"
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-013",
+        "id": "APROVA-GCM-LEG-04-031",
         "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Durante um simulado voltado à atuação da guarda municipal, violência psicológica pode envolver:",
+        "difficulty": "DIFICIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, medida protetiva de urgência pode incluir:",
         "options": [
           {
             "position": 1,
-            "body": "somente lesão corporal.",
-            "is_correct": false
+            "body": "afastamento do agressor e proibição de contato.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "apenas dano a objetos.",
+            "body": "condenação penal imediata.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "exclusivamente relação sexual forçada.",
+            "body": "prisão definitiva sem processo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "somente ofensa pública.",
+            "body": "perda automática de todos os bens.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "ameaça, constrangimento, humilhação, manipulação e controle.",
-            "is_correct": true
+            "body": "expulsão do país.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A definição legal é ampla e protege autodeterminação e saúde psicológica.",
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê medidas restritivas urgentes, não condenação antecipada.",
         "topic_tags": [
           "Lei nº 11.340/2006",
-          "violência psicológica",
-          "Trindade-PE",
-          "revisão aplicada"
+          "medidas protetivas",
+          "GCM Trindade-PE",
+          "nível avançado"
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-014",
+        "id": "APROVA-GCM-LEG-04-032",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "À luz da redação legal vigente, examine o problema: nos crimes de violência doméstica contra a mulher:",
+        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, a Lei Maria da Penha aplica-se à relação íntima de afeto:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente com casamento civil.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas se houver filhos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "somente durante a convivência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas em residência comum.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "independentemente de coabitação.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 5º dispensa coabitação.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "âmbito",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-033",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em treinamento preparatório para a atuação municipal, reter documentos e destruir objetos da mulher pode constituir:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas violência física.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ato sem relevância legal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "violência patrimonial.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "violência institucional sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "contravenção sem relação doméstica.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A definição patrimonial inclui retenção e destruição de objetos e documentos.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "violência patrimonial",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-034",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo estudado nesta aula, no atendimento, a equipe deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "divulgar dados íntimos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "promover reconciliação forçada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "desacreditar relato sem apuração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exigir lesão visível para agir.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei estrutura atendimento protetivo e articulado.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "atendimento",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-035",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma análise de nível elevado, qual é forma de violência prevista na lei?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Cobrança lícita de dívida.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Discussão sem violência de gênero.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Somente violência física.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Violência patrimonial.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Divergência política.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê física, psicológica, sexual, patrimonial e moral.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "formas",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-036",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a revisão final para a prova, ex-companheiro persegue e ameaça a mulher em razão da relação encerrada. A lei:",
+        "options": [
+          {
+            "position": 1,
+            "body": "depende de patrimônio comum.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "não incide após o término.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exige residência conjunta atual.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "protege apenas esposas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pode incidir, pois a relação íntima anterior não exige coabitação atual.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O vínculo afetivo anterior pode caracterizar o âmbito doméstico e familiar.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "relação anterior",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-037",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: a Lei Maria da Penha aplica-se à relação íntima de afeto:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas se houver filhos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "somente durante a convivência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas em residência comum.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "independentemente de coabitação.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "somente com casamento civil.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 5º dispensa coabitação.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "âmbito",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-038",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, nos crimes de violência doméstica contra a mulher:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sempre cabe composição civil obrigatória.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "somente multa pode ser aplicada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "não se aplica a Lei nº 9.099/1995.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "a vítima não pode pedir proteção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "todo processo é privado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A Lei Maria da Penha afasta os Juizados Especiais Criminais.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "Lei 9.099",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-039",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, no atendimento, a equipe deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "promover reconciliação forçada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "desacreditar relato sem apuração.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exigir lesão visível para agir.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "divulgar dados íntimos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei estrutura atendimento protetivo e articulado.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "atendimento",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-040",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma avaliação que exige atenção às exceções, relação entre duas mulheres:",
+        "options": [
+          {
+            "position": 1,
+            "body": "é sempre excluída.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "pode ser alcançada pela lei, pois relações pessoais independem de orientação sexual.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "só se aplica com casamento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "depende de agressor homem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não configura família.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O parágrafo único do art. 5º afasta distinção por orientação sexual.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "orientação sexual",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-041",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a literalidade e a aplicação do conteúdo, à luz da redação legal vigente, examine o problema: nos crimes de violência doméstica contra a mulher:",
         "options": [
           {
             "position": 1,
@@ -549,52 +1643,990 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A Lei Maria da Penha afasta os Juizados Especiais Criminais.",
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A Lei Maria da Penha afasta os Juizados Especiais Criminais.",
         "topic_tags": [
           "Lei nº 11.340/2006",
           "Lei 9.099",
           "Trindade-PE",
-          "revisão aplicada"
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
         ]
       },
       {
-        "id": "APROVA-GCM-LEG-MP-015",
+        "id": "APROVA-GCM-LEG-04-042",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em estudo de caso para o concurso de Trindade-PE, no atendimento, a equipe deve:",
+        "statement": "Em um exercício de comparação entre regras e exceções, violência psicológica pode envolver:",
         "options": [
           {
             "position": 1,
-            "body": "promover reconciliação forçada.",
+            "body": "somente ofensa pública.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "desacreditar relato sem apuração.",
-            "is_correct": false
+            "body": "ameaça, constrangimento, humilhação, manipulação e controle.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "exigir lesão visível para agir.",
+            "body": "somente lesão corporal.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "divulgar dados íntimos.",
+            "body": "apenas dano a objetos.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
+            "body": "exclusivamente relação sexual forçada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A definição legal é ampla e protege autodeterminação e saúde psicológica.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "violência psicológica",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-043",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante um simulado voltado à atuação da guarda municipal, violência psicológica pode envolver:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas dano a objetos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "exclusivamente relação sexual forçada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "somente ofensa pública.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ameaça, constrangimento, humilhação, manipulação e controle.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "somente lesão corporal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A definição legal é ampla e protege autodeterminação e saúde psicológica.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "violência psicológica",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-044",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão contextualizada de maior complexidade, o descumprimento de medida protetiva:",
+        "options": [
+          {
+            "position": 1,
+            "body": "depende de nova agressão física.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "é permitido se houver recurso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "constitui crime, independentemente da competência do juiz que a deferiu.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "é apenas desobediência administrativa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não tem sanção própria.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O tipo legal protege a autoridade da decisão protetiva.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "descumprimento",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-045",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um treinamento operacional: medida protetiva de urgência pode incluir:",
+        "options": [
+          {
+            "position": 1,
+            "body": "condenação penal imediata.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "prisão definitiva sem processo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "perda automática de todos os bens.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "expulsão do país.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "afastamento do agressor e proibição de contato.",
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A lei estrutura atendimento protetivo e articulado.",
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê medidas restritivas urgentes, não condenação antecipada.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "medidas protetivas",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-046",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, medida protetiva de urgência pode incluir:",
+        "options": [
+          {
+            "position": 1,
+            "body": "perda automática de todos os bens.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "expulsão do país.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "afastamento do agressor e proibição de contato.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "condenação penal imediata.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "prisão definitiva sem processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê medidas restritivas urgentes, não condenação antecipada.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "medidas protetivas",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-047",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, a Lei Maria da Penha aplica-se à relação íntima de afeto:",
+        "options": [
+          {
+            "position": 1,
+            "body": "independentemente de coabitação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "somente com casamento civil.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas se houver filhos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente durante a convivência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas em residência comum.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 5º dispensa coabitação.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "âmbito",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-048",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em treinamento preparatório para a atuação municipal, reter documentos e destruir objetos da mulher pode constituir:",
+        "options": [
+          {
+            "position": 1,
+            "body": "contravenção sem relação doméstica.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas violência física.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ato sem relevância legal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "violência patrimonial.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "violência institucional sempre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A definição patrimonial inclui retenção e destruição de objetos e documentos.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "violência patrimonial",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-049",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "À luz do conteúdo estudado nesta aula, no atendimento, a equipe deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "divulgar dados íntimos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "promover reconciliação forçada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "desacreditar relato sem apuração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exigir lesão visível para agir.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei estrutura atendimento protetivo e articulado.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "atendimento",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-050",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em uma análise de nível elevado, qual é forma de violência prevista na lei?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Divergência política.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Cobrança lícita de dívida.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Discussão sem violência de gênero.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Somente violência física.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Violência patrimonial.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê física, psicológica, sexual, patrimonial e moral.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "formas",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-051",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante a revisão final para a prova, ex-companheiro persegue e ameaça a mulher em razão da relação encerrada. A lei:",
+        "options": [
+          {
+            "position": 1,
+            "body": "exige residência conjunta atual.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "protege apenas esposas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "pode incidir, pois a relação íntima anterior não exige coabitação atual.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "depende de patrimônio comum.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não incide após o término.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O vínculo afetivo anterior pode caracterizar o âmbito doméstico e familiar.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "relação anterior",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-052",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: a Lei Maria da Penha aplica-se à relação íntima de afeto:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas em residência comum.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "independentemente de coabitação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "somente com casamento civil.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas se houver filhos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente durante a convivência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 5º dispensa coabitação.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "âmbito",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-053",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, nos crimes de violência doméstica contra a mulher:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a vítima não pode pedir proteção.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "todo processo é privado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sempre cabe composição civil obrigatória.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente multa pode ser aplicada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não se aplica a Lei nº 9.099/1995.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A Lei Maria da Penha afasta os Juizados Especiais Criminais.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "Lei 9.099",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-054",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, no atendimento, a equipe deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "promover reconciliação forçada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "desacreditar relato sem apuração.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exigir lesão visível para agir.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "divulgar dados íntimos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei estrutura atendimento protetivo e articulado.",
         "topic_tags": [
           "Lei nº 11.340/2006",
           "atendimento",
           "Trindade-PE",
-          "revisão aplicada"
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-055",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em uma avaliação que exige atenção às exceções, relação entre duas mulheres:",
+        "options": [
+          {
+            "position": 1,
+            "body": "depende de agressor homem.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "não configura família.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "é sempre excluída.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pode ser alcançada pela lei, pois relações pessoais independem de orientação sexual.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "só se aplica com casamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O parágrafo único do art. 5º afasta distinção por orientação sexual.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "orientação sexual",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-056",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considerando a literalidade e a aplicação do conteúdo, à luz da redação legal vigente, examine o problema: nos crimes de violência doméstica contra a mulher:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sempre cabe composição civil obrigatória.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "somente multa pode ser aplicada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "não se aplica a Lei nº 9.099/1995.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "a vítima não pode pedir proteção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "todo processo é privado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A Lei Maria da Penha afasta os Juizados Especiais Criminais.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "Lei 9.099",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-057",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em um exercício de comparação entre regras e exceções, violência psicológica pode envolver:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ameaça, constrangimento, humilhação, manipulação e controle.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "somente lesão corporal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas dano a objetos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exclusivamente relação sexual forçada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente ofensa pública.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A definição legal é ampla e protege autodeterminação e saúde psicológica.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "violência psicológica",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-058",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante um simulado voltado à atuação da guarda municipal, violência psicológica pode envolver:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente ofensa pública.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ameaça, constrangimento, humilhação, manipulação e controle.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "somente lesão corporal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas dano a objetos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exclusivamente relação sexual forçada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A definição legal é ampla e protege autodeterminação e saúde psicológica.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "violência psicológica",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-059",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma questão contextualizada de maior complexidade, o descumprimento de medida protetiva:",
+        "options": [
+          {
+            "position": 1,
+            "body": "não tem sanção própria.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "depende de nova agressão física.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "é permitido se houver recurso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "constitui crime, independentemente da competência do juiz que a deferiu.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "é apenas desobediência administrativa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O tipo legal protege a autoridade da decisão protetiva.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "descumprimento",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-060",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um treinamento operacional: medida protetiva de urgência pode incluir:",
+        "options": [
+          {
+            "position": 1,
+            "body": "condenação penal imediata.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "prisão definitiva sem processo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "perda automática de todos os bens.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "expulsão do país.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "afastamento do agressor e proibição de contato.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê medidas restritivas urgentes, não condenação antecipada.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "medidas protetivas",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-061",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, medida protetiva de urgência pode incluir:",
+        "options": [
+          {
+            "position": 1,
+            "body": "prisão definitiva sem processo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "perda automática de todos os bens.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "expulsão do país.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "afastamento do agressor e proibição de contato.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "condenação penal imediata.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê medidas restritivas urgentes, não condenação antecipada.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "medidas protetivas",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-062",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, a Lei Maria da Penha aplica-se à relação íntima de afeto:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente com casamento civil.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas se houver filhos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "somente durante a convivência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas em residência comum.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "independentemente de coabitação.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 5º dispensa coabitação.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "âmbito",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-063",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em treinamento preparatório para a atuação municipal, reter documentos e destruir objetos da mulher pode constituir:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas violência física.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ato sem relevância legal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "violência patrimonial.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "violência institucional sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "contravenção sem relação doméstica.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A definição patrimonial inclui retenção e destruição de objetos e documentos.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "violência patrimonial",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-064",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "À luz do conteúdo estudado nesta aula, no atendimento, a equipe deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "promover reconciliação forçada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "desacreditar relato sem apuração.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exigir lesão visível para agir.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "divulgar dados íntimos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei estrutura atendimento protetivo e articulado.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "atendimento",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-04-065",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma análise de nível elevado, qual é forma de violência prevista na lei?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Somente violência física.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Violência patrimonial.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Divergência política.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Cobrança lícita de dívida.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Discussão sem violência de gênero.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê física, psicológica, sexual, patrimonial e moral.",
+        "topic_tags": [
+          "Lei nº 11.340/2006",
+          "formas",
+          "GCM Trindade-PE",
+          "nível avançado"
         ]
       }
     ]
