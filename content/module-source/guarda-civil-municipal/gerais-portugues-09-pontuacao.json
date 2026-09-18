@@ -48,28 +48,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Os agentes realizaram as visitas.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "Os, agentes realizaram as visitas.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Os agentes realizaram as, visitas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Os agentes, realizaram as visitas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Os agentes realizaram, as visitas.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os agentes realizaram as visitas.",
+            "is_correct": true
           }
         ],
         "explanation": "Não se separa sujeito de verbo nem verbo de complemento.",
@@ -86,27 +86,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Moradores participem da campanha.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Moradores, participem da campanha.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Moradores participem, da campanha.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Moradores, participem, da campanha.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Moradores; participem da campanha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Moradores participem da campanha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Moradores, participem da campanha.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Moradores participem, da campanha.",
             "is_correct": false
           }
         ],
@@ -124,27 +124,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Pela manhã; os agentes, iniciaram as visitas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Pela manhã os agentes iniciaram as visitas.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Pela manhã, os agentes iniciaram as visitas.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Pela, manhã os agentes iniciaram as visitas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Pela manhã os agentes, iniciaram as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Pela manhã; os agentes, iniciaram as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Pela manhã os agentes iniciaram as visitas.",
             "is_correct": false
           }
         ],
@@ -162,28 +162,28 @@
         "options": [
           {
             "position": 1,
-            "body": "A equipe planejou, a ação mas não a executou.",
+            "body": "A equipe, planejou a ação mas não a executou.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "A equipe planejou a ação mas não, a executou.",
+            "body": "A equipe planejou, a ação mas não a executou.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "A equipe planejou a ação mas, não a executou.",
+            "body": "A equipe planejou a ação mas não, a executou.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "A equipe planejou a ação, mas não a executou.",
-            "is_correct": true
+            "body": "A equipe planejou a ação mas, não a executou.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "A equipe, planejou a ação mas não a executou.",
-            "is_correct": false
+            "body": "A equipe planejou a ação, mas não a executou.",
+            "is_correct": true
           }
         ],
         "explanation": "A oração adversativa introduzida por mas é precedida de vírgula.",
@@ -200,28 +200,28 @@
         "options": [
           {
             "position": 1,
+            "body": "Ana, a coordenadora da unidade, organizou a reunião.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "Ana a coordenadora, da unidade organizou a reunião.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Ana; a coordenadora da unidade organizou a reunião.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Ana, a coordenadora da unidade organizou, a reunião.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "Ana a coordenadora da unidade organizou a reunião.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Ana, a coordenadora da unidade, organizou a reunião.",
-            "is_correct": true
           }
         ],
         "explanation": "O aposto explicativo fica entre vírgulas.",
@@ -238,27 +238,27 @@
         "options": [
           {
             "position": 1,
+            "body": "Os usuários que chegaram cedo foram atendidos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "Os usuários, que chegaram cedo, foram atendidos.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Os usuários chegaram cedo e foram atendidos.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Os usuários chegaram, cedo.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Os usuários foram atendidos cedo.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Os usuários que chegaram cedo foram atendidos.",
+            "body": "Os usuários foram atendidos cedo.",
             "is_correct": false
           }
         ],
@@ -276,27 +276,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A equipe levou: luvas máscaras e formulários.",
+            "body": "A equipe levou três itens;: luvas, máscaras e formulários.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "A equipe levou: luvas máscaras e formulários.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "A equipe levou três itens: luvas, máscaras e formulários.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "A equipe: levou três itens, luvas máscaras e formulários.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "A equipe levou três: itens luvas, máscaras e formulários.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "A equipe levou três itens;: luvas, máscaras e formulários.",
+            "body": "A equipe levou três: itens luvas, máscaras e formulários.",
             "is_correct": false
           }
         ],
@@ -314,27 +314,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Se chover; a ação, será remarcada.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Se chover a ação será remarcada.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Se chover, a ação será remarcada.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Se, chover a ação será remarcada.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Se chover a ação, será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se chover; a ação, será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se chover a ação será remarcada.",
             "is_correct": false
           }
         ],
@@ -352,27 +352,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A lista de moradores, da microárea foi atualizada.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A lista de moradores da microárea foi, atualizada.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "A lista de moradores da microárea, foi atualizada.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "A lista de moradores da microárea foi atualizada.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "A lista, de moradores da microárea foi atualizada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A lista de moradores, da microárea foi atualizada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A lista de moradores da microárea foi, atualizada.",
             "is_correct": false
           }
         ],
@@ -390,28 +390,28 @@
         "options": [
           {
             "position": 1,
-            "body": "O resultado contudo depende, de acompanhamento.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "O resultado; contudo, depende, de acompanhamento.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "O resultado, contudo depende de acompanhamento.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "O resultado contudo, depende de acompanhamento.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "O resultado, contudo, depende de acompanhamento.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O resultado contudo depende, de acompanhamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O resultado; contudo, depende, de acompanhamento.",
+            "is_correct": false
           }
         ],
         "explanation": "A expressão intercalada contudo fica isolada por vírgulas.",
@@ -428,27 +428,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Os agentes realizaram as visitas.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "Os, agentes realizaram as visitas.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Os agentes realizaram as, visitas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Os agentes, realizaram as visitas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Os agentes realizaram, as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Os agentes realizaram as visitas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Os, agentes realizaram as visitas.",
             "is_correct": false
           }
         ],
@@ -468,28 +468,28 @@
         "options": [
           {
             "position": 1,
-            "body": "A equipe planejou a ação mas, não a executou.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A equipe planejou a ação, mas não a executou.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "A equipe, planejou a ação mas não a executou.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "A equipe planejou, a ação mas não a executou.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "A equipe planejou a ação mas não, a executou.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equipe planejou a ação mas, não a executou.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe planejou a ação, mas não a executou.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A oração adversativa introduzida por mas é precedida de vírgula.",
@@ -508,27 +508,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Os usuários foram atendidos cedo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Os usuários que chegaram cedo foram atendidos.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Os usuários, que chegaram cedo, foram atendidos.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Os usuários chegaram cedo e foram atendidos.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Os usuários chegaram, cedo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os usuários foram atendidos cedo.",
             "is_correct": false
           }
         ],
@@ -548,27 +548,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Se chover a ação, será remarcada.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Se chover; a ação, será remarcada.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Se chover a ação será remarcada.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Se chover, a ação será remarcada.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Se, chover a ação será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se chover a ação, será remarcada.",
             "is_correct": false
           }
         ],
@@ -588,28 +588,28 @@
         "options": [
           {
             "position": 1,
-            "body": "O resultado contudo depende, de acompanhamento.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "O resultado; contudo, depende, de acompanhamento.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "O resultado, contudo depende de acompanhamento.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "O resultado contudo, depende de acompanhamento.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "O resultado, contudo, depende de acompanhamento.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "O resultado contudo depende, de acompanhamento.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A expressão intercalada contudo fica isolada por vírgulas.",
