@@ -233,4 +233,50 @@ delas. Antes de gerar o manifesto v3, vale decidir: (a) aceitar como está
 (banco ainda tem variedade suficiente pra um simulado de 10-15 questões
 por disciplina), (b) deduplicar mantendo só 1-2 variações por template, ou
 (c) pedir mais variação real de enunciado/contexto por template. Não é
-bloqueante, é uma decisão de produto.
+bloqueante, é uma decisão de produto. A decisão acabou sendo (a) por ora —
+ver seção 9.
+
+## 9. Manifesto v3 gerado e testado localmente — 2026-09-18
+
+Com a revisão editorial concluída, gerei o manifesto e testei o import
+completo, só contra Postgres local (nenhuma escrita em produção):
+
+- Adicionada a entrada `guarda-civil-municipal` em
+  `content/tools/build-added-module-manifests.mjs` (mesmo padrão genérico já
+  usado por ACE/Farmacêutico/Técnico de Enfermagem — lê `staging_file` de
+  cada tópico do currículo, valida disciplina/tópico/schema de questão, e
+  monta o manifesto). Rodado com `node content/tools/build-added-module-manifests.mjs`.
+- Saída: `content/guarda-civil-municipal-trindade-pe-2026-v3.json` — 4
+  disciplinas, 35 aulas, 1.300 questões, 6.500 alternativas.
+- `node content/tools/audit-answer-key-balance.mjs` (auditor oficial,
+  descobre o manifesto automaticamente): `status: PASS`, 0 falhas. 20%
+  exatos por letra e `max_streak` ≤2 nas 4 disciplinas; `length_ratio`
+  (pista de vício de tamanho, só gera aviso, nunca bloqueia) entre 0.84 e
+  1.22 — bem abaixo do limiar de aviso (1.3).
+- `content-import -dry-run` e depois import real, ambos contra
+  `postgresql://aprova:aprova@localhost:5432/aprova` (banco de teste local,
+  recriado do zero com as 20 migrations, incluindo a `000020` deste módulo):
+  `Import complete: 1 course, 4 subject(s), 35 lesson(s), 1300 question(s),
+  6500 option(s)`.
+- Pesos por disciplina (zeram no import, como documentado em
+  `docs/content-authoring-handoff.md` seção 10.2 — "rode depois de cada
+  import") aplicados manualmente e conferidos: Língua Portuguesa 20%,
+  Informática 20%, Conhecimentos Profissionais — Guarda Civil Municipal
+  30%, Legislação Complementar 30%. A mesma query precisa rodar de novo
+  depois do import em produção — ver bloco SQL a adicionar à lista da
+  seção 10.2 daquele documento:
+  ```sql
+  UPDATE subjects s SET exam_weight_percent=w.p, updated_at=now() FROM (VALUES
+   ('Língua Portuguesa',20.00),('Informática',20.00),('Conhecimentos Profissionais — Guarda Civil Municipal',30.00),('Legislação Complementar',30.00)) AS w(t,p)
+  WHERE s.title=w.t AND s.course_id=(SELECT id FROM courses WHERE slug='guarda-civil-municipal-trindade-pe-2026');
+  ```
+- Conferido direto no Postgres local (não só no relatório do importador):
+  1.300 questões, 6.500 `question_options`, distribuição de gabarito por
+  posição exatamente 20% em cada disciplina — bate com o manifesto.
+
+**O que NÃO foi feito, de propósito:** nenhuma importação em produção.
+Este é um curso novo (sem histórico de aluno para perder), mas a
+importação em produção continua exigindo autorização explícita, como
+qualquer escrita em produção neste projeto. `is_published` do curso
+segue como o importador deixou (falso/padrão) — publicar é decisão
+separada de quem revisar o resultado final.

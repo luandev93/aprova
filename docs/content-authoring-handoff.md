@@ -512,6 +512,7 @@ pare e volte pelo snapshot):
 | `agente-endemias-trindade-pe-2026` | 832 |
 | `tecnico-enfermagem-trindade-pe-2026` | 767 |
 | `farmaceutico-trindade-pe-2026` | 624 |
+| `guarda-civil-municipal-trindade-pe-2026` | 1300 |
 
 `questions` liga em `subjects` pela coluna `subject_id`. **Não existe**
 `questions.lesson_id` — a relação com aula é a tabela de junção `lesson_questions`.
@@ -557,6 +558,10 @@ WHERE s.title=w.t AND s.course_id=(SELECT id FROM courses WHERE slug='professor-
 UPDATE subjects s SET exam_weight_percent=w.p, updated_at=now() FROM (VALUES
  ('Língua Portuguesa',20.00),('Informática',20.00),('Conhecimentos Profissionais — Técnico de Enfermagem',30.00),('Saúde Pública',30.00)) AS w(t,p)
 WHERE s.title=w.t AND s.course_id=(SELECT id FROM courses WHERE slug='tecnico-enfermagem-trindade-pe-2026');
+
+UPDATE subjects s SET exam_weight_percent=w.p, updated_at=now() FROM (VALUES
+ ('Língua Portuguesa',20.00),('Informática',20.00),('Conhecimentos Profissionais — Guarda Civil Municipal',30.00),('Legislação Complementar',30.00)) AS w(t,p)
+WHERE s.title=w.t AND s.course_id=(SELECT id FROM courses WHERE slug='guarda-civil-municipal-trindade-pe-2026');
 ```
 
 ### 10.3. Critérios de bloqueio
