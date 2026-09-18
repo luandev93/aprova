@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "expor todos.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "ocultar seus destinatários dos demais recebedores.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "apagar mensagem.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "anexar arquivo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "criar senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "expor todos.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apaga definitivamente.",
+            "body": "bloqueia remetente.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "apaga definitivamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "retira da entrada sem necessariamente excluir.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "responde a todos.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "cria vírus.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "bloqueia remetente.",
+            "body": "cria vírus.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "exclusão local obrigatória.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "sincronização de pastas e estados em vários dispositivos.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "impressão.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "formatação do disco.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "uso sem servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclusão local obrigatória.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "sincronização de pastas e estados em vários dispositivos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "impressão.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "ninguém.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "remetente e destinatários visíveis aplicáveis.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "apenas Cco.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "novo endereço aleatório.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "servidor DNS.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ninguém.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "remetente e destinatários visíveis aplicáveis.",
+            "is_correct": true
           }
         ],
         "explanation": "A ação amplia destinatários em relação a Responder.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "confiança cega.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "conferência das permissões de acesso.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "senha no assunto.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Cco obrigatório.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "POP3.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "confiança cega.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "impede encaminhamento.",
+            "body": "é anexo.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "impede encaminhamento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "pode proteger o canal, mas não corrige destinatário errado.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "substitui MFA.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "elimina spam.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "é anexo.",
+            "body": "elimina spam.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Cc.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Cco.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Assunto.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Rascunho.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Cc.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Cco.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Assunto.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "clicar logo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "confirmar por canal independente conhecido.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "responder com senha.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "desativar MFA.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "encaminhar a todos.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "clicar logo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "confirmar por canal independente conhecido.",
+            "is_correct": true
           }
         ],
         "explanation": "Validação fora da mensagem reduz engenharia social.",
