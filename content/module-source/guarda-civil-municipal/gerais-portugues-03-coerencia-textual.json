@@ -32,27 +32,27 @@
         "options": [
           {
             "position": 1,
+            "body": "se contradizem livremente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "formam um conjunto compreensível e logicamente articulado.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "tratam obrigatoriamente de vários assuntos sem relação.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "dependem apenas de conectivos.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "precisam ter frases do mesmo tamanho.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "se contradizem livremente.",
+            "body": "precisam ter frases do mesmo tamanho.",
             "is_correct": false
           }
         ],
@@ -70,28 +70,28 @@
         "options": [
           {
             "position": 1,
-            "body": "A conclusão retoma a ideia desenvolvida anteriormente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A segunda frase contradiz diretamente um fato afirmado como verdadeiro na primeira, sem explicação.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "Um parágrafo desenvolve uma consequência do anterior.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "O autor apresenta uma justificativa para sua conclusão.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "O texto apresenta exemplos relacionados ao tema.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A conclusão retoma a ideia desenvolvida anteriormente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A segunda frase contradiz diretamente um fato afirmado como verdadeiro na primeira, sem explicação.",
+            "is_correct": true
           }
         ],
         "explanation": "Contradição sem explicação ou contexto compatível rompe a unidade lógica do texto.",
@@ -108,27 +108,27 @@
         "options": [
           {
             "position": 1,
-            "body": "regência nominal.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "ortografia.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "coerência, pois a conclusão universal não decorre da informação inicial.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "acentuação gráfica.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "concordância nominal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "regência nominal.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "obriga todas as frases a serem independentes.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "impede o uso de exemplos.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "substitui a interpretação do leitor.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "permite que as ideias avancem de forma relacionada e compreensível.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "elimina a necessidade de tema central.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "obriga todas as frases a serem independentes.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Coerência depende exclusivamente de pronomes.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Coesão existe apenas em textos literários.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Nenhum texto pode apresentar coesão sem coerência em qualquer circunstância.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "São conceitos idênticos.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Coerência trata do sentido global; coesão envolve mecanismos de ligação textual.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Coerência depende exclusivamente de pronomes.",
+            "is_correct": false
           }
         ],
         "explanation": "A distinção central é entre organização global de sentido e mecanismos linguísticos de articulação.",
@@ -224,27 +224,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A cobertura vacinal depende também do acesso e da orientação adequada à população.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "O preço de um automóvel varia conforme o modelo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "O campeonato nacional começou no domingo.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Uma receita de bolo pode usar três ovos.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "A estação mais quente é o verão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A cobertura vacinal depende também do acesso e da orientação adequada à população.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O preço de um automóvel varia conforme o modelo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O campeonato nacional começou no domingo.",
             "is_correct": false
           }
         ],
@@ -262,27 +262,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A informação exige mudança de unidade, sem outra evidência.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "A conclusão é compatível, pois o reforço da confirmação busca reduzir faltas.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "A conclusão é incompatível porque confirmar horários impede qualquer consulta.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "A equipe deveria suspender todas as consultas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "A equipe comprovou que os pacientes nunca recebem confirmação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A informação exige mudança de unidade, sem outra evidência.",
             "is_correct": false
           }
         ],
@@ -301,27 +301,27 @@
         "options": [
           {
             "position": 1,
-            "body": "existirem frases curtas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "as palavras estiverem corretamente acentuadas.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "as ideias apresentadas não puderem ser articuladas de modo lógico no contexto.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "houver um pronome pessoal.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "o texto possuir dois parágrafos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "existirem frases curtas.",
             "is_correct": false
           }
         ],
@@ -339,28 +339,28 @@
         "options": [
           {
             "position": 1,
-            "body": "ausência de acento gráfico.",
+            "body": "uso correto de pronome.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "repetição de artigo.",
+            "body": "ausência de acento gráfico.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "excesso de pontuação.",
+            "body": "repetição de artigo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "generalização que não é sustentada pela informação anterior.",
-            "is_correct": true
+            "body": "excesso de pontuação.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "uso correto de pronome.",
-            "is_correct": false
+            "body": "generalização que não é sustentada pela informação anterior.",
+            "is_correct": true
           }
         ],
         "explanation": "Mais agentes disponíveis não implica que nenhuma família precise de acompanhamento; a conclusão extrapola a premissa.",
@@ -378,28 +378,28 @@
         "options": [
           {
             "position": 1,
+            "body": "verificar se as ideias mantêm unidade temática, progressão e compatibilidade lógica.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "contar palavras antes de ler o texto.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "ignorar o contexto.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "considerar somente as regras ortográficas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "analisar apenas a última frase.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "verificar se as ideias mantêm unidade temática, progressão e compatibilidade lógica.",
-            "is_correct": true
           }
         ],
         "explanation": "A coerência é global; por isso, a avaliação deve considerar tema, progressão e relações lógicas.",
@@ -417,28 +417,28 @@
         "options": [
           {
             "position": 1,
-            "body": "formam um conjunto compreensível e logicamente articulado.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "tratam obrigatoriamente de vários assuntos sem relação.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "dependem apenas de conectivos.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "precisam ter frases do mesmo tamanho.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "se contradizem livremente.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "formam um conjunto compreensível e logicamente articulado.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Coerência está ligada à unidade global de sentido e à articulação lógica das ideias.",
@@ -457,27 +457,27 @@
         "options": [
           {
             "position": 1,
-            "body": "substitui a interpretação do leitor.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "permite que as ideias avancem de forma relacionada e compreensível.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "elimina a necessidade de tema central.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "obriga todas as frases a serem independentes.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "impede o uso de exemplos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "substitui a interpretação do leitor.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "permite que as ideias avancem de forma relacionada e compreensível.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "elimina a necessidade de tema central.",
             "is_correct": false
           }
         ],
@@ -497,27 +497,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Uma receita de bolo pode usar três ovos.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A estação mais quente é o verão.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "A cobertura vacinal depende também do acesso e da orientação adequada à população.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "O preço de um automóvel varia conforme o modelo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "O campeonato nacional começou no domingo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Uma receita de bolo pode usar três ovos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A estação mais quente é o verão.",
             "is_correct": false
           }
         ],
@@ -577,28 +577,28 @@
         "options": [
           {
             "position": 1,
-            "body": "contar palavras antes de ler o texto.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "ignorar o contexto.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "considerar somente as regras ortográficas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "analisar apenas a última frase.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "verificar se as ideias mantêm unidade temática, progressão e compatibilidade lógica.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "contar palavras antes de ler o texto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ignorar o contexto.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A coerência é global; por isso, a avaliação deve considerar tema, progressão e relações lógicas.",
