@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "caracteres selecionados.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "orientação.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "impressora.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "disco.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "margem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "caracteres selecionados.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "orientação.",
             "is_correct": false
           }
         ],
@@ -71,28 +71,28 @@
         "options": [
           {
             "position": 1,
-            "body": "arquivo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "parágrafo.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "monitor.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "página física.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "driver.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "parágrafo.",
+            "is_correct": true
           }
         ],
         "explanation": "Distribui as linhas entre margens do parágrafo.",
@@ -147,28 +147,28 @@
         "options": [
           {
             "position": 1,
-            "body": "substituir fonte física.",
+            "body": "criar vírus.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "enviar e-mail.",
+            "body": "substituir fonte física.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "apagar arquivo.",
+            "body": "enviar e-mail.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "alterar layout em parte do documento.",
-            "is_correct": true
+            "body": "apagar arquivo.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "criar vírus.",
-            "is_correct": false
+            "body": "alterar layout em parte do documento.",
+            "is_correct": true
           }
         ],
         "explanation": "Seções admitem configurações distintas.",
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
+            "body": "estilos de título estruturados.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "espaços.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "rodapé vazio.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "impressora.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "cores.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "estilos de título estruturados.",
-            "is_correct": true
           }
         ],
         "explanation": "Os níveis de título alimentam o sumário.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "espaçamento antes/depois.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "vários espaços.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "imagem.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "zoom.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Enter repetido.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "espaçamento antes/depois.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "vários espaços.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "imagem.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Se centralizado.",
+            "body": "Sempre no cabeçalho.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sim.",
+            "body": "Se centralizado.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "Não; é preciso nível/estilo apropriado.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "Só em PDF.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Sempre no cabeçalho.",
+            "body": "Só em PDF.",
             "is_correct": false
           }
         ],
@@ -337,28 +337,28 @@
         "options": [
           {
             "position": 1,
-            "body": "No PDF.",
+            "body": "Só em paisagem.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Se houver tabela.",
+            "body": "No PDF.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Sim.",
+            "body": "Se houver tabela.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Não; seção também separa configurações de layout.",
-            "is_correct": true
+            "body": "Sim.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "Só em paisagem.",
-            "is_correct": false
+            "body": "Não; seção também separa configurações de layout.",
+            "is_correct": true
           }
         ],
         "explanation": "A seção tem função estrutural adicional.",
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "aceita revisões automaticamente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "apaga metadados sempre.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "substitui backup.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "garante acessibilidade.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "preserva layout, mas ainda exige revisão.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "aceita revisões automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apaga metadados sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "substitui backup.",
+            "is_correct": false
           }
         ],
         "explanation": "O formato não elimina a validação final.",
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "aplicar estilos de título padronizados (como \"Título 1\", \"Título 2\") aos cabeçalhos, permitindo gerar e atualizar o sumário automaticamente.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "aumentar manualmente o tamanho da fonte de cada título, um por um.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "converter o documento para imagem antes de inserir o sumário.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "remover todos os títulos e usar apenas negrito.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "digitar o sumário manualmente sempre que o documento mudar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "aplicar estilos de título padronizados (como \"Título 1\", \"Título 2\") aos cabeçalhos, permitindo gerar e atualizar o sumário automaticamente.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "aumentar manualmente o tamanho da fonte de cada título, um por um.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "converter o documento para imagem antes de inserir o sumário.",
             "is_correct": false
           }
         ],
@@ -452,27 +452,27 @@
         "options": [
           {
             "position": 1,
-            "body": "margem.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "caracteres selecionados.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "orientação.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "impressora.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "disco.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "margem.",
             "is_correct": false
           }
         ],
@@ -492,27 +492,27 @@
         "options": [
           {
             "position": 1,
-            "body": "enviar e-mail.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "apagar arquivo.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "alterar layout em parte do documento.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "criar vírus.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "substituir fonte física.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "enviar e-mail.",
             "is_correct": false
           }
         ],
@@ -572,28 +572,28 @@
         "options": [
           {
             "position": 1,
+            "body": "Não; é preciso nível/estilo apropriado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "Só em PDF.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Sempre no cabeçalho.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Se centralizado.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "Sim.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Não; é preciso nível/estilo apropriado.",
-            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Aparência isolada não define estrutura.",
