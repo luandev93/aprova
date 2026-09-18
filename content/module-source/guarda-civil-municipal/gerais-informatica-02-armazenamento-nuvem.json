@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "enviar dados para o serviço remoto.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "apagar local.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "imprimir.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "compactar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "trazer da nuvem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "enviar dados para o serviço remoto.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "apagar local.",
             "is_correct": false
           }
         ],
@@ -71,28 +71,28 @@
         "options": [
           {
             "position": 1,
-            "body": "enviar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "obter da nuvem no dispositivo.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "sincronizar senha.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "compartilhar link.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "excluir.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "enviar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "obter da nuvem no dispositivo.",
+            "is_correct": true
           }
         ],
         "explanation": "Download realiza transferência para o cliente.",
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "não aparece no explorador.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "não pode ser baixado.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "ocupa sempre espaço completo.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "normalmente exige conexão para abrir.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "é backup offline.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não aparece no explorador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não pode ser baixado.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "torna proprietário sempre.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "impede download necessariamente.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "é pública.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "só visualiza.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "permite modificar conteúdo conforme regras.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "torna proprietário sempre.",
+            "is_correct": false
           }
         ],
         "explanation": "Editar é mais amplo que visualizar.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
+            "body": "é mais restrito.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "pode ser usado por quem obtiver o link.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "exige conta específica sempre.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "não pode vazar.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "expira obrigatoriamente.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "é mais restrito.",
+            "body": "expira obrigatoriamente.",
             "is_correct": false
           }
         ],
@@ -261,28 +261,28 @@
         "options": [
           {
             "position": 1,
-            "body": "editar para todos.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "conceder apenas acesso necessário.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "usar link público.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "dispensar prazo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "compartilhar senha.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "editar para todos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "conceder apenas acesso necessário.",
+            "is_correct": true
           }
         ],
         "explanation": "Permissão mínima reduz exposição.",
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "é armazenamento local.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "substitui todo backup.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "ajuda recuperar estados anteriores, sujeito à retenção.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "impede invasão.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "elimina exclusão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é armazenamento local.",
             "is_correct": false
           }
         ],
@@ -453,27 +453,27 @@
         "options": [
           {
             "position": 1,
-            "body": "ocupa sempre espaço completo.",
+            "body": "não pode ser baixado.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "ocupa sempre espaço completo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "normalmente exige conexão para abrir.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "é backup offline.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "não aparece no explorador.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "não pode ser baixado.",
+            "body": "não aparece no explorador.",
             "is_correct": false
           }
         ],
@@ -493,27 +493,27 @@
         "options": [
           {
             "position": 1,
-            "body": "expira obrigatoriamente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é mais restrito.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "pode ser usado por quem obtiver o link.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "exige conta específica sempre.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "não pode vazar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "expira obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é mais restrito.",
             "is_correct": false
           }
         ],
@@ -533,27 +533,27 @@
         "options": [
           {
             "position": 1,
-            "body": "elimina exclusão.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "é armazenamento local.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "substitui todo backup.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "ajuda recuperar estados anteriores, sujeito à retenção.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "impede invasão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "elimina exclusão.",
             "is_correct": false
           }
         ],
@@ -573,28 +573,28 @@
         "options": [
           {
             "position": 1,
+            "body": "protege dados em contextos definidos, sem eliminar compartilhamento indevido.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "substitui senha.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "garante backup.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "torna link privado.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "impede todo erro humano.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "protege dados em contextos definidos, sem eliminar compartilhamento indevido.",
-            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Controles de acesso continuam necessários.",
