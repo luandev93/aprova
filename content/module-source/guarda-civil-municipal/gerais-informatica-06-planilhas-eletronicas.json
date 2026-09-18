@@ -71,28 +71,28 @@
         "options": [
           {
             "position": 1,
-            "body": "@ apenas.",
+            "body": ".",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "$.",
+            "body": "@ apenas.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "#.",
+            "body": "$.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "=",
-            "is_correct": true
+            "body": "#.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": ".",
-            "is_correct": false
+            "body": "=",
+            "is_correct": true
           }
         ],
         "explanation": "O sinal de igualdade inicia a expressão.",
@@ -109,28 +109,28 @@
         "options": [
           {
             "position": 1,
-            "body": "inválida.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "apenas de coluna.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "apenas de linha.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "relativa.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "absoluta em coluna e linha.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "inválida.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas de coluna.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas de linha.",
+            "is_correct": false
           }
         ],
         "explanation": "Os dois cifrões fixam ambas as dimensões.",
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "=1A.",
+            "body": "=B1.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "=A1.",
+            "body": "=1A.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "=A1.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "=A2.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "=$A$1.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "=B1.",
+            "body": "=$A$1.",
             "is_correct": false
           }
         ],
@@ -185,27 +185,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apaga não correspondentes.",
+            "body": "mescla células.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "apaga não correspondentes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "oculta temporariamente linhas fora do critério.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "ordena sempre.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "criptografa.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "mescla células.",
+            "body": "criptografa.",
             "is_correct": false
           }
         ],
@@ -223,28 +223,28 @@
         "options": [
           {
             "position": 1,
-            "body": "divisão por zero.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "nome desconhecido.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "referência inválida.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "texto longo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "coluna estreita.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "divisão por zero.",
+            "is_correct": true
           }
         ],
         "explanation": "O divisor está zero ou vazio conforme a expressão.",
@@ -261,27 +261,27 @@
         "options": [
           {
             "position": 1,
-            "body": "formatação.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "filtro.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "maior valor.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "soma dividida pela quantidade de valores considerados.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "contagem de texto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "formatação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "filtro.",
             "is_correct": false
           }
         ],
@@ -299,28 +299,28 @@
         "options": [
           {
             "position": 1,
+            "body": "8.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "7.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "12.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "5.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "10.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "8.",
-            "is_correct": true
           }
         ],
         "explanation": "Multiplicação precede adição: 2+6=8.",
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "vira B1.",
+            "body": "fixa só a linha.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "vira B1.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "mantém coluna A e preserva linha relativa.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "vira $B$1.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "é inválida.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "fixa só a linha.",
+            "body": "é inválida.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Só com filtro.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Sempre no Excel.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Se houver gráfico.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Sim.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Não; restrição de edição e confidencialidade são controles distintos.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Só com filtro.",
+            "is_correct": false
           }
         ],
         "explanation": "Proteção estrutural não equivale automaticamente a criptografia.",
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "=SOMA(B2:B31)",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "=MÉDIA(B2:B31)",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "=CONT.VALORES(B2:B31)",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "=MÁXIMO(B2:B31)",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "=B2+B31",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "=SOMA(B2:B31)",
             "is_correct": false
           }
         ],
@@ -452,28 +452,28 @@
         "options": [
           {
             "position": 1,
-            "body": "ÍNDICE e CORRESP só funcionam em planilhas sem cabeçalho.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "PROCV sempre localiza valores à esquerda da coluna de busca.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "a combinação de ÍNDICE e CORRESP permite buscas em qualquer direção, superando a limitação do PROCV de buscar apenas à direita da coluna de referência.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "ÍNDICE e CORRESP não podem ser usados juntos na mesma fórmula.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "PROCV é mais flexível que ÍNDICE e CORRESP para buscas bidimensionais.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ÍNDICE e CORRESP só funcionam em planilhas sem cabeçalho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "PROCV sempre localiza valores à esquerda da coluna de busca.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a combinação de ÍNDICE e CORRESP permite buscas em qualquer direção, superando a limitação do PROCV de buscar apenas à direita da coluna de referência.",
+            "is_correct": true
           }
         ],
         "explanation": "PROCV exige que a coluna buscada esteja à esquerda da coluna de retorno; ÍNDICE combinado com CORRESP não tem essa restrição de direção.",
@@ -491,27 +491,27 @@
         "options": [
           {
             "position": 1,
-            "body": "coluna B linha 3.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "planilha B.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "pasta 3.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "fórmula B.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "linha B coluna 3.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "coluna B linha 3.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "planilha B.",
             "is_correct": false
           }
         ],
@@ -531,27 +531,27 @@
         "options": [
           {
             "position": 1,
-            "body": "=B1.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "=1A.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "=A1.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "=A2.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "=$A$1.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "=B1.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "=1A.",
             "is_correct": false
           }
         ],
@@ -571,27 +571,27 @@
         "options": [
           {
             "position": 1,
-            "body": "divisão por zero.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "nome desconhecido.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "referência inválida.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "texto longo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "coluna estreita.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "divisão por zero.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "nome desconhecido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "referência inválida.",
             "is_correct": false
           }
         ],
@@ -607,128 +607,7 @@
         "id": "APROVA-GCM-INFO-06-016",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, ao copiar =A1 para uma linha abaixo, resulta normalmente:",
-        "options": [
-          {
-            "position": 1,
-            "body": "=B1.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "=1A.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "=A1.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "=A2.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "=$A$1.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Referência relativa acompanha o deslocamento.",
-        "topic_tags": [
-          "Ferramentas de planilhas eletrônicas",
-          "Cópia",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-06-017",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em uma planilha, os valores de vendas diárias estão nas células B2 até B31. Qual fórmula calcula corretamente a média desses valores?",
-        "options": [
-          {
-            "position": 1,
-            "body": "=CONT.VALORES(B2:B31)",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "=MÁXIMO(B2:B31)",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "=B2+B31",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "=SOMA(B2:B31)",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "=MÉDIA(B2:B31)",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A função MÉDIA calcula a média aritmética dos valores no intervalo informado.",
-        "topic_tags": [
-          "Ferramentas de planilhas eletrônicas",
-          "Fórmulas",
-          "Média",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-06-018",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, $A$1 é referência:",
-        "options": [
-          {
-            "position": 1,
-            "body": "apenas de linha.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "relativa.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "absoluta em coluna e linha.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "inválida.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "apenas de coluna.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os dois cifrões fixam ambas as dimensões.",
-        "topic_tags": [
-          "Ferramentas de planilhas eletrônicas",
-          "Referências",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-06-019",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, proteger planilha significa necessariamente criptografar arquivo?",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, proteger planilha significa necessariamente criptografar arquivo?",
         "options": [
           {
             "position": 1,
@@ -756,139 +635,20 @@
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Proteção estrutural não equivale automaticamente a criptografia.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Proteção estrutural não equivale automaticamente a criptografia.",
         "topic_tags": [
           "Ferramentas de planilhas eletrônicas",
           "Proteção",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-06-020",
+        "id": "APROVA-GCM-INFO-06-017",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, fórmula normalmente começa com:",
-        "options": [
-          {
-            "position": 1,
-            "body": "$.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "#.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "=",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": ".",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "@ apenas.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O sinal de igualdade inicia a expressão.",
-        "topic_tags": [
-          "Ferramentas de planilhas eletrônicas",
-          "Fórmulas",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-06-021",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, a fórmula =$A1, copiada uma coluna à direita:",
-        "options": [
-          {
-            "position": 1,
-            "body": "vira B1.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "mantém coluna A e preserva linha relativa.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "vira $B$1.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "é inválida.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "fixa só a linha.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Cifrão antes de A fixa a coluna.",
-        "topic_tags": [
-          "Ferramentas de planilhas eletrônicas",
-          "Referência mista",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-06-022",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: a célula B3 está na:",
-        "options": [
-          {
-            "position": 1,
-            "body": "coluna B linha 3.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "planilha B.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "pasta 3.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "fórmula B.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "linha B coluna 3.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Letras identificam colunas e números, linhas.",
-        "topic_tags": [
-          "Ferramentas de planilhas eletrônicas",
-          "Estrutura",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-06-023",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, se A1=2, a fórmula =A1+3*2 resulta:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: se A1=2, a fórmula =A1+3*2 resulta:",
         "options": [
           {
             "position": 1,
@@ -916,93 +676,343 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Multiplicação precede adição: 2+6=8.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Multiplicação precede adição: 2+6=8.",
         "topic_tags": [
           "Ferramentas de planilhas eletrônicas",
           "Precedência",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, a fórmula =$A1, copiada uma coluna à direita:",
+        "options": [
+          {
+            "position": 1,
+            "body": "é inválida.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "fixa só a linha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "vira B1.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "mantém coluna A e preserva linha relativa.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "vira $B$1.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Cifrão antes de A fixa a coluna.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Referência mista",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão de alta plausibilidade para a prova, em relação ao uso combinado de ÍNDICE e CORRESP comparado ao PROCV, é correto afirmar que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "PROCV sempre localiza valores à esquerda da coluna de busca.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a combinação de ÍNDICE e CORRESP permite buscas em qualquer direção, superando a limitação do PROCV de buscar apenas à direita da coluna de referência.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "ÍNDICE e CORRESP não podem ser usados juntos na mesma fórmula.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "PROCV é mais flexível que ÍNDICE e CORRESP para buscas bidimensionais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ÍNDICE e CORRESP só funcionam em planilhas sem cabeçalho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. PROCV exige que a coluna buscada esteja à esquerda da coluna de retorno; ÍNDICE combinado com CORRESP não tem essa restrição de direção.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "ÍNDICE e CORRESP",
+          "PROCV",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: proteger planilha significa necessariamente criptografar arquivo?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Não; restrição de edição e confidencialidade são controles distintos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Só com filtro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Sempre no Excel.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se houver gráfico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Sim.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Proteção estrutural não equivale automaticamente a criptografia.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Proteção",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, se A1=2, a fórmula =A1+3*2 resulta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "7.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "12.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "5.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "10.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "8.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Multiplicação precede adição: 2+6=8.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Precedência",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: a fórmula =$A1, copiada uma coluna à direita:",
+        "options": [
+          {
+            "position": 1,
+            "body": "vira B1.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "mantém coluna A e preserva linha relativa.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "vira $B$1.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é inválida.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fixa só a linha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Cifrão antes de A fixa a coluna.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Referência mista",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, em relação ao uso combinado de ÍNDICE e CORRESP comparado ao PROCV, é correto afirmar que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "PROCV é mais flexível que ÍNDICE e CORRESP para buscas bidimensionais.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ÍNDICE e CORRESP só funcionam em planilhas sem cabeçalho.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "PROCV sempre localiza valores à esquerda da coluna de busca.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a combinação de ÍNDICE e CORRESP permite buscas em qualquer direção, superando a limitação do PROCV de buscar apenas à direita da coluna de referência.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "ÍNDICE e CORRESP não podem ser usados juntos na mesma fórmula.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. PROCV exige que a coluna buscada esteja à esquerda da coluna de retorno; ÍNDICE combinado com CORRESP não tem essa restrição de direção.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "ÍNDICE e CORRESP",
+          "PROCV",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-06-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, durante uma revisão orientada para o concurso, #DIV/0! indica:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, proteger planilha significa necessariamente criptografar arquivo?",
         "options": [
           {
             "position": 1,
-            "body": "coluna estreita.",
+            "body": "Se houver gráfico.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "divisão por zero.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "nome desconhecido.",
+            "body": "Sim.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "body": "Não; restrição de edição e confidencialidade são controles distintos.",
+            "is_correct": true
+          },
+          {
             "position": 4,
-            "body": "referência inválida.",
+            "body": "Só com filtro.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "texto longo.",
+            "body": "Sempre no Excel.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O divisor está zero ou vazio conforme a expressão.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Proteção estrutural não equivale automaticamente a criptografia.",
         "topic_tags": [
           "Ferramentas de planilhas eletrônicas",
-          "Erros",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "Proteção",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-06-025",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, mÉDIA calcula:",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: se A1=2, a fórmula =A1+3*2 resulta:",
         "options": [
           {
             "position": 1,
-            "body": "formatação.",
-            "is_correct": false
+            "body": "8.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "filtro.",
+            "body": "7.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "maior valor.",
+            "body": "12.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "soma dividida pela quantidade de valores considerados.",
-            "is_correct": true
+            "body": "5.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "contagem de texto.",
+            "body": "10.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É a média aritmética dos argumentos válidos.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Multiplicação precede adição: 2+6=8.",
         "topic_tags": [
           "Ferramentas de planilhas eletrônicas",
-          "Funções",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Precedência",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       }
     ]
