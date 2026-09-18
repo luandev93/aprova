@@ -201,3 +201,36 @@ para qualquer banco — local ou produção.
   explicitamente ("depois eu volto aqui pra vc fazer revisão").
 - Nenhuma questão deste módulo toca banco de produção enquanto não houver
   importação explícita e autorizada — mesma regra de sempre.
+
+## 8. Revisão editorial de 2026-09-18 — concluída
+
+O banco (1.300 questões, 35 arquivos, todas as 4 disciplinas) foi escrito e
+marcado `VALIDADO`/`EM_REVISAO_EDITORIAL`. Revisão feita nesta data:
+
+- **Schema/JSON**: 35/35 arquivos válidos.
+- **Escopo legal**: sem violações. ECA restrito ao Título VII (com nota
+  própria no conteúdo explicando o recorte), Código Penal sem menção aos
+  títulos fora dos 16 já delimitados na seção 6.
+- **Viés de posição do gabarito**: perfeito desde a redação original — 20%
+  exatos por letra (A-E) em todas as disciplinas, sem sequências longas.
+- **Viés de tamanho da alternativa** (a segunda armadilha da seção 6):
+  encontrado em nível crítico — a alternativa correta era a mais longa das
+  5 em 89% das questões de Informática e Conhecimentos Profissionais, 72%
+  em Legislação Complementar, 48% em Português (esperado ao acaso: ~20%).
+  **Corrigido** (commit `d5ba15d` nesta branch): alternativas incorretas
+  curtas foram reescritas com detalhe comparável à correta, sem tocar
+  gabarito/posição/enunciado. Resultado final: 22% no total (298/1.300),
+  dentro da faixa de acaso em todas as disciplinas.
+
+**Achado não corrigido, registrar para quem gerar o manifesto:** o banco é
+fortemente "templatizado" — cada tópico tem só ~10-12 questões-base
+distintas, repetidas várias vezes (até 7x) com o enunciado reformulado
+("Em um simulado...", "Considerando o edital...") mas as 5 alternativas
+byte-idênticas entre as repetições. Isso não é um bug de exibição nem afeta
+o aluno vendo uma aula isolada, mas **um simulado que sorteie várias
+repetições do mesmo template vai parecer repetitivo** para quem já viu uma
+delas. Antes de gerar o manifesto v3, vale decidir: (a) aceitar como está
+(banco ainda tem variedade suficiente pra um simulado de 10-15 questões
+por disciplina), (b) deduplicar mantendo só 1-2 variações por template, ou
+(c) pedir mais variação real de enunciado/contexto por template. Não é
+bloqueante, é uma decisão de produto.
