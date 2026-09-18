@@ -86,27 +86,27 @@
         "options": [
           {
             "position": 1,
-            "body": "o",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "a",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "os",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "as",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "e",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a",
             "is_correct": false
           }
         ],
@@ -164,27 +164,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A equipe recebeu bastantes orientação.",
+            "body": "A equipe recebeu bastantes orientaçãos.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "A equipe recebeu bastante orientações.",
+            "body": "A equipe recebeu bastantes orientação.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "A equipe recebeu bastante orientações.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "A equipe recebeu bastantes orientações.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "A equipe recebeu bastanta orientações.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "A equipe recebeu bastantes orientaçãos.",
+            "body": "A equipe recebeu bastanta orientações.",
             "is_correct": false
           }
         ],
@@ -203,28 +203,28 @@
         "options": [
           {
             "position": 1,
-            "body": "funciona como advérbio, intensificando o adjetivo 'preparadas'.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "é artigo definido feminino plural.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "é substantivo masculino singular.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "concorda obrigatoriamente com 'equipes'.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "é pronome pessoal.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "funciona como advérbio, intensificando o adjetivo 'preparadas'.",
+            "is_correct": true
           }
         ],
         "explanation": "Quando intensifica um adjetivo, 'bastante' exerce valor adverbial e permanece invariável.",
@@ -242,27 +242,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Foram encaminhado os documentos necessários.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Foi encaminhados os documentos necessários.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Foram encaminhados os documentos necessários.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Foram encaminhadas os documentos necessários.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Foi encaminhadas os documentos necessários.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Foram encaminhado os documentos necessários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Foi encaminhados os documentos necessários.",
             "is_correct": false
           }
         ],
@@ -281,27 +281,27 @@
         "options": [
           {
             "position": 1,
+            "body": "é um advérbio de intensidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "concorda com o substantivo feminino plural 'fichas'.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "é invariável em qualquer contexto.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "concorda com o verbo 'seguem'.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "concorda com o substantivo oculto 'anexo'.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "é um advérbio de intensidade.",
+            "body": "concorda com o substantivo oculto 'anexo'.",
             "is_correct": false
           }
         ],
@@ -320,27 +320,27 @@
         "options": [
           {
             "position": 1,
-            "body": "As novas unidades foram inauguradas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Foram registradas as ocorrências.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "As equipes permaneceram bastante atentas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Foram realizado as atividades previstas.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Os relatórios estavam completos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "As novas unidades foram inauguradas.",
             "is_correct": false
           }
         ],
@@ -359,27 +359,27 @@
         "options": [
           {
             "position": 1,
-            "body": "está invariável nos dois casos.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "varia no primeiro caso e permanece invariável no segundo.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "permanece invariável no primeiro e varia no segundo.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "é artigo no primeiro e pronome pessoal no segundo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "deve sempre concordar com o substantivo mais próximo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "está invariável nos dois casos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "varia no primeiro caso e permanece invariável no segundo.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "permanece invariável no primeiro e varia no segundo.",
             "is_correct": false
           }
         ],
@@ -398,28 +398,28 @@
         "options": [
           {
             "position": 1,
-            "body": "verificar apenas a última palavra da alternativa.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "analisar a relação de gênero e número de cada termo com o substantivo a que se refere.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "considerar qualquer forma plural como incorreta.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "ignorar particípios por serem formas verbais.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "tratar sempre 'bastante' como palavra invariável.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "verificar apenas a última palavra da alternativa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "analisar a relação de gênero e número de cada termo com o substantivo a que se refere.",
+            "is_correct": true
           }
         ],
         "explanation": "A banca pode reunir mais de uma regra na mesma alternativa; a análise deve ser completa e contextual.",
