@@ -25,28 +25,28 @@
         "options": [
           {
             "position": 1,
-            "body": "qualquer agente público, servidor ou não, que exerça função pública nas condições legais.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "somente servidor efetivo federal.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "apenas magistrado.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "exclusivamente policial civil.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "somente agente remunerado.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "qualquer agente público, servidor ou não, que exerça função pública nas condições legais.",
+            "is_correct": true
           }
         ],
         "explanation": "O conceito legal é amplo e alcança quem exerce função pública ainda que transitoriamente ou sem remuneração.",
@@ -63,27 +63,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apenas culpa leve.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "finalidade específica prevista na lei, como prejudicar, beneficiar ou agir por capricho.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "mero resultado administrativo desfavorável.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "simples divergência interpretativa.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "qualquer irregularidade formal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas culpa leve.",
             "is_correct": false
           }
         ],
@@ -101,27 +101,27 @@
         "options": [
           {
             "position": 1,
-            "body": "sempre configura crime.",
+            "body": "dispensa finalidade específica.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "gera perda automática do cargo.",
+            "body": "sempre configura crime.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "gera perda automática do cargo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "não configura abuso de autoridade por si só.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "é punida como dolo presumido.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "dispensa finalidade específica.",
+            "body": "é punida como dolo presumido.",
             "is_correct": false
           }
         ],
@@ -139,27 +139,27 @@
         "options": [
           {
             "position": 1,
-            "body": "privada exclusiva.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "pública condicionada sempre à vítima.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "popular.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "pública incondicionada.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "civil, sem repercussão penal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "privada exclusiva.",
             "is_correct": false
           }
         ],
@@ -177,28 +177,28 @@
         "options": [
           {
             "position": 1,
-            "body": "decorrem de toda condenação em primeiro grau.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "independem de reincidência.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "podem ser impostas pela autoridade policial.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "ocorrem antes do trânsito sem decisão.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "não são automáticas e exigem reincidência específica e declaração motivada.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "decorrem de toda condenação em primeiro grau.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "independem de reincidência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "podem ser impostas pela autoridade policial.",
+            "is_correct": false
           }
         ],
         "explanation": "A lei condiciona esses efeitos e exige motivação.",
@@ -215,27 +215,27 @@
         "options": [
           {
             "position": 1,
-            "body": "pode incidir no tipo de invasão de imóvel da Lei de Abuso, se presentes os demais requisitos.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "a entrada é sempre livre ao agente.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "há apenas ilícito civil.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "o consentimento nunca importa.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "toda entrada noturna é automaticamente lícita.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pode incidir no tipo de invasão de imóvel da Lei de Abuso, se presentes os demais requisitos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "a entrada é sempre livre ao agente.",
             "is_correct": false
           }
         ],
@@ -253,28 +253,28 @@
         "options": [
           {
             "position": 1,
-            "body": "discorda fundamentadamente de questão controvertida.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "deixa injustificadamente de relaxá-la dentro de prazo razoável, quando competente.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "aplica medida legal menos gravosa.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "solicita documentos necessários.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "cumpre ordem judicial válida.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "discorda fundamentadamente de questão controvertida.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "deixa injustificadamente de relaxá-la dentro de prazo razoável, quando competente.",
+            "is_correct": true
           }
         ],
         "explanation": "A omissão típica exige ilegalidade manifesta, competência e ausência de justificativa.",
@@ -291,27 +291,27 @@
         "options": [
           {
             "position": 1,
-            "body": "é sempre dever funcional.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "não pode ser alcançada pela lei.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "pode configurar antecipação de atribuição de culpa, presentes os elementos do tipo.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "substitui a denúncia criminal.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "é lícita se houver repercussão social.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é sempre dever funcional.",
             "is_correct": false
           }
         ],
@@ -329,27 +329,27 @@
         "options": [
           {
             "position": 1,
-            "body": "é válida se produzir confissão.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "nunca tem repercussão penal.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "depende apenas de erro culposo.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "pode configurar abuso quando praticada com a finalidade específica exigida.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "torna lícito todo processo posterior.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é válida se produzir confissão.",
             "is_correct": false
           }
         ],
@@ -485,27 +485,27 @@
         "options": [
           {
             "position": 1,
-            "body": "o consentimento nunca importa.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "toda entrada noturna é automaticamente lícita.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "pode incidir no tipo de invasão de imóvel da Lei de Abuso, se presentes os demais requisitos.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "a entrada é sempre livre ao agente.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "há apenas ilícito civil.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o consentimento nunca importa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "toda entrada noturna é automaticamente lícita.",
             "is_correct": false
           }
         ],
@@ -525,27 +525,27 @@
         "options": [
           {
             "position": 1,
-            "body": "é lícita se houver repercussão social.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "é sempre dever funcional.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "não pode ser alcançada pela lei.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "pode configurar antecipação de atribuição de culpa, presentes os elementos do tipo.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "substitui a denúncia criminal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é lícita se houver repercussão social.",
             "is_correct": false
           }
         ],
@@ -565,28 +565,28 @@
         "options": [
           {
             "position": 1,
-            "body": "há crime objetivo automático.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "a intenção é irrelevante.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "a perda do cargo é imediata.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "toda irregularidade é abuso.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "não há abuso apenas pelo erro ou divergência, sem a finalidade específica e os demais elementos típicos.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "há crime objetivo automático.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A análise deve reunir tipo legal e elemento subjetivo especial.",
