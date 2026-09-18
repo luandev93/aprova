@@ -174,7 +174,8 @@ func main() {
 
 	var activeAfter int
 	if err:=tx.QueryRow(ctx,`SELECT count(*) FROM questions q JOIN subjects s ON s.id=q.subject_id WHERE s.course_id=$1 AND q.is_active=true`,courseID).Scan(&activeAfter);err!=nil{log.Fatal(err)}
-	expectedActive:=len(questions)-len(deactivate)\n\tif activeAfter!=expectedActive{log.Fatalf("verification failed: %d active, expected %d",activeAfter,expectedActive)}
+	expectedActive:=len(questions)-len(deactivate)
+	if activeAfter!=expectedActive{log.Fatalf("verification failed: %d active, expected %d",activeAfter,expectedActive)}
 
 	mode:="DRY-RUN (rolled back)"
 	if *apply {
