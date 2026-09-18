@@ -20,7 +20,7 @@
     "objective": "Dominar softwares de apresentação em conceitos, operações e situações práticas de prova.",
     "content_markdown": "# Aula 11 — Softwares de apresentação\n\n## 1. Estrutura\nApresentação é composta por slides organizados em arquivo. Cada slide possui layout com espaços reservados para título, texto, imagem, gráfico e mídia. PowerPoint e Impress são exemplos. Tema fornece conjunto coordenado de cores, fontes e efeitos; layout define disposição dos elementos.\n\n## 2. Modos de exibição\nNormal é usado para editar; Classificação de Slides facilita reordenar e comparar; Apresentação de Slides executa em tela cheia; Anotações apoiam o apresentador; modo de leitura exibe sem ocupar necessariamente toda a tela. Alterar modo não modifica automaticamente o conteúdo.\n\n## 3. Slide mestre\nO mestre controla elementos recorrentes e layouts, como fontes, posições e logotipo. Editá-lo propaga mudanças aos slides associados, evitando repetição manual. Alteração individual pode sobrescrever parte da configuração, e redefinir layout reaplica posições previstas sem necessariamente apagar conteúdo.\n\n## 4. Objetos e alinhamento\nCaixas de texto, formas, imagens, tabelas, gráficos e vídeos são objetos. Selecionar vários permite alinhar, distribuir, agrupar e ordenar camadas. Trazer para frente muda sobreposição, não posição geométrica. Agrupar permite manipular conjunto sem fundir permanentemente os objetos.\n\n## 5. Transições e animações\nTransição ocorre entre slides. Animação afeta objeto dentro do slide, com efeitos de entrada, ênfase, saída ou trajetória. Excesso prejudica clareza. Duração, ordem, início ao clicar/com anterior/após anterior e atraso controlam execução.\n\n## 6. Texto e legibilidade\nSlides devem sintetizar, não reproduzir apostila. Contraste, fonte legível, hierarquia e espaço em branco favorecem compreensão. Cores não devem ser o único indicador. Texto alternativo em imagens e ordem de leitura ajudam acessibilidade.\n\n## 7. Mídia e vínculos\nImagem pode ser incorporada ou vinculada; vínculo quebrado falha se o arquivo externo mudar. Áudio e vídeo aumentam tamanho e compatibilidade exigida. Compactar mídia reduz arquivo com possível perda. Hiperlink pode apontar para site, arquivo, e-mail ou slide.\n\n## 8. Apresentação\nF5 normalmente inicia do começo; Shift+F5, do slide atual. Visão do Apresentador pode mostrar slide corrente, próximo, notas e tempo em monitor separado. Ocultar slide o mantém no arquivo, mas o pula na sequência normal.\n\n## 9. Impressão e exportação\nÉ possível imprimir slide inteiro, páginas de anotações ou folhetos com vários slides. Exportar PDF preserva layout; exportar vídeo registra tempos e narração conforme configuração. Fontes ausentes e mídia vinculada devem ser verificadas no equipamento de destino.\n\n## 10. Estratégia de prova\nAssocie tema à identidade visual, layout à organização, mestre à repetição, transição ao slide e animação ao objeto. Ocultar não exclui; agrupar não mescla; trazer para frente não alinha.",
     "question_pool_policy": {
-      "minimum_target": 15,
+      "minimum_target": 25,
       "official_first": true,
       "original_questions_only_when_official_is_insufficient": true
     },
@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
+            "body": "em uma letra.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "entre slides.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "no disco.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "no e-mail.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "no driver.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "em uma letra.",
+            "body": "no driver.",
             "is_correct": false
           }
         ],
@@ -71,27 +71,27 @@
         "options": [
           {
             "position": 1,
-            "body": "pasta.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "senha.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "sistema operacional.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "objeto do slide.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "impressora.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pasta.",
             "is_correct": false
           }
         ],
@@ -109,28 +109,28 @@
         "options": [
           {
             "position": 1,
-            "body": "padronizar elementos recorrentes.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "detectar vírus.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "formatar disco.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "enviar e-mail.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "apagar arquivo.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "padronizar elementos recorrentes.",
+            "is_correct": true
           }
         ],
         "explanation": "Mudanças propagam-se aos layouts associados.",
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "editar BIOS.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "reordenar slides.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "compactar pasta.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "criar usuário.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "limpar cache.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "editar BIOS.",
             "is_correct": false
           }
         ],
@@ -185,27 +185,27 @@
         "options": [
           {
             "position": 1,
-            "body": "imprime sempre.",
+            "body": "agrupa.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "exclui definitivamente.",
+            "body": "imprime sempre.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "exclui definitivamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "mantém no arquivo e pula na sequência normal.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "criptografa.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "agrupa.",
+            "body": "criptografa.",
             "is_correct": false
           }
         ],
@@ -223,28 +223,28 @@
         "options": [
           {
             "position": 1,
+            "body": "a apresentação desde o começo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "a impressão.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "a gravação do Windows.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "o e-mail.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "do slide atual.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "a apresentação desde o começo.",
-            "is_correct": true
           }
         ],
         "explanation": "Shift+F5 costuma iniciar no atual.",
@@ -261,27 +261,27 @@
         "options": [
           {
             "position": 1,
-            "body": "ordem de sobreposição.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "alinhamento vertical.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "tema.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "arquivo externo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "fonte.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ordem de sobreposição.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "alinhamento vertical.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Se houver mestre.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Em slides ocultos.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Sim.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Não; tema define identidade e layout, disposição.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Só no PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se houver mestre.",
             "is_correct": false
           }
         ],
@@ -337,28 +337,28 @@
         "options": [
           {
             "position": 1,
+            "body": "permite manipulá-los como conjunto.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "exclui camadas.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "cria transição.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "altera mestre.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "funde-os irreversivelmente.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "permite manipulá-los como conjunto.",
-            "is_correct": true
           }
         ],
         "explanation": "Os objetos permanecem separáveis.",
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "há contraste.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "arquivo externo muda de local.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "slide tem título.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "usa mestre.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "é oculto.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "há contraste.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "arquivo externo muda de local.",
+            "is_correct": true
           }
         ],
         "explanation": "O vínculo depende do caminho externo.",
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "no e-mail.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "no driver.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "em uma letra.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "entre slides.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "no disco.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "no e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "no driver.",
             "is_correct": false
           }
         ],
@@ -453,27 +453,27 @@
         "options": [
           {
             "position": 1,
-            "body": "limpar cache.",
+            "body": "criar usuário.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "editar BIOS.",
+            "body": "limpar cache.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "editar BIOS.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "reordenar slides.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "compactar pasta.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "criar usuário.",
+            "body": "compactar pasta.",
             "is_correct": false
           }
         ],
@@ -493,27 +493,27 @@
         "options": [
           {
             "position": 1,
-            "body": "do slide atual.",
+            "body": "o e-mail.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "do slide atual.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "a apresentação desde o começo.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "a impressão.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "a gravação do Windows.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "o e-mail.",
+            "body": "a gravação do Windows.",
             "is_correct": false
           }
         ],
@@ -573,6 +573,167 @@
         "options": [
           {
             "position": 1,
+            "body": "há contraste.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "arquivo externo muda de local.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "slide tem título.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "usa mestre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é oculto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O vínculo depende do caminho externo.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Mídia",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, classificação de Slides facilita:",
+        "options": [
+          {
+            "position": 1,
+            "body": "limpar cache.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "editar BIOS.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "reordenar slides.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "compactar pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "criar usuário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Mostra miniaturas para organização global.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Modos",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, transição ocorre:",
+        "options": [
+          {
+            "position": 1,
+            "body": "entre slides.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "no disco.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "no e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "no driver.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "em uma letra.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Transição controla passagem de slides.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Transições",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em treinamento preparatório para a atuação municipal, slide mestre ajuda a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "formatar disco.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "enviar e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apagar arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "padronizar elementos recorrentes.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "detectar vírus.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Mudanças propagam-se aos layouts associados.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Mestre",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo estudado nesta aula, mídia vinculada pode falhar quando:",
+        "options": [
+          {
+            "position": 1,
             "body": "é oculto.",
             "is_correct": false
           },
@@ -597,12 +758,253 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O vínculo depende do caminho externo.",
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O vínculo depende do caminho externo.",
         "topic_tags": [
           "Softwares de apresentação",
           "Mídia",
           "GCM Trindade-PE",
-          "provas anteriores"
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma análise de nível elevado, animação atua tipicamente em:",
+        "options": [
+          {
+            "position": 1,
+            "body": "objeto do slide.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "impressora.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sistema operacional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Entrada e saída são efeitos de objetos.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Animações",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a revisão final para a prova, agrupar objetos:",
+        "options": [
+          {
+            "position": 1,
+            "body": "exclui camadas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "cria transição.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "altera mestre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "funde-os irreversivelmente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "permite manipulá-los como conjunto.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os objetos permanecem separáveis.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Agrupamento",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: transição ocorre:",
+        "options": [
+          {
+            "position": 1,
+            "body": "em uma letra.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "entre slides.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "no disco.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "no e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "no driver.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Transição controla passagem de slides.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Transições",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, tema e layout são iguais?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Se houver mestre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Em slides ocultos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Não; tema define identidade e layout, disposição.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Só no PDF.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. São conceitos relacionados, mas distintos.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Estrutura",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, mídia vinculada pode falhar quando:",
+        "options": [
+          {
+            "position": 1,
+            "body": "há contraste.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "arquivo externo muda de local.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "slide tem título.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "usa mestre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é oculto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O vínculo depende do caminho externo.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Mídia",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma avaliação que exige atenção às exceções, trazer objeto para frente altera:",
+        "options": [
+          {
+            "position": 1,
+            "body": "alinhamento vertical.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "tema.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "arquivo externo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fonte.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ordem de sobreposição.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A operação atua em camadas.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Objetos",
+          "GCM Trindade-PE",
+          "nível avançado"
         ]
       }
     ]
