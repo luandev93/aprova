@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "organizar arquivos e subpastas.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "imprimir.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "ser memória RAM.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "enviar e-mail.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "executar CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "organizar arquivos e subpastas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "imprimir.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ser memória RAM.",
             "is_correct": false
           }
         ],
@@ -71,28 +71,28 @@
         "options": [
           {
             "position": 1,
-            "body": "remove origem.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "mantém origem e cria cópia.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "apaga extensão.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "sempre compacta.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "bloqueia.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "remove origem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "mantém origem e cria cópia.",
+            "is_correct": true
           }
         ],
         "explanation": "Mover é que altera a localização original.",
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "imprime.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "converte.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "não converte necessariamente o conteúdo.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "criptografa.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "compacta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "imprime.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "limpa Lixeira.",
+            "body": "move alvo.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "exclui o alvo.",
+            "body": "limpa Lixeira.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "exclui o alvo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "remove apenas o apontador.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "formata unidade.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "move alvo.",
+            "body": "formata unidade.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "impressora.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "assunto.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "nome.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "alocação, compressão e sistema de arquivos.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "mouse.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "impressora.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "assunto.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Só em ZIP.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Se usar extensão.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Em atalhos.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Sim.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Não; apenas reduz exibição habitual.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Só em ZIP.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se usar extensão.",
+            "is_correct": false
           }
         ],
         "explanation": "Permissões são o controle adequado.",
@@ -451,27 +451,27 @@
         "options": [
           {
             "position": 1,
-            "body": "executar CPU.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "organizar arquivos e subpastas.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "imprimir.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "ser memória RAM.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "enviar e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "executar CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "organizar arquivos e subpastas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "imprimir.",
             "is_correct": false
           }
         ],
@@ -531,28 +531,28 @@
         "options": [
           {
             "position": 1,
-            "body": "altera conteúdo.",
+            "body": "move pastas.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "compacta.",
+            "body": "altera conteúdo.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "apaga os demais.",
+            "body": "compacta.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "muda a sequência de exibição.",
-            "is_correct": true
+            "body": "apaga os demais.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "move pastas.",
-            "is_correct": false
+            "body": "muda a sequência de exibição.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Ordenação não modifica os arquivos.",
@@ -571,28 +571,28 @@
         "options": [
           {
             "position": 1,
+            "body": "remove apenas o apontador.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "formata unidade.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "move alvo.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "limpa Lixeira.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "exclui o alvo.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "remove apenas o apontador.",
-            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
