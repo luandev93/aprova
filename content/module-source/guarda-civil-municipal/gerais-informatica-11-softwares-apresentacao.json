@@ -71,27 +71,27 @@
         "options": [
           {
             "position": 1,
-            "body": "sistema operacional.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "objeto do slide.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "impressora.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "pasta.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "senha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "objeto do slide.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "impressora.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "enviar e-mail.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "apagar arquivo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "padronizar elementos recorrentes.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "detectar vírus.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "formatar disco.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "enviar e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apagar arquivo.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "criar usuário.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "limpar cache.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "editar BIOS.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "reordenar slides.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "compactar pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "criar usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "limpar cache.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "criptografa.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "agrupa.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "imprime sempre.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "exclui definitivamente.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "mantém no arquivo e pula na sequência normal.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "criptografa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "agrupa.",
+            "is_correct": false
           }
         ],
         "explanation": "O slide pode ser reexibido.",
@@ -223,28 +223,28 @@
         "options": [
           {
             "position": 1,
-            "body": "a apresentação desde o começo.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "a impressão.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "a gravação do Windows.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "o e-mail.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "do slide atual.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a apresentação desde o começo.",
+            "is_correct": true
           }
         ],
         "explanation": "Shift+F5 costuma iniciar no atual.",
@@ -261,27 +261,27 @@
         "options": [
           {
             "position": 1,
-            "body": "fonte.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "ordem de sobreposição.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "alinhamento vertical.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "tema.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "arquivo externo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fonte.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Em slides ocultos.",
+            "body": "Se houver mestre.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sim.",
+            "body": "Em slides ocultos.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "Não; tema define identidade e layout, disposição.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "Só no PDF.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Se houver mestre.",
+            "body": "Só no PDF.",
             "is_correct": false
           }
         ],
@@ -337,28 +337,28 @@
         "options": [
           {
             "position": 1,
-            "body": "cria transição.",
+            "body": "exclui camadas.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "altera mestre.",
+            "body": "cria transição.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "funde-os irreversivelmente.",
+            "body": "altera mestre.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "permite manipulá-los como conjunto.",
-            "is_correct": true
+            "body": "funde-os irreversivelmente.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "exclui camadas.",
-            "is_correct": false
+            "body": "permite manipulá-los como conjunto.",
+            "is_correct": true
           }
         ],
         "explanation": "Os objetos permanecem separáveis.",
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "slide tem título.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "usa mestre.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "é oculto.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "há contraste.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "arquivo externo muda de local.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "slide tem título.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "usa mestre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é oculto.",
+            "is_correct": false
           }
         ],
         "explanation": "O vínculo depende do caminho externo.",
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "entre slides.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "no disco.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "no e-mail.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "no driver.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "em uma letra.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "entre slides.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "no disco.",
             "is_correct": false
           }
         ],
@@ -453,27 +453,27 @@
         "options": [
           {
             "position": 1,
-            "body": "editar BIOS.",
+            "body": "limpar cache.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "editar BIOS.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "reordenar slides.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "compactar pasta.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "criar usuário.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "limpar cache.",
+            "body": "criar usuário.",
             "is_correct": false
           }
         ],
@@ -493,27 +493,27 @@
         "options": [
           {
             "position": 1,
-            "body": "o e-mail.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "do slide atual.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "a apresentação desde o começo.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "a impressão.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "a gravação do Windows.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o e-mail.",
             "is_correct": false
           }
         ],
@@ -533,28 +533,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Se houver mestre.",
+            "body": "Só no PDF.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Em slides ocultos.",
+            "body": "Se houver mestre.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Sim.",
+            "body": "Em slides ocultos.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Não; tema define identidade e layout, disposição.",
-            "is_correct": true
+            "body": "Sim.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "Só no PDF.",
-            "is_correct": false
+            "body": "Não; tema define identidade e layout, disposição.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. São conceitos relacionados, mas distintos.",
@@ -573,28 +573,28 @@
         "options": [
           {
             "position": 1,
-            "body": "slide tem título.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "usa mestre.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "é oculto.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "há contraste.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "arquivo externo muda de local.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "slide tem título.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "usa mestre.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O vínculo depende do caminho externo.",
