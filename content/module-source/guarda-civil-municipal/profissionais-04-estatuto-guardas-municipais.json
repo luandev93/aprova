@@ -25,27 +25,27 @@
         "options": [
           {
             "position": 1,
+            "body": "Fiscalizar apenas bens privados.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Investigar exclusivamente crimes federais.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Exercer polícia judiciária estadual.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Administrar o sistema prisional.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Fiscalizar apenas bens privados.",
+            "body": "Administrar o sistema prisional.",
             "is_correct": false
           }
         ],
@@ -63,28 +63,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Militarização da estrutura.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Investigação criminal exclusiva.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Subordinação ao governador.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Sigilo absoluto das atividades.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Uso progressivo da força.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Militarização da estrutura.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Investigação criminal exclusiva.",
+            "is_correct": false
           }
         ],
         "explanation": "O uso progressivo da força integra expressamente os princípios mínimos.",
@@ -101,27 +101,27 @@
         "options": [
           {
             "position": 1,
-            "body": "por portaria estadual, subordinada ao governador.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "por lei, ficando ela subordinada ao chefe do Poder Executivo municipal.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "sem ato normativo, subordinada à polícia civil.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "por resolução federal, subordinada ao Exército.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "por decreto judicial, subordinada ao tribunal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "por portaria estadual, subordinada ao governador.",
             "is_correct": false
           }
         ],
@@ -177,28 +177,28 @@
         "options": [
           {
             "position": 1,
-            "body": "É facultativo quando a guarda usa arma.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Recebe apenas elogios, nunca denúncias.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "A ouvidoria deve ser independente da direção e existir qualquer que seja o número de servidores.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "Só existe em guardas com mais de 50 servidores.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "É exercido exclusivamente pela corregedoria.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "É facultativo quando a guarda usa arma.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Recebe apenas elogios, nunca denúncias.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A ouvidoria deve ser independente da direção e existir qualquer que seja o número de servidores.",
+            "is_correct": true
           }
         ],
         "explanation": "O art. 13, II, exige ouvidoria independente para qualquer efetivo.",
@@ -253,28 +253,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Dispensa investigação social.",
+            "body": "Fixa idade mínima de 21 anos sem exceção.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Veda requisitos municipais adicionais.",
+            "body": "Dispensa investigação social.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Exige curso superior em Direito.",
+            "body": "Veda requisitos municipais adicionais.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "A lei exige nível médio completo e idade mínima de 18 anos, admitindo requisitos adicionais por lei municipal.",
-            "is_correct": true
+            "body": "Exige curso superior em Direito.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "Fixa idade mínima de 21 anos sem exceção.",
-            "is_correct": false
+            "body": "A lei exige nível médio completo e idade mínima de 18 anos, admitindo requisitos adicionais por lei municipal.",
+            "is_correct": true
           }
         ],
         "explanation": "O art. 10 traz nível médio e 18 anos; seu parágrafo permite outros requisitos municipais.",
@@ -291,28 +291,28 @@
         "options": [
           {
             "position": 1,
-            "body": "atuação sem instrumento formal.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "privatização integral da guarda.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "fusão automática das carreiras.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "subordinação obrigatória à Polícia Militar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "consórcio público para utilização recíproca dos serviços.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "atuação sem instrumento formal.",
+            "is_correct": false
           }
         ],
         "explanation": "O art. 8º admite compartilhamento mediante consórcio público.",
@@ -405,28 +405,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Fiscalizar apenas bens privados.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "Investigar exclusivamente crimes federais.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Exercer polícia judiciária estadual.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Administrar o sistema prisional.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Fiscalizar apenas bens privados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º define a proteção municipal indicada, abrangendo bens de uso comum, especial e dominiais.",
@@ -445,27 +445,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Instaurar inquérito e indiciar o autor.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Julgar imediatamente a infração.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Liberar o autor após advertência.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Encaminhar o autor ao delegado de polícia e preservar o local, quando possível e necessário.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Encaminhar apenas à autoridade administrativa municipal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Instaurar inquérito e indiciar o autor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Julgar imediatamente a infração.",
             "is_correct": false
           }
         ],
@@ -485,27 +485,27 @@
         "options": [
           {
             "position": 1,
-            "body": "nas guardas com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "somente nas capitais.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "apenas quando determinada judicialmente.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "em guardas desarmadas com até 20 servidores apenas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "somente após denúncia criminal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "nas guardas com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "somente nas capitais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas quando determinada judicialmente.",
             "is_correct": false
           }
         ],
@@ -525,27 +525,27 @@
         "options": [
           {
             "position": 1,
-            "body": "fusão automática das carreiras.",
+            "body": "privatização integral da guarda.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "subordinação obrigatória à Polícia Militar.",
+            "body": "fusão automática das carreiras.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "subordinação obrigatória à Polícia Militar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "consórcio público para utilização recíproca dos serviços.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "atuação sem instrumento formal.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "privatização integral da guarda.",
+            "body": "atuação sem instrumento formal.",
             "is_correct": false
           }
         ],
@@ -565,28 +565,28 @@
         "options": [
           {
             "position": 1,
+            "body": "prestar todo apoio à continuidade do atendimento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "retirar-se sem transmitir informações.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "assumir definitivamente a investigação.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "impedir o acesso do órgão estadual.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "encerrar a ocorrência administrativamente.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "prestar todo apoio à continuidade do atendimento.",
-            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
@@ -601,819 +601,884 @@
         "id": "APROVA-GCM-PROF-04-016",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, diante de flagrante delito, qual conduta corresponde ao art. 5º, XIV?",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
         "options": [
           {
             "position": 1,
-            "body": "Instaurar inquérito e indiciar o autor.",
+            "body": "subordinação obrigatória à Polícia Militar.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Julgar imediatamente a infração.",
-            "is_correct": false
+            "body": "consórcio público para utilização recíproca dos serviços.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "Liberar o autor após advertência.",
+            "body": "atuação sem instrumento formal.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Encaminhar o autor ao delegado de polícia e preservar o local, quando possível e necessário.",
-            "is_correct": true
+            "body": "privatização integral da guarda.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "Encaminhar apenas à autoridade administrativa municipal.",
+            "body": "fusão automática das carreiras.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A guarda não recebe competência para instaurar inquérito; a lei determina encaminhamento ao delegado.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 8º admite compartilhamento mediante consórcio público.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "flagrante",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "consórcio",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-017",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, qual é a competência geral das guardas municipais Nos termos de o art. 4º?",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: uma guarda pretende adotar regulamento disciplinar militar e denominações idênticas a postos militares. Isso é:",
         "options": [
           {
             "position": 1,
-            "body": "Investigar exclusivamente crimes federais.",
+            "body": "permitido por decisão do comandante.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Exercer polícia judiciária estadual.",
+            "body": "obrigatório para guardas armadas.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Administrar o sistema prisional.",
+            "body": "permitido apenas em Municípios pequenos.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Fiscalizar apenas bens privados.",
-            "is_correct": false
+            "body": "vedado, pois a lei proíbe regulamento disciplinar militar e denominações idênticas às forças militares.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
-            "is_correct": true
+            "body": "exigido pela matriz Senasp.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º define a proteção municipal indicada, abrangendo bens de uso comum, especial e dominiais.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Os arts. 14, parágrafo único, e 19 contêm essas vedações.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "competência geral",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "vedações",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-018",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, o Município pode criar sua guarda municipal:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
         "options": [
           {
             "position": 1,
-            "body": "por portaria estadual, subordinada ao governador.",
+            "body": "retirar-se sem transmitir informações.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "por lei, ficando ela subordinada ao chefe do Poder Executivo municipal.",
-            "is_correct": true
+            "body": "assumir definitivamente a investigação.",
+            "is_correct": false
           },
           {
             "position": 3,
-            "body": "sem ato normativo, subordinada à polícia civil.",
+            "body": "impedir o acesso do órgão estadual.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "por resolução federal, subordinada ao Exército.",
+            "body": "encerrar a ocorrência administrativamente.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "por decreto judicial, subordinada ao tribunal.",
-            "is_correct": false
+            "body": "prestar todo apoio à continuidade do atendimento.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os arts. 6º e parágrafo único estabelecem criação por lei e subordinação ao Executivo municipal.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "criação",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "cooperação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-019",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, à luz da redação legal vigente, examine o problema: municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
         "options": [
           {
             "position": 1,
-            "body": "impedir o acesso do órgão estadual.",
-            "is_correct": false
+            "body": "consórcio público para utilização recíproca dos serviços.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "encerrar a ocorrência administrativamente.",
+            "body": "atuação sem instrumento formal.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "prestar todo apoio à continuidade do atendimento.",
-            "is_correct": true
+            "body": "privatização integral da guarda.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "retirar-se sem transmitir informações.",
+            "body": "fusão automática das carreiras.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "assumir definitivamente a investigação.",
+            "body": "subordinação obrigatória à Polícia Militar.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 8º admite compartilhamento mediante consórcio público.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "cooperação",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "consórcio",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-020",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, assinale um princípio mínimo de atuação previsto no art. 3º.",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em estudo de caso para o concurso de Trindade-PE, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
         "options": [
           {
             "position": 1,
-            "body": "Uso progressivo da força.",
-            "is_correct": true
+            "body": "impedir o acesso do órgão estadual.",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "Militarização da estrutura.",
+            "body": "encerrar a ocorrência administrativamente.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Investigação criminal exclusiva.",
-            "is_correct": false
+            "body": "prestar todo apoio à continuidade do atendimento.",
+            "is_correct": true
           },
           {
             "position": 4,
-            "body": "Subordinação ao governador.",
+            "body": "retirar-se sem transmitir informações.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Sigilo absoluto das atividades.",
+            "body": "assumir definitivamente a investigação.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O uso progressivo da força integra expressamente os princípios mínimos.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "princípios",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "cooperação",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-021",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, uma guarda pretende adotar regulamento disciplinar militar e denominações idênticas a postos militares. Isso é:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
         "options": [
           {
             "position": 1,
-            "body": "obrigatório para guardas armadas.",
+            "body": "subordinação obrigatória à Polícia Militar.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "permitido apenas em Municípios pequenos.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "vedado, pois a lei proíbe regulamento disciplinar militar e denominações idênticas às forças militares.",
+            "body": "consórcio público para utilização recíproca dos serviços.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "body": "atuação sem instrumento formal.",
+            "is_correct": false
+          },
+          {
             "position": 4,
-            "body": "exigido pela matriz Senasp.",
+            "body": "privatização integral da guarda.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "permitido por decisão do comandante.",
+            "body": "fusão automática das carreiras.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os arts. 14, parágrafo único, e 19 contêm essas vedações.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 8º admite compartilhamento mediante consórcio público.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "vedações",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "consórcio",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-022",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: qual é a competência geral das guardas municipais Nos termos de o art. 4º?",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: uma guarda pretende adotar regulamento disciplinar militar e denominações idênticas a postos militares. Isso é:",
         "options": [
           {
             "position": 1,
-            "body": "Investigar exclusivamente crimes federais.",
+            "body": "obrigatório para guardas armadas.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Exercer polícia judiciária estadual.",
+            "body": "permitido apenas em Municípios pequenos.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Administrar o sistema prisional.",
-            "is_correct": false
+            "body": "vedado, pois a lei proíbe regulamento disciplinar militar e denominações idênticas às forças militares.",
+            "is_correct": true
           },
           {
             "position": 4,
-            "body": "Fiscalizar apenas bens privados.",
+            "body": "exigido pela matriz Senasp.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
-            "is_correct": true
+            "body": "permitido por decisão do comandante.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 4º define a proteção municipal indicada, abrangendo bens de uso comum, especial e dominiais.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Os arts. 14, parágrafo único, e 19 contêm essas vedações.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "competência geral",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "vedações",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-023",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
         "options": [
           {
             "position": 1,
-            "body": "consórcio público para utilização recíproca dos serviços.",
-            "is_correct": true
+            "body": "assumir definitivamente a investigação.",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "atuação sem instrumento formal.",
+            "body": "impedir o acesso do órgão estadual.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "privatização integral da guarda.",
+            "body": "encerrar a ocorrência administrativamente.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "fusão automática das carreiras.",
-            "is_correct": false
+            "body": "prestar todo apoio à continuidade do atendimento.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "subordinação obrigatória à Polícia Militar.",
+            "body": "retirar-se sem transmitir informações.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 8º admite compartilhamento mediante consórcio público.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "consórcio",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "cooperação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, à luz da redação legal vigente, examine o problema: municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
         "options": [
           {
             "position": 1,
-            "body": "assumir definitivamente a investigação.",
+            "body": "atuação sem instrumento formal.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "impedir o acesso do órgão estadual.",
+            "body": "privatização integral da guarda.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "encerrar a ocorrência administrativamente.",
+            "body": "fusão automática das carreiras.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "prestar todo apoio à continuidade do atendimento.",
-            "is_correct": true
+            "body": "subordinação obrigatória à Polícia Militar.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "retirar-se sem transmitir informações.",
-            "is_correct": false
+            "body": "consórcio público para utilização recíproca dos serviços.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 8º admite compartilhamento mediante consórcio público.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "cooperação",
+          "consórcio",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-025",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, sobre requisitos de investidura, assinale a correta.",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: em estudo de caso para o concurso de Trindade-PE, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
         "options": [
           {
             "position": 1,
-            "body": "Exige curso superior em Direito.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A lei exige nível médio completo e idade mínima de 18 anos, admitindo requisitos adicionais por lei municipal.",
+            "body": "prestar todo apoio à continuidade do atendimento.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "body": "retirar-se sem transmitir informações.",
+            "is_correct": false
+          },
+          {
             "position": 3,
-            "body": "Fixa idade mínima de 21 anos sem exceção.",
+            "body": "assumir definitivamente a investigação.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Dispensa investigação social.",
+            "body": "impedir o acesso do órgão estadual.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Veda requisitos municipais adicionais.",
+            "body": "encerrar a ocorrência administrativamente.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 10 traz nível médio e 18 anos; seu parágrafo permite outros requisitos municipais.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "investidura",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "cooperação",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-026",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando a literalidade e a aplicação do conteúdo, à luz da redação legal vigente, examine o problema: municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
         "options": [
           {
             "position": 1,
-            "body": "privatização integral da guarda.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "fusão automática das carreiras.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "subordinação obrigatória à Polícia Militar.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "consórcio público para utilização recíproca dos serviços.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "atuação sem instrumento formal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "privatização integral da guarda.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 8º admite compartilhamento mediante consórcio público.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 8º admite compartilhamento mediante consórcio público.",
         "topic_tags": [
           "Lei nº 13.022/2014",
           "consórcio",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-027",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um exercício de comparação entre regras e exceções, a corregedoria é obrigatória:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: uma guarda pretende adotar regulamento disciplinar militar e denominações idênticas a postos militares. Isso é:",
         "options": [
           {
             "position": 1,
-            "body": "nas guardas com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "somente nas capitais.",
+            "body": "permitido apenas em Municípios pequenos.",
             "is_correct": false
           },
           {
+            "position": 2,
+            "body": "vedado, pois a lei proíbe regulamento disciplinar militar e denominações idênticas às forças militares.",
+            "is_correct": true
+          },
+          {
             "position": 3,
-            "body": "apenas quando determinada judicialmente.",
+            "body": "exigido pela matriz Senasp.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "em guardas desarmadas com até 20 servidores apenas.",
+            "body": "permitido por decisão do comandante.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "somente após denúncia criminal.",
+            "body": "obrigatório para guardas armadas.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É a regra do art. 13, I.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Os arts. 14, parágrafo único, e 19 contêm essas vedações.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "corregedoria",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "vedações",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-028",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante um simulado voltado à atuação da guarda municipal, a corregedoria é obrigatória:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
         "options": [
           {
             "position": 1,
-            "body": "somente após denúncia criminal.",
+            "body": "retirar-se sem transmitir informações.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "nas guardas com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo.",
-            "is_correct": true
+            "body": "assumir definitivamente a investigação.",
+            "is_correct": false
           },
           {
             "position": 3,
-            "body": "somente nas capitais.",
+            "body": "impedir o acesso do órgão estadual.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "apenas quando determinada judicialmente.",
+            "body": "encerrar a ocorrência administrativamente.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "em guardas desarmadas com até 20 servidores apenas.",
-            "is_correct": false
+            "body": "prestar todo apoio à continuidade do atendimento.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. É a regra do art. 13, I.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "corregedoria",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "cooperação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-029",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma questão contextualizada de maior complexidade, sobre o controle externo da guarda municipal, é correto afirmar:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, à luz da redação legal vigente, examine o problema: municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
         "options": [
           {
             "position": 1,
-            "body": "É facultativo quando a guarda usa arma.",
+            "body": "privatização integral da guarda.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Recebe apenas elogios, nunca denúncias.",
+            "body": "fusão automática das carreiras.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "A ouvidoria deve ser independente da direção e existir qualquer que seja o número de servidores.",
-            "is_correct": true
+            "body": "subordinação obrigatória à Polícia Militar.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "Só existe em guardas com mais de 50 servidores.",
-            "is_correct": false
+            "body": "consórcio público para utilização recíproca dos serviços.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "É exercido exclusivamente pela corregedoria.",
+            "body": "atuação sem instrumento formal.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 13, II, exige ouvidoria independente para qualquer efetivo.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 8º admite compartilhamento mediante consórcio público.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "ouvidoria",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "consórcio",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-030",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um treinamento operacional: diante de flagrante delito, qual conduta corresponde ao art. 5º, XIV?",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em estudo de caso para o concurso de Trindade-PE, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
         "options": [
           {
             "position": 1,
-            "body": "Encaminhar apenas à autoridade administrativa municipal.",
-            "is_correct": false
+            "body": "prestar todo apoio à continuidade do atendimento.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "Instaurar inquérito e indiciar o autor.",
+            "body": "retirar-se sem transmitir informações.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Julgar imediatamente a infração.",
+            "body": "assumir definitivamente a investigação.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Liberar o autor após advertência.",
+            "body": "impedir o acesso do órgão estadual.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Encaminhar o autor ao delegado de polícia e preservar o local, quando possível e necessário.",
-            "is_correct": true
+            "body": "encerrar a ocorrência administrativamente.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A guarda não recebe competência para instaurar inquérito; a lei determina encaminhamento ao delegado.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "flagrante",
+          "cooperação",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-031",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, diante de flagrante delito, qual conduta corresponde ao art. 5º, XIV?",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
         "options": [
           {
             "position": 1,
-            "body": "Instaurar inquérito e indiciar o autor.",
+            "body": "privatização integral da guarda.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Julgar imediatamente a infração.",
+            "body": "fusão automática das carreiras.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Liberar o autor após advertência.",
+            "body": "subordinação obrigatória à Polícia Militar.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Encaminhar o autor ao delegado de polícia e preservar o local, quando possível e necessário.",
+            "body": "consórcio público para utilização recíproca dos serviços.",
             "is_correct": true
           },
           {
             "position": 5,
-            "body": "Encaminhar apenas à autoridade administrativa municipal.",
+            "body": "atuação sem instrumento formal.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A guarda não recebe competência para instaurar inquérito; a lei determina encaminhamento ao delegado.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 8º admite compartilhamento mediante consórcio público.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "flagrante",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "consórcio",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-032",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, qual é a competência geral das guardas municipais Nos termos de o art. 4º?",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: uma guarda pretende adotar regulamento disciplinar militar e denominações idênticas a postos militares. Isso é:",
         "options": [
           {
             "position": 1,
-            "body": "Fiscalizar apenas bens privados.",
+            "body": "permitido apenas em Municípios pequenos.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
+            "body": "vedado, pois a lei proíbe regulamento disciplinar militar e denominações idênticas às forças militares.",
             "is_correct": true
           },
           {
             "position": 3,
-            "body": "Investigar exclusivamente crimes federais.",
+            "body": "exigido pela matriz Senasp.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Exercer polícia judiciária estadual.",
+            "body": "permitido por decisão do comandante.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Administrar o sistema prisional.",
+            "body": "obrigatório para guardas armadas.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º define a proteção municipal indicada, abrangendo bens de uso comum, especial e dominiais.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Os arts. 14, parágrafo único, e 19 contêm essas vedações.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "competência geral",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "vedações",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-033",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, o Município pode criar sua guarda municipal:",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
         "options": [
           {
             "position": 1,
-            "body": "por decreto judicial, subordinada ao tribunal.",
+            "body": "impedir o acesso do órgão estadual.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "por portaria estadual, subordinada ao governador.",
+            "body": "encerrar a ocorrência administrativamente.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "por lei, ficando ela subordinada ao chefe do Poder Executivo municipal.",
+            "body": "prestar todo apoio à continuidade do atendimento.",
             "is_correct": true
           },
           {
             "position": 4,
-            "body": "sem ato normativo, subordinada à polícia civil.",
+            "body": "retirar-se sem transmitir informações.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "por resolução federal, subordinada ao Exército.",
+            "body": "assumir definitivamente a investigação.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os arts. 6º e parágrafo único estabelecem criação por lei e subordinação ao Executivo municipal.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "criação",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "cooperação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-034",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, à luz da redação legal vigente, examine o problema: municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
         "options": [
           {
             "position": 1,
-            "body": "prestar todo apoio à continuidade do atendimento.",
+            "body": "consórcio público para utilização recíproca dos serviços.",
             "is_correct": true
           },
           {
             "position": 2,
-            "body": "retirar-se sem transmitir informações.",
+            "body": "atuação sem instrumento formal.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "assumir definitivamente a investigação.",
+            "body": "privatização integral da guarda.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "impedir o acesso do órgão estadual.",
+            "body": "fusão automática das carreiras.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "encerrar a ocorrência administrativamente.",
+            "body": "subordinação obrigatória à Polícia Militar.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 8º admite compartilhamento mediante consórcio público.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "cooperação",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "consórcio",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-035",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, assinale um princípio mínimo de atuação previsto no art. 3º.",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: em estudo de caso para o concurso de Trindade-PE, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
         "options": [
           {
             "position": 1,
-            "body": "Militarização da estrutura.",
+            "body": "retirar-se sem transmitir informações.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Investigação criminal exclusiva.",
+            "body": "assumir definitivamente a investigação.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Subordinação ao governador.",
+            "body": "impedir o acesso do órgão estadual.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Sigilo absoluto das atividades.",
+            "body": "encerrar a ocorrência administrativamente.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Uso progressivo da força.",
+            "body": "prestar todo apoio à continuidade do atendimento.",
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O uso progressivo da força integra expressamente os princípios mínimos.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "princípios",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "cooperação",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-036",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, uma guarda pretende adotar regulamento disciplinar militar e denominações idênticas a postos militares. Isso é:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "fusão automática das carreiras.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "subordinação obrigatória à Polícia Militar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "consórcio público para utilização recíproca dos serviços.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "atuação sem instrumento formal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "privatização integral da guarda.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 8º admite compartilhamento mediante consórcio público.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "consórcio",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-04-037",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: uma guarda pretende adotar regulamento disciplinar militar e denominações idênticas a postos militares. Isso é:",
         "options": [
           {
             "position": 1,
@@ -1441,99 +1506,104 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os arts. 14, parágrafo único, e 19 contêm essas vedações.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Os arts. 14, parágrafo único, e 19 contêm essas vedações.",
         "topic_tags": [
           "Lei nº 13.022/2014",
           "vedações",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-04-037",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: qual é a competência geral das guardas municipais Nos termos de o art. 4º?",
-        "options": [
-          {
-            "position": 1,
-            "body": "Fiscalizar apenas bens privados.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Investigar exclusivamente crimes federais.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Exercer polícia judiciária estadual.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Administrar o sistema prisional.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 4º define a proteção municipal indicada, abrangendo bens de uso comum, especial e dominiais.",
-        "topic_tags": [
-          "Lei nº 13.022/2014",
-          "competência geral",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-038",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
         "options": [
           {
             "position": 1,
-            "body": "fusão automática das carreiras.",
-            "is_correct": false
+            "body": "prestar todo apoio à continuidade do atendimento.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "subordinação obrigatória à Polícia Militar.",
+            "body": "retirar-se sem transmitir informações.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "consórcio público para utilização recíproca dos serviços.",
-            "is_correct": true
+            "body": "assumir definitivamente a investigação.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "atuação sem instrumento formal.",
+            "body": "impedir o acesso do órgão estadual.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "privatização integral da guarda.",
+            "body": "encerrar a ocorrência administrativamente.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 8º admite compartilhamento mediante consórcio público.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "consórcio",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "cooperação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-039",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, à luz da redação legal vigente, examine o problema: municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "subordinação obrigatória à Polícia Militar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "consórcio público para utilização recíproca dos serviços.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "atuação sem instrumento formal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "privatização integral da guarda.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fusão automática das carreiras.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 8º admite compartilhamento mediante consórcio público.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "consórcio",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-04-040",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em estudo de caso para o concurso de Trindade-PE, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
         "options": [
           {
             "position": 1,
@@ -1561,21 +1631,147 @@
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 13.022/2014",
           "cooperação",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-04-040",
+        "id": "APROVA-GCM-PROF-04-041",
         "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, sobre requisitos de investidura, assinale a correta.",
+        "difficulty": "MEDIO",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, considere a situação apresentada em um treinamento operacional: diante de flagrante delito, qual conduta corresponde ao art. 5º, XIV?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Julgar imediatamente a infração.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Liberar o autor após advertência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Encaminhar o autor ao delegado de polícia e preservar o local, quando possível e necessário.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Encaminhar apenas à autoridade administrativa municipal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Instaurar inquérito e indiciar o autor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A guarda não recebe competência para instaurar inquérito; a lei determina encaminhamento ao delegado.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "flagrante",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-04-042",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: sobre o controle externo da guarda municipal, é correto afirmar:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Recebe apenas elogios, nunca denúncias.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A ouvidoria deve ser independente da direção e existir qualquer que seja o número de servidores.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Só existe em guardas com mais de 50 servidores.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "É exercido exclusivamente pela corregedoria.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "É facultativo quando a guarda usa arma.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 13, II, exige ouvidoria independente para qualquer efetivo.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "ouvidoria",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-04-043",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, a corregedoria é obrigatória:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente nas capitais.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas quando determinada judicialmente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "em guardas desarmadas com até 20 servidores apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente após denúncia criminal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "nas guardas com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. É a regra do art. 13, I.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "corregedoria",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-04-044",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, sobre requisitos de investidura, assinale a correta.",
         "options": [
           {
             "position": 1,
@@ -1603,225 +1799,63 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 10 traz nível médio e 18 anos; seu parágrafo permite outros requisitos municipais.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 10 traz nível médio e 18 anos; seu parágrafo permite outros requisitos municipais.",
         "topic_tags": [
           "Lei nº 13.022/2014",
           "investidura",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-04-041",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Considerando a literalidade e a aplicação do conteúdo, à luz da redação legal vigente, examine o problema: municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
-        "options": [
-          {
-            "position": 1,
-            "body": "subordinação obrigatória à Polícia Militar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "consórcio público para utilização recíproca dos serviços.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "atuação sem instrumento formal.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "privatização integral da guarda.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "fusão automática das carreiras.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 8º admite compartilhamento mediante consórcio público.",
-        "topic_tags": [
-          "Lei nº 13.022/2014",
-          "consórcio",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-04-042",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Em um exercício de comparação entre regras e exceções, a corregedoria é obrigatória:",
-        "options": [
-          {
-            "position": 1,
-            "body": "apenas quando determinada judicialmente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "em guardas desarmadas com até 20 servidores apenas.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "somente após denúncia criminal.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "nas guardas com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "somente nas capitais.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É a regra do art. 13, I.",
-        "topic_tags": [
-          "Lei nº 13.022/2014",
-          "corregedoria",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-04-043",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante um simulado voltado à atuação da guarda municipal, a corregedoria é obrigatória:",
-        "options": [
-          {
-            "position": 1,
-            "body": "somente nas capitais.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "apenas quando determinada judicialmente.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "em guardas desarmadas com até 20 servidores apenas.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "somente após denúncia criminal.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "nas guardas com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. É a regra do art. 13, I.",
-        "topic_tags": [
-          "Lei nº 13.022/2014",
-          "corregedoria",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-04-044",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Em uma questão contextualizada de maior complexidade, sobre o controle externo da guarda municipal, é correto afirmar:",
-        "options": [
-          {
-            "position": 1,
-            "body": "A ouvidoria deve ser independente da direção e existir qualquer que seja o número de servidores.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "Só existe em guardas com mais de 50 servidores.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "É exercido exclusivamente pela corregedoria.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "É facultativo quando a guarda usa arma.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Recebe apenas elogios, nunca denúncias.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 13, II, exige ouvidoria independente para qualquer efetivo.",
-        "topic_tags": [
-          "Lei nº 13.022/2014",
-          "ouvidoria",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-045",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um treinamento operacional: diante de flagrante delito, qual conduta corresponde ao art. 5º, XIV?",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: durante um simulado voltado à atuação da guarda municipal, a corregedoria é obrigatória:",
         "options": [
           {
             "position": 1,
-            "body": "Julgar imediatamente a infração.",
+            "body": "apenas quando determinada judicialmente.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Liberar o autor após advertência.",
+            "body": "em guardas desarmadas com até 20 servidores apenas.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Encaminhar o autor ao delegado de polícia e preservar o local, quando possível e necessário.",
-            "is_correct": true
+            "body": "somente após denúncia criminal.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "Encaminhar apenas à autoridade administrativa municipal.",
-            "is_correct": false
+            "body": "nas guardas com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "Instaurar inquérito e indiciar o autor.",
+            "body": "somente nas capitais.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A guarda não recebe competência para instaurar inquérito; a lei determina encaminhamento ao delegado.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. É a regra do art. 13, I.",
         "topic_tags": [
           "Lei nº 13.022/2014",
-          "flagrante",
+          "corregedoria",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-046",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, diante de flagrante delito, qual conduta corresponde ao art. 5º, XIV?",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, diante de flagrante delito, qual conduta corresponde ao art. 5º, XIV?",
         "options": [
           {
             "position": 1,
@@ -1849,19 +1883,311 @@
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A guarda não recebe competência para instaurar inquérito; a lei determina encaminhamento ao delegado.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A guarda não recebe competência para instaurar inquérito; a lei determina encaminhamento ao delegado.",
         "topic_tags": [
           "Lei nº 13.022/2014",
           "flagrante",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-04-047",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, qual é a competência geral das guardas municipais Nos termos de o art. 4º?",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: considere a situação apresentada em um treinamento operacional: diante de flagrante delito, qual conduta corresponde ao art. 5º, XIV?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Encaminhar o autor ao delegado de polícia e preservar o local, quando possível e necessário.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Encaminhar apenas à autoridade administrativa municipal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Instaurar inquérito e indiciar o autor.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Julgar imediatamente a infração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Liberar o autor após advertência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A guarda não recebe competência para instaurar inquérito; a lei determina encaminhamento ao delegado.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "flagrante",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-04-048",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, sobre o controle externo da guarda municipal, é correto afirmar:",
+        "options": [
+          {
+            "position": 1,
+            "body": "É facultativo quando a guarda usa arma.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Recebe apenas elogios, nunca denúncias.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A ouvidoria deve ser independente da direção e existir qualquer que seja o número de servidores.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Só existe em guardas com mais de 50 servidores.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "É exercido exclusivamente pela corregedoria.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 13, II, exige ouvidoria independente para qualquer efetivo.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "ouvidoria",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-04-049",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma questão de alta plausibilidade para a prova, assinale um princípio mínimo de atuação previsto no art. 3º.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Investigação criminal exclusiva.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Subordinação ao governador.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Sigilo absoluto das atividades.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Uso progressivo da força.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Militarização da estrutura.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O uso progressivo da força integra expressamente os princípios mínimos.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "princípios",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-04-050",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, qual é a competência geral das guardas municipais Nos termos de o art. 4º?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Fiscalizar apenas bens privados.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Investigar exclusivamente crimes federais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Exercer polícia judiciária estadual.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Administrar o sistema prisional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º define a proteção municipal indicada, abrangendo bens de uso comum, especial e dominiais.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "competência geral",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-04-051",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, o Município pode criar sua guarda municipal:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sem ato normativo, subordinada à polícia civil.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "por resolução federal, subordinada ao Exército.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "por decreto judicial, subordinada ao tribunal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "por portaria estadual, subordinada ao governador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "por lei, ficando ela subordinada ao chefe do Poder Executivo municipal.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Os arts. 6º e parágrafo único estabelecem criação por lei e subordinação ao Executivo municipal.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "criação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-04-052",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: qual é a competência geral das guardas municipais Nos termos de o art. 4º?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Fiscalizar apenas bens privados.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Investigar exclusivamente crimes federais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Exercer polícia judiciária estadual.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Administrar o sistema prisional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 4º define a proteção municipal indicada, abrangendo bens de uso comum, especial e dominiais.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "competência geral",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-04-053",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, assinale um princípio mínimo de atuação previsto no art. 3º.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Uso progressivo da força.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Militarização da estrutura.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Investigação criminal exclusiva.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Subordinação ao governador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Sigilo absoluto das atividades.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O uso progressivo da força integra expressamente os princípios mínimos.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "princípios",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-04-054",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, qual é a competência geral das guardas municipais Nos termos de o art. 4º?",
         "options": [
           {
             "position": 1,
@@ -1889,21 +2215,22 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º define a proteção municipal indicada, abrangendo bens de uso comum, especial e dominiais.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º define a proteção municipal indicada, abrangendo bens de uso comum, especial e dominiais.",
         "topic_tags": [
           "Lei nº 13.022/2014",
           "competência geral",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-04-048",
+        "id": "APROVA-GCM-PROF-04-055",
         "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Em treinamento preparatório para a atuação municipal, o Município pode criar sua guarda municipal:",
+        "difficulty": "FACIL",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: o Município pode criar sua guarda municipal:",
         "options": [
           {
             "position": 1,
@@ -1931,294 +2258,13 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os arts. 6º e parágrafo único estabelecem criação por lei e subordinação ao Executivo municipal.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Os arts. 6º e parágrafo único estabelecem criação por lei e subordinação ao Executivo municipal.",
         "topic_tags": [
           "Lei nº 13.022/2014",
           "criação",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-04-049",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "À luz do conteúdo estudado nesta aula, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
-        "options": [
-          {
-            "position": 1,
-            "body": "encerrar a ocorrência administrativamente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "prestar todo apoio à continuidade do atendimento.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "retirar-se sem transmitir informações.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "assumir definitivamente a investigação.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "impedir o acesso do órgão estadual.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
-        "topic_tags": [
-          "Lei nº 13.022/2014",
-          "cooperação",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-04-050",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "Em uma análise de nível elevado, assinale um princípio mínimo de atuação previsto no art. 3º.",
-        "options": [
-          {
-            "position": 1,
-            "body": "Uso progressivo da força.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "Militarização da estrutura.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Investigação criminal exclusiva.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Subordinação ao governador.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Sigilo absoluto das atividades.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O uso progressivo da força integra expressamente os princípios mínimos.",
-        "topic_tags": [
-          "Lei nº 13.022/2014",
-          "princípios",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-04-051",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "Durante a revisão final para a prova, uma guarda pretende adotar regulamento disciplinar militar e denominações idênticas a postos militares. Isso é:",
-        "options": [
-          {
-            "position": 1,
-            "body": "obrigatório para guardas armadas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "permitido apenas em Municípios pequenos.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "vedado, pois a lei proíbe regulamento disciplinar militar e denominações idênticas às forças militares.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "exigido pela matriz Senasp.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "permitido por decisão do comandante.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os arts. 14, parágrafo único, e 19 contêm essas vedações.",
-        "topic_tags": [
-          "Lei nº 13.022/2014",
-          "vedações",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-04-052",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: qual é a competência geral das guardas municipais Nos termos de o art. 4º?",
-        "options": [
-          {
-            "position": 1,
-            "body": "Exercer polícia judiciária estadual.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Administrar o sistema prisional.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Fiscalizar apenas bens privados.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "Investigar exclusivamente crimes federais.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 4º define a proteção municipal indicada, abrangendo bens de uso comum, especial e dominiais.",
-        "topic_tags": [
-          "Lei nº 13.022/2014",
-          "competência geral",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-04-053",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
-        "options": [
-          {
-            "position": 1,
-            "body": "consórcio público para utilização recíproca dos serviços.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "atuação sem instrumento formal.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "privatização integral da guarda.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "fusão automática das carreiras.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "subordinação obrigatória à Polícia Militar.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 8º admite compartilhamento mediante consórcio público.",
-        "topic_tags": [
-          "Lei nº 13.022/2014",
-          "consórcio",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-04-054",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
-        "options": [
-          {
-            "position": 1,
-            "body": "retirar-se sem transmitir informações.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "assumir definitivamente a investigação.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "impedir o acesso do órgão estadual.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "encerrar a ocorrência administrativamente.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "prestar todo apoio à continuidade do atendimento.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
-        "topic_tags": [
-          "Lei nº 13.022/2014",
-          "cooperação",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-04-055",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, sobre requisitos de investidura, assinale a correta.",
-        "options": [
-          {
-            "position": 1,
-            "body": "Exige curso superior em Direito.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A lei exige nível médio completo e idade mínima de 18 anos, admitindo requisitos adicionais por lei municipal.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Fixa idade mínima de 21 anos sem exceção.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Dispensa investigação social.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Veda requisitos municipais adicionais.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 10 traz nível médio e 18 anos; seu parágrafo permite outros requisitos municipais.",
-        "topic_tags": [
-          "Lei nº 13.022/2014",
-          "investidura",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       }
     ]
