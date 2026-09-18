@@ -63,27 +63,27 @@
         "options": [
           {
             "position": 1,
-            "body": "em local público necessariamente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "sob guarda, poder ou autoridade do agente.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "condenada criminalmente.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "ligada por parentesco.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "fora do território nacional.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "em local público necessariamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "sob guarda, poder ou autoridade do agente.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "condenada criminalmente.",
             "is_correct": false
           }
         ],
@@ -101,27 +101,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Não, somente juiz pode praticar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Não, exige policial.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Sim, diversos tipos não exigem agente público, embora essa condição possa aumentar a pena.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Apenas servidor federal.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Somente militar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não, somente juiz pode praticar.",
             "is_correct": false
           }
         ],
@@ -139,27 +139,27 @@
         "options": [
           {
             "position": 1,
-            "body": "fica sempre isento.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "responde apenas administrativamente.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "recebe a mesma pena da morte automaticamente.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "responde pela modalidade omissiva prevista na lei.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "só responde se participou da violência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fica sempre isento.",
             "is_correct": false
           }
         ],
@@ -177,28 +177,28 @@
         "options": [
           {
             "position": 1,
-            "body": "a vítima ser maior de 18 e menor de 60, por si só.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "o fato ocorrer de dia.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "a confissão ser verdadeira.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "o agente ser primário.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "ser o crime cometido por agente público.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "a vítima ser maior de 18 e menor de 60, por si só.",
+            "is_correct": false
           }
         ],
         "explanation": "A condição de agente público está no § 4º.",
@@ -215,28 +215,28 @@
         "options": [
           {
             "position": 1,
-            "body": "incide forma qualificada pelo resultado com pena própria.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "o fato torna-se atípico.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "aplica-se apenas multa.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "a morte é irrelevante.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "há contravenção.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "incide forma qualificada pelo resultado com pena própria.",
+            "is_correct": true
           }
         ],
         "explanation": "A lei prevê resultado morte no § 3º.",
@@ -291,27 +291,27 @@
         "options": [
           {
             "position": 1,
-            "body": "afiançável em qualquer caso.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "sujeita apenas a ação privada.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "inafiançável e insuscetível de graça ou anistia.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "anistiável por ato administrativo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "punida só se houver morte.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "afiançável em qualquer caso.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sujeita apenas a ação privada.",
             "is_correct": false
           }
         ],
@@ -367,28 +367,28 @@
         "options": [
           {
             "position": 1,
-            "body": "nunca se submete à lei brasileira.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "só importa se o agente for brasileiro.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "depende de a vítima ser agente público.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "é sempre atípico.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "pode ser alcançado pela Lei nº 9.455/1997.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "nunca se submete à lei brasileira.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "só importa se o agente for brasileiro.",
+            "is_correct": false
           }
         ],
         "explanation": "A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
@@ -445,28 +445,28 @@
         "options": [
           {
             "position": 1,
-            "body": "recebe a mesma pena da morte automaticamente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "responde pela modalidade omissiva prevista na lei.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "só responde se participou da violência.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "fica sempre isento.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "responde apenas administrativamente.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "recebe a mesma pena da morte automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "responde pela modalidade omissiva prevista na lei.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O § 2º prevê crime omissivo próprio.",
@@ -485,27 +485,27 @@
         "options": [
           {
             "position": 1,
-            "body": "a morte é irrelevante.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "há contravenção.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "incide forma qualificada pelo resultado com pena própria.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "o fato torna-se atípico.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "aplica-se apenas multa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a morte é irrelevante.",
             "is_correct": false
           }
         ],
@@ -525,27 +525,27 @@
         "options": [
           {
             "position": 1,
-            "body": "punida só se houver morte.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "afiançável em qualquer caso.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "sujeita apenas a ação privada.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "inafiançável e insuscetível de graça ou anistia.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "anistiável por ato administrativo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "punida só se houver morte.",
             "is_correct": false
           }
         ],
