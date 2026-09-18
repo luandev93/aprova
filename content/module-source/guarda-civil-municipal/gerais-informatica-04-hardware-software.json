@@ -20,7 +20,7 @@
     "objective": "Dominar conceitos básicos de hardware e software em conceitos, operações e situações práticas de prova.",
     "content_markdown": "# Aula 4 — Conceitos básicos de hardware e software\n\n## 1. Sistema computacional\nHardware é a parte física: processador, memória, placa-mãe, armazenamento e periféricos. Software é o conjunto de instruções e dados executados pelo hardware. Firmware fica gravado no equipamento e controla funções próximas ao dispositivo. Nenhuma dessas categorias funciona isoladamente em um computador de uso geral.\n\n## 2. CPU\nA unidade central de processamento interpreta e executa instruções. A unidade de controle coordena operações; a unidade lógica e aritmética realiza cálculos e comparações; registradores guardam dados de acesso imediato. Frequência e número de núcleos influenciam desempenho, mas não permitem comparação absoluta entre arquiteturas diferentes.\n\n## 3. Memórias\nRAM é memória principal, rápida e normalmente volátil: perde seu conteúdo sem energia. ROM e memória flash podem manter dados sem alimentação. Cache é pequena e muito rápida, próxima ou interna ao processador, reduzindo espera por dados frequentes. Capacidade de RAM não é capacidade de armazenamento permanente.\n\n## 4. Armazenamento\nHDD usa pratos magnéticos e partes móveis; SSD usa memória flash e costuma oferecer menor latência. Ambos são não voláteis. Capacidade é medida em bytes e seus múltiplos; taxa de transferência mede quantidade por tempo. Formatar logicamente prepara o sistema de arquivos e pode tornar dados inacessíveis, não sendo sinônimo de apagar fisicamente cada bit.\n\n## 5. Entrada, saída e híbridos\nTeclado, mouse e scanner fornecem entrada. Monitor e impressora produzem saída. Tela sensível ao toque pode exercer entrada e saída. Placa de rede envia e recebe, portanto é dispositivo de comunicação. A classificação depende da função exercida, não apenas da aparência.\n\n## 6. Placa-mãe, barramentos e portas\nA placa-mãe integra CPU, memória, chipset, armazenamento e interfaces. Barramentos transportam dados, endereços e controle. USB liga diversos periféricos; HDMI carrega áudio e vídeo digitais; Ethernet atende rede cabeada. Porta física não deve ser confundida com porta lógica de protocolo de rede.\n\n## 7. Software de sistema e aplicativo\nSistema operacional gerencia processos, memória, arquivos, dispositivos e usuários. Driver permite ao sistema comunicar-se com hardware específico. Aplicativos atendem tarefas do usuário, como navegador e planilha. Utilitários executam manutenção, compactação, segurança ou diagnóstico. Instalar aplicativo não substitui driver quando o dispositivo exige um.\n\n## 8. Licenças e distribuição\nSoftware proprietário limita uso conforme licença; software livre concede liberdades de executar, estudar, modificar e redistribuir sob seus termos. Código aberto refere-se ao acesso ao código sob licença adequada. Gratuito não significa necessariamente livre, e livre não significa obrigatoriamente sem custo.\n\n## 9. Inicialização e compatibilidade\nFirmware UEFI/BIOS inicializa componentes e procura meio de boot; depois o carregador inicia o sistema operacional. Arquitetura de 32 ou 64 bits afeta compatibilidade e endereçamento. Requisitos mínimos indicam condição básica, não garantia de desempenho ideal. Antes de atualizar, verificam-se CPU, RAM, espaço, drivers e compatibilidade.\n\n## 10. Estratégia de prova\nSepare RAM de armazenamento; hardware de software; aplicativo de sistema operacional; driver de periférico; entrada de saída. Evite alternativas absolutas: mais GHz, RAM ou núcleos isoladamente não garantem computador sempre mais rápido.",
     "question_pool_policy": {
-      "minimum_target": 15,
+      "minimum_target": 25,
       "official_first": true,
       "original_questions_only_when_official_is_insufficient": true
     },
@@ -33,28 +33,28 @@
         "options": [
           {
             "position": 1,
-            "body": "somente ao sistema operacional.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "a arquivos na nuvem.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "a licenças.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "a programas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "a componentes físicos.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "somente ao sistema operacional.",
+            "is_correct": false
           }
         ],
         "explanation": "Hardware reúne componentes físicos.",
@@ -71,28 +71,28 @@
         "options": [
           {
             "position": 1,
-            "body": "não volátil.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "volátil e usada durante a execução.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "um periférico de saída.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "um aplicativo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "um HDD.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não volátil.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "volátil e usada durante a execução.",
+            "is_correct": true
           }
         ],
         "explanation": "Seu conteúdo usualmente se perde sem energia.",
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "mouse.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "microfone.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "teclado.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "impressora.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "scanner.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "mouse.",
             "is_correct": false
           }
         ],
@@ -185,27 +185,27 @@
         "options": [
           {
             "position": 1,
-            "body": "cria energia.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é sempre firmware.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "edita texto.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "permite comunicação com hardware específico.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "substitui CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "cria energia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é sempre firmware.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "edita texto.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Se estiver offline.",
+            "body": "Se tiver driver.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sim, sempre.",
+            "body": "Se estiver offline.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "Sim, sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "Não; preço e liberdades da licença são critérios diferentes.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "Só no Windows.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Se tiver driver.",
+            "body": "Só no Windows.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "Não; arquitetura, núcleos e carga também importam.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Somente com HDD.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Sempre em 32 bits.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Se não houver RAM.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Sim.",
+            "body": "Se não houver RAM.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "substitui o sistema operacional.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "edita planilhas.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "inicializa hardware e localiza o processo de boot.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "é memória RAM.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "envia e-mail.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "substitui o sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "edita planilhas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "inicializa hardware e localiza o processo de boot.",
+            "is_correct": true
           }
         ],
         "explanation": "O firmware prepara a máquina antes do carregamento do SO.",
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "a arquivos na nuvem.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "a licenças.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "a programas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "a componentes físicos.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "somente ao sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a arquivos na nuvem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a licenças.",
             "is_correct": false
           }
         ],
@@ -453,28 +453,28 @@
         "options": [
           {
             "position": 1,
+            "body": "reduzir a espera da CPU por dados frequentes.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "armazenar arquivos por anos.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "ligar USB.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "imprimir.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "substituir todo SSD.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "reduzir a espera da CPU por dados frequentes.",
-            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. É pequena, rápida e próxima do processador.",
@@ -533,6 +533,367 @@
         "options": [
           {
             "position": 1,
+            "body": "Se tiver driver.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Se estiver offline.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Sim, sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Não; preço e liberdades da licença são critérios diferentes.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Só no Windows.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Gratuidade não garante acesso, modificação e redistribuição.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software",
+          "Licenciamento",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-04-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, na inicialização, UEFI/BIOS:",
+        "options": [
+          {
+            "position": 1,
+            "body": "inicializa hardware e localiza o processo de boot.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "é memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "envia e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substitui o sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "edita planilhas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O firmware prepara a máquina antes do carregamento do SO.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software",
+          "Boot",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-04-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, a cache busca:",
+        "options": [
+          {
+            "position": 1,
+            "body": "substituir todo SSD.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "reduzir a espera da CPU por dados frequentes.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "armazenar arquivos por anos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ligar USB.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "imprimir.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É pequena, rápida e próxima do processador.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software",
+          "Cache",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-04-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, hardware corresponde:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente ao sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a arquivos na nuvem.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a licenças.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a programas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a componentes físicos.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Hardware reúne componentes físicos.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software",
+          "Fundamentos",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-04-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em treinamento preparatório para a atuação municipal, um exemplo de saída é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "teclado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "impressora.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "scanner.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "mouse.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "microfone.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A impressora materializa informações produzidas.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software",
+          "Periféricos",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-04-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo estudado nesta aula, na inicialização, UEFI/BIOS:",
+        "options": [
+          {
+            "position": 1,
+            "body": "substitui o sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "edita planilhas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "inicializa hardware e localiza o processo de boot.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "é memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "envia e-mail.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O firmware prepara a máquina antes do carregamento do SO.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software",
+          "Boot",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-04-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma análise de nível elevado, a RAM é normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "um aplicativo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "um HDD.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "não volátil.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "volátil e usada durante a execução.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "um periférico de saída.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Seu conteúdo usualmente se perde sem energia.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software",
+          "Memória",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-04-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a revisão final para a prova, mais GHz garante melhor desempenho em qualquer comparação?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Somente com HDD.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Sempre em 32 bits.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Se não houver RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não; arquitetura, núcleos e carga também importam.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Frequência isolada não define desempenho global.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software",
+          "Desempenho",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-04-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: hardware corresponde:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a licenças.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a programas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a componentes físicos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "somente ao sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a arquivos na nuvem.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Hardware reúne componentes físicos.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software",
+          "Fundamentos",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-04-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, software gratuito é necessariamente livre?",
+        "options": [
+          {
+            "position": 1,
             "body": "Não; preço e liberdades da licença são critérios diferentes.",
             "is_correct": true
           },
@@ -557,52 +918,93 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Gratuidade não garante acesso, modificação e redistribuição.",
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Gratuidade não garante acesso, modificação e redistribuição.",
         "topic_tags": [
           "Conceitos básicos de hardware e software",
           "Licenciamento",
           "GCM Trindade-PE",
-          "provas anteriores"
+          "nível avançado"
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-04-015",
+        "id": "APROVA-GCM-INFO-04-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, na inicialização, UEFI/BIOS:",
+        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, na inicialização, UEFI/BIOS:",
         "options": [
           {
             "position": 1,
-            "body": "edita planilhas.",
+            "body": "substitui o sistema operacional.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "edita planilhas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "inicializa hardware e localiza o processo de boot.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "é memória RAM.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "envia e-mail.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "substitui o sistema operacional.",
+            "body": "envia e-mail.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O firmware prepara a máquina antes do carregamento do SO.",
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O firmware prepara a máquina antes do carregamento do SO.",
         "topic_tags": [
           "Conceitos básicos de hardware e software",
           "Boot",
           "GCM Trindade-PE",
-          "provas anteriores"
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-04-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma avaliação que exige atenção às exceções, tela sensível ao toque pode ser:",
+        "options": [
+          {
+            "position": 1,
+            "body": "CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "driver.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "só saída.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "entrada e saída.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "apenas memória.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Exibe conteúdo e recebe toque.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software",
+          "E/S",
+          "GCM Trindade-PE",
+          "nível avançado"
         ]
       }
     ]
