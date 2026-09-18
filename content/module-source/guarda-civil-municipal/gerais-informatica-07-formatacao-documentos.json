@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "margem.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "caracteres selecionados.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "orientação.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "impressora.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "disco.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "margem.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "espaços.",
+            "body": "negrito.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "espaços.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "quebra de página.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "vários Enter.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "tabulação.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "negrito.",
+            "body": "tabulação.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apagar arquivo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "alterar layout em parte do documento.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "criar vírus.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "substituir fonte física.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "enviar e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apagar arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "alterar layout em parte do documento.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "criar vírus.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "cores.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "estilos de título estruturados.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "espaços.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "rodapé vazio.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "impressora.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "cores.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "estilos de título estruturados.",
+            "is_correct": true
           }
         ],
         "explanation": "Os níveis de título alimentam o sumário.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Enter repetido.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "espaçamento antes/depois.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "vários espaços.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "imagem.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "zoom.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Enter repetido.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Sim.",
+            "body": "Se centralizado.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "Não; é preciso nível/estilo apropriado.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Só em PDF.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Sempre no cabeçalho.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Se centralizado.",
+            "body": "Sempre no cabeçalho.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Não; seção também separa configurações de layout.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Só em paisagem.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "No PDF.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Se houver tabela.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Não; seção também separa configurações de layout.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Só em paisagem.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "garante acessibilidade.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "preserva layout, mas ainda exige revisão.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "aceita revisões automaticamente.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "apaga metadados sempre.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "substitui backup.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "garante acessibilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "preserva layout, mas ainda exige revisão.",
+            "is_correct": true
           }
         ],
         "explanation": "O formato não elimina a validação final.",
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "digitar o sumário manualmente sempre que o documento mudar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "aplicar estilos de título padronizados (como \"Título 1\", \"Título 2\") aos cabeçalhos, permitindo gerar e atualizar o sumário automaticamente.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "aumentar manualmente o tamanho da fonte de cada título, um por um.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "converter o documento para imagem antes de inserir o sumário.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "remover todos os títulos e usar apenas negrito.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "digitar o sumário manualmente sempre que o documento mudar.",
             "is_correct": false
           }
         ],
@@ -445,34 +445,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-07-011",
+        "id": "APROVA-GCM-INFO-07-012",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
         "statement": "Em questão elaborada no padrão observado nas provas anteriores de guardas municipais, negrito atua normalmente A respeito de:",
         "options": [
           {
             "position": 1,
+            "body": "margem.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "caracteres selecionados.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "orientação.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "impressora.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "disco.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "margem.",
+            "body": "disco.",
             "is_correct": false
           }
         ],
@@ -485,34 +485,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-07-012",
+        "id": "APROVA-GCM-INFO-07-013",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Considere a situação apresentada em um simulado para a GCM de Trindade-PE: quebra de seção permite:",
         "options": [
           {
             "position": 1,
-            "body": "apagar arquivo.",
+            "body": "enviar e-mail.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "apagar arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "alterar layout em parte do documento.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "criar vírus.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "substituir fonte física.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "enviar e-mail.",
+            "body": "substituir fonte física.",
             "is_correct": false
           }
         ],
@@ -525,34 +525,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-07-013",
+        "id": "APROVA-GCM-INFO-07-014",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Durante uma revisão orientada para o concurso, espaço entre parágrafos deve ser criado preferencialmente com:",
         "options": [
           {
             "position": 1,
-            "body": "zoom.",
+            "body": "imagem.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Enter repetido.",
+            "body": "zoom.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "Enter repetido.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "espaçamento antes/depois.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "vários espaços.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "imagem.",
+            "body": "vários espaços.",
             "is_correct": false
           }
         ],
@@ -565,81 +565,41 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-07-014",
+        "id": "APROVA-GCM-INFO-07-015",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
         "statement": "Com base no conteúdo previsto no edital de Trindade-PE, aumentar fonte e aplicar negrito cria necessariamente título estrutural?",
         "options": [
           {
             "position": 1,
-            "body": "Sempre no cabeçalho.",
+            "body": "Só em PDF.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Se centralizado.",
+            "body": "Sempre no cabeçalho.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Sim.",
+            "body": "Se centralizado.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Não; é preciso nível/estilo apropriado.",
-            "is_correct": true
+            "body": "Sim.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "Só em PDF.",
-            "is_correct": false
+            "body": "Não; é preciso nível/estilo apropriado.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Aparência isolada não define estrutura.",
         "topic_tags": [
           "Formatação de documentos",
           "Semântica",
-          "GCM Trindade-PE",
-          "provas anteriores"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-07-015",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, exportar PDF:",
-        "options": [
-          {
-            "position": 1,
-            "body": "aceita revisões automaticamente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "apaga metadados sempre.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "substitui backup.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "garante acessibilidade.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "preserva layout, mas ainda exige revisão.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O formato não elimina a validação final.",
-        "topic_tags": [
-          "Formatação de documentos",
-          "PDF",
           "GCM Trindade-PE",
           "provas anteriores"
         ]
