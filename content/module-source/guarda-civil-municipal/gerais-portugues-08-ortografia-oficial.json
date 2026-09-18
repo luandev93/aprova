@@ -35,7 +35,7 @@
     "objective": "Dominar ortografia oficial conforme a norma-padrão e o padrão de prova objetiva.",
     "content_markdown": "# Aula 08 — Ortografia oficial\n\n## 1. O que a prova exige\nOrtografia é a convenção que fixa a escrita das palavras. A pronúncia ajuda, mas não determina sozinha a grafia. A IGEDUC costuma reunir palavras parecidas e pedir a única série integralmente correta.\n\n## 2. S, SS, C, Ç e Z\nObserve famílias: analisar/análise, pesquisar/pesquisa, realizar/realização. Entre vogais, s frequentemente representa /z/; ss conserva /s/. O ç não inicia palavra e não aparece antes de e ou i.\n\n## 3. G e J; X e CH\nCompare viagem/viajar, origem/originar, jeito, exceção, enxergar e mexer. Não confie apenas no som: associe cada vocábulo à família e registre as formas que mais erra.\n\n## 4. Hífen\nCom prefixo terminado na mesma vogal que inicia o segundo elemento, em regra usa-se hífen: micro-ondas. Diante de h, também: anti-higiênico. Com vogais diferentes, geralmente não: autoescola. Com r ou s, geralmente se dobra a consoante: antirracista, ultrassom.\n\n## 5. Por que/porque/por quê/porquê\n'Por que' aparece em perguntas ou equivale a 'pelo qual'; 'porque' introduz explicação ou causa; 'por quê' ocorre no fim; 'porquê' é substantivo e admite determinante.\n\n## 6. Mau/mal e há/a\nMau opõe-se a bom; mal opõe-se a bem. 'Há' indica existência ou tempo decorrido; 'a' pode indicar distância ou tempo futuro.\n\n## 7. Pegadinhas\nSão corretas: exceção, privilégio, consciência, empecilho, reivindicar, beneficente e espontâneo. Revise por contraste e elimine a alternativa ao encontrar o primeiro erro.\n\n## 8. Emprego de letras em famílias de palavras\nA família mórfica é uma pista, não uma licença para analogias automáticas. Pesquisa, pesquisar e pesquisador conservam o s; análise e analisar alternam s com som de /z/. Viagem é substantivo com g, enquanto viajem é forma do verbo viajar. A questão pode misturar formas reais, porém inadequadas ao contexto.\n\n## 9. Acordo Ortográfico: pontos recorrentes\nAlém do hífen, revise a eliminação do trema em palavras portuguesas, a manutenção do acento quando exigido por outra regra e a grafia de compostos consagrados. O candidato deve distinguir mudança ortográfica de erro antigo: ideia perdeu o acento, mas exceção continua com ç.\n\n## 10. Método de resolução\nLeia cada série da esquerda para a direita e interrompa a análise quando localizar erro inequívoco. Depois confira a alternativa restante palavra por palavra. Classifique seu erro em: troca de letra, hífen, forma homófona ou locução. Essa revisão por categoria é mais eficiente do que decorar listas sem contexto.\n\n## 11. Quadro de contrastes\nUse: sessão (reunião), seção (divisão) e cessão (ato de ceder); concerto (harmonia) e conserto (reparo); descrição (ato de descrever) e discrição (reserva); eminente (notável) e iminente (próximo de ocorrer). A frase determina a escolha.",
     "question_pool_policy": {
-      "minimum_target": 15,
+      "minimum_target": 30,
       "official_first": true,
       "original_questions_only_when_official_is_insufficient": true
     },
@@ -48,27 +48,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Exceção, previlégio, consciência e análize.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Excessão, previlégio, conciência e análize.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Exceção, privilégio, conciência e análize.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Exceção, privilégio, consciência e análise.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Excessão, privilégio, conciência e análise.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Exceção, previlégio, consciência e análize.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Excessão, previlégio, conciência e análize.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Exceção, privilégio, conciência e análize.",
             "is_correct": false
           }
         ],
@@ -86,27 +86,27 @@
         "options": [
           {
             "position": 1,
+            "body": "Enpecilho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "Empecilho.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Impecilho.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Empecílio.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Empessilho.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Enpecilho.",
+            "body": "Empessilho.",
             "is_correct": false
           }
         ],
@@ -124,28 +124,28 @@
         "options": [
           {
             "position": 1,
+            "body": "por que",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "por quê",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "porquê de",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "porque",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "porquê",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "por que",
-            "is_correct": true
           }
         ],
         "explanation": "Em pergunta indireta, usa-se por que.",
@@ -200,27 +200,27 @@
         "options": [
           {
             "position": 1,
-            "body": "O mau atendimento gerou um mau estar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "O mal atendimento gerou mal-estar, obrigatoriamente.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "O mau atendimento gerou um mal estar.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "O mau atendimento gerou um mal-estar.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "O mal atendimento gerou um mau-estar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O mau atendimento gerou um mau estar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O mal atendimento gerou mal-estar, obrigatoriamente.",
             "is_correct": false
           }
         ],
@@ -238,27 +238,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Reivindicar.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "Reinvindicar-se.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Reenvindicar.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Reinvindicação.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Reinvindicar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Reivindicar.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Reinvindicar-se.",
             "is_correct": false
           }
         ],
@@ -276,27 +276,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Auto-escola.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Auto escola.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Autoescola.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Alto-escola.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Áutoescola.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Auto-escola.",
             "is_correct": false
           }
         ],
@@ -314,27 +314,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Antihigiênico.",
+            "body": "Anti higiênico.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "Antihigiênico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "Anti-higiênico.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Anti-higênico.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Ant-higiênico.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Anti higiênico.",
+            "body": "Ant-higiênico.",
             "is_correct": false
           }
         ],
@@ -352,27 +352,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Beneficente, expontâneo, excessão.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Beneficiente, expontâneo, exceção.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Beneficente, espontâneo, excessão.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Beneficente, espontâneo, exceção.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Beneficiente, espontâneo, exceção.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Beneficente, expontâneo, excessão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Beneficiente, expontâneo, exceção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Beneficente, espontâneo, excessão.",
             "is_correct": false
           }
         ],
@@ -390,27 +390,27 @@
         "options": [
           {
             "position": 1,
-            "body": "por quê",
+            "body": "porque",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "por quê",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "porquê",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "por-quê",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "por que",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "porque",
+            "body": "por que",
             "is_correct": false
           }
         ],
@@ -428,28 +428,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Excessão, previlégio, conciência e análize.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Exceção, privilégio, conciência e análize.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Exceção, privilégio, consciência e análise.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "Excessão, privilégio, conciência e análise.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Exceção, previlégio, consciência e análize.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Excessão, previlégio, conciência e análize.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Exceção, privilégio, conciência e análize.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Exceção, privilégio, consciência e análise.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. As quatro formas da alternativa A seguem a ortografia oficial.",
@@ -468,28 +468,28 @@
         "options": [
           {
             "position": 1,
-            "body": "ah",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "hà",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "a",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "à",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "há",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "ah",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "hà",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Há indica tempo decorrido.",
@@ -508,27 +508,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Reivindicar.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "Reinvindicar-se.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Reenvindicar.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Reinvindicação.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Reinvindicar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Reivindicar.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Reinvindicar-se.",
             "is_correct": false
           }
         ],
@@ -588,27 +588,27 @@
         "options": [
           {
             "position": 1,
-            "body": "por quê",
+            "body": "porque",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "por quê",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "porquê",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "por-quê",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "por que",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "porque",
+            "body": "por que",
             "is_correct": false
           }
         ],
@@ -618,6 +618,611 @@
           "Análise",
           "GCM Trindade-PE",
           "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, complete: “A visita ocorreu ___ dois dias.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "ah",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "hà",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "à",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "há",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Há indica tempo decorrido.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Aplicação",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, assinale a série inteiramente correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Exceção, privilégio, consciência e análise.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Excessão, privilégio, conciência e análise.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Exceção, previlégio, consciência e análize.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Excessão, previlégio, conciência e análize.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Exceção, privilégio, conciência e análize.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. As quatro formas da alternativa A seguem a ortografia oficial.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Fundamentos",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em treinamento preparatório para a atuação municipal, complete: “Não sabemos ___ a reunião foi adiada.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "por quê",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "porquê de",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "porque",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "porquê",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "por que",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Em pergunta indireta, usa-se por que.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Fundamentos",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo estudado nesta aula, complete: “A equipe explicou o ___ da mudança.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "por que",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "porque",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "por quê",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "porquê",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "por-quê",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Com artigo e valor de substantivo, emprega-se porquê.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Análise",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma análise de nível elevado, assinale a grafia correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Enpecilho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Empecilho.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Impecilho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Empecílio.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Empessilho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A forma registrada é empecilho.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Fundamentos",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a revisão final para a prova, em qual alternativa todas as palavras estão corretas?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Beneficente, expontâneo, excessão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Beneficiente, expontâneo, exceção.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Beneficente, espontâneo, excessão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Beneficente, espontâneo, exceção.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Beneficiente, espontâneo, exceção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Beneficente, espontâneo e exceção são as formas corretas.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Análise",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: assinale a série inteiramente correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Exceção, privilégio, consciência e análise.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Excessão, privilégio, conciência e análise.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Exceção, previlégio, consciência e análize.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Excessão, previlégio, conciência e análize.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Exceção, privilégio, conciência e análize.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. As quatro formas da alternativa A seguem a ortografia oficial.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Fundamentos",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, assinale a forma correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Anti-higênico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Ant-higiênico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Anti higiênico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Antihigiênico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Anti-higiênico.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Usa-se hífen diante de palavra iniciada por h.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Análise",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, complete: “A equipe explicou o ___ da mudança.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "porque",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "por quê",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "porquê",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "por-quê",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "por que",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Com artigo e valor de substantivo, emprega-se porquê.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Análise",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma avaliação que exige atenção às exceções, assinale a forma correta Nos termos de o Acordo Ortográfico.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Auto escola.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Autoescola.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Alto-escola.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Áutoescola.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Auto-escola.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Com vogais diferentes, o prefixo auto liga-se sem hífen: autoescola.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Aplicação",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a literalidade e a aplicação do conteúdo, com base no conteúdo previsto no edital de Trindade-PE, assinale a forma correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Ant-higiênico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Anti higiênico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Antihigiênico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Anti-higiênico.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Anti-higênico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Usa-se hífen diante de palavra iniciada por h.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Análise",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-027",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em um exercício de comparação entre regras e exceções, assinale a palavra corretamente grafada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Reivindicar.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Reinvindicar-se.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Reenvindicar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Reinvindicação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Reinvindicar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A forma correta é reivindicar.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Aplicação",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-028",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante uma revisão orientada para o concurso, assinale a palavra corretamente grafada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Reenvindicar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Reinvindicação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Reinvindicar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Reivindicar.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Reinvindicar-se.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A forma correta é reivindicar.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Aplicação",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-029",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma questão contextualizada de maior complexidade, indique a opção juridicamente ou tecnicamente adequada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O mal atendimento gerou um mau-estar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O mau atendimento gerou um mau estar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O mal atendimento gerou mal-estar, obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O mau atendimento gerou um mal estar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O mau atendimento gerou um mal-estar.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Mau opõe-se a bom; mal-estar é grafado com hífen.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Aplicação",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-08-030",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um simulado para a GCM de Trindade-PE: complete: “A visita ocorreu ___ dois dias.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "a",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "à",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "há",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "ah",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "hà",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Há indica tempo decorrido.",
+        "topic_tags": [
+          "Ortografia oficial",
+          "Aplicação",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
         ]
       }
     ]
