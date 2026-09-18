@@ -25,28 +25,28 @@
         "options": [
           {
             "position": 1,
-            "body": "independentemente de coabitação.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "somente com casamento civil.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "apenas se houver filhos.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "somente durante a convivência.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "apenas em residência comum.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "independentemente de coabitação.",
+            "is_correct": true
           }
         ],
         "explanation": "O art. 5º dispensa coabitação.",
@@ -101,27 +101,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apenas violência física.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "ato sem relevância legal.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "violência patrimonial.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "violência institucional sempre.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "contravenção sem relação doméstica.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas violência física.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ato sem relevância legal.",
             "is_correct": false
           }
         ],
@@ -139,27 +139,27 @@
         "options": [
           {
             "position": 1,
-            "body": "prisão definitiva sem processo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "perda automática de todos os bens.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "expulsão do país.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "afastamento do agressor e proibição de contato.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "condenação penal imediata.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "prisão definitiva sem processo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "perda automática de todos os bens.",
             "is_correct": false
           }
         ],
@@ -177,28 +177,28 @@
         "options": [
           {
             "position": 1,
-            "body": "é apenas desobediência administrativa.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "não tem sanção própria.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "depende de nova agressão física.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "é permitido se houver recurso.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "constitui crime, independentemente da competência do juiz que a deferiu.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "é apenas desobediência administrativa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não tem sanção própria.",
+            "is_correct": false
           }
         ],
         "explanation": "O tipo legal protege a autoridade da decisão protetiva.",
@@ -215,27 +215,27 @@
         "options": [
           {
             "position": 1,
+            "body": "somente ofensa pública.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "ameaça, constrangimento, humilhação, manipulação e controle.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "somente lesão corporal.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "apenas dano a objetos.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "exclusivamente relação sexual forçada.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "somente ofensa pública.",
+            "body": "exclusivamente relação sexual forçada.",
             "is_correct": false
           }
         ],
@@ -253,27 +253,27 @@
         "options": [
           {
             "position": 1,
-            "body": "é sempre excluída.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "pode ser alcançada pela lei, pois relações pessoais independem de orientação sexual.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "só se aplica com casamento.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "depende de agressor homem.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "não configura família.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "é sempre excluída.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pode ser alcançada pela lei, pois relações pessoais independem de orientação sexual.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "só se aplica com casamento.",
             "is_correct": false
           }
         ],
@@ -367,28 +367,28 @@
         "options": [
           {
             "position": 1,
+            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "promover reconciliação forçada.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "desacreditar relato sem apuração.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "exigir lesão visível para agir.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "divulgar dados íntimos.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "preservar a mulher, registrar fatos, evitar revitimização e acionar proteção conforme a competência.",
-            "is_correct": true
           }
         ],
         "explanation": "A lei estrutura atendimento protetivo e articulado.",
@@ -405,27 +405,27 @@
         "options": [
           {
             "position": 1,
-            "body": "independentemente de coabitação.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "somente com casamento civil.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "apenas se houver filhos.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "somente durante a convivência.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "apenas em residência comum.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "independentemente de coabitação.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "somente com casamento civil.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas se houver filhos.",
             "is_correct": false
           }
         ],
@@ -445,27 +445,27 @@
         "options": [
           {
             "position": 1,
-            "body": "expulsão do país.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "afastamento do agressor e proibição de contato.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "condenação penal imediata.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "prisão definitiva sem processo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "perda automática de todos os bens.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "expulsão do país.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "afastamento do agressor e proibição de contato.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "condenação penal imediata.",
             "is_correct": false
           }
         ],
@@ -485,28 +485,28 @@
         "options": [
           {
             "position": 1,
-            "body": "exclusivamente relação sexual forçada.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "somente ofensa pública.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "ameaça, constrangimento, humilhação, manipulação e controle.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "somente lesão corporal.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "apenas dano a objetos.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclusivamente relação sexual forçada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente ofensa pública.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ameaça, constrangimento, humilhação, manipulação e controle.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A definição legal é ampla e protege autodeterminação e saúde psicológica.",
@@ -525,27 +525,27 @@
         "options": [
           {
             "position": 1,
-            "body": "todo processo é privado.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "sempre cabe composição civil obrigatória.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "somente multa pode ser aplicada.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "não se aplica a Lei nº 9.099/1995.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "a vítima não pode pedir proteção.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "todo processo é privado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "sempre cabe composição civil obrigatória.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente multa pode ser aplicada.",
             "is_correct": false
           }
         ],
