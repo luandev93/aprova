@@ -25,28 +25,28 @@
         "options": [
           {
             "position": 1,
-            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "nas guardas municipais, com competência restrita aos limites do Município.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
+            "is_correct": false
           }
         ],
         "explanation": "O art. 1º situa o Sinarm no Ministério da Justiça, no âmbito da Polícia Federal, e lhe atribui circunscrição nacional.",
@@ -103,28 +103,28 @@
         "options": [
           {
             "position": 1,
-            "body": "em todo o território nacional como se fosse autorização de porte.",
+            "body": "em toda via pública, desde que esteja desmuniciada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "em qualquer veículo particular durante deslocamentos urbanos.",
+            "body": "em todo o território nacional como se fosse autorização de porte.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "em qualquer estabelecimento comercial frequentado pelo proprietário.",
+            "body": "em qualquer veículo particular durante deslocamentos urbanos.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "na residência ou domicílio e dependências, ou no local de trabalho se for titular ou responsável legal pelo estabelecimento.",
-            "is_correct": true
+            "body": "em qualquer estabelecimento comercial frequentado pelo proprietário.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "em toda via pública, desde que esteja desmuniciada.",
-            "is_correct": false
+            "body": "na residência ou domicílio e dependências, ou no local de trabalho se for titular ou responsável legal pelo estabelecimento.",
+            "is_correct": true
           }
         ],
         "explanation": "O art. 5º delimita a manutenção da arma à residência, domicílio ou dependências e ao local de trabalho quando o proprietário é titular ou responsável legal. Registro não equivale a porte.",
@@ -415,27 +415,27 @@
         "options": [
           {
             "position": 1,
-            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
+            "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
+            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
+            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
             "is_correct": false
           }
         ],
@@ -456,28 +456,28 @@
         "options": [
           {
             "position": 1,
-            "body": "pode ser feita por contrato particular, sem comunicação ao poder público.",
+            "body": "é proibida em qualquer hipótese, mesmo com autorização estatal.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "depende somente do reconhecimento de firma das partes.",
+            "body": "pode ser feita por contrato particular, sem comunicação ao poder público.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é livre quando a arma já possui certificado de registro válido.",
+            "body": "depende somente do reconhecimento de firma das partes.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "somente será efetivada mediante autorização do Sinarm.",
-            "is_correct": true
+            "body": "é livre quando a arma já possui certificado de registro válido.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "é proibida em qualquer hipótese, mesmo com autorização estatal.",
-            "is_correct": false
+            "body": "somente será efetivada mediante autorização do Sinarm.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º, § 5º, exige autorização do Sinarm para comercialização de armas, acessórios e munições entre pessoas físicas.",
@@ -538,28 +538,28 @@
         "options": [
           {
             "position": 1,
-            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
@@ -616,296 +616,307 @@
         "id": "APROVA-GCM-PROF-02-016",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, uma pessoa pretende vender regularmente sua arma de fogo a outra pessoa física. Considerando a Lei nº 10.826/2003, a transferência:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
         "options": [
           {
             "position": 1,
-            "body": "depende somente do reconhecimento de firma das partes.",
+            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "é livre quando a arma já possui certificado de registro válido.",
+            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "somente será efetivada mediante autorização do Sinarm.",
-            "is_correct": true
+            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "é proibida em qualquer hipótese, mesmo com autorização estatal.",
-            "is_correct": false
+            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "pode ser feita por contrato particular, sem comunicação ao poder público.",
+            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 4º, § 5º, exige autorização do Sinarm para comercialização de armas, acessórios e munições entre pessoas físicas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "transferência",
-          "Sinarm",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "art. 21-A",
+          "majorante",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-017",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, nos termos de a Lei nº 10.826/2003, o Sistema Nacional de Armas (Sinarm) está instituído:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: em estudo de caso para o concurso de Trindade-PE, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
         "options": [
           {
             "position": 1,
-            "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
-            "is_correct": true
+            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
+            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
-            "is_correct": false
+            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
+            "is_correct": true
           },
           {
             "position": 4,
-            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
+            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
+            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 1º situa o Sinarm no Ministério da Justiça, no âmbito da Polícia Federal, e lhe atribui circunscrição nacional.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "Sinarm",
-          "Polícia Federal",
+          "art. 21-A",
+          "majorante",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-018",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, o Certificado de Registro de Arma de Fogo autoriza o proprietário, nos limites legais, a manter a arma:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, Indique a opção correta.",
         "options": [
           {
             "position": 1,
-            "body": "em toda via pública, desde que esteja desmuniciada.",
-            "is_correct": false
+            "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "em todo o território nacional como se fosse autorização de porte.",
+            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "em qualquer veículo particular durante deslocamentos urbanos.",
+            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "em qualquer estabelecimento comercial frequentado pelo proprietário.",
+            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "na residência ou domicílio e dependências, ou no local de trabalho se for titular ou responsável legal pelo estabelecimento.",
-            "is_correct": true
+            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 5º delimita a manutenção da arma à residência, domicílio ou dependências e ao local de trabalho quando o proprietário é titular ou responsável legal. Registro não equivale a porte.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "certificado de registro",
-          "posse",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "disparo",
+          "subsidiariedade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-019",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, em oficina clandestina instalada numa residência, o agente monta e vende armas sem autorização. Para fins do art. 17 da Lei nº 10.826/2003, é correto afirmar que:",
         "options": [
           {
             "position": 1,
-            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
+            "body": "somente a venda em estabelecimento empresarial formal pode configurar o delito.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
+            "body": "o conceito legal abrange serviço, fabricação ou comércio irregular ou clandestino, inclusive o exercido em residência.",
             "is_correct": true
           },
           {
             "position": 3,
-            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
+            "body": "a montagem sem autorização é irrelevante quando a arma ainda não foi transportada.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
+            "body": "não há atividade comercial porque os atos ocorrem dentro de uma residência.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
+            "body": "a clandestinidade impede a incidência do crime de comércio ilegal.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 17, § 1º, equipara à atividade comercial ou industrial qualquer serviço, fabricação ou comércio irregular ou clandestino, inclusive em residência.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "art. 21-A",
-          "majorante",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "comércio ilegal",
+          "atividade clandestina",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-020",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, para adquirir arma de fogo de uso permitido, além de declarar efetiva necessidade, o interessado deverá comprovar, entre outros requisitos:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: à luz da redação legal vigente, examine o problema: um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, indique a opção juridicamente adequada.",
         "options": [
           {
             "position": 1,
-            "body": "propriedade de imóvel e ausência de multas administrativas.",
+            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "exercício obrigatório de cargo público na área de segurança.",
+            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "apenas a maioridade civil e o pagamento da taxa.",
+            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica.",
-            "is_correct": true
+            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "filiação a entidade de tiro e autorização da polícia civil.",
-            "is_correct": false
+            "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os incisos do art. 4º exigem idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica, além da declaração de efetiva necessidade.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "aquisição",
-          "requisitos",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "disparo",
+          "subsidiariedade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-021",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, em oficina clandestina instalada numa residência, o agente monta e vende armas sem autorização. Para fins do art. 17 da Lei nº 10.826/2003, é correto afirmar que:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
         "options": [
           {
             "position": 1,
-            "body": "somente a venda em estabelecimento empresarial formal pode configurar o delito.",
+            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "o conceito legal abrange serviço, fabricação ou comércio irregular ou clandestino, inclusive o exercido em residência.",
-            "is_correct": true
+            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
+            "is_correct": false
           },
           {
             "position": 3,
-            "body": "a montagem sem autorização é irrelevante quando a arma ainda não foi transportada.",
+            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "não há atividade comercial porque os atos ocorrem dentro de uma residência.",
-            "is_correct": false
+            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "a clandestinidade impede a incidência do crime de comércio ilegal.",
+            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 17, § 1º, equipara à atividade comercial ou industrial qualquer serviço, fabricação ou comércio irregular ou clandestino, inclusive em residência.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "comércio ilegal",
-          "atividade clandestina",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "art. 21-A",
+          "majorante",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-022",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: nos termos de a Lei nº 10.826/2003, o Sistema Nacional de Armas (Sinarm) está instituído:",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: em estudo de caso para o concurso de Trindade-PE, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
         "options": [
           {
             "position": 1,
-            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
+            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
+            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
-            "is_correct": true
+            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
+            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
-            "is_correct": false
+            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 1º situa o Sinarm no Ministério da Justiça, no âmbito da Polícia Federal, e lhe atribui circunscrição nacional.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "Sinarm",
-          "Polícia Federal",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "art. 21-A",
+          "majorante",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-023",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, Indique a opção juridicamente adequada.",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, Indique a opção correta.",
         "options": [
           {
             "position": 1,
@@ -933,645 +944,535 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
         "topic_tags": [
           "Lei nº 10.826/2003",
           "disparo",
           "subsidiariedade",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, em oficina clandestina instalada numa residência, o agente monta e vende armas sem autorização. Para fins do art. 17 da Lei nº 10.826/2003, é correto afirmar que:",
         "options": [
           {
             "position": 1,
-            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
+            "body": "a clandestinidade impede a incidência do crime de comércio ilegal.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
+            "body": "somente a venda em estabelecimento empresarial formal pode configurar o delito.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
+            "body": "o conceito legal abrange serviço, fabricação ou comércio irregular ou clandestino, inclusive o exercido em residência.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "body": "a montagem sem autorização é irrelevante quando a arma ainda não foi transportada.",
+            "is_correct": false
+          },
+          {
             "position": 5,
-            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
+            "body": "não há atividade comercial porque os atos ocorrem dentro de uma residência.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 17, § 1º, equipara à atividade comercial ou industrial qualquer serviço, fabricação ou comércio irregular ou clandestino, inclusive em residência.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "art. 21-A",
-          "majorante",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "comércio ilegal",
+          "atividade clandestina",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-025",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, sobre a autorização para porte de arma de fogo dos integrantes das guardas municipais, Indique a opção juridicamente adequada conforme a Lei nº 10.826/2003.",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: à luz da redação legal vigente, examine o problema: um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, indique a opção juridicamente adequada.",
         "options": [
           {
             "position": 1,
-            "body": "Depende exclusivamente de autorização do prefeito, sem participação de órgãos federais.",
+            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "É proibida a toda guarda municipal, sem exceções legais.",
-            "is_correct": false
+            "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "Substitui o certificado de registro de toda arma particular pertencente ao servidor.",
+            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "É automática com a nomeação, dispensando formação e controle institucional.",
+            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Está condicionada à formação funcional, à existência de fiscalização e controle interno e às condições regulamentares, sob supervisão do Ministério da Justiça.",
-            "is_correct": true
+            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 6º, § 3º, condiciona a autorização à formação funcional e aos mecanismos de fiscalização e controle interno, nos termos do regulamento e sob supervisão do Ministério da Justiça.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "guarda municipal",
-          "porte funcional",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "disparo",
+          "subsidiariedade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-026",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando a literalidade e a aplicação do conteúdo, à luz da redação legal vigente, examine o problema: um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, indique a opção juridicamente adequada.",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
         "options": [
           {
             "position": 1,
-            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
+            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
+            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
-            "is_correct": true
+            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
-            "is_correct": false
+            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
+            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "disparo",
-          "subsidiariedade",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "art. 21-A",
+          "majorante",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-027",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um exercício de comparação entre regras e exceções, o proprietário deixa uma arma carregada e acessível, permitindo que uma criança de doze anos se apodere dela. Conforme a Lei nº 10.826/2003, a conduta pode caracterizar:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: em estudo de caso para o concurso de Trindade-PE, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
         "options": [
           {
             "position": 1,
-            "body": "apenas infração administrativa, porque não houve disparo.",
+            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "tráfico internacional, porque a arma ficou fora do controle do proprietário.",
-            "is_correct": false
+            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "comércio ilegal, porque ocorreu entrega gratuita a terceiro.",
+            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "fato atípico, pois a lei protege somente menores de dez anos.",
+            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "omissão de cautela, por não impedir que menor de dezoito anos se apoderasse da arma sob sua posse ou propriedade.",
-            "is_correct": true
+            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 13 pune quem deixa de observar as cautelas necessárias para impedir que menor de dezoito anos ou pessoa com deficiência mental se apodere da arma.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "omissão de cautela",
-          "menor de 18 anos",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "art. 21-A",
+          "majorante",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-028",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante um simulado voltado à atuação da guarda municipal, o proprietário deixa uma arma carregada e acessível, permitindo que uma criança de doze anos se apodere dela. Conforme a Lei nº 10.826/2003, a conduta pode caracterizar:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, Indique a opção correta.",
         "options": [
           {
             "position": 1,
-            "body": "tráfico internacional, porque a arma ficou fora do controle do proprietário.",
+            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "comércio ilegal, porque ocorreu entrega gratuita a terceiro.",
+            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "fato atípico, pois a lei protege somente menores de dez anos.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "omissão de cautela, por não impedir que menor de dezoito anos se apoderasse da arma sob sua posse ou propriedade.",
+            "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
+            "is_correct": false
+          },
+          {
             "position": 5,
-            "body": "apenas infração administrativa, porque não houve disparo.",
+            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 13 pune quem deixa de observar as cautelas necessárias para impedir que menor de dezoito anos ou pessoa com deficiência mental se apodere da arma.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "omissão de cautela",
-          "menor de 18 anos",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "disparo",
+          "subsidiariedade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-029",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma questão contextualizada de maior complexidade, durante abordagem, um homem é encontrado transportando, sem autorização, arma de fogo de uso permitido na cintura, fora de sua residência. Em tese, a conduta corresponde ao crime de:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, em oficina clandestina instalada numa residência, o agente monta e vende armas sem autorização. Para fins do art. 17 da Lei nº 10.826/2003, é correto afirmar que:",
         "options": [
           {
             "position": 1,
-            "body": "porte ilegal de arma de fogo de uso permitido, previsto no art. 14.",
+            "body": "o conceito legal abrange serviço, fabricação ou comércio irregular ou clandestino, inclusive o exercido em residência.",
             "is_correct": true
           },
           {
             "position": 2,
-            "body": "posse irregular de arma de uso permitido, pois toda conduta com arma registrada ocorre dentro do art. 12.",
+            "body": "a montagem sem autorização é irrelevante quando a arma ainda não foi transportada.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "omissão de cautela, independentemente da presença de menor de idade.",
+            "body": "não há atividade comercial porque os atos ocorrem dentro de uma residência.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "disparo de arma de fogo, ainda que nenhum disparo tenha ocorrido.",
+            "body": "a clandestinidade impede a incidência do crime de comércio ilegal.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "comércio ilegal, ainda que não exista atividade comercial ou industrial.",
+            "body": "somente a venda em estabelecimento empresarial formal pode configurar o delito.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O transporte ou porte, fora dos limites próprios da posse e sem autorização, enquadra-se em tese no art. 14. O art. 12 refere-se à posse irregular nos locais especificados.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 17, § 1º, equipara à atividade comercial ou industrial qualquer serviço, fabricação ou comércio irregular ou clandestino, inclusive em residência.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "porte ilegal",
-          "art. 14",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "comércio ilegal",
+          "atividade clandestina",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-030",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um treinamento operacional: uma pessoa pretende vender regularmente sua arma de fogo a outra pessoa física. Considerando a Lei nº 10.826/2003, a transferência:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: à luz da redação legal vigente, examine o problema: um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, indique a opção juridicamente adequada.",
         "options": [
           {
             "position": 1,
-            "body": "é livre quando a arma já possui certificado de registro válido.",
+            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "somente será efetivada mediante autorização do Sinarm.",
-            "is_correct": true
+            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
+            "is_correct": false
           },
           {
             "position": 3,
-            "body": "é proibida em qualquer hipótese, mesmo com autorização estatal.",
+            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "pode ser feita por contrato particular, sem comunicação ao poder público.",
+            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "depende somente do reconhecimento de firma das partes.",
-            "is_correct": false
+            "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º, § 5º, exige autorização do Sinarm para comercialização de armas, acessórios e munições entre pessoas físicas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "transferência",
-          "Sinarm",
+          "disparo",
+          "subsidiariedade",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-031",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, uma pessoa pretende vender regularmente sua arma de fogo a outra pessoa física. Considerando a Lei nº 10.826/2003, a transferência:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
         "options": [
           {
             "position": 1,
-            "body": "depende somente do reconhecimento de firma das partes.",
+            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "é livre quando a arma já possui certificado de registro válido.",
+            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "somente será efetivada mediante autorização do Sinarm.",
+            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
             "is_correct": true
           },
           {
             "position": 4,
-            "body": "é proibida em qualquer hipótese, mesmo com autorização estatal.",
+            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "pode ser feita por contrato particular, sem comunicação ao poder público.",
+            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 4º, § 5º, exige autorização do Sinarm para comercialização de armas, acessórios e munições entre pessoas físicas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "transferência",
-          "Sinarm",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "art. 21-A",
+          "majorante",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-032",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, nos termos de a Lei nº 10.826/2003, o Sistema Nacional de Armas (Sinarm) está instituído:",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: em estudo de caso para o concurso de Trindade-PE, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
         "options": [
           {
             "position": 1,
-            "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
+            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
             "is_correct": false
           },
           {
+            "position": 2,
+            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
+            "is_correct": true
+          },
+          {
             "position": 3,
-            "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
+            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
+            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
+            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 1º situa o Sinarm no Ministério da Justiça, no âmbito da Polícia Federal, e lhe atribui circunscrição nacional.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "Sinarm",
-          "Polícia Federal",
+          "art. 21-A",
+          "majorante",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-033",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, o Certificado de Registro de Arma de Fogo autoriza o proprietário, nos limites legais, a manter a arma:",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, Indique a opção correta.",
         "options": [
           {
             "position": 1,
-            "body": "em qualquer estabelecimento comercial frequentado pelo proprietário.",
+            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "na residência ou domicílio e dependências, ou no local de trabalho se for titular ou responsável legal pelo estabelecimento.",
-            "is_correct": true
+            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
+            "is_correct": false
           },
           {
             "position": 3,
-            "body": "em toda via pública, desde que esteja desmuniciada.",
+            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "em todo o território nacional como se fosse autorização de porte.",
-            "is_correct": false
+            "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "em qualquer veículo particular durante deslocamentos urbanos.",
+            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 5º delimita a manutenção da arma à residência, domicílio ou dependências e ao local de trabalho quando o proprietário é titular ou responsável legal. Registro não equivale a porte.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "certificado de registro",
-          "posse",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "disparo",
+          "subsidiariedade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-034",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, em oficina clandestina instalada numa residência, o agente monta e vende armas sem autorização. Para fins do art. 17 da Lei nº 10.826/2003, é correto afirmar que:",
         "options": [
           {
             "position": 1,
-            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
-            "is_correct": false
+            "body": "o conceito legal abrange serviço, fabricação ou comércio irregular ou clandestino, inclusive o exercido em residência.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
+            "body": "a montagem sem autorização é irrelevante quando a arma ainda não foi transportada.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
+            "body": "não há atividade comercial porque os atos ocorrem dentro de uma residência.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
-            "is_correct": true
+            "body": "a clandestinidade impede a incidência do crime de comércio ilegal.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
+            "body": "somente a venda em estabelecimento empresarial formal pode configurar o delito.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 17, § 1º, equipara à atividade comercial ou industrial qualquer serviço, fabricação ou comércio irregular ou clandestino, inclusive em residência.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "art. 21-A",
-          "majorante",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "comércio ilegal",
+          "atividade clandestina",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-035",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, para adquirir arma de fogo de uso permitido, além de declarar efetiva necessidade, o interessado deverá comprovar, entre outros requisitos:",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: à luz da redação legal vigente, examine o problema: um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, indique a opção juridicamente adequada.",
         "options": [
           {
             "position": 1,
-            "body": "filiação a entidade de tiro e autorização da polícia civil.",
+            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "propriedade de imóvel e ausência de multas administrativas.",
+            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "exercício obrigatório de cargo público na área de segurança.",
+            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "apenas a maioridade civil e o pagamento da taxa.",
+            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica.",
+            "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os incisos do art. 4º exigem idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica, além da declaração de efetiva necessidade.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "aquisição",
-          "requisitos",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "disparo",
+          "subsidiariedade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-036",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, em oficina clandestina instalada numa residência, o agente monta e vende armas sem autorização. Para fins do art. 17 da Lei nº 10.826/2003, é correto afirmar que:",
-        "options": [
-          {
-            "position": 1,
-            "body": "somente a venda em estabelecimento empresarial formal pode configurar o delito.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "o conceito legal abrange serviço, fabricação ou comércio irregular ou clandestino, inclusive o exercido em residência.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "a montagem sem autorização é irrelevante quando a arma ainda não foi transportada.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "não há atividade comercial porque os atos ocorrem dentro de uma residência.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "a clandestinidade impede a incidência do crime de comércio ilegal.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 17, § 1º, equipara à atividade comercial ou industrial qualquer serviço, fabricação ou comércio irregular ou clandestino, inclusive em residência.",
-        "topic_tags": [
-          "Lei nº 10.826/2003",
-          "comércio ilegal",
-          "atividade clandestina",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-02-037",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: nos termos de a Lei nº 10.826/2003, o Sistema Nacional de Armas (Sinarm) está instituído:",
-        "options": [
-          {
-            "position": 1,
-            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 1º situa o Sinarm no Ministério da Justiça, no âmbito da Polícia Federal, e lhe atribui circunscrição nacional.",
-        "topic_tags": [
-          "Lei nº 10.826/2003",
-          "Sinarm",
-          "Polícia Federal",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-02-038",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, Indique a opção juridicamente adequada.",
-        "options": [
-          {
-            "position": 1,
-            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
-        "topic_tags": [
-          "Lei nº 10.826/2003",
-          "disparo",
-          "subsidiariedade",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-02-039",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
         "options": [
           {
             "position": 1,
@@ -1599,63 +1500,149 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
+        "topic_tags": [
+          "Lei nº 10.826/2003",
+          "art. 21-A",
+          "majorante",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-02-037",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: em estudo de caso para o concurso de Trindade-PE, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
+        "options": [
+          {
+            "position": 1,
+            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
         "topic_tags": [
           "Lei nº 10.826/2003",
           "art. 21-A",
           "majorante",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-02-038",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, Indique a opção correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
+        "topic_tags": [
+          "Lei nº 10.826/2003",
+          "disparo",
+          "subsidiariedade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-02-039",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão de alta plausibilidade para a prova, em oficina clandestina instalada numa residência, o agente monta e vende armas sem autorização. Para fins do art. 17 da Lei nº 10.826/2003, é correto afirmar que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a clandestinidade impede a incidência do crime de comércio ilegal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "somente a venda em estabelecimento empresarial formal pode configurar o delito.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "o conceito legal abrange serviço, fabricação ou comércio irregular ou clandestino, inclusive o exercido em residência.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "a montagem sem autorização é irrelevante quando a arma ainda não foi transportada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não há atividade comercial porque os atos ocorrem dentro de uma residência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 17, § 1º, equipara à atividade comercial ou industrial qualquer serviço, fabricação ou comércio irregular ou clandestino, inclusive em residência.",
+        "topic_tags": [
+          "Lei nº 10.826/2003",
+          "comércio ilegal",
+          "atividade clandestina",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-040",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, sobre a autorização para porte de arma de fogo dos integrantes das guardas municipais, Indique a opção juridicamente adequada conforme a Lei nº 10.826/2003.",
-        "options": [
-          {
-            "position": 1,
-            "body": "Substitui o certificado de registro de toda arma particular pertencente ao servidor.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "É automática com a nomeação, dispensando formação e controle institucional.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Está condicionada à formação funcional, à existência de fiscalização e controle interno e às condições regulamentares, sob supervisão do Ministério da Justiça.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "Depende exclusivamente de autorização do prefeito, sem participação de órgãos federais.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "É proibida a toda guarda municipal, sem exceções legais.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 6º, § 3º, condiciona a autorização à formação funcional e aos mecanismos de fiscalização e controle interno, nos termos do regulamento e sob supervisão do Ministério da Justiça.",
-        "topic_tags": [
-          "Lei nº 10.826/2003",
-          "guarda municipal",
-          "porte funcional",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-02-041",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Considerando a literalidade e a aplicação do conteúdo, à luz da redação legal vigente, examine o problema: um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, indique a opção juridicamente adequada.",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: à luz da redação legal vigente, examine o problema: um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, indique a opção juridicamente adequada.",
         "options": [
           {
             "position": 1,
@@ -1683,106 +1670,23 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
         "topic_tags": [
           "Lei nº 10.826/2003",
           "disparo",
           "subsidiariedade",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-02-042",
+        "id": "APROVA-GCM-PROF-02-041",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Em um exercício de comparação entre regras e exceções, o proprietário deixa uma arma carregada e acessível, permitindo que uma criança de doze anos se apodere dela. Conforme a Lei nº 10.826/2003, a conduta pode caracterizar:",
-        "options": [
-          {
-            "position": 1,
-            "body": "comércio ilegal, porque ocorreu entrega gratuita a terceiro.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "fato atípico, pois a lei protege somente menores de dez anos.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "omissão de cautela, por não impedir que menor de dezoito anos se apoderasse da arma sob sua posse ou propriedade.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "apenas infração administrativa, porque não houve disparo.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "tráfico internacional, porque a arma ficou fora do controle do proprietário.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 13 pune quem deixa de observar as cautelas necessárias para impedir que menor de dezoito anos ou pessoa com deficiência mental se apodere da arma.",
-        "topic_tags": [
-          "Lei nº 10.826/2003",
-          "omissão de cautela",
-          "menor de 18 anos",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-02-043",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante um simulado voltado à atuação da guarda municipal, o proprietário deixa uma arma carregada e acessível, permitindo que uma criança de doze anos se apodere dela. Conforme a Lei nº 10.826/2003, a conduta pode caracterizar:",
-        "options": [
-          {
-            "position": 1,
-            "body": "apenas infração administrativa, porque não houve disparo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "tráfico internacional, porque a arma ficou fora do controle do proprietário.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "comércio ilegal, porque ocorreu entrega gratuita a terceiro.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "fato atípico, pois a lei protege somente menores de dez anos.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "omissão de cautela, por não impedir que menor de dezoito anos se apoderasse da arma sob sua posse ou propriedade.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 13 pune quem deixa de observar as cautelas necessárias para impedir que menor de dezoito anos ou pessoa com deficiência mental se apodere da arma.",
-        "topic_tags": [
-          "Lei nº 10.826/2003",
-          "omissão de cautela",
-          "menor de 18 anos",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PROF-02-044",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Em uma questão contextualizada de maior complexidade, durante abordagem, um homem é encontrado transportando, sem autorização, arma de fogo de uso permitido na cintura, fora de sua residência. Em tese, a conduta corresponde ao crime de:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, durante abordagem, um homem é encontrado transportando, sem autorização, arma de fogo de uso permitido na cintura, fora de sua residência. Em tese, a conduta corresponde ao crime de:",
         "options": [
           {
             "position": 1,
@@ -1810,470 +1714,610 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O transporte ou porte, fora dos limites próprios da posse e sem autorização, enquadra-se em tese no art. 14. O art. 12 refere-se à posse irregular nos locais especificados.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O transporte ou porte, fora dos limites próprios da posse e sem autorização, enquadra-se em tese no art. 14. O art. 12 refere-se à posse irregular nos locais especificados.",
         "topic_tags": [
           "Lei nº 10.826/2003",
           "porte ilegal",
           "art. 14",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-02-042",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: o proprietário deixa uma arma carregada e acessível, permitindo que uma criança de doze anos se apodere dela. Conforme a Lei nº 10.826/2003, a conduta pode caracterizar:",
+        "options": [
+          {
+            "position": 1,
+            "body": "tráfico internacional, porque a arma ficou fora do controle do proprietário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "comércio ilegal, porque ocorreu entrega gratuita a terceiro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "fato atípico, pois a lei protege somente menores de dez anos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "omissão de cautela, por não impedir que menor de dezoito anos se apoderasse da arma sob sua posse ou propriedade.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "apenas infração administrativa, porque não houve disparo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 13 pune quem deixa de observar as cautelas necessárias para impedir que menor de dezoito anos ou pessoa com deficiência mental se apodere da arma.",
+        "topic_tags": [
+          "Lei nº 10.826/2003",
+          "omissão de cautela",
+          "menor de 18 anos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-02-043",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, sobre a autorização para porte de arma de fogo dos integrantes das guardas municipais, Indique a opção correta conforme a Lei nº 10.826/2003.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Substitui o certificado de registro de toda arma particular pertencente ao servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "É automática com a nomeação, dispensando formação e controle institucional.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Está condicionada à formação funcional, à existência de fiscalização e controle interno e às condições regulamentares, sob supervisão do Ministério da Justiça.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Depende exclusivamente de autorização do prefeito, sem participação de órgãos federais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "É proibida a toda guarda municipal, sem exceções legais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 6º, § 3º, condiciona a autorização à formação funcional e aos mecanismos de fiscalização e controle interno, nos termos do regulamento e sob supervisão do Ministério da Justiça.",
+        "topic_tags": [
+          "Lei nº 10.826/2003",
+          "guarda municipal",
+          "porte funcional",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-02-044",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, considere a situação apresentada em um treinamento operacional: uma pessoa pretende vender regularmente sua arma de fogo a outra pessoa física. Considerando a Lei nº 10.826/2003, a transferência:",
+        "options": [
+          {
+            "position": 1,
+            "body": "é proibida em qualquer hipótese, mesmo com autorização estatal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "pode ser feita por contrato particular, sem comunicação ao poder público.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "depende somente do reconhecimento de firma das partes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é livre quando a arma já possui certificado de registro válido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente será efetivada mediante autorização do Sinarm.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º, § 5º, exige autorização do Sinarm para comercialização de armas, acessórios e munições entre pessoas físicas.",
+        "topic_tags": [
+          "Lei nº 10.826/2003",
+          "transferência",
+          "Sinarm",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-045",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um treinamento operacional: uma pessoa pretende vender regularmente sua arma de fogo a outra pessoa física. Considerando a Lei nº 10.826/2003, a transferência:",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: durante um simulado voltado à atuação da guarda municipal, o proprietário deixa uma arma carregada e acessível, permitindo que uma criança de doze anos se apodere dela. Conforme a Lei nº 10.826/2003, a conduta pode caracterizar:",
         "options": [
           {
             "position": 1,
-            "body": "somente será efetivada mediante autorização do Sinarm.",
+            "body": "omissão de cautela, por não impedir que menor de dezoito anos se apoderasse da arma sob sua posse ou propriedade.",
             "is_correct": true
           },
           {
             "position": 2,
-            "body": "é proibida em qualquer hipótese, mesmo com autorização estatal.",
+            "body": "apenas infração administrativa, porque não houve disparo.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "pode ser feita por contrato particular, sem comunicação ao poder público.",
+            "body": "tráfico internacional, porque a arma ficou fora do controle do proprietário.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "depende somente do reconhecimento de firma das partes.",
+            "body": "comércio ilegal, porque ocorreu entrega gratuita a terceiro.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "é livre quando a arma já possui certificado de registro válido.",
+            "body": "fato atípico, pois a lei protege somente menores de dez anos.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º, § 5º, exige autorização do Sinarm para comercialização de armas, acessórios e munições entre pessoas físicas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 13 pune quem deixa de observar as cautelas necessárias para impedir que menor de dezoito anos ou pessoa com deficiência mental se apodere da arma.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "transferência",
-          "Sinarm",
+          "omissão de cautela",
+          "menor de 18 anos",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-046",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, uma pessoa pretende vender regularmente sua arma de fogo a outra pessoa física. Considerando a Lei nº 10.826/2003, a transferência:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, uma pessoa pretende vender regularmente sua arma de fogo a outra pessoa física. Considerando a Lei nº 10.826/2003, a transferência:",
         "options": [
           {
             "position": 1,
-            "body": "pode ser feita por contrato particular, sem comunicação ao poder público.",
+            "body": "é proibida em qualquer hipótese, mesmo com autorização estatal.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "depende somente do reconhecimento de firma das partes.",
+            "body": "pode ser feita por contrato particular, sem comunicação ao poder público.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é livre quando a arma já possui certificado de registro válido.",
+            "body": "depende somente do reconhecimento de firma das partes.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "somente será efetivada mediante autorização do Sinarm.",
-            "is_correct": true
+            "body": "é livre quando a arma já possui certificado de registro válido.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "é proibida em qualquer hipótese, mesmo com autorização estatal.",
-            "is_correct": false
+            "body": "somente será efetivada mediante autorização do Sinarm.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 4º, § 5º, exige autorização do Sinarm para comercialização de armas, acessórios e munições entre pessoas físicas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 4º, § 5º, exige autorização do Sinarm para comercialização de armas, acessórios e munições entre pessoas físicas.",
         "topic_tags": [
           "Lei nº 10.826/2003",
           "transferência",
           "Sinarm",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-047",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, nos termos de a Lei nº 10.826/2003, o Sistema Nacional de Armas (Sinarm) está instituído:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: durante abordagem, um homem é encontrado transportando, sem autorização, arma de fogo de uso permitido na cintura, fora de sua residência. Em tese, a conduta corresponde ao crime de:",
         "options": [
           {
             "position": 1,
-            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
+            "body": "disparo de arma de fogo, ainda que nenhum disparo tenha ocorrido.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
+            "body": "comércio ilegal, ainda que não exista atividade comercial ou industrial.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "body": "porte ilegal de arma de fogo de uso permitido, previsto no art. 14.",
+            "is_correct": true
+          },
+          {
             "position": 4,
-            "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
+            "body": "posse irregular de arma de uso permitido, pois toda conduta com arma registrada ocorre dentro do art. 12.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
+            "body": "omissão de cautela, independentemente da presença de menor de idade.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 1º situa o Sinarm no Ministério da Justiça, no âmbito da Polícia Federal, e lhe atribui circunscrição nacional.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O transporte ou porte, fora dos limites próprios da posse e sem autorização, enquadra-se em tese no art. 14. O art. 12 refere-se à posse irregular nos locais especificados.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "Sinarm",
-          "Polícia Federal",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "porte ilegal",
+          "art. 14",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-048",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Em treinamento preparatório para a atuação municipal, o Certificado de Registro de Arma de Fogo autoriza o proprietário, nos limites legais, a manter a arma:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, o proprietário deixa uma arma carregada e acessível, permitindo que uma criança de doze anos se apodere dela. Conforme a Lei nº 10.826/2003, a conduta pode caracterizar:",
         "options": [
           {
             "position": 1,
-            "body": "em qualquer veículo particular durante deslocamentos urbanos.",
+            "body": "tráfico internacional, porque a arma ficou fora do controle do proprietário.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "em qualquer estabelecimento comercial frequentado pelo proprietário.",
+            "body": "comércio ilegal, porque ocorreu entrega gratuita a terceiro.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "na residência ou domicílio e dependências, ou no local de trabalho se for titular ou responsável legal pelo estabelecimento.",
-            "is_correct": true
+            "body": "fato atípico, pois a lei protege somente menores de dez anos.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "em toda via pública, desde que esteja desmuniciada.",
-            "is_correct": false
+            "body": "omissão de cautela, por não impedir que menor de dezoito anos se apoderasse da arma sob sua posse ou propriedade.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "em todo o território nacional como se fosse autorização de porte.",
+            "body": "apenas infração administrativa, porque não houve disparo.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 5º delimita a manutenção da arma à residência, domicílio ou dependências e ao local de trabalho quando o proprietário é titular ou responsável legal. Registro não equivale a porte.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 13 pune quem deixa de observar as cautelas necessárias para impedir que menor de dezoito anos ou pessoa com deficiência mental se apodere da arma.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "certificado de registro",
-          "posse",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "omissão de cautela",
+          "menor de 18 anos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-049",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "À luz do conteúdo estudado nesta aula, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, para adquirir arma de fogo de uso permitido, além de declarar efetiva necessidade, o interessado deverá comprovar, entre outros requisitos:",
         "options": [
           {
             "position": 1,
-            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
+            "body": "apenas a maioridade civil e o pagamento da taxa.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
-            "is_correct": false
+            "body": "idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
+            "body": "filiação a entidade de tiro e autorização da polícia civil.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
+            "body": "propriedade de imóvel e ausência de multas administrativas.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
-            "is_correct": true
+            "body": "exercício obrigatório de cargo público na área de segurança.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Os incisos do art. 4º exigem idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica, além da declaração de efetiva necessidade.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "art. 21-A",
-          "majorante",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "aquisição",
+          "requisitos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-050",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Em uma análise de nível elevado, para adquirir arma de fogo de uso permitido, além de declarar efetiva necessidade, o interessado deverá comprovar, entre outros requisitos:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: o Certificado de Registro de Arma de Fogo autoriza o proprietário, nos limites legais, a manter a arma:",
         "options": [
           {
             "position": 1,
-            "body": "idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica.",
+            "body": "na residência ou domicílio e dependências, ou no local de trabalho se for titular ou responsável legal pelo estabelecimento.",
             "is_correct": true
           },
           {
             "position": 2,
-            "body": "filiação a entidade de tiro e autorização da polícia civil.",
+            "body": "em toda via pública, desde que esteja desmuniciada.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "propriedade de imóvel e ausência de multas administrativas.",
+            "body": "em todo o território nacional como se fosse autorização de porte.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "exercício obrigatório de cargo público na área de segurança.",
+            "body": "em qualquer veículo particular durante deslocamentos urbanos.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "apenas a maioridade civil e o pagamento da taxa.",
+            "body": "em qualquer estabelecimento comercial frequentado pelo proprietário.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os incisos do art. 4º exigem idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica, além da declaração de efetiva necessidade.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 5º delimita a manutenção da arma à residência, domicílio ou dependências e ao local de trabalho quando o proprietário é titular ou responsável legal. Registro não equivale a porte.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "aquisição",
-          "requisitos",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "certificado de registro",
+          "posse",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-051",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Durante a revisão final para a prova, em oficina clandestina instalada numa residência, o agente monta e vende armas sem autorização. Para fins do art. 17 da Lei nº 10.826/2003, é correto afirmar que:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, nos termos de a Lei nº 10.826/2003, o Sistema Nacional de Armas (Sinarm) está instituído:",
         "options": [
           {
             "position": 1,
-            "body": "a clandestinidade impede a incidência do crime de comércio ilegal.",
+            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "somente a venda em estabelecimento empresarial formal pode configurar o delito.",
+            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "o conceito legal abrange serviço, fabricação ou comércio irregular ou clandestino, inclusive o exercido em residência.",
+            "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
             "is_correct": true
           },
           {
             "position": 4,
-            "body": "a montagem sem autorização é irrelevante quando a arma ainda não foi transportada.",
+            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "não há atividade comercial porque os atos ocorrem dentro de uma residência.",
+            "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 17, § 1º, equipara à atividade comercial ou industrial qualquer serviço, fabricação ou comércio irregular ou clandestino, inclusive em residência.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 1º situa o Sinarm no Ministério da Justiça, no âmbito da Polícia Federal, e lhe atribui circunscrição nacional.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "comércio ilegal",
-          "atividade clandestina",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Sinarm",
+          "Polícia Federal",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-052",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: nos termos de a Lei nº 10.826/2003, o Sistema Nacional de Armas (Sinarm) está instituído:",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: nos termos de a Lei nº 10.826/2003, o Sistema Nacional de Armas (Sinarm) está instituído:",
         "options": [
           {
             "position": 1,
+            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
+            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 1º situa o Sinarm no Ministério da Justiça, no âmbito da Polícia Federal, e lhe atribui circunscrição nacional.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 1º situa o Sinarm no Ministério da Justiça, no âmbito da Polícia Federal, e lhe atribui circunscrição nacional.",
         "topic_tags": [
           "Lei nº 10.826/2003",
           "Sinarm",
           "Polícia Federal",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-053",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, um indivíduo efetua disparo para matar a vítima em uma via pública. Considerando a cláusula final do art. 15 da Lei nº 10.826/2003, Indique a opção juridicamente adequada.",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, para adquirir arma de fogo de uso permitido, além de declarar efetiva necessidade, o interessado deverá comprovar, entre outros requisitos:",
         "options": [
           {
             "position": 1,
-            "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
+            "body": "filiação a entidade de tiro e autorização da polícia civil.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
+            "body": "propriedade de imóvel e ausência de multas administrativas.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
+            "body": "exercício obrigatório de cargo público na área de segurança.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
+            "body": "apenas a maioridade civil e o pagamento da taxa.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
+            "body": "idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica.",
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O próprio art. 15 exige que o disparo não tenha como finalidade a prática de outro crime. Se o disparo é meio dirigido ao homicídio, aplica-se o enquadramento do crime-fim, conforme o caso.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Os incisos do art. 4º exigem idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica, além da declaração de efetiva necessidade.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "disparo",
-          "subsidiariedade",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "aquisição",
+          "requisitos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-054",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, em 2026, um agente porta ilegalmente arma de fogo para assegurar o sucesso da venda ilícita de entorpecentes. Considerando o art. 21-A da Lei nº 10.826/2003, a pena do delito de arma:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, o Certificado de Registro de Arma de Fogo autoriza o proprietário, nos limites legais, a manter a arma:",
         "options": [
           {
             "position": 1,
-            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
-            "is_correct": false
+            "body": "na residência ou domicílio e dependências, ou no local de trabalho se for titular ou responsável legal pelo estabelecimento.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
+            "body": "em toda via pública, desde que esteja desmuniciada.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
+            "body": "em todo o território nacional como se fosse autorização de porte.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
-            "is_correct": true
+            "body": "em qualquer veículo particular durante deslocamentos urbanos.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
+            "body": "em qualquer estabelecimento comercial frequentado pelo proprietário.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O art. 5º delimita a manutenção da arma à residência, domicílio ou dependências e ao local de trabalho quando o proprietário é titular ou responsável legal. Registro não equivale a porte.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "art. 21-A",
-          "majorante",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "certificado de registro",
+          "posse",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PROF-02-055",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, sobre a autorização para porte de arma de fogo dos integrantes das guardas municipais, Indique a opção juridicamente adequada conforme a Lei nº 10.826/2003.",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, nos termos de a Lei nº 10.826/2003, o Sistema Nacional de Armas (Sinarm) está instituído:",
         "options": [
           {
             "position": 1,
-            "body": "É automática com a nomeação, dispensando formação e controle institucional.",
+            "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Está condicionada à formação funcional, à existência de fiscalização e controle interno e às condições regulamentares, sob supervisão do Ministério da Justiça.",
-            "is_correct": true
+            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
+            "is_correct": false
           },
           {
             "position": 3,
-            "body": "Depende exclusivamente de autorização do prefeito, sem participação de órgãos federais.",
+            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "É proibida a toda guarda municipal, sem exceções legais.",
-            "is_correct": false
+            "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "Substitui o certificado de registro de toda arma particular pertencente ao servidor.",
+            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 6º, § 3º, condiciona a autorização à formação funcional e aos mecanismos de fiscalização e controle interno, nos termos do regulamento e sob supervisão do Ministério da Justiça.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 1º situa o Sinarm no Ministério da Justiça, no âmbito da Polícia Federal, e lhe atribui circunscrição nacional.",
         "topic_tags": [
           "Lei nº 10.826/2003",
-          "guarda municipal",
-          "porte funcional",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Sinarm",
+          "Polícia Federal",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       }
     ]
