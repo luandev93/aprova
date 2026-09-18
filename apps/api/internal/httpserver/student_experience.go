@@ -86,7 +86,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		}
 		var out studentDashboardResponse
 		var examDate *time.Time
-		err := pool.QueryRow(req.Context(), `SELECT COUNT(DISTINCT l.id),COUNT(DISTINCT ulp.lesson_id),COUNT(DISTINCT q.id),COUNT(DISTINCT uqa.id),COUNT(DISTINCT CASE WHEN uqa.is_correct THEN uqa.id END),MAX(m.exam_date) FROM users u JOIN user_modules um ON um.user_id=u.id JOIN modules m ON m.id=um.module_id AND m.is_active=true JOIN courses c ON c.module_id=m.id AND c.is_published=true JOIN subjects s ON s.course_id=c.id JOIN lessons l ON l.subject_id=s.id LEFT JOIN user_lesson_progress ulp ON ulp.user_id=u.id AND ulp.lesson_id=l.id LEFT JOIN lesson_questions lq ON lq.lesson_id=l.id LEFT JOIN questions q ON q.id=lq.question_id LEFT JOIN LATERAL(SELECT id,is_correct FROM user_question_attempts WHERE user_id=u.id AND question_id=q.id ORDER BY answered_at DESC LIMIT 1) uqa ON true WHERE u.firebase_uid=$1 AND ($2::uuid IS NULL OR m.id=$2)`, user.UID, moduleID).Scan(&out.TotalLessons, &out.CompletedLessons, &out.TotalQuestions, &out.AnsweredQuestions, &out.CorrectAnswers, &examDate)
+		err := pool.QueryRow(req.Context(), `SELECT COUNT(DISTINCT l.id),COUNT(DISTINCT ulp.lesson_id),COUNT(DISTINCT q.id),COUNT(DISTINCT uqa.id),COUNT(DISTINCT CASE WHEN uqa.is_correct THEN uqa.id END),MAX(m.exam_date) FROM users u JOIN user_modules um ON um.user_id=u.id JOIN modules m ON m.id=um.module_id AND m.is_active=true JOIN courses c ON c.module_id=m.id AND c.is_published=true JOIN subjects s ON s.course_id=c.id JOIN lessons l ON l.subject_id=s.id LEFT JOIN user_lesson_progress ulp ON ulp.user_id=u.id AND ulp.lesson_id=l.id LEFT JOIN lesson_questions lq ON lq.lesson_id=l.id LEFT JOIN questions q ON q.id=lq.question_id AND q.is_active=true LEFT JOIN LATERAL(SELECT id,is_correct FROM user_question_attempts WHERE user_id=u.id AND question_id=q.id ORDER BY answered_at DESC LIMIT 1) uqa ON true WHERE u.firebase_uid=$1 AND ($2::uuid IS NULL OR m.id=$2)`, user.UID, moduleID).Scan(&out.TotalLessons, &out.CompletedLessons, &out.TotalQuestions, &out.AnsweredQuestions, &out.CorrectAnswers, &examDate)
 		if err != nil {
 			writeError(w, http.StatusInternalServerError, "get student dashboard")
 			return
@@ -152,7 +152,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 			JOIN subjects s ON s.course_id = c.id
 			JOIN lessons l ON l.subject_id = s.id
 			LEFT JOIN user_lesson_progress ulp ON ulp.user_id = u.id AND ulp.lesson_id = l.id
-			LEFT JOIN questions q ON q.subject_id = s.id
+			LEFT JOIN questions q ON q.subject_id = s.id AND q.is_active = true
 			LEFT JOIN LATERAL (
 				SELECT question_id, is_correct FROM user_question_attempts
 				WHERE user_id = u.id AND question_id = q.id
@@ -209,7 +209,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 				COALESCE(parent_topic.title, selected_topic.title, 'Sem tópico do edital') AS topic_title,
 				COUNT(DISTINCT la.question_id)
 			FROM latest_attempt la
-			JOIN questions q ON q.id = la.question_id
+			JOIN questions q ON q.id = la.question_id AND q.is_active = true
 			JOIN subjects s ON s.id = q.subject_id
 			JOIN courses c ON c.id = s.course_id AND c.is_published = true
 			JOIN user_modules um ON um.module_id = c.module_id

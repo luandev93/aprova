@@ -248,7 +248,7 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 					WHERE user_id = $2 AND question_id = q.id
 					ORDER BY answered_at DESC LIMIT 1
 				) latest ON true
-				WHERE latest.is_correct = false`
+				WHERE q.is_active = true AND latest.is_correct = false`
 			args := []any{courseID, userID}
 			if subjectFilter != nil {
 				args = append(args, *subjectFilter)
@@ -596,7 +596,7 @@ func selectRandomQuestionIDs(ctx context.Context, pool *pgxpool.Pool, subjectID 
 		if need <= 0 {
 			return nil, nil
 		}
-		query := `SELECT id FROM questions WHERE subject_id = $1`
+		query := `SELECT id FROM questions WHERE subject_id = $1 AND is_active = true`
 		args := []any{subjectID}
 		if officialOnly {
 			query += ` AND (

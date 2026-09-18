@@ -30,7 +30,7 @@ func studentSubjectHandler(pool *pgxpool.Pool) http.HandlerFunc {
         JOIN users u ON u.id=um.user_id
         LEFT JOIN user_lesson_progress ulp ON ulp.user_id=u.id AND ulp.lesson_id=l.id
         JOIN lesson_questions lq ON lq.lesson_id=l.id
-        JOIN questions q ON q.id=lq.question_id
+        JOIN questions q ON q.id=lq.question_id AND q.is_active=true
         LEFT JOIN question_sources qsrc ON qsrc.id=q.source_id
         LEFT JOIN LATERAL (
             SELECT position FROM question_options WHERE question_id=q.id AND is_correct=true LIMIT 1

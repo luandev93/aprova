@@ -2,7 +2,7 @@
   "version": 1,
   "course_slug": "guarda-civil-municipal-trindade-pe-2026",
   "title": "Preparação Guarda Civil Municipal — Trindade/PE 2026",
-  "status": "EDITORIAL_COMPLETE_35_DE_35_TOPICOS_AUDITADO",
+  "status": "RETIFICACAO_PRODUCAO_PREPARADA_AGUARDANDO_DRY_RUN",
   "source": {
     "type": "official_edital",
     "title": "Edital nº 001/2026 do Concurso Público do Município de Trindade (PE)",
@@ -353,10 +353,29 @@
       "quantidades mínimas por disciplina atendidas"
     ],
     "blocking_before_publish": [
-      "Revisar editorialmente a extensão das alternativas para impedir que a correta se destaque pelo tamanho",
-      "Revisar cada aula após o banco final para garantir cobertura integral dos conceitos exigidos pelas questões",
-      "Executar validação jurídica final das questões legais conforme textos compilados vigentes",
-      "Não importar, publicar ou executar deploy antes da aprovação desses bloqueios"
+      "Executar dry-run do comando rectify-gcm-questions contra produção",
+      "Conferir contagem por disciplina e amostra das representantes mantidas",
+      "Aplicar migration 000021 e publicar backend que respeita questions.is_active antes da desativação",
+      "Não usar content-import --replace"
+    ]
+  },
+  "rectification": {
+    "reason": "Banco publicado contém forte templatização: múltiplas questões compartilham a mesma explicação e o mesmo conjunto de alternativas.",
+    "branch": "fix/gcm-trindade-2026-retificacao-editorial",
+    "strategy": "Desativação reversível de duplicatas editoriais; preservação integral de IDs, opções, tentativas e progresso históricos.",
+    "destructive_operations": false,
+    "production_apply_requires": [
+      "backup confirmado",
+      "migration 000021 aplicada",
+      "backend com filtro is_active publicado",
+      "dry-run revisado",
+      "autorização explícita para -apply"
+    ],
+    "forbidden": [
+      "content-import --replace",
+      "DELETE de questões",
+      "alteração de tentativas históricas",
+      "publicação sem dry-run"
     ]
   }
 }

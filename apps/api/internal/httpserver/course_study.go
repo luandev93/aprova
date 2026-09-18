@@ -103,7 +103,7 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			JOIN lessons l ON l.subject_id = s.id
 			LEFT JOIN user_lesson_progress ulp ON ulp.user_id = u.id AND ulp.lesson_id = l.id
 			JOIN lesson_questions lq ON lq.lesson_id = l.id
-			JOIN questions q ON q.id = lq.question_id
+			JOIN questions q ON q.id = lq.question_id AND q.is_active = true
 			LEFT JOIN question_sources qsrc ON qsrc.id = q.source_id
 			LEFT JOIN LATERAL (
 				SELECT position FROM question_options WHERE question_id = q.id AND is_correct = true LIMIT 1
@@ -156,7 +156,7 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 		var input studyAnswerInput; if err := json.NewDecoder(r.Body).Decode(&input); err != nil { writeError(w, http.StatusBadRequest, "invalid body"); return }; if input.OptionPosition < 1 || input.OptionPosition > 5 { writeError(w, http.StatusBadRequest, "option_position must be between 1 and 5"); return }
 		var userID uuid.UUID; if err := pool.QueryRow(r.Context(), "SELECT id FROM users WHERE firebase_uid = $1", user.UID).Scan(&userID); err != nil { writeError(w, http.StatusInternalServerError, "get user"); return }
 		var correctPosition int32; var explanation string
-		err = pool.QueryRow(r.Context(), `SELECT qo.position, q.explanation FROM courses c JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $1 JOIN subjects s ON s.course_id = c.id JOIN lessons l ON l.subject_id = s.id JOIN lesson_questions lq ON lq.lesson_id = l.id AND lq.question_id = $3 JOIN questions q ON q.id = lq.question_id JOIN question_options qo ON qo.question_id = q.id AND qo.is_correct = true WHERE c.id = $2 AND c.is_published = true LIMIT 1`, user.UID, courseID, questionID).Scan(&correctPosition, &explanation)
+		err = pool.QueryRow(r.Context(), `SELECT qo.position, q.explanation FROM courses c JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $1 JOIN subjects s ON s.course_id = c.id JOIN lessons l ON l.subject_id = s.id JOIN lesson_questions lq ON lq.lesson_id = l.id AND lq.question_id = $3 JOIN questions q ON q.id = lq.question_id AND q.is_active = true JOIN question_options qo ON qo.question_id = q.id AND qo.is_correct = true WHERE c.id = $2 AND c.is_published = true LIMIT 1`, user.UID, courseID, questionID).Scan(&correctPosition, &explanation)
 		if err != nil { if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "question not found"); return }; writeError(w, http.StatusInternalServerError, "check answer"); return }
 		correct := input.OptionPosition == correctPosition
 		if _, err := pool.Exec(r.Context(), `INSERT INTO user_question_attempts (user_id, question_id, selected_position, is_correct) VALUES ($1, $2, $3, $4)`, userID, questionID, input.OptionPosition, correct); err != nil { writeError(w, http.StatusInternalServerError, "record answer"); return }
