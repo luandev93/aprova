@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "trazer da nuvem.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "enviar dados para o serviço remoto.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "apagar local.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "imprimir.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "compactar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "trazer da nuvem.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "é sempre backup.",
+            "body": "garante versão eterna.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "é sempre backup.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "propaga alterações entre locais.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "impede exclusão.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "dispensa internet sempre.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "garante versão eterna.",
+            "body": "dispensa internet sempre.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "ocupa sempre espaço completo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "normalmente exige conexão para abrir.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "é backup offline.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "não aparece no explorador.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "não pode ser baixado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ocupa sempre espaço completo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "normalmente exige conexão para abrir.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "é backup offline.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "só visualiza.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "permite modificar conteúdo conforme regras.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "torna proprietário sempre.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "impede download necessariamente.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "é pública.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "só visualiza.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "permite modificar conteúdo conforme regras.",
+            "is_correct": true
           }
         ],
         "explanation": "Editar é mais amplo que visualizar.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "é mais restrito.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "pode ser usado por quem obtiver o link.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "exige conta específica sempre.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "não pode vazar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "expira obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é mais restrito.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "substitui todo backup.",
+            "body": "é armazenamento local.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "substitui todo backup.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "ajuda recuperar estados anteriores, sujeito à retenção.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "impede invasão.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "elimina exclusão.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "é armazenamento local.",
+            "body": "elimina exclusão.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "aumentar sincronização.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "impedir novos uploads ou atualizações.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "ativar MFA.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "criar backup.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "apagar vírus.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "aumentar sincronização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "impedir novos uploads ou atualizações.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "ativar MFA.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "impede todo erro humano.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "protege dados em contextos definidos, sem eliminar compartilhamento indevido.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "substitui senha.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "garante backup.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "torna link privado.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "impede todo erro humano.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "protege dados em contextos definidos, sem eliminar compartilhamento indevido.",
+            "is_correct": true
           }
         ],
         "explanation": "Controles de acesso continuam necessários.",
