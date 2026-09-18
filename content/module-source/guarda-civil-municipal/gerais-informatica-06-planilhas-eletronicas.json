@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "linha B coluna 3.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "coluna B linha 3.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "planilha B.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "pasta 3.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "fórmula B.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "linha B coluna 3.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "relativa.",
+            "body": "apenas de linha.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "relativa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "absoluta em coluna e linha.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "inválida.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "apenas de coluna.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "apenas de linha.",
+            "body": "apenas de coluna.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "=A1.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "=A2.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "=$A$1.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "=B1.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "=1A.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "=A1.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "=A2.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "=$A$1.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "apaga não correspondentes.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "oculta temporariamente linhas fora do critério.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "ordena sempre.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "criptografa.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "mescla células.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apaga não correspondentes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "oculta temporariamente linhas fora do critério.",
+            "is_correct": true
           }
         ],
         "explanation": "Filtro altera a exibição, não exclui registros.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "coluna estreita.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "divisão por zero.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "nome desconhecido.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "referência inválida.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "texto longo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "coluna estreita.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "10.",
+            "body": "5.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "10.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "8.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "7.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "12.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "5.",
+            "body": "12.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "vira B1.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "mantém coluna A e preserva linha relativa.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "vira $B$1.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "é inválida.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "fixa só a linha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "vira B1.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "mantém coluna A e preserva linha relativa.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "vira $B$1.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Não; restrição de edição e confidencialidade são controles distintos.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "Só com filtro.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Sempre no Excel.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Se houver gráfico.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não; restrição de edição e confidencialidade são controles distintos.",
+            "is_correct": true
           }
         ],
         "explanation": "Proteção estrutural não equivale automaticamente a criptografia.",
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "=SOMA(B2:B31)",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "=MÉDIA(B2:B31)",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "=CONT.VALORES(B2:B31)",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "=MÁXIMO(B2:B31)",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "=B2+B31",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "=SOMA(B2:B31)",
             "is_correct": false
           }
         ],
@@ -452,27 +452,27 @@
         "options": [
           {
             "position": 1,
-            "body": "ÍNDICE e CORRESP só funcionam em planilhas sem cabeçalho.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "PROCV sempre localiza valores à esquerda da coluna de busca.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "a combinação de ÍNDICE e CORRESP permite buscas em qualquer direção, superando a limitação do PROCV de buscar apenas à direita da coluna de referência.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "ÍNDICE e CORRESP não podem ser usados juntos na mesma fórmula.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "PROCV é mais flexível que ÍNDICE e CORRESP para buscas bidimensionais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ÍNDICE e CORRESP só funcionam em planilhas sem cabeçalho.",
             "is_correct": false
           }
         ],
@@ -484,34 +484,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-06-011",
+        "id": "APROVA-GCM-INFO-06-013",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
         "statement": "Em questão elaborada no padrão observado nas provas anteriores de guardas municipais, a célula B3 está na:",
         "options": [
           {
             "position": 1,
-            "body": "coluna B linha 3.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "planilha B.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "pasta 3.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "fórmula B.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "linha B coluna 3.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "coluna B linha 3.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "planilha B.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pasta 3.",
             "is_correct": false
           }
         ],
@@ -524,34 +524,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-06-012",
+        "id": "APROVA-GCM-INFO-06-014",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Considere a situação apresentada em um simulado para a GCM de Trindade-PE: ao copiar =A1 para uma linha abaixo, resulta normalmente:",
         "options": [
           {
             "position": 1,
-            "body": "=A1.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "=A2.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "=$A$1.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "=B1.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "=1A.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "=A1.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "=A2.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "=$A$1.",
             "is_correct": false
           }
         ],
@@ -564,121 +564,41 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-06-013",
+        "id": "APROVA-GCM-INFO-06-015",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Durante uma revisão orientada para o concurso, #DIV/0! indica:",
         "options": [
           {
             "position": 1,
-            "body": "texto longo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "coluna estreita.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "divisão por zero.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "nome desconhecido.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "referência inválida.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "texto longo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "coluna estreita.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "divisão por zero.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O divisor está zero ou vazio conforme a expressão.",
         "topic_tags": [
           "Ferramentas de planilhas eletrônicas",
           "Erros",
-          "GCM Trindade-PE",
-          "provas anteriores"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-06-014",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Com base no conteúdo previsto no edital de Trindade-PE, se A1=2, a fórmula =A1+3*2 resulta:",
-        "options": [
-          {
-            "position": 1,
-            "body": "12.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "5.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "10.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "8.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "7.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Multiplicação precede adição: 2+6=8.",
-        "topic_tags": [
-          "Ferramentas de planilhas eletrônicas",
-          "Precedência",
-          "GCM Trindade-PE",
-          "provas anteriores"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-06-015",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, proteger planilha significa necessariamente criptografar arquivo?",
-        "options": [
-          {
-            "position": 1,
-            "body": "Só com filtro.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Sempre no Excel.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Se houver gráfico.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Não; restrição de edição e confidencialidade são controles distintos.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Proteção estrutural não equivale automaticamente a criptografia.",
-        "topic_tags": [
-          "Ferramentas de planilhas eletrônicas",
-          "Proteção",
           "GCM Trindade-PE",
           "provas anteriores"
         ]
