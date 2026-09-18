@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "recorta.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "copia.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "cola.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "salva.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "fecha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "recorta.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "abre navegador.",
+            "body": "recorta.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "abre navegador.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "bloqueia o computador.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "fecha aba.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "imprime.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "recorta.",
+            "body": "imprime.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "fecha janela.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "alterna entre janelas.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "abre arquivo.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "salva como.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "bloqueia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "fecha janela.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "alterna entre janelas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "abre arquivo.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "abre impressão.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "abre Gerenciador de Tarefas.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "reinicia.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "desfaz.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "abre e-mail.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "abre impressão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "abre Gerenciador de Tarefas.",
+            "is_correct": true
           }
         ],
         "explanation": "É acesso direto ao gerenciador.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "nova aba vazia.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "reabre aba fechada.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "fecha janela.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "abre downloads.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "limpa histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "nova aba vazia.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Sim.",
+            "body": "Se houver Shift.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "Não; geralmente fecham janela e aba/documento, respectivamente.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Só no Excel.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Só offline.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Se houver Shift.",
+            "body": "Só offline.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "fechar Windows.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "alternar tipos de referência durante edição.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "abrir navegador.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "imprimir.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "bloquear.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "fechar Windows.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "alternar tipos de referência durante edição.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "abrir navegador.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "copia.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "exclui sem enviar à Lixeira.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "renomeia.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "desfaz.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "cria pasta.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "copia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exclui sem enviar à Lixeira.",
+            "is_correct": true
           }
         ],
         "explanation": "É exclusão direta no fluxo comum.",
