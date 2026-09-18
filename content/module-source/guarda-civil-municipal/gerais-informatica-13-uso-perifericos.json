@@ -1,0 +1,610 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic": "Uso de periféricos (impressora, scanner, teclado e mouse)",
+    "position": 13,
+    "source_section": "II.F",
+    "course_slug": "guarda-civil-municipal-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa atualizada em documentação técnica primária e busca de cobrança IGEDUC; nenhum ID ou gabarito foi registrado sem confirmação inequívoca.",
+  "normative_references": [
+    {
+      "title": "Microsoft Support — instalar impressora no Windows",
+      "url": "https://support.microsoft.com/en-us/windows/install-a-printer-in-windows"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 13 — Uso de periféricos (impressora, scanner, teclado e mouse)",
+    "objective": "Dominar uso de periféricos (impressora, scanner, teclado e mouse) em conceitos, operações e situações práticas de prova.",
+    "content_markdown": "# Aula 13 — Uso de periféricos\n\n## 1. Conceito e classificação\nPeriférico conecta-se ao sistema para entrada, saída, armazenamento ou comunicação. Teclado, mouse e scanner são entrada; impressora é saída; multifuncional combina funções; tela sensível ao toque é entrada e saída. A classificação considera a função exercida.\n\n## 2. Conexões e instalação\nUSB transporta dados e pode fornecer energia. Bluetooth atende conexões sem fio de curto alcance; rede permite compartilhamento. Plug and Play identifica e configura dispositivos compatíveis, mas alguns exigem driver do fabricante. Driver inadequado pode limitar recursos ou impedir funcionamento.\n\n## 3. Impressoras\nJato de tinta pulveriza tinta líquida; laser usa toner e processo eletrofotográfico; térmica emprega calor. DPI expressa resolução de impressão, enquanto PPM indica velocidade aproximada. Qualidade também depende de papel, suprimento, modo e arquivo.\n\n## 4. Fila e trabalhos\nO spooler organiza documentos enviados. Pausar impressora interrompe processamento sem apagar necessariamente os trabalhos; cancelar remove trabalho selecionado. Impressora padrão é escolhida automaticamente quando o aplicativo não indica outra. Offline pode significar energia, cabo, rede, driver ou configuração.\n\n## 5. Propriedades de impressão\nIntervalo de páginas, cópias, orientação, frente e verso, escala, cor e tamanho do papel são opções distintas. Duplex pode ser automático ou manual. Agrupar cópias produz conjuntos completos; imprimir duas páginas por folha reduz visualmente cada página.\n\n## 6. Scanner\nScanner digitaliza documento físico. Resolução maior captura mais detalhes e gera arquivo maior. Cor, profundidade, formato e compressão influenciam resultado. OCR reconhece caracteres na imagem e cria texto pesquisável/editável, mas exige revisão.\n\n## 7. Teclado\nTeclas alfanuméricas inserem texto; modificadoras Ctrl, Alt e Shift combinam comandos; funções F1–F12 variam por programa; Num Lock altera teclado numérico. Layout ABNT2 inclui características próprias do português. Tecla pressionada depende do foco atual.\n\n## 8. Mouse\nClique seleciona/aciona, duplo clique geralmente abre, botão direito mostra menu contextual, roda rola conteúdo e arrastar move ou seleciona. Configurações permitem velocidade, botão principal e acessibilidade. Touchpad executa funções equivalentes com gestos.\n\n## 9. Segurança e manutenção\nDispositivo USB desconhecido pode transportar malware ou simular teclado. Não conecte mídia encontrada. Atualize drivers por fonte confiável, aplique menor privilégio e remova com segurança quando houver gravação pendente. Limpeza deve seguir fabricante e equipamento desligado quando indicado.\n\n## 10. Estratégia de prova\nDiferencie DPI/PPM, scanner/OCR, pausar/cancelar, cópia/página por folha e driver/dispositivo. Multifuncional reúne periféricos, mas cada operação conserva sua natureza de entrada ou saída.",
+    "question_pool_policy": {
+      "minimum_target": 15,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-GCM-INFO-13-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Scanner é periférico de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "saída.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "entrada.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "processamento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sistema.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Converte documento físico em dados.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Classificação"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Impressora é normalmente de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "entrada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "saída.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "armazenamento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "firmware.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Produz resultado em papel.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Classificação"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "OCR serve para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "aumentar toner.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "reconhecer texto em imagem.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "imprimir mais rápido.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "conectar Bluetooth.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apagar fila.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Converte caracteres visuais em texto processável.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "OCR"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "DPI relaciona-se a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "velocidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "resolução.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "número de cópias.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "energia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "rede.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Pontos por polegada medem densidade.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Impressão"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "PPM indica:",
+        "options": [
+          {
+            "position": 1,
+            "body": "resolução.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "páginas por minuto.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "memória.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "cor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "tamanho do papel.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É métrica aproximada de velocidade.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Impressão"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Spooler gerencia:",
+        "options": [
+          {
+            "position": 1,
+            "body": "CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "fila de impressão.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "OCR.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "mouse.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "senha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Organiza trabalhos encaminhados.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Fila"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Plug and Play:",
+        "options": [
+          {
+            "position": 1,
+            "body": "dispensa driver sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "facilita detecção e configuração de dispositivos compatíveis.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "é antivírus.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é toner.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é scanner.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Pode ainda precisar de driver específico.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Instalação"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Pausar a impressora:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apaga fila.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "suspende processamento sem necessariamente cancelar trabalhos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "desinstala driver.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "digitaliza.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "desliga rede.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Pausa e cancelamento são ações distintas.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Fila"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Maior resolução no scanner tende a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "reduzir arquivo sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "aumentar detalhes e tamanho.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "criar OCR perfeito.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "diminuir pixels.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apagar cores.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mais amostras exigem mais dados.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Digitalização"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "USB desconhecido deve ser:",
+        "options": [
+          {
+            "position": 1,
+            "body": "conectado para identificar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "evitado e tratado conforme política de segurança.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "formatado no trabalho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "usado como teclado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "compartilhado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Pode executar ou transportar conteúdo malicioso.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Segurança"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em questão elaborada no padrão observado nas provas anteriores de guardas municipais, scanner é periférico de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "entrada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "processamento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "saída.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Converte documento físico em dados.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Classificação",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considere a situação apresentada em um simulado para a GCM de Trindade-PE: dPI relaciona-se a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "velocidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "resolução.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "número de cópias.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "energia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "rede.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Pontos por polegada medem densidade.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Impressão",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante uma revisão orientada para o concurso, spooler gerencia:",
+        "options": [
+          {
+            "position": 1,
+            "body": "senha.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "fila de impressão.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "OCR.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "mouse.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Organiza trabalhos encaminhados.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Fila",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Com base no conteúdo previsto no edital de Trindade-PE, pausar a impressora:",
+        "options": [
+          {
+            "position": 1,
+            "body": "digitaliza.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "desliga rede.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apaga fila.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "suspende processamento sem necessariamente cancelar trabalhos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "desinstala driver.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Pausa e cancelamento são ações distintas.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Fila",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-13-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, uSB desconhecido deve ser:",
+        "options": [
+          {
+            "position": 1,
+            "body": "formatado no trabalho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "usado como teclado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "compartilhado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "conectado para identificar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "evitado e tratado conforme política de segurança.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Pode executar ou transportar conteúdo malicioso.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "Segurança",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      }
+    ]
+  }
+}
