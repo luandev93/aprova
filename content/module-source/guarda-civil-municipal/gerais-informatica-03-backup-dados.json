@@ -37,27 +37,27 @@
         "options": [
           {
             "position": 1,
-            "body": "sincronizar apenas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "restaurar dados após perda ou corrupção.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "aumentar memória RAM.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "formatar texto.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "compartilhar senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sincronizar apenas.",
             "is_correct": false
           }
         ],
@@ -113,27 +113,27 @@
         "options": [
           {
             "position": 1,
-            "body": "só alterações.",
+            "body": "exige incremental anterior.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "só alterações.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "copia todo o conjunto selecionado.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "não permite restauração.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "é sincronização.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "exige incremental anterior.",
+            "body": "é sincronização.",
             "is_correct": false
           }
         ],
@@ -151,27 +151,27 @@
         "options": [
           {
             "position": 1,
-            "body": "último completo apenas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "último backup de qualquer tipo.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "primeiro arquivo.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "última restauração.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "instalação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "último completo apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "último backup de qualquer tipo.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "primeiro arquivo.",
             "is_correct": false
           }
         ],
@@ -189,28 +189,28 @@
         "options": [
           {
             "position": 1,
-            "body": "último incremental.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "último backup completo.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "último acesso.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "última cópia local.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "última exclusão.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "último incremental.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "último backup completo.",
+            "is_correct": true
           }
         ],
         "explanation": "Ele acumula mudanças após o completo.",
@@ -227,27 +227,27 @@
         "options": [
           {
             "position": 1,
-            "body": "tempo para voltar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "perda máxima de dados tolerável.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "espaço em disco.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "senha.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "velocidade da rede.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "tempo para voltar.",
             "is_correct": false
           }
         ],
@@ -303,27 +303,27 @@
         "options": [
           {
             "position": 1,
-            "body": "prova restauração.",
+            "body": "impede ransomware.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "prova restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "não substitui teste de recuperação.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "elimina corrupção.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "garante RTO.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "impede ransomware.",
+            "body": "garante RTO.",
             "is_correct": false
           }
         ],
@@ -341,27 +341,27 @@
         "options": [
           {
             "position": 1,
-            "body": "formatação.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "ransomware que tenta apagar cópias acessíveis.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "falta de fonte.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "erro ortográfico.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "planilha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "formatação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ransomware que tenta apagar cópias acessíveis.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "falta de fonte.",
             "is_correct": false
           }
         ],
@@ -379,28 +379,28 @@
         "options": [
           {
             "position": 1,
-            "body": "é backup independente sempre.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "pode propagar exclusão e corrupção.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "mantém versão infinita.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "dispensa restauração.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "é mídia física.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é backup independente sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pode propagar exclusão e corrupção.",
+            "is_correct": true
           }
         ],
         "explanation": "Por isso exige estratégia de backup separada.",
