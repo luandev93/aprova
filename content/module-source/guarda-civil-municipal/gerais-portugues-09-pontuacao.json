@@ -48,27 +48,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Os agentes realizaram, as visitas.",
+            "body": "Os agentes, realizaram as visitas.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "Os agentes realizaram, as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "Os agentes realizaram as visitas.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Os, agentes realizaram as visitas.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Os agentes realizaram as, visitas.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Os agentes, realizaram as visitas.",
+            "body": "Os agentes realizaram as, visitas.",
             "is_correct": false
           }
         ],
@@ -86,27 +86,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Moradores; participem da campanha.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Moradores participem da campanha.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Moradores, participem da campanha.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Moradores participem, da campanha.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Moradores, participem, da campanha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Moradores; participem da campanha.",
             "is_correct": false
           }
         ],
@@ -124,28 +124,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Pela manhã, os agentes iniciaram as visitas.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "Pela, manhã os agentes iniciaram as visitas.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Pela manhã os agentes, iniciaram as visitas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Pela manhã; os agentes, iniciaram as visitas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Pela manhã os agentes iniciaram as visitas.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Pela manhã, os agentes iniciaram as visitas.",
+            "is_correct": true
           }
         ],
         "explanation": "O adjunto adverbial antecipado pode ser separado por vírgula.",
@@ -200,28 +200,28 @@
         "options": [
           {
             "position": 1,
+            "body": "Ana, a coordenadora da unidade, organizou a reunião.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "Ana a coordenadora, da unidade organizou a reunião.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Ana; a coordenadora da unidade organizou a reunião.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Ana, a coordenadora da unidade organizou, a reunião.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "Ana a coordenadora da unidade organizou a reunião.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Ana, a coordenadora da unidade, organizou a reunião.",
-            "is_correct": true
           }
         ],
         "explanation": "O aposto explicativo fica entre vírgulas.",
@@ -238,27 +238,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Os usuários chegaram, cedo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Os usuários foram atendidos cedo.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Os usuários que chegaram cedo foram atendidos.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Os usuários, que chegaram cedo, foram atendidos.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Os usuários chegaram cedo e foram atendidos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os usuários chegaram, cedo.",
             "is_correct": false
           }
         ],
@@ -314,28 +314,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Se, chover a ação será remarcada.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Se chover a ação, será remarcada.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Se chover; a ação, será remarcada.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Se chover a ação será remarcada.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Se chover, a ação será remarcada.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Se, chover a ação será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se chover a ação, será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se chover; a ação, será remarcada.",
+            "is_correct": false
           }
         ],
         "explanation": "A oração adverbial condicional antecipada é separada por vírgula.",
@@ -352,28 +352,28 @@
         "options": [
           {
             "position": 1,
-            "body": "A lista de moradores, da microárea foi atualizada.",
+            "body": "A lista, de moradores da microárea foi atualizada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "A lista de moradores da microárea foi, atualizada.",
+            "body": "A lista de moradores, da microárea foi atualizada.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "A lista de moradores da microárea, foi atualizada.",
+            "body": "A lista de moradores da microárea foi, atualizada.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "A lista de moradores da microárea foi atualizada.",
-            "is_correct": true
+            "body": "A lista de moradores da microárea, foi atualizada.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "A lista, de moradores da microárea foi atualizada.",
-            "is_correct": false
+            "body": "A lista de moradores da microárea foi atualizada.",
+            "is_correct": true
           }
         ],
         "explanation": "Mesmo longo, o sujeito não deve ser separado do verbo.",
@@ -390,27 +390,27 @@
         "options": [
           {
             "position": 1,
-            "body": "O resultado, contudo depende de acompanhamento.",
+            "body": "O resultado; contudo, depende, de acompanhamento.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "O resultado contudo, depende de acompanhamento.",
+            "body": "O resultado, contudo depende de acompanhamento.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "O resultado contudo, depende de acompanhamento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "O resultado, contudo, depende de acompanhamento.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "O resultado contudo depende, de acompanhamento.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "O resultado; contudo, depende, de acompanhamento.",
+            "body": "O resultado contudo depende, de acompanhamento.",
             "is_correct": false
           }
         ],
@@ -428,28 +428,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Os, agentes realizaram as visitas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Os agentes realizaram as, visitas.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Os agentes, realizaram as visitas.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Os agentes realizaram, as visitas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Os agentes realizaram as visitas.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Os, agentes realizaram as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Os agentes realizaram as, visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os agentes, realizaram as visitas.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Não se separa sujeito de verbo nem verbo de complemento.",
@@ -468,27 +468,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A equipe planejou a ação, mas não a executou.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "A equipe, planejou a ação mas não a executou.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "A equipe planejou, a ação mas não a executou.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "A equipe planejou a ação mas não, a executou.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "A equipe planejou a ação mas, não a executou.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A equipe planejou a ação, mas não a executou.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "A equipe, planejou a ação mas não a executou.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe planejou, a ação mas não a executou.",
             "is_correct": false
           }
         ],
@@ -508,27 +508,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Os usuários foram atendidos cedo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Os usuários que chegaram cedo foram atendidos.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Os usuários, que chegaram cedo, foram atendidos.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Os usuários chegaram cedo e foram atendidos.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Os usuários chegaram, cedo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Os usuários foram atendidos cedo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os usuários que chegaram cedo foram atendidos.",
             "is_correct": false
           }
         ],
@@ -548,27 +548,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Se chover a ação será remarcada.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Se chover, a ação será remarcada.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Se, chover a ação será remarcada.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Se chover a ação, será remarcada.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Se chover; a ação, será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Se chover a ação será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se chover, a ação será remarcada.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Se, chover a ação será remarcada.",
             "is_correct": false
           }
         ],
@@ -588,28 +588,28 @@
         "options": [
           {
             "position": 1,
-            "body": "O resultado, contudo, depende de acompanhamento.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "O resultado contudo depende, de acompanhamento.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "O resultado; contudo, depende, de acompanhamento.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "O resultado, contudo depende de acompanhamento.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "O resultado contudo, depende de acompanhamento.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O resultado, contudo, depende de acompanhamento.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A expressão intercalada contudo fica isolada por vírgulas.",
@@ -624,328 +624,296 @@
         "id": "APROVA-GCM-PORT-09-016",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, indique a opção juridicamente ou tecnicamente adequada.",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, assinale a pontuação adequada.",
         "options": [
           {
             "position": 1,
-            "body": "A equipe, planejou a ação mas não a executou.",
+            "body": "Se chover a ação será remarcada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "A equipe planejou, a ação mas não a executou.",
-            "is_correct": false
+            "body": "Se chover, a ação será remarcada.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "A equipe planejou a ação mas não, a executou.",
+            "body": "Se, chover a ação será remarcada.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "A equipe planejou a ação mas, não a executou.",
+            "body": "Se chover a ação, será remarcada.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "A equipe planejou a ação, mas não a executou.",
-            "is_correct": true
+            "body": "Se chover; a ação, será remarcada.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A oração adversativa introduzida por mas é precedida de vírgula.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A oração adverbial condicional antecipada é separada por vírgula.",
         "topic_tags": [
           "Pontuação",
-          "Aplicação",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Análise",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-017",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, assinale a frase corretamente pontuada.",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: qual alternativa evita separação indevida entre sujeito e predicado?",
         "options": [
           {
             "position": 1,
-            "body": "Os agentes, realizaram as visitas.",
+            "body": "A lista, de moradores da microárea foi atualizada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Os agentes realizaram, as visitas.",
+            "body": "A lista de moradores, da microárea foi atualizada.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Os agentes realizaram as visitas.",
-            "is_correct": true
+            "body": "A lista de moradores da microárea foi, atualizada.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "Os, agentes realizaram as visitas.",
+            "body": "A lista de moradores da microárea, foi atualizada.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Os agentes realizaram as, visitas.",
-            "is_correct": false
+            "body": "A lista de moradores da microárea foi atualizada.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Não se separa sujeito de verbo nem verbo de complemento.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Mesmo longo, o sujeito não deve ser separado do verbo.",
         "topic_tags": [
           "Pontuação",
-          "Fundamentos",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "Análise",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-018",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, qual frase apresenta adjunto adverbial deslocado adequadamente pontuado?",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, assinale a frase corretamente pontuada.",
         "options": [
           {
             "position": 1,
-            "body": "Pela manhã, os agentes iniciaram as visitas.",
-            "is_correct": true
+            "body": "O resultado; contudo, depende, de acompanhamento.",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "Pela, manhã os agentes iniciaram as visitas.",
+            "body": "O resultado, contudo depende de acompanhamento.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Pela manhã os agentes, iniciaram as visitas.",
+            "body": "O resultado contudo, depende de acompanhamento.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Pela manhã; os agentes, iniciaram as visitas.",
-            "is_correct": false
+            "body": "O resultado, contudo, depende de acompanhamento.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "Pela manhã os agentes iniciaram as visitas.",
+            "body": "O resultado contudo depende, de acompanhamento.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O adjunto adverbial antecipado pode ser separado por vírgula.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A expressão intercalada contudo fica isolada por vírgulas.",
         "topic_tags": [
           "Pontuação",
-          "Fundamentos",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Análise",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-019",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, assinale a frase corretamente pontuada.",
+        "statement": "Em uma questão de alta plausibilidade para a prova, com base no conteúdo previsto no edital de Trindade-PE, assinale a pontuação adequada.",
         "options": [
           {
             "position": 1,
-            "body": "O resultado contudo depende, de acompanhamento.",
-            "is_correct": false
+            "body": "Se chover, a ação será remarcada.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "O resultado; contudo, depende, de acompanhamento.",
+            "body": "Se, chover a ação será remarcada.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "O resultado, contudo depende de acompanhamento.",
+            "body": "Se chover a ação, será remarcada.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "O resultado contudo, depende de acompanhamento.",
+            "body": "Se chover; a ação, será remarcada.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "O resultado, contudo, depende de acompanhamento.",
-            "is_correct": true
+            "body": "Se chover a ação será remarcada.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A expressão intercalada contudo fica isolada por vírgulas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A oração adverbial condicional antecipada é separada por vírgula.",
         "topic_tags": [
           "Pontuação",
           "Análise",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-020",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, assinale a opção com vocativo corretamente isolado.",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em um exercício de consolidação inspirado no perfil das provas anexadas, assinale a frase corretamente pontuada.",
         "options": [
           {
             "position": 1,
-            "body": "Moradores, participem, da campanha.",
+            "body": "O resultado, contudo depende de acompanhamento.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Moradores; participem da campanha.",
+            "body": "O resultado contudo, depende de acompanhamento.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Moradores participem da campanha.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Moradores, participem da campanha.",
+            "body": "O resultado, contudo, depende de acompanhamento.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "body": "O resultado contudo depende, de acompanhamento.",
+            "is_correct": false
+          },
+          {
             "position": 5,
-            "body": "Moradores participem, da campanha.",
+            "body": "O resultado; contudo, depende, de acompanhamento.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Moradores é vocativo e deve ser isolado por vírgula.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A expressão intercalada contudo fica isolada por vírgulas.",
         "topic_tags": [
           "Pontuação",
-          "Fundamentos",
+          "Análise",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-021",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, qual alternativa evita separação indevida entre sujeito e predicado?",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, assinale a pontuação adequada.",
         "options": [
           {
             "position": 1,
-            "body": "A lista de moradores da microárea, foi atualizada.",
+            "body": "Se chover a ação, será remarcada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "A lista de moradores da microárea foi atualizada.",
-            "is_correct": true
+            "body": "Se chover; a ação, será remarcada.",
+            "is_correct": false
           },
           {
             "position": 3,
-            "body": "A lista, de moradores da microárea foi atualizada.",
+            "body": "Se chover a ação será remarcada.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "A lista de moradores, da microárea foi atualizada.",
-            "is_correct": false
+            "body": "Se chover, a ação será remarcada.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "A lista de moradores da microárea foi, atualizada.",
+            "body": "Se, chover a ação será remarcada.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Mesmo longo, o sujeito não deve ser separado do verbo.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A oração adverbial condicional antecipada é separada por vírgula.",
         "topic_tags": [
           "Pontuação",
           "Análise",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-022",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: assinale a frase corretamente pontuada.",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: qual alternativa evita separação indevida entre sujeito e predicado?",
         "options": [
           {
             "position": 1,
-            "body": "Os agentes, realizaram as visitas.",
+            "body": "A lista de moradores da microárea foi, atualizada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Os agentes realizaram, as visitas.",
+            "body": "A lista de moradores da microárea, foi atualizada.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Os agentes realizaram as visitas.",
+            "body": "A lista de moradores da microárea foi atualizada.",
             "is_correct": true
           },
           {
             "position": 4,
-            "body": "Os, agentes realizaram as visitas.",
+            "body": "A lista, de moradores da microárea foi atualizada.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Os agentes realizaram as, visitas.",
+            "body": "A lista de moradores, da microárea foi atualizada.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Não se separa sujeito de verbo nem verbo de complemento.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Mesmo longo, o sujeito não deve ser separado do verbo.",
         "topic_tags": [
           "Pontuação",
-          "Fundamentos",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Análise",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-023",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, assinale a pontuação adequada.",
-        "options": [
-          {
-            "position": 1,
-            "body": "Se chover a ação será remarcada.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Se chover, a ação será remarcada.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Se, chover a ação será remarcada.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Se chover a ação, será remarcada.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Se chover; a ação, será remarcada.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A oração adverbial condicional antecipada é separada por vírgula.",
-        "topic_tags": [
-          "Pontuação",
-          "Análise",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-09-024",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, assinale a frase corretamente pontuada.",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, assinale a frase corretamente pontuada.",
         "options": [
           {
             "position": 1,
@@ -973,60 +941,104 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A expressão intercalada contudo fica isolada por vírgulas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A expressão intercalada contudo fica isolada por vírgulas.",
+        "topic_tags": [
+          "Pontuação",
+          "Análise",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-09-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, com base no conteúdo previsto no edital de Trindade-PE, assinale a pontuação adequada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Se chover a ação será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Se chover, a ação será remarcada.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Se, chover a ação será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se chover a ação, será remarcada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se chover; a ação, será remarcada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A oração adverbial condicional antecipada é separada por vírgula.",
         "topic_tags": [
           "Pontuação",
           "Análise",
           "GCM Trindade-PE",
           "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-025",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, assinale o emprego correto dos dois-pontos.",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: em um exercício de consolidação inspirado no perfil das provas anexadas, assinale a frase corretamente pontuada.",
         "options": [
           {
             "position": 1,
-            "body": "A equipe levou: luvas máscaras e formulários.",
+            "body": "O resultado contudo depende, de acompanhamento.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "A equipe levou três itens: luvas, máscaras e formulários.",
-            "is_correct": true
+            "body": "O resultado; contudo, depende, de acompanhamento.",
+            "is_correct": false
           },
           {
             "position": 3,
-            "body": "A equipe: levou três itens, luvas máscaras e formulários.",
+            "body": "O resultado, contudo depende de acompanhamento.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "A equipe levou três: itens luvas, máscaras e formulários.",
+            "body": "O resultado contudo, depende de acompanhamento.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "A equipe levou três itens;: luvas, máscaras e formulários.",
-            "is_correct": false
+            "body": "O resultado, contudo, depende de acompanhamento.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Os dois-pontos anunciam a enumeração.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A expressão intercalada contudo fica isolada por vírgulas.",
         "topic_tags": [
           "Pontuação",
-          "Aplicação",
+          "Análise",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-026",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando a literalidade e a aplicação do conteúdo, com base no conteúdo previsto no edital de Trindade-PE, assinale a pontuação adequada.",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, assinale a pontuação adequada.",
         "options": [
           {
             "position": 1,
@@ -1054,175 +1066,178 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A oração adverbial condicional antecipada é separada por vírgula.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A oração adverbial condicional antecipada é separada por vírgula.",
         "topic_tags": [
           "Pontuação",
           "Análise",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-027",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Em um exercício de comparação entre regras e exceções, assinale a frase em que a vírgula altera o sentido ao tornar a oração explicativa.",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: durante uma revisão orientada para o concurso, assinale a frase em que a vírgula altera o sentido ao tornar a oração explicativa.",
         "options": [
           {
             "position": 1,
-            "body": "Os usuários foram atendidos cedo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Os usuários que chegaram cedo foram atendidos.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Os usuários, que chegaram cedo, foram atendidos.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "Os usuários chegaram cedo e foram atendidos.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Os usuários chegaram, cedo.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os usuários foram atendidos cedo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Os usuários que chegaram cedo foram atendidos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os usuários, que chegaram cedo, foram atendidos.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Entre vírgulas, a oração atribui a informação ao conjunto dos usuários.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Entre vírgulas, a oração atribui a informação ao conjunto dos usuários.",
         "topic_tags": [
           "Pontuação",
           "Aplicação",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-028",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante uma revisão orientada para o concurso, assinale a frase em que a vírgula altera o sentido ao tornar a oração explicativa.",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, indique a opção correta.",
         "options": [
           {
             "position": 1,
-            "body": "Os usuários chegaram cedo e foram atendidos.",
+            "body": "A equipe planejou a ação mas não, a executou.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Os usuários chegaram, cedo.",
+            "body": "A equipe planejou a ação mas, não a executou.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Os usuários foram atendidos cedo.",
-            "is_correct": false
+            "body": "A equipe planejou a ação, mas não a executou.",
+            "is_correct": true
           },
           {
             "position": 4,
-            "body": "Os usuários que chegaram cedo foram atendidos.",
+            "body": "A equipe, planejou a ação mas não a executou.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Os usuários, que chegaram cedo, foram atendidos.",
-            "is_correct": true
+            "body": "A equipe planejou, a ação mas não a executou.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Entre vírgulas, a oração atribui a informação ao conjunto dos usuários.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A oração adversativa introduzida por mas é precedida de vírgula.",
         "topic_tags": [
           "Pontuação",
           "Aplicação",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-029",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Em uma questão contextualizada de maior complexidade, em qual frase o aposto explicativo está corretamente isolado?",
+        "statement": "Em uma questão de alta plausibilidade para a prova, assinale a opção com vocativo corretamente isolado.",
         "options": [
           {
             "position": 1,
-            "body": "Ana; a coordenadora da unidade organizou a reunião.",
-            "is_correct": false
+            "body": "Moradores, participem da campanha.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "Ana, a coordenadora da unidade organizou, a reunião.",
+            "body": "Moradores participem, da campanha.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Ana a coordenadora da unidade organizou a reunião.",
+            "body": "Moradores, participem, da campanha.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Ana, a coordenadora da unidade, organizou a reunião.",
-            "is_correct": true
+            "body": "Moradores; participem da campanha.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "Ana a coordenadora, da unidade organizou a reunião.",
+            "body": "Moradores participem da campanha.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O aposto explicativo fica entre vírgulas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Moradores é vocativo e deve ser isolado por vírgula.",
         "topic_tags": [
           "Pontuação",
-          "Aplicação",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Fundamentos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-09-030",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um simulado para a GCM de Trindade-PE: indique a opção adequada.",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: qual frase apresenta adjunto adverbial deslocado adequadamente pontuado?",
         "options": [
           {
             "position": 1,
-            "body": "A equipe planejou a ação mas, não a executou.",
+            "body": "Pela manhã os agentes iniciaram as visitas.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "A equipe planejou a ação, mas não a executou.",
+            "body": "Pela manhã, os agentes iniciaram as visitas.",
             "is_correct": true
           },
           {
             "position": 3,
-            "body": "A equipe, planejou a ação mas não a executou.",
+            "body": "Pela, manhã os agentes iniciaram as visitas.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "A equipe planejou, a ação mas não a executou.",
+            "body": "Pela manhã os agentes, iniciaram as visitas.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "A equipe planejou a ação mas não, a executou.",
+            "body": "Pela manhã; os agentes, iniciaram as visitas.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A oração adversativa introduzida por mas é precedida de vírgula.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O adjunto adverbial antecipado pode ser separado por vírgula.",
         "topic_tags": [
           "Pontuação",
-          "Aplicação",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "Fundamentos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       }
     ]
