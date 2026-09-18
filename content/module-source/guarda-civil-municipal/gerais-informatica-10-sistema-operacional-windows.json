@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "fecha aplicativo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "mantém a janela aberta na barra de tarefas.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "apaga arquivo.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "bloqueia usuário.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "reinicia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fecha aplicativo.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apaga.",
+            "body": "formata.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "apaga.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "devolve ao local original.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "compacta.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "renomeia unidade.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "formata.",
+            "body": "renomeia unidade.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "remove origem.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "mantém original e cria cópia no destino.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "sempre envia à Lixeira.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "troca extensão.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "fecha janela.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "remove origem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "mantém original e cria cópia no destino.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "sempre envia à Lixeira.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "salva.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "alterna entre janelas abertas.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "imprime.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "abre Lixeira.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "bloqueia.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "salva.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "alterna entre janelas abertas.",
+            "is_correct": true
           }
         ],
         "explanation": "É atalho de alternância de tarefas.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "formatar papel.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "examinar processos e recursos.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "editar firmware.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "criar domínio.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "criptografar sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "formatar papel.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "copiar.",
+            "body": "desfazer.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "copiar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "excluir sem usar a Lixeira.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "renomear.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "abrir propriedades.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "desfazer.",
+            "body": "abrir propriedades.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Não; há várias causas e é preciso contexto.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Somente com SSD.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Se houver rede.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Sempre no boot.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Não; há várias causas e é preciso contexto.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Somente com SSD.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Não; viola menor privilégio.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "Só navegadores.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Sem senha.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Se offline.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não; viola menor privilégio.",
+            "is_correct": true
           }
         ],
         "explanation": "Privilégio elevado amplia impacto de falhas.",
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "formatar o disco rígido automaticamente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "verificar e corrigir arquivos de sistema danificados, protegendo a integridade do Windows.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "desinstalar programas não utilizados.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "atualizar automaticamente todos os drivers instalados.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "criar um novo usuário administrador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "formatar o disco rígido automaticamente.",
             "is_correct": false
           }
         ],
@@ -445,34 +445,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-10-011",
+        "id": "APROVA-GCM-INFO-10-012",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
         "statement": "Em questão elaborada no padrão observado nas provas anteriores de guardas municipais, minimizar uma janela:",
         "options": [
           {
             "position": 1,
+            "body": "fecha aplicativo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "mantém a janela aberta na barra de tarefas.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "apaga arquivo.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "bloqueia usuário.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "reinicia.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "fecha aplicativo.",
+            "body": "reinicia.",
             "is_correct": false
           }
         ],
@@ -485,34 +485,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-10-012",
+        "id": "APROVA-GCM-INFO-10-013",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Considere a situação apresentada em um simulado para a GCM de Trindade-PE: copiar um arquivo:",
         "options": [
           {
             "position": 1,
-            "body": "remove origem.",
+            "body": "fecha janela.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "remove origem.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "mantém original e cria cópia no destino.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "sempre envia à Lixeira.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "troca extensão.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "fecha janela.",
+            "body": "troca extensão.",
             "is_correct": false
           }
         ],
@@ -525,34 +525,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-10-013",
+        "id": "APROVA-GCM-INFO-10-014",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Durante uma revisão orientada para o concurso, gerenciador de Tarefas permite:",
         "options": [
           {
             "position": 1,
-            "body": "criptografar sempre.",
+            "body": "criar domínio.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "formatar papel.",
+            "body": "criptografar sempre.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "formatar papel.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "examinar processos e recursos.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "editar firmware.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "criar domínio.",
+            "body": "editar firmware.",
             "is_correct": false
           }
         ],
@@ -565,81 +565,41 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-10-014",
+        "id": "APROVA-GCM-INFO-10-015",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
         "statement": "Com base no conteúdo previsto no edital de Trindade-PE, shift+Delete tende a:",
         "options": [
           {
             "position": 1,
-            "body": "abrir propriedades.",
+            "body": "renomear.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "desfazer.",
+            "body": "abrir propriedades.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "copiar.",
+            "body": "desfazer.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "excluir sem usar a Lixeira.",
-            "is_correct": true
+            "body": "copiar.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "renomear.",
-            "is_correct": false
+            "body": "excluir sem usar a Lixeira.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O atalho ignora a recuperação comum pela Lixeira.",
         "topic_tags": [
           "Sistema operacional Windows",
           "Exclusão",
-          "GCM Trindade-PE",
-          "provas anteriores"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-10-015",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, executar tudo como administrador é recomendado?",
-        "options": [
-          {
-            "position": 1,
-            "body": "Só navegadores.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Sem senha.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Se offline.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Não; viola menor privilégio.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Privilégio elevado amplia impacto de falhas.",
-        "topic_tags": [
-          "Sistema operacional Windows",
-          "Segurança",
           "GCM Trindade-PE",
           "provas anteriores"
         ]
