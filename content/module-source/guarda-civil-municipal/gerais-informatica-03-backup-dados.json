@@ -37,27 +37,27 @@
         "options": [
           {
             "position": 1,
-            "body": "compartilhar senha.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "sincronizar apenas.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "restaurar dados após perda ou corrupção.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "aumentar memória RAM.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "formatar texto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "compartilhar senha.",
             "is_correct": false
           }
         ],
@@ -75,28 +75,28 @@
         "options": [
           {
             "position": 1,
-            "body": "3 nuvens apenas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "1 cópia total.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "2 arquivos iguais na pasta.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "3 senhas, 2 contas, 1 usuário.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "3 cópias, 2 mídias, 1 fora do local.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "3 nuvens apenas.",
+            "is_correct": false
           }
         ],
         "explanation": "A distribuição reduz falhas comuns.",
@@ -113,28 +113,28 @@
         "options": [
           {
             "position": 1,
-            "body": "copia todo o conjunto selecionado.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "não permite restauração.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "é sincronização.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "exige incremental anterior.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "só alterações.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "copia todo o conjunto selecionado.",
+            "is_correct": true
           }
         ],
         "explanation": "Ele contém toda a seleção.",
@@ -151,27 +151,27 @@
         "options": [
           {
             "position": 1,
-            "body": "último completo apenas.",
+            "body": "instalação.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "último completo apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "último backup de qualquer tipo.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "primeiro arquivo.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "última restauração.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "instalação.",
+            "body": "última restauração.",
             "is_correct": false
           }
         ],
@@ -265,27 +265,27 @@
         "options": [
           {
             "position": 1,
-            "body": "retenção legal.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "criptografia.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "quantidade perdida.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "tempo aceitável para restaurar operação.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "número de mídias.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "retenção legal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "criptografia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "quantidade perdida.",
             "is_correct": false
           }
         ],
@@ -341,27 +341,27 @@
         "options": [
           {
             "position": 1,
-            "body": "ransomware que tenta apagar cópias acessíveis.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "falta de fonte.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "erro ortográfico.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "planilha.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "formatação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ransomware que tenta apagar cópias acessíveis.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "falta de fonte.",
             "is_correct": false
           }
         ],
@@ -379,27 +379,27 @@
         "options": [
           {
             "position": 1,
-            "body": "é backup independente sempre.",
+            "body": "é mídia física.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "é backup independente sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "pode propagar exclusão e corrupção.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "mantém versão infinita.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "dispensa restauração.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "é mídia física.",
+            "body": "dispensa restauração.",
             "is_correct": false
           }
         ],
@@ -417,28 +417,28 @@
         "options": [
           {
             "position": 1,
-            "body": "compartilhar senha.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "sincronizar apenas.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "restaurar dados após perda ou corrupção.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "aumentar memória RAM.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "formatar texto.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "compartilhar senha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "sincronizar apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "restaurar dados após perda ou corrupção.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A recuperabilidade é sua finalidade.",
@@ -457,27 +457,27 @@
         "options": [
           {
             "position": 1,
-            "body": "último completo apenas.",
+            "body": "instalação.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "último completo apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "último backup de qualquer tipo.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "primeiro arquivo.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "última restauração.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "instalação.",
+            "body": "última restauração.",
             "is_correct": false
           }
         ],
@@ -497,28 +497,28 @@
         "options": [
           {
             "position": 1,
-            "body": "espaço em disco.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "senha.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "velocidade da rede.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "tempo para voltar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "perda máxima de dados tolerável.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "espaço em disco.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "velocidade da rede.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. RPO orienta frequência e ponto de recuperação.",
@@ -537,27 +537,27 @@
         "options": [
           {
             "position": 1,
-            "body": "garante RTO.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "impede ransomware.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "prova restauração.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "não substitui teste de recuperação.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "elimina corrupção.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "garante RTO.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "impede ransomware.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "prova restauração.",
             "is_correct": false
           }
         ],
@@ -577,27 +577,27 @@
         "options": [
           {
             "position": 1,
-            "body": "é backup independente sempre.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "pode propagar exclusão e corrupção.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "mantém versão infinita.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "dispensa restauração.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "é mídia física.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "é backup independente sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pode propagar exclusão e corrupção.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "mantém versão infinita.",
             "is_correct": false
           }
         ],
@@ -613,208 +613,90 @@
         "id": "APROVA-GCM-INFO-03-016",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, incremental copia alterações desde:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, tarefa concluída com sucesso:",
         "options": [
           {
             "position": 1,
-            "body": "instalação.",
+            "body": "elimina corrupção.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "último completo apenas.",
+            "body": "garante RTO.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "último backup de qualquer tipo.",
-            "is_correct": true
+            "body": "impede ransomware.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "primeiro arquivo.",
+            "body": "prova restauração.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "última restauração.",
-            "is_correct": false
+            "body": "não substitui teste de recuperação.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Essa é a diferença central.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Somente restaurar valida o processo completo.",
         "topic_tags": [
           "Backup de dados",
-          "Incremental",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Teste",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-03-017",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, backup serve para:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: com base no conteúdo previsto no edital de Trindade-PE, tarefa concluída com sucesso:",
         "options": [
           {
             "position": 1,
-            "body": "restaurar dados após perda ou corrupção.",
+            "body": "não substitui teste de recuperação.",
             "is_correct": true
           },
           {
             "position": 2,
-            "body": "aumentar memória RAM.",
+            "body": "elimina corrupção.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "formatar texto.",
+            "body": "garante RTO.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "compartilhar senha.",
+            "body": "impede ransomware.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "sincronizar apenas.",
+            "body": "prova restauração.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A recuperabilidade é sua finalidade.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Somente restaurar valida o processo completo.",
         "topic_tags": [
           "Backup de dados",
-          "Conceito",
+          "Teste",
           "GCM Trindade-PE",
           "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-03-018",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, backup completo:",
-        "options": [
-          {
-            "position": 1,
-            "body": "não permite restauração.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é sincronização.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "exige incremental anterior.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "só alterações.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "copia todo o conjunto selecionado.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Ele contém toda a seleção.",
-        "topic_tags": [
-          "Backup de dados",
-          "Completo",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-03-019",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, sincronização:",
-        "options": [
-          {
-            "position": 1,
-            "body": "dispensa restauração.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é mídia física.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "é backup independente sempre.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "pode propagar exclusão e corrupção.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "mantém versão infinita.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Por isso exige estratégia de backup separada.",
-        "topic_tags": [
-          "Backup de dados",
-          "Pegadinha",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-03-020",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, regra 3-2-1:",
-        "options": [
-          {
-            "position": 1,
-            "body": "3 nuvens apenas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "1 cópia total.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "2 arquivos iguais na pasta.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "3 senhas, 2 contas, 1 usuário.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "3 cópias, 2 mídias, 1 fora do local.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A distribuição reduz falhas comuns.",
-        "topic_tags": [
-          "Backup de dados",
-          "3-2-1",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-03-021",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, cópia offline ajuda contra:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, cópia offline ajuda contra:",
         "options": [
           {
             "position": 1,
@@ -842,59 +724,103 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Isolamento reduz alcance do invasor.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Isolamento reduz alcance do invasor.",
         "topic_tags": [
           "Backup de dados",
           "Ransomware",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-03-022",
+        "id": "APROVA-GCM-INFO-03-019",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: backup serve para:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, sincronização:",
         "options": [
           {
             "position": 1,
-            "body": "formatar texto.",
+            "body": "é backup independente sempre.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "compartilhar senha.",
-            "is_correct": false
+            "body": "pode propagar exclusão e corrupção.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "sincronizar apenas.",
+            "body": "mantém versão infinita.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "restaurar dados após perda ou corrupção.",
+            "body": "dispensa restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é mídia física.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Por isso exige estratégia de backup separada.",
+        "topic_tags": [
+          "Backup de dados",
+          "Pegadinha",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em um exercício de consolidação inspirado no perfil das provas anexadas, sincronização:",
+        "options": [
+          {
+            "position": 1,
+            "body": "dispensa restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "é mídia física.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "é backup independente sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pode propagar exclusão e corrupção.",
             "is_correct": true
           },
           {
             "position": 5,
-            "body": "aumentar memória RAM.",
+            "body": "mantém versão infinita.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A recuperabilidade é sua finalidade.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Por isso exige estratégia de backup separada.",
         "topic_tags": [
           "Backup de dados",
-          "Conceito",
+          "Pegadinha",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-03-023",
+        "id": "APROVA-GCM-INFO-03-021",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, tarefa concluída com sucesso:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, tarefa concluída com sucesso:",
         "options": [
           {
             "position": 1,
@@ -922,93 +848,178 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Somente restaurar valida o processo completo.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Somente restaurar valida o processo completo.",
+        "topic_tags": [
+          "Backup de dados",
+          "Teste",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: com base no conteúdo previsto no edital de Trindade-PE, tarefa concluída com sucesso:",
+        "options": [
+          {
+            "position": 1,
+            "body": "garante RTO.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "impede ransomware.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "prova restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não substitui teste de recuperação.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "elimina corrupção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Somente restaurar valida o processo completo.",
         "topic_tags": [
           "Backup de dados",
           "Teste",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, cópia offline ajuda contra:",
+        "options": [
+          {
+            "position": 1,
+            "body": "formatação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ransomware que tenta apagar cópias acessíveis.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "falta de fonte.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "erro ortográfico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "planilha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Isolamento reduz alcance do invasor.",
+        "topic_tags": [
+          "Backup de dados",
+          "Ransomware",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-03-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, sincronização:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, sincronização:",
         "options": [
           {
             "position": 1,
-            "body": "pode propagar exclusão e corrupção.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "mantém versão infinita.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "dispensa restauração.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "é mídia física.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "é backup independente sempre.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pode propagar exclusão e corrupção.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Por isso exige estratégia de backup separada.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Por isso exige estratégia de backup separada.",
         "topic_tags": [
           "Backup de dados",
           "Pegadinha",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-03-025",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, rTO trata de:",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: regra 3-2-1:",
         "options": [
           {
             "position": 1,
-            "body": "retenção legal.",
-            "is_correct": false
+            "body": "3 cópias, 2 mídias, 1 fora do local.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "criptografia.",
+            "body": "3 nuvens apenas.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "quantidade perdida.",
+            "body": "1 cópia total.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "tempo aceitável para restaurar operação.",
-            "is_correct": true
+            "body": "2 arquivos iguais na pasta.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "número de mídias.",
+            "body": "3 senhas, 2 contas, 1 usuário.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. RTO é objetivo de tempo de retorno.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A distribuição reduz falhas comuns.",
         "topic_tags": [
           "Backup de dados",
-          "RTO",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "3-2-1",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       }
     ]
