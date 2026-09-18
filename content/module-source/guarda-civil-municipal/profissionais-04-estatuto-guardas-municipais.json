@@ -12,7 +12,7 @@
     "objective": "Aplicar princípios, competências, controles, requisitos e prerrogativas das guardas municipais.",
     "content_markdown": "# Aula 4 — Estatuto Geral das Guardas Municipais\n\n## 1. Natureza e função\nA Lei nº 13.022/2014 estabelece normas gerais. A guarda é instituição civil, uniformizada e armada conforme a lei, incumbida da proteção municipal preventiva, sem invadir competências da União, Estados e Distrito Federal.\n\n## 2. Princípios mínimos\nSão princípios: direitos humanos e liberdades públicas; preservação da vida e redução do sofrimento; patrulhamento preventivo; compromisso com a evolução social; e uso progressivo da força.\n\n## 3. Competência geral e específicas\nA competência geral protege bens, serviços, logradouros e instalações municipais. A lei também prevê prevenção, pacificação de conflitos, colaboração integrada, trânsito quando conferido, defesa civil, proteção ambiental e cultural, atendimento emergencial e segurança escolar.\n\n## 4. Flagrante e local do crime\nDiante de flagrante, a guarda encaminha o autor ao delegado e preserva o local quando possível e necessário. Com a chegada do órgão constitucional competente, presta apoio à continuidade do atendimento.\n\n## 5. Criação e carreira\nO Município cria a guarda por lei; ela se subordina ao chefe do Executivo municipal. Seus servidores integram carreira única e plano de cargos e salários.\n\n## 6. Investidura e capacitação\nExigem-se nacionalidade brasileira, direitos políticos, quitação militar e eleitoral, nível médio, 18 anos, aptidão física, mental e psicológica e idoneidade moral. Lei municipal pode acrescentar requisitos. O exercício requer capacitação específica.\n\n## 7. Controle\nCorregedoria é obrigatória em guardas com mais de 50 servidores e em todas as armadas. Ouvidoria independente é obrigatória qualquer que seja o efetivo. A guarda tem código próprio e não pode se submeter a regulamento disciplinar militar.\n\n## 8. Prerrogativas e vedações\nO porte observa a lei e pode ser suspenso por restrição médica, decisão judicial ou justificativa do dirigente. A Anatel destina o número 153. Antes da condenação definitiva, o guarda tem recolhimento separado. A estrutura não pode copiar postos e graduações militares.\n\n## 9. Prova\nSepare competência própria de cooperação. A banca troca “encaminhar ao delegado” por “instaurar inquérito” e tenta tornar facultativa a ouvidoria.",
     "question_pool_policy": {
-      "minimum_target": 10,
+      "minimum_target": 15,
       "official_first": false,
       "original_questions_only_when_official_is_insufficient": true
     },
@@ -395,6 +395,206 @@
         "topic_tags": [
           "Lei nº 13.022/2014",
           "cooperação"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-GUARDAS-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, qual é a competência geral das guardas municipais segundo o art. 4º?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Investigar exclusivamente crimes federais.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Exercer polícia judiciária estadual.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Administrar o sistema prisional.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Fiscalizar apenas bens privados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º define a proteção municipal indicada, abrangendo bens de uso comum, especial e dominiais.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "competência geral",
+          "Trindade-PE",
+          "revisão aplicada"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-GUARDAS-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considere a situação apresentada em um treinamento operacional: diante de flagrante delito, qual conduta corresponde ao art. 5º, XIV?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Liberar o autor após advertência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Encaminhar o autor ao delegado de polícia e preservar o local, quando possível e necessário.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Encaminhar apenas à autoridade administrativa municipal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Instaurar inquérito e indiciar o autor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Julgar imediatamente a infração.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A guarda não recebe competência para instaurar inquérito; a lei determina encaminhamento ao delegado.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "flagrante",
+          "Trindade-PE",
+          "revisão aplicada"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-GUARDAS-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante um simulado voltado à atuação da guarda municipal, a corregedoria é obrigatória:",
+        "options": [
+          {
+            "position": 1,
+            "body": "em guardas desarmadas com até 20 servidores apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "somente após denúncia criminal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "nas guardas com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "somente nas capitais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas quando determinada judicialmente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. É a regra do art. 13, I.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "corregedoria",
+          "Trindade-PE",
+          "revisão aplicada"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-GUARDAS-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz da redação legal vigente, examine o problema: municípios limítrofes desejam compartilhar serviços de guarda. A lei permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "privatização integral da guarda.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "fusão automática das carreiras.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "subordinação obrigatória à Polícia Militar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "consórcio público para utilização recíproca dos serviços.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "atuação sem instrumento formal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O art. 8º admite compartilhamento mediante consórcio público.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "consórcio",
+          "Trindade-PE",
+          "revisão aplicada"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-GUARDAS-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em estudo de caso para o concurso de Trindade-PE, em ocorrência emergencial, a guarda presta atendimento e chega órgão do art. 144 da Constituição. A guarda deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "retirar-se sem transmitir informações.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "assumir definitivamente a investigação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "impedir o acesso do órgão estadual.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "encerrar a ocorrência administrativamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "prestar todo apoio à continuidade do atendimento.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
+        "topic_tags": [
+          "Lei nº 13.022/2014",
+          "cooperação",
+          "Trindade-PE",
+          "revisão aplicada"
         ]
       }
     ]
