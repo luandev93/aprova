@@ -81,28 +81,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Os profissionais ficaram frente à frente.",
+            "body": "A visita foi realizada à domicílio.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "O agente entregou o relatório à ela.",
+            "body": "Os profissionais ficaram frente à frente.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "A equipe iniciou à orientar as famílias.",
+            "body": "O agente entregou o relatório à ela.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "O usuário dirigiu-se à unidade de saúde.",
-            "is_correct": true
+            "body": "A equipe iniciou à orientar as famílias.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "A visita foi realizada à domicílio.",
-            "is_correct": false
+            "body": "O usuário dirigiu-se à unidade de saúde.",
+            "is_correct": true
           }
         ],
         "explanation": "'Dirigir-se' exige preposição 'a', e 'unidade' admite artigo feminino: a + a = à.",
@@ -120,27 +120,27 @@
         "options": [
           {
             "position": 1,
-            "body": "toda palavra no plural exige acento grave.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "há indicação de hora determinada.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "o verbo 'começar' é feminino.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "o numeral oito admite artigo feminino.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "o acento grave marca plural.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "toda palavra no plural exige acento grave.",
             "is_correct": false
           }
         ],
@@ -159,27 +159,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A reunião ocorreu às nove horas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "A ação ocorreu à medida que chegaram os moradores.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "A equipe saiu à tarde.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "O agente começou a registrar as visitas.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "O usuário retornou à unidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A reunião ocorreu às nove horas.",
             "is_correct": false
           }
         ],
@@ -198,27 +198,27 @@
         "options": [
           {
             "position": 1,
-            "body": "o acento grave indica respeito hierárquico.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "a palavra 'supervisora' é feminina, e isso basta para haver crase.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "o verbo 'recorrer' exige preposição 'a', e 'supervisora' admite artigo feminino.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "o termo aparece no final da oração.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "todo objeto indireto recebe acento grave.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o acento grave indica respeito hierárquico.",
             "is_correct": false
           }
         ],
@@ -237,27 +237,27 @@
         "options": [
           {
             "position": 1,
-            "body": "há — aos",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "à — aos",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "a — os",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "à — os",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "a — aos",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "há — aos",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "à — aos",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "a — os",
             "is_correct": false
           }
         ],
@@ -276,27 +276,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A reunião será às 10 horas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "O agente voltou à unidade.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "O relatório foi entregue a/à sua coordenadora.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "O profissional começou a trabalhar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "A visita ocorreu à tarde.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A reunião será às 10 horas.",
             "is_correct": false
           }
         ],
@@ -315,28 +315,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Vou à Recife, porque a palavra termina em 'e'.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Vou há Bahia, porque se trata de deslocamento.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Vou à Brasília, porque todo nome de cidade exige artigo.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Vou a Bahia, porque nomes próprios nunca admitem artigo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Vou à Bahia, pois se diz 'volto da Bahia'.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Vou à Recife, porque a palavra termina em 'e'.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Vou há Bahia, porque se trata de deslocamento.",
+            "is_correct": false
           }
         ],
         "explanation": "O artigo aparece em 'da Bahia'; com o verbo ir, ocorre a fusão: vou à Bahia.",
@@ -354,27 +354,27 @@
         "options": [
           {
             "position": 1,
-            "body": "À medida que a campanha avançava, a equipe atendia à população.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "A medida que a campanha avançava, a equipe atendia à população.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "À medida que a campanha avançava, a equipe atendia a população, obrigatoriamente sem artigo.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "À medida que a campanha avançava, a equipe atendia à cada família.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "A medida que a campanha avançava, a equipe atendia à ela.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "À medida que a campanha avançava, a equipe atendia à população.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "A medida que a campanha avançava, a equipe atendia à população.",
             "is_correct": false
           }
         ],
@@ -393,28 +393,28 @@
         "options": [
           {
             "position": 1,
+            "body": "O protocolo faz referência àquele procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "O protocolo faz referência áquele procedimento.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "O protocolo faz referência háquele procedimento.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "O protocolo faz referência à aquele procedimento.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "O protocolo faz referência aquele procedimento.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "O protocolo faz referência àquele procedimento.",
-            "is_correct": true
           }
         ],
         "explanation": "'Referência' exige preposição 'a', que se funde ao 'a' inicial de 'aquele': àquele.",
@@ -432,28 +432,28 @@
         "options": [
           {
             "position": 1,
-            "body": "a palavra 'prevenção' recebe crase por terminar em '-ção'.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "o adjetivo 'útil' exige preposição 'a', combinada com os artigos de 'prevenção' e 'controle'.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "a crase é exigida diante de qualquer substantivo abstrato.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "o primeiro complemento é feminino e o segundo dispensa preposição.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "o acento grave foi usado apenas para manter o ritmo da frase.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a palavra 'prevenção' recebe crase por terminar em '-ção'.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o adjetivo 'útil' exige preposição 'a', combinada com os artigos de 'prevenção' e 'controle'.",
+            "is_correct": true
           }
         ],
         "explanation": "A regência nominal de 'útil' fornece a preposição 'a'; os artigos formam 'à prevenção' e 'ao controle'.",
@@ -471,27 +471,27 @@
         "options": [
           {
             "position": 1,
+            "body": "A equipe iniciou à orientar as famílias.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "O usuário dirigiu-se à unidade de saúde.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "A visita foi realizada à domicílio.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Os profissionais ficaram frente à frente.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "O agente entregou o relatório à ela.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "A equipe iniciou à orientar as famílias.",
+            "body": "O agente entregou o relatório à ela.",
             "is_correct": false
           }
         ],
@@ -553,28 +553,28 @@
         "options": [
           {
             "position": 1,
-            "body": "O relatório foi entregue a/à sua coordenadora.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "O profissional começou a trabalhar.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "A visita ocorreu à tarde.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "A reunião será às 10 horas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "O agente voltou à unidade.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O relatório foi entregue a/à sua coordenadora.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Antes de pronome possessivo feminino singular, o artigo pode ser facultativo; por isso, a crase também pode ser.",
@@ -594,27 +594,27 @@
         "options": [
           {
             "position": 1,
-            "body": "À medida que a campanha avançava, a equipe atendia a população, obrigatoriamente sem artigo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "À medida que a campanha avançava, a equipe atendia à cada família.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "A medida que a campanha avançava, a equipe atendia à ela.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "À medida que a campanha avançava, a equipe atendia à população.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "A medida que a campanha avançava, a equipe atendia à população.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "À medida que a campanha avançava, a equipe atendia a população, obrigatoriamente sem artigo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "À medida que a campanha avançava, a equipe atendia à cada família.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A medida que a campanha avançava, a equipe atendia à ela.",
             "is_correct": false
           }
         ],
@@ -635,28 +635,28 @@
         "options": [
           {
             "position": 1,
-            "body": "a crase é exigida diante de qualquer substantivo abstrato.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "o primeiro complemento é feminino e o segundo dispensa preposição.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "o acento grave foi usado apenas para manter o ritmo da frase.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "a palavra 'prevenção' recebe crase por terminar em '-ção'.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "o adjetivo 'útil' exige preposição 'a', combinada com os artigos de 'prevenção' e 'controle'.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "a crase é exigida diante de qualquer substantivo abstrato.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A regência nominal de 'útil' fornece a preposição 'a'; os artigos formam 'à prevenção' e 'ao controle'.",
@@ -672,336 +672,176 @@
         "id": "APROVA-GCM-PORT-07-016",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, a justificativa correta para a crase em 'O profissional recorreu à supervisora' é:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, indique a opção inteiramente correta quanto ao emprego do acento grave:",
         "options": [
           {
             "position": 1,
-            "body": "a palavra 'supervisora' é feminina, e isso basta para haver crase.",
+            "body": "À medida que a campanha avançava, a equipe atendia à cada família.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "o verbo 'recorrer' exige preposição 'a', e 'supervisora' admite artigo feminino.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "o termo aparece no final da oração.",
+            "body": "A medida que a campanha avançava, a equipe atendia à ela.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "body": "À medida que a campanha avançava, a equipe atendia à população.",
+            "is_correct": true
+          },
+          {
             "position": 4,
-            "body": "todo objeto indireto recebe acento grave.",
+            "body": "A medida que a campanha avançava, a equipe atendia à população.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "o acento grave indica respeito hierárquico.",
+            "body": "À medida que a campanha avançava, a equipe atendia a população, obrigatoriamente sem artigo.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A crase resulta da soma da preposição exigida por 'recorrer' com o artigo de 'a supervisora'.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'À medida que' é locução conjuntiva feminina; 'atender a' combina-se com o artigo de 'a população'.",
         "topic_tags": [
           "Crase",
+          "Locução conjuntiva",
           "Regência verbal",
-          "Padrão IGEDUC",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-07-017",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, indique a opção em que o emprego da crase está correto:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: indique a opção correta:",
         "options": [
           {
             "position": 1,
-            "body": "O usuário dirigiu-se à unidade de saúde.",
-            "is_correct": true
+            "body": "O protocolo faz referência áquele procedimento.",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "A visita foi realizada à domicílio.",
+            "body": "O protocolo faz referência háquele procedimento.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Os profissionais ficaram frente à frente.",
+            "body": "O protocolo faz referência à aquele procedimento.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "O agente entregou o relatório à ela.",
+            "body": "O protocolo faz referência aquele procedimento.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "A equipe iniciou à orientar as famílias.",
-            "is_correct": false
+            "body": "O protocolo faz referência àquele procedimento.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. 'Dirigir-se' exige preposição 'a', e 'unidade' admite artigo feminino: a + a = à.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'Referência' exige preposição 'a', que se funde ao 'a' inicial de 'aquele': àquele.",
         "topic_tags": [
           "Crase",
-          "Regência verbal",
-          "Artigo definido feminino",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "Pronomes demonstrativos",
+          "Regência nominal",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-07-018",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, assinale a frase em que não deve ocorrer crase:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, em 'A orientação é útil à prevenção e ao controle de doenças', a construção está correta porque:",
         "options": [
           {
             "position": 1,
-            "body": "A ação ocorreu à medida que chegaram os moradores.",
+            "body": "a palavra 'prevenção' recebe crase por terminar em '-ção'.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "A equipe saiu à tarde.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "O agente começou a registrar as visitas.",
+            "body": "o adjetivo 'útil' exige preposição 'a', combinada com os artigos de 'prevenção' e 'controle'.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "body": "a crase é exigida diante de qualquer substantivo abstrato.",
+            "is_correct": false
+          },
+          {
             "position": 4,
-            "body": "O usuário retornou à unidade.",
+            "body": "o primeiro complemento é feminino e o segundo dispensa preposição.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "A reunião ocorreu às nove horas.",
+            "body": "o acento grave foi usado apenas para manter o ritmo da frase.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Não se usa crase antes de verbo; em 'a registrar', há apenas preposição.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A regência nominal de 'útil' fornece a preposição 'a'; os artigos formam 'à prevenção' e 'ao controle'.",
         "topic_tags": [
           "Crase",
-          "Antes de verbo",
-          "Caso proibido",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Regência nominal",
+          "Paralelismo",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-07-019",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, em 'A orientação é útil à prevenção e ao controle de doenças', a construção está correta porque:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, com base no conteúdo previsto no edital de Trindade-PE, indique a opção inteiramente correta quanto ao emprego do acento grave:",
         "options": [
           {
             "position": 1,
-            "body": "a palavra 'prevenção' recebe crase por terminar em '-ção'.",
+            "body": "À medida que a campanha avançava, a equipe atendia a população, obrigatoriamente sem artigo.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "o adjetivo 'útil' exige preposição 'a', combinada com os artigos de 'prevenção' e 'controle'.",
-            "is_correct": true
+            "body": "À medida que a campanha avançava, a equipe atendia à cada família.",
+            "is_correct": false
           },
           {
             "position": 3,
-            "body": "a crase é exigida diante de qualquer substantivo abstrato.",
+            "body": "A medida que a campanha avançava, a equipe atendia à ela.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "o primeiro complemento é feminino e o segundo dispensa preposição.",
-            "is_correct": false
+            "body": "À medida que a campanha avançava, a equipe atendia à população.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "o acento grave foi usado apenas para manter o ritmo da frase.",
+            "body": "A medida que a campanha avançava, a equipe atendia à população.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A regência nominal de 'útil' fornece a preposição 'a'; os artigos formam 'à prevenção' e 'ao controle'.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. 'À medida que' é locução conjuntiva feminina; 'atender a' combina-se com o artigo de 'a população'.",
         "topic_tags": [
           "Crase",
-          "Regência nominal",
-          "Paralelismo",
+          "Locução conjuntiva",
+          "Regência verbal",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-07-020",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, em 'A reunião começará às 8 horas', a crase ocorre porque:",
-        "options": [
-          {
-            "position": 1,
-            "body": "o verbo 'começar' é feminino.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "o numeral oito admite artigo feminino.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "o acento grave marca plural.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "toda palavra no plural exige acento grave.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "há indicação de hora determinada.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Usa-se crase na indicação de horas determinadas: às 8 horas.",
-        "topic_tags": [
-          "Crase",
-          "Horas",
-          "Caso obrigatório",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-07-021",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, indique a opção juridicamente ou tecnicamente adequada:",
-        "options": [
-          {
-            "position": 1,
-            "body": "O protocolo faz referência àquele procedimento.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "O protocolo faz referência áquele procedimento.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "O protocolo faz referência háquele procedimento.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "O protocolo faz referência à aquele procedimento.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "O protocolo faz referência aquele procedimento.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. 'Referência' exige preposição 'a', que se funde ao 'a' inicial de 'aquele': àquele.",
-        "topic_tags": [
-          "Crase",
-          "Pronomes demonstrativos",
-          "Regência nominal",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-07-022",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: indique a opção em que o emprego da crase está correto:",
-        "options": [
-          {
-            "position": 1,
-            "body": "A equipe iniciou à orientar as famílias.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "O usuário dirigiu-se à unidade de saúde.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "A visita foi realizada à domicílio.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Os profissionais ficaram frente à frente.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "O agente entregou o relatório à ela.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. 'Dirigir-se' exige preposição 'a', e 'unidade' admite artigo feminino: a + a = à.",
-        "topic_tags": [
-          "Crase",
-          "Regência verbal",
-          "Artigo definido feminino",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-07-023",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, indique a opção inteiramente correta quanto ao emprego do acento grave:",
-        "options": [
-          {
-            "position": 1,
-            "body": "À medida que a campanha avançava, a equipe atendia a população, obrigatoriamente sem artigo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "À medida que a campanha avançava, a equipe atendia à cada família.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "A medida que a campanha avançava, a equipe atendia à ela.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "À medida que a campanha avançava, a equipe atendia à população.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "A medida que a campanha avançava, a equipe atendia à população.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. 'À medida que' é locução conjuntiva feminina; 'atender a' combina-se com o artigo de 'a população'.",
-        "topic_tags": [
-          "Crase",
-          "Locução conjuntiva",
-          "Regência verbal",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-07-024",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, em 'A orientação é útil à prevenção e ao controle de doenças', a construção está correta porque:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em um exercício de consolidação inspirado no perfil das provas anexadas, em 'A orientação é útil à prevenção e ao controle de doenças', a construção está correta porque:",
         "options": [
           {
             "position": 1,
@@ -1029,145 +869,276 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A regência nominal de 'útil' fornece a preposição 'a'; os artigos formam 'à prevenção' e 'ao controle'.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A regência nominal de 'útil' fornece a preposição 'a'; os artigos formam 'à prevenção' e 'ao controle'.",
         "topic_tags": [
           "Crase",
           "Regência nominal",
           "Paralelismo",
           "GCM Trindade-PE",
           "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
-        "id": "APROVA-GCM-PORT-07-025",
+        "id": "APROVA-GCM-PORT-07-021",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, pelo teste do nome de lugar, Indique a opção juridicamente ou tecnicamente adequada:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, indique a opção inteiramente correta quanto ao emprego do acento grave:",
         "options": [
           {
             "position": 1,
-            "body": "Vou há Bahia, porque se trata de deslocamento.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Vou à Brasília, porque todo nome de cidade exige artigo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Vou a Bahia, porque nomes próprios nunca admitem artigo.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Vou à Bahia, pois se diz 'volto da Bahia'.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "Vou à Recife, porque a palavra termina em 'e'.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O artigo aparece em 'da Bahia'; com o verbo ir, ocorre a fusão: vou à Bahia.",
-        "topic_tags": [
-          "Crase",
-          "Nomes de lugar",
-          "Teste do artigo",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-07-026",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considerando a literalidade e a aplicação do conteúdo, com base no conteúdo previsto no edital de Trindade-PE, indique a opção inteiramente correta quanto ao emprego do acento grave:",
-        "options": [
-          {
-            "position": 1,
-            "body": "À medida que a campanha avançava, a equipe atendia à cada família.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A medida que a campanha avançava, a equipe atendia à ela.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "À medida que a campanha avançava, a equipe atendia à população.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "A medida que a campanha avançava, a equipe atendia à população.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "À medida que a campanha avançava, a equipe atendia a população, obrigatoriamente sem artigo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "À medida que a campanha avançava, a equipe atendia à cada família.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A medida que a campanha avançava, a equipe atendia à ela.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "À medida que a campanha avançava, a equipe atendia à população.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'À medida que' é locução conjuntiva feminina; 'atender a' combina-se com o artigo de 'a população'.",
+        "topic_tags": [
+          "Crase",
+          "Locução conjuntiva",
+          "Regência verbal",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-07-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: indique a opção correta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "O protocolo faz referência à aquele procedimento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O protocolo faz referência aquele procedimento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O protocolo faz referência àquele procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O protocolo faz referência áquele procedimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O protocolo faz referência háquele procedimento.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. 'À medida que' é locução conjuntiva feminina; 'atender a' combina-se com o artigo de 'a população'.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'Referência' exige preposição 'a', que se funde ao 'a' inicial de 'aquele': àquele.",
+        "topic_tags": [
+          "Crase",
+          "Pronomes demonstrativos",
+          "Regência nominal",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-07-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, em 'A orientação é útil à prevenção e ao controle de doenças', a construção está correta porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o adjetivo 'útil' exige preposição 'a', combinada com os artigos de 'prevenção' e 'controle'.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "a crase é exigida diante de qualquer substantivo abstrato.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "o primeiro complemento é feminino e o segundo dispensa preposição.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o acento grave foi usado apenas para manter o ritmo da frase.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a palavra 'prevenção' recebe crase por terminar em '-ção'.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A regência nominal de 'útil' fornece a preposição 'a'; os artigos formam 'à prevenção' e 'ao controle'.",
+        "topic_tags": [
+          "Crase",
+          "Regência nominal",
+          "Paralelismo",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-07-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, com base no conteúdo previsto no edital de Trindade-PE, indique a opção inteiramente correta quanto ao emprego do acento grave:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A medida que a campanha avançava, a equipe atendia à ela.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "À medida que a campanha avançava, a equipe atendia à população.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "A medida que a campanha avançava, a equipe atendia à população.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "À medida que a campanha avançava, a equipe atendia a população, obrigatoriamente sem artigo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "À medida que a campanha avançava, a equipe atendia à cada família.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. 'À medida que' é locução conjuntiva feminina; 'atender a' combina-se com o artigo de 'a população'.",
         "topic_tags": [
           "Crase",
           "Locução conjuntiva",
           "Regência verbal",
           "GCM Trindade-PE",
           "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-07-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: em um exercício de consolidação inspirado no perfil das provas anexadas, em 'A orientação é útil à prevenção e ao controle de doenças', a construção está correta porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o primeiro complemento é feminino e o segundo dispensa preposição.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "o acento grave foi usado apenas para manter o ritmo da frase.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a palavra 'prevenção' recebe crase por terminar em '-ção'.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o adjetivo 'útil' exige preposição 'a', combinada com os artigos de 'prevenção' e 'controle'.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "a crase é exigida diante de qualquer substantivo abstrato.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A regência nominal de 'útil' fornece a preposição 'a'; os artigos formam 'à prevenção' e 'ao controle'.",
+        "topic_tags": [
+          "Crase",
+          "Regência nominal",
+          "Paralelismo",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-07-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, indique a opção inteiramente correta quanto ao emprego do acento grave:",
+        "options": [
+          {
+            "position": 1,
+            "body": "À medida que a campanha avançava, a equipe atendia à população.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A medida que a campanha avançava, a equipe atendia à população.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "À medida que a campanha avançava, a equipe atendia a população, obrigatoriamente sem artigo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "À medida que a campanha avançava, a equipe atendia à cada família.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A medida que a campanha avançava, a equipe atendia à ela.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'À medida que' é locução conjuntiva feminina; 'atender a' combina-se com o artigo de 'a população'.",
+        "topic_tags": [
+          "Crase",
+          "Locução conjuntiva",
+          "Regência verbal",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-07-027",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Em um exercício de comparação entre regras e exceções, em qual alternativa o uso da crase é facultativo na norma-padrão?",
-        "options": [
-          {
-            "position": 1,
-            "body": "O profissional começou a trabalhar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A visita ocorreu à tarde.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "A reunião será às 10 horas.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "O agente voltou à unidade.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "O relatório foi entregue a/à sua coordenadora.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Antes de pronome possessivo feminino singular, o artigo pode ser facultativo; por isso, a crase também pode ser.",
-        "topic_tags": [
-          "Crase",
-          "Facultatividade",
-          "Pronome possessivo",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-07-028",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante uma revisão orientada para o concurso, em qual alternativa o uso da crase é facultativo na norma-padrão?",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: durante uma revisão orientada para o concurso, em qual alternativa o uso da crase é facultativo na norma-padrão?",
         "options": [
           {
             "position": 1,
@@ -1195,62 +1166,22 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Antes de pronome possessivo feminino singular, o artigo pode ser facultativo; por isso, a crase também pode ser.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Antes de pronome possessivo feminino singular, o artigo pode ser facultativo; por isso, a crase também pode ser.",
         "topic_tags": [
           "Crase",
           "Facultatividade",
           "Pronome possessivo",
           "GCM Trindade-PE",
           "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
-        "id": "APROVA-GCM-PORT-07-029",
+        "id": "APROVA-GCM-PORT-07-028",
         "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "Em uma questão contextualizada de maior complexidade, indique a opção que completa corretamente: 'O agente referiu-se ___ campanha e ___ seus resultados.'",
-        "options": [
-          {
-            "position": 1,
-            "body": "a — aos",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "há — aos",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "à — aos",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "a — os",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "à — os",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. 'Referir-se' rege 'a': a + a campanha = à campanha; a + os resultados = aos resultados.",
-        "topic_tags": [
-          "Crase",
-          "Paralelismo",
-          "Regência verbal",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-07-030",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um simulado para a GCM de Trindade-PE: a justificativa correta para a crase em 'O profissional recorreu à supervisora' é:",
+        "difficulty": "MEDIO",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, a justificativa correta para a crase em 'O profissional recorreu à supervisora' é:",
         "options": [
           {
             "position": 1,
@@ -1278,14 +1209,98 @@
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A crase resulta da soma da preposição exigida por 'recorrer' com o artigo de 'a supervisora'.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A crase resulta da soma da preposição exigida por 'recorrer' com o artigo de 'a supervisora'.",
         "topic_tags": [
           "Crase",
           "Regência verbal",
           "Padrão IGEDUC",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-07-029",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma questão de alta plausibilidade para a prova, indique a opção em que o emprego da crase está correto:",
+        "options": [
+          {
+            "position": 1,
+            "body": "O agente entregou o relatório à ela.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A equipe iniciou à orientar as famílias.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O usuário dirigiu-se à unidade de saúde.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "A visita foi realizada à domicílio.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os profissionais ficaram frente à frente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. 'Dirigir-se' exige preposição 'a', e 'unidade' admite artigo feminino: a + a = à.",
+        "topic_tags": [
+          "Crase",
+          "Regência verbal",
+          "Artigo definido feminino",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-07-030",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em 'A reunião começará às 8 horas', a crase ocorre porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "toda palavra no plural exige acento grave.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "há indicação de hora determinada.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "o verbo 'começar' é feminino.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o numeral oito admite artigo feminino.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o acento grave marca plural.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Usa-se crase na indicação de horas determinadas: às 8 horas.",
+        "topic_tags": [
+          "Crase",
+          "Horas",
+          "Caso obrigatório",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       }
     ]
