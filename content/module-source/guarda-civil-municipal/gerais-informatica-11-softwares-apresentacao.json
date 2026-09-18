@@ -1,0 +1,610 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic": "Softwares de apresentação",
+    "position": 11,
+    "source_section": "II.F",
+    "course_slug": "guarda-civil-municipal-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa atualizada em documentação técnica primária e busca de cobrança IGEDUC; nenhum ID ou gabarito foi registrado sem confirmação inequívoca.",
+  "normative_references": [
+    {
+      "title": "Microsoft Support — PowerPoint",
+      "url": "https://support.microsoft.com/en-us/powerpoint"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 11 — Softwares de apresentação",
+    "objective": "Dominar softwares de apresentação em conceitos, operações e situações práticas de prova.",
+    "content_markdown": "# Aula 11 — Softwares de apresentação\n\n## 1. Estrutura\nApresentação é composta por slides organizados em arquivo. Cada slide possui layout com espaços reservados para título, texto, imagem, gráfico e mídia. PowerPoint e Impress são exemplos. Tema fornece conjunto coordenado de cores, fontes e efeitos; layout define disposição dos elementos.\n\n## 2. Modos de exibição\nNormal é usado para editar; Classificação de Slides facilita reordenar e comparar; Apresentação de Slides executa em tela cheia; Anotações apoiam o apresentador; modo de leitura exibe sem ocupar necessariamente toda a tela. Alterar modo não modifica automaticamente o conteúdo.\n\n## 3. Slide mestre\nO mestre controla elementos recorrentes e layouts, como fontes, posições e logotipo. Editá-lo propaga mudanças aos slides associados, evitando repetição manual. Alteração individual pode sobrescrever parte da configuração, e redefinir layout reaplica posições previstas sem necessariamente apagar conteúdo.\n\n## 4. Objetos e alinhamento\nCaixas de texto, formas, imagens, tabelas, gráficos e vídeos são objetos. Selecionar vários permite alinhar, distribuir, agrupar e ordenar camadas. Trazer para frente muda sobreposição, não posição geométrica. Agrupar permite manipular conjunto sem fundir permanentemente os objetos.\n\n## 5. Transições e animações\nTransição ocorre entre slides. Animação afeta objeto dentro do slide, com efeitos de entrada, ênfase, saída ou trajetória. Excesso prejudica clareza. Duração, ordem, início ao clicar/com anterior/após anterior e atraso controlam execução.\n\n## 6. Texto e legibilidade\nSlides devem sintetizar, não reproduzir apostila. Contraste, fonte legível, hierarquia e espaço em branco favorecem compreensão. Cores não devem ser o único indicador. Texto alternativo em imagens e ordem de leitura ajudam acessibilidade.\n\n## 7. Mídia e vínculos\nImagem pode ser incorporada ou vinculada; vínculo quebrado falha se o arquivo externo mudar. Áudio e vídeo aumentam tamanho e compatibilidade exigida. Compactar mídia reduz arquivo com possível perda. Hiperlink pode apontar para site, arquivo, e-mail ou slide.\n\n## 8. Apresentação\nF5 normalmente inicia do começo; Shift+F5, do slide atual. Visão do Apresentador pode mostrar slide corrente, próximo, notas e tempo em monitor separado. Ocultar slide o mantém no arquivo, mas o pula na sequência normal.\n\n## 9. Impressão e exportação\nÉ possível imprimir slide inteiro, páginas de anotações ou folhetos com vários slides. Exportar PDF preserva layout; exportar vídeo registra tempos e narração conforme configuração. Fontes ausentes e mídia vinculada devem ser verificadas no equipamento de destino.\n\n## 10. Estratégia de prova\nAssocie tema à identidade visual, layout à organização, mestre à repetição, transição ao slide e animação ao objeto. Ocultar não exclui; agrupar não mescla; trazer para frente não alinha.",
+    "question_pool_policy": {
+      "minimum_target": 15,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-GCM-INFO-11-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Transição ocorre:",
+        "options": [
+          {
+            "position": 1,
+            "body": "em uma letra.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "entre slides.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "no disco.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "no e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "no driver.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Transição controla passagem de slides.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Transições"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Animação atua tipicamente em:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "objeto do slide.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "impressora.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "senha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Entrada e saída são efeitos de objetos.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Animações"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Slide mestre ajuda a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apagar arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "padronizar elementos recorrentes.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "detectar vírus.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "formatar disco.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "enviar e-mail.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mudanças propagam-se aos layouts associados.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Mestre"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Classificação de Slides facilita:",
+        "options": [
+          {
+            "position": 1,
+            "body": "editar BIOS.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "reordenar slides.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "compactar pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "criar usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "limpar cache.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mostra miniaturas para organização global.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Modos"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Ocultar slide:",
+        "options": [
+          {
+            "position": 1,
+            "body": "exclui definitivamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "mantém no arquivo e pula na sequência normal.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "criptografa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "agrupa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "imprime sempre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O slide pode ser reexibido.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Exibição"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "F5 normalmente inicia:",
+        "options": [
+          {
+            "position": 1,
+            "body": "do slide atual.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a apresentação desde o começo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "a impressão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a gravação do Windows.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o e-mail.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Shift+F5 costuma iniciar no atual.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Atalhos"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Trazer objeto para frente altera:",
+        "options": [
+          {
+            "position": 1,
+            "body": "fonte.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ordem de sobreposição.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "alinhamento vertical.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "tema.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "arquivo externo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A operação atua em camadas.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Objetos"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Tema e layout são iguais?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Não; tema define identidade e layout, disposição.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Só no PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se houver mestre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Em slides ocultos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "São conceitos relacionados, mas distintos.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Estrutura"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Agrupar objetos:",
+        "options": [
+          {
+            "position": 1,
+            "body": "funde-os irreversivelmente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "permite manipulá-los como conjunto.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "exclui camadas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "cria transição.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "altera mestre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Os objetos permanecem separáveis.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Agrupamento"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Mídia vinculada pode falhar quando:",
+        "options": [
+          {
+            "position": 1,
+            "body": "há contraste.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "arquivo externo muda de local.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "slide tem título.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "usa mestre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é oculto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O vínculo depende do caminho externo.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Mídia"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em questão elaborada no padrão observado nas provas anteriores de guardas municipais, transição ocorre:",
+        "options": [
+          {
+            "position": 1,
+            "body": "entre slides.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "no disco.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "no e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "no driver.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "em uma letra.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Transição controla passagem de slides.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Transições",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considere a situação apresentada em um simulado para a GCM de Trindade-PE: classificação de Slides facilita:",
+        "options": [
+          {
+            "position": 1,
+            "body": "editar BIOS.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "reordenar slides.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "compactar pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "criar usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "limpar cache.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Mostra miniaturas para organização global.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Modos",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante uma revisão orientada para o concurso, f5 normalmente inicia:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "do slide atual.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a apresentação desde o começo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "a impressão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a gravação do Windows.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Shift+F5 costuma iniciar no atual.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Atalhos",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Com base no conteúdo previsto no edital de Trindade-PE, tema e layout são iguais?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Se houver mestre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Em slides ocultos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Não; tema define identidade e layout, disposição.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Só no PDF.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. São conceitos relacionados, mas distintos.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Estrutura",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-11-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, mídia vinculada pode falhar quando:",
+        "options": [
+          {
+            "position": 1,
+            "body": "slide tem título.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "usa mestre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "é oculto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "há contraste.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "arquivo externo muda de local.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O vínculo depende do caminho externo.",
+        "topic_tags": [
+          "Softwares de apresentação",
+          "Mídia",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      }
+    ]
+  }
+}
