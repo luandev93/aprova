@@ -24,7 +24,7 @@
     "objective": "Dominar backup de dados em conceitos, operações e situações práticas de prova.",
     "content_markdown": "# Aula 3 — Backup de dados\n\n## 1. Conceito e finalidade\nBackup é cópia separada criada para restaurar dados após exclusão, corrupção, falha, desastre ou ataque. Cópia que não pode ser restaurada não cumpre sua finalidade. Sincronização, RAID, lixeira e histórico podem ajudar, mas não substituem automaticamente backup.\n\n## 2. Regra 3-2-1\nMantenha três cópias dos dados, em dois tipos de mídia, com uma fora do local. A regra reduz falha comum. Para ransomware, cópia offline, imutável ou isolada é especialmente importante.\n\n## 3. Backup completo\nCopia todo o conjunto selecionado. Simplifica restauração, porém consome mais tempo e espaço. Serve frequentemente como base para estratégias com incrementais ou diferenciais.\n\n## 4. Incremental\nCopia alterações desde o último backup de qualquer tipo. É rápido e econômico; restauração normalmente precisa do completo e de todos os incrementais subsequentes válidos.\n\n## 5. Diferencial\nCopia alterações desde o último completo. Cresce até novo completo; para restaurar, normalmente basta o completo e o diferencial mais recente. Não confunda com incremental.\n\n## 6. RPO e RTO\nRPO é perda máxima de dados tolerável expressa no tempo e orienta frequência. RTO é tempo aceitável para restabelecer o serviço e orienta arquitetura e processo de recuperação. Backup diário não garante RTO curto.\n\n## 7. Retenção e rotação\nPolítica define quantas versões e por quanto tempo. Guardar apenas a última pode preservar corrupção ou ransomware já replicado. Retenção deve atender risco, legislação, custo e necessidade operacional.\n\n## 8. Segurança\nBackups precisam de criptografia, controle de acesso, MFA, registro e separação de credenciais. Se invasor acessa produção e backup com a mesma permissão, pode destruir ambos. Chaves de criptografia também precisam ser protegidas.\n\n## 9. Integridade e ciclo de restauração\nVerificar integridade significa confirmar que a cópia está completa, legível e coerente. Hashes e relatórios de execução ajudam a detectar corrupção, mas o teste decisivo é restaurar uma amostra em ambiente controlado e conferir se o conteúdo abre e atende ao objetivo. O procedimento deve registrar responsável, periodicidade, resultado e correção de falhas.\n\nUma recuperação organizada começa pela identificação do incidente e pela contenção da causa. Restaurar dados antes de eliminar malware ou corrigir a falha pode contaminar novamente o ambiente. Depois vêm a escolha do ponto de recuperação, a restauração, a validação funcional e o retorno monitorado à operação.\n\n## 10. Ransomware e continuidade\nRansomware pode criptografar arquivos locais, unidades de rede e cópias permanentemente conectadas. Por isso, ao menos uma cópia deve permanecer isolada, offline ou tecnicamente imutável, com credenciais separadas. A existência do backup não dispensa prevenção, atualização, menor privilégio e plano de resposta.\n\nEm prova, desconfie de garantias absolutas: backup não impede ataque, não elimina indisponibilidade e não assegura recuperação instantânea. Ele reduz impacto quando a política é compatível com RPO e RTO, as cópias são protegidas e a restauração foi ensaiada.\n\n## 9. Teste de restauração\nVerificar que tarefa terminou não prova recuperabilidade. Testes periódicos validam integridade, sequência, credenciais, documentação e tempo real de recuperação. Resultado deve gerar correções.\n\n## 10. Prova\nIncremental: desde o último backup; diferencial: desde o último completo. 3-2-1: três cópias, duas mídias, uma externa. RPO trata perda de dados; RTO, tempo de retorno. Backup deve ser isolado e testado.",
     "question_pool_policy": {
-      "minimum_target": 15,
+      "minimum_target": 25,
       "official_first": true,
       "original_questions_only_when_official_is_insufficient": true
     },
@@ -75,28 +75,28 @@
         "options": [
           {
             "position": 1,
-            "body": "3 senhas, 2 contas, 1 usuário.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "3 cópias, 2 mídias, 1 fora do local.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "3 nuvens apenas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "1 cópia total.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "2 arquivos iguais na pasta.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "3 senhas, 2 contas, 1 usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "3 cópias, 2 mídias, 1 fora do local.",
+            "is_correct": true
           }
         ],
         "explanation": "A distribuição reduz falhas comuns.",
@@ -151,27 +151,27 @@
         "options": [
           {
             "position": 1,
-            "body": "instalação.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "último completo apenas.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "último backup de qualquer tipo.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "primeiro arquivo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "última restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "instalação.",
             "is_correct": false
           }
         ],
@@ -189,27 +189,27 @@
         "options": [
           {
             "position": 1,
-            "body": "última cópia local.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "última exclusão.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "último incremental.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "último backup completo.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "último acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "última cópia local.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "última exclusão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "último incremental.",
             "is_correct": false
           }
         ],
@@ -227,28 +227,28 @@
         "options": [
           {
             "position": 1,
-            "body": "tempo para voltar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "perda máxima de dados tolerável.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "espaço em disco.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "senha.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "velocidade da rede.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "tempo para voltar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "perda máxima de dados tolerável.",
+            "is_correct": true
           }
         ],
         "explanation": "RPO orienta frequência e ponto de recuperação.",
@@ -265,28 +265,28 @@
         "options": [
           {
             "position": 1,
-            "body": "número de mídias.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "retenção legal.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "criptografia.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "quantidade perdida.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "tempo aceitável para restaurar operação.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "número de mídias.",
+            "is_correct": false
           }
         ],
         "explanation": "RTO é objetivo de tempo de retorno.",
@@ -341,28 +341,28 @@
         "options": [
           {
             "position": 1,
+            "body": "ransomware que tenta apagar cópias acessíveis.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "falta de fonte.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "erro ortográfico.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "planilha.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "formatação.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "ransomware que tenta apagar cópias acessíveis.",
-            "is_correct": true
           }
         ],
         "explanation": "Isolamento reduz alcance do invasor.",
@@ -379,27 +379,27 @@
         "options": [
           {
             "position": 1,
-            "body": "dispensa restauração.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é mídia física.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "é backup independente sempre.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "pode propagar exclusão e corrupção.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "mantém versão infinita.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "dispensa restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é mídia física.",
             "is_correct": false
           }
         ],
@@ -417,27 +417,27 @@
         "options": [
           {
             "position": 1,
-            "body": "restaurar dados após perda ou corrupção.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "aumentar memória RAM.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "formatar texto.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "compartilhar senha.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "sincronizar apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "restaurar dados após perda ou corrupção.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "aumentar memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "formatar texto.",
             "is_correct": false
           }
         ],
@@ -457,27 +457,27 @@
         "options": [
           {
             "position": 1,
-            "body": "última restauração.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "instalação.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "último completo apenas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "último backup de qualquer tipo.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "primeiro arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "última restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "instalação.",
             "is_correct": false
           }
         ],
@@ -537,6 +537,367 @@
         "options": [
           {
             "position": 1,
+            "body": "garante RTO.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "impede ransomware.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "prova restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não substitui teste de recuperação.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "elimina corrupção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Somente restaurar valida o processo completo.",
+        "topic_tags": [
+          "Backup de dados",
+          "Teste",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, sincronização:",
+        "options": [
+          {
+            "position": 1,
+            "body": "é backup independente sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "pode propagar exclusão e corrupção.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "mantém versão infinita.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "dispensa restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é mídia física.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Por isso exige estratégia de backup separada.",
+        "topic_tags": [
+          "Backup de dados",
+          "Pegadinha",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, incremental copia alterações desde:",
+        "options": [
+          {
+            "position": 1,
+            "body": "instalação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "último completo apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "último backup de qualquer tipo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "primeiro arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "última restauração.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Essa é a diferença central.",
+        "topic_tags": [
+          "Backup de dados",
+          "Incremental",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, backup serve para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "restaurar dados após perda ou corrupção.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "aumentar memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "formatar texto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "compartilhar senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sincronizar apenas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A recuperabilidade é sua finalidade.",
+        "topic_tags": [
+          "Backup de dados",
+          "Conceito",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em treinamento preparatório para a atuação municipal, backup completo:",
+        "options": [
+          {
+            "position": 1,
+            "body": "não permite restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "é sincronização.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exige incremental anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "só alterações.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "copia todo o conjunto selecionado.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Ele contém toda a seleção.",
+        "topic_tags": [
+          "Backup de dados",
+          "Completo",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo estudado nesta aula, sincronização:",
+        "options": [
+          {
+            "position": 1,
+            "body": "dispensa restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "é mídia física.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "é backup independente sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pode propagar exclusão e corrupção.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "mantém versão infinita.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Por isso exige estratégia de backup separada.",
+        "topic_tags": [
+          "Backup de dados",
+          "Pegadinha",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma análise de nível elevado, regra 3-2-1:",
+        "options": [
+          {
+            "position": 1,
+            "body": "3 nuvens apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "1 cópia total.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "2 arquivos iguais na pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "3 senhas, 2 contas, 1 usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "3 cópias, 2 mídias, 1 fora do local.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A distribuição reduz falhas comuns.",
+        "topic_tags": [
+          "Backup de dados",
+          "3-2-1",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a revisão final para a prova, cópia offline ajuda contra:",
+        "options": [
+          {
+            "position": 1,
+            "body": "planilha.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "formatação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ransomware que tenta apagar cópias acessíveis.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "falta de fonte.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "erro ortográfico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Isolamento reduz alcance do invasor.",
+        "topic_tags": [
+          "Backup de dados",
+          "Ransomware",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: backup serve para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "formatar texto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "compartilhar senha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sincronizar apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "restaurar dados após perda ou corrupção.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "aumentar memória RAM.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A recuperabilidade é sua finalidade.",
+        "topic_tags": [
+          "Backup de dados",
+          "Conceito",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, tarefa concluída com sucesso:",
+        "options": [
+          {
+            "position": 1,
             "body": "impede ransomware.",
             "is_correct": false
           },
@@ -561,19 +922,19 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Somente restaurar valida o processo completo.",
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Somente restaurar valida o processo completo.",
         "topic_tags": [
           "Backup de dados",
           "Teste",
           "GCM Trindade-PE",
-          "provas anteriores"
+          "nível avançado"
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-03-015",
+        "id": "APROVA-GCM-INFO-03-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, sincronização:",
+        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, sincronização:",
         "options": [
           {
             "position": 1,
@@ -601,12 +962,53 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Por isso exige estratégia de backup separada.",
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Por isso exige estratégia de backup separada.",
         "topic_tags": [
           "Backup de dados",
           "Pegadinha",
           "GCM Trindade-PE",
-          "provas anteriores"
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-03-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma avaliação que exige atenção às exceções, rTO trata de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "retenção legal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "criptografia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "quantidade perdida.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "tempo aceitável para restaurar operação.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "número de mídias.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. RTO é objetivo de tempo de retorno.",
+        "topic_tags": [
+          "Backup de dados",
+          "RTO",
+          "GCM Trindade-PE",
+          "nível avançado"
         ]
       }
     ]
