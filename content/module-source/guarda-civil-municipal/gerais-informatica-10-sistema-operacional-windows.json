@@ -33,17 +33,17 @@
         "options": [
           {
             "position": 1,
-            "body": "bloqueia usuário.",
+            "body": "bloqueia a sessão do usuário até que a senha seja digitada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "reinicia.",
+            "body": "reinicia imediatamente o computador sem salvar o trabalho.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "fecha aplicativo.",
+            "body": "fecha completamente o aplicativo, encerrando o processo em execução.",
             "is_correct": false
           },
           {
@@ -53,7 +53,7 @@
           },
           {
             "position": 5,
-            "body": "apaga arquivo.",
+            "body": "apaga o arquivo que estava sendo editado naquele momento.",
             "is_correct": false
           }
         ],
@@ -147,7 +147,7 @@
         "options": [
           {
             "position": 1,
-            "body": "remove origem.",
+            "body": "remove o arquivo original assim que a cópia é concluída.",
             "is_correct": false
           },
           {
@@ -157,17 +157,17 @@
           },
           {
             "position": 3,
-            "body": "sempre envia à Lixeira.",
+            "body": "sempre envia o arquivo original para a Lixeira automaticamente.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "troca extensão.",
+            "body": "troca automaticamente a extensão do arquivo copiado.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "fecha janela.",
+            "body": "fecha a janela do Explorador de Arquivos ao concluir a cópia.",
             "is_correct": false
           }
         ],
@@ -223,12 +223,12 @@
         "options": [
           {
             "position": 1,
-            "body": "criptografar sempre.",
+            "body": "criptografar automaticamente todos os arquivos abertos.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "formatar papel.",
+            "body": "formatar o tamanho do papel usado na impressora padrão.",
             "is_correct": false
           },
           {
@@ -238,12 +238,12 @@
           },
           {
             "position": 4,
-            "body": "editar firmware.",
+            "body": "editar diretamente o firmware da placa-mãe do computador.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "criar domínio.",
+            "body": "criar um novo domínio de rede para a máquina local.",
             "is_correct": false
           }
         ],
@@ -261,7 +261,7 @@
         "options": [
           {
             "position": 1,
-            "body": "reinicia.",
+            "body": "reinicia imediatamente o computador sem salvar o trabalho.",
             "is_correct": false
           },
           {
@@ -299,7 +299,7 @@
         "options": [
           {
             "position": 1,
-            "body": "copiar.",
+            "body": "copiar o item selecionado para a área de transferência.",
             "is_correct": false
           },
           {
@@ -309,17 +309,17 @@
           },
           {
             "position": 3,
-            "body": "renomear.",
+            "body": "renomear o arquivo selecionado no Explorador de Arquivos.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "abrir propriedades.",
+            "body": "abrir a janela de propriedades do arquivo selecionado.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "desfazer.",
+            "body": "desfazer a última ação realizada no Explorador de Arquivos.",
             "is_correct": false
           }
         ],
@@ -342,22 +342,22 @@
           },
           {
             "position": 2,
-            "body": "Somente com SSD.",
+            "body": "Somente em computadores equipados com unidade SSD.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Se houver rede.",
+            "body": "Apenas quando o computador está conectado a uma rede.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Sempre no boot.",
+            "body": "Sempre que o uso elevado ocorre durante a inicialização.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Sim.",
+            "body": "Sim, pois todo processo que consome CPU é necessariamente malicioso.",
             "is_correct": false
           }
         ],
@@ -375,22 +375,22 @@
         "options": [
           {
             "position": 1,
-            "body": "Só navegadores.",
+            "body": "Apenas quando se trata de navegadores de internet.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sem senha.",
+            "body": "Somente em contas configuradas sem senha de acesso.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Se offline.",
+            "body": "Apenas quando o computador está desconectado da internet.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Sim.",
+            "body": "Sim, pois todo processo que consome CPU é necessariamente malicioso.",
             "is_correct": false
           },
           {
@@ -457,22 +457,22 @@
           },
           {
             "position": 2,
-            "body": "apaga arquivo.",
+            "body": "apaga o arquivo que estava sendo editado naquele momento.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "bloqueia usuário.",
+            "body": "bloqueia a sessão do usuário até que a senha seja digitada.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "reinicia.",
+            "body": "reinicia imediatamente o computador sem salvar o trabalho.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "fecha aplicativo.",
+            "body": "fecha completamente o aplicativo, encerrando o processo em execução.",
             "is_correct": false
           }
         ],
@@ -492,17 +492,17 @@
         "options": [
           {
             "position": 1,
-            "body": "troca extensão.",
+            "body": "troca automaticamente a extensão do arquivo copiado.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "fecha janela.",
+            "body": "fecha a janela do Explorador de Arquivos ao concluir a cópia.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "remove origem.",
+            "body": "remove o arquivo original assim que a cópia é concluída.",
             "is_correct": false
           },
           {
@@ -512,7 +512,7 @@
           },
           {
             "position": 5,
-            "body": "sempre envia à Lixeira.",
+            "body": "sempre envia o arquivo original para a Lixeira automaticamente.",
             "is_correct": false
           }
         ],
@@ -532,22 +532,22 @@
         "options": [
           {
             "position": 1,
-            "body": "editar firmware.",
+            "body": "editar diretamente o firmware da placa-mãe do computador.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "criar domínio.",
+            "body": "criar um novo domínio de rede para a máquina local.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "criptografar sempre.",
+            "body": "criptografar automaticamente todos os arquivos abertos.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "formatar papel.",
+            "body": "formatar o tamanho do papel usado na impressora padrão.",
             "is_correct": false
           },
           {
@@ -572,12 +572,12 @@
         "options": [
           {
             "position": 1,
-            "body": "desfazer.",
+            "body": "desfazer a última ação realizada no Explorador de Arquivos.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "copiar.",
+            "body": "copiar o item selecionado para a área de transferência.",
             "is_correct": false
           },
           {
@@ -587,12 +587,12 @@
           },
           {
             "position": 4,
-            "body": "renomear.",
+            "body": "renomear o arquivo selecionado no Explorador de Arquivos.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "abrir propriedades.",
+            "body": "abrir a janela de propriedades do arquivo selecionado.",
             "is_correct": false
           }
         ],
@@ -612,17 +612,17 @@
         "options": [
           {
             "position": 1,
-            "body": "Se houver rede.",
+            "body": "Apenas quando o computador está conectado a uma rede.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sempre no boot.",
+            "body": "Sempre que o uso elevado ocorre durante a inicialização.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Sim.",
+            "body": "Sim, pois todo processo que consome CPU é necessariamente malicioso.",
             "is_correct": false
           },
           {
@@ -632,7 +632,7 @@
           },
           {
             "position": 5,
-            "body": "Somente com SSD.",
+            "body": "Somente em computadores equipados com unidade SSD.",
             "is_correct": false
           }
         ],
@@ -653,7 +653,7 @@
         "options": [
           {
             "position": 1,
-            "body": "Sim.",
+            "body": "Sim, pois todo processo que consome CPU é necessariamente malicioso.",
             "is_correct": false
           },
           {
@@ -663,17 +663,17 @@
           },
           {
             "position": 3,
-            "body": "Só navegadores.",
+            "body": "Apenas quando se trata de navegadores de internet.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Sem senha.",
+            "body": "Somente em contas configuradas sem senha de acesso.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Se offline.",
+            "body": "Apenas quando o computador está desconectado da internet.",
             "is_correct": false
           }
         ],
@@ -699,22 +699,22 @@
           },
           {
             "position": 2,
-            "body": "renomear.",
+            "body": "renomear o arquivo selecionado no Explorador de Arquivos.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "abrir propriedades.",
+            "body": "abrir a janela de propriedades do arquivo selecionado.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "desfazer.",
+            "body": "desfazer a última ação realizada no Explorador de Arquivos.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "copiar.",
+            "body": "copiar o item selecionado para a área de transferência.",
             "is_correct": false
           }
         ],
@@ -735,12 +735,12 @@
         "options": [
           {
             "position": 1,
-            "body": "desfazer.",
+            "body": "desfazer a última ação realizada no Explorador de Arquivos.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "copiar.",
+            "body": "copiar o item selecionado para a área de transferência.",
             "is_correct": false
           },
           {
@@ -750,12 +750,12 @@
           },
           {
             "position": 4,
-            "body": "renomear.",
+            "body": "renomear o arquivo selecionado no Explorador de Arquivos.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "abrir propriedades.",
+            "body": "abrir a janela de propriedades do arquivo selecionado.",
             "is_correct": false
           }
         ],
@@ -777,22 +777,22 @@
         "options": [
           {
             "position": 1,
-            "body": "Somente com SSD.",
+            "body": "Somente em computadores equipados com unidade SSD.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Se houver rede.",
+            "body": "Apenas quando o computador está conectado a uma rede.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Sempre no boot.",
+            "body": "Sempre que o uso elevado ocorre durante a inicialização.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Sim.",
+            "body": "Sim, pois todo processo que consome CPU é necessariamente malicioso.",
             "is_correct": false
           },
           {
@@ -818,17 +818,17 @@
         "options": [
           {
             "position": 1,
-            "body": "Sem senha.",
+            "body": "Somente em contas configuradas sem senha de acesso.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Se offline.",
+            "body": "Apenas quando o computador está desconectado da internet.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Sim.",
+            "body": "Sim, pois todo processo que consome CPU é necessariamente malicioso.",
             "is_correct": false
           },
           {
@@ -838,7 +838,7 @@
           },
           {
             "position": 5,
-            "body": "Só navegadores.",
+            "body": "Apenas quando se trata de navegadores de internet.",
             "is_correct": false
           }
         ],
@@ -859,12 +859,12 @@
         "options": [
           {
             "position": 1,
-            "body": "desfazer.",
+            "body": "desfazer a última ação realizada no Explorador de Arquivos.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "copiar.",
+            "body": "copiar o item selecionado para a área de transferência.",
             "is_correct": false
           },
           {
@@ -874,12 +874,12 @@
           },
           {
             "position": 4,
-            "body": "renomear.",
+            "body": "renomear o arquivo selecionado no Explorador de Arquivos.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "abrir propriedades.",
+            "body": "abrir a janela de propriedades do arquivo selecionado.",
             "is_correct": false
           }
         ],
@@ -900,7 +900,7 @@
         "options": [
           {
             "position": 1,
-            "body": "copiar.",
+            "body": "copiar o item selecionado para a área de transferência.",
             "is_correct": false
           },
           {
@@ -910,17 +910,17 @@
           },
           {
             "position": 3,
-            "body": "renomear.",
+            "body": "renomear o arquivo selecionado no Explorador de Arquivos.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "abrir propriedades.",
+            "body": "abrir a janela de propriedades do arquivo selecionado.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "desfazer.",
+            "body": "desfazer a última ação realizada no Explorador de Arquivos.",
             "is_correct": false
           }
         ],
@@ -947,22 +947,22 @@
           },
           {
             "position": 2,
-            "body": "Somente com SSD.",
+            "body": "Somente em computadores equipados com unidade SSD.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Se houver rede.",
+            "body": "Apenas quando o computador está conectado a uma rede.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Sempre no boot.",
+            "body": "Sempre que o uso elevado ocorre durante a inicialização.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Sim.",
+            "body": "Sim, pois todo processo que consome CPU é necessariamente malicioso.",
             "is_correct": false
           }
         ],
@@ -983,22 +983,22 @@
         "options": [
           {
             "position": 1,
-            "body": "Só navegadores.",
+            "body": "Apenas quando se trata de navegadores de internet.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sem senha.",
+            "body": "Somente em contas configuradas sem senha de acesso.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Se offline.",
+            "body": "Apenas quando o computador está desconectado da internet.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Sim.",
+            "body": "Sim, pois todo processo que consome CPU é necessariamente malicioso.",
             "is_correct": false
           },
           {

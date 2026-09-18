@@ -37,7 +37,7 @@
         "options": [
           {
             "position": 1,
-            "body": "sincronizar apenas.",
+            "body": "sincronizar apenas os arquivos entre pastas diferentes.",
             "is_correct": false
           },
           {
@@ -47,17 +47,17 @@
           },
           {
             "position": 3,
-            "body": "aumentar memória RAM.",
+            "body": "aumentar a quantidade de memória RAM disponível no equipamento.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "formatar texto.",
+            "body": "aplicar formatação de texto ao conteúdo dos documentos.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "compartilhar senha.",
+            "body": "compartilhar a senha de acesso com outros usuários.",
             "is_correct": false
           }
         ],
@@ -151,12 +151,12 @@
         "options": [
           {
             "position": 1,
-            "body": "instalação.",
+            "body": "o momento da instalação inicial do sistema operacional.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "último completo apenas.",
+            "body": "apenas o último backup do tipo completo, ignorando os demais.",
             "is_correct": false
           },
           {
@@ -166,12 +166,12 @@
           },
           {
             "position": 4,
-            "body": "primeiro arquivo.",
+            "body": "o primeiro arquivo criado na pasta de origem.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "última restauração.",
+            "body": "a data da última restauração realizada pelo usuário.",
             "is_correct": false
           }
         ],
@@ -227,22 +227,22 @@
         "options": [
           {
             "position": 1,
-            "body": "espaço em disco.",
+            "body": "espaço em disco ocupado pelas cópias armazenadas.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "senha.",
+            "body": "senha usada para proteger o arquivo de backup.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "velocidade da rede.",
+            "body": "velocidade da rede utilizada para transferir os dados.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "tempo para voltar.",
+            "body": "tempo necessário para o sistema voltar a operar após falha.",
             "is_correct": false
           },
           {
@@ -303,7 +303,7 @@
         "options": [
           {
             "position": 1,
-            "body": "prova restauração.",
+            "body": "prova que os dados poderão ser restaurados sem falhas.",
             "is_correct": false
           },
           {
@@ -313,17 +313,17 @@
           },
           {
             "position": 3,
-            "body": "elimina corrupção.",
+            "body": "elimina qualquer possibilidade de corrupção futura dos dados.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "garante RTO.",
+            "body": "garante automaticamente o cumprimento do RTO definido.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "impede ransomware.",
+            "body": "impede sozinha qualquer infecção futura por ransomware.",
             "is_correct": false
           }
         ],
@@ -341,17 +341,17 @@
         "options": [
           {
             "position": 1,
-            "body": "erro ortográfico.",
+            "body": "erros ortográficos cometidos durante a digitação do texto.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "planilha.",
+            "body": "problemas de fórmula em planilhas eletrônicas.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "formatação.",
+            "body": "perda de formatação visual aplicada ao documento.",
             "is_correct": false
           },
           {
@@ -361,7 +361,7 @@
           },
           {
             "position": 5,
-            "body": "falta de fonte.",
+            "body": "indisponibilidade temporária de determinada fonte tipográfica.",
             "is_correct": false
           }
         ],
@@ -379,12 +379,12 @@
         "options": [
           {
             "position": 1,
-            "body": "é mídia física.",
+            "body": "corresponde sempre a uma mídia física conectada localmente.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "é backup independente sempre.",
+            "body": "funciona sempre como um backup totalmente independente.",
             "is_correct": false
           },
           {
@@ -394,12 +394,12 @@
           },
           {
             "position": 4,
-            "body": "mantém versão infinita.",
+            "body": "mantém um número infinito de versões anteriores do arquivo.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "dispensa restauração.",
+            "body": "dispensa completamente qualquer processo de restauração.",
             "is_correct": false
           }
         ],
@@ -417,22 +417,22 @@
         "options": [
           {
             "position": 1,
-            "body": "aumentar memória RAM.",
+            "body": "aumentar a quantidade de memória RAM disponível no equipamento.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "formatar texto.",
+            "body": "aplicar formatação de texto ao conteúdo dos documentos.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "compartilhar senha.",
+            "body": "compartilhar a senha de acesso com outros usuários.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "sincronizar apenas.",
+            "body": "sincronizar apenas os arquivos entre pastas diferentes.",
             "is_correct": false
           },
           {
@@ -457,12 +457,12 @@
         "options": [
           {
             "position": 1,
-            "body": "instalação.",
+            "body": "o momento da instalação inicial do sistema operacional.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "último completo apenas.",
+            "body": "apenas o último backup do tipo completo, ignorando os demais.",
             "is_correct": false
           },
           {
@@ -472,12 +472,12 @@
           },
           {
             "position": 4,
-            "body": "primeiro arquivo.",
+            "body": "o primeiro arquivo criado na pasta de origem.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "última restauração.",
+            "body": "a data da última restauração realizada pelo usuário.",
             "is_correct": false
           }
         ],
@@ -497,7 +497,7 @@
         "options": [
           {
             "position": 1,
-            "body": "tempo para voltar.",
+            "body": "tempo necessário para o sistema voltar a operar após falha.",
             "is_correct": false
           },
           {
@@ -507,17 +507,17 @@
           },
           {
             "position": 3,
-            "body": "espaço em disco.",
+            "body": "espaço em disco ocupado pelas cópias armazenadas.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "senha.",
+            "body": "senha usada para proteger o arquivo de backup.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "velocidade da rede.",
+            "body": "velocidade da rede utilizada para transferir os dados.",
             "is_correct": false
           }
         ],
@@ -542,22 +542,22 @@
           },
           {
             "position": 2,
-            "body": "elimina corrupção.",
+            "body": "elimina qualquer possibilidade de corrupção futura dos dados.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "garante RTO.",
+            "body": "garante automaticamente o cumprimento do RTO definido.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "impede ransomware.",
+            "body": "impede sozinha qualquer infecção futura por ransomware.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "prova restauração.",
+            "body": "prova que os dados poderão ser restaurados sem falhas.",
             "is_correct": false
           }
         ],
@@ -577,17 +577,17 @@
         "options": [
           {
             "position": 1,
-            "body": "dispensa restauração.",
+            "body": "dispensa completamente qualquer processo de restauração.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "é mídia física.",
+            "body": "corresponde sempre a uma mídia física conectada localmente.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é backup independente sempre.",
+            "body": "funciona sempre como um backup totalmente independente.",
             "is_correct": false
           },
           {
@@ -597,7 +597,7 @@
           },
           {
             "position": 5,
-            "body": "mantém versão infinita.",
+            "body": "mantém um número infinito de versões anteriores do arquivo.",
             "is_correct": false
           }
         ],
@@ -617,22 +617,22 @@
         "options": [
           {
             "position": 1,
-            "body": "elimina corrupção.",
+            "body": "elimina qualquer possibilidade de corrupção futura dos dados.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "garante RTO.",
+            "body": "garante automaticamente o cumprimento do RTO definido.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "impede ransomware.",
+            "body": "impede sozinha qualquer infecção futura por ransomware.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "prova restauração.",
+            "body": "prova que os dados poderão ser restaurados sem falhas.",
             "is_correct": false
           },
           {
@@ -663,22 +663,22 @@
           },
           {
             "position": 2,
-            "body": "elimina corrupção.",
+            "body": "elimina qualquer possibilidade de corrupção futura dos dados.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "garante RTO.",
+            "body": "garante automaticamente o cumprimento do RTO definido.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "impede ransomware.",
+            "body": "impede sozinha qualquer infecção futura por ransomware.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "prova restauração.",
+            "body": "prova que os dados poderão ser restaurados sem falhas.",
             "is_correct": false
           }
         ],
@@ -700,12 +700,12 @@
         "options": [
           {
             "position": 1,
-            "body": "planilha.",
+            "body": "problemas de fórmula em planilhas eletrônicas.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "formatação.",
+            "body": "perda de formatação visual aplicada ao documento.",
             "is_correct": false
           },
           {
@@ -715,12 +715,12 @@
           },
           {
             "position": 4,
-            "body": "falta de fonte.",
+            "body": "indisponibilidade temporária de determinada fonte tipográfica.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "erro ortográfico.",
+            "body": "erros ortográficos cometidos durante a digitação do texto.",
             "is_correct": false
           }
         ],
@@ -741,7 +741,7 @@
         "options": [
           {
             "position": 1,
-            "body": "é backup independente sempre.",
+            "body": "funciona sempre como um backup totalmente independente.",
             "is_correct": false
           },
           {
@@ -751,17 +751,17 @@
           },
           {
             "position": 3,
-            "body": "mantém versão infinita.",
+            "body": "mantém um número infinito de versões anteriores do arquivo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "dispensa restauração.",
+            "body": "dispensa completamente qualquer processo de restauração.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "é mídia física.",
+            "body": "corresponde sempre a uma mídia física conectada localmente.",
             "is_correct": false
           }
         ],
@@ -782,17 +782,17 @@
         "options": [
           {
             "position": 1,
-            "body": "dispensa restauração.",
+            "body": "dispensa completamente qualquer processo de restauração.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "é mídia física.",
+            "body": "corresponde sempre a uma mídia física conectada localmente.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é backup independente sempre.",
+            "body": "funciona sempre como um backup totalmente independente.",
             "is_correct": false
           },
           {
@@ -802,7 +802,7 @@
           },
           {
             "position": 5,
-            "body": "mantém versão infinita.",
+            "body": "mantém um número infinito de versões anteriores do arquivo.",
             "is_correct": false
           }
         ],
@@ -824,12 +824,12 @@
         "options": [
           {
             "position": 1,
-            "body": "impede ransomware.",
+            "body": "impede sozinha qualquer infecção futura por ransomware.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "prova restauração.",
+            "body": "prova que os dados poderão ser restaurados sem falhas.",
             "is_correct": false
           },
           {
@@ -839,12 +839,12 @@
           },
           {
             "position": 4,
-            "body": "elimina corrupção.",
+            "body": "elimina qualquer possibilidade de corrupção futura dos dados.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "garante RTO.",
+            "body": "garante automaticamente o cumprimento do RTO definido.",
             "is_correct": false
           }
         ],
@@ -865,17 +865,17 @@
         "options": [
           {
             "position": 1,
-            "body": "garante RTO.",
+            "body": "garante automaticamente o cumprimento do RTO definido.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "impede ransomware.",
+            "body": "impede sozinha qualquer infecção futura por ransomware.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "prova restauração.",
+            "body": "prova que os dados poderão ser restaurados sem falhas.",
             "is_correct": false
           },
           {
@@ -885,7 +885,7 @@
           },
           {
             "position": 5,
-            "body": "elimina corrupção.",
+            "body": "elimina qualquer possibilidade de corrupção futura dos dados.",
             "is_correct": false
           }
         ],
@@ -907,7 +907,7 @@
         "options": [
           {
             "position": 1,
-            "body": "formatação.",
+            "body": "perda de formatação visual aplicada ao documento.",
             "is_correct": false
           },
           {
@@ -917,17 +917,17 @@
           },
           {
             "position": 3,
-            "body": "falta de fonte.",
+            "body": "indisponibilidade temporária de determinada fonte tipográfica.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "erro ortográfico.",
+            "body": "erros ortográficos cometidos durante a digitação do texto.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "planilha.",
+            "body": "problemas de fórmula em planilhas eletrônicas.",
             "is_correct": false
           }
         ],
@@ -948,22 +948,22 @@
         "options": [
           {
             "position": 1,
-            "body": "mantém versão infinita.",
+            "body": "mantém um número infinito de versões anteriores do arquivo.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "dispensa restauração.",
+            "body": "dispensa completamente qualquer processo de restauração.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é mídia física.",
+            "body": "corresponde sempre a uma mídia física conectada localmente.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "é backup independente sempre.",
+            "body": "funciona sempre como um backup totalmente independente.",
             "is_correct": false
           },
           {

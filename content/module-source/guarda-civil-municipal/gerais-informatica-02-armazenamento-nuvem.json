@@ -33,12 +33,12 @@
         "options": [
           {
             "position": 1,
-            "body": "compactar.",
+            "body": "compactar o arquivo antes de qualquer outra operação.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "trazer da nuvem.",
+            "body": "trazer um arquivo já existente na nuvem para o computador.",
             "is_correct": false
           },
           {
@@ -48,12 +48,12 @@
           },
           {
             "position": 4,
-            "body": "apagar local.",
+            "body": "apagar a cópia local do arquivo enviado anteriormente.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "imprimir.",
+            "body": "enviar o arquivo diretamente para a fila de impressão.",
             "is_correct": false
           }
         ],
@@ -147,7 +147,7 @@
         "options": [
           {
             "position": 1,
-            "body": "ocupa sempre espaço completo.",
+            "body": "ocupa sempre o espaço completo do arquivo no disco local.",
             "is_correct": false
           },
           {
@@ -157,17 +157,17 @@
           },
           {
             "position": 3,
-            "body": "é backup offline.",
+            "body": "corresponde a uma cópia de segurança guardada fora da nuvem.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "não aparece no explorador.",
+            "body": "fica invisível no Explorador de Arquivos até ser baixado.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "não pode ser baixado.",
+            "body": "nunca pode ser baixado, mesmo havendo conexão disponível.",
             "is_correct": false
           }
         ],
@@ -223,22 +223,22 @@
         "options": [
           {
             "position": 1,
-            "body": "exige conta específica sempre.",
+            "body": "exige sempre login em uma conta específica cadastrada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "não pode vazar.",
+            "body": "impede totalmente que o link seja repassado a terceiros.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "expira obrigatoriamente.",
+            "body": "expira automaticamente após um curto período fixo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "é mais restrito.",
+            "body": "restringe o acesso apenas a usuários previamente autorizados.",
             "is_correct": false
           },
           {
@@ -299,17 +299,17 @@
         "options": [
           {
             "position": 1,
-            "body": "elimina exclusão.",
+            "body": "elimina totalmente o risco de qualquer exclusão futura.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "é armazenamento local.",
+            "body": "funciona apenas como armazenamento local, sem depender da nuvem.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "substitui todo backup.",
+            "body": "substitui completamente a necessidade de backup externo.",
             "is_correct": false
           },
           {
@@ -319,7 +319,7 @@
           },
           {
             "position": 5,
-            "body": "impede invasão.",
+            "body": "impede sozinho qualquer tentativa de acesso não autorizado.",
             "is_correct": false
           }
         ],
@@ -337,12 +337,12 @@
         "options": [
           {
             "position": 1,
-            "body": "apagar vírus.",
+            "body": "apagar automaticamente arquivos infectados por vírus.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "aumentar sincronização.",
+            "body": "aumentar a velocidade de sincronização entre dispositivos.",
             "is_correct": false
           },
           {
@@ -352,12 +352,12 @@
           },
           {
             "position": 4,
-            "body": "ativar MFA.",
+            "body": "ativar automaticamente a autenticação multifator da conta.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "criar backup.",
+            "body": "criar um novo backup completo dos arquivos armazenados.",
             "is_correct": false
           }
         ],
@@ -380,22 +380,22 @@
           },
           {
             "position": 2,
-            "body": "substitui senha.",
+            "body": "substitui totalmente a necessidade de qualquer senha de acesso configurada na conta.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "garante backup.",
+            "body": "garante sozinha a existência de cópias de segurança atualizadas.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "torna link privado.",
+            "body": "torna qualquer link compartilhado automaticamente privado.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "impede todo erro humano.",
+            "body": "impede totalmente erros humanos no compartilhamento de arquivos.",
             "is_correct": false
           }
         ],
@@ -413,17 +413,17 @@
         "options": [
           {
             "position": 1,
-            "body": "imprimir.",
+            "body": "enviar o arquivo diretamente para a fila de impressão.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "compactar.",
+            "body": "compactar o arquivo antes de qualquer outra operação.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "trazer da nuvem.",
+            "body": "trazer um arquivo já existente na nuvem para o computador.",
             "is_correct": false
           },
           {
@@ -433,7 +433,7 @@
           },
           {
             "position": 5,
-            "body": "apagar local.",
+            "body": "apagar a cópia local do arquivo enviado anteriormente.",
             "is_correct": false
           }
         ],
@@ -453,7 +453,7 @@
         "options": [
           {
             "position": 1,
-            "body": "ocupa sempre espaço completo.",
+            "body": "ocupa sempre o espaço completo do arquivo no disco local.",
             "is_correct": false
           },
           {
@@ -463,17 +463,17 @@
           },
           {
             "position": 3,
-            "body": "é backup offline.",
+            "body": "corresponde a uma cópia de segurança guardada fora da nuvem.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "não aparece no explorador.",
+            "body": "fica invisível no Explorador de Arquivos até ser baixado.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "não pode ser baixado.",
+            "body": "nunca pode ser baixado, mesmo havendo conexão disponível.",
             "is_correct": false
           }
         ],
@@ -493,22 +493,22 @@
         "options": [
           {
             "position": 1,
-            "body": "exige conta específica sempre.",
+            "body": "exige sempre login em uma conta específica cadastrada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "não pode vazar.",
+            "body": "impede totalmente que o link seja repassado a terceiros.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "expira obrigatoriamente.",
+            "body": "expira automaticamente após um curto período fixo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "é mais restrito.",
+            "body": "restringe o acesso apenas a usuários previamente autorizados.",
             "is_correct": false
           },
           {
@@ -538,22 +538,22 @@
           },
           {
             "position": 2,
-            "body": "impede invasão.",
+            "body": "impede sozinho qualquer tentativa de acesso não autorizado.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "elimina exclusão.",
+            "body": "elimina totalmente o risco de qualquer exclusão futura.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "é armazenamento local.",
+            "body": "funciona apenas como armazenamento local, sem depender da nuvem.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "substitui todo backup.",
+            "body": "substitui completamente a necessidade de backup externo.",
             "is_correct": false
           }
         ],
@@ -573,12 +573,12 @@
         "options": [
           {
             "position": 1,
-            "body": "torna link privado.",
+            "body": "torna qualquer link compartilhado automaticamente privado.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "impede todo erro humano.",
+            "body": "impede totalmente erros humanos no compartilhamento de arquivos.",
             "is_correct": false
           },
           {
@@ -588,12 +588,12 @@
           },
           {
             "position": 4,
-            "body": "substitui senha.",
+            "body": "substitui totalmente a necessidade de qualquer senha de acesso configurada na conta.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "garante backup.",
+            "body": "garante sozinha a existência de cópias de segurança atualizadas.",
             "is_correct": false
           }
         ],
@@ -613,7 +613,7 @@
         "options": [
           {
             "position": 1,
-            "body": "substitui todo backup.",
+            "body": "substitui completamente a necessidade de backup externo.",
             "is_correct": false
           },
           {
@@ -623,17 +623,17 @@
           },
           {
             "position": 3,
-            "body": "impede invasão.",
+            "body": "impede sozinho qualquer tentativa de acesso não autorizado.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "elimina exclusão.",
+            "body": "elimina totalmente o risco de qualquer exclusão futura.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "é armazenamento local.",
+            "body": "funciona apenas como armazenamento local, sem depender da nuvem.",
             "is_correct": false
           }
         ],
@@ -654,12 +654,12 @@
         "options": [
           {
             "position": 1,
-            "body": "apagar vírus.",
+            "body": "apagar automaticamente arquivos infectados por vírus.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "aumentar sincronização.",
+            "body": "aumentar a velocidade de sincronização entre dispositivos.",
             "is_correct": false
           },
           {
@@ -669,12 +669,12 @@
           },
           {
             "position": 4,
-            "body": "ativar MFA.",
+            "body": "ativar automaticamente a autenticação multifator da conta.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "criar backup.",
+            "body": "criar um novo backup completo dos arquivos armazenados.",
             "is_correct": false
           }
         ],
@@ -695,17 +695,17 @@
         "options": [
           {
             "position": 1,
-            "body": "garante backup.",
+            "body": "garante sozinha a existência de cópias de segurança atualizadas.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "torna link privado.",
+            "body": "torna qualquer link compartilhado automaticamente privado.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "impede todo erro humano.",
+            "body": "impede totalmente erros humanos no compartilhamento de arquivos.",
             "is_correct": false
           },
           {
@@ -715,7 +715,7 @@
           },
           {
             "position": 5,
-            "body": "substitui senha.",
+            "body": "substitui totalmente a necessidade de qualquer senha de acesso configurada na conta.",
             "is_correct": false
           }
         ],
@@ -736,22 +736,22 @@
         "options": [
           {
             "position": 1,
-            "body": "impede invasão.",
+            "body": "impede sozinho qualquer tentativa de acesso não autorizado.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "elimina exclusão.",
+            "body": "elimina totalmente o risco de qualquer exclusão futura.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é armazenamento local.",
+            "body": "funciona apenas como armazenamento local, sem depender da nuvem.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "substitui todo backup.",
+            "body": "substitui completamente a necessidade de backup externo.",
             "is_correct": false
           },
           {
@@ -783,22 +783,22 @@
           },
           {
             "position": 2,
-            "body": "substitui senha.",
+            "body": "substitui totalmente a necessidade de qualquer senha de acesso configurada na conta.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "garante backup.",
+            "body": "garante sozinha a existência de cópias de segurança atualizadas.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "torna link privado.",
+            "body": "torna qualquer link compartilhado automaticamente privado.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "impede todo erro humano.",
+            "body": "impede totalmente erros humanos no compartilhamento de arquivos.",
             "is_correct": false
           }
         ],
@@ -820,12 +820,12 @@
         "options": [
           {
             "position": 1,
-            "body": "é armazenamento local.",
+            "body": "funciona apenas como armazenamento local, sem depender da nuvem.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "substitui todo backup.",
+            "body": "substitui completamente a necessidade de backup externo.",
             "is_correct": false
           },
           {
@@ -835,12 +835,12 @@
           },
           {
             "position": 4,
-            "body": "impede invasão.",
+            "body": "impede sozinho qualquer tentativa de acesso não autorizado.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "elimina exclusão.",
+            "body": "elimina totalmente o risco de qualquer exclusão futura.",
             "is_correct": false
           }
         ],
@@ -861,17 +861,17 @@
         "options": [
           {
             "position": 1,
-            "body": "criar backup.",
+            "body": "criar um novo backup completo dos arquivos armazenados.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "apagar vírus.",
+            "body": "apagar automaticamente arquivos infectados por vírus.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "aumentar sincronização.",
+            "body": "aumentar a velocidade de sincronização entre dispositivos.",
             "is_correct": false
           },
           {
@@ -881,7 +881,7 @@
           },
           {
             "position": 5,
-            "body": "ativar MFA.",
+            "body": "ativar automaticamente a autenticação multifator da conta.",
             "is_correct": false
           }
         ],
@@ -902,7 +902,7 @@
         "options": [
           {
             "position": 1,
-            "body": "impede todo erro humano.",
+            "body": "impede totalmente erros humanos no compartilhamento de arquivos.",
             "is_correct": false
           },
           {
@@ -912,17 +912,17 @@
           },
           {
             "position": 3,
-            "body": "substitui senha.",
+            "body": "substitui totalmente a necessidade de qualquer senha de acesso configurada na conta.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "garante backup.",
+            "body": "garante sozinha a existência de cópias de segurança atualizadas.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "torna link privado.",
+            "body": "torna qualquer link compartilhado automaticamente privado.",
             "is_correct": false
           }
         ],
@@ -948,22 +948,22 @@
           },
           {
             "position": 2,
-            "body": "impede invasão.",
+            "body": "impede sozinho qualquer tentativa de acesso não autorizado.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "elimina exclusão.",
+            "body": "elimina totalmente o risco de qualquer exclusão futura.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "é armazenamento local.",
+            "body": "funciona apenas como armazenamento local, sem depender da nuvem.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "substitui todo backup.",
+            "body": "substitui completamente a necessidade de backup externo.",
             "is_correct": false
           }
         ],

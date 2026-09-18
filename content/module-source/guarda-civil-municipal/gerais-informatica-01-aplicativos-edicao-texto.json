@@ -33,12 +33,12 @@
         "options": [
           {
             "position": 1,
-            "body": "recortar.",
+            "body": "recortar o trecho selecionado e movê-lo para a área de transferência.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "apenas fechar.",
+            "body": "fechar o arquivo atual sem gravar nenhuma alteração feita.",
             "is_correct": false
           },
           {
@@ -48,12 +48,12 @@
           },
           {
             "position": 4,
-            "body": "imprimir.",
+            "body": "enviar o conteúdo diretamente para a impressora configurada como padrão.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "desfazer.",
+            "body": "reverter a última ação realizada no documento em edição.",
             "is_correct": false
           }
         ],
@@ -223,7 +223,7 @@
         "options": [
           {
             "position": 1,
-            "body": "sempre altera texto.",
+            "body": "sempre altera o texto principal do documento automaticamente.",
             "is_correct": false
           },
           {
@@ -233,17 +233,17 @@
           },
           {
             "position": 3,
-            "body": "aceita revisão.",
+            "body": "aceita ou rejeita alterações registradas pelo controle de revisão.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "substitui arquivo.",
+            "body": "substitui o arquivo original por uma nova versão salva.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "é quebra de página.",
+            "body": "é um recurso de paginação que inicia uma nova página.",
             "is_correct": false
           }
         ],
@@ -299,17 +299,17 @@
         "options": [
           {
             "position": 1,
-            "body": "remove estilos apenas.",
+            "body": "remove apenas a formatação de estilo aplicada ao trecho.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "só busca imagens.",
+            "body": "localiza somente imagens inseridas no documento, ignorando texto.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "não funciona.",
+            "body": "não localiza nenhuma ocorrência mesmo quando o termo existe no texto.",
             "is_correct": false
           },
           {
@@ -319,7 +319,7 @@
           },
           {
             "position": 5,
-            "body": "sempre fecha arquivo.",
+            "body": "fecha automaticamente o arquivo assim que a busca termina.",
             "is_correct": false
           }
         ],
@@ -337,12 +337,12 @@
         "options": [
           {
             "position": 1,
-            "body": "colar linhas.",
+            "body": "colar linhas copiadas de outra parte do texto.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "vários espaços.",
+            "body": "inserir vários espaços em sequência até empurrar o texto.",
             "is_correct": false
           },
           {
@@ -352,12 +352,12 @@
           },
           {
             "position": 4,
-            "body": "muitos Enter.",
+            "body": "pressionar Enter repetidas vezes até o texto descer.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "aumentar fonte.",
+            "body": "aumentar bastante o tamanho da fonte do parágrafo atual.",
             "is_correct": false
           }
         ],
@@ -375,22 +375,22 @@
         "options": [
           {
             "position": 1,
-            "body": "exclui documento.",
+            "body": "exclui definitivamente o documento com todo o histórico.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "exporta.",
+            "body": "exporta automaticamente o arquivo para um formato de leitura.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "remove comentários sempre.",
+            "body": "remove permanentemente todos os comentários inseridos.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "aceita alterações.",
+            "body": "aceita de forma definitiva todas as alterações marcadas.",
             "is_correct": false
           },
           {
@@ -413,12 +413,12 @@
         "options": [
           {
             "position": 1,
-            "body": "recortar.",
+            "body": "recortar o trecho selecionado e movê-lo para a área de transferência.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "apenas fechar.",
+            "body": "fechar o arquivo atual sem gravar nenhuma alteração feita.",
             "is_correct": false
           },
           {
@@ -428,12 +428,12 @@
           },
           {
             "position": 4,
-            "body": "imprimir.",
+            "body": "enviar o conteúdo diretamente para a impressora configurada como padrão.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "desfazer.",
+            "body": "reverter a última ação realizada no documento em edição.",
             "is_correct": false
           }
         ],
@@ -493,17 +493,17 @@
         "options": [
           {
             "position": 1,
-            "body": "substitui arquivo.",
+            "body": "substitui o arquivo original por uma nova versão salva.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "é quebra de página.",
+            "body": "é um recurso de paginação que inicia uma nova página.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "sempre altera texto.",
+            "body": "sempre altera o texto principal do documento automaticamente.",
             "is_correct": false
           },
           {
@@ -513,7 +513,7 @@
           },
           {
             "position": 5,
-            "body": "aceita revisão.",
+            "body": "aceita ou rejeita alterações registradas pelo controle de revisão.",
             "is_correct": false
           }
         ],
@@ -538,22 +538,22 @@
           },
           {
             "position": 2,
-            "body": "sempre fecha arquivo.",
+            "body": "fecha automaticamente o arquivo assim que a busca termina.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "remove estilos apenas.",
+            "body": "remove apenas a formatação de estilo aplicada ao trecho.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "só busca imagens.",
+            "body": "localiza somente imagens inseridas no documento, ignorando texto.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "não funciona.",
+            "body": "não localiza nenhuma ocorrência mesmo quando o termo existe no texto.",
             "is_correct": false
           }
         ],
@@ -573,22 +573,22 @@
         "options": [
           {
             "position": 1,
-            "body": "exclui documento.",
+            "body": "exclui definitivamente o documento com todo o histórico.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "exporta.",
+            "body": "exporta automaticamente o arquivo para um formato de leitura.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "remove comentários sempre.",
+            "body": "remove permanentemente todos os comentários inseridos.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "aceita alterações.",
+            "body": "aceita de forma definitiva todas as alterações marcadas.",
             "is_correct": false
           },
           {
@@ -613,7 +613,7 @@
         "options": [
           {
             "position": 1,
-            "body": "não funciona.",
+            "body": "não localiza nenhuma ocorrência mesmo quando o termo existe no texto.",
             "is_correct": false
           },
           {
@@ -623,17 +623,17 @@
           },
           {
             "position": 3,
-            "body": "sempre fecha arquivo.",
+            "body": "fecha automaticamente o arquivo assim que a busca termina.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "remove estilos apenas.",
+            "body": "remove apenas a formatação de estilo aplicada ao trecho.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "só busca imagens.",
+            "body": "localiza somente imagens inseridas no documento, ignorando texto.",
             "is_correct": false
           }
         ],
@@ -659,22 +659,22 @@
           },
           {
             "position": 2,
-            "body": "muitos Enter.",
+            "body": "pressionar Enter repetidas vezes até o texto descer.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "aumentar fonte.",
+            "body": "aumentar bastante o tamanho da fonte do parágrafo atual.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "colar linhas.",
+            "body": "colar linhas copiadas de outra parte do texto.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "vários espaços.",
+            "body": "inserir vários espaços em sequência até empurrar o texto.",
             "is_correct": false
           }
         ],
@@ -695,12 +695,12 @@
         "options": [
           {
             "position": 1,
-            "body": "remove comentários sempre.",
+            "body": "remove permanentemente todos os comentários inseridos.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "aceita alterações.",
+            "body": "aceita de forma definitiva todas as alterações marcadas.",
             "is_correct": false
           },
           {
@@ -710,12 +710,12 @@
           },
           {
             "position": 4,
-            "body": "exclui documento.",
+            "body": "exclui definitivamente o documento com todo o histórico.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "exporta.",
+            "body": "exporta automaticamente o arquivo para um formato de leitura.",
             "is_correct": false
           }
         ],
@@ -736,22 +736,22 @@
         "options": [
           {
             "position": 1,
-            "body": "sempre fecha arquivo.",
+            "body": "fecha automaticamente o arquivo assim que a busca termina.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "remove estilos apenas.",
+            "body": "remove apenas a formatação de estilo aplicada ao trecho.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "só busca imagens.",
+            "body": "localiza somente imagens inseridas no documento, ignorando texto.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "não funciona.",
+            "body": "não localiza nenhuma ocorrência mesmo quando o termo existe no texto.",
             "is_correct": false
           },
           {
@@ -778,17 +778,17 @@
         "options": [
           {
             "position": 1,
-            "body": "exporta.",
+            "body": "exporta automaticamente o arquivo para um formato de leitura.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "remove comentários sempre.",
+            "body": "remove permanentemente todos os comentários inseridos.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "aceita alterações.",
+            "body": "aceita de forma definitiva todas as alterações marcadas.",
             "is_correct": false
           },
           {
@@ -798,7 +798,7 @@
           },
           {
             "position": 5,
-            "body": "exclui documento.",
+            "body": "exclui definitivamente o documento com todo o histórico.",
             "is_correct": false
           }
         ],
@@ -820,7 +820,7 @@
         "options": [
           {
             "position": 1,
-            "body": "não funciona.",
+            "body": "não localiza nenhuma ocorrência mesmo quando o termo existe no texto.",
             "is_correct": false
           },
           {
@@ -830,17 +830,17 @@
           },
           {
             "position": 3,
-            "body": "sempre fecha arquivo.",
+            "body": "fecha automaticamente o arquivo assim que a busca termina.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "remove estilos apenas.",
+            "body": "remove apenas a formatação de estilo aplicada ao trecho.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "só busca imagens.",
+            "body": "localiza somente imagens inseridas no documento, ignorando texto.",
             "is_correct": false
           }
         ],
@@ -861,12 +861,12 @@
         "options": [
           {
             "position": 1,
-            "body": "colar linhas.",
+            "body": "colar linhas copiadas de outra parte do texto.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "vários espaços.",
+            "body": "inserir vários espaços em sequência até empurrar o texto.",
             "is_correct": false
           },
           {
@@ -876,12 +876,12 @@
           },
           {
             "position": 4,
-            "body": "muitos Enter.",
+            "body": "pressionar Enter repetidas vezes até o texto descer.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "aumentar fonte.",
+            "body": "aumentar bastante o tamanho da fonte do parágrafo atual.",
             "is_correct": false
           }
         ],
@@ -902,17 +902,17 @@
         "options": [
           {
             "position": 1,
-            "body": "exporta.",
+            "body": "exporta automaticamente o arquivo para um formato de leitura.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "remove comentários sempre.",
+            "body": "remove permanentemente todos os comentários inseridos.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "aceita alterações.",
+            "body": "aceita de forma definitiva todas as alterações marcadas.",
             "is_correct": false
           },
           {
@@ -922,7 +922,7 @@
           },
           {
             "position": 5,
-            "body": "exclui documento.",
+            "body": "exclui definitivamente o documento com todo o histórico.",
             "is_correct": false
           }
         ],
@@ -948,22 +948,22 @@
           },
           {
             "position": 2,
-            "body": "sempre fecha arquivo.",
+            "body": "fecha automaticamente o arquivo assim que a busca termina.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "remove estilos apenas.",
+            "body": "remove apenas a formatação de estilo aplicada ao trecho.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "só busca imagens.",
+            "body": "localiza somente imagens inseridas no documento, ignorando texto.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "não funciona.",
+            "body": "não localiza nenhuma ocorrência mesmo quando o termo existe no texto.",
             "is_correct": false
           }
         ],
@@ -985,22 +985,22 @@
         "options": [
           {
             "position": 1,
-            "body": "imprimir.",
+            "body": "enviar o conteúdo diretamente para a impressora configurada como padrão.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "desfazer.",
+            "body": "reverter a última ação realizada no documento em edição.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "recortar.",
+            "body": "recortar o trecho selecionado e movê-lo para a área de transferência.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "apenas fechar.",
+            "body": "fechar o arquivo atual sem gravar nenhuma alteração feita.",
             "is_correct": false
           },
           {

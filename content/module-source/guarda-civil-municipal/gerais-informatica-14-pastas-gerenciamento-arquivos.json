@@ -109,7 +109,7 @@
         "options": [
           {
             "position": 1,
-            "body": "compacta.",
+            "body": "compacta automaticamente todos os arquivos em um único ZIP.",
             "is_correct": false
           },
           {
@@ -223,7 +223,7 @@
         "options": [
           {
             "position": 1,
-            "body": "apaga os demais.",
+            "body": "apaga os arquivos que não se encaixam no critério escolhido.",
             "is_correct": false
           },
           {
@@ -233,17 +233,17 @@
           },
           {
             "position": 3,
-            "body": "move pastas.",
+            "body": "move as pastas selecionadas para um novo local no disco.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "altera conteúdo.",
+            "body": "altera o conteúdo interno de cada arquivo listado.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "compacta.",
+            "body": "compacta automaticamente todos os arquivos em um único ZIP.",
             "is_correct": false
           }
         ],
@@ -304,22 +304,22 @@
           },
           {
             "position": 2,
-            "body": "formata unidade.",
+            "body": "formata toda a unidade onde o atalho estava salvo.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "move alvo.",
+            "body": "move o arquivo alvo do atalho para outra pasta.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "limpa Lixeira.",
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "exclui o alvo.",
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
             "is_correct": false
           }
         ],
@@ -337,22 +337,22 @@
         "options": [
           {
             "position": 1,
-            "body": "mouse.",
+            "body": "o modelo de mouse conectado ao computador no momento.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "impressora.",
+            "body": "a impressora configurada como padrão no sistema.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "assunto.",
+            "body": "o assunto atribuído manualmente ao arquivo pelo usuário.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "nome.",
+            "body": "o comprimento do nome escolhido para o arquivo.",
             "is_correct": false
           },
           {
@@ -375,12 +375,12 @@
         "options": [
           {
             "position": 1,
-            "body": "Em atalhos.",
+            "body": "Apenas quando aplicado diretamente a atalhos do sistema.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sim.",
+            "body": "Sim, pois oculta o arquivo de qualquer tentativa de acesso.",
             "is_correct": false
           },
           {
@@ -390,12 +390,12 @@
           },
           {
             "position": 4,
-            "body": "Só em ZIP.",
+            "body": "Somente quando o arquivo está compactado em formato ZIP.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Se usar extensão.",
+            "body": "Apenas quando a extensão do arquivo está visível.",
             "is_correct": false
           }
         ],
@@ -531,12 +531,12 @@
         "options": [
           {
             "position": 1,
-            "body": "compacta.",
+            "body": "compacta automaticamente todos os arquivos em um único ZIP.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "apaga os demais.",
+            "body": "apaga os arquivos que não se encaixam no critério escolhido.",
             "is_correct": false
           },
           {
@@ -546,12 +546,12 @@
           },
           {
             "position": 4,
-            "body": "move pastas.",
+            "body": "move as pastas selecionadas para um novo local no disco.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "altera conteúdo.",
+            "body": "altera o conteúdo interno de cada arquivo listado.",
             "is_correct": false
           }
         ],
@@ -571,17 +571,17 @@
         "options": [
           {
             "position": 1,
-            "body": "move alvo.",
+            "body": "move o arquivo alvo do atalho para outra pasta.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "limpa Lixeira.",
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "exclui o alvo.",
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
             "is_correct": false
           },
           {
@@ -591,7 +591,7 @@
           },
           {
             "position": 5,
-            "body": "formata unidade.",
+            "body": "formata toda a unidade onde o atalho estava salvo.",
             "is_correct": false
           }
         ],
@@ -616,22 +616,22 @@
           },
           {
             "position": 2,
-            "body": "Só em ZIP.",
+            "body": "Somente quando o arquivo está compactado em formato ZIP.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Se usar extensão.",
+            "body": "Apenas quando a extensão do arquivo está visível.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Em atalhos.",
+            "body": "Apenas quando aplicado diretamente a atalhos do sistema.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Sim.",
+            "body": "Sim, pois oculta o arquivo de qualquer tentativa de acesso.",
             "is_correct": false
           }
         ],
@@ -652,7 +652,7 @@
         "options": [
           {
             "position": 1,
-            "body": "exclui o alvo.",
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
             "is_correct": false
           },
           {
@@ -662,17 +662,17 @@
           },
           {
             "position": 3,
-            "body": "formata unidade.",
+            "body": "formata toda a unidade onde o atalho estava salvo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "move alvo.",
+            "body": "move o arquivo alvo do atalho para outra pasta.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "limpa Lixeira.",
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
             "is_correct": false
           }
         ],
@@ -693,22 +693,22 @@
         "options": [
           {
             "position": 1,
-            "body": "mouse.",
+            "body": "o modelo de mouse conectado ao computador no momento.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "impressora.",
+            "body": "a impressora configurada como padrão no sistema.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "assunto.",
+            "body": "o assunto atribuído manualmente ao arquivo pelo usuário.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "nome.",
+            "body": "o comprimento do nome escolhido para o arquivo.",
             "is_correct": false
           },
           {
@@ -734,17 +734,17 @@
         "options": [
           {
             "position": 1,
-            "body": "move alvo.",
+            "body": "move o arquivo alvo do atalho para outra pasta.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "limpa Lixeira.",
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "exclui o alvo.",
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
             "is_correct": false
           },
           {
@@ -754,7 +754,7 @@
           },
           {
             "position": 5,
-            "body": "formata unidade.",
+            "body": "formata toda a unidade onde o atalho estava salvo.",
             "is_correct": false
           }
         ],
@@ -776,12 +776,12 @@
         "options": [
           {
             "position": 1,
-            "body": "Em atalhos.",
+            "body": "Apenas quando aplicado diretamente a atalhos do sistema.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sim.",
+            "body": "Sim, pois oculta o arquivo de qualquer tentativa de acesso.",
             "is_correct": false
           },
           {
@@ -791,12 +791,12 @@
           },
           {
             "position": 4,
-            "body": "Só em ZIP.",
+            "body": "Somente quando o arquivo está compactado em formato ZIP.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Se usar extensão.",
+            "body": "Apenas quando a extensão do arquivo está visível.",
             "is_correct": false
           }
         ],
@@ -817,17 +817,17 @@
         "options": [
           {
             "position": 1,
-            "body": "move alvo.",
+            "body": "move o arquivo alvo do atalho para outra pasta.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "limpa Lixeira.",
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "exclui o alvo.",
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
             "is_correct": false
           },
           {
@@ -837,7 +837,7 @@
           },
           {
             "position": 5,
-            "body": "formata unidade.",
+            "body": "formata toda a unidade onde o atalho estava salvo.",
             "is_correct": false
           }
         ],
@@ -858,7 +858,7 @@
         "options": [
           {
             "position": 1,
-            "body": "nome.",
+            "body": "o comprimento do nome escolhido para o arquivo.",
             "is_correct": false
           },
           {
@@ -868,17 +868,17 @@
           },
           {
             "position": 3,
-            "body": "mouse.",
+            "body": "o modelo de mouse conectado ao computador no momento.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "impressora.",
+            "body": "a impressora configurada como padrão no sistema.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "assunto.",
+            "body": "o assunto atribuído manualmente ao arquivo pelo usuário.",
             "is_correct": false
           }
         ],
@@ -899,22 +899,22 @@
         "options": [
           {
             "position": 1,
-            "body": "formata unidade.",
+            "body": "formata toda a unidade onde o atalho estava salvo.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "move alvo.",
+            "body": "move o arquivo alvo do atalho para outra pasta.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "limpa Lixeira.",
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "exclui o alvo.",
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
             "is_correct": false
           },
           {
@@ -941,12 +941,12 @@
         "options": [
           {
             "position": 1,
-            "body": "Em atalhos.",
+            "body": "Apenas quando aplicado diretamente a atalhos do sistema.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sim.",
+            "body": "Sim, pois oculta o arquivo de qualquer tentativa de acesso.",
             "is_correct": false
           },
           {
@@ -956,12 +956,12 @@
           },
           {
             "position": 4,
-            "body": "Só em ZIP.",
+            "body": "Somente quando o arquivo está compactado em formato ZIP.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Se usar extensão.",
+            "body": "Apenas quando a extensão do arquivo está visível.",
             "is_correct": false
           }
         ],
@@ -987,22 +987,22 @@
           },
           {
             "position": 2,
-            "body": "formata unidade.",
+            "body": "formata toda a unidade onde o atalho estava salvo.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "move alvo.",
+            "body": "move o arquivo alvo do atalho para outra pasta.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "limpa Lixeira.",
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "exclui o alvo.",
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
             "is_correct": false
           }
         ],

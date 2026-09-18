@@ -151,17 +151,17 @@
         "options": [
           {
             "position": 1,
-            "body": "a senha.",
+            "body": "a senha cadastrada previamente pelo usuário no sistema.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "o IP.",
+            "body": "o endereço IP de origem da conexão realizada.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "quem alega ser.",
+            "body": "quem o usuário alega ser no momento do login, sem verificar permissões.",
             "is_correct": false
           },
           {
@@ -171,7 +171,7 @@
           },
           {
             "position": 5,
-            "body": "a velocidade.",
+            "body": "a velocidade de resposta do servidor durante o acesso.",
             "is_correct": false
           }
         ],
@@ -227,7 +227,7 @@
         "options": [
           {
             "position": 1,
-            "body": "admin para todos.",
+            "body": "conceder privilégio de administrador para todos os usuários.",
             "is_correct": false
           },
           {
@@ -237,17 +237,17 @@
           },
           {
             "position": 3,
-            "body": "senha compartilhada.",
+            "body": "usar uma única senha compartilhada entre toda a equipe.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "sem revisão.",
+            "body": "manter os acessos concedidos sem qualquer revisão periódica.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "permissão eterna.",
+            "body": "manter permissões concedidas indefinidamente, sem expiração.",
             "is_correct": false
           }
         ],
@@ -308,22 +308,22 @@
           },
           {
             "position": 2,
-            "body": "Sempre com PDF.",
+            "body": "Sempre que o documento assinado estiver em formato PDF.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Se houver backup.",
+            "body": "Apenas quando existe backup do documento assinado.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Se usar firewall.",
+            "body": "Somente quando a rede também possui firewall ativo.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Sim.",
+            "body": "Sim, pois assinar digitalmente já criptografa todo o conteúdo.",
             "is_correct": false
           }
         ],
@@ -341,22 +341,22 @@
         "options": [
           {
             "position": 1,
-            "body": "Só em malware.",
+            "body": "Apenas quando o contexto envolve algum tipo de malware.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Se houver risco zero.",
+            "body": "Somente em ambientes onde o risco calculado é zero.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "No e-mail.",
+            "body": "Apenas em situações relacionadas ao uso de e-mail.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Sim.",
+            "body": "Sim, pois assinar digitalmente já criptografa todo o conteúdo.",
             "is_correct": false
           },
           {
@@ -379,17 +379,17 @@
         "options": [
           {
             "position": 1,
-            "body": "ignorar.",
+            "body": "ignorar o alerta até que outro colaborador confirme o problema.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "desativar backup.",
+            "body": "desativar imediatamente todas as rotinas de backup em andamento.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "apagar evidências.",
+            "body": "apagar registros e evidências para simplificar a investigação.",
             "is_correct": false
           },
           {
@@ -399,7 +399,7 @@
           },
           {
             "position": 5,
-            "body": "publicar senha.",
+            "body": "publicar a senha comprometida em um canal interno da equipe.",
             "is_correct": false
           }
         ],
@@ -534,17 +534,17 @@
         "options": [
           {
             "position": 1,
-            "body": "a senha.",
+            "body": "a senha cadastrada previamente pelo usuário no sistema.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "o IP.",
+            "body": "o endereço IP de origem da conexão realizada.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "quem alega ser.",
+            "body": "quem o usuário alega ser no momento do login, sem verificar permissões.",
             "is_correct": false
           },
           {
@@ -554,7 +554,7 @@
           },
           {
             "position": 5,
-            "body": "a velocidade.",
+            "body": "a velocidade de resposta do servidor durante o acesso.",
             "is_correct": false
           }
         ],
@@ -574,22 +574,22 @@
         "options": [
           {
             "position": 1,
-            "body": "senha compartilhada.",
+            "body": "usar uma única senha compartilhada entre toda a equipe.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "sem revisão.",
+            "body": "manter os acessos concedidos sem qualquer revisão periódica.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "permissão eterna.",
+            "body": "manter permissões concedidas indefinidamente, sem expiração.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "admin para todos.",
+            "body": "conceder privilégio de administrador para todos os usuários.",
             "is_correct": false
           },
           {
@@ -614,12 +614,12 @@
         "options": [
           {
             "position": 1,
-            "body": "Se usar firewall.",
+            "body": "Somente quando a rede também possui firewall ativo.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sim.",
+            "body": "Sim, pois assinar digitalmente já criptografa todo o conteúdo.",
             "is_correct": false
           },
           {
@@ -629,12 +629,12 @@
           },
           {
             "position": 4,
-            "body": "Sempre com PDF.",
+            "body": "Sempre que o documento assinado estiver em formato PDF.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Se houver backup.",
+            "body": "Apenas quando existe backup do documento assinado.",
             "is_correct": false
           }
         ],
@@ -655,7 +655,7 @@
         "options": [
           {
             "position": 1,
-            "body": "Sim.",
+            "body": "Sim, pois assinar digitalmente já criptografa todo o conteúdo.",
             "is_correct": false
           },
           {
@@ -665,17 +665,17 @@
           },
           {
             "position": 3,
-            "body": "Só em malware.",
+            "body": "Apenas quando o contexto envolve algum tipo de malware.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Se houver risco zero.",
+            "body": "Somente em ambientes onde o risco calculado é zero.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "No e-mail.",
+            "body": "Apenas em situações relacionadas ao uso de e-mail.",
             "is_correct": false
           }
         ],
@@ -696,22 +696,22 @@
         "options": [
           {
             "position": 1,
-            "body": "publicar senha.",
+            "body": "publicar a senha comprometida em um canal interno da equipe.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "ignorar.",
+            "body": "ignorar o alerta até que outro colaborador confirme o problema.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "desativar backup.",
+            "body": "desativar imediatamente todas as rotinas de backup em andamento.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "apagar evidências.",
+            "body": "apagar registros e evidências para simplificar a investigação.",
             "is_correct": false
           },
           {
@@ -742,22 +742,22 @@
           },
           {
             "position": 2,
-            "body": "Sempre com PDF.",
+            "body": "Sempre que o documento assinado estiver em formato PDF.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Se houver backup.",
+            "body": "Apenas quando existe backup do documento assinado.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Se usar firewall.",
+            "body": "Somente quando a rede também possui firewall ativo.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Sim.",
+            "body": "Sim, pois assinar digitalmente já criptografa todo o conteúdo.",
             "is_correct": false
           }
         ],
@@ -778,17 +778,17 @@
         "options": [
           {
             "position": 1,
-            "body": "Se houver risco zero.",
+            "body": "Somente em ambientes onde o risco calculado é zero.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "No e-mail.",
+            "body": "Apenas em situações relacionadas ao uso de e-mail.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Sim.",
+            "body": "Sim, pois assinar digitalmente já criptografa todo o conteúdo.",
             "is_correct": false
           },
           {
@@ -798,7 +798,7 @@
           },
           {
             "position": 5,
-            "body": "Só em malware.",
+            "body": "Apenas quando o contexto envolve algum tipo de malware.",
             "is_correct": false
           }
         ],
@@ -819,12 +819,12 @@
         "options": [
           {
             "position": 1,
-            "body": "desativar backup.",
+            "body": "desativar imediatamente todas as rotinas de backup em andamento.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "apagar evidências.",
+            "body": "apagar registros e evidências para simplificar a investigação.",
             "is_correct": false
           },
           {
@@ -834,12 +834,12 @@
           },
           {
             "position": 4,
-            "body": "publicar senha.",
+            "body": "publicar a senha comprometida em um canal interno da equipe.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "ignorar.",
+            "body": "ignorar o alerta até que outro colaborador confirme o problema.",
             "is_correct": false
           }
         ],
@@ -865,22 +865,22 @@
           },
           {
             "position": 2,
-            "body": "Sempre com PDF.",
+            "body": "Sempre que o documento assinado estiver em formato PDF.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Se houver backup.",
+            "body": "Apenas quando existe backup do documento assinado.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Se usar firewall.",
+            "body": "Somente quando a rede também possui firewall ativo.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Sim.",
+            "body": "Sim, pois assinar digitalmente já criptografa todo o conteúdo.",
             "is_correct": false
           }
         ],
@@ -901,22 +901,22 @@
         "options": [
           {
             "position": 1,
-            "body": "Só em malware.",
+            "body": "Apenas quando o contexto envolve algum tipo de malware.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Se houver risco zero.",
+            "body": "Somente em ambientes onde o risco calculado é zero.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "No e-mail.",
+            "body": "Apenas em situações relacionadas ao uso de e-mail.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Sim.",
+            "body": "Sim, pois assinar digitalmente já criptografa todo o conteúdo.",
             "is_correct": false
           },
           {
@@ -942,7 +942,7 @@
         "options": [
           {
             "position": 1,
-            "body": "apagar evidências.",
+            "body": "apagar registros e evidências para simplificar a investigação.",
             "is_correct": false
           },
           {
@@ -952,17 +952,17 @@
           },
           {
             "position": 3,
-            "body": "publicar senha.",
+            "body": "publicar a senha comprometida em um canal interno da equipe.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "ignorar.",
+            "body": "ignorar o alerta até que outro colaborador confirme o problema.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "desativar backup.",
+            "body": "desativar imediatamente todas as rotinas de backup em andamento.",
             "is_correct": false
           }
         ],
@@ -983,17 +983,17 @@
         "options": [
           {
             "position": 1,
-            "body": "Se houver backup.",
+            "body": "Apenas quando existe backup do documento assinado.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Se usar firewall.",
+            "body": "Somente quando a rede também possui firewall ativo.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Sim.",
+            "body": "Sim, pois assinar digitalmente já criptografa todo o conteúdo.",
             "is_correct": false
           },
           {
@@ -1003,7 +1003,7 @@
           },
           {
             "position": 5,
-            "body": "Sempre com PDF.",
+            "body": "Sempre que o documento assinado estiver em formato PDF.",
             "is_correct": false
           }
         ],

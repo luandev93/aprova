@@ -375,17 +375,17 @@
         "options": [
           {
             "position": 1,
-            "body": "Sempre no Excel.",
+            "body": "Sempre no Excel, pois outros programas não oferecem esse recurso.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Se houver gráfico.",
+            "body": "Apenas quando a planilha contém gráficos incorporados.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Sim.",
+            "body": "Sim, pois proteger a planilha sempre cifra o arquivo inteiro.",
             "is_correct": false
           },
           {
@@ -395,7 +395,7 @@
           },
           {
             "position": 5,
-            "body": "Só com filtro.",
+            "body": "Somente quando há um filtro de dados ativo na planilha.",
             "is_correct": false
           }
         ],
@@ -452,22 +452,22 @@
         "options": [
           {
             "position": 1,
-            "body": "ÍNDICE e CORRESP não podem ser usados juntos na mesma fórmula.",
+            "body": "ÍNDICE e CORRESP não podem ser usados juntos na mesma fórmula, sendo necessário optar isoladamente por apenas um desses dois recursos combinados.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "PROCV é mais flexível que ÍNDICE e CORRESP para buscas bidimensionais.",
+            "body": "PROCV é mais flexível que ÍNDICE e CORRESP para buscas bidimensionais, dispensando qualquer necessidade de combinar essas duas funções distintas.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "ÍNDICE e CORRESP só funcionam em planilhas sem cabeçalho.",
+            "body": "ÍNDICE e CORRESP só funcionam corretamente em planilhas sem cabeçalho, falhando sempre que existir uma linha de título fixada na primeira linha.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "PROCV sempre localiza valores à esquerda da coluna de busca.",
+            "body": "PROCV sempre localiza valores à esquerda da coluna de busca, mesmo quando utilizado em conjunto com outras funções auxiliares de pesquisa disponíveis.",
             "is_correct": false
           },
           {
@@ -611,22 +611,22 @@
         "options": [
           {
             "position": 1,
-            "body": "Só com filtro.",
+            "body": "Somente quando há um filtro de dados ativo na planilha.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sempre no Excel.",
+            "body": "Sempre no Excel, pois outros programas não oferecem esse recurso.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Se houver gráfico.",
+            "body": "Apenas quando a planilha contém gráficos incorporados.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Sim.",
+            "body": "Sim, pois proteger a planilha sempre cifra o arquivo inteiro.",
             "is_correct": false
           },
           {
@@ -734,7 +734,7 @@
         "options": [
           {
             "position": 1,
-            "body": "PROCV sempre localiza valores à esquerda da coluna de busca.",
+            "body": "PROCV sempre localiza valores à esquerda da coluna de busca, mesmo quando utilizado em conjunto com outras funções auxiliares de pesquisa disponíveis.",
             "is_correct": false
           },
           {
@@ -744,17 +744,17 @@
           },
           {
             "position": 3,
-            "body": "ÍNDICE e CORRESP não podem ser usados juntos na mesma fórmula.",
+            "body": "ÍNDICE e CORRESP não podem ser usados juntos na mesma fórmula, sendo necessário optar isoladamente por apenas um desses dois recursos combinados.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "PROCV é mais flexível que ÍNDICE e CORRESP para buscas bidimensionais.",
+            "body": "PROCV é mais flexível que ÍNDICE e CORRESP para buscas bidimensionais, dispensando qualquer necessidade de combinar essas duas funções distintas.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "ÍNDICE e CORRESP só funcionam em planilhas sem cabeçalho.",
+            "body": "ÍNDICE e CORRESP só funcionam corretamente em planilhas sem cabeçalho, falhando sempre que existir uma linha de título fixada na primeira linha.",
             "is_correct": false
           }
         ],
@@ -781,22 +781,22 @@
           },
           {
             "position": 2,
-            "body": "Só com filtro.",
+            "body": "Somente quando há um filtro de dados ativo na planilha.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Sempre no Excel.",
+            "body": "Sempre no Excel, pois outros programas não oferecem esse recurso.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Se houver gráfico.",
+            "body": "Apenas quando a planilha contém gráficos incorporados.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Sim.",
+            "body": "Sim, pois proteger a planilha sempre cifra o arquivo inteiro.",
             "is_correct": false
           }
         ],
@@ -899,17 +899,17 @@
         "options": [
           {
             "position": 1,
-            "body": "PROCV é mais flexível que ÍNDICE e CORRESP para buscas bidimensionais.",
+            "body": "PROCV é mais flexível que ÍNDICE e CORRESP para buscas bidimensionais, dispensando qualquer necessidade de combinar essas duas funções distintas.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "ÍNDICE e CORRESP só funcionam em planilhas sem cabeçalho.",
+            "body": "ÍNDICE e CORRESP só funcionam corretamente em planilhas sem cabeçalho, falhando sempre que existir uma linha de título fixada na primeira linha.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "PROCV sempre localiza valores à esquerda da coluna de busca.",
+            "body": "PROCV sempre localiza valores à esquerda da coluna de busca, mesmo quando utilizado em conjunto com outras funções auxiliares de pesquisa disponíveis.",
             "is_correct": false
           },
           {
@@ -919,7 +919,7 @@
           },
           {
             "position": 5,
-            "body": "ÍNDICE e CORRESP não podem ser usados juntos na mesma fórmula.",
+            "body": "ÍNDICE e CORRESP não podem ser usados juntos na mesma fórmula, sendo necessário optar isoladamente por apenas um desses dois recursos combinados.",
             "is_correct": false
           }
         ],
@@ -941,12 +941,12 @@
         "options": [
           {
             "position": 1,
-            "body": "Se houver gráfico.",
+            "body": "Apenas quando a planilha contém gráficos incorporados.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sim.",
+            "body": "Sim, pois proteger a planilha sempre cifra o arquivo inteiro.",
             "is_correct": false
           },
           {
@@ -956,12 +956,12 @@
           },
           {
             "position": 4,
-            "body": "Só com filtro.",
+            "body": "Somente quando há um filtro de dados ativo na planilha.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Sempre no Excel.",
+            "body": "Sempre no Excel, pois outros programas não oferecem esse recurso.",
             "is_correct": false
           }
         ],

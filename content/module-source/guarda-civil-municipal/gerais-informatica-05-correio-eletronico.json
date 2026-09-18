@@ -33,17 +33,17 @@
         "options": [
           {
             "position": 1,
-            "body": "anexar arquivo.",
+            "body": "anexar arquivos adicionais diretamente ao corpo da mensagem.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "criar senha.",
+            "body": "criar uma senha de proteção para abrir a mensagem enviada.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "expor todos.",
+            "body": "expor o endereço de todos os destinatários na mesma mensagem.",
             "is_correct": false
           },
           {
@@ -53,7 +53,7 @@
           },
           {
             "position": 5,
-            "body": "apagar mensagem.",
+            "body": "apagar definitivamente a mensagem da caixa de entrada.",
             "is_correct": false
           }
         ],
@@ -223,12 +223,12 @@
         "options": [
           {
             "position": 1,
-            "body": "POP3.",
+            "body": "configuração prévia do protocolo POP3 no cliente de e-mail.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "confiança cega.",
+            "body": "confiança cega no remetente, sem qualquer verificação adicional.",
             "is_correct": false
           },
           {
@@ -238,12 +238,12 @@
           },
           {
             "position": 4,
-            "body": "senha no assunto.",
+            "body": "inclusão da senha do arquivo diretamente no assunto da mensagem.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Cco obrigatório.",
+            "body": "uso obrigatório do campo Cco para todos os destinatários do link.",
             "is_correct": false
           }
         ],
@@ -304,22 +304,22 @@
           },
           {
             "position": 2,
-            "body": "substitui MFA.",
+            "body": "substitui totalmente a necessidade de autenticação multifator.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "elimina spam.",
+            "body": "elimina completamente o recebimento de mensagens de spam.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "é anexo.",
+            "body": "corresponde a um tipo de arquivo anexado à mensagem.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "impede encaminhamento.",
+            "body": "impede totalmente que a mensagem seja encaminhada a terceiros.",
             "is_correct": false
           }
         ],
@@ -375,17 +375,17 @@
         "options": [
           {
             "position": 1,
-            "body": "desativar MFA.",
+            "body": "desativar a autenticação multifator para agilizar a resposta.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "encaminhar a todos.",
+            "body": "encaminhar a mensagem imediatamente a todos os contatos da lista.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "clicar logo.",
+            "body": "clicar rapidamente no link informado antes de verificar a origem.",
             "is_correct": false
           },
           {
@@ -395,7 +395,7 @@
           },
           {
             "position": 5,
-            "body": "responder com senha.",
+            "body": "responder diretamente informando login e senha solicitados.",
             "is_correct": false
           }
         ],
@@ -413,12 +413,12 @@
         "options": [
           {
             "position": 1,
-            "body": "criar senha.",
+            "body": "criar uma senha de proteção para abrir a mensagem enviada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "expor todos.",
+            "body": "expor o endereço de todos os destinatários na mesma mensagem.",
             "is_correct": false
           },
           {
@@ -428,12 +428,12 @@
           },
           {
             "position": 4,
-            "body": "apagar mensagem.",
+            "body": "apagar definitivamente a mensagem da caixa de entrada.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "anexar arquivo.",
+            "body": "anexar arquivos adicionais diretamente ao corpo da mensagem.",
             "is_correct": false
           }
         ],
@@ -498,22 +498,22 @@
           },
           {
             "position": 2,
-            "body": "senha no assunto.",
+            "body": "inclusão da senha do arquivo diretamente no assunto da mensagem.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Cco obrigatório.",
+            "body": "uso obrigatório do campo Cco para todos os destinatários do link.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "POP3.",
+            "body": "configuração prévia do protocolo POP3 no cliente de e-mail.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "confiança cega.",
+            "body": "confiança cega no remetente, sem qualquer verificação adicional.",
             "is_correct": false
           }
         ],
@@ -533,22 +533,22 @@
         "options": [
           {
             "position": 1,
-            "body": "substitui MFA.",
+            "body": "substitui totalmente a necessidade de autenticação multifator.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "elimina spam.",
+            "body": "elimina completamente o recebimento de mensagens de spam.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é anexo.",
+            "body": "corresponde a um tipo de arquivo anexado à mensagem.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "impede encaminhamento.",
+            "body": "impede totalmente que a mensagem seja encaminhada a terceiros.",
             "is_correct": false
           },
           {
@@ -573,7 +573,7 @@
         "options": [
           {
             "position": 1,
-            "body": "clicar logo.",
+            "body": "clicar rapidamente no link informado antes de verificar a origem.",
             "is_correct": false
           },
           {
@@ -583,17 +583,17 @@
           },
           {
             "position": 3,
-            "body": "responder com senha.",
+            "body": "responder diretamente informando login e senha solicitados.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "desativar MFA.",
+            "body": "desativar a autenticação multifator para agilizar a resposta.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "encaminhar a todos.",
+            "body": "encaminhar a mensagem imediatamente a todos os contatos da lista.",
             "is_correct": false
           }
         ],
@@ -613,22 +613,22 @@
         "options": [
           {
             "position": 1,
-            "body": "substitui MFA.",
+            "body": "substitui totalmente a necessidade de autenticação multifator.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "elimina spam.",
+            "body": "elimina completamente o recebimento de mensagens de spam.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é anexo.",
+            "body": "corresponde a um tipo de arquivo anexado à mensagem.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "impede encaminhamento.",
+            "body": "impede totalmente que a mensagem seja encaminhada a terceiros.",
             "is_correct": false
           },
           {
@@ -695,7 +695,7 @@
         "options": [
           {
             "position": 1,
-            "body": "clicar logo.",
+            "body": "clicar rapidamente no link informado antes de verificar a origem.",
             "is_correct": false
           },
           {
@@ -705,17 +705,17 @@
           },
           {
             "position": 3,
-            "body": "responder com senha.",
+            "body": "responder diretamente informando login e senha solicitados.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "desativar MFA.",
+            "body": "desativar a autenticação multifator para agilizar a resposta.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "encaminhar a todos.",
+            "body": "encaminhar a mensagem imediatamente a todos os contatos da lista.",
             "is_correct": false
           }
         ],
@@ -736,12 +736,12 @@
         "options": [
           {
             "position": 1,
-            "body": "é anexo.",
+            "body": "corresponde a um tipo de arquivo anexado à mensagem.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "impede encaminhamento.",
+            "body": "impede totalmente que a mensagem seja encaminhada a terceiros.",
             "is_correct": false
           },
           {
@@ -751,12 +751,12 @@
           },
           {
             "position": 4,
-            "body": "substitui MFA.",
+            "body": "substitui totalmente a necessidade de autenticação multifator.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "elimina spam.",
+            "body": "elimina completamente o recebimento de mensagens de spam.",
             "is_correct": false
           }
         ],
@@ -778,17 +778,17 @@
         "options": [
           {
             "position": 1,
-            "body": "desativar MFA.",
+            "body": "desativar a autenticação multifator para agilizar a resposta.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "encaminhar a todos.",
+            "body": "encaminhar a mensagem imediatamente a todos os contatos da lista.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "clicar logo.",
+            "body": "clicar rapidamente no link informado antes de verificar a origem.",
             "is_correct": false
           },
           {
@@ -798,7 +798,7 @@
           },
           {
             "position": 5,
-            "body": "responder com senha.",
+            "body": "responder diretamente informando login e senha solicitados.",
             "is_correct": false
           }
         ],
@@ -825,22 +825,22 @@
           },
           {
             "position": 2,
-            "body": "substitui MFA.",
+            "body": "substitui totalmente a necessidade de autenticação multifator.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "elimina spam.",
+            "body": "elimina completamente o recebimento de mensagens de spam.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "é anexo.",
+            "body": "corresponde a um tipo de arquivo anexado à mensagem.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "impede encaminhamento.",
+            "body": "impede totalmente que a mensagem seja encaminhada a terceiros.",
             "is_correct": false
           }
         ],
@@ -902,7 +902,7 @@
         "options": [
           {
             "position": 1,
-            "body": "clicar logo.",
+            "body": "clicar rapidamente no link informado antes de verificar a origem.",
             "is_correct": false
           },
           {
@@ -912,17 +912,17 @@
           },
           {
             "position": 3,
-            "body": "responder com senha.",
+            "body": "responder diretamente informando login e senha solicitados.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "desativar MFA.",
+            "body": "desativar a autenticação multifator para agilizar a resposta.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "encaminhar a todos.",
+            "body": "encaminhar a mensagem imediatamente a todos os contatos da lista.",
             "is_correct": false
           }
         ],
@@ -943,17 +943,17 @@
         "options": [
           {
             "position": 1,
-            "body": "elimina spam.",
+            "body": "elimina completamente o recebimento de mensagens de spam.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "é anexo.",
+            "body": "corresponde a um tipo de arquivo anexado à mensagem.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "impede encaminhamento.",
+            "body": "impede totalmente que a mensagem seja encaminhada a terceiros.",
             "is_correct": false
           },
           {
@@ -963,7 +963,7 @@
           },
           {
             "position": 5,
-            "body": "substitui MFA.",
+            "body": "substitui totalmente a necessidade de autenticação multifator.",
             "is_correct": false
           }
         ],
@@ -985,12 +985,12 @@
         "options": [
           {
             "position": 1,
-            "body": "criar senha.",
+            "body": "criar uma senha de proteção para abrir a mensagem enviada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "expor todos.",
+            "body": "expor o endereço de todos os destinatários na mesma mensagem.",
             "is_correct": false
           },
           {
@@ -1000,12 +1000,12 @@
           },
           {
             "position": 4,
-            "body": "apagar mensagem.",
+            "body": "apagar definitivamente a mensagem da caixa de entrada.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "anexar arquivo.",
+            "body": "anexar arquivos adicionais diretamente ao corpo da mensagem.",
             "is_correct": false
           }
         ],
