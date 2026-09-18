@@ -771,7 +771,7 @@ func computeMockExamResult(ctx context.Context, pool *pgxpool.Pool, examID uuid.
 	rows, err := pool.Query(ctx, `
 		SELECT meq.subject_id, s.title, COUNT(*),
 			COUNT(*) FILTER (WHERE latest.is_correct = true),
-			COUNT(*) FILTER (WHERE q.is_active = true AND latest.is_correct = false)
+			COUNT(*) FILTER (WHERE latest.is_correct = false)
 		FROM mock_exam_questions meq
 		JOIN subjects s ON s.id = meq.subject_id
 		LEFT JOIN LATERAL (
