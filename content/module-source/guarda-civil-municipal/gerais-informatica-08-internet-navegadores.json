@@ -33,28 +33,28 @@
         "options": [
           {
             "position": 1,
-            "body": "um sistema de arquivos.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "sinônimo de todo hardware.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "um serviço que funciona sobre a Internet.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "um antivírus.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "um periférico.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "um sistema de arquivos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "sinônimo de todo hardware.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "um serviço que funciona sobre a Internet.",
+            "is_correct": true
           }
         ],
         "explanation": "A Internet suporta vários serviços, inclusive a Web.",
@@ -71,28 +71,28 @@
         "options": [
           {
             "position": 1,
-            "body": "vírus em texto.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "RAM em disco.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "e-mail em impressão.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "arquivos em PDF.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "nomes de domínio em endereços IP.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "vírus em texto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "RAM em disco.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "e-mail em impressão.",
+            "is_correct": false
           }
         ],
         "explanation": "Essa resolução permite localizar serviços.",
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "um endereço IP.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "um cabo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "sempre buscador.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "aplicativo que acessa e interpreta páginas.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "um protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "um endereço IP.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "um cabo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sempre buscador.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "CPU.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "identificador de sessão e preferências.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "monitor.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "driver físico.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "papel.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "identificador de sessão e preferências.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "monitor.",
             "is_correct": false
           }
         ],
@@ -261,28 +261,28 @@
         "options": [
           {
             "position": 1,
+            "body": "reduz rastros locais, mas não oculta tudo da rede e sites.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "elimina malware.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "é VPN.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "desativa DNS.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "garante anonimato.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "reduz rastros locais, mas não oculta tudo da rede e sites.",
-            "is_correct": true
           }
         ],
         "explanation": "Seu escopo principal é local.",
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Se estiver em aba anônima.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Se não usar cookie.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Sim.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Não; prova proteção do canal e identidade certificada do domínio.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Somente em buscadores.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se estiver em aba anônima.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se não usar cookie.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apaga todo cookie necessariamente.",
+            "body": "apaga DNS global.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "apaga todo cookie necessariamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "não equivale necessariamente a encerrar todas as sessões.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "troca o IP.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "desinstala extensão.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "apaga DNS global.",
+            "body": "desinstala extensão.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "é senha.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "é porta.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "é protocolo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "troca o domínio.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
+            "is_correct": true
           }
         ],
         "explanation": "O fragmento é interpretado no cliente.",
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "sinônimo de todo hardware.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "um serviço que funciona sobre a Internet.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "um antivírus.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "um periférico.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "um sistema de arquivos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sinônimo de todo hardware.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "um serviço que funciona sobre a Internet.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "um antivírus.",
             "is_correct": false
           }
         ],
@@ -453,28 +453,28 @@
         "options": [
           {
             "position": 1,
-            "body": "papel.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "CPU.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "identificador de sessão e preferências.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "monitor.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "driver físico.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "papel.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "identificador de sessão e preferências.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. É pequeno dado associado ao site.",
@@ -493,28 +493,28 @@
         "options": [
           {
             "position": 1,
+            "body": "enviar dados ao serviço remoto.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "voltar página.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "limpar cookie.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "criar aba.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "receber arquivo.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "enviar dados ao serviço remoto.",
-            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O fluxo parte do cliente para o serviço.",
@@ -530,6 +530,251 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
         "statement": "Com base no conteúdo previsto no edital de Trindade-PE, o cadeado HTTPS prova que o site é honesto?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Se não usar cookie.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Não; prova proteção do canal e identidade certificada do domínio.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Somente em buscadores.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se estiver em aba anônima.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Sites fraudulentos também podem obter certificados.",
+        "topic_tags": [
+          "Internet e navegação em navegadores",
+          "HTTPS",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-08-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, em uma URL, o fragmento após # normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "troca o domínio.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "é senha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é porta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é protocolo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O fragmento é interpretado no cliente.",
+        "topic_tags": [
+          "Internet e navegação em navegadores",
+          "URL",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-08-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, limpar somente cache:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apaga DNS global.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apaga todo cookie necessariamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "não equivale necessariamente a encerrar todas as sessões.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "troca o IP.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "desinstala extensão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Cache e cookies são armazenamentos distintos.",
+        "topic_tags": [
+          "Internet e navegação em navegadores",
+          "Sessão",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-08-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: em uma URL, o fragmento após # normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "é senha.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "é porta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "é protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "troca o domínio.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O fragmento é interpretado no cliente.",
+        "topic_tags": [
+          "Internet e navegação em navegadores",
+          "URL",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-08-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, em um exercício de consolidação inspirado no perfil das provas anexadas, em uma URL, o fragmento após # normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "é senha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "é porta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "troca o domínio.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O fragmento é interpretado no cliente.",
+        "topic_tags": [
+          "Internet e navegação em navegadores",
+          "URL",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-08-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão de alta plausibilidade para a prova, o cadeado HTTPS prova que o site é honesto?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Se estiver em aba anônima.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Se não usar cookie.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Não; prova proteção do canal e identidade certificada do domínio.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Somente em buscadores.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Sites fraudulentos também podem obter certificados.",
+        "topic_tags": [
+          "Internet e navegação em navegadores",
+          "HTTPS",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-08-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: com base no conteúdo previsto no edital de Trindade-PE, o cadeado HTTPS prova que o site é honesto?",
         "options": [
           {
             "position": 1,
@@ -557,220 +802,186 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Sites fraudulentos também podem obter certificados.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Sites fraudulentos também podem obter certificados.",
         "topic_tags": [
           "Internet e navegação em navegadores",
           "HTTPS",
           "GCM Trindade-PE",
-          "provas anteriores"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-08-015",
+        "id": "APROVA-GCM-INFO-08-021",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, em uma URL, o fragmento após # normalmente:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, limpar somente cache:",
         "options": [
           {
             "position": 1,
-            "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
-            "is_correct": true
+            "body": "desinstala extensão.",
+            "is_correct": false
           },
           {
             "position": 2,
+            "body": "apaga DNS global.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apaga todo cookie necessariamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não equivale necessariamente a encerrar todas as sessões.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "troca o IP.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Cache e cookies são armazenamentos distintos.",
+        "topic_tags": [
+          "Internet e navegação em navegadores",
+          "Sessão",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-08-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: em uma URL, o fragmento após # normalmente:",
+        "options": [
+          {
+            "position": 1,
             "body": "é senha.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "é porta.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "é protocolo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "troca o domínio.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O fragmento é interpretado no cliente.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O fragmento é interpretado no cliente.",
         "topic_tags": [
           "Internet e navegação em navegadores",
           "URL",
-          "GCM Trindade-PE",
-          "provas anteriores"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-08-016",
+        "id": "APROVA-GCM-INFO-08-023",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, cookie pode armazenar:",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, em um exercício de consolidação inspirado no perfil das provas anexadas, em uma URL, o fragmento após # normalmente:",
         "options": [
           {
             "position": 1,
-            "body": "CPU.",
+            "body": "é protocolo.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "identificador de sessão e preferências.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "monitor.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "driver físico.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "papel.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É pequeno dado associado ao site.",
-        "topic_tags": [
-          "Internet e navegação em navegadores",
-          "Cookies",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-08-017",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, a Web é:",
-        "options": [
-          {
-            "position": 1,
-            "body": "um antivírus.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "um periférico.",
+            "body": "troca o domínio.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "um sistema de arquivos.",
-            "is_correct": false
+            "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
+            "is_correct": true
           },
           {
             "position": 4,
-            "body": "sinônimo de todo hardware.",
+            "body": "é senha.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "um serviço que funciona sobre a Internet.",
-            "is_correct": true
+            "body": "é porta.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A Internet suporta vários serviços, inclusive a Web.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O fragmento é interpretado no cliente.",
         "topic_tags": [
           "Internet e navegação em navegadores",
-          "Conceitos",
+          "URL",
           "GCM Trindade-PE",
           "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-08-018",
+        "id": "APROVA-GCM-INFO-08-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, navegador é:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, o cadeado HTTPS prova que o site é honesto?",
         "options": [
           {
             "position": 1,
-            "body": "aplicativo que acessa e interpreta páginas.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "um protocolo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "um endereço IP.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "um cabo.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "sempre buscador.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Buscador é um serviço acessado pelo navegador.",
-        "topic_tags": [
-          "Internet e navegação em navegadores",
-          "Navegadores",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-08-019",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, em uma URL, o fragmento após # normalmente:",
-        "options": [
-          {
-            "position": 1,
-            "body": "é protocolo.",
+            "body": "Sim.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "troca o domínio.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
+            "body": "Não; prova proteção do canal e identidade certificada do domínio.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "body": "Somente em buscadores.",
+            "is_correct": false
+          },
+          {
             "position": 4,
-            "body": "é senha.",
+            "body": "Se estiver em aba anônima.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "é porta.",
+            "body": "Se não usar cookie.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O fragmento é interpretado no cliente.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Sites fraudulentos também podem obter certificados.",
         "topic_tags": [
           "Internet e navegação em navegadores",
-          "URL",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "HTTPS",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-08-020",
+        "id": "APROVA-GCM-INFO-08-025",
         "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, dNS traduz:",
+        "difficulty": "FACIL",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: dNS traduz:",
         "options": [
           {
             "position": 1,
@@ -798,213 +1009,13 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Essa resolução permite localizar serviços.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Essa resolução permite localizar serviços.",
         "topic_tags": [
           "Internet e navegação em navegadores",
           "DNS",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-08-021",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, limpar somente cache:",
-        "options": [
-          {
-            "position": 1,
-            "body": "troca o IP.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "desinstala extensão.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "apaga DNS global.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "apaga todo cookie necessariamente.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "não equivale necessariamente a encerrar todas as sessões.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Cache e cookies são armazenamentos distintos.",
-        "topic_tags": [
-          "Internet e navegação em navegadores",
-          "Sessão",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-08-022",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: a Web é:",
-        "options": [
-          {
-            "position": 1,
-            "body": "um periférico.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "um sistema de arquivos.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "sinônimo de todo hardware.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "um serviço que funciona sobre a Internet.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "um antivírus.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A Internet suporta vários serviços, inclusive a Web.",
-        "topic_tags": [
-          "Internet e navegação em navegadores",
-          "Conceitos",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-08-023",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, o cadeado HTTPS prova que o site é honesto?",
-        "options": [
-          {
-            "position": 1,
-            "body": "Se não usar cookie.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Não; prova proteção do canal e identidade certificada do domínio.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "Somente em buscadores.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Se estiver em aba anônima.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Sites fraudulentos também podem obter certificados.",
-        "topic_tags": [
-          "Internet e navegação em navegadores",
-          "HTTPS",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-08-024",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, em uma URL, o fragmento após # normalmente:",
-        "options": [
-          {
-            "position": 1,
-            "body": "é porta.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é protocolo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "troca o domínio.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "é senha.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O fragmento é interpretado no cliente.",
-        "topic_tags": [
-          "Internet e navegação em navegadores",
-          "URL",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-08-025",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, navegação privada:",
-        "options": [
-          {
-            "position": 1,
-            "body": "reduz rastros locais, mas não oculta tudo da rede e sites.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "elimina malware.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "é VPN.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "desativa DNS.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "garante anonimato.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Seu escopo principal é local.",
-        "topic_tags": [
-          "Internet e navegação em navegadores",
-          "Privacidade",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       }
     ]
