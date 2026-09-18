@@ -22,25 +22,19 @@ import (
 )
 
 type candidate struct {
-	ID          uuid.UUID
-	SubjectID   uuid.UUID
-	Subject     string
-	Statement   string
+	ID uuid.UUID
+	SubjectID uuid.UUID
+	Subject string
+	Statement string
 	Explanation string
-	CreatedAt   time.Time
-	Attempts    int64
+	CreatedAt time.Time
+	Attempts int64
 	Fingerprint string
 }
-
-type option struct {
-	Body      string
-	IsCorrect bool
-}
+type option struct { Body string; IsCorrect bool }
 
 func normalizeText(value string) string {
-	return strings.Join(strings.FieldsFunc(strings.ToLower(strings.TrimSpace(value)), func(r rune) bool {
-		return unicode.IsSpace(r)
-	}), " ")
+	return strings.Join(strings.FieldsFunc(strings.ToLower(strings.TrimSpace(value)), unicode.IsSpace), " ")
 }
 
 func editorialFingerprint(explanation string, options []option) string {
@@ -60,10 +54,7 @@ func main() {
 	databaseURL := flag.String("database-url", os.Getenv("DATABASE_URL"), "PostgreSQL connection URL")
 	timeout := flag.Duration("timeout", 20*time.Minute, "deadline for the operation")
 	flag.Parse()
-
-	if *databaseURL == "" {
-		log.Fatal("-database-url or DATABASE_URL is required")
-	}
+	if *databaseURL == "" { log.Fatal("-database-url or DATABASE_URL is required") }
 
 	ctx, cancel := context.WithTimeout(context.Background(), *timeout)
 	defer cancel()
@@ -80,6 +71,7 @@ func main() {
 	if err := tx.QueryRow(ctx, "SELECT id FROM courses WHERE slug=$1", *slug).Scan(&courseID); err != nil {
 		log.Fatalf("resolve course %q: %v", *slug, err)
 	}
+	runID := uuid.New()
 
 	rows, err := tx.Query(ctx, `
 		SELECT q.id, s.id, s.title, q.statement, q.explanation, q.created_at,
@@ -107,16 +99,22 @@ func main() {
 		orows, err := tx.Query(ctx, "SELECT body,is_correct FROM question_options WHERE question_id=$1 ORDER BY position", questions[i].ID)
 		if err != nil { log.Fatalf("load options: %v", err) }
 		var opts []option
-		for orows.Next() { var o option; if err:=orows.Scan(&o.Body,&o.IsCorrect); err!=nil { orows.Close(); log.Fatal(err) }; opts=append(opts,o) }
+		for orows.Next() {
+			var o option
+			if err:=orows.Scan(&o.Body,&o.IsCorrect); err!=nil { orows.Close(); log.Fatal(err) }
+			opts=append(opts,o)
+		}
 		orows.Close()
+		if err:=orows.Err(); err!=nil { log.Fatalf("iterate options: %v",err) }
 		if len(opts)!=5 { log.Fatalf("question %s has %d options, expected 5",questions[i].ID,len(opts)) }
-		correct:=0; for _,o:=range opts { if o.IsCorrect { correct++ } }
+		correct:=0
+		for _,o:=range opts { if o.IsCorrect { correct++ } }
 		if correct!=1 { log.Fatalf("question %s has %d correct options, expected 1",questions[i].ID,correct) }
 		questions[i].Fingerprint=editorialFingerprint(questions[i].Explanation,opts)
 	}
 
 	groups:=map[string][]candidate{}
-	for _,q:=range questions { key:=q.SubjectID.String()+":"+q.Fingerprint; groups[key]=append(groups[key],q) }
+	for _,q:=range questions { groups[q.SubjectID.String()+":"+q.Fingerprint]=append(groups[q.SubjectID.String()+":"+q.Fingerprint],q) }
 	var deactivate []uuid.UUID
 	duplicateGroups:=0
 	keptBySubject:=map[string]int{}
@@ -136,7 +134,15 @@ func main() {
 
 	sort.Slice(deactivate,func(i,j int)bool{return deactivate[i].String()<deactivate[j].String()})
 	for _,id:=range deactivate {
-		tag,err:=tx.Exec(ctx,"UPDATE questions SET is_active=false, review_status='BLOQUEADA', updated_at=now() WHERE id=$1 AND is_active=true",id)
+		tag,err:=tx.Exec(ctx,`
+			INSERT INTO question_rectification_audit
+				(run_id,course_id,question_id,reason,previous_is_active,previous_review_status)
+			SELECT $1,$2,id,'exact_editorial_variant',is_active,review_status
+			FROM questions WHERE id=$3 AND is_active=true
+		`,runID,courseID,id)
+		if err!=nil { log.Fatalf("audit %s: %v",id,err) }
+		if tag.RowsAffected()!=1 { log.Fatalf("audit %s affected %d rows, expected 1",id,tag.RowsAffected()) }
+		tag,err=tx.Exec(ctx,"UPDATE questions SET is_active=false, review_status='BLOQUEADA', updated_at=now() WHERE id=$1 AND is_active=true",id)
 		if err!=nil { log.Fatalf("deactivate %s: %v",id,err) }
 		if tag.RowsAffected()!=1 { log.Fatalf("deactivate %s affected %d rows, expected 1",id,tag.RowsAffected()) }
 	}
@@ -150,7 +156,9 @@ func main() {
 		if err:=tx.Commit(ctx);err!=nil{log.Fatalf("commit: %v",err)}
 		mode="APPLIED"
 	}
-	fmt.Printf("%s course=%s before=%d active_after=%d duplicate_groups=%d deactivated=%d\n",mode,*slug,len(questions),activeAfter,duplicateGroups,len(deactivate))
-	subjects:=make([]string,0,len(keptBySubject));for s:=range keptBySubject{subjects=append(subjects,s)};sort.Strings(subjects)
+	fmt.Printf("%s run_id=%s course=%s before=%d active_after=%d duplicate_groups=%d deactivated=%d\n",mode,runID,*slug,len(questions),activeAfter,duplicateGroups,len(deactivate))
+	subjects:=make([]string,0,len(keptBySubject))
+	for s:=range keptBySubject{subjects=append(subjects,s)}
+	sort.Strings(subjects)
 	for _,s:=range subjects{fmt.Printf("  %s: kept=%d deactivated=%d\n",s,keptBySubject[s],disabledBySubject[s])}
 }
