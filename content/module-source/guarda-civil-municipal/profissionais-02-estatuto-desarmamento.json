@@ -25,27 +25,27 @@
         "options": [
           {
             "position": 1,
-            "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "nas guardas municipais, com competência restrita aos limites do Município.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
             "is_correct": false
           }
         ],
@@ -64,28 +64,28 @@
         "options": [
           {
             "position": 1,
-            "body": "apenas a maioridade civil e o pagamento da taxa.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "filiação a entidade de tiro e autorização da polícia civil.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "propriedade de imóvel e ausência de multas administrativas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "exercício obrigatório de cargo público na área de segurança.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas a maioridade civil e o pagamento da taxa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica.",
+            "is_correct": true
           }
         ],
         "explanation": "Os incisos do art. 4º exigem idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica, além da declaração de efetiva necessidade.",
@@ -142,28 +142,28 @@
         "options": [
           {
             "position": 1,
-            "body": "pode ser feita por contrato particular, sem comunicação ao poder público.",
+            "body": "é proibida em qualquer hipótese, mesmo com autorização estatal.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "depende somente do reconhecimento de firma das partes.",
+            "body": "pode ser feita por contrato particular, sem comunicação ao poder público.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "é livre quando a arma já possui certificado de registro válido.",
+            "body": "depende somente do reconhecimento de firma das partes.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "somente será efetivada mediante autorização do Sinarm.",
-            "is_correct": true
+            "body": "é livre quando a arma já possui certificado de registro válido.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "é proibida em qualquer hipótese, mesmo com autorização estatal.",
-            "is_correct": false
+            "body": "somente será efetivada mediante autorização do Sinarm.",
+            "is_correct": true
           }
         ],
         "explanation": "O art. 4º, § 5º, exige autorização do Sinarm para comercialização de armas, acessórios e munições entre pessoas físicas.",
@@ -181,28 +181,28 @@
         "options": [
           {
             "position": 1,
+            "body": "porte ilegal de arma de fogo de uso permitido, previsto no art. 14.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "posse irregular de arma de uso permitido, pois toda conduta com arma registrada ocorre dentro do art. 12.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "omissão de cautela, independentemente da presença de menor de idade.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "disparo de arma de fogo, ainda que nenhum disparo tenha ocorrido.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "comércio ilegal, ainda que não exista atividade comercial ou industrial.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "porte ilegal de arma de fogo de uso permitido, previsto no art. 14.",
-            "is_correct": true
           }
         ],
         "explanation": "O transporte ou porte, fora dos limites próprios da posse e sem autorização, enquadra-se em tese no art. 14. O art. 12 refere-se à posse irregular nos locais especificados.",
@@ -220,27 +220,27 @@
         "options": [
           {
             "position": 1,
+            "body": "fato atípico, pois a lei protege somente menores de dez anos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "omissão de cautela, por não impedir que menor de dezoito anos se apoderasse da arma sob sua posse ou propriedade.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "apenas infração administrativa, porque não houve disparo.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "tráfico internacional, porque a arma ficou fora do controle do proprietário.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "comércio ilegal, porque ocorreu entrega gratuita a terceiro.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "fato atípico, pois a lei protege somente menores de dez anos.",
+            "body": "comércio ilegal, porque ocorreu entrega gratuita a terceiro.",
             "is_correct": false
           }
         ],
@@ -259,27 +259,27 @@
         "options": [
           {
             "position": 1,
-            "body": "É automática com a nomeação, dispensando formação e controle institucional.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Está condicionada à formação funcional, à existência de fiscalização e controle interno e às condições regulamentares, sob supervisão do Ministério da Justiça.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Depende exclusivamente de autorização do prefeito, sem participação de órgãos federais.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "É proibida a toda guarda municipal, sem exceções legais.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Substitui o certificado de registro de toda arma particular pertencente ao servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "É automática com a nomeação, dispensando formação e controle institucional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Está condicionada à formação funcional, à existência de fiscalização e controle interno e às condições regulamentares, sob supervisão do Ministério da Justiça.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Depende exclusivamente de autorização do prefeito, sem participação de órgãos federais.",
             "is_correct": false
           }
         ],
@@ -298,27 +298,27 @@
         "options": [
           {
             "position": 1,
-            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "não há atividade comercial porque os atos ocorrem dentro de uma residência.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "a clandestinidade impede a incidência do crime de comércio ilegal.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "somente a venda em estabelecimento empresarial formal pode configurar o delito.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "o conceito legal abrange serviço, fabricação ou comércio irregular ou clandestino, inclusive o exercido em residência.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "a montagem sem autorização é irrelevante quando a arma ainda não foi transportada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não há atividade comercial porque os atos ocorrem dentro de uma residência.",
             "is_correct": false
           }
         ],
@@ -376,28 +376,28 @@
         "options": [
           {
             "position": 1,
+            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
-            "is_correct": true
           }
         ],
         "explanation": "O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
@@ -415,27 +415,27 @@
         "options": [
           {
             "position": 1,
+            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "no Ministério da Defesa, no âmbito exclusivo do Comando do Exército.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "em cada polícia civil, com circunscrição limitada ao respectivo Estado.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "nas guardas municipais, com competência restrita aos limites do Município.",
+            "body": "no Conselho Nacional de Justiça, com atuação apenas cadastral.",
             "is_correct": false
           }
         ],
@@ -456,28 +456,28 @@
         "options": [
           {
             "position": 1,
-            "body": "é livre quando a arma já possui certificado de registro válido.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "somente será efetivada mediante autorização do Sinarm.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "é proibida em qualquer hipótese, mesmo com autorização estatal.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "pode ser feita por contrato particular, sem comunicação ao poder público.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "depende somente do reconhecimento de firma das partes.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é livre quando a arma já possui certificado de registro válido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente será efetivada mediante autorização do Sinarm.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º, § 5º, exige autorização do Sinarm para comercialização de armas, acessórios e munições entre pessoas físicas.",
@@ -497,27 +497,27 @@
         "options": [
           {
             "position": 1,
-            "body": "comércio ilegal, porque ocorreu entrega gratuita a terceiro.",
+            "body": "tráfico internacional, porque a arma ficou fora do controle do proprietário.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "fato atípico, pois a lei protege somente menores de dez anos.",
+            "body": "comércio ilegal, porque ocorreu entrega gratuita a terceiro.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "fato atípico, pois a lei protege somente menores de dez anos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "omissão de cautela, por não impedir que menor de dezoito anos se apoderasse da arma sob sua posse ou propriedade.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "apenas infração administrativa, porque não houve disparo.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "tráfico internacional, porque a arma ficou fora do controle do proprietário.",
+            "body": "apenas infração administrativa, porque não houve disparo.",
             "is_correct": false
           }
         ],
@@ -538,27 +538,27 @@
         "options": [
           {
             "position": 1,
-            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "O tipo de disparo do art. 15 é subsidiário e não incide quando a conduta tem como finalidade a prática de outro crime.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "A finalidade é irrelevante, pois o único elemento exigido é a existência de munição.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O local público afasta qualquer responsabilização criminal pelo disparo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O art. 15 será sempre aplicado cumulativamente, qualquer que seja a finalidade do disparo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A conduta será necessariamente tratada apenas como infração administrativa relativa ao porte.",
             "is_correct": false
           }
         ],
@@ -579,28 +579,28 @@
         "options": [
           {
             "position": 1,
-            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "aumenta somente se a arma for de uso proibido e houver tráfico internacional.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "é duplicada automaticamente em qualquer concurso de pessoas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "é aumentada de dois terços, pois o artefato foi utilizado para assegurar o sucesso da mercancia ilícita.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "não sofre alteração, pois a relação com drogas é juridicamente irrelevante.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é substituída obrigatoriamente por pena restritiva de direitos.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O art. 21-A, incluído em 2026, prevê aumento de dois terços nos crimes dos arts. 12, 14 e 16 quando houver concurso com crime da Lei de Drogas, ligação direta ao comércio ilícito ou uso do artefato para assegurar a mercancia.",
