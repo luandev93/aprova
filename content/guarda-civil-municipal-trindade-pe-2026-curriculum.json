@@ -63,9 +63,9 @@
   ],
   "weight_note": "20/20/30/30 é proporcional à quantidade de questões (10/10/15/15 de 50), mesma convenção dos outros cursos de Nível Médio e Técnico já no repositório (ACS, ACE, Técnico de Enfermagem). O edital pontua diferente por questão (LP=2,0; Informática=1,4; Conhecimentos Profissionais=2,7; Legislação Complementar=1,7 — Anexo I, item 3.1, que resultaria em 20/14/40,5/25,5), mas não é essa a convenção usada nos cursos existentes; não mudar sem alinhar com quem mantém os outros 6 cursos, para não quebrar a consistência entre módulos.",
   "reuse_policy": {
-    "portuguese": "REUTILIZAR content/staging/portugues-01 a portugues-09 (acentuação gráfica, interpretação de textos, coerência textual, coesão textual, concordância nominal, concordância verbal, emprego da crase, ortografia oficial, pontuação) — bate 1:1 com os 9 tópicos do edital para este grupo (II.F). NÃO usar portugues-10 a portugues-14 (regência nominal/verbal, significação de palavras, tipos/gêneros textuais, uso de pronomes) — são exclusivos do edital de Magistério (II.A), fora do escopo deste cargo.",
-    "informatics": "REUTILIZAR content/staging/informatica-01 a informatica-15 inteiro — bate 1:1 com os 15 tópicos do edital para este grupo (II.F).",
-    "no_cross_role_pollution": "Questões e conteúdo de Conhecimentos Profissionais/Legislação Complementar de outros cargos (ACS, ACE, Técnico de Enfermagem etc.) não devem aparecer neste módulo — o recorte legal é próprio e estrito deste cargo (ver seção de escopo legal no handoff)."
+    "portuguese": "CONTEÚDO COPIADO PARA ARQUIVOS PRÓPRIOS DA GCM e fortalecido com questões autorais calibradas pelas provas anteriores anexadas; escopo restrito aos 9 tópicos de II.F.",
+    "informatics": "CONTEÚDO COPIADO PARA ARQUIVOS PRÓPRIOS DA GCM e fortalecido com questões autorais calibradas pelas provas anteriores anexadas; escopo restrito aos 15 tópicos de II.F.",
+    "no_cross_role_pollution": "Os arquivos gerais da GCM agora são próprios do módulo; não alterar os arquivos compartilhados de ACS, ACE, Técnico de Enfermagem ou outros cargos."
   },
   "subjects": [
     {
@@ -77,56 +77,56 @@
         {
           "position": 1,
           "title": "Acentuação gráfica",
-          "staging_file": "content/staging/portugues-01-acentuacao-grafica.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-portugues-01-acentuacao-grafica.json",
+          "status": "VALIDADO"
         },
         {
           "position": 2,
           "title": "Análise e interpretação de textos",
-          "staging_file": "content/staging/portugues-02-interpretacao-textos.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-portugues-02-interpretacao-textos.json",
+          "status": "VALIDADO"
         },
         {
           "position": 3,
           "title": "Coerência textual",
-          "staging_file": "content/staging/portugues-03-coerencia-textual.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-portugues-03-coerencia-textual.json",
+          "status": "VALIDADO"
         },
         {
           "position": 4,
           "title": "Coesão textual",
-          "staging_file": "content/staging/portugues-04-coesao-textual.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-portugues-04-coesao-textual.json",
+          "status": "VALIDADO"
         },
         {
           "position": 5,
           "title": "Concordância nominal",
-          "staging_file": "content/staging/portugues-05-concordancia-nominal.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-portugues-05-concordancia-nominal.json",
+          "status": "VALIDADO"
         },
         {
           "position": 6,
           "title": "Concordância verbal",
-          "staging_file": "content/staging/portugues-06-concordancia-verbal.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-portugues-06-concordancia-verbal.json",
+          "status": "VALIDADO"
         },
         {
           "position": 7,
           "title": "Emprego da crase",
-          "staging_file": "content/staging/portugues-07-emprego-crase.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-portugues-07-emprego-crase.json",
+          "status": "VALIDADO"
         },
         {
           "position": 8,
           "title": "Ortografia oficial",
-          "staging_file": "content/staging/portugues-08-ortografia-oficial.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-portugues-08-ortografia-oficial.json",
+          "status": "VALIDADO"
         },
         {
           "position": 9,
           "title": "Pontuação",
-          "staging_file": "content/staging/portugues-09-pontuacao.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-portugues-09-pontuacao.json",
+          "status": "VALIDADO"
         }
       ]
     },
@@ -139,92 +139,92 @@
         {
           "position": 1,
           "title": "Aplicativos de edição de texto",
-          "staging_file": "content/staging/informatica-01-aplicativos-edicao-texto.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-01-aplicativos-edicao-texto.json",
+          "status": "VALIDADO"
         },
         {
           "position": 2,
           "title": "Armazenamento em nuvem",
-          "staging_file": "content/staging/informatica-02-armazenamento-nuvem.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-02-armazenamento-nuvem.json",
+          "status": "VALIDADO"
         },
         {
           "position": 3,
           "title": "Backup de dados",
-          "staging_file": "content/staging/informatica-03-backup-dados.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-03-backup-dados.json",
+          "status": "VALIDADO"
         },
         {
           "position": 4,
           "title": "Conceitos básicos de hardware e software",
-          "staging_file": "content/staging/informatica-04-hardware-software.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-04-hardware-software.json",
+          "status": "VALIDADO"
         },
         {
           "position": 5,
           "title": "Correio eletrônico (e-mail)",
-          "staging_file": "content/staging/informatica-05-correio-eletronico.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-05-correio-eletronico.json",
+          "status": "VALIDADO"
         },
         {
           "position": 6,
           "title": "Ferramentas de planilhas eletrônicas",
-          "staging_file": "content/staging/informatica-06-planilhas-eletronicas.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-06-planilhas-eletronicas.json",
+          "status": "VALIDADO"
         },
         {
           "position": 7,
           "title": "Formatação de documentos",
-          "staging_file": "content/staging/informatica-07-formatacao-documentos.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-07-formatacao-documentos.json",
+          "status": "VALIDADO"
         },
         {
           "position": 8,
           "title": "Internet e navegação em navegadores",
-          "staging_file": "content/staging/informatica-08-internet-navegadores.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-08-internet-navegadores.json",
+          "status": "VALIDADO"
         },
         {
           "position": 9,
           "title": "Noções de segurança da informação",
-          "staging_file": "content/staging/informatica-09-seguranca-informacao.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-09-seguranca-informacao.json",
+          "status": "VALIDADO"
         },
         {
           "position": 10,
           "title": "Sistema operacional Windows",
-          "staging_file": "content/staging/informatica-10-sistema-operacional-windows.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-10-sistema-operacional-windows.json",
+          "status": "VALIDADO"
         },
         {
           "position": 11,
           "title": "Softwares de apresentação",
-          "staging_file": "content/staging/informatica-11-softwares-apresentacao.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-11-softwares-apresentacao.json",
+          "status": "VALIDADO"
         },
         {
           "position": 12,
           "title": "Teclas de atalho",
-          "staging_file": "content/staging/informatica-12-teclas-atalho.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-12-teclas-atalho.json",
+          "status": "VALIDADO"
         },
         {
           "position": 13,
           "title": "Uso de periféricos (impressora, scanner, teclado e mouse)",
-          "staging_file": "content/staging/informatica-13-uso-perifericos.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-13-uso-perifericos.json",
+          "status": "VALIDADO"
         },
         {
           "position": 14,
           "title": "Uso de pastas e gerenciamento de arquivos",
-          "staging_file": "content/staging/informatica-14-pastas-gerenciamento-arquivos.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-14-pastas-gerenciamento-arquivos.json",
+          "status": "VALIDADO"
         },
         {
           "position": 15,
           "title": "Vírus e malware",
-          "staging_file": "content/staging/informatica-15-virus-malware.json",
-          "status": "REUTILIZAR_EXISTENTE"
+          "staging_file": "content/module-source/guarda-civil-municipal/gerais-informatica-15-virus-malware.json",
+          "status": "VALIDADO"
         }
       ]
     },
