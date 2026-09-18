@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
+            "body": "recorta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "copia.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "cola.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "salva.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "fecha.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "recorta.",
+            "body": "fecha.",
             "is_correct": false
           }
         ],
@@ -71,27 +71,27 @@
         "options": [
           {
             "position": 1,
-            "body": "desfaz.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "cola.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "imprime.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "localiza.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "bloqueia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "desfaz.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "cola.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "imprime.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "salva como.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "bloqueia.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "fecha janela.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "alterna entre janelas.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "abre arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "salva como.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "bloqueia.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "reinicia.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "desfaz.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "abre e-mail.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "abre impressão.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "abre Gerenciador de Tarefas.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "reinicia.",
+            "is_correct": false
           }
         ],
         "explanation": "É acesso direto ao gerenciador.",
@@ -261,27 +261,27 @@
         "options": [
           {
             "position": 1,
-            "body": "bloqueia Windows.",
+            "body": "abre planilha.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "bloqueia Windows.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "focaliza barra de endereços.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "abre Lixeira.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "cola.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "abre planilha.",
+            "body": "cola.",
             "is_correct": false
           }
         ],
@@ -299,28 +299,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Se houver Shift.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Não; geralmente fecham janela e aba/documento, respectivamente.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "Só no Excel.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Só offline.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Se houver Shift.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não; geralmente fecham janela e aba/documento, respectivamente.",
+            "is_correct": true
           }
         ],
         "explanation": "O escopo do fechamento difere.",
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "imprimir.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "bloquear.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "fechar Windows.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "alternar tipos de referência durante edição.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "abrir navegador.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "imprimir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "bloquear.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fechar Windows.",
             "is_correct": false
           }
         ],
@@ -493,28 +493,28 @@
         "options": [
           {
             "position": 1,
-            "body": "limpa histórico.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "nova aba vazia.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "reabre aba fechada.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "fecha janela.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "abre downloads.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "limpa histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "nova aba vazia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reabre aba fechada.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Recupera a aba recente.",
@@ -573,28 +573,28 @@
         "options": [
           {
             "position": 1,
-            "body": "renomeia.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "desfaz.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "cria pasta.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "copia.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "exclui sem enviar à Lixeira.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "renomeia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "desfaz.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. É exclusão direta no fluxo comum.",
