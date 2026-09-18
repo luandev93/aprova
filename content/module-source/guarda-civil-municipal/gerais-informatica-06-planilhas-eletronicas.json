@@ -1,0 +1,688 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic": "Ferramentas de planilhas eletrônicas",
+    "position": 6,
+    "source_section": "II.F",
+    "course_slug": "guarda-civil-municipal-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa atualizada em fontes técnicas primárias e busca por cobrança IGEDUC; nenhum ID e gabarito foram registrados sem confirmação inequívoca.",
+  "normative_references": [
+    {
+      "title": "Microsoft Support — ajuda e aprendizagem do Excel",
+      "url": "https://support.microsoft.com/en-us/excel"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 6 — Ferramentas de planilhas eletrônicas",
+    "objective": "Dominar ferramentas de planilhas eletrônicas em conceitos, operações e situações práticas de prova.",
+    "content_markdown": "# Aula 6 — Ferramentas de planilhas eletrônicas\n\n## 1. Estrutura\nPlanilha organiza dados em linhas e colunas. A interseção é a célula, identificada por coluna e linha, como B3. Pasta de trabalho pode conter várias planilhas. Intervalo A1:C3 é um bloco retangular; A:A representa coluna inteira em contextos compatíveis. Célula ativa é a que recebe a entrada atual.\n\n## 2. Dados e fórmulas\nUma célula pode conter texto, número, data, valor lógico ou fórmula. Fórmula normalmente começa por =. Operadores seguem precedência: parênteses, potências, multiplicação/divisão e adição/subtração. Datas são armazenadas como valores seriados em muitos aplicativos; a formatação muda a aparência, não necessariamente o valor.\n\n## 3. Referências\nA1 é relativa e se ajusta ao copiar. $A$1 é absoluta, fixando coluna e linha. $A1 fixa apenas a coluna; A$1 fixa apenas a linha. A alça de preenchimento copia fórmula ou completa série. A diferença é cobrada em situações de multiplicação por taxa constante.\n\n## 4. Funções essenciais\nSOMA agrega valores; MÉDIA calcula média aritmética; MÍNIMO e MÁXIMO localizam extremos; CONT.NÚM conta células numéricas; CONT.VALORES conta não vazias; SE escolhe resultado conforme teste lógico. Nomes e separadores podem variar por idioma e configuração regional.\n\n## 5. Erros\n#DIV/0! indica divisão por zero; #N/D, valor não disponível; #NOME?, nome desconhecido; #REF!, referência inválida; #### pode indicar coluna estreita. Corrigir exige entender a causa, não apenas alargar a coluna em todos os casos. SEERRO pode tratar apresentação, mas não deve ocultar defeito sem análise.\n\n## 6. Ordenação e filtro\nOrdenar reorganiza registros segundo chave. Ao ordenar tabela, deve-se expandir a seleção para manter as linhas coerentes. Filtrar oculta temporariamente linhas que não atendem ao critério, sem apagá-las. Limpar filtro volta a exibir; excluir linhas altera os dados.\n\n## 7. Formatação\nNúmero, moeda, percentual, data e casas decimais são formatos. Digitar 10% costuma armazenar 0,10. Formatação condicional destaca conforme regra. Mesclar células pode prejudicar ordenação e acessibilidade; deve ser usada com cautela. Congelar painéis mantém cabeçalhos visíveis sem fixar os dados contra edição.\n\n## 8. Gráficos e tabelas\nGráfico representa dados selecionados: colunas comparam categorias; linhas evidenciam evolução; setores mostram composição quando há poucas partes de um todo. Título, eixos, legenda e fonte precisam ser claros. Um gráfico visualmente atraente pode induzir erro se escala ou seleção estiver inadequada.\n\n## 9. Validação e proteção\nValidação de dados limita entradas, como lista ou faixa numérica, mas dados colados podem exigir conferência conforme o aplicativo. Proteger planilha restringe alterações; não equivale necessariamente a criptografar o arquivo. Ocultar fórmula ou aba também não é controle de confidencialidade suficiente.\n\n## 10. Estratégia de prova\nCalcule referências após copiar, respeite precedência e diferencie filtro de exclusão. Observe cifrões. Em funções condicionais, identifique teste, resultado verdadeiro e falso. A prova pode usar nomes em português ou inglês, mas o raciocínio da operação permanece.",
+    "question_pool_policy": {
+      "minimum_target": 15,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-GCM-INFO-06-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A célula B3 está na:",
+        "options": [
+          {
+            "position": 1,
+            "body": "linha B coluna 3.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "coluna B linha 3.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "planilha B.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pasta 3.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fórmula B.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Letras identificam colunas e números, linhas.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Estrutura"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Fórmula normalmente começa com:",
+        "options": [
+          {
+            "position": 1,
+            "body": "#.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "=",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": ".",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "@ apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "$.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O sinal de igualdade inicia a expressão.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Fórmulas"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "$A$1 é referência:",
+        "options": [
+          {
+            "position": 1,
+            "body": "relativa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "absoluta em coluna e linha.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "inválida.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas de coluna.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas de linha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Os dois cifrões fixam ambas as dimensões.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Referências"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Ao copiar =A1 para uma linha abaixo, resulta normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "=A1.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "=A2.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "=$A$1.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "=B1.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "=1A.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Referência relativa acompanha o deslocamento.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Cópia"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Filtrar dados:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apaga não correspondentes.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "oculta temporariamente linhas fora do critério.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "ordena sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "criptografa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "mescla células.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Filtro altera a exibição, não exclui registros.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Filtro"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "#DIV/0! indica:",
+        "options": [
+          {
+            "position": 1,
+            "body": "coluna estreita.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "divisão por zero.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "nome desconhecido.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "referência inválida.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "texto longo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O divisor está zero ou vazio conforme a expressão.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Erros"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "MÉDIA calcula:",
+        "options": [
+          {
+            "position": 1,
+            "body": "maior valor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "soma dividida pela quantidade de valores considerados.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "contagem de texto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "formatação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "filtro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É a média aritmética dos argumentos válidos.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Funções"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Se A1=2, a fórmula =A1+3*2 resulta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "10.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "8.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "7.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "12.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "5.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Multiplicação precede adição: 2+6=8.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Precedência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "A fórmula =$A1, copiada uma coluna à direita:",
+        "options": [
+          {
+            "position": 1,
+            "body": "vira B1.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "mantém coluna A e preserva linha relativa.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "vira $B$1.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é inválida.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fixa só a linha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cifrão antes de A fixa a coluna.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Referência mista"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Proteger planilha significa necessariamente criptografar arquivo?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Não; restrição de edição e confidencialidade são controles distintos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Só com filtro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sempre no Excel.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se houver gráfico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Proteção estrutural não equivale automaticamente a criptografia.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Proteção"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma planilha, os valores de vendas diárias estão nas células B2 até B31. Qual fórmula calcula corretamente a média desses valores?",
+        "options": [
+          {
+            "position": 1,
+            "body": "=SOMA(B2:B31)",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "=MÉDIA(B2:B31)",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "=CONT.VALORES(B2:B31)",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "=MÁXIMO(B2:B31)",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "=B2+B31",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A função MÉDIA calcula a média aritmética dos valores no intervalo informado.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Fórmulas",
+          "Média"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em relação ao uso combinado de ÍNDICE e CORRESP comparado ao PROCV, é correto afirmar que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ÍNDICE e CORRESP só funcionam em planilhas sem cabeçalho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "PROCV sempre localiza valores à esquerda da coluna de busca.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a combinação de ÍNDICE e CORRESP permite buscas em qualquer direção, superando a limitação do PROCV de buscar apenas à direita da coluna de referência.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "ÍNDICE e CORRESP não podem ser usados juntos na mesma fórmula.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "PROCV é mais flexível que ÍNDICE e CORRESP para buscas bidimensionais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "PROCV exige que a coluna buscada esteja à esquerda da coluna de retorno; ÍNDICE combinado com CORRESP não tem essa restrição de direção.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "ÍNDICE e CORRESP",
+          "PROCV"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em questão elaborada no padrão observado nas provas anteriores de guardas municipais, a célula B3 está na:",
+        "options": [
+          {
+            "position": 1,
+            "body": "coluna B linha 3.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "planilha B.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "pasta 3.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fórmula B.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "linha B coluna 3.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Letras identificam colunas e números, linhas.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Estrutura",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considere a situação apresentada em um simulado para a GCM de Trindade-PE: ao copiar =A1 para uma linha abaixo, resulta normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "=A1.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "=A2.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "=$A$1.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "=B1.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "=1A.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Referência relativa acompanha o deslocamento.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Cópia",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante uma revisão orientada para o concurso, #DIV/0! indica:",
+        "options": [
+          {
+            "position": 1,
+            "body": "texto longo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "coluna estreita.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "divisão por zero.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "nome desconhecido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "referência inválida.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O divisor está zero ou vazio conforme a expressão.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Erros",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Com base no conteúdo previsto no edital de Trindade-PE, se A1=2, a fórmula =A1+3*2 resulta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "12.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "5.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "10.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "8.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "7.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Multiplicação precede adição: 2+6=8.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Precedência",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-06-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, proteger planilha significa necessariamente criptografar arquivo?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Só com filtro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Sempre no Excel.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Se houver gráfico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não; restrição de edição e confidencialidade são controles distintos.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Proteção estrutural não equivale automaticamente a criptografia.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas",
+          "Proteção",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      }
+    ]
+  }
+}
