@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "entrada.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "processamento.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "memória RAM.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "sistema.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "saída.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "entrada.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "processamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "memória RAM.",
             "is_correct": false
           }
         ],
@@ -71,28 +71,28 @@
         "options": [
           {
             "position": 1,
-            "body": "entrada.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "saída.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "armazenamento.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "CPU.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "firmware.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "entrada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "saída.",
+            "is_correct": true
           }
         ],
         "explanation": "Produz resultado em papel.",
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apagar fila.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "aumentar toner.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "reconhecer texto em imagem.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "imprimir mais rápido.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "conectar Bluetooth.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apagar fila.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aumentar toner.",
             "is_correct": false
           }
         ],
@@ -147,28 +147,28 @@
         "options": [
           {
             "position": 1,
-            "body": "energia.",
+            "body": "número de cópias.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "rede.",
+            "body": "energia.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "velocidade.",
+            "body": "rede.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "resolução.",
-            "is_correct": true
+            "body": "velocidade.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "número de cópias.",
-            "is_correct": false
+            "body": "resolução.",
+            "is_correct": true
           }
         ],
         "explanation": "Pontos por polegada medem densidade.",
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "memória.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "cor.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "tamanho do papel.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "resolução.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "páginas por minuto.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "memória.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "cor.",
+            "is_correct": false
           }
         ],
         "explanation": "É métrica aproximada de velocidade.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "fila de impressão.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "OCR.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "mouse.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "senha.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fila de impressão.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "OCR.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "desliga rede.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "apaga fila.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "suspende processamento sem necessariamente cancelar trabalhos.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "desinstala driver.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "digitaliza.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "desliga rede.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apaga fila.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "diminuir pixels.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "apagar cores.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "reduzir arquivo sempre.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "aumentar detalhes e tamanho.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "criar OCR perfeito.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "diminuir pixels.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "formatado no trabalho.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "usado como teclado.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "compartilhado.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "conectado para identificar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "evitado e tratado conforme política de segurança.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "formatado no trabalho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "usado como teclado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "compartilhado.",
+            "is_correct": false
           }
         ],
         "explanation": "Pode executar ou transportar conteúdo malicioso.",
@@ -453,27 +453,27 @@
         "options": [
           {
             "position": 1,
-            "body": "velocidade.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "resolução.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "número de cópias.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "energia.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "rede.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "velocidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "resolução.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "número de cópias.",
             "is_correct": false
           }
         ],
@@ -493,28 +493,28 @@
         "options": [
           {
             "position": 1,
-            "body": "senha.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "CPU.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "fila de impressão.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "OCR.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "mouse.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "senha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fila de impressão.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Organiza trabalhos encaminhados.",
@@ -533,27 +533,27 @@
         "options": [
           {
             "position": 1,
-            "body": "digitaliza.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "desliga rede.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "apaga fila.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "suspende processamento sem necessariamente cancelar trabalhos.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "desinstala driver.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "digitaliza.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "desliga rede.",
             "is_correct": false
           }
         ],
@@ -573,28 +573,28 @@
         "options": [
           {
             "position": 1,
-            "body": "formatado no trabalho.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "usado como teclado.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "compartilhado.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "conectado para identificar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "evitado e tratado conforme política de segurança.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "formatado no trabalho.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Pode executar ou transportar conteúdo malicioso.",
