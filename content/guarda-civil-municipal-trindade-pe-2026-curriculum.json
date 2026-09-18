@@ -2,7 +2,7 @@
   "version": 1,
   "course_slug": "guarda-civil-municipal-trindade-pe-2026",
   "title": "Preparação Guarda Civil Municipal — Trindade/PE 2026",
-  "status": "CONTEUDO_CONCLUIDO",
+  "status": "EM_REVISAO_EDITORIAL",
   "source": {
     "type": "official_edital",
     "title": "Edital nº 001/2026 do Concurso Público do Município de Trindade (PE)",
@@ -312,5 +312,51 @@
         }
       ]
     }
-  ]
+  ],
+  "question_bank_summary": {
+    "total_questions": 1300,
+    "by_subject": {
+      "Língua Portuguesa": {
+        "total": 270,
+        "facil": 54,
+        "medio": 72,
+        "dificil": 144
+      },
+      "Informática": {
+        "total": 375,
+        "facil": 72,
+        "medio": 94,
+        "dificil": 209
+      },
+      "Conhecimentos Profissionais — Guarda Civil Municipal": {
+        "total": 330,
+        "facil": 66,
+        "medio": 84,
+        "dificil": 180
+      },
+      "Legislação Complementar": {
+        "total": 325,
+        "facil": 65,
+        "medio": 80,
+        "dificil": 180
+      }
+    },
+    "editorial_focus": "Prioridade para assuntos recorrentes nas provas anexadas, pegadinhas de banca e padrão IGEDUC, sempre limitado ao edital de Trindade-PE."
+  },
+  "quality_gates": {
+    "passed": [
+      "1.300 IDs únicos",
+      "5 alternativas e exatamente 1 correta por questão",
+      "distribuição equilibrada das respostas A–E em cada disciplina",
+      "sem repetição consecutiva da mesma posição correta",
+      "maior percentual de questões difíceis em todas as disciplinas",
+      "quantidades mínimas por disciplina atendidas"
+    ],
+    "blocking_before_publish": [
+      "Revisar editorialmente a extensão das alternativas para impedir que a correta se destaque pelo tamanho",
+      "Revisar cada aula após o banco final para garantir cobertura integral dos conceitos exigidos pelas questões",
+      "Executar validação jurídica final das questões legais conforme textos compilados vigentes",
+      "Não importar, publicar ou executar deploy antes da aprovação desses bloqueios"
+    ]
+  }
 }
