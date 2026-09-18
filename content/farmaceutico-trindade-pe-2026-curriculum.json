@@ -2,7 +2,7 @@
   "version": 2,
   "course_slug": "farmaceutico-trindade-pe-2026",
   "title": "Preparação Farmacêutico — Trindade/PE 2026",
-  "status": "RETIFICACAO_EDITORIAL_EM_ANDAMENTO_BLOQUEADO_PARA_PUBLICACAO",
+  "status": "RETIFICACAO_EDITORIAL_CONCLUIDA_AGUARDANDO_IMPORTACAO_AUTORIZADA",
   "source": {
     "type": "official_edital",
     "title": "Edital nº 001/2026 do Concurso Público do Município de Trindade (PE)",
@@ -521,7 +521,7 @@
   },
   "editorial_audit": {
     "audited_at": "2026-09-18",
-    "current_questions": 624,
+    "current_questions": 1200,
     "target_questions": 1200,
     "target_by_subject": {
       "Língua Portuguesa": 250,
@@ -530,59 +530,66 @@
       "Saúde Pública": 350
     },
     "current_by_subject": {
-      "Língua Portuguesa": 59,
-      "Legislação em Saúde": 129,
-      "Conhecimentos Profissionais — Farmácia": 243,
-      "Saúde Pública": 193
+      "Língua Portuguesa": 250,
+      "Legislação em Saúde": 250,
+      "Conhecimentos Profissionais — Farmácia": 350,
+      "Saúde Pública": 350
     },
     "findings": {
-      "effective_bank_after_cross_course_deduplication": 624,
-      "removed_exact_cross_course_reuse": 408,
+      "effective_bank_after_cross_course_deduplication": 1200,
+      "exact_internal_duplicates": 0,
+      "structurally_invalid_questions": 0,
+      "difficult_questions": 794,
+      "difficult_questions_percent": 66.2,
+      "correct_option_length_flags": 0,
+      "exact_cross_course_reuse_allowed_percent": 0,
       "correct_answer_distribution_by_subject": {
         "Língua Portuguesa": {
-          "A": 12,
-          "B": 12,
-          "C": 12,
-          "D": 12,
-          "E": 11
+          "A": 50,
+          "B": 50,
+          "C": 50,
+          "D": 50,
+          "E": 50
         },
         "Legislação em Saúde": {
-          "A": 26,
-          "B": 26,
-          "C": 26,
-          "D": 26,
-          "E": 25
+          "A": 50,
+          "B": 50,
+          "C": 50,
+          "D": 50,
+          "E": 50
         },
         "Conhecimentos Profissionais — Farmácia": {
-          "A": 49,
-          "B": 49,
-          "C": 49,
-          "D": 48,
-          "E": 48
+          "A": 70,
+          "B": 70,
+          "C": 70,
+          "D": 70,
+          "E": 70
         },
         "Saúde Pública": {
-          "A": 39,
-          "B": 39,
-          "C": 39,
-          "D": 38,
-          "E": 38
+          "A": 70,
+          "B": 70,
+          "C": 70,
+          "D": 70,
+          "E": 70
         }
       },
-      "same_answer_transition_percent_range_observed": [
-        14.8,
-        21.1
-      ],
+      "same_answer_transition_percent_by_subject": {
+        "Língua Portuguesa": 16.9,
+        "Legislação em Saúde": 18.9,
+        "Conhecimentos Profissionais — Farmácia": 16.3,
+        "Saúde Pública": 17.8
+      },
       "maximum_answer_streak_observed": 3,
-      "exact_cross_course_reuse_allowed_percent": 0
+      "lesson_count": 48,
+      "minimum_lesson_characters": 4132
     },
     "blocking_rules": [
-      "Não publicar nem reimportar enquanto o banco não alcançar 1.200 questões próprias validadas.",
-      "Revisar todas as aulas contra o conteúdo programático do edital de Trindade/PE.",
-      "Proibir questões literais ou substancialmente idênticas entre cursos acessíveis ao mesmo usuário.",
-      "Distribuir o gabarito em aproximadamente 20% por alternativa, com repetições naturais, sequência máxima de três e sem ciclos previsíveis.",
-      "Manter pelo menos 250 questões nas matérias básicas e mais de 320 nas matérias de maior peso.",
-      "Priorizar questões difíceis e pegadinhas compatíveis com o padrão IGEDUC, sem inventar proveniência oficial."
+      "Executar o importador em dry-run e validar contagens antes de qualquer gravação.",
+      "Auditar duplicidade literal contra os cursos efetivamente presentes no ambiente de produção.",
+      "Não publicar, importar ou realizar deploy sem autorização expressa do responsável.",
+      "Preservar 1.200 questões, 48 aulas, gabarito único A–E e vínculos de tópicos."
     ],
-    "remaining_to_target": 576
+    "remaining_to_target": 0,
+    "completed_at": "2026-09-18"
   }
 }
