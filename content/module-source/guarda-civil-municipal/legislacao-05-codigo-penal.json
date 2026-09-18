@@ -25,27 +25,27 @@
         "options": [
           {
             "position": 1,
+            "body": "a pessoa que desconhece a lei.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "o menor de 18 anos.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "todo maior de 60 anos.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "qualquer agente embriagado voluntariamente.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "todo servidor público.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "a pessoa que desconhece a lei.",
+            "body": "todo servidor público.",
             "is_correct": false
           }
         ],
@@ -63,27 +63,27 @@
         "options": [
           {
             "position": 1,
-            "body": "roubo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "furto.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "extorsão.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "concussão.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "peculato.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "roubo.",
             "is_correct": false
           }
         ],
@@ -101,27 +101,27 @@
         "options": [
           {
             "position": 1,
-            "body": "corrupção ativa.",
+            "body": "difamação.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "prevaricação.",
+            "body": "corrupção ativa.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "prevaricação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "concussão.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "furto.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "difamação.",
+            "body": "furto.",
             "is_correct": false
           }
         ],
@@ -139,27 +139,27 @@
         "options": [
           {
             "position": 1,
-            "body": "injúria.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "difamação sem fato criminoso.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "ameaça.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "calúnia.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "desobediência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "injúria.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "difamação sem fato criminoso.",
             "is_correct": false
           }
         ],
@@ -177,28 +177,28 @@
         "options": [
           {
             "position": 1,
+            "body": "extorsão.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "furto simples.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "apropriação indébita.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "dano.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "peculato.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "extorsão.",
-            "is_correct": true
           }
         ],
         "explanation": "A cooperação constrangida da vítima distingue a extorsão.",
@@ -215,27 +215,27 @@
         "options": [
           {
             "position": 1,
-            "body": "peculato.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "concussão necessariamente.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "prevaricação.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "injúria.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "associação criminosa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "peculato.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "concussão necessariamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "prevaricação.",
             "is_correct": false
           }
         ],
@@ -253,27 +253,27 @@
         "options": [
           {
             "position": 1,
-            "body": "roubo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "prevaricação.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "moeda falsa.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "homicídio culposo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "violação de domicílio.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "roubo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "prevaricação.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "moeda falsa.",
             "is_correct": false
           }
         ],
@@ -291,28 +291,28 @@
         "options": [
           {
             "position": 1,
-            "body": "apenas falsidade ideológica praticada pelo emissor.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "furto qualificado.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "uso de documento falso.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "calúnia.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "fato atípico.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas falsidade ideológica praticada pelo emissor.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "furto qualificado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "uso de documento falso.",
+            "is_correct": true
           }
         ],
         "explanation": "O uso consciente possui tipo próprio no título da fé pública.",
@@ -329,27 +329,27 @@
         "options": [
           {
             "position": 1,
-            "body": "patrimônio público apenas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "fé pública.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "propriedade imaterial.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "liberdade individual.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "administração da Justiça exclusivamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "patrimônio público apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fé pública.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "propriedade imaterial.",
             "is_correct": false
           }
         ],
@@ -367,28 +367,28 @@
         "options": [
           {
             "position": 1,
-            "body": "deve substituir crimes patrimoniais.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é obrigatório por constar em qualquer lei penal.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "integra o título da fé pública.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "é sinônimo de crime contra a vida.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "fica fora do recorte específico do Código Penal definido no edital.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "deve substituir crimes patrimoniais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é obrigatório por constar em qualquer lei penal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "integra o título da fé pública.",
+            "is_correct": false
           }
         ],
         "explanation": "O currículo limita expressamente os títulos do Código Penal cobrados.",
@@ -405,28 +405,28 @@
         "options": [
           {
             "position": 1,
-            "body": "o menor de 18 anos.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "todo maior de 60 anos.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "qualquer agente embriagado voluntariamente.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "todo servidor público.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "a pessoa que desconhece a lei.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o menor de 18 anos.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O art. 27 fixa inimputabilidade dos menores de dezoito anos.",
@@ -445,27 +445,27 @@
         "options": [
           {
             "position": 1,
-            "body": "ameaça.",
+            "body": "difamação sem fato criminoso.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "ameaça.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "calúnia.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "desobediência.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "injúria.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "difamação sem fato criminoso.",
+            "body": "injúria.",
             "is_correct": false
           }
         ],
@@ -485,27 +485,27 @@
         "options": [
           {
             "position": 1,
-            "body": "injúria.",
+            "body": "prevaricação.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "associação criminosa.",
+            "body": "injúria.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "associação criminosa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "peculato.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "concussão necessariamente.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "prevaricação.",
+            "body": "concussão necessariamente.",
             "is_correct": false
           }
         ],
@@ -525,28 +525,28 @@
         "options": [
           {
             "position": 1,
-            "body": "fato atípico.",
+            "body": "calúnia.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "apenas falsidade ideológica praticada pelo emissor.",
+            "body": "fato atípico.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "furto qualificado.",
+            "body": "apenas falsidade ideológica praticada pelo emissor.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "uso de documento falso.",
-            "is_correct": true
+            "body": "furto qualificado.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "calúnia.",
-            "is_correct": false
+            "body": "uso de documento falso.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O uso consciente possui tipo próprio no título da fé pública.",
@@ -565,28 +565,28 @@
         "options": [
           {
             "position": 1,
-            "body": "deve substituir crimes patrimoniais.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é obrigatório por constar em qualquer lei penal.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "integra o título da fé pública.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "é sinônimo de crime contra a vida.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "fica fora do recorte específico do Código Penal definido no edital.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "deve substituir crimes patrimoniais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é obrigatório por constar em qualquer lei penal.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O currículo limita expressamente os títulos do Código Penal cobrados.",
