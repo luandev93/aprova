@@ -12,41 +12,41 @@
     "objective": "Compreender princípios, integrantes, funcionamento e instrumentos do SUSP e da PNSPDS.",
     "content_markdown": "# Aula 5 — Sistema Único de Segurança Pública\n\n## 1. Finalidade\nA Lei nº 13.675/2018 institui o Susp e cria a PNSPDS para preservar ordem pública e incolumidade das pessoas e do patrimônio mediante atuação conjunta, coordenada, sistêmica e integrada, articulada com a sociedade.\n\n## 2. Competências federativas\nA União estabelece a política nacional; Estados, Distrito Federal e Municípios estabelecem políticas próprias, observadas as diretrizes nacionais e suas competências legais.\n\n## 3. Princípios\nIncluem direitos humanos, eficiência preventiva e repressiva, participação social, resolução pacífica, força comedida e proporcional, proteção da vida e do ambiente, transparência e prestação de contas.\n\n## 4. Diretrizes\nDestacam-se atendimento imediato, planejamento sistêmico, atuação integrada, capacitação continuada, compartilhamento de informações, policiamento de proximidade e atendimento humanizado a vulneráveis.\n\n## 5. Integração\nO Susp integra órgãos de segurança e defesa social. Guardas municipais figuram como integrantes operacionais. A integração ocorre respeitando atribuições legais, por operações, estratégias, aceitação mútua de registros, compartilhamento de informações e intercâmbio técnico.\n\n## 6. Governança e plano\nO Ministério da Justiça coordena o Susp. O Plano Nacional estabelece estratégias, metas, indicadores e ações; planos dos entes devem guardar compatibilidade.\n\n## 7. Dados e formação\nO sistema valoriza interoperabilidade, dados nacionais, inteligência, formação padronizada e matriz curricular, preservando especificidades institucionais e regionais.\n\n## 8. Prova\nIntegração não elimina competências. Guardas participam do sistema, mas isso não as transforma automaticamente em polícia judiciária.",
     "question_pool_policy": {
-      "minimum_target": 15,
+      "minimum_target": 55,
       "official_first": false,
       "original_questions_only_when_official_is_insufficient": true
     },
     "questions": [
       {
-        "id": "APROVA-GCM-PROF-SUSP-001",
+        "id": "APROVA-GCM-PROF-05-001",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
         "statement": "A finalidade central do Susp e da PNSPDS é:",
         "options": [
           {
             "position": 1,
-            "body": "centralizar toda segurança nos Municípios.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "substituir os órgãos estaduais.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "privatizar a segurança pública.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "limitar ações à defesa patrimonial federal.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "preservar a ordem pública e a incolumidade das pessoas e do patrimônio por atuação integrada.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "centralizar toda segurança nos Municípios.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substituir os órgãos estaduais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "privatizar a segurança pública.",
+            "is_correct": false
           }
         ],
         "explanation": "O art. 1º enuncia finalidade e atuação conjunta, coordenada, sistêmica e integrada.",
@@ -56,34 +56,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-002",
+        "id": "APROVA-GCM-PROF-05-002",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
         "statement": "Segundo a lei, a segurança pública é:",
         "options": [
           {
             "position": 1,
-            "body": "dever exclusivo da União.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "dever do Estado e responsabilidade de todos, no âmbito das competências legais de cada ente.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "responsabilidade apenas das polícias.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "atribuição privada sem controle estatal.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "competência exclusiva dos Estados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "dever exclusivo da União.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "dever do Estado e responsabilidade de todos, no âmbito das competências legais de cada ente.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "responsabilidade apenas das polícias.",
             "is_correct": false
           }
         ],
@@ -94,35 +94,35 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-003",
+        "id": "APROVA-GCM-PROF-05-003",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
         "statement": "As guardas municipais, no Susp:",
         "options": [
           {
             "position": 1,
-            "body": "substituem as polícias civis.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "atuam apenas mediante intervenção federal.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "são expressamente excluídas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "tornam-se polícia judiciária.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "integram operacionalmente o sistema, respeitadas suas atribuições legais.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "substituem as polícias civis.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "atuam apenas mediante intervenção federal.",
+            "is_correct": false
           }
         ],
         "explanation": "A lei inclui as guardas entre integrantes operacionais sem ampliar automaticamente suas competências.",
@@ -132,34 +132,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-004",
+        "id": "APROVA-GCM-PROF-05-004",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Qual alternativa apresenta princípio da PNSPDS?",
         "options": [
           {
             "position": 1,
-            "body": "Uso ilimitado da força em emergências.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Sigilo de toda informação pública.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Supressão da participação social.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Uso comedido e proporcional da força, pautado na proteção de direitos humanos.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Atuação sem prestação de contas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Uso ilimitado da força em emergências.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sigilo de toda informação pública.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Supressão da participação social.",
             "is_correct": false
           }
         ],
@@ -170,35 +170,35 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-005",
+        "id": "APROVA-GCM-PROF-05-005",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "A atuação integrada prevista na lei deve:",
         "options": [
           {
             "position": 1,
-            "body": "impedir compartilhamento de dados.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "dispensar avaliação dos resultados.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "respeitar as atribuições legais e racionalizar meios com base em boas práticas.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "eliminar as competências de cada órgão.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "permitir comando informal sem planejamento.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "impedir compartilhamento de dados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "dispensar avaliação dos resultados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "respeitar as atribuições legais e racionalizar meios com base em boas práticas.",
+            "is_correct": true
           }
         ],
         "explanation": "Integração e cooperação não apagam limites legais.",
@@ -208,34 +208,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-006",
+        "id": "APROVA-GCM-PROF-05-006",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Compete estabelecer a PNSPDS nacional:",
         "options": [
           {
             "position": 1,
+            "body": "ao Ministério Público.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "à União; os demais entes estabelecem políticas próprias observando as diretrizes nacionais.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "a cada guarda municipal isoladamente.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "somente ao Poder Judiciário.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "exclusivamente às polícias militares.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "ao Ministério Público.",
+            "body": "exclusivamente às polícias militares.",
             "is_correct": false
           }
         ],
@@ -246,34 +246,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-007",
+        "id": "APROVA-GCM-PROF-05-007",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "É diretriz da PNSPDS:",
         "options": [
           {
             "position": 1,
-            "body": "repressão sem prevenção.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "policiamento de proximidade com foco na resolução de problemas.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "isolamento entre instituições.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "proibição de capacitação continuada.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "distribuição do efetivo por critérios políticos apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "repressão sem prevenção.",
             "is_correct": false
           }
         ],
@@ -284,34 +284,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-008",
+        "id": "APROVA-GCM-PROF-05-008",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
         "statement": "A integração do Susp pode envolver:",
         "options": [
           {
             "position": 1,
-            "body": "fusão obrigatória de todas as carreiras.",
+            "body": "dispensa de protocolos e planejamento.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "extinção dos registros locais.",
+            "body": "fusão obrigatória de todas as carreiras.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "extinção dos registros locais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "operações combinadas, compartilhamento de informações e intercâmbio técnico.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "transferência automática de comando.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "dispensa de protocolos e planejamento.",
+            "body": "transferência automática de comando.",
             "is_correct": false
           }
         ],
@@ -322,35 +322,35 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-009",
+        "id": "APROVA-GCM-PROF-05-009",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
         "statement": "Um plano municipal de segurança que contrarie frontalmente diretrizes nacionais:",
         "options": [
           {
             "position": 1,
-            "body": "é sempre válido por autonomia absoluta.",
+            "body": "dispensa indicadores e avaliação.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "revoga a política nacional no Município.",
+            "body": "é sempre válido por autonomia absoluta.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "transforma a guarda em órgão federal.",
+            "body": "revoga a política nacional no Município.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "desatende a regra de observância da política nacional, sem prejuízo da autonomia local dentro da lei.",
-            "is_correct": true
+            "body": "transforma a guarda em órgão federal.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "dispensa indicadores e avaliação.",
-            "is_correct": false
+            "body": "desatende a regra de observância da política nacional, sem prejuízo da autonomia local dentro da lei.",
+            "is_correct": true
           }
         ],
         "explanation": "Políticas locais devem observar diretrizes nacionais.",
@@ -360,34 +360,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-010",
+        "id": "APROVA-GCM-PROF-05-010",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
         "statement": "A publicidade no sistema alcança:",
         "options": [
           {
             "position": 1,
-            "body": "informações não sigilosas, em conjunto com transparência e prestação de contas.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "todo dado, inclusive protegido.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "nenhuma informação operacional.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "apenas informações autorizadas por particulares.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "somente dados antigos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "informações não sigilosas, em conjunto com transparência e prestação de contas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "todo dado, inclusive protegido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "nenhuma informação operacional.",
             "is_correct": false
           }
         ],
@@ -398,34 +398,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-011",
+        "id": "APROVA-GCM-PROF-05-011",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
         "statement": "Em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, a finalidade central do Susp e da PNSPDS é:",
         "options": [
           {
             "position": 1,
-            "body": "privatizar a segurança pública.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "limitar ações à defesa patrimonial federal.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "preservar a ordem pública e a incolumidade das pessoas e do patrimônio por atuação integrada.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "centralizar toda segurança nos Municípios.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "substituir os órgãos estaduais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "privatizar a segurança pública.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "limitar ações à defesa patrimonial federal.",
             "is_correct": false
           }
         ],
@@ -438,34 +438,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-012",
+        "id": "APROVA-GCM-PROF-05-012",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Considere a situação apresentada em um treinamento operacional: qual alternativa apresenta princípio da PNSPDS?",
         "options": [
           {
             "position": 1,
-            "body": "Uso comedido e proporcional da força, pautado na proteção de direitos humanos.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "Atuação sem prestação de contas.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Uso ilimitado da força em emergências.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Sigilo de toda informação pública.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Supressão da participação social.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Uso comedido e proporcional da força, pautado na proteção de direitos humanos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Atuação sem prestação de contas.",
             "is_correct": false
           }
         ],
@@ -478,35 +478,35 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-013",
+        "id": "APROVA-GCM-PROF-05-013",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Durante um simulado voltado à atuação da guarda municipal, compete estabelecer a PNSPDS nacional:",
         "options": [
           {
             "position": 1,
-            "body": "somente ao Poder Judiciário.",
+            "body": "a cada guarda municipal isoladamente.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "exclusivamente às polícias militares.",
+            "body": "somente ao Poder Judiciário.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "ao Ministério Público.",
+            "body": "exclusivamente às polícias militares.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "à União; os demais entes estabelecem políticas próprias observando as diretrizes nacionais.",
-            "is_correct": true
+            "body": "ao Ministério Público.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "a cada guarda municipal isoladamente.",
-            "is_correct": false
+            "body": "à União; os demais entes estabelecem políticas próprias observando as diretrizes nacionais.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O art. 3º distribui essas competências.",
@@ -518,35 +518,35 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-014",
+        "id": "APROVA-GCM-PROF-05-014",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
         "statement": "À luz da redação legal vigente, examine o problema: a integração do Susp pode envolver:",
         "options": [
           {
             "position": 1,
-            "body": "transferência automática de comando.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "dispensa de protocolos e planejamento.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "fusão obrigatória de todas as carreiras.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "extinção dos registros locais.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "operações combinadas, compartilhamento de informações e intercâmbio técnico.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "transferência automática de comando.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "dispensa de protocolos e planejamento.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A lei adota mecanismos cooperativos, não fusão institucional.",
@@ -558,7 +558,7 @@
         ]
       },
       {
-        "id": "APROVA-GCM-PROF-SUSP-015",
+        "id": "APROVA-GCM-PROF-05-015",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
         "statement": "Em estudo de caso para o concurso de Trindade-PE, a publicidade no sistema alcança:",
@@ -595,6 +595,1630 @@
           "transparência",
           "Trindade-PE",
           "revisão aplicada"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, qual alternativa apresenta princípio da PNSPDS?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Sigilo de toda informação pública.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Supressão da participação social.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Uso comedido e proporcional da força, pautado na proteção de direitos humanos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Atuação sem prestação de contas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Uso ilimitado da força em emergências.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 4º prevê força comedida e proporcional e direitos humanos.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "princípios",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, a finalidade central do Susp e da PNSPDS é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "limitar ações à defesa patrimonial federal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "preservar a ordem pública e a incolumidade das pessoas e do patrimônio por atuação integrada.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "centralizar toda segurança nos Municípios.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substituir os órgãos estaduais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "privatizar a segurança pública.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 1º enuncia finalidade e atuação conjunta, coordenada, sistêmica e integrada.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "finalidade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em treinamento preparatório para a atuação municipal, as guardas municipais, no Susp:",
+        "options": [
+          {
+            "position": 1,
+            "body": "substituem as polícias civis.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "atuam apenas mediante intervenção federal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "são expressamente excluídas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "tornam-se polícia judiciária.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "integram operacionalmente o sistema, respeitadas suas atribuições legais.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei inclui as guardas entre integrantes operacionais sem ampliar automaticamente suas competências.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "guardas municipais",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo estudado nesta aula, a publicidade no sistema alcança:",
+        "options": [
+          {
+            "position": 1,
+            "body": "nenhuma informação operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas informações autorizadas por particulares.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "somente dados antigos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "informações não sigilosas, em conjunto com transparência e prestação de contas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "todo dado, inclusive protegido.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei concilia publicidade de dados não sigilosos com proteção de informações legalmente restritas.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "transparência",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma análise de nível elevado, nos termos de a lei, a segurança pública é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "dever do Estado e responsabilidade de todos, no âmbito das competências legais de cada ente.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "responsabilidade apenas das polícias.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "atribuição privada sem controle estatal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "competência exclusiva dos Estados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "dever exclusivo da União.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É a regra do art. 2º.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "responsabilidade",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a revisão final para a prova, um plano municipal de segurança que contrarie frontalmente diretrizes nacionais:",
+        "options": [
+          {
+            "position": 1,
+            "body": "transforma a guarda em órgão federal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "desatende a regra de observância da política nacional, sem prejuízo da autonomia local dentro da lei.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dispensa indicadores e avaliação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é sempre válido por autonomia absoluta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "revoga a política nacional no Município.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Políticas locais devem observar diretrizes nacionais.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "planos",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: a finalidade central do Susp e da PNSPDS é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "preservar a ordem pública e a incolumidade das pessoas e do patrimônio por atuação integrada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "centralizar toda segurança nos Municípios.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "substituir os órgãos estaduais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "privatizar a segurança pública.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "limitar ações à defesa patrimonial federal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 1º enuncia finalidade e atuação conjunta, coordenada, sistêmica e integrada.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "finalidade",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, a integração do Susp pode envolver:",
+        "options": [
+          {
+            "position": 1,
+            "body": "fusão obrigatória de todas as carreiras.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "extinção dos registros locais.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "operações combinadas, compartilhamento de informações e intercâmbio técnico.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "transferência automática de comando.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "dispensa de protocolos e planejamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei adota mecanismos cooperativos, não fusão institucional.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "cooperação",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, a publicidade no sistema alcança:",
+        "options": [
+          {
+            "position": 1,
+            "body": "nenhuma informação operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas informações autorizadas por particulares.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "somente dados antigos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "informações não sigilosas, em conjunto com transparência e prestação de contas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "todo dado, inclusive protegido.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei concilia publicidade de dados não sigilosos com proteção de informações legalmente restritas.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "transparência",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma avaliação que exige atenção às exceções, é diretriz da PNSPDS:",
+        "options": [
+          {
+            "position": 1,
+            "body": "isolamento entre instituições.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "proibição de capacitação continuada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "distribuição do efetivo por critérios políticos apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "repressão sem prevenção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "policiamento de proximidade com foco na resolução de problemas.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 5º inclui policiamento de proximidade e resolução de problemas.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "diretrizes",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a literalidade e a aplicação do conteúdo, à luz da redação legal vigente, examine o problema: a integração do Susp pode envolver:",
+        "options": [
+          {
+            "position": 1,
+            "body": "operações combinadas, compartilhamento de informações e intercâmbio técnico.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "transferência automática de comando.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "dispensa de protocolos e planejamento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fusão obrigatória de todas as carreiras.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "extinção dos registros locais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei adota mecanismos cooperativos, não fusão institucional.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "cooperação",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-027",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um exercício de comparação entre regras e exceções, compete estabelecer a PNSPDS nacional:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a cada guarda municipal isoladamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "somente ao Poder Judiciário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclusivamente às polícias militares.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ao Ministério Público.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "à União; os demais entes estabelecem políticas próprias observando as diretrizes nacionais.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 3º distribui essas competências.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "competência",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-028",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante um simulado voltado à atuação da guarda municipal, compete estabelecer a PNSPDS nacional:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ao Ministério Público.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "à União; os demais entes estabelecem políticas próprias observando as diretrizes nacionais.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "a cada guarda municipal isoladamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente ao Poder Judiciário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exclusivamente às polícias militares.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 3º distribui essas competências.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "competência",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-029",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão contextualizada de maior complexidade, a atuação integrada prevista na lei deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "permitir comando informal sem planejamento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "impedir compartilhamento de dados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "dispensar avaliação dos resultados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "respeitar as atribuições legais e racionalizar meios com base em boas práticas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "eliminar as competências de cada órgão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Integração e cooperação não apagam limites legais.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "integração",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-030",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um treinamento operacional: qual alternativa apresenta princípio da PNSPDS?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Sigilo de toda informação pública.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Supressão da participação social.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Uso comedido e proporcional da força, pautado na proteção de direitos humanos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Atuação sem prestação de contas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Uso ilimitado da força em emergências.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º prevê força comedida e proporcional e direitos humanos.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "princípios",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-031",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, qual alternativa apresenta princípio da PNSPDS?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Uso comedido e proporcional da força, pautado na proteção de direitos humanos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Atuação sem prestação de contas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Uso ilimitado da força em emergências.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sigilo de toda informação pública.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Supressão da participação social.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 4º prevê força comedida e proporcional e direitos humanos.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "princípios",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-032",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, a finalidade central do Susp e da PNSPDS é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "centralizar toda segurança nos Municípios.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "substituir os órgãos estaduais.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "privatizar a segurança pública.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "limitar ações à defesa patrimonial federal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "preservar a ordem pública e a incolumidade das pessoas e do patrimônio por atuação integrada.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 1º enuncia finalidade e atuação conjunta, coordenada, sistêmica e integrada.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "finalidade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-033",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em treinamento preparatório para a atuação municipal, as guardas municipais, no Susp:",
+        "options": [
+          {
+            "position": 1,
+            "body": "tornam-se polícia judiciária.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "integram operacionalmente o sistema, respeitadas suas atribuições legais.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "substituem as polícias civis.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "atuam apenas mediante intervenção federal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "são expressamente excluídas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei inclui as guardas entre integrantes operacionais sem ampliar automaticamente suas competências.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "guardas municipais",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-034",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo estudado nesta aula, a publicidade no sistema alcança:",
+        "options": [
+          {
+            "position": 1,
+            "body": "nenhuma informação operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas informações autorizadas por particulares.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "somente dados antigos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "informações não sigilosas, em conjunto com transparência e prestação de contas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "todo dado, inclusive protegido.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei concilia publicidade de dados não sigilosos com proteção de informações legalmente restritas.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "transparência",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-035",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma análise de nível elevado, nos termos de a lei, a segurança pública é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "competência exclusiva dos Estados.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "dever exclusivo da União.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "dever do Estado e responsabilidade de todos, no âmbito das competências legais de cada ente.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "responsabilidade apenas das polícias.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "atribuição privada sem controle estatal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É a regra do art. 2º.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "responsabilidade",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-036",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a revisão final para a prova, um plano municipal de segurança que contrarie frontalmente diretrizes nacionais:",
+        "options": [
+          {
+            "position": 1,
+            "body": "transforma a guarda em órgão federal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "desatende a regra de observância da política nacional, sem prejuízo da autonomia local dentro da lei.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dispensa indicadores e avaliação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é sempre válido por autonomia absoluta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "revoga a política nacional no Município.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Políticas locais devem observar diretrizes nacionais.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "planos",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-037",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: a finalidade central do Susp e da PNSPDS é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "privatizar a segurança pública.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "limitar ações à defesa patrimonial federal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "preservar a ordem pública e a incolumidade das pessoas e do patrimônio por atuação integrada.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "centralizar toda segurança nos Municípios.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "substituir os órgãos estaduais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 1º enuncia finalidade e atuação conjunta, coordenada, sistêmica e integrada.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "finalidade",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-038",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, a integração do Susp pode envolver:",
+        "options": [
+          {
+            "position": 1,
+            "body": "dispensa de protocolos e planejamento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "fusão obrigatória de todas as carreiras.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "extinção dos registros locais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "operações combinadas, compartilhamento de informações e intercâmbio técnico.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "transferência automática de comando.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei adota mecanismos cooperativos, não fusão institucional.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "cooperação",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-039",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, a publicidade no sistema alcança:",
+        "options": [
+          {
+            "position": 1,
+            "body": "todo dado, inclusive protegido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "nenhuma informação operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas informações autorizadas por particulares.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente dados antigos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "informações não sigilosas, em conjunto com transparência e prestação de contas.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei concilia publicidade de dados não sigilosos com proteção de informações legalmente restritas.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "transparência",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-040",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma avaliação que exige atenção às exceções, é diretriz da PNSPDS:",
+        "options": [
+          {
+            "position": 1,
+            "body": "policiamento de proximidade com foco na resolução de problemas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "isolamento entre instituições.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "proibição de capacitação continuada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "distribuição do efetivo por critérios políticos apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "repressão sem prevenção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 5º inclui policiamento de proximidade e resolução de problemas.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "diretrizes",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-041",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considerando a literalidade e a aplicação do conteúdo, à luz da redação legal vigente, examine o problema: a integração do Susp pode envolver:",
+        "options": [
+          {
+            "position": 1,
+            "body": "extinção dos registros locais.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "operações combinadas, compartilhamento de informações e intercâmbio técnico.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "transferência automática de comando.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "dispensa de protocolos e planejamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fusão obrigatória de todas as carreiras.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei adota mecanismos cooperativos, não fusão institucional.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "cooperação",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-042",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em um exercício de comparação entre regras e exceções, compete estabelecer a PNSPDS nacional:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente ao Poder Judiciário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "exclusivamente às polícias militares.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ao Ministério Público.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "à União; os demais entes estabelecem políticas próprias observando as diretrizes nacionais.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "a cada guarda municipal isoladamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 3º distribui essas competências.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "competência",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-043",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante um simulado voltado à atuação da guarda municipal, compete estabelecer a PNSPDS nacional:",
+        "options": [
+          {
+            "position": 1,
+            "body": "exclusivamente às polícias militares.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ao Ministério Público.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "à União; os demais entes estabelecem políticas próprias observando as diretrizes nacionais.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "a cada guarda municipal isoladamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente ao Poder Judiciário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 3º distribui essas competências.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "competência",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-044",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em uma questão contextualizada de maior complexidade, a atuação integrada prevista na lei deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "respeitar as atribuições legais e racionalizar meios com base em boas práticas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "eliminar as competências de cada órgão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "permitir comando informal sem planejamento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "impedir compartilhamento de dados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "dispensar avaliação dos resultados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Integração e cooperação não apagam limites legais.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "integração",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-045",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um treinamento operacional: qual alternativa apresenta princípio da PNSPDS?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Atuação sem prestação de contas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Uso ilimitado da força em emergências.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Sigilo de toda informação pública.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Supressão da participação social.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Uso comedido e proporcional da força, pautado na proteção de direitos humanos.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º prevê força comedida e proporcional e direitos humanos.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "princípios",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-046",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, qual alternativa apresenta princípio da PNSPDS?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Sigilo de toda informação pública.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Supressão da participação social.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Uso comedido e proporcional da força, pautado na proteção de direitos humanos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Atuação sem prestação de contas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Uso ilimitado da força em emergências.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 4º prevê força comedida e proporcional e direitos humanos.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "princípios",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-047",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, a finalidade central do Susp e da PNSPDS é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "substituir os órgãos estaduais.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "privatizar a segurança pública.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "limitar ações à defesa patrimonial federal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "preservar a ordem pública e a incolumidade das pessoas e do patrimônio por atuação integrada.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "centralizar toda segurança nos Municípios.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O art. 1º enuncia finalidade e atuação conjunta, coordenada, sistêmica e integrada.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "finalidade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-048",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em treinamento preparatório para a atuação municipal, as guardas municipais, no Susp:",
+        "options": [
+          {
+            "position": 1,
+            "body": "substituem as polícias civis.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "atuam apenas mediante intervenção federal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "são expressamente excluídas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "tornam-se polícia judiciária.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "integram operacionalmente o sistema, respeitadas suas atribuições legais.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei inclui as guardas entre integrantes operacionais sem ampliar automaticamente suas competências.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "guardas municipais",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-049",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "À luz do conteúdo estudado nesta aula, a publicidade no sistema alcança:",
+        "options": [
+          {
+            "position": 1,
+            "body": "informações não sigilosas, em conjunto com transparência e prestação de contas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "todo dado, inclusive protegido.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "nenhuma informação operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas informações autorizadas por particulares.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente dados antigos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei concilia publicidade de dados não sigilosos com proteção de informações legalmente restritas.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "transparência",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-050",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma análise de nível elevado, nos termos de a lei, a segurança pública é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "dever exclusivo da União.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "dever do Estado e responsabilidade de todos, no âmbito das competências legais de cada ente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "responsabilidade apenas das polícias.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "atribuição privada sem controle estatal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "competência exclusiva dos Estados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É a regra do art. 2º.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "responsabilidade",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-051",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Durante a revisão final para a prova, um plano municipal de segurança que contrarie frontalmente diretrizes nacionais:",
+        "options": [
+          {
+            "position": 1,
+            "body": "revoga a política nacional no Município.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "transforma a guarda em órgão federal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "desatende a regra de observância da política nacional, sem prejuízo da autonomia local dentro da lei.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "dispensa indicadores e avaliação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é sempre válido por autonomia absoluta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Políticas locais devem observar diretrizes nacionais.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "planos",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-052",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: a finalidade central do Susp e da PNSPDS é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "preservar a ordem pública e a incolumidade das pessoas e do patrimônio por atuação integrada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "centralizar toda segurança nos Municípios.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "substituir os órgãos estaduais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "privatizar a segurança pública.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "limitar ações à defesa patrimonial federal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 1º enuncia finalidade e atuação conjunta, coordenada, sistêmica e integrada.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "finalidade",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-053",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, a integração do Susp pode envolver:",
+        "options": [
+          {
+            "position": 1,
+            "body": "dispensa de protocolos e planejamento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "fusão obrigatória de todas as carreiras.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "extinção dos registros locais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "operações combinadas, compartilhamento de informações e intercâmbio técnico.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "transferência automática de comando.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei adota mecanismos cooperativos, não fusão institucional.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "cooperação",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-054",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, a publicidade no sistema alcança:",
+        "options": [
+          {
+            "position": 1,
+            "body": "todo dado, inclusive protegido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "nenhuma informação operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apenas informações autorizadas por particulares.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente dados antigos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "informações não sigilosas, em conjunto com transparência e prestação de contas.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei concilia publicidade de dados não sigilosos com proteção de informações legalmente restritas.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "transparência",
+          "Trindade-PE",
+          "revisão aplicada",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PROF-05-055",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma avaliação que exige atenção às exceções, é diretriz da PNSPDS:",
+        "options": [
+          {
+            "position": 1,
+            "body": "repressão sem prevenção.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "policiamento de proximidade com foco na resolução de problemas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "isolamento entre instituições.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "proibição de capacitação continuada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "distribuição do efetivo por critérios políticos apenas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O art. 5º inclui policiamento de proximidade e resolução de problemas.",
+        "topic_tags": [
+          "Lei nº 13.675/2018",
+          "diretrizes",
+          "GCM Trindade-PE",
+          "nível avançado"
         ]
       }
     ]
