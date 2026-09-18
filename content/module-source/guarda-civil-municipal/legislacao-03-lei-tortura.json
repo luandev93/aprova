@@ -25,27 +25,27 @@
         "options": [
           {
             "position": 1,
-            "body": "pode configurar tortura-prova.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "é sempre lesão simples apenas.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "é permitido à autoridade.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "exige finalidade econômica.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "não está na lei.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pode configurar tortura-prova.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "é sempre lesão simples apenas.",
             "is_correct": false
           }
         ],
@@ -63,27 +63,27 @@
         "options": [
           {
             "position": 1,
-            "body": "fora do território nacional.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "em local público necessariamente.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "sob guarda, poder ou autoridade do agente.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "condenada criminalmente.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "ligada por parentesco.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fora do território nacional.",
             "is_correct": false
           }
         ],
@@ -101,28 +101,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Não, exige policial.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Sim, diversos tipos não exigem agente público, embora essa condição possa aumentar a pena.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "Apenas servidor federal.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Somente militar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Não, somente juiz pode praticar.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Não, exige policial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Sim, diversos tipos não exigem agente público, embora essa condição possa aumentar a pena.",
+            "is_correct": true
           }
         ],
         "explanation": "A tortura é crime comum em várias modalidades; função pública é majorante.",
@@ -139,28 +139,28 @@
         "options": [
           {
             "position": 1,
+            "body": "responde pela modalidade omissiva prevista na lei.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "só responde se participou da violência.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "fica sempre isento.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "responde apenas administrativamente.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "recebe a mesma pena da morte automaticamente.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "responde pela modalidade omissiva prevista na lei.",
-            "is_correct": true
           }
         ],
         "explanation": "O § 2º prevê crime omissivo próprio.",
@@ -177,27 +177,27 @@
         "options": [
           {
             "position": 1,
-            "body": "o fato ocorrer de dia.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "a confissão ser verdadeira.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "o agente ser primário.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "ser o crime cometido por agente público.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "a vítima ser maior de 18 e menor de 60, por si só.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o fato ocorrer de dia.",
             "is_correct": false
           }
         ],
@@ -215,28 +215,28 @@
         "options": [
           {
             "position": 1,
-            "body": "há contravenção.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "incide forma qualificada pelo resultado com pena própria.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "o fato torna-se atípico.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "aplica-se apenas multa.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "a morte é irrelevante.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "há contravenção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "incide forma qualificada pelo resultado com pena própria.",
+            "is_correct": true
           }
         ],
         "explanation": "A lei prevê resultado morte no § 3º.",
@@ -253,27 +253,27 @@
         "options": [
           {
             "position": 1,
-            "body": "perda do cargo, função ou emprego e interdição pelo dobro do prazo da pena.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "suspensão por 30 dias.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "efeito sem previsão.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "aposentadoria compulsória benéfica.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "somente advertência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "perda do cargo, função ou emprego e interdição pelo dobro do prazo da pena.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "suspensão por 30 dias.",
             "is_correct": false
           }
         ],
@@ -291,27 +291,27 @@
         "options": [
           {
             "position": 1,
-            "body": "punida só se houver morte.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "afiançável em qualquer caso.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "sujeita apenas a ação privada.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "inafiançável e insuscetível de graça ou anistia.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "anistiável por ato administrativo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "punida só se houver morte.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "afiançável em qualquer caso.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sujeita apenas a ação privada.",
             "is_correct": false
           }
         ],
@@ -329,27 +329,27 @@
         "options": [
           {
             "position": 1,
-            "body": "somente discriminação racial é possível.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "não há tortura sem lesão física.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "pode configurar modalidade discriminatória de tortura.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "a grave ameaça exclui o crime.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "religião não é contemplada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente discriminação racial é possível.",
             "is_correct": false
           }
         ],
@@ -367,28 +367,28 @@
         "options": [
           {
             "position": 1,
-            "body": "nunca se submete à lei brasileira.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "só importa se o agente for brasileiro.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "depende de a vítima ser agente público.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "é sempre atípico.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "pode ser alcançado pela Lei nº 9.455/1997.",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "nunca se submete à lei brasileira.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "só importa se o agente for brasileiro.",
+            "is_correct": false
           }
         ],
         "explanation": "A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
@@ -405,28 +405,28 @@
         "options": [
           {
             "position": 1,
-            "body": "exige finalidade econômica.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "não está na lei.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "pode configurar tortura-prova.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "é sempre lesão simples apenas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "é permitido à autoridade.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exige finalidade econômica.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não está na lei.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pode configurar tortura-prova.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A obtenção de informação, declaração ou confissão é finalidade típica.",
@@ -525,27 +525,27 @@
         "options": [
           {
             "position": 1,
-            "body": "punida só se houver morte.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "afiançável em qualquer caso.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "sujeita apenas a ação privada.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "inafiançável e insuscetível de graça ou anistia.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "anistiável por ato administrativo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "punida só se houver morte.",
             "is_correct": false
           }
         ],
@@ -565,28 +565,28 @@
         "options": [
           {
             "position": 1,
-            "body": "nunca se submete à lei brasileira.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "só importa se o agente for brasileiro.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "depende de a vítima ser agente público.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "é sempre atípico.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "pode ser alcançado pela Lei nº 9.455/1997.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "nunca se submete à lei brasileira.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
@@ -601,1429 +601,1093 @@
         "id": "APROVA-GCM-LEG-03-016",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, quem tinha dever de evitar ou apurar tortura e se omite:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, a tortura é, Nos termos de a lei:",
         "options": [
           {
             "position": 1,
-            "body": "responde apenas administrativamente.",
+            "body": "sujeita apenas a ação privada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "recebe a mesma pena da morte automaticamente.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "responde pela modalidade omissiva prevista na lei.",
+            "body": "inafiançável e insuscetível de graça ou anistia.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "body": "anistiável por ato administrativo.",
+            "is_correct": false
+          },
+          {
             "position": 4,
-            "body": "só responde se participou da violência.",
+            "body": "punida só se houver morte.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "fica sempre isento.",
+            "body": "afiançável em qualquer caso.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O § 2º prevê crime omissivo próprio.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O § 6º contém essas restrições.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "omissão",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "inafiançabilidade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-017",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, obter confissão mediante violência que causa sofrimento físico:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: agente constrange por discriminação religiosa, com grave ameaça e sofrimento mental. Em tese:",
         "options": [
           {
             "position": 1,
-            "body": "é sempre lesão simples apenas.",
+            "body": "a grave ameaça exclui o crime.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "é permitido à autoridade.",
+            "body": "religião não é contemplada.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "exige finalidade econômica.",
+            "body": "somente discriminação racial é possível.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "não está na lei.",
+            "body": "não há tortura sem lesão física.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "pode configurar tortura-prova.",
+            "body": "pode configurar modalidade discriminatória de tortura.",
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A obtenção de informação, declaração ou confissão é finalidade típica.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei abrange discriminação racial ou religiosa e sofrimento físico ou mental.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "tortura-prova",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "discriminação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-018",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, a Lei de Tortura aplica-se a agente particular?",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, crime praticado fora do Brasil contra vítima brasileira:",
         "options": [
           {
             "position": 1,
-            "body": "Não, exige policial.",
+            "body": "depende de a vítima ser agente público.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Sim, diversos tipos não exigem agente público, embora essa condição possa aumentar a pena.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Apenas servidor federal.",
+            "body": "é sempre atípico.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "is_correct": true
+          },
+          {
             "position": 4,
-            "body": "Somente militar.",
+            "body": "nunca se submete à lei brasileira.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Não, somente juiz pode praticar.",
+            "body": "só importa se o agente for brasileiro.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A tortura é crime comum em várias modalidades; função pública é majorante.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "sujeito ativo",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "extraterritorialidade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-019",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, crime praticado fora do Brasil contra vítima brasileira:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, à luz da redação legal vigente, examine o problema: a tortura é, Nos termos de a lei:",
         "options": [
           {
             "position": 1,
-            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
-            "is_correct": true
+            "body": "punida só se houver morte.",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "nunca se submete à lei brasileira.",
+            "body": "afiançável em qualquer caso.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "só importa se o agente for brasileiro.",
+            "body": "sujeita apenas a ação privada.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "depende de a vítima ser agente público.",
-            "is_correct": false
+            "body": "inafiançável e insuscetível de graça ou anistia.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "é sempre atípico.",
+            "body": "anistiável por ato administrativo.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 6º contém essas restrições.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "extraterritorialidade",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "inafiançabilidade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-020",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, a tortura-castigo exige que a vítima esteja:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em estudo de caso para o concurso de Trindade-PE, crime praticado fora do Brasil contra vítima brasileira:",
         "options": [
           {
             "position": 1,
-            "body": "ligada por parentesco.",
-            "is_correct": false
+            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "fora do território nacional.",
+            "body": "nunca se submete à lei brasileira.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "em local público necessariamente.",
+            "body": "só importa se o agente for brasileiro.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "sob guarda, poder ou autoridade do agente.",
-            "is_correct": true
+            "body": "depende de a vítima ser agente público.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "condenada criminalmente.",
+            "body": "é sempre atípico.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A relação de guarda, poder ou autoridade integra o tipo.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "tortura-castigo",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "extraterritorialidade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-021",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, agente constrange por discriminação religiosa, com grave ameaça e sofrimento mental. Em tese:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, a tortura é, Nos termos de a lei:",
         "options": [
           {
             "position": 1,
-            "body": "a grave ameaça exclui o crime.",
+            "body": "punida só se houver morte.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "religião não é contemplada.",
+            "body": "afiançável em qualquer caso.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "somente discriminação racial é possível.",
+            "body": "sujeita apenas a ação privada.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "não há tortura sem lesão física.",
-            "is_correct": false
+            "body": "inafiançável e insuscetível de graça ou anistia.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "pode configurar modalidade discriminatória de tortura.",
-            "is_correct": true
+            "body": "anistiável por ato administrativo.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei abrange discriminação racial ou religiosa e sofrimento físico ou mental.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O § 6º contém essas restrições.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "discriminação",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "inafiançabilidade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-022",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: obter confissão mediante violência que causa sofrimento físico:",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: agente constrange por discriminação religiosa, com grave ameaça e sofrimento mental. Em tese:",
         "options": [
           {
             "position": 1,
-            "body": "exige finalidade econômica.",
+            "body": "somente discriminação racial é possível.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "não está na lei.",
+            "body": "não há tortura sem lesão física.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "pode configurar tortura-prova.",
+            "body": "pode configurar modalidade discriminatória de tortura.",
             "is_correct": true
           },
           {
             "position": 4,
-            "body": "é sempre lesão simples apenas.",
+            "body": "a grave ameaça exclui o crime.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "é permitido à autoridade.",
+            "body": "religião não é contemplada.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A obtenção de informação, declaração ou confissão é finalidade típica.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei abrange discriminação racial ou religiosa e sofrimento físico ou mental.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "tortura-prova",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "discriminação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-023",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, a tortura é, Nos termos de a lei:",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, crime praticado fora do Brasil contra vítima brasileira:",
         "options": [
           {
             "position": 1,
-            "body": "punida só se houver morte.",
-            "is_correct": false
+            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "afiançável em qualquer caso.",
+            "body": "nunca se submete à lei brasileira.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "sujeita apenas a ação privada.",
+            "body": "só importa se o agente for brasileiro.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "inafiançável e insuscetível de graça ou anistia.",
-            "is_correct": true
+            "body": "depende de a vítima ser agente público.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "anistiável por ato administrativo.",
+            "body": "é sempre atípico.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O § 6º contém essas restrições.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "inafiançabilidade",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "extraterritorialidade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, crime praticado fora do Brasil contra vítima brasileira:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, à luz da redação legal vigente, examine o problema: a tortura é, Nos termos de a lei:",
         "options": [
           {
             "position": 1,
-            "body": "é sempre atípico.",
+            "body": "sujeita apenas a ação privada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "body": "inafiançável e insuscetível de graça ou anistia.",
             "is_correct": true
           },
           {
             "position": 3,
-            "body": "nunca se submete à lei brasileira.",
+            "body": "anistiável por ato administrativo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "só importa se o agente for brasileiro.",
+            "body": "punida só se houver morte.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "depende de a vítima ser agente público.",
+            "body": "afiançável em qualquer caso.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 6º contém essas restrições.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "extraterritorialidade",
+          "inafiançabilidade",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-025",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, a condenação por tortura para agente público acarreta:",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: em estudo de caso para o concurso de Trindade-PE, crime praticado fora do Brasil contra vítima brasileira:",
         "options": [
           {
             "position": 1,
-            "body": "perda do cargo, função ou emprego e interdição pelo dobro do prazo da pena.",
-            "is_correct": true
+            "body": "nunca se submete à lei brasileira.",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "suspensão por 30 dias.",
+            "body": "só importa se o agente for brasileiro.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "efeito sem previsão.",
+            "body": "depende de a vítima ser agente público.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "aposentadoria compulsória benéfica.",
+            "body": "é sempre atípico.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "somente advertência.",
-            "is_correct": false
+            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É efeito expresso do § 5º.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "efeitos",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "extraterritorialidade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-026",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando a literalidade e a aplicação do conteúdo, à luz da redação legal vigente, examine o problema: a tortura é, Nos termos de a lei:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, a tortura é, Nos termos de a lei:",
         "options": [
           {
             "position": 1,
-            "body": "afiançável em qualquer caso.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "sujeita apenas a ação privada.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "inafiançável e insuscetível de graça ou anistia.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "anistiável por ato administrativo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "punida só se houver morte.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "afiançável em qualquer caso.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sujeita apenas a ação privada.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 6º contém essas restrições.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O § 6º contém essas restrições.",
         "topic_tags": [
           "Lei nº 9.455/1997",
           "inafiançabilidade",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-027",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um exercício de comparação entre regras e exceções, se da tortura resulta morte:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: agente constrange por discriminação religiosa, com grave ameaça e sofrimento mental. Em tese:",
         "options": [
           {
             "position": 1,
-            "body": "há contravenção.",
+            "body": "não há tortura sem lesão física.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "incide forma qualificada pelo resultado com pena própria.",
+            "body": "pode configurar modalidade discriminatória de tortura.",
             "is_correct": true
           },
           {
             "position": 3,
-            "body": "o fato torna-se atípico.",
+            "body": "a grave ameaça exclui o crime.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "aplica-se apenas multa.",
+            "body": "religião não é contemplada.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "a morte é irrelevante.",
+            "body": "somente discriminação racial é possível.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê resultado morte no § 3º.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei abrange discriminação racial ou religiosa e sofrimento físico ou mental.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "resultado morte",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "discriminação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-028",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante um simulado voltado à atuação da guarda municipal, se da tortura resulta morte:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, crime praticado fora do Brasil contra vítima brasileira:",
         "options": [
           {
             "position": 1,
-            "body": "incide forma qualificada pelo resultado com pena própria.",
-            "is_correct": true
+            "body": "nunca se submete à lei brasileira.",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "o fato torna-se atípico.",
+            "body": "só importa se o agente for brasileiro.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "aplica-se apenas multa.",
+            "body": "depende de a vítima ser agente público.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "a morte é irrelevante.",
+            "body": "é sempre atípico.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "há contravenção.",
-            "is_correct": false
+            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê resultado morte no § 3º.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "resultado morte",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "extraterritorialidade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-029",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma questão contextualizada de maior complexidade, é causa de aumento da pena:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, à luz da redação legal vigente, examine o problema: a tortura é, Nos termos de a lei:",
         "options": [
           {
             "position": 1,
-            "body": "o fato ocorrer de dia.",
+            "body": "punida só se houver morte.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "a confissão ser verdadeira.",
+            "body": "afiançável em qualquer caso.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "o agente ser primário.",
+            "body": "sujeita apenas a ação privada.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "ser o crime cometido por agente público.",
+            "body": "inafiançável e insuscetível de graça ou anistia.",
             "is_correct": true
           },
           {
             "position": 5,
-            "body": "a vítima ser maior de 18 e menor de 60, por si só.",
+            "body": "anistiável por ato administrativo.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A condição de agente público está no § 4º.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 6º contém essas restrições.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "majorante",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "inafiançabilidade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-030",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um treinamento operacional: quem tinha dever de evitar ou apurar tortura e se omite:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em estudo de caso para o concurso de Trindade-PE, crime praticado fora do Brasil contra vítima brasileira:",
         "options": [
           {
             "position": 1,
-            "body": "só responde se participou da violência.",
+            "body": "depende de a vítima ser agente público.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "fica sempre isento.",
+            "body": "é sempre atípico.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "responde apenas administrativamente.",
-            "is_correct": false
+            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "is_correct": true
           },
           {
             "position": 4,
-            "body": "recebe a mesma pena da morte automaticamente.",
+            "body": "nunca se submete à lei brasileira.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "responde pela modalidade omissiva prevista na lei.",
-            "is_correct": true
+            "body": "só importa se o agente for brasileiro.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 2º prevê crime omissivo próprio.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "omissão",
+          "extraterritorialidade",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-031",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, quem tinha dever de evitar ou apurar tortura e se omite:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, a tortura é, Nos termos de a lei:",
         "options": [
           {
             "position": 1,
-            "body": "responde apenas administrativamente.",
+            "body": "anistiável por ato administrativo.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "recebe a mesma pena da morte automaticamente.",
+            "body": "punida só se houver morte.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "responde pela modalidade omissiva prevista na lei.",
-            "is_correct": true
+            "body": "afiançável em qualquer caso.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "só responde se participou da violência.",
+            "body": "sujeita apenas a ação privada.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "fica sempre isento.",
-            "is_correct": false
+            "body": "inafiançável e insuscetível de graça ou anistia.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O § 2º prevê crime omissivo próprio.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O § 6º contém essas restrições.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "omissão",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "inafiançabilidade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-032",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, obter confissão mediante violência que causa sofrimento físico:",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: agente constrange por discriminação religiosa, com grave ameaça e sofrimento mental. Em tese:",
         "options": [
           {
             "position": 1,
-            "body": "não está na lei.",
+            "body": "somente discriminação racial é possível.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "pode configurar tortura-prova.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "é sempre lesão simples apenas.",
+            "body": "não há tortura sem lesão física.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "body": "pode configurar modalidade discriminatória de tortura.",
+            "is_correct": true
+          },
+          {
             "position": 4,
-            "body": "é permitido à autoridade.",
+            "body": "a grave ameaça exclui o crime.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "exige finalidade econômica.",
+            "body": "religião não é contemplada.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A obtenção de informação, declaração ou confissão é finalidade típica.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei abrange discriminação racial ou religiosa e sofrimento físico ou mental.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "tortura-prova",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "discriminação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-033",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, a Lei de Tortura aplica-se a agente particular?",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, crime praticado fora do Brasil contra vítima brasileira:",
         "options": [
           {
             "position": 1,
-            "body": "Somente militar.",
+            "body": "só importa se o agente for brasileiro.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Não, somente juiz pode praticar.",
+            "body": "depende de a vítima ser agente público.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Não, exige policial.",
+            "body": "é sempre atípico.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Sim, diversos tipos não exigem agente público, embora essa condição possa aumentar a pena.",
+            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
             "is_correct": true
           },
           {
             "position": 5,
-            "body": "Apenas servidor federal.",
+            "body": "nunca se submete à lei brasileira.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A tortura é crime comum em várias modalidades; função pública é majorante.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "sujeito ativo",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "extraterritorialidade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-034",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, crime praticado fora do Brasil contra vítima brasileira:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, à luz da redação legal vigente, examine o problema: a tortura é, Nos termos de a lei:",
         "options": [
           {
             "position": 1,
-            "body": "nunca se submete à lei brasileira.",
-            "is_correct": false
+            "body": "inafiançável e insuscetível de graça ou anistia.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "só importa se o agente for brasileiro.",
+            "body": "anistiável por ato administrativo.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "depende de a vítima ser agente público.",
+            "body": "punida só se houver morte.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "é sempre atípico.",
+            "body": "afiançável em qualquer caso.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
-            "is_correct": true
+            "body": "sujeita apenas a ação privada.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 6º contém essas restrições.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "extraterritorialidade",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "inafiançabilidade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-035",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, a tortura-castigo exige que a vítima esteja:",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: em estudo de caso para o concurso de Trindade-PE, crime praticado fora do Brasil contra vítima brasileira:",
         "options": [
           {
             "position": 1,
-            "body": "sob guarda, poder ou autoridade do agente.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "condenada criminalmente.",
+            "body": "é sempre atípico.",
             "is_correct": false
           },
           {
+            "position": 2,
+            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "is_correct": true
+          },
+          {
             "position": 3,
-            "body": "ligada por parentesco.",
+            "body": "nunca se submete à lei brasileira.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "fora do território nacional.",
+            "body": "só importa se o agente for brasileiro.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "em local público necessariamente.",
+            "body": "depende de a vítima ser agente público.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A relação de guarda, poder ou autoridade integra o tipo.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "tortura-castigo",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "extraterritorialidade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-036",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, agente constrange por discriminação religiosa, com grave ameaça e sofrimento mental. Em tese:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, a tortura é, Nos termos de a lei:",
         "options": [
           {
             "position": 1,
-            "body": "somente discriminação racial é possível.",
-            "is_correct": false
+            "body": "inafiançável e insuscetível de graça ou anistia.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "não há tortura sem lesão física.",
+            "body": "anistiável por ato administrativo.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "pode configurar modalidade discriminatória de tortura.",
-            "is_correct": true
+            "body": "punida só se houver morte.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "a grave ameaça exclui o crime.",
+            "body": "afiançável em qualquer caso.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "religião não é contemplada.",
+            "body": "sujeita apenas a ação privada.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei abrange discriminação racial ou religiosa e sofrimento físico ou mental.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O § 6º contém essas restrições.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "discriminação",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "inafiançabilidade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-037",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: obter confissão mediante violência que causa sofrimento físico:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: agente constrange por discriminação religiosa, com grave ameaça e sofrimento mental. Em tese:",
         "options": [
           {
             "position": 1,
-            "body": "não está na lei.",
+            "body": "somente discriminação racial é possível.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "pode configurar tortura-prova.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "é sempre lesão simples apenas.",
+            "body": "não há tortura sem lesão física.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "body": "pode configurar modalidade discriminatória de tortura.",
+            "is_correct": true
+          },
+          {
             "position": 4,
-            "body": "é permitido à autoridade.",
+            "body": "a grave ameaça exclui o crime.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "exige finalidade econômica.",
+            "body": "religião não é contemplada.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A obtenção de informação, declaração ou confissão é finalidade típica.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei abrange discriminação racial ou religiosa e sofrimento físico ou mental.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "tortura-prova",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "discriminação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-038",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, a tortura é, Nos termos de a lei:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, crime praticado fora do Brasil contra vítima brasileira:",
         "options": [
           {
             "position": 1,
-            "body": "anistiável por ato administrativo.",
+            "body": "só importa se o agente for brasileiro.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "punida só se houver morte.",
+            "body": "depende de a vítima ser agente público.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "afiançável em qualquer caso.",
+            "body": "é sempre atípico.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "sujeita apenas a ação privada.",
-            "is_correct": false
+            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "inafiançável e insuscetível de graça ou anistia.",
-            "is_correct": true
+            "body": "nunca se submete à lei brasileira.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O § 6º contém essas restrições.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "inafiançabilidade",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "extraterritorialidade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-039",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, crime praticado fora do Brasil contra vítima brasileira:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, à luz da redação legal vigente, examine o problema: a tortura é, Nos termos de a lei:",
         "options": [
           {
             "position": 1,
-            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
-            "is_correct": true
+            "body": "anistiável por ato administrativo.",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "nunca se submete à lei brasileira.",
+            "body": "punida só se houver morte.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "só importa se o agente for brasileiro.",
+            "body": "afiançável em qualquer caso.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "depende de a vítima ser agente público.",
+            "body": "sujeita apenas a ação privada.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "é sempre atípico.",
-            "is_correct": false
+            "body": "inafiançável e insuscetível de graça ou anistia.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 6º contém essas restrições.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "extraterritorialidade",
+          "inafiançabilidade",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-040",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, a condenação por tortura para agente público acarreta:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em estudo de caso para o concurso de Trindade-PE, crime praticado fora do Brasil contra vítima brasileira:",
         "options": [
           {
             "position": 1,
-            "body": "efeito sem previsão.",
+            "body": "é sempre atípico.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "aposentadoria compulsória benéfica.",
-            "is_correct": false
+            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "somente advertência.",
+            "body": "nunca se submete à lei brasileira.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "perda do cargo, função ou emprego e interdição pelo dobro do prazo da pena.",
-            "is_correct": true
+            "body": "só importa se o agente for brasileiro.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "suspensão por 30 dias.",
+            "body": "depende de a vítima ser agente público.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É efeito expresso do § 5º.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "efeitos",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "extraterritorialidade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-041",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando a literalidade e a aplicação do conteúdo, à luz da redação legal vigente, examine o problema: a tortura é, Nos termos de a lei:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, a tortura é, Nos termos de a lei:",
         "options": [
           {
             "position": 1,
-            "body": "inafiançável e insuscetível de graça ou anistia.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "anistiável por ato administrativo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "punida só se houver morte.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "afiançável em qualquer caso.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "sujeita apenas a ação privada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "inafiançável e insuscetível de graça ou anistia.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "anistiável por ato administrativo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "punida só se houver morte.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 6º contém essas restrições.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O § 6º contém essas restrições.",
         "topic_tags": [
           "Lei nº 9.455/1997",
           "inafiançabilidade",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-042",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um exercício de comparação entre regras e exceções, se da tortura resulta morte:",
-        "options": [
-          {
-            "position": 1,
-            "body": "a morte é irrelevante.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "há contravenção.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "incide forma qualificada pelo resultado com pena própria.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "o fato torna-se atípico.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "aplica-se apenas multa.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê resultado morte no § 3º.",
-        "topic_tags": [
-          "Lei nº 9.455/1997",
-          "resultado morte",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-LEG-03-043",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante um simulado voltado à atuação da guarda municipal, se da tortura resulta morte:",
-        "options": [
-          {
-            "position": 1,
-            "body": "aplica-se apenas multa.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "a morte é irrelevante.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "há contravenção.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "incide forma qualificada pelo resultado com pena própria.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "o fato torna-se atípico.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê resultado morte no § 3º.",
-        "topic_tags": [
-          "Lei nº 9.455/1997",
-          "resultado morte",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-LEG-03-044",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em uma questão contextualizada de maior complexidade, é causa de aumento da pena:",
-        "options": [
-          {
-            "position": 1,
-            "body": "o agente ser primário.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "ser o crime cometido por agente público.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "a vítima ser maior de 18 e menor de 60, por si só.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "o fato ocorrer de dia.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "a confissão ser verdadeira.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A condição de agente público está no § 4º.",
-        "topic_tags": [
-          "Lei nº 9.455/1997",
-          "majorante",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-LEG-03-045",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um treinamento operacional: quem tinha dever de evitar ou apurar tortura e se omite:",
-        "options": [
-          {
-            "position": 1,
-            "body": "só responde se participou da violência.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "fica sempre isento.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "responde apenas administrativamente.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "recebe a mesma pena da morte automaticamente.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "responde pela modalidade omissiva prevista na lei.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 2º prevê crime omissivo próprio.",
-        "topic_tags": [
-          "Lei nº 9.455/1997",
-          "omissão",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-LEG-03-046",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, quem tinha dever de evitar ou apurar tortura e se omite:",
-        "options": [
-          {
-            "position": 1,
-            "body": "fica sempre isento.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "responde apenas administrativamente.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "recebe a mesma pena da morte automaticamente.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "responde pela modalidade omissiva prevista na lei.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "só responde se participou da violência.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O § 2º prevê crime omissivo próprio.",
-        "topic_tags": [
-          "Lei nº 9.455/1997",
-          "omissão",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-LEG-03-047",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, obter confissão mediante violência que causa sofrimento físico:",
-        "options": [
-          {
-            "position": 1,
-            "body": "pode configurar tortura-prova.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "é sempre lesão simples apenas.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "é permitido à autoridade.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "exige finalidade econômica.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "não está na lei.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A obtenção de informação, declaração ou confissão é finalidade típica.",
-        "topic_tags": [
-          "Lei nº 9.455/1997",
-          "tortura-prova",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-LEG-03-048",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Em treinamento preparatório para a atuação municipal, a Lei de Tortura aplica-se a agente particular?",
-        "options": [
-          {
-            "position": 1,
-            "body": "Não, exige policial.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Sim, diversos tipos não exigem agente público, embora essa condição possa aumentar a pena.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Apenas servidor federal.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Somente militar.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Não, somente juiz pode praticar.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A tortura é crime comum em várias modalidades; função pública é majorante.",
-        "topic_tags": [
-          "Lei nº 9.455/1997",
-          "sujeito ativo",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-LEG-03-049",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "À luz do conteúdo estudado nesta aula, crime praticado fora do Brasil contra vítima brasileira:",
-        "options": [
-          {
-            "position": 1,
-            "body": "depende de a vítima ser agente público.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é sempre atípico.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "nunca se submete à lei brasileira.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "só importa se o agente for brasileiro.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
-        "topic_tags": [
-          "Lei nº 9.455/1997",
-          "extraterritorialidade",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-LEG-03-050",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Em uma análise de nível elevado, a tortura-castigo exige que a vítima esteja:",
-        "options": [
-          {
-            "position": 1,
-            "body": "condenada criminalmente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "ligada por parentesco.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "fora do território nacional.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "em local público necessariamente.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "sob guarda, poder ou autoridade do agente.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A relação de guarda, poder ou autoridade integra o tipo.",
-        "topic_tags": [
-          "Lei nº 9.455/1997",
-          "tortura-castigo",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-LEG-03-051",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Durante a revisão final para a prova, agente constrange por discriminação religiosa, com grave ameaça e sofrimento mental. Em tese:",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: agente constrange por discriminação religiosa, com grave ameaça e sofrimento mental. Em tese:",
         "options": [
           {
             "position": 1,
@@ -2051,427 +1715,729 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei abrange discriminação racial ou religiosa e sofrimento físico ou mental.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei abrange discriminação racial ou religiosa e sofrimento físico ou mental.",
         "topic_tags": [
           "Lei nº 9.455/1997",
           "discriminação",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-03-043",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, crime praticado fora do Brasil contra vítima brasileira:",
+        "options": [
+          {
+            "position": 1,
+            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "nunca se submete à lei brasileira.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "só importa se o agente for brasileiro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "depende de a vítima ser agente público.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é sempre atípico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
+        "topic_tags": [
+          "Lei nº 9.455/1997",
+          "extraterritorialidade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-03-044",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, à luz da redação legal vigente, examine o problema: a tortura é, Nos termos de a lei:",
+        "options": [
+          {
+            "position": 1,
+            "body": "punida só se houver morte.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "afiançável em qualquer caso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sujeita apenas a ação privada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "inafiançável e insuscetível de graça ou anistia.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "anistiável por ato administrativo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 6º contém essas restrições.",
+        "topic_tags": [
+          "Lei nº 9.455/1997",
+          "inafiançabilidade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-03-045",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: em estudo de caso para o concurso de Trindade-PE, crime praticado fora do Brasil contra vítima brasileira:",
+        "options": [
+          {
+            "position": 1,
+            "body": "nunca se submete à lei brasileira.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "só importa se o agente for brasileiro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "depende de a vítima ser agente público.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é sempre atípico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
+        "topic_tags": [
+          "Lei nº 9.455/1997",
+          "extraterritorialidade",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-03-046",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, a tortura é, Nos termos de a lei:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sujeita apenas a ação privada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "inafiançável e insuscetível de graça ou anistia.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "anistiável por ato administrativo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "punida só se houver morte.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "afiançável em qualquer caso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O § 6º contém essas restrições.",
+        "topic_tags": [
+          "Lei nº 9.455/1997",
+          "inafiançabilidade",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-03-047",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: quem tinha dever de evitar ou apurar tortura e se omite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "responde apenas administrativamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "recebe a mesma pena da morte automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "responde pela modalidade omissiva prevista na lei.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "só responde se participou da violência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fica sempre isento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O § 2º prevê crime omissivo próprio.",
+        "topic_tags": [
+          "Lei nº 9.455/1997",
+          "omissão",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-03-048",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, se da tortura resulta morte:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o fato torna-se atípico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "aplica-se apenas multa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a morte é irrelevante.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "há contravenção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "incide forma qualificada pelo resultado com pena própria.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei prevê resultado morte no § 3º.",
+        "topic_tags": [
+          "Lei nº 9.455/1997",
+          "resultado morte",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-03-049",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em uma questão de alta plausibilidade para a prova, a condenação por tortura para agente público acarreta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "perda do cargo, função ou emprego e interdição pelo dobro do prazo da pena.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "suspensão por 30 dias.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "efeito sem previsão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "aposentadoria compulsória benéfica.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente advertência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. É efeito expresso do § 5º.",
+        "topic_tags": [
+          "Lei nº 9.455/1997",
+          "efeitos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-03-050",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: considere a situação apresentada em um treinamento operacional: quem tinha dever de evitar ou apurar tortura e se omite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "fica sempre isento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "responde apenas administrativamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "recebe a mesma pena da morte automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "responde pela modalidade omissiva prevista na lei.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "só responde se participou da violência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 2º prevê crime omissivo próprio.",
+        "topic_tags": [
+          "Lei nº 9.455/1997",
+          "omissão",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-03-051",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, durante um simulado voltado à atuação da guarda municipal, se da tortura resulta morte:",
+        "options": [
+          {
+            "position": 1,
+            "body": "incide forma qualificada pelo resultado com pena própria.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "o fato torna-se atípico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "aplica-se apenas multa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a morte é irrelevante.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "há contravenção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê resultado morte no § 3º.",
+        "topic_tags": [
+          "Lei nº 9.455/1997",
+          "resultado morte",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-052",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: obter confissão mediante violência que causa sofrimento físico:",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: é causa de aumento da pena:",
         "options": [
           {
             "position": 1,
-            "body": "é permitido à autoridade.",
+            "body": "a confissão ser verdadeira.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "exige finalidade econômica.",
+            "body": "o agente ser primário.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "não está na lei.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "pode configurar tortura-prova.",
+            "body": "ser o crime cometido por agente público.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "body": "a vítima ser maior de 18 e menor de 60, por si só.",
+            "is_correct": false
+          },
+          {
             "position": 5,
-            "body": "é sempre lesão simples apenas.",
+            "body": "o fato ocorrer de dia.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A obtenção de informação, declaração ou confissão é finalidade típica.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A condição de agente público está no § 4º.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "tortura-prova",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "majorante",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-053",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, a tortura é, Nos termos de a lei:",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, quem tinha dever de evitar ou apurar tortura e se omite:",
         "options": [
           {
             "position": 1,
-            "body": "afiançável em qualquer caso.",
+            "body": "fica sempre isento.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "sujeita apenas a ação privada.",
+            "body": "responde apenas administrativamente.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "inafiançável e insuscetível de graça ou anistia.",
-            "is_correct": true
+            "body": "recebe a mesma pena da morte automaticamente.",
+            "is_correct": false
           },
           {
             "position": 4,
-            "body": "anistiável por ato administrativo.",
-            "is_correct": false
+            "body": "responde pela modalidade omissiva prevista na lei.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "punida só se houver morte.",
+            "body": "só responde se participou da violência.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O § 6º contém essas restrições.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O § 2º prevê crime omissivo próprio.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "inafiançabilidade",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "omissão",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-054",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Para resolver um caso hipotético de prova, em estudo de caso para o concurso de Trindade-PE, crime praticado fora do Brasil contra vítima brasileira:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, se da tortura resulta morte:",
         "options": [
           {
             "position": 1,
-            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
-            "is_correct": true
+            "body": "o fato torna-se atípico.",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "nunca se submete à lei brasileira.",
+            "body": "aplica-se apenas multa.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "só importa se o agente for brasileiro.",
+            "body": "a morte é irrelevante.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "depende de a vítima ser agente público.",
+            "body": "há contravenção.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "é sempre atípico.",
-            "is_correct": false
+            "body": "incide forma qualificada pelo resultado com pena própria.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A lei prevê resultado morte no § 3º.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "extraterritorialidade",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "resultado morte",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-055",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Em uma avaliação que exige atenção às exceções, a condenação por tortura para agente público acarreta:",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: a condenação por tortura para agente público acarreta:",
         "options": [
           {
             "position": 1,
-            "body": "suspensão por 30 dias.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "efeito sem previsão.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "aposentadoria compulsória benéfica.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "somente advertência.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "perda do cargo, função ou emprego e interdição pelo dobro do prazo da pena.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "suspensão por 30 dias.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "efeito sem previsão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aposentadoria compulsória benéfica.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É efeito expresso do § 5º.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. É efeito expresso do § 5º.",
         "topic_tags": [
           "Lei nº 9.455/1997",
           "efeitos",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-056",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
-        "statement": "Considerando a literalidade e a aplicação do conteúdo, à luz da redação legal vigente, examine o problema: a tortura é, Nos termos de a lei:",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, considere a situação apresentada em um treinamento operacional: quem tinha dever de evitar ou apurar tortura e se omite:",
         "options": [
           {
             "position": 1,
-            "body": "sujeita apenas a ação privada.",
+            "body": "responde apenas administrativamente.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "inafiançável e insuscetível de graça ou anistia.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "anistiável por ato administrativo.",
+            "body": "recebe a mesma pena da morte automaticamente.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "body": "responde pela modalidade omissiva prevista na lei.",
+            "is_correct": true
+          },
+          {
             "position": 4,
-            "body": "punida só se houver morte.",
+            "body": "só responde se participou da violência.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "afiançável em qualquer caso.",
+            "body": "fica sempre isento.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 6º contém essas restrições.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 2º prevê crime omissivo próprio.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "inafiançabilidade",
+          "omissão",
           "Trindade-PE",
           "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-057",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Em um exercício de comparação entre regras e exceções, se da tortura resulta morte:",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: a tortura-castigo exige que a vítima esteja:",
         "options": [
           {
             "position": 1,
-            "body": "o fato torna-se atípico.",
+            "body": "ligada por parentesco.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "aplica-se apenas multa.",
+            "body": "fora do território nacional.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "a morte é irrelevante.",
+            "body": "em local público necessariamente.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "há contravenção.",
-            "is_correct": false
+            "body": "sob guarda, poder ou autoridade do agente.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "incide forma qualificada pelo resultado com pena própria.",
-            "is_correct": true
+            "body": "condenada criminalmente.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê resultado morte no § 3º.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A relação de guarda, poder ou autoridade integra o tipo.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "resultado morte",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "tortura-castigo",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-058",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante um simulado voltado à atuação da guarda municipal, se da tortura resulta morte:",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, a Lei de Tortura aplica-se a agente particular?",
         "options": [
           {
             "position": 1,
-            "body": "aplica-se apenas multa.",
+            "body": "Não, exige policial.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "a morte é irrelevante.",
-            "is_correct": false
+            "body": "Sim, diversos tipos não exigem agente público, embora essa condição possa aumentar a pena.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "há contravenção.",
+            "body": "Apenas servidor federal.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "incide forma qualificada pelo resultado com pena própria.",
-            "is_correct": true
+            "body": "Somente militar.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "o fato torna-se atípico.",
+            "body": "Não, somente juiz pode praticar.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A lei prevê resultado morte no § 3º.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A tortura é crime comum em várias modalidades; função pública é majorante.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "resultado morte",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "sujeito ativo",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-059",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Em uma questão contextualizada de maior complexidade, é causa de aumento da pena:",
+        "statement": "Em uma questão de alta plausibilidade para a prova, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, obter confissão mediante violência que causa sofrimento físico:",
         "options": [
           {
             "position": 1,
-            "body": "ser o crime cometido por agente público.",
+            "body": "pode configurar tortura-prova.",
             "is_correct": true
           },
           {
             "position": 2,
-            "body": "a vítima ser maior de 18 e menor de 60, por si só.",
+            "body": "é sempre lesão simples apenas.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "o fato ocorrer de dia.",
+            "body": "é permitido à autoridade.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "a confissão ser verdadeira.",
+            "body": "exige finalidade econômica.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "o agente ser primário.",
+            "body": "não está na lei.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A condição de agente público está no § 4º.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A obtenção de informação, declaração ou confissão é finalidade típica.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "majorante",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "tortura-prova",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-060",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um treinamento operacional: quem tinha dever de evitar ou apurar tortura e se omite:",
-        "options": [
-          {
-            "position": 1,
-            "body": "responde apenas administrativamente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "recebe a mesma pena da morte automaticamente.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "responde pela modalidade omissiva prevista na lei.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "só responde se participou da violência.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "fica sempre isento.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. O § 2º prevê crime omissivo próprio.",
-        "topic_tags": [
-          "Lei nº 9.455/1997",
-          "omissão",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-LEG-03-061",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, quem tinha dever de evitar ou apurar tortura e se omite:",
-        "options": [
-          {
-            "position": 1,
-            "body": "recebe a mesma pena da morte automaticamente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "responde pela modalidade omissiva prevista na lei.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "só responde se participou da violência.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "fica sempre isento.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "responde apenas administrativamente.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O § 2º prevê crime omissivo próprio.",
-        "topic_tags": [
-          "Lei nº 9.455/1997",
-          "omissão",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-LEG-03-062",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, obter confissão mediante violência que causa sofrimento físico:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: obter confissão mediante violência que causa sofrimento físico:",
         "options": [
           {
             "position": 1,
@@ -2499,134 +2465,220 @@
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A obtenção de informação, declaração ou confissão é finalidade típica.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A obtenção de informação, declaração ou confissão é finalidade típica.",
         "topic_tags": [
           "Lei nº 9.455/1997",
           "tortura-prova",
-          "Trindade-PE",
-          "revisão aplicada",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-03-061",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, a tortura-castigo exige que a vítima esteja:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ligada por parentesco.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "fora do território nacional.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "em local público necessariamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "sob guarda, poder ou autoridade do agente.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "condenada criminalmente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A relação de guarda, poder ou autoridade integra o tipo.",
+        "topic_tags": [
+          "Lei nº 9.455/1997",
+          "tortura-castigo",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-LEG-03-062",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: a Lei de Tortura aplica-se a agente particular?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Apenas servidor federal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Somente militar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Não, somente juiz pode praticar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Não, exige policial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Sim, diversos tipos não exigem agente público, embora essa condição possa aumentar a pena.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A tortura é crime comum em várias modalidades; função pública é majorante.",
+        "topic_tags": [
+          "Lei nº 9.455/1997",
+          "sujeito ativo",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-063",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, a Lei de Tortura aplica-se a agente particular?",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, em uma revisão dirigida para a Guarda Civil Municipal de Trindade-PE, obter confissão mediante violência que causa sofrimento físico:",
         "options": [
           {
             "position": 1,
-            "body": "Somente militar.",
-            "is_correct": false
+            "body": "pode configurar tortura-prova.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "Não, somente juiz pode praticar.",
+            "body": "é sempre lesão simples apenas.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Não, exige policial.",
+            "body": "é permitido à autoridade.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Sim, diversos tipos não exigem agente público, embora essa condição possa aumentar a pena.",
-            "is_correct": true
+            "body": "exige finalidade econômica.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "Apenas servidor federal.",
+            "body": "não está na lei.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A tortura é crime comum em várias modalidades; função pública é majorante.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelas provas anteriores anexadas. A obtenção de informação, declaração ou confissão é finalidade típica.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "sujeito ativo",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "tortura-prova",
+          "Trindade-PE",
+          "revisão aplicada",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-064",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "À luz do conteúdo estudado nesta aula, crime praticado fora do Brasil contra vítima brasileira:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, obter confissão mediante violência que causa sofrimento físico:",
         "options": [
           {
             "position": 1,
-            "body": "depende de a vítima ser agente público.",
+            "body": "não está na lei.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "é sempre atípico.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "pode ser alcançado pela Lei nº 9.455/1997.",
+            "body": "pode configurar tortura-prova.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "body": "é sempre lesão simples apenas.",
+            "is_correct": false
+          },
+          {
             "position": 4,
-            "body": "nunca se submete à lei brasileira.",
+            "body": "é permitido à autoridade.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "só importa se o agente for brasileiro.",
+            "body": "exige finalidade econômica.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A lei prevê aplicação extraterritorial nas hipóteses indicadas.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A obtenção de informação, declaração ou confissão é finalidade típica.",
         "topic_tags": [
           "Lei nº 9.455/1997",
-          "extraterritorialidade",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "tortura-prova",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-LEG-03-065",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Em uma análise de nível elevado, a tortura-castigo exige que a vítima esteja:",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: a tortura-castigo exige que a vítima esteja:",
         "options": [
           {
             "position": 1,
-            "body": "sob guarda, poder ou autoridade do agente.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "condenada criminalmente.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "ligada por parentesco.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "fora do território nacional.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "em local público necessariamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sob guarda, poder ou autoridade do agente.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "condenada criminalmente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ligada por parentesco.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A relação de guarda, poder ou autoridade integra o tipo.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A relação de guarda, poder ou autoridade integra o tipo.",
         "topic_tags": [
           "Lei nº 9.455/1997",
           "tortura-castigo",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       }
     ]
