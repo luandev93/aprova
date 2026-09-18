@@ -63,28 +63,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Sigilo absoluto das atividades.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Uso progressivo da força.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "Militarização da estrutura.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Investigação criminal exclusiva.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Subordinação ao governador.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sigilo absoluto das atividades.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Uso progressivo da força.",
+            "is_correct": true
           }
         ],
         "explanation": "O uso progressivo da força integra expressamente os princípios mínimos.",
@@ -101,27 +101,27 @@
         "options": [
           {
             "position": 1,
-            "body": "por decreto judicial, subordinada ao tribunal.",
+            "body": "por resolução federal, subordinada ao Exército.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "por portaria estadual, subordinada ao governador.",
+            "body": "por decreto judicial, subordinada ao tribunal.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "por portaria estadual, subordinada ao governador.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "por lei, ficando ela subordinada ao chefe do Poder Executivo municipal.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "sem ato normativo, subordinada à polícia civil.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "por resolução federal, subordinada ao Exército.",
+            "body": "sem ato normativo, subordinada à polícia civil.",
             "is_correct": false
           }
         ],
@@ -139,27 +139,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Instaurar inquérito e indiciar o autor.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Julgar imediatamente a infração.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Liberar o autor após advertência.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Encaminhar o autor ao delegado de polícia e preservar o local, quando possível e necessário.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Encaminhar apenas à autoridade administrativa municipal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Instaurar inquérito e indiciar o autor.",
             "is_correct": false
           }
         ],
@@ -177,28 +177,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Só existe em guardas com mais de 50 servidores.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "É exercido exclusivamente pela corregedoria.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "É facultativo quando a guarda usa arma.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Recebe apenas elogios, nunca denúncias.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "A ouvidoria deve ser independente da direção e existir qualquer que seja o número de servidores.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Só existe em guardas com mais de 50 servidores.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "É exercido exclusivamente pela corregedoria.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "É facultativo quando a guarda usa arma.",
+            "is_correct": false
           }
         ],
         "explanation": "O art. 13, II, exige ouvidoria independente para qualquer efetivo.",
@@ -253,27 +253,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Exige curso superior em Direito.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A lei exige nível médio completo e idade mínima de 18 anos, admitindo requisitos adicionais por lei municipal.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Fixa idade mínima de 21 anos sem exceção.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Dispensa investigação social.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Veda requisitos municipais adicionais.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Exige curso superior em Direito.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A lei exige nível médio completo e idade mínima de 18 anos, admitindo requisitos adicionais por lei municipal.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Fixa idade mínima de 21 anos sem exceção.",
             "is_correct": false
           }
         ],
@@ -329,28 +329,28 @@
         "options": [
           {
             "position": 1,
-            "body": "permitido por decisão do comandante.",
+            "body": "exigido pela matriz Senasp.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "obrigatório para guardas armadas.",
+            "body": "permitido por decisão do comandante.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "permitido apenas em Municípios pequenos.",
+            "body": "obrigatório para guardas armadas.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "vedado, pois a lei proíbe regulamento disciplinar militar e denominações idênticas às forças militares.",
-            "is_correct": true
+            "body": "permitido apenas em Municípios pequenos.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "exigido pela matriz Senasp.",
-            "is_correct": false
+            "body": "vedado, pois a lei proíbe regulamento disciplinar militar e denominações idênticas às forças militares.",
+            "is_correct": true
           }
         ],
         "explanation": "Os arts. 14, parágrafo único, e 19 contêm essas vedações.",
@@ -367,28 +367,28 @@
         "options": [
           {
             "position": 1,
-            "body": "retirar-se sem transmitir informações.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "assumir definitivamente a investigação.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "impedir o acesso do órgão estadual.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "encerrar a ocorrência administrativamente.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "prestar todo apoio à continuidade do atendimento.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "retirar-se sem transmitir informações.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "assumir definitivamente a investigação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "impedir o acesso do órgão estadual.",
+            "is_correct": false
           }
         ],
         "explanation": "O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
@@ -405,28 +405,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "Investigar exclusivamente crimes federais.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Exercer polícia judiciária estadual.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Administrar o sistema prisional.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Fiscalizar apenas bens privados.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Proteger bens, serviços, logradouros públicos municipais e instalações do Município.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O art. 4º define a proteção municipal indicada, abrangendo bens de uso comum, especial e dominiais.",
@@ -485,27 +485,27 @@
         "options": [
           {
             "position": 1,
-            "body": "em guardas desarmadas com até 20 servidores apenas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "somente após denúncia criminal.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "nas guardas com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "somente nas capitais.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "apenas quando determinada judicialmente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "em guardas desarmadas com até 20 servidores apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente após denúncia criminal.",
             "is_correct": false
           }
         ],
@@ -525,27 +525,27 @@
         "options": [
           {
             "position": 1,
-            "body": "privatização integral da guarda.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "fusão automática das carreiras.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "subordinação obrigatória à Polícia Militar.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "consórcio público para utilização recíproca dos serviços.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "atuação sem instrumento formal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "privatização integral da guarda.",
             "is_correct": false
           }
         ],
@@ -565,28 +565,28 @@
         "options": [
           {
             "position": 1,
-            "body": "retirar-se sem transmitir informações.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "assumir definitivamente a investigação.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "impedir o acesso do órgão estadual.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "encerrar a ocorrência administrativamente.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "prestar todo apoio à continuidade do atendimento.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "retirar-se sem transmitir informações.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O parágrafo único do art. 5º impõe apoio à continuidade nas hipóteses indicadas.",
