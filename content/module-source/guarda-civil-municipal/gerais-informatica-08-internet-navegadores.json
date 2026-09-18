@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "sinônimo de todo hardware.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "um serviço que funciona sobre a Internet.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "um antivírus.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "um periférico.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "um sistema de arquivos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sinônimo de todo hardware.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "sempre buscador.",
+            "body": "um cabo.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "sempre buscador.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "aplicativo que acessa e interpreta páginas.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "um protocolo.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "um endereço IP.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "um cabo.",
+            "body": "um endereço IP.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "CPU.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "identificador de sessão e preferências.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "monitor.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "driver físico.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "papel.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "identificador de sessão e preferências.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "monitor.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "ocultar IP.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "acelerar carregamento com cópias locais.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "criptografar disco.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "substituir DNS.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "apagar conta.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ocultar IP.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "acelerar carregamento com cópias locais.",
+            "is_correct": true
           }
         ],
         "explanation": "Recursos reutilizados reduzem transferências.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "receber arquivo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "enviar dados ao serviço remoto.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "voltar página.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "limpar cookie.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "criar aba.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "receber arquivo.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Sim.",
+            "body": "Se não usar cookie.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "Não; prova proteção do canal e identidade certificada do domínio.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Somente em buscadores.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Se estiver em aba anônima.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Se não usar cookie.",
+            "body": "Se estiver em aba anônima.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apaga todo cookie necessariamente.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "não equivale necessariamente a encerrar todas as sessões.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "troca o IP.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "desinstala extensão.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "apaga DNS global.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apaga todo cookie necessariamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não equivale necessariamente a encerrar todas as sessões.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "troca o IP.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "troca o domínio.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "é senha.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "é porta.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "é protocolo.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "troca o domínio.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
+            "is_correct": true
           }
         ],
         "explanation": "O fragmento é interpretado no cliente.",
