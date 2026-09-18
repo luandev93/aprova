@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "executar CPU.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "organizar arquivos e subpastas.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "imprimir.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "ser memória RAM.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "enviar e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "executar CPU.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "converte.",
+            "body": "imprime.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "converte.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "não converte necessariamente o conteúdo.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "criptografa.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "compacta.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "imprime.",
+            "body": "compacta.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "tudo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "itens não contíguos.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "um intervalo contínuo.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "a Lixeira.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "só pastas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "tudo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "itens não contíguos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "um intervalo contínuo.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "copiar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "excluir sem Lixeira.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "renomear.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "compactar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "criar atalho.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "copiar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "excluir sem Lixeira.",
+            "is_correct": true
           }
         ],
         "explanation": "A recuperação comum pela Lixeira é ignorada.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apaga os demais.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "muda a sequência de exibição.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "move pastas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "altera conteúdo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "compacta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apaga os demais.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "exclui o alvo.",
+            "body": "limpa Lixeira.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "exclui o alvo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "remove apenas o apontador.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "formata unidade.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "move alvo.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "limpa Lixeira.",
+            "body": "move alvo.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "nome.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "alocação, compressão e sistema de arquivos.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "mouse.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "impressora.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "assunto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "nome.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "alocação, compressão e sistema de arquivos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "mouse.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Não; apenas reduz exibição habitual.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "Só em ZIP.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Se usar extensão.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Em atalhos.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não; apenas reduz exibição habitual.",
+            "is_correct": true
           }
         ],
         "explanation": "Permissões são o controle adequado.",
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Painel de Controle.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Explorador de Arquivos.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Gerenciador de Tarefas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Prompt de comando.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Central de Ações.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Painel de Controle.",
             "is_correct": false
           }
         ],
@@ -444,34 +444,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-14-011",
+        "id": "APROVA-GCM-INFO-14-012",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
         "statement": "Em questão elaborada no padrão observado nas provas anteriores de guardas municipais, pasta serve para:",
         "options": [
           {
             "position": 1,
+            "body": "executar CPU.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "organizar arquivos e subpastas.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "imprimir.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "ser memória RAM.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "enviar e-mail.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "executar CPU.",
+            "body": "enviar e-mail.",
             "is_correct": false
           }
         ],
@@ -484,34 +484,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-14-012",
+        "id": "APROVA-GCM-INFO-14-013",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Considere a situação apresentada em um simulado para a GCM de Trindade-PE: ctrl+clique seleciona normalmente:",
         "options": [
           {
             "position": 1,
-            "body": "tudo.",
+            "body": "só pastas.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "tudo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "itens não contíguos.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "um intervalo contínuo.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "a Lixeira.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "só pastas.",
+            "body": "a Lixeira.",
             "is_correct": false
           }
         ],
@@ -524,34 +524,34 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-14-013",
+        "id": "APROVA-GCM-INFO-14-014",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "MEDIO",
         "statement": "Durante uma revisão orientada para o concurso, ordenar arquivos:",
         "options": [
           {
             "position": 1,
-            "body": "compacta.",
+            "body": "altera conteúdo.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "apaga os demais.",
+            "body": "compacta.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "apaga os demais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "muda a sequência de exibição.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "move pastas.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "altera conteúdo.",
+            "body": "move pastas.",
             "is_correct": false
           }
         ],
@@ -564,81 +564,41 @@
         ]
       },
       {
-        "id": "APROVA-GCM-INFO-14-014",
+        "id": "APROVA-GCM-INFO-14-015",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
         "statement": "Com base no conteúdo previsto no edital de Trindade-PE, excluir um atalho normalmente:",
         "options": [
           {
             "position": 1,
-            "body": "move alvo.",
+            "body": "formata unidade.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "limpa Lixeira.",
+            "body": "move alvo.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "exclui o alvo.",
+            "body": "limpa Lixeira.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "remove apenas o apontador.",
-            "is_correct": true
+            "body": "exclui o alvo.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "formata unidade.",
-            "is_correct": false
+            "body": "remove apenas o apontador.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
         "topic_tags": [
           "Uso de pastas e gerenciamento de arquivos",
           "Atalhos",
-          "GCM Trindade-PE",
-          "provas anteriores"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-14-015",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, atributo oculto é controle seguro de acesso?",
-        "options": [
-          {
-            "position": 1,
-            "body": "Só em ZIP.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Se usar extensão.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Em atalhos.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Não; apenas reduz exibição habitual.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Permissões são o controle adequado.",
-        "topic_tags": [
-          "Uso de pastas e gerenciamento de arquivos",
-          "Segurança",
           "GCM Trindade-PE",
           "provas anteriores"
         ]
