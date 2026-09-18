@@ -36,7 +36,7 @@
     "objective": "Identificar o sujeito e aplicar corretamente a concordância do verbo em construções frequentes de prova.",
     "content_markdown": "# Aula 06 — Concordância verbal\n\n## 1. Conceito\nConcordância verbal é a relação entre o verbo e o sujeito da oração. Em regra, o verbo concorda com o núcleo do sujeito em pessoa e número.\n\n## 2. Sujeito simples\nCom sujeito simples, identifique o núcleo antes de escolher a forma verbal: 'A equipe realizou a visita'; 'As equipes realizaram as visitas'.\n\n## 3. Sujeito composto\nQuando o sujeito possui mais de um núcleo, observe as regras de concordância aplicáveis e a posição do sujeito. A banca pode explorar a ordem dos termos para dificultar a identificação do núcleo.\n\n## 4. Expressões partitivas e quantificadoras\nConstruções como 'a maioria dos usuários', 'grande parte dos moradores' exigem atenção ao núcleo e às possibilidades admitidas pela norma-padrão conforme o contexto.\n\n## 5. Pronome relativo 'quem'\nEm estruturas com 'quem', a concordância deve ser analisada considerando a construção sintática completa. Não escolha a forma verbal apenas pela palavra imediatamente anterior.\n\n## 6. O 'se'\nDiferencie construções com partícula apassivadora das construções com índice de indeterminação do sujeito. Essa distinção influencia a concordância: compare 'Vendem-se casas' com 'Precisa-se de profissionais'.\n\n## 7. Nomes de obras\nTítulos de obras podem gerar questões de concordância. A forma verbal deve ser analisada conforme a construção apresentada, e não simplesmente pelo último substantivo do título.\n\n## 8. Padrão IGEDUC observado\nA banca pode misturar várias estruturas em uma mesma questão. O método mais seguro é localizar o sujeito, identificar seu núcleo e só então avaliar a forma verbal.",
     "question_pool_policy": {
-      "minimum_target": 15,
+      "minimum_target": 30,
       "official_first": true,
       "original_questions_only_when_official_is_insufficient": true
     },
@@ -49,27 +49,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A equipe realizastes a visita.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A equipe realizarão a visita ontem.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "A equipe realizaram a visita.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "A equipe realizou a visita.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "A equipe realizamos a visita.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A equipe realizastes a visita.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equipe realizarão a visita ontem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe realizaram a visita.",
             "is_correct": false
           }
         ],
@@ -87,28 +87,28 @@
         "options": [
           {
             "position": 1,
-            "body": "As famílias receberíamos orientação.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "As famílias recebeu orientação.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "As famílias receberam orientação.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "As famílias recebeu orientações.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "As famílias receberá orientação.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "As famílias receberíamos orientação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "As famílias recebeu orientação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "As famílias receberam orientação.",
+            "is_correct": true
           }
         ],
         "explanation": "O sujeito 'as famílias' está no plural e exige o verbo 'receberam' no plural.",
@@ -164,28 +164,28 @@
         "options": [
           {
             "position": 1,
-            "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "A maioria dos moradores participamos da reunião.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "A maioria dos moradores participarão ontem da reunião.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "A maioria dos moradores participastes da reunião.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "A maioria dos moradores participou da reunião.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
+            "is_correct": false
           }
         ],
         "explanation": "Na construção apresentada, o núcleo 'maioria' está no singular e a concordância no singular é adequada.",
@@ -203,28 +203,28 @@
         "options": [
           {
             "position": 1,
-            "body": "a palavra 'se' é artigo definido.",
+            "body": "'profissionais' é sujeito simples e plural obrigatório.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "o verbo 'precisar' não admite plural.",
+            "body": "a palavra 'se' é artigo definido.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "a oração não possui verbo.",
+            "body": "o verbo 'precisar' não admite plural.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "o termo 'profissionais' é objeto da preposição 'de' e a construção indetermina o sujeito.",
-            "is_correct": true
+            "body": "a oração não possui verbo.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "'profissionais' é sujeito simples e plural obrigatório.",
-            "is_correct": false
+            "body": "o termo 'profissionais' é objeto da preposição 'de' e a construção indetermina o sujeito.",
+            "is_correct": true
           }
         ],
         "explanation": "Na construção 'precisa-se de', o 'se' atua como índice de indeterminação do sujeito e o termo introduzido por 'de' não determina a concordância verbal.",
@@ -242,27 +242,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Vendem-se casa nos bairro.",
+            "body": "Vende-se casas no bairros.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Vende-se casas no bairro.",
+            "body": "Vendem-se casa nos bairro.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "Vende-se casas no bairro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "Vendem-se casas no bairro.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "Vendem-se casa no bairro.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Vende-se casas no bairros.",
+            "body": "Vendem-se casa no bairro.",
             "is_correct": false
           }
         ],
@@ -281,28 +281,28 @@
         "options": [
           {
             "position": 1,
+            "body": "a oração com 'quem' admite análise própria e não deve ser resolvida apenas pela palavra imediatamente anterior.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "o verbo sempre deve concordar obrigatoriamente com 'quem' no plural.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "'quem' nunca pode introduzir oração com verbo.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "o sujeito da oração principal é necessariamente 'documentos'.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "o verbo 'organizei' é objeto direto.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "a oração com 'quem' admite análise própria e não deve ser resolvida apenas pela palavra imediatamente anterior.",
-            "is_correct": true
           }
         ],
         "explanation": "Construções com 'quem' exigem análise sintática do período; a escolha da forma verbal não deve ser feita por aproximação mecânica.",
@@ -358,28 +358,28 @@
         "options": [
           {
             "position": 1,
-            "body": "localizar o núcleo do sujeito antes de avaliar a forma verbal.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "concordar sempre com o substantivo mais próximo do verbo.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "ignorar os termos entre sujeito e verbo.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "usar o verbo no plural por segurança.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "usar o verbo no singular por segurança.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "localizar o núcleo do sujeito antes de avaliar a forma verbal.",
+            "is_correct": true
           }
         ],
         "explanation": "Termos intercalados podem dificultar a identificação do sujeito; o núcleo é o ponto de partida para a concordância.",
@@ -397,27 +397,27 @@
         "options": [
           {
             "position": 1,
-            "body": "'Vendem-se casas' e 'precisa-se de profissionais' possuem exatamente a mesma estrutura sintática.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A concordância nunca depende da função exercida pelo 'se'.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Em toda construção com 'se', o verbo deve obrigatoriamente ficar no singular.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "É necessário distinguir partícula apassivadora de índice de indeterminação do sujeito para avaliar a concordância.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "O termo introduzido por 'de' em 'precisa-se de profissionais' é sempre sujeito paciente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "'Vendem-se casas' e 'precisa-se de profissionais' possuem exatamente a mesma estrutura sintática.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A concordância nunca depende da função exercida pelo 'se'.",
             "is_correct": false
           }
         ],
@@ -437,28 +437,28 @@
         "options": [
           {
             "position": 1,
-            "body": "A equipe realizaram a visita.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A equipe realizou a visita.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "A equipe realizamos a visita.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "A equipe realizastes a visita.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "A equipe realizarão a visita ontem.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equipe realizaram a visita.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe realizou a visita.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O núcleo do sujeito é 'equipe', singular; o verbo deve estar no singular.",
@@ -518,28 +518,28 @@
         "options": [
           {
             "position": 1,
+            "body": "Vendem-se casas no bairro.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "Vendem-se casa no bairro.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Vende-se casas no bairros.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Vendem-se casa nos bairro.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "Vende-se casas no bairro.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Vendem-se casas no bairro.",
-            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Em 'vendem-se casas', 'casas' funciona como sujeito paciente e o verbo concorda no plural.",
@@ -559,27 +559,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Os relatórios foram encaminhados.",
+            "body": "A equipe atualizou os registros.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "Os relatórios foram encaminhados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "As famílias recebeu novas orientações.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "O município divulgou a campanha.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Os agentes realizaram as visitas.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "A equipe atualizou os registros.",
+            "body": "Os agentes realizaram as visitas.",
             "is_correct": false
           }
         ],
@@ -599,28 +599,28 @@
         "options": [
           {
             "position": 1,
-            "body": "É necessário distinguir partícula apassivadora de índice de indeterminação do sujeito para avaliar a concordância.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "O termo introduzido por 'de' em 'precisa-se de profissionais' é sempre sujeito paciente.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "'Vendem-se casas' e 'precisa-se de profissionais' possuem exatamente a mesma estrutura sintática.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "A concordância nunca depende da função exercida pelo 'se'.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Em toda construção com 'se', o verbo deve obrigatoriamente ficar no singular.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "É necessário distinguir partícula apassivadora de índice de indeterminação do sujeito para avaliar a concordância.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A função do 'se' muda conforme a estrutura. Na voz passiva sintética há concordância com o sujeito paciente; no índice de indeterminação, a construção permanece no singular.",
@@ -631,6 +631,623 @@
           "Índice de indeterminação",
           "GCM Trindade-PE",
           "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, indique a opção juridicamente ou tecnicamente adequada quanto à concordância:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A maioria dos moradores participou da reunião.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A maioria dos moradores participamos da reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A maioria dos moradores participarão ontem da reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A maioria dos moradores participastes da reunião.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Na construção apresentada, o núcleo 'maioria' está no singular e a concordância no singular é adequada.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Expressão partitiva",
+          "Sujeito",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, indique a opção adequada:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A equipe realizarão a visita ontem.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A equipe realizaram a visita.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A equipe realizou a visita.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "A equipe realizamos a visita.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe realizastes a visita.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O núcleo do sujeito é 'equipe', singular; o verbo deve estar no singular.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Sujeito simples",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em treinamento preparatório para a atuação municipal, em 'A agente e o enfermeiro participaram da reunião', o verbo está no plural porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o sujeito possui dois núcleos coordenados.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "o objeto direto está no plural.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "o predicado determina o número do sujeito.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o substantivo 'reunião' é feminino.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o verbo 'participar' é sempre plural.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. 'A agente' e 'o enfermeiro' formam sujeito composto com dois núcleos.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Sujeito composto",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo estudado nesta aula, sobre concordância verbal e o emprego de 'se', assinale a correta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "O termo introduzido por 'de' em 'precisa-se de profissionais' é sempre sujeito paciente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "'Vendem-se casas' e 'precisa-se de profissionais' possuem exatamente a mesma estrutura sintática.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A concordância nunca depende da função exercida pelo 'se'.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Em toda construção com 'se', o verbo deve obrigatoriamente ficar no singular.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "É necessário distinguir partícula apassivadora de índice de indeterminação do sujeito para avaliar a concordância.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. A função do 'se' muda conforme a estrutura. Na voz passiva sintética há concordância com o sujeito paciente; no índice de indeterminação, a construção permanece no singular.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Partícula se",
+          "Voz passiva sintética",
+          "Índice de indeterminação",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma análise de nível elevado, assinale a frase com concordância verbal adequada:",
+        "options": [
+          {
+            "position": 1,
+            "body": "As famílias receberá orientação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "As famílias receberíamos orientação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "As famílias recebeu orientação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "As famílias receberam orientação.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "As famílias recebeu orientações.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O sujeito 'as famílias' está no plural e exige o verbo 'receberam' no plural.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Sujeito simples",
+          "Plural",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a revisão final para a prova, ao analisar uma frase com sujeito distante do verbo, a estratégia mais segura é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "usar o verbo no plural por segurança.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "usar o verbo no singular por segurança.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "localizar o núcleo do sujeito antes de avaliar a forma verbal.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "concordar sempre com o substantivo mais próximo do verbo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ignorar os termos entre sujeito e verbo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Termos intercalados podem dificultar a identificação do sujeito; o núcleo é o ponto de partida para a concordância.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Estratégia de prova",
+          "Núcleo do sujeito",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: indique a opção juridicamente ou tecnicamente adequada:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A equipe realizaram a visita.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A equipe realizou a visita.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "A equipe realizamos a visita.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equipe realizastes a visita.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe realizarão a visita ontem.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O núcleo do sujeito é 'equipe', singular; o verbo deve estar no singular.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Sujeito simples",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, indique a opção em que a concordância verbal está inadequada:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Os agentes realizaram as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A equipe atualizou os registros.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os relatórios foram encaminhados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "As famílias recebeu novas orientações.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "O município divulgou a campanha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O sujeito 'as famílias' está no plural; a forma adequada é 'receberam'.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Identificação de erro",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, a respeito de concordância verbal e o emprego de 'se', assinale a correta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A concordância nunca depende da função exercida pelo 'se'.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Em toda construção com 'se', o verbo deve obrigatoriamente ficar no singular.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "É necessário distinguir partícula apassivadora de índice de indeterminação do sujeito para avaliar a concordância.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O termo introduzido por 'de' em 'precisa-se de profissionais' é sempre sujeito paciente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "'Vendem-se casas' e 'precisa-se de profissionais' possuem exatamente a mesma estrutura sintática.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A função do 'se' muda conforme a estrutura. Na voz passiva sintética há concordância com o sujeito paciente; no índice de indeterminação, a construção permanece no singular.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Partícula se",
+          "Voz passiva sintética",
+          "Índice de indeterminação",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma avaliação que exige atenção às exceções, na construção 'Fui eu quem organizei os documentos', a análise da concordância deve considerar que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o verbo 'organizei' é objeto direto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a oração com 'quem' admite análise própria e não deve ser resolvida apenas pela palavra imediatamente anterior.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "o verbo sempre deve concordar obrigatoriamente com 'quem' no plural.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "'quem' nunca pode introduzir oração com verbo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o sujeito da oração principal é necessariamente 'documentos'.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Construções com 'quem' exigem análise sintática do período; a escolha da forma verbal não deve ser feita por aproximação mecânica.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Pronome relativo",
+          "Quem",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considerando a literalidade e a aplicação do conteúdo, com base no conteúdo previsto no edital de Trindade-PE, indique a opção em que a concordância verbal está inadequada:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Os agentes realizaram as visitas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A equipe atualizou os registros.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os relatórios foram encaminhados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "As famílias recebeu novas orientações.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "O município divulgou a campanha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O sujeito 'as famílias' está no plural; a forma adequada é 'receberam'.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Identificação de erro",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-027",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em um exercício de comparação entre regras e exceções, indique a opção adequada à norma-padrão:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Vende-se casas no bairro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Vendem-se casas no bairro.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Vendem-se casa no bairro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Vende-se casas no bairros.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Vendem-se casa nos bairro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Em 'vendem-se casas', 'casas' funciona como sujeito paciente e o verbo concorda no plural.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Partícula apassivadora",
+          "Se",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-028",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante uma revisão orientada para o concurso, indique a opção adequada à norma-padrão:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Vende-se casas no bairros.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Vendem-se casa nos bairro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Vende-se casas no bairro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Vendem-se casas no bairro.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Vendem-se casa no bairro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Em 'vendem-se casas', 'casas' funciona como sujeito paciente e o verbo concorda no plural.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Partícula apassivadora",
+          "Se",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-029",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma questão contextualizada de maior complexidade, em 'Precisa-se de profissionais para a ação', a forma verbal permanece no singular porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a oração não possui verbo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "o termo 'profissionais' é objeto da preposição 'de' e a construção indetermina o sujeito.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "'profissionais' é sujeito simples e plural obrigatório.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a palavra 'se' é artigo definido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o verbo 'precisar' não admite plural.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Na construção 'precisa-se de', o 'se' atua como índice de indeterminação do sujeito e o termo introduzido por 'de' não determina a concordância verbal.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Índice de indeterminação do sujeito",
+          "Partícula se",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-06-030",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um simulado para a GCM de Trindade-PE: indique a opção adequada quanto à concordância:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A maioria dos moradores participarão ontem da reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A maioria dos moradores participastes da reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A maioria dos moradores participou da reunião.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A maioria dos moradores participamos da reunião.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Na construção apresentada, o núcleo 'maioria' está no singular e a concordância no singular é adequada.",
+        "topic_tags": [
+          "Concordância verbal",
+          "Expressão partitiva",
+          "Sujeito",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
         ]
       }
     ]
