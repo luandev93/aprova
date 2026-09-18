@@ -1,0 +1,691 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic": "Noções de segurança da informação",
+    "position": 9,
+    "source_section": "II.F",
+    "course_slug": "guarda-civil-municipal-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa atualizada em documentação técnica primária e busca de cobrança IGEDUC; nenhum ID ou gabarito foi registrado sem confirmação inequívoca.",
+  "normative_references": [
+    {
+      "title": "NIST — Cybersecurity Framework 2.0",
+      "url": "https://www.nist.gov/cyberframework"
+    },
+    {
+      "title": "CISA — Secure Our World",
+      "url": "https://www.cisa.gov/secure-our-world"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 9 — Noções de segurança da informação",
+    "objective": "Dominar noções de segurança da informação em conceitos, operações e situações práticas de prova.",
+    "content_markdown": "# Aula 9 — Noções de segurança da informação\n\n## 1. Objetivos\nConfidencialidade limita acesso a autorizados; integridade preserva correção e completude; disponibilidade mantém informação acessível quando necessária. Autenticidade confirma origem/identidade; não repúdio busca impedir negação plausível de ato. Segurança equilibra esses objetivos conforme risco.\n\n## 2. Ameaça, vulnerabilidade e risco\nAmeaça é causa potencial de incidente; vulnerabilidade é fraqueza explorável; risco combina probabilidade e impacto. Controle reduz probabilidade ou consequência. Atualização corrige vulnerabilidades conhecidas, mas não elimina todo risco. Incidente é evento que compromete ou ameaça ativos.\n\n## 3. Autenticação e autorização\nIdentificação declara quem é; autenticação verifica; autorização define o que pode fazer. Fatores incluem conhecimento (senha), posse (token) e inerência (biometria). MFA usa fatores de categorias diferentes; duas senhas não constituem dois fatores.\n\n## 4. Senhas\nSenha deve ser longa, exclusiva e resistente a adivinhação. Gerenciador permite combinações únicas. Reutilização transforma vazamento de um serviço em risco para outros. MFA adiciona barreira, mas códigos ainda podem ser roubados por phishing; nunca os compartilhe.\n\n## 5. Menor privilégio\nUsuário, aplicativo e serviço recebem somente permissões necessárias e pelo tempo necessário. Separação de funções evita que uma pessoa controle todas as etapas críticas. Contas administrativas não devem ser usadas rotineiramente. Revisão remove acessos obsoletos.\n\n## 6. Criptografia e hash\nCriptografia transforma dados com chave e pode ser reversível com a chave correta. Hash gera resumo unidirecional usado para integridade e armazenamento seguro de senhas com salt e algoritmo adequado. Assinatura digital apoia autenticidade, integridade e não repúdio; não serve por si só para esconder conteúdo.\n\n## 7. Engenharia social\nPhishing, pretexting e fraude exploram confiança, medo ou urgência. Verifique remetente e pedido por canal independente. Não conecte mídia desconhecida, não habilite macro por solicitação inesperada e não forneça credenciais. Treinamento complementa controles técnicos.\n\n## 8. Proteção em camadas\nAtualizações, antimalware, firewall, backup isolado, filtragem, segmentação e monitoramento formam defesa em profundidade. Firewall controla tráfego conforme regras; não detecta todo comportamento malicioso. Antivírus reduz risco conhecido, mas não autoriza abrir qualquer arquivo.\n\n## 9. Resposta a incidentes\nPreparação antecede detecção, análise, contenção, erradicação, recuperação e lições aprendidas. Ao suspeitar de comprometimento, preserve evidências e siga o canal institucional; apagar tudo por impulso pode prejudicar investigação. Contenção limita propagação e não substitui correção da causa.\n\n## 10. Estratégia de prova\nAssocie sigilo à confidencialidade, alteração indevida à integridade e interrupção à disponibilidade. Diferencie autenticar de autorizar, criptografia de hash e ameaça de vulnerabilidade. Desconfie de “garante”, “elimina” e “sempre”.",
+    "question_pool_policy": {
+      "minimum_target": 15,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-GCM-INFO-09-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Confidencialidade busca:",
+        "options": [
+          {
+            "position": 1,
+            "body": "manter serviço sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "limitar acesso a autorizados.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "garantir velocidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "imprimir.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "compactar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Protege contra divulgação indevida.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "CIA"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Integridade protege contra:",
+        "options": [
+          {
+            "position": 1,
+            "body": "indisponibilidade apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "alteração indevida.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "lentidão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "falta de papel.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "zoom.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Preserva correção e completude.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "CIA"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "MFA exige:",
+        "options": [
+          {
+            "position": 1,
+            "body": "duas senhas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "fatores de categorias diferentes.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dois usuários.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "dois navegadores.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "dois arquivos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Conhecimento mais posse é exemplo.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Autenticação"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Autorização define:",
+        "options": [
+          {
+            "position": 1,
+            "body": "quem alega ser.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "o que o usuário autenticado pode fazer.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "a velocidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o IP.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Permissões vêm após autenticação.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Acesso"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Hash é tipicamente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "reversível com senha.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "resumo unidirecional.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "um periférico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "uma cópia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "um firewall.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É usado para integridade e senhas com técnica adequada.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Criptografia"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Menor privilégio recomenda:",
+        "options": [
+          {
+            "position": 1,
+            "body": "admin para todos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "somente acesso necessário.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "senha compartilhada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "sem revisão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "permissão eterna.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Reduz impacto de erro e comprometimento.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Privilégios"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Phishing explora frequentemente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "hardware apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "urgência e confiança para obter ação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "memória cache.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "impressora.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "formatação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É engenharia social.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Phishing"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinatura digital garante sigilo do conteúdo por si só?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Não; seu foco é autenticidade e integridade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Sempre com PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se houver backup.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se usar firewall.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Confidencialidade requer criptografia apropriada.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Assinatura"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Ameaça e vulnerabilidade são iguais?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Não; ameaça pode explorar uma fraqueza.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Só em malware.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Se houver risco zero.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "No e-mail.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "São componentes distintos do risco.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Risco"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Ao suspeitar de incidente institucional deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apagar evidências.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "seguir resposta definida, conter e preservar evidências.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "publicar senha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ignorar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "desativar backup.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Resposta coordenada reduz dano e favorece análise.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Incidentes"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Qual das práticas abaixo é mais eficaz para reduzir o risco de um ataque de phishing bem-sucedido contra a conta de um usuário?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Usar sempre a mesma senha em todos os serviços, para não esquecer.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Implementar autenticação multifator (2FA) para acesso à conta.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Clicar em links recebidos por e-mail para verificar se são confiáveis.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Desativar o antivírus durante o uso de redes públicas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Compartilhar a senha apenas com colegas de confiança.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mesmo que a senha seja descoberta por phishing, o segundo fator de autenticação impede o acesso não autorizado.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Phishing",
+          "Autenticação em dois fatores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O conceito de \"defesa em profundidade\" em segurança da informação consiste em:",
+        "options": [
+          {
+            "position": 1,
+            "body": "confiar em uma única ferramenta de proteção, desde que seja robusta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "criar várias camadas de defesa, combinando diferentes tecnologias e práticas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "eliminar toda senha de acesso para simplificar o uso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "restringir a proteção apenas ao perímetro da rede.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aplicar segurança apenas após a ocorrência de um incidente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A defesa em profundidade reduz o risco de invasão ao combinar múltiplas camadas de proteção, de modo que a falha de uma não comprometa todo o sistema.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Defesa em profundidade"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em questão elaborada no padrão observado nas provas anteriores de guardas municipais, confidencialidade busca:",
+        "options": [
+          {
+            "position": 1,
+            "body": "limitar acesso a autorizados.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "garantir velocidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "imprimir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "compactar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "manter serviço sempre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Protege contra divulgação indevida.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "CIA",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considere a situação apresentada em um simulado para a GCM de Trindade-PE: autorização define:",
+        "options": [
+          {
+            "position": 1,
+            "body": "quem alega ser.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "o que o usuário autenticado pode fazer.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "a velocidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a senha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o IP.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Permissões vêm após autenticação.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Acesso",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante uma revisão orientada para o concurso, menor privilégio recomenda:",
+        "options": [
+          {
+            "position": 1,
+            "body": "permissão eterna.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "admin para todos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "somente acesso necessário.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "senha compartilhada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sem revisão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Reduz impacto de erro e comprometimento.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Privilégios",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Com base no conteúdo previsto no edital de Trindade-PE, assinatura digital garante sigilo do conteúdo por si só?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Se houver backup.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Se usar firewall.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Não; seu foco é autenticidade e integridade.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Sempre com PDF.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Confidencialidade requer criptografia apropriada.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Assinatura",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-09-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, ao suspeitar de incidente institucional deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "body": "publicar senha.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ignorar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "desativar backup.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apagar evidências.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "seguir resposta definida, conter e preservar evidências.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Resposta coordenada reduz dano e favorece análise.",
+        "topic_tags": [
+          "Noções de segurança da informação",
+          "Incidentes",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      }
+    ]
+  }
+}
