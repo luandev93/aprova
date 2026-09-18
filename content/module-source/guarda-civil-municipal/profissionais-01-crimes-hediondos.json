@@ -25,27 +25,27 @@
         "options": [
           {
             "position": 1,
-            "body": "A classificação legal alcança os crimes consumados e também os tentados.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "A classificação legal alcança somente os crimes que produzam resultado morte.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "A tentativa afasta a natureza hedionda em qualquer circunstância.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "A classificação depende de declaração judicial criada para cada caso concreto.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "A classificação é restrita aos crimes praticados por organização criminosa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A classificação legal alcança os crimes consumados e também os tentados.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "A classificação legal alcança somente os crimes que produzam resultado morte.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A tentativa afasta a natureza hedionda em qualquer circunstância.",
             "is_correct": false
           }
         ],
@@ -103,28 +103,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Cinco dias, improrrogáveis.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Dez dias, prorrogáveis uma vez por dez dias.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Trinta dias, prorrogáveis por igual período em caso de extrema e comprovada necessidade.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "Sessenta dias, prorrogáveis automaticamente por igual período.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Noventa dias, sem necessidade de fundamentação.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Cinco dias, improrrogáveis.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Dez dias, prorrogáveis uma vez por dez dias.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Trinta dias, prorrogáveis por igual período em caso de extrema e comprovada necessidade.",
+            "is_correct": true
           }
         ],
         "explanation": "O art. 2º, § 4º, fixa trinta dias e admite prorrogação por igual período somente em caso de extrema e comprovada necessidade; não há prorrogação automática.",
@@ -181,28 +181,28 @@
         "options": [
           {
             "position": 1,
+            "body": "Integram o rol, entre outras hipóteses legais, o roubo com restrição da liberdade da vítima e o roubo com emprego de arma de fogo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "Somente o roubo com resultado morte integra o rol dos crimes hediondos.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Todo roubo simples é hediondo por envolver violência ou grave ameaça.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "O roubo é hediondo apenas quando praticado por três ou mais agentes.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "O emprego de qualquer objeto semelhante a arma torna o roubo hediondo.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Integram o rol, entre outras hipóteses legais, o roubo com restrição da liberdade da vítima e o roubo com emprego de arma de fogo.",
-            "is_correct": true
           }
         ],
         "explanation": "O art. 1º, II, inclui o roubo com restrição da liberdade, com emprego de arma de fogo ou arma de fogo de uso proibido/restrito, e com resultado lesão corporal grave ou morte. Nem todo roubo é hediondo.",
@@ -220,28 +220,28 @@
         "options": [
           {
             "position": 1,
-            "body": "A posse ou o porte ilegal de arma de fogo de uso permitido integra sempre o rol.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "A posse ou o porte ilegal de arma de fogo de uso proibido, o comércio ilegal e o tráfico internacional de arma de fogo integram o rol nas hipóteses legais.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "A lei menciona apenas o disparo de arma de fogo em via pública.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Somente o tráfico internacional de munição militar integra o rol.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Nenhum delito do Estatuto do Desarmamento pode ser classificado como hediondo.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A posse ou o porte ilegal de arma de fogo de uso permitido integra sempre o rol.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A posse ou o porte ilegal de arma de fogo de uso proibido, o comércio ilegal e o tráfico internacional de arma de fogo integram o rol nas hipóteses legais.",
+            "is_correct": true
           }
         ],
         "explanation": "O parágrafo único inclui a posse ou o porte ilegal de arma de uso proibido, o comércio ilegal e o tráfico internacional de arma de fogo, acessório ou munição. A alternativa não amplia a regra para arma de uso permitido.",
@@ -259,27 +259,27 @@
         "options": [
           {
             "position": 1,
-            "body": "é sempre favorável ao réu primário, sem análise judicial.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é sempre vedada, pois a lei proíbe qualquer liberdade provisória.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "compete à autoridade policial no encerramento do inquérito.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "será tomada fundamentadamente pelo juiz na sentença condenatória.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "depende apenas da concordância do Ministério Público.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é sempre favorável ao réu primário, sem análise judicial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é sempre vedada, pois a lei proíbe qualquer liberdade provisória.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "a organização não se enquadra na hipótese específica, que exige direcionamento à prática de crime hediondo ou equiparado.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "a organização é automaticamente hedionda porque toda criminalidade organizada integra o rol.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "o estelionato passa a ser hediondo sempre que praticado por mais de uma pessoa.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "a hediondez depende somente do valor total do prejuízo causado às vítimas.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "a existência de divisão de tarefas substitui a exigência legal relativa ao crime-fim.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a organização não se enquadra na hipótese específica, que exige direcionamento à prática de crime hediondo ou equiparado.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "a organização é automaticamente hedionda porque toda criminalidade organizada integra o rol.",
             "is_correct": false
           }
         ],
@@ -538,27 +538,27 @@
         "options": [
           {
             "position": 1,
-            "body": "I, II e III estão corretas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Apenas I está correta.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Apenas I e II estão corretas.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Apenas II e III estão corretas.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Apenas III está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas I e II estão corretas.",
             "is_correct": false
           }
         ],
@@ -579,28 +579,28 @@
         "options": [
           {
             "position": 1,
-            "body": "A redução é obrigatória pela simples notícia, ainda que ineficaz.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "A pena deve ser extinta integralmente pela comunicação inicial.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "A comunicação transforma automaticamente o crime em infração de menor potencial ofensivo.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "A redução depende apenas de confissão pessoal, sem colaboração sobre o grupo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "A redução de um a dois terços prevista na lei exige denúncia à autoridade que possibilite o desmantelamento do grupo.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "A redução é obrigatória pela simples notícia, ainda que ineficaz.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelas provas anteriores anexadas. O parágrafo único do art. 8º vincula a redução de um a dois terços à denúncia que possibilite o desmantelamento. Uma comunicação deliberadamente inútil não cumpre o resultado legal descrito.",
