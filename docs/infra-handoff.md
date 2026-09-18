@@ -277,6 +277,42 @@ está logando com sucesso (não é segredo — é público no bundle do cliente 
 O incidente é considerado encerrado: mitigado (rollback), corrigido estruturalmente
 (`verify-firebase-key-live`), documentado.
 
+### Efeito colateral descoberto em 2026-09-18: releases seguintes não pegavam tráfego
+
+O rollback acima (`update-traffic --to-revisions=<revisão>=100`) fixa o tráfego do
+serviço numa **revisão nomeada**, não em "latest". Isso não é revertido sozinho por um
+`gcloud run deploy` normal: os três releases seguintes (loading screen, rótulo de
+matéria, markdown de aula — `aprova-web-00085-jgv`, `00086-z2m`, `00087-lfq`) foram
+implantados com sucesso, ficaram `Ready`, mas **nenhum recebeu tráfego** — o serviço
+continuou servindo `aprova-web-00084-jbw` (a revisão do rollback) até isso ser detectado
+manualmente por um usuário reportando que um bug de frontend "não tinha sido corrigido"
+mesmo após um build com `STATUS: SUCCESS`.
+
+```bash
+gcloud run revisions list --service=aprova-web --region=us-central1 --project=aprova-33 \
+  --sort-by="~metadata.creationTimestamp" --limit=5
+# 00087-lfq, 00086-z2m, 00085-jgv, 00084-jbw — todas Ready, só 00084 com tráfego
+```
+
+**Mitigação imediata:**
+
+```bash
+gcloud run services update-traffic aprova-web --region=us-central1 --project=aprova-33 \
+  --to-latest
+```
+
+**Correção estrutural aplicada (`cloudbuild-release.yaml`):** dois novos passos,
+`route-traffic-api` e `route-traffic-web`, rodando `gcloud run services update-traffic
+<serviço> --to-latest` logo após `deploy-api`/`deploy-web`. Assim, todo release força
+explicitamente o tráfego para a revisão recém-implantada, independentemente de qualquer
+traffic split fixado manualmente antes (por um rollback de incidente, por exemplo).
+
+**Regra operacional:** depois de qualquer rollback manual de tráfego
+(`update-traffic --to-revisions=...`), o próximo release só é considerado concluído
+quando `gcloud run services describe <serviço> --format="value(status.traffic)"`
+mostrar a revisão nova recebendo o tráfego — nunca assumir isso só porque o build
+terminou com `STATUS: SUCCESS`.
+
 ## Custos e recursos potencialmente faturáveis
 
 ### Recursos monitorados
@@ -315,6 +351,7 @@ Nunca:
 - reativar deploy automático sem primeiro revisar o pipeline;
 - usar `cloudbuild.yaml` como pipeline de produção novamente;
 - rodar `cloudbuild-release.yaml` com valor de `_FIREBASE_API_KEY`/`_FIREBASE_APP_ID` copiado de um exemplo, template ou outra conversa — sempre do Firebase Console (ver "Incidente de chave Firebase inválida em produção").
+- considerar um release concluído só porque o build terminou com `STATUS: SUCCESS` — sempre confirmar que a revisão nova está recebendo tráfego (ver "Efeito colateral descoberto em 2026-09-18").
 
 ## Pendências reais
 
