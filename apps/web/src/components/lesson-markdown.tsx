@@ -110,5 +110,14 @@ export function LessonMarkdown({ content, skipLeadingTitle }: { content: string;
   flushParagraph();
   flushList();
 
-  return <div style={{ display: "grid", gap: 14, fontSize: 14, lineHeight: 1.75 }}>{elements}</div>;
+  // grid-template-columns is required, not cosmetic: an implicit grid
+  // column defaults to auto-sizing, which refuses to shrink below its
+  // content's natural width — on a narrow screen that leaves long
+  // paragraphs/list items wider than the viewport, invisibly clipped by
+  // the lesson card's `overflow: hidden` instead of wrapping.
+  return (
+    <div style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: 14, fontSize: 14, lineHeight: 1.75 }}>
+      {elements}
+    </div>
+  );
 }
