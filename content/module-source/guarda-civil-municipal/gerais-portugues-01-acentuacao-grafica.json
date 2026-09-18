@@ -68,27 +68,27 @@
         "options": [
           {
             "position": 1,
-            "body": "cafe, lâmpada, público, também",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "café, lâmpada, público, também",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "café, lampada, público, tambem",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "café, lâmpada, publico, também",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "cafe, lâmpada, publico, tambem",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "cafe, lâmpada, público, também",
             "is_correct": false
           }
         ],
@@ -107,27 +107,27 @@
         "options": [
           {
             "position": 1,
+            "body": "história, café, lâmpada",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "médico, lâmpada, público",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "café, médico, também",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "saúde, país, baú",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "herói, céu, papéis",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "história, café, lâmpada",
+            "body": "herói, céu, papéis",
             "is_correct": false
           }
         ],
@@ -145,27 +145,27 @@
         "options": [
           {
             "position": 1,
-            "body": "idéia",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "assembléia",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "heroíco",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "ideia",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "heróico",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "idéia",
             "is_correct": false
           }
         ],
@@ -184,27 +184,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Ontem ele pode comparecer à reunião.",
+            "body": "Ontem ele podeu comparecer à reunião.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Hoje ele pôde comparecer à reunião.",
+            "body": "Ontem ele pode comparecer à reunião.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "Hoje ele pôde comparecer à reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "Ontem ele pôde comparecer à reunião.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "Hoje ele pôde comparecido à reunião.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Ontem ele podeu comparecer à reunião.",
+            "body": "Hoje ele pôde comparecido à reunião.",
             "is_correct": false
           }
         ],
@@ -223,28 +223,28 @@
         "options": [
           {
             "position": 1,
-            "body": "café, cipó, também",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "lâmpada, café, médico",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "saúde, baú, médico",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "herói, céu, lâmpada",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "história, série, café",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "café, cipó, também",
+            "is_correct": true
           }
         ],
         "explanation": "Café, cipó e também são oxítonas acentuadas por terminarem, respectivamente, em e, o e em.",
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
+            "body": "também, céu, lâmpada",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "céu, herói, papéis",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "médico, céu, público",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "saúde, herói, lâmpada",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "série, papéis, médico",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "também, céu, lâmpada",
+            "body": "série, papéis, médico",
             "is_correct": false
           }
         ],
@@ -337,22 +337,22 @@
         "options": [
           {
             "position": 1,
-            "body": "órgão, história, ideia",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "orgão, história, idéia",
+            "body": "orgão, história, ideia",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "órgão, historia, idéia",
             "is_correct": false
           },
           {
+            "position": 3,
+            "body": "órgão, história, ideia",
+            "is_correct": true
+          },
+          {
             "position": 4,
-            "body": "orgão, história, ideia",
+            "body": "orgão, história, idéia",
             "is_correct": false
           },
           {
@@ -376,27 +376,27 @@
         "options": [
           {
             "position": 1,
-            "body": "As duas formas são equivalentes e o acento é opcional.",
+            "body": "Pôde só pode ser usado antes de vogal.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Pode indica passado e pôde indica presente.",
+            "body": "As duas formas são equivalentes e o acento é opcional.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "Pode indica passado e pôde indica presente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "Pôde é forma do pretérito perfeito, enquanto pode pertence ao presente do indicativo.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "Pôde é plural de pode.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Pôde só pode ser usado antes de vogal.",
+            "body": "Pôde é plural de pode.",
             "is_correct": false
           }
         ],
