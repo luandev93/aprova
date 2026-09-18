@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "executar CPU.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "organizar arquivos e subpastas.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "imprimir.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "ser memória RAM.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "enviar e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "executar CPU.",
             "is_correct": false
           }
         ],
@@ -71,28 +71,28 @@
         "options": [
           {
             "position": 1,
-            "body": "sempre compacta.",
+            "body": "apaga extensão.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "bloqueia.",
+            "body": "sempre compacta.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "remove origem.",
+            "body": "bloqueia.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "mantém origem e cria cópia.",
-            "is_correct": true
+            "body": "remove origem.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "apaga extensão.",
-            "is_correct": false
+            "body": "mantém origem e cria cópia.",
+            "is_correct": true
           }
         ],
         "explanation": "Mover é que altera a localização original.",
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "imprime.",
+            "body": "compacta.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "converte.",
+            "body": "imprime.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "converte.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "não converte necessariamente o conteúdo.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "criptografa.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "compacta.",
+            "body": "criptografa.",
             "is_correct": false
           }
         ],
@@ -185,27 +185,27 @@
         "options": [
           {
             "position": 1,
-            "body": "excluir sem Lixeira.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "renomear.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "compactar.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "criar atalho.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "copiar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "excluir sem Lixeira.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "renomear.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "compactar.",
             "is_correct": false
           }
         ],
@@ -223,28 +223,28 @@
         "options": [
           {
             "position": 1,
-            "body": "move pastas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "altera conteúdo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "compacta.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "apaga os demais.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "muda a sequência de exibição.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "move pastas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "altera conteúdo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "compacta.",
+            "is_correct": false
           }
         ],
         "explanation": "Ordenação não modifica os arquivos.",
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "exclui o alvo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "remove apenas o apontador.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "formata unidade.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "move alvo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "limpa Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exclui o alvo.",
             "is_correct": false
           }
         ],
@@ -337,28 +337,28 @@
         "options": [
           {
             "position": 1,
-            "body": "impressora.",
+            "body": "mouse.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "assunto.",
+            "body": "impressora.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "nome.",
+            "body": "assunto.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "alocação, compressão e sistema de arquivos.",
-            "is_correct": true
+            "body": "nome.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "mouse.",
-            "is_correct": false
+            "body": "alocação, compressão e sistema de arquivos.",
+            "is_correct": true
           }
         ],
         "explanation": "O armazenamento físico usa unidades de alocação.",
@@ -375,27 +375,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Não; apenas reduz exibição habitual.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "Só em ZIP.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Se usar extensão.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Em atalhos.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Não; apenas reduz exibição habitual.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Só em ZIP.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se usar extensão.",
             "is_correct": false
           }
         ],
@@ -413,28 +413,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Gerenciador de Tarefas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Prompt de comando.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Central de Ações.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Painel de Controle.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Explorador de Arquivos.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Gerenciador de Tarefas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Prompt de comando.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Central de Ações.",
+            "is_correct": false
           }
         ],
         "explanation": "O Explorador de Arquivos é o utilitário do Windows dedicado à navegação, organização e gerenciamento de pastas, arquivos e unidades.",
@@ -451,27 +451,27 @@
         "options": [
           {
             "position": 1,
-            "body": "enviar e-mail.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "executar CPU.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "organizar arquivos e subpastas.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "imprimir.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "ser memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "enviar e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "executar CPU.",
             "is_correct": false
           }
         ],
@@ -571,27 +571,27 @@
         "options": [
           {
             "position": 1,
-            "body": "exclui o alvo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "remove apenas o apontador.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "formata unidade.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "move alvo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "limpa Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclui o alvo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "remove apenas o apontador.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "formata unidade.",
             "is_correct": false
           }
         ],
@@ -607,127 +607,7 @@
         "id": "APROVA-GCM-INFO-14-016",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, ctrl+clique seleciona normalmente:",
-        "options": [
-          {
-            "position": 1,
-            "body": "itens não contíguos.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "um intervalo contínuo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "a Lixeira.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "só pastas.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "tudo.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Permite acrescentar itens separados.",
-        "topic_tags": [
-          "Uso de pastas e gerenciamento de arquivos",
-          "Seleção",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-14-017",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, no Windows, qual recurso permite organizar, renomear e acessar pastas e unidades de armazenamento, além de exibir propriedades de arquivos?",
-        "options": [
-          {
-            "position": 1,
-            "body": "Gerenciador de Tarefas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Prompt de comando.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Central de Ações.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Painel de Controle.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Explorador de Arquivos.",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O Explorador de Arquivos é o utilitário do Windows dedicado à navegação, organização e gerenciamento de pastas, arquivos e unidades.",
-        "topic_tags": [
-          "Uso de pastas e gerenciamento de arquivos",
-          "Explorador de Arquivos",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-14-018",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, renomear .txt para .pdf:",
-        "options": [
-          {
-            "position": 1,
-            "body": "imprime.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "converte.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "não converte necessariamente o conteúdo.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "criptografa.",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "compacta.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Extensão isolada não muda formato interno.",
-        "topic_tags": [
-          "Uso de pastas e gerenciamento de arquivos",
-          "Extensões",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-INFO-14-019",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, atributo oculto é controle seguro de acesso?",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, atributo oculto é controle seguro de acesso?",
         "options": [
           {
             "position": 1,
@@ -755,253 +635,384 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Permissões são o controle adequado.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Permissões são o controle adequado.",
         "topic_tags": [
           "Uso de pastas e gerenciamento de arquivos",
           "Segurança",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: excluir um atalho normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "exclui o alvo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "remove apenas o apontador.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "formata unidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "move alvo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "limpa Lixeira.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Atalhos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, tamanho e tamanho em disco podem diferir por:",
+        "options": [
+          {
+            "position": 1,
+            "body": "mouse.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "impressora.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "assunto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "nome.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "alocação, compressão e sistema de arquivos.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O armazenamento físico usa unidades de alocação.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Propriedades",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão de alta plausibilidade para a prova, com base no conteúdo previsto no edital de Trindade-PE, excluir um atalho normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "move alvo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "limpa Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclui o alvo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "remove apenas o apontador.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "formata unidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Atalhos",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-14-020",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, copiar um arquivo:",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: atributo oculto é controle seguro de acesso?",
         "options": [
           {
             "position": 1,
-            "body": "bloqueia.",
+            "body": "Em atalhos.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "remove origem.",
+            "body": "Sim.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "mantém origem e cria cópia.",
+            "body": "Não; apenas reduz exibição habitual.",
             "is_correct": true
           },
           {
             "position": 4,
-            "body": "apaga extensão.",
+            "body": "Só em ZIP.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "sempre compacta.",
+            "body": "Se usar extensão.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Mover é que altera a localização original.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Permissões são o controle adequado.",
         "topic_tags": [
           "Uso de pastas e gerenciamento de arquivos",
-          "Operações",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Segurança",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-14-021",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, tamanho e tamanho em disco podem diferir por:",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, excluir um atalho normalmente:",
         "options": [
           {
             "position": 1,
-            "body": "alocação, compressão e sistema de arquivos.",
-            "is_correct": true
+            "body": "move alvo.",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "mouse.",
+            "body": "limpa Lixeira.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "impressora.",
+            "body": "exclui o alvo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "assunto.",
-            "is_correct": false
+            "body": "remove apenas o apontador.",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "nome.",
+            "body": "formata unidade.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O armazenamento físico usa unidades de alocação.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
         "topic_tags": [
           "Uso de pastas e gerenciamento de arquivos",
-          "Propriedades",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Atalhos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-14-022",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: pasta serve para:",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: tamanho e tamanho em disco podem diferir por:",
         "options": [
           {
             "position": 1,
-            "body": "ser memória RAM.",
+            "body": "nome.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "enviar e-mail.",
-            "is_correct": false
+            "body": "alocação, compressão e sistema de arquivos.",
+            "is_correct": true
           },
           {
             "position": 3,
-            "body": "executar CPU.",
+            "body": "mouse.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "organizar arquivos e subpastas.",
-            "is_correct": true
+            "body": "impressora.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "imprimir.",
+            "body": "assunto.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É contêiner hierárquico.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O armazenamento físico usa unidades de alocação.",
         "topic_tags": [
           "Uso de pastas e gerenciamento de arquivos",
-          "Organização",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Propriedades",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-14-023",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, excluir um atalho normalmente:",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, com base no conteúdo previsto no edital de Trindade-PE, excluir um atalho normalmente:",
         "options": [
           {
             "position": 1,
-            "body": "exclui o alvo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "remove apenas o apontador.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "formata unidade.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "move alvo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "limpa Lixeira.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exclui o alvo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "remove apenas o apontador.",
+            "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Atalho não é cópia do conteúdo.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
         "topic_tags": [
           "Uso de pastas e gerenciamento de arquivos",
           "Atalhos",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-14-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, com base no conteúdo previsto no edital de Trindade-PE, excluir um atalho normalmente:",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, atributo oculto é controle seguro de acesso?",
         "options": [
           {
             "position": 1,
-            "body": "move alvo.",
+            "body": "Em atalhos.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "limpa Lixeira.",
+            "body": "Sim.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "exclui o alvo.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "remove apenas o apontador.",
+            "body": "Não; apenas reduz exibição habitual.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "body": "Só em ZIP.",
+            "is_correct": false
+          },
+          {
             "position": 5,
-            "body": "formata unidade.",
+            "body": "Se usar extensão.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Permissões são o controle adequado.",
         "topic_tags": [
           "Uso de pastas e gerenciamento de arquivos",
-          "Atalhos",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "Segurança",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-INFO-14-025",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, zIP:",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: excluir um atalho normalmente:",
         "options": [
           {
             "position": 1,
-            "body": "é RAM.",
-            "is_correct": false
+            "body": "remove apenas o apontador.",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "é protocolo.",
+            "body": "formata unidade.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "apaga origem sempre.",
+            "body": "move alvo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "sempre criptografa.",
+            "body": "limpa Lixeira.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "agrupa e pode comprimir arquivos.",
-            "is_correct": true
+            "body": "exclui o alvo.",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Criptografia é recurso separado.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
         "topic_tags": [
           "Uso de pastas e gerenciamento de arquivos",
-          "Compactação",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Atalhos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       }
     ]
