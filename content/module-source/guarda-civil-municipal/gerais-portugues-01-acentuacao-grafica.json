@@ -68,27 +68,27 @@
         "options": [
           {
             "position": 1,
-            "body": "cafe, lâmpada, publico, tambem",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "cafe, lâmpada, público, também",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "café, lâmpada, público, também",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "café, lampada, público, tambem",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "café, lâmpada, publico, também",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "cafe, lâmpada, publico, tambem",
             "is_correct": false
           }
         ],
@@ -107,27 +107,27 @@
         "options": [
           {
             "position": 1,
-            "body": "médico, lâmpada, público",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "café, médico, também",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "saúde, país, baú",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "herói, céu, papéis",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "história, café, lâmpada",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "médico, lâmpada, público",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "café, médico, também",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "saúde, país, baú",
             "is_correct": false
           }
         ],
@@ -145,28 +145,28 @@
         "options": [
           {
             "position": 1,
-            "body": "heroíco",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "ideia",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "heróico",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "idéia",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "assembléia",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "heroíco",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ideia",
+            "is_correct": true
           }
         ],
         "explanation": "Após o Acordo Ortográfico, palavras paroxítonas com os ditongos abertos ei e oi perderam o acento: ideia, assembleia e heroico.",
@@ -184,28 +184,28 @@
         "options": [
           {
             "position": 1,
+            "body": "Ontem ele pôde comparecer à reunião.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "Hoje ele pôde comparecido à reunião.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Ontem ele podeu comparecer à reunião.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Ontem ele pode comparecer à reunião.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "Hoje ele pôde comparecer à reunião.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "Ontem ele pôde comparecer à reunião.",
-            "is_correct": true
           }
         ],
         "explanation": "Pôde indica a forma do pretérito perfeito; pode corresponde ao presente. A frase usa corretamente pôde para indicar que isso ocorreu ontem.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "história, série, café",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "café, cipó, também",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "lâmpada, café, médico",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "saúde, baú, médico",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "herói, céu, lâmpada",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "história, série, café",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "café, cipó, também",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "lâmpada, café, médico",
             "is_correct": false
           }
         ],
@@ -261,28 +261,28 @@
         "options": [
           {
             "position": 1,
-            "body": "lâmpada, saída, café",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "médico, saúde, também",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "saúde, país, baú",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "café, país, baú",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "herói, saúde, céu",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "lâmpada, saída, café",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "médico, saúde, também",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "saúde, país, baú",
+            "is_correct": true
           }
         ],
         "explanation": "Saúde, país e baú apresentam hiato com vogal tônica i ou u em contexto que admite acento gráfico.",
@@ -299,28 +299,28 @@
         "options": [
           {
             "position": 1,
-            "body": "médico, céu, público",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "saúde, herói, lâmpada",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "série, papéis, médico",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "também, céu, lâmpada",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "céu, herói, papéis",
             "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "médico, céu, público",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "saúde, herói, lâmpada",
+            "is_correct": false
           }
         ],
         "explanation": "Céu é monossílabo tônico com ditongo aberto; herói e papéis são oxítonas com ditongo aberto tônico.",
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "órgão, historia, idéia",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "órgão, história, ideia",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "orgão, história, idéia",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "órgão, historia, idéia",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "orgão, história, ideia",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "órgão, historia, idéia",
             "is_correct": false
           }
         ],
@@ -376,27 +376,27 @@
         "options": [
           {
             "position": 1,
+            "body": "Pode indica passado e pôde indica presente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "Pôde é forma do pretérito perfeito, enquanto pode pertence ao presente do indicativo.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Pôde é plural de pode.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Pôde só pode ser usado antes de vogal.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "As duas formas são equivalentes e o acento é opcional.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Pode indica passado e pôde indica presente.",
+            "body": "As duas formas são equivalentes e o acento é opcional.",
             "is_correct": false
           }
         ],
@@ -414,28 +414,28 @@
         "options": [
           {
             "position": 1,
-            "body": "parabéns",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "lâmpada",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "saúde",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "ideia",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "papeis",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "parabéns",
+            "is_correct": false
           }
         ],
         "explanation": "Papéis é a grafia correta. O erro está em papeis, que deve receber acento no ditongo aberto tônico da oxítona.",
@@ -453,28 +453,28 @@
         "options": [
           {
             "position": 1,
-            "body": "café, lâmpada, público, também",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "café, lampada, público, tambem",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "café, lâmpada, publico, também",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "cafe, lâmpada, publico, tambem",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "cafe, lâmpada, público, também",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "café, lâmpada, público, também",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Café é oxítona terminada em e; lâmpada e público são proparoxítonas; também é oxítona terminada em em. Todas devem receber acento.",
@@ -575,6 +575,341 @@
         "options": [
           {
             "position": 1,
+            "body": "órgão, história, ideia",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "orgão, história, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "órgão, historia, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "orgão, história, ideia",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "órgão, historia, idéia",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Órgão e história recebem acento; ideia perdeu o acento após a reforma ortográfica. Portanto, a alternativa A é a única inteiramente correta.",
+        "topic_tags": [
+          "Acentuação gráfica",
+          "Paroxítonas",
+          "Reforma ortográfica",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-01-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, indique a opção em que há erro de acentuação.",
+        "options": [
+          {
+            "position": 1,
+            "body": "ideia",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "papeis",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "parabéns",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "lâmpada",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "saúde",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Papéis é a grafia correta. O erro está em papeis, que deve receber acento no ditongo aberto tônico da oxítona.",
+        "topic_tags": [
+          "Acentuação gráfica",
+          "Ditongos abertos",
+          "Oxítonas",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-01-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, indique a opção que apresenta somente grafias corretas Nos termos de as regras atuais de acentuação.",
+        "options": [
+          {
+            "position": 1,
+            "body": "orgão, história, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "órgão, historia, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "orgão, história, ideia",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "órgão, historia, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "órgão, história, ideia",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Órgão e história recebem acento; ideia perdeu o acento após a reforma ortográfica. Portanto, a alternativa A é a única inteiramente correta.",
+        "topic_tags": [
+          "Acentuação gráfica",
+          "Paroxítonas",
+          "Reforma ortográfica",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-01-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: com base no conteúdo previsto no edital de Trindade-PE, indique a opção que apresenta somente grafias corretas Nos termos de as regras atuais de acentuação.",
+        "options": [
+          {
+            "position": 1,
+            "body": "órgão, historia, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "órgão, história, ideia",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "orgão, história, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "órgão, historia, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "orgão, história, ideia",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Órgão e história recebem acento; ideia perdeu o acento após a reforma ortográfica. Portanto, a alternativa A é a única inteiramente correta.",
+        "topic_tags": [
+          "Acentuação gráfica",
+          "Paroxítonas",
+          "Reforma ortográfica",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-01-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, sobre a oposição entre pode e pôde, assinale a afirmativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "As duas formas são equivalentes e o acento é opcional.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Pode indica passado e pôde indica presente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Pôde é forma do pretérito perfeito, enquanto pode pertence ao presente do indicativo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Pôde é plural de pode.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Pôde só pode ser usado antes de vogal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O acento diferencial distingue pôde, forma de passado, de pode, forma de presente.",
+        "topic_tags": [
+          "Acentuação gráfica",
+          "Acento diferencial",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-01-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão de alta plausibilidade para a prova, indique a opção em que há erro de acentuação.",
+        "options": [
+          {
+            "position": 1,
+            "body": "lâmpada",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "saúde",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ideia",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "papeis",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "parabéns",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Papéis é a grafia correta. O erro está em papeis, que deve receber acento no ditongo aberto tônico da oxítona.",
+        "topic_tags": [
+          "Acentuação gráfica",
+          "Ditongos abertos",
+          "Oxítonas",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-01-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em um exercício de consolidação inspirado no perfil das provas anexadas, indique a opção em que há erro de acentuação.",
+        "options": [
+          {
+            "position": 1,
+            "body": "papeis",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "parabéns",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "lâmpada",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "saúde",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ideia",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Papéis é a grafia correta. O erro está em papeis, que deve receber acento no ditongo aberto tônico da oxítona.",
+        "topic_tags": [
+          "Acentuação gráfica",
+          "Ditongos abertos",
+          "Oxítonas",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-01-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, indique a opção que apresenta somente grafias corretas Nos termos de as regras atuais de acentuação.",
+        "options": [
+          {
+            "position": 1,
+            "body": "orgão, história, ideia",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "órgão, historia, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "órgão, história, ideia",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "orgão, história, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "órgão, historia, idéia",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Órgão e história recebem acento; ideia perdeu o acento após a reforma ortográfica. Portanto, a alternativa A é a única inteiramente correta.",
+        "topic_tags": [
+          "Acentuação gráfica",
+          "Paroxítonas",
+          "Reforma ortográfica",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-01-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: com base no conteúdo previsto no edital de Trindade-PE, indique a opção que apresenta somente grafias corretas Nos termos de as regras atuais de acentuação.",
+        "options": [
+          {
+            "position": 1,
             "body": "órgão, historia, idéia",
             "is_correct": false
           },
@@ -599,185 +934,63 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Órgão e história recebem acento; ideia perdeu o acento após a reforma ortográfica. Portanto, a alternativa A é a única inteiramente correta.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Órgão e história recebem acento; ideia perdeu o acento após a reforma ortográfica. Portanto, a alternativa A é a única inteiramente correta.",
         "topic_tags": [
           "Acentuação gráfica",
           "Paroxítonas",
           "Reforma ortográfica",
           "GCM Trindade-PE",
-          "provas anteriores"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
-        "id": "APROVA-GCM-PORT-01-015",
+        "id": "APROVA-GCM-PORT-01-023",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, indique a opção em que há erro de acentuação.",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, sobre a oposição entre pode e pôde, assinale a afirmativa correta.",
         "options": [
           {
             "position": 1,
-            "body": "papeis",
+            "body": "Pôde é forma do pretérito perfeito, enquanto pode pertence ao presente do indicativo.",
             "is_correct": true
           },
           {
             "position": 2,
-            "body": "parabéns",
+            "body": "Pôde é plural de pode.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "lâmpada",
+            "body": "Pôde só pode ser usado antes de vogal.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "saúde",
+            "body": "As duas formas são equivalentes e o acento é opcional.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "ideia",
+            "body": "Pode indica passado e pôde indica presente.",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Papéis é a grafia correta. O erro está em papeis, que deve receber acento no ditongo aberto tônico da oxítona.",
-        "topic_tags": [
-          "Acentuação gráfica",
-          "Ditongos abertos",
-          "Oxítonas",
-          "GCM Trindade-PE",
-          "provas anteriores"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-01-016",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em um simulado avançado para a GCM de Trindade-PE, em qual alternativa o acento diferencial está empregado corretamente?",
-        "options": [
-          {
-            "position": 1,
-            "body": "Ontem ele podeu comparecer à reunião.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Ontem ele pode comparecer à reunião.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Hoje ele pôde comparecer à reunião.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Ontem ele pôde comparecer à reunião.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "Hoje ele pôde comparecido à reunião.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Pôde indica a forma do pretérito perfeito; pode corresponde ao presente. A frase usa corretamente pôde para indicar que isso ocorreu ontem.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O acento diferencial distingue pôde, forma de passado, de pode, forma de presente.",
         "topic_tags": [
           "Acentuação gráfica",
           "Acento diferencial",
-          "Pode/Pôde",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
-        "id": "APROVA-GCM-PORT-01-017",
+        "id": "APROVA-GCM-PORT-01-024",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, indique a opção em que todas as palavras estão corretamente acentuadas Nos termos de a norma-padrão.",
-        "options": [
-          {
-            "position": 1,
-            "body": "café, lampada, público, tambem",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "café, lâmpada, publico, também",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "cafe, lâmpada, publico, tambem",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "cafe, lâmpada, público, também",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "café, lâmpada, público, também",
-            "is_correct": true
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Café é oxítona terminada em e; lâmpada e público são proparoxítonas; também é oxítona terminada em em. Todas devem receber acento.",
-        "topic_tags": [
-          "Acentuação gráfica",
-          "Oxítonas",
-          "Proparoxítonas",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-01-018",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em treinamento preparatório para a atuação municipal, indique a opção em que a palavra está corretamente escrita após a aplicação das regras atuais de acentuação.",
-        "options": [
-          {
-            "position": 1,
-            "body": "assembléia",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "heroíco",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "ideia",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "heróico",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "idéia",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Após o Acordo Ortográfico, palavras paroxítonas com os ditongos abertos ei e oi perderam o acento: ideia, assembleia e heroico.",
-        "topic_tags": [
-          "Acentuação gráfica",
-          "Reforma ortográfica",
-          "Ditongos",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-01-019",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "À luz do conteúdo estudado nesta aula, indique a opção em que há erro de acentuação.",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, indique a opção em que há erro de acentuação.",
         "options": [
           {
             "position": 1,
@@ -805,20 +1018,147 @@
             "is_correct": true
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Papéis é a grafia correta. O erro está em papeis, que deve receber acento no ditongo aberto tônico da oxítona.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Papéis é a grafia correta. O erro está em papeis, que deve receber acento no ditongo aberto tônico da oxítona.",
+        "topic_tags": [
+          "Acentuação gráfica",
+          "Ditongos abertos",
+          "Oxítonas",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-01-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: em um exercício de consolidação inspirado no perfil das provas anexadas, indique a opção em que há erro de acentuação.",
+        "options": [
+          {
+            "position": 1,
+            "body": "ideia",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "papeis",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "parabéns",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "lâmpada",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "saúde",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Papéis é a grafia correta. O erro está em papeis, que deve receber acento no ditongo aberto tônico da oxítona.",
         "topic_tags": [
           "Acentuação gráfica",
           "Ditongos abertos",
           "Oxítonas",
           "GCM Trindade-PE",
-          "nível avançado"
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
         ]
       },
       {
-        "id": "APROVA-GCM-PORT-01-020",
+        "id": "APROVA-GCM-PORT-01-026",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "DIFICIL",
-        "statement": "Em uma análise de nível elevado, qual alternativa apresenta somente palavras que são proparoxítonas e, por isso, recebem acento gráfico?",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, indique a opção que apresenta somente grafias corretas Nos termos de as regras atuais de acentuação.",
+        "options": [
+          {
+            "position": 1,
+            "body": "orgão, história, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "órgão, historia, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "orgão, história, ideia",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "órgão, historia, idéia",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "órgão, história, ideia",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Órgão e história recebem acento; ideia perdeu o acento após a reforma ortográfica. Portanto, a alternativa A é a única inteiramente correta.",
+        "topic_tags": [
+          "Acentuação gráfica",
+          "Paroxítonas",
+          "Reforma ortográfica",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-01-027",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: indique a opção em que todas as palavras recebem acento pela mesma regra principal: posição tônica e terminação.",
+        "options": [
+          {
+            "position": 1,
+            "body": "herói, céu, lâmpada",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "história, série, café",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "café, cipó, também",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "lâmpada, café, médico",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "saúde, baú, médico",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Café, cipó e também são oxítonas acentuadas por terminarem, respectivamente, em e, o e em.",
+        "topic_tags": [
+          "Acentuação gráfica",
+          "Oxítonas",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-PORT-01-028",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, qual alternativa apresenta somente palavras que são proparoxítonas e, por isso, recebem acento gráfico?",
         "options": [
           {
             "position": 1,
@@ -846,421 +1186,98 @@
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Médico, lâmpada e público são proparoxítonas; todas as proparoxítonas recebem acento gráfico.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Médico, lâmpada e público são proparoxítonas; todas as proparoxítonas recebem acento gráfico.",
         "topic_tags": [
           "Acentuação gráfica",
           "Proparoxítonas",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-01-021",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Durante a revisão final para a prova, sobre a oposição entre pode e pôde, assinale a afirmativa correta.",
-        "options": [
-          {
-            "position": 1,
-            "body": "Pôde só pode ser usado antes de vogal.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "As duas formas são equivalentes e o acento é opcional.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Pode indica passado e pôde indica presente.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "Pôde é forma do pretérito perfeito, enquanto pode pertence ao presente do indicativo.",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "Pôde é plural de pode.",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O acento diferencial distingue pôde, forma de passado, de pode, forma de presente.",
-        "topic_tags": [
-          "Acentuação gráfica",
-          "Acento diferencial",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-01-022",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: indique a opção em que todas as palavras estão corretamente acentuadas Nos termos de a norma-padrão.",
-        "options": [
-          {
-            "position": 1,
-            "body": "cafe, lâmpada, publico, tambem",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "cafe, lâmpada, público, também",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "café, lâmpada, público, também",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "café, lampada, público, tambem",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "café, lâmpada, publico, também",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Café é oxítona terminada em e; lâmpada e público são proparoxítonas; também é oxítona terminada em em. Todas devem receber acento.",
-        "topic_tags": [
-          "Acentuação gráfica",
-          "Oxítonas",
-          "Proparoxítonas",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-01-023",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, indique a opção que apresenta somente grafias corretas Nos termos de as regras atuais de acentuação.",
-        "options": [
-          {
-            "position": 1,
-            "body": "órgão, historia, idéia",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "orgão, história, ideia",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "órgão, historia, idéia",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "órgão, história, ideia",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "orgão, história, idéia",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Órgão e história recebem acento; ideia perdeu o acento após a reforma ortográfica. Portanto, a alternativa A é a única inteiramente correta.",
-        "topic_tags": [
-          "Acentuação gráfica",
-          "Paroxítonas",
-          "Reforma ortográfica",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-01-024",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, indique a opção em que há erro de acentuação.",
-        "options": [
-          {
-            "position": 1,
-            "body": "ideia",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "papeis",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "parabéns",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "lâmpada",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "saúde",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Papéis é a grafia correta. O erro está em papeis, que deve receber acento no ditongo aberto tônico da oxítona.",
-        "topic_tags": [
-          "Acentuação gráfica",
-          "Ditongos abertos",
-          "Oxítonas",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-01-025",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Em uma avaliação que exige atenção às exceções, indique a opção em que todos os vocábulos são monossílabos tônicos ou oxítonas com ditongo aberto acentuado.",
-        "options": [
-          {
-            "position": 1,
-            "body": "série, papéis, médico",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "também, céu, lâmpada",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "céu, herói, papéis",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "body": "médico, céu, público",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "saúde, herói, lâmpada",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Céu é monossílabo tônico com ditongo aberto; herói e papéis são oxítonas com ditongo aberto tônico.",
-        "topic_tags": [
-          "Acentuação gráfica",
-          "Ditongos abertos",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-01-026",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "DIFICIL",
-        "statement": "Considerando a literalidade e a aplicação do conteúdo, com base no conteúdo previsto no edital de Trindade-PE, indique a opção que apresenta somente grafias corretas Nos termos de as regras atuais de acentuação.",
-        "options": [
-          {
-            "position": 1,
-            "body": "órgão, historia, idéia",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "órgão, história, ideia",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "orgão, história, idéia",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "órgão, historia, idéia",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "orgão, história, ideia",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Órgão e história recebem acento; ideia perdeu o acento após a reforma ortográfica. Portanto, a alternativa A é a única inteiramente correta.",
-        "topic_tags": [
-          "Acentuação gráfica",
-          "Paroxítonas",
-          "Reforma ortográfica",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-01-027",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "MEDIO",
-        "statement": "Em um exercício de comparação entre regras e exceções, qual alternativa contém apenas palavras que apresentam hiato com i ou u tônico acentuado?",
-        "options": [
-          {
-            "position": 1,
-            "body": "herói, saúde, céu",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "lâmpada, saída, café",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "médico, saúde, também",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "saúde, país, baú",
-            "is_correct": true
-          },
-          {
-            "position": 5,
-            "body": "café, país, baú",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Saúde, país e baú apresentam hiato com vogal tônica i ou u em contexto que admite acento gráfico.",
-        "topic_tags": [
-          "Acentuação gráfica",
-          "Hiato",
-          "GCM Trindade-PE",
-          "nível avançado"
-        ]
-      },
-      {
-        "id": "APROVA-GCM-PORT-01-028",
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "difficulty": "FACIL",
-        "statement": "Durante estudo dirigido para o concurso de Trindade-PE, durante uma revisão orientada para o concurso, qual alternativa contém apenas palavras que apresentam hiato com i ou u tônico acentuado?",
-        "options": [
-          {
-            "position": 1,
-            "body": "saúde, país, baú",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "café, país, baú",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "herói, saúde, céu",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "body": "lâmpada, saída, café",
-            "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "médico, saúde, também",
-            "is_correct": false
-          }
-        ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Saúde, país e baú apresentam hiato com vogal tônica i ou u em contexto que admite acento gráfico.",
-        "topic_tags": [
-          "Acentuação gráfica",
-          "Hiato",
-          "GCM Trindade-PE",
-          "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-01-029",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Em uma questão contextualizada de maior complexidade, indique a opção em que todas as palavras recebem acento pela mesma regra principal: posição tônica e terminação.",
+        "statement": "Em uma questão de alta plausibilidade para a prova, indique a opção em que todas as palavras estão corretamente acentuadas Nos termos de a norma-padrão.",
         "options": [
           {
             "position": 1,
-            "body": "lâmpada, café, médico",
-            "is_correct": false
+            "body": "café, lâmpada, público, também",
+            "is_correct": true
           },
           {
             "position": 2,
-            "body": "saúde, baú, médico",
+            "body": "café, lampada, público, tambem",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "herói, céu, lâmpada",
+            "body": "café, lâmpada, publico, também",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "história, série, café",
+            "body": "cafe, lâmpada, publico, tambem",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "café, cipó, também",
-            "is_correct": true
+            "body": "cafe, lâmpada, público, também",
+            "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Café, cipó e também são oxítonas acentuadas por terminarem, respectivamente, em e, o e em.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Café é oxítona terminada em e; lâmpada e público são proparoxítonas; também é oxítona terminada em em. Todas devem receber acento.",
         "topic_tags": [
           "Acentuação gráfica",
           "Oxítonas",
-          "GCM Trindade-PE",
-          "nível avançado"
+          "Proparoxítonas",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
         ]
       },
       {
         "id": "APROVA-GCM-PORT-01-030",
         "source_type": "INEDITA_APROVA_VALIDADA",
         "difficulty": "FACIL",
-        "statement": "Com base exclusivamente no conteúdo programático do edital, considere a situação apresentada em um simulado para a GCM de Trindade-PE: em qual alternativa o acento diferencial está empregado corretamente?",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em questão elaborada no padrão observado nas provas anteriores de guardas municipais, indique a opção em que todas as palavras estão corretamente acentuadas Nos termos de a norma-padrão.",
         "options": [
           {
             "position": 1,
-            "body": "Ontem ele pôde comparecer à reunião.",
-            "is_correct": true
+            "body": "café, lâmpada, publico, também",
+            "is_correct": false
           },
           {
             "position": 2,
-            "body": "Hoje ele pôde comparecido à reunião.",
+            "body": "cafe, lâmpada, publico, tambem",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Ontem ele podeu comparecer à reunião.",
+            "body": "cafe, lâmpada, público, também",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Ontem ele pode comparecer à reunião.",
-            "is_correct": false
+            "body": "café, lâmpada, público, também",
+            "is_correct": true
           },
           {
             "position": 5,
-            "body": "Hoje ele pôde comparecer à reunião.",
+            "body": "café, lampada, público, tambem",
             "is_correct": false
           }
         ],
-        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Pôde indica a forma do pretérito perfeito; pode corresponde ao presente. A frase usa corretamente pôde para indicar que isso ocorreu ontem.",
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Café é oxítona terminada em e; lâmpada e público são proparoxítonas; também é oxítona terminada em em. Todas devem receber acento.",
         "topic_tags": [
           "Acentuação gráfica",
-          "Acento diferencial",
-          "Pode/Pôde",
+          "Oxítonas",
+          "Proparoxítonas",
           "GCM Trindade-PE",
           "provas anteriores",
-          "nível avançado"
+          "IGEDUC",
+          "alta incidência"
         ]
       }
     ]
