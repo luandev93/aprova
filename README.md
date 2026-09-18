@@ -9,6 +9,7 @@ Plataforma SaaS de preparação para concursos. Monorepo com backend Go, fronten
 - [`docs/infra-handoff.md`](docs/infra-handoff.md) — estado e decisões da infraestrutura Google Cloud.
 - [`docs/app-handoff.md`](docs/app-handoff.md) — decisões e estado do workstream de aplicação.
 - [`docs/frontend-audit-2026-09-08.md`](docs/frontend-audit-2026-09-08.md) — achados, correções e gate antirregressão do frontend.
+- [`docs/guarda-civil-municipal-handoff.md`](docs/guarda-civil-municipal-handoff.md) — handoff de autoria do 8º módulo (Guarda Civil Municipal), em redação na branch `content/guarda-civil-municipal-trindade-2026`.
 - [`infra/terraform/`](infra/terraform/) — Infrastructure as Code para o projeto `aprova-33`.
 - [`cloudbuild.yaml`](cloudbuild.yaml) — pipeline de **validação/build**, sem push e sem deploy.
 - [`cloudbuild-release.yaml`](cloudbuild-release.yaml) — pipeline de **release**, com build, push para Artifact Registry e deploy no Cloud Run.

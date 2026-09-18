@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "course_slug": "guarda-civil-municipal-trindade-pe-2026",
+  "title": "Preparação Guarda Civil Municipal — Trindade/PE 2026",
+  "status": "AGUARDANDO_REDACAO",
+  "source": {
+    "type": "official_edital",
+    "title": "Edital nº 001/2026 do Concurso Público do Município de Trindade (PE)",
+    "publisher": "Instituto IGEDUC",
+    "publication_date": "2026-09-04",
+    "general_content_page": 49,
+    "general_section": "II.F",
+    "specific_content_page": 68,
+    "specific_section": "II.I",
+    "exam_questions": 50,
+    "exam_options": 5,
+    "exam_date": "05/12/2026 e 06/12/2026 (sábado à tarde, conforme Anexo III)"
+  },
+  "role": {
+    "title": "Guarda Civil Municipal",
+    "vacancies": {
+      "total": 17,
+      "broad_competition": 15,
+      "people_with_disabilities": 2
+    },
+    "weekly_hours": 30,
+    "salary": "R$ 3.242,00",
+    "requirements": [
+      "Ensino Médio completo no momento da posse",
+      "Carteira Nacional de Habilitação (CNH), no mínimo nas categorias \"A\" e \"B\"",
+      "Ter concluído, com aproveitamento, o Curso de Formação de Guarda Civil Municipal previsto no Edital, no momento da posse"
+    ],
+    "scope_rule": "Exercer a proteção dos bens, serviços, logradouros públicos municipais e instalações do Município; patrulhamento preventivo; apoio à população em emergências; ordenamento urbano quando solicitado; uso diferenciado da força e preservação de direitos humanos — ver ANEXO I do edital para o texto integral das atribuições.",
+    "additional_stages_not_covered_by_this_curriculum": [
+      "Teste de Aptidão Física (TAF) — barra fixa, flexão abdominal, flexão de braços, shuttle run",
+      "Avaliação Psicológica",
+      "Análise de Exames de Saúde",
+      "Investigação Social",
+      "Curso de Formação de 200h (48h presenciais + 152h EAD, matriz SENASP)"
+    ]
+  },
+  "exam_blueprint": [
+    {"subject": "Língua Portuguesa", "question_count": 10, "weight_percent": 20},
+    {"subject": "Informática", "question_count": 10, "weight_percent": 20},
+    {"subject": "Conhecimentos Profissionais — Guarda Civil Municipal", "question_count": 15, "weight_percent": 30},
+    {"subject": "Legislação Complementar", "question_count": 15, "weight_percent": 30}
+  ],
+  "weight_note": "20/20/30/30 é proporcional à quantidade de questões (10/10/15/15 de 50), mesma convenção dos outros cursos de Nível Médio e Técnico já no repositório (ACS, ACE, Técnico de Enfermagem). O edital pontua diferente por questão (LP=2,0; Informática=1,4; Conhecimentos Profissionais=2,7; Legislação Complementar=1,7 — Anexo I, item 3.1, que resultaria em 20/14/40,5/25,5), mas não é essa a convenção usada nos cursos existentes; não mudar sem alinhar com quem mantém os outros 6 cursos, para não quebrar a consistência entre módulos.",
+  "reuse_policy": {
+    "portuguese": "REUTILIZAR content/staging/portugues-01 a portugues-09 (acentuação gráfica, interpretação de textos, coerência textual, coesão textual, concordância nominal, concordância verbal, emprego da crase, ortografia oficial, pontuação) — bate 1:1 com os 9 tópicos do edital para este grupo (II.F). NÃO usar portugues-10 a portugues-14 (regência nominal/verbal, significação de palavras, tipos/gêneros textuais, uso de pronomes) — são exclusivos do edital de Magistério (II.A), fora do escopo deste cargo.",
+    "informatics": "REUTILIZAR content/staging/informatica-01 a informatica-15 inteiro — bate 1:1 com os 15 tópicos do edital para este grupo (II.F).",
+    "no_cross_role_pollution": "Questões e conteúdo de Conhecimentos Profissionais/Legislação Complementar de outros cargos (ACS, ACE, Técnico de Enfermagem etc.) não devem aparecer neste módulo — o recorte legal é próprio e estrito deste cargo (ver seção de escopo legal no handoff)."
+  },
+  "subjects": [
+    {
+      "position": 1,
+      "title": "Língua Portuguesa",
+      "exam_question_count": 10,
+      "source_section": "II.F",
+      "topics": [
+        {"position": 1, "title": "Acentuação gráfica", "staging_file": "content/staging/portugues-01-acentuacao-grafica.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 2, "title": "Análise e interpretação de textos", "staging_file": "content/staging/portugues-02-interpretacao-textos.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 3, "title": "Coerência textual", "staging_file": "content/staging/portugues-03-coerencia-textual.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 4, "title": "Coesão textual", "staging_file": "content/staging/portugues-04-coesao-textual.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 5, "title": "Concordância nominal", "staging_file": "content/staging/portugues-05-concordancia-nominal.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 6, "title": "Concordância verbal", "staging_file": "content/staging/portugues-06-concordancia-verbal.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 7, "title": "Emprego da crase", "staging_file": "content/staging/portugues-07-emprego-crase.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 8, "title": "Ortografia oficial", "staging_file": "content/staging/portugues-08-ortografia-oficial.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 9, "title": "Pontuação", "staging_file": "content/staging/portugues-09-pontuacao.json", "status": "REUTILIZAR_EXISTENTE"}
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Informática",
+      "exam_question_count": 10,
+      "source_section": "II.F",
+      "topics": [
+        {"position": 1, "title": "Aplicativos de edição de texto", "staging_file": "content/staging/informatica-01-aplicativos-edicao-texto.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 2, "title": "Armazenamento em nuvem", "staging_file": "content/staging/informatica-02-armazenamento-nuvem.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 3, "title": "Backup de dados", "staging_file": "content/staging/informatica-03-backup-dados.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 4, "title": "Conceitos básicos de hardware e software", "staging_file": "content/staging/informatica-04-hardware-software.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 5, "title": "Correio eletrônico (e-mail)", "staging_file": "content/staging/informatica-05-correio-eletronico.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 6, "title": "Ferramentas de planilhas eletrônicas", "staging_file": "content/staging/informatica-06-planilhas-eletronicas.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 7, "title": "Formatação de documentos", "staging_file": "content/staging/informatica-07-formatacao-documentos.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 8, "title": "Internet e navegação em navegadores", "staging_file": "content/staging/informatica-08-internet-navegadores.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 9, "title": "Noções de segurança da informação", "staging_file": "content/staging/informatica-09-seguranca-informacao.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 10, "title": "Sistema operacional Windows", "staging_file": "content/staging/informatica-10-sistema-operacional-windows.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 11, "title": "Softwares de apresentação", "staging_file": "content/staging/informatica-11-softwares-apresentacao.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 12, "title": "Teclas de atalho", "staging_file": "content/staging/informatica-12-teclas-atalho.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 13, "title": "Uso de periféricos (impressora, scanner, teclado e mouse)", "staging_file": "content/staging/informatica-13-uso-perifericos.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 14, "title": "Uso de pastas e gerenciamento de arquivos", "staging_file": "content/staging/informatica-14-pastas-gerenciamento-arquivos.json", "status": "REUTILIZAR_EXISTENTE"},
+        {"position": 15, "title": "Vírus e malware", "staging_file": "content/staging/informatica-15-virus-malware.json", "status": "REUTILIZAR_EXISTENTE"}
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Conhecimentos Profissionais — Guarda Civil Municipal",
+      "exam_question_count": 15,
+      "source_section": "II.I",
+      "note": "Conteúdo 100% novo, específico deste cargo. O edital lista leis inteiras (não trechos) — ver docs/guarda-civil-municipal-handoff.md para o texto exato e os links oficiais.",
+      "topics": [
+        {"position": 1, "title": "Lei nº 8.072/1990 — Lei dos Crimes Hediondos", "status": "PENDENTE", "staging_file": "content/module-source/guarda-civil-municipal/profissionais-01-crimes-hediondos.json"},
+        {"position": 2, "title": "Lei nº 10.826/2003 — Estatuto do Desarmamento (registro, posse e comercialização de armas de fogo e munição; Sinarm)", "status": "PENDENTE", "staging_file": "content/module-source/guarda-civil-municipal/profissionais-02-estatuto-desarmamento.json"},
+        {"position": 3, "title": "Lei nº 11.343/2006 — Lei de Drogas", "status": "PENDENTE", "staging_file": "content/module-source/guarda-civil-municipal/profissionais-03-lei-de-drogas.json"},
+        {"position": 4, "title": "Lei nº 13.022/2014 — Estatuto Geral das Guardas Municipais", "status": "PENDENTE", "staging_file": "content/module-source/guarda-civil-municipal/profissionais-04-estatuto-guardas-municipais.json"},
+        {"position": 5, "title": "Lei nº 13.675/2018 — Sistema Único de Segurança Pública (SUSP)", "status": "PENDENTE", "staging_file": "content/module-source/guarda-civil-municipal/profissionais-05-susp.json"},
+        {"position": 6, "title": "Lei nº 13.869/2019 — Lei do Abuso de Autoridade", "status": "PENDENTE", "staging_file": "content/module-source/guarda-civil-municipal/profissionais-06-lei-abuso-autoridade.json"}
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Legislação Complementar",
+      "exam_question_count": 15,
+      "source_section": "II.I",
+      "note": "Conteúdo 100% novo, específico deste cargo. ATENÇÃO ao recorte: ECA só Título VII, e Código Penal só os títulos listados — ver escopo exato no handoff, item por item.",
+      "topics": [
+        {"position": 1, "title": "Lei nº 7.716/1989 — Crimes resultantes de preconceito de raça ou de cor", "status": "PENDENTE", "staging_file": "content/module-source/guarda-civil-municipal/legislacao-01-crimes-preconceito-racial.json"},
+        {"position": 2, "title": "Lei nº 8.069/1990 — Estatuto da Criança e do Adolescente (ECA) — EXCLUSIVAMENTE o Título VII: Dos Crimes e Das Infrações Administrativas", "status": "PENDENTE", "staging_file": "content/module-source/guarda-civil-municipal/legislacao-02-eca-titulo-vii.json"},
+        {"position": 3, "title": "Lei nº 9.455/1997 — Lei de Tortura", "status": "PENDENTE", "staging_file": "content/module-source/guarda-civil-municipal/legislacao-03-lei-tortura.json"},
+        {"position": 4, "title": "Lei nº 11.340/2006 — Lei Maria da Penha", "status": "PENDENTE", "staging_file": "content/module-source/guarda-civil-municipal/legislacao-04-lei-maria-da-penha.json"},
+        {"position": 5, "title": "Decreto-Lei nº 2.848/1940 — Código Penal, apenas os títulos: Da Imputabilidade Penal; Da Periclitação da Vida e da Saúde; Das Lesões Corporais; Das Medidas de Segurança; Do Crime; Dos Crimes Contra a Administração Pública; Dos Crimes Contra a Dignidade Sexual; Dos Crimes Contra a Fé Pública; Dos Crimes Contra a Honra; Dos Crimes Contra a Liberdade Individual; Dos Crimes Contra a Paz Pública; Dos Crimes Contra a Propriedade Imaterial; Dos Crimes Contra a Vida; Dos Crimes Contra o Estado Democrático de Direito; Dos Crimes Contra o Patrimônio; Dos Crimes Contra o Sentimento Religioso e Contra o Respeito aos Mortos", "status": "PENDENTE", "staging_file": "content/module-source/guarda-civil-municipal/legislacao-05-codigo-penal.json"}
+      ]
+    }
+  ]
+}
