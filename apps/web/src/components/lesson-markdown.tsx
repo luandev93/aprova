@@ -1,12 +1,14 @@
 /**
  * Minimal markdown-lite renderer for lesson content_markdown — headings,
- * "- " bullet lists, "**bold**" inline emphasis and plain paragraphs.
- * No external markdown library: lesson content is authored in a small,
- * known subset. Parses line-by-line (not block-by-block) because authored
- * lessons separate headings/bullets/paragraphs with single line breaks,
- * not blank lines — a block-based split used to swallow everything after
- * the first heading into one literal-text paragraph.
+ * "- " bullet lists, "1. " ordered lists, "**bold**" inline emphasis and
+ * plain paragraphs. No external markdown library: lesson content is
+ * authored in a small, known subset. Parses line-by-line (not
+ * block-by-block) because authored lessons separate headings/bullets/
+ * paragraphs with single line breaks, not blank lines — a block-based
+ * split used to swallow everything after the first heading into one
+ * literal-text paragraph.
  */
+const ORDERED_ITEM = /^\d+\.\s+(.*)$/;
 function renderInline(text: string): React.ReactNode[] {
   return text.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
     part.startsWith("**") && part.endsWith("**") ? <strong key={i}>{part.slice(2, -2)}</strong> : part,
@@ -40,8 +42,9 @@ export function LessonMarkdown({ content, skipLeadingTitle }: { content: string;
     listItems = [];
   }
 
-  for (const rawLine of content.split("\n")) {
-    const line = rawLine.trim();
+  const rawLines = content.split("\n");
+  for (let i = 0; i < rawLines.length; i++) {
+    const line = rawLines[i].trim();
     if (!line) {
       flushParagraph();
       flushList();
@@ -75,6 +78,29 @@ export function LessonMarkdown({ content, skipLeadingTitle }: { content: string;
     if (line.startsWith("- ")) {
       flushParagraph();
       listItems.push(line.slice(2));
+      continue;
+    }
+
+    // "1. Texto" only becomes an <ol> when it's actually a multi-line list
+    // (the next line is also numbered) — some lessons write an enumeration
+    // inline as prose ("1. Faça isso. 2. Depois aquilo."), which reads fine
+    // as a plain paragraph and shouldn't be split into a one-item list.
+    const orderedMatch = ORDERED_ITEM.exec(line);
+    if (orderedMatch && ORDERED_ITEM.test(rawLines[i + 1]?.trim() ?? "")) {
+      flushParagraph();
+      flushList();
+      const items = [orderedMatch[1]];
+      while (i + 1 < rawLines.length) {
+        const nextMatch = ORDERED_ITEM.exec(rawLines[i + 1].trim());
+        if (!nextMatch) break;
+        items.push(nextMatch[1]);
+        i++;
+      }
+      elements.push(
+        <ol key={key++} style={{ paddingLeft: 20, margin: 0 }}>
+          {items.map((item, idx) => <li key={idx}>{renderInline(item)}</li>)}
+        </ol>,
+      );
       continue;
     }
 
