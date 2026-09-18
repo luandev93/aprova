@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "uma inferência válida.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "uma extrapolação sem suporte textual.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "a ideia principal.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "uma informação explícita.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "necessariamente correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "uma inferência válida.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "uma extrapolação sem suporte textual.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "a ideia principal.",
             "is_correct": false
           }
         ],
@@ -226,28 +226,28 @@
         "options": [
           {
             "position": 1,
+            "body": "contraste.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
             "body": "causa.",
             "is_correct": false
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "finalidade.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "explicação.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 5,
             "body": "condição.",
             "is_correct": false
-          },
-          {
-            "position": 5,
-            "body": "contraste.",
-            "is_correct": true
           }
         ],
         "explanation": "'Entretanto' introduz oposição ou contraste entre aumento das visitas e redução dos acompanhamentos concluídos.",
@@ -265,28 +265,28 @@
         "options": [
           {
             "position": 1,
-            "body": "por que o texto foi produzido e que efeito pretende alcançar.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "quantos parágrafos o texto possui.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "qual informação aparece primeiro, sem considerar o restante.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "qual é a opinião pessoal do leitor sobre o tema.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "qual é a palavra mais longa do texto.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "por que o texto foi produzido e que efeito pretende alcançar.",
+            "is_correct": true
           }
         ],
         "explanation": "A finalidade se relaciona à intenção comunicativa do texto.",
@@ -303,27 +303,27 @@
         "options": [
           {
             "position": 1,
-            "body": "qualquer detalhe numérico e o título.",
+            "body": "palavras isoladas escolhidas aleatoriamente.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "qualquer detalhe numérico e o título.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "os fatos apresentados e a conclusão desenvolvida pelo autor.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "apenas a primeira frase.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "informações externas e opiniões do candidato.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "palavras isoladas escolhidas aleatoriamente.",
+            "body": "informações externas e opiniões do candidato.",
             "is_correct": false
           }
         ],
@@ -342,27 +342,27 @@
         "options": [
           {
             "position": 1,
-            "body": "substitui a ideia principal por uma opinião pessoal.",
+            "body": "acrescenta fatos não mencionados sem relação textual.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "contradiz uma informação explícita, mas parece plausível no mundo real.",
+            "body": "substitui a ideia principal por uma opinião pessoal.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "contradiz uma informação explícita, mas parece plausível no mundo real.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "decorre logicamente de pistas fornecidas pelo texto.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "depende exclusivamente do conhecimento pessoal do candidato.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "acrescenta fatos não mencionados sem relação textual.",
+            "body": "depende exclusivamente do conhecimento pessoal do candidato.",
             "is_correct": false
           }
         ],
@@ -381,27 +381,27 @@
         "options": [
           {
             "position": 1,
-            "body": "reduziu a procura por informações.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "atingiu exclusivamente pessoas que já conheciam o serviço.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "impediu o acesso de novos usuários.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "contribuiu para ampliar o conhecimento do serviço entre parte dos moradores.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "foi cancelada antes do início.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "reduziu a procura por informações.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "atingiu exclusivamente pessoas que já conheciam o serviço.",
             "is_correct": false
           }
         ],
@@ -459,27 +459,27 @@
         "options": [
           {
             "position": 1,
+            "body": "O descarte na pia é seguro desde que feito com pouca quantidade de remédio.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "Orientar a população sobre pontos de coleta de medicamentos ajuda a proteger a saúde e o meio ambiente.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "As farmácias são as únicas responsáveis legalmente pelo descarte de medicamentos vencidos.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "O risco de intoxicação por medicamentos vencidos está restrito aos animais domésticos.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Medicamentos vencidos devem ser guardados em casa até que surja uma solução de descarte.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "O descarte na pia é seguro desde que feito com pouca quantidade de remédio.",
+            "body": "Medicamentos vencidos devem ser guardados em casa até que surja uma solução de descarte.",
             "is_correct": false
           }
         ],
@@ -498,27 +498,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Somente em pontos de coleta seletiva de material reciclável.",
+            "body": "Exclusivamente em órgãos ambientais municipais.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "Somente em pontos de coleta seletiva de material reciclável.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "Em farmácias e Unidades Básicas de Saúde.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Apenas em hospitais de grande porte.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Em qualquer lixeira pública identificada com selo verde.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Exclusivamente em órgãos ambientais municipais.",
+            "body": "Em qualquer lixeira pública identificada com selo verde.",
             "is_correct": false
           }
         ],
@@ -537,27 +537,27 @@
         "options": [
           {
             "position": 1,
-            "body": "aumenta o custo de tratamento de água potável cobrado ao morador.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "entope a tubulação da residência com maior frequência.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "pode contaminar o solo e os cursos d'água.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "reduz a validade dos medicamentos ainda em uso na casa.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "impede que a farmácia identifique o produto descartado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aumenta o custo de tratamento de água potável cobrado ao morador.",
             "is_correct": false
           }
         ],
@@ -576,27 +576,27 @@
         "options": [
           {
             "position": 1,
-            "body": "eliminar totalmente o uso de medicamentos vencidos pela população.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "aumentar o número de medicamentos vencidos armazenados nas residências.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "reduzir apenas o custo de produção de medicamentos pelas indústrias.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "proteger o meio ambiente e reduzir acidentes domésticos evitáveis.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "substituir a fiscalização sanitária realizada nas farmácias.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "eliminar totalmente o uso de medicamentos vencidos pela população.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "aumentar o número de medicamentos vencidos armazenados nas residências.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reduzir apenas o custo de produção de medicamentos pelas indústrias.",
             "is_correct": false
           }
         ],
