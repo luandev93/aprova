@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "um serviço que funciona sobre a Internet.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "um antivírus.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "um periférico.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "um sistema de arquivos.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "sinônimo de todo hardware.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "um serviço que funciona sobre a Internet.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "um antivírus.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "um periférico.",
             "is_correct": false
           }
         ],
@@ -71,27 +71,27 @@
         "options": [
           {
             "position": 1,
-            "body": "arquivos em PDF.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "nomes de domínio em endereços IP.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "vírus em texto.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "RAM em disco.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "e-mail em impressão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "arquivos em PDF.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "um cabo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "sempre buscador.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "aplicativo que acessa e interpreta páginas.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "um protocolo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "um endereço IP.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "um cabo.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "driver físico.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "papel.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "CPU.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "identificador de sessão e preferências.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "monitor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "driver físico.",
             "is_correct": false
           }
         ],
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "enviar dados ao serviço remoto.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "voltar página.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "limpar cookie.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "criar aba.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "receber arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "enviar dados ao serviço remoto.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "voltar página.",
             "is_correct": false
           }
         ],
@@ -261,27 +261,27 @@
         "options": [
           {
             "position": 1,
-            "body": "garante anonimato.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "reduz rastros locais, mas não oculta tudo da rede e sites.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "elimina malware.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "é VPN.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "desativa DNS.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "garante anonimato.",
             "is_correct": false
           }
         ],
@@ -299,28 +299,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Se não usar cookie.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "Não; prova proteção do canal e identidade certificada do domínio.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "Somente em buscadores.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Se estiver em aba anônima.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Se não usar cookie.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não; prova proteção do canal e identidade certificada do domínio.",
+            "is_correct": true
           }
         ],
         "explanation": "Sites fraudulentos também podem obter certificados.",
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "desinstala extensão.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "apaga DNS global.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "apaga todo cookie necessariamente.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "não equivale necessariamente a encerrar todas as sessões.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "troca o IP.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "desinstala extensão.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "é senha.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é porta.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "é protocolo.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "troca o domínio.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "é senha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é porta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é protocolo.",
+            "is_correct": false
           }
         ],
         "explanation": "O fragmento é interpretado no cliente.",
@@ -413,27 +413,27 @@
         "options": [
           {
             "position": 1,
-            "body": "um serviço que funciona sobre a Internet.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "um antivírus.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "um periférico.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "um sistema de arquivos.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "sinônimo de todo hardware.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "um serviço que funciona sobre a Internet.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "um antivírus.",
             "is_correct": false
           }
         ],
@@ -453,27 +453,27 @@
         "options": [
           {
             "position": 1,
-            "body": "CPU.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "identificador de sessão e preferências.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "monitor.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "driver físico.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "papel.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "CPU.",
             "is_correct": false
           }
         ],
@@ -493,27 +493,27 @@
         "options": [
           {
             "position": 1,
-            "body": "criar aba.",
+            "body": "limpar cookie.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "receber arquivo.",
+            "body": "criar aba.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "receber arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "enviar dados ao serviço remoto.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "voltar página.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "limpar cookie.",
+            "body": "voltar página.",
             "is_correct": false
           }
         ],
@@ -533,28 +533,28 @@
         "options": [
           {
             "position": 1,
-            "body": "Se estiver em aba anônima.",
+            "body": "Somente em buscadores.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Se não usar cookie.",
+            "body": "Se estiver em aba anônima.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Sim.",
+            "body": "Se não usar cookie.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Não; prova proteção do canal e identidade certificada do domínio.",
-            "is_correct": true
+            "body": "Sim.",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "Somente em buscadores.",
-            "is_correct": false
+            "body": "Não; prova proteção do canal e identidade certificada do domínio.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Sites fraudulentos também podem obter certificados.",
@@ -573,28 +573,28 @@
         "options": [
           {
             "position": 1,
-            "body": "é senha.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "é porta.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "é protocolo.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "troca o domínio.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "aponta para parte do recurso e não integra a requisição HTTP usual.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "é senha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é porta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é protocolo.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. O fragmento é interpretado no cliente.",
