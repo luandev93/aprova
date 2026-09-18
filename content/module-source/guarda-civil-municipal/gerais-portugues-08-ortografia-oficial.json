@@ -86,27 +86,27 @@
         "options": [
           {
             "position": 1,
+            "body": "Enpecilho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
             "body": "Empecilho.",
             "is_correct": true
           },
           {
-            "position": 2,
+            "position": 3,
             "body": "Impecilho.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Empecílio.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Empessilho.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Enpecilho.",
+            "body": "Empessilho.",
             "is_correct": false
           }
         ],
@@ -162,27 +162,27 @@
         "options": [
           {
             "position": 1,
-            "body": "a",
+            "body": "hà",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "à",
+            "body": "a",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "à",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "há",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "ah",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "hà",
+            "body": "ah",
             "is_correct": false
           }
         ],
@@ -200,28 +200,28 @@
         "options": [
           {
             "position": 1,
-            "body": "O mau atendimento gerou um mal-estar.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "O mal atendimento gerou um mau-estar.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "O mau atendimento gerou um mau estar.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "O mal atendimento gerou mal-estar, obrigatoriamente.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "O mau atendimento gerou um mal estar.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O mau atendimento gerou um mal-estar.",
+            "is_correct": true
           }
         ],
         "explanation": "Mau opõe-se a bom; mal-estar é grafado com hífen.",
@@ -238,27 +238,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Reinvindicar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Reivindicar.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Reinvindicar-se.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Reenvindicar.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Reinvindicação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Reinvindicar.",
             "is_correct": false
           }
         ],
@@ -276,27 +276,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Auto-escola.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Auto escola.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Autoescola.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Alto-escola.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Áutoescola.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Auto-escola.",
             "is_correct": false
           }
         ],
@@ -352,27 +352,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Beneficente, espontâneo, exceção.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "Beneficiente, espontâneo, exceção.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "Beneficente, expontâneo, excessão.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "Beneficiente, expontâneo, exceção.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "Beneficente, espontâneo, excessão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Beneficente, espontâneo, exceção.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Beneficiente, espontâneo, exceção.",
             "is_correct": false
           }
         ],
@@ -390,28 +390,28 @@
         "options": [
           {
             "position": 1,
-            "body": "por que",
+            "body": "por-quê",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "porque",
+            "body": "por que",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "por quê",
+            "body": "porque",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "porquê",
-            "is_correct": true
+            "body": "por quê",
+            "is_correct": false
           },
           {
             "position": 5,
-            "body": "por-quê",
-            "is_correct": false
+            "body": "porquê",
+            "is_correct": true
           }
         ],
         "explanation": "Com artigo e valor de substantivo, emprega-se porquê.",
