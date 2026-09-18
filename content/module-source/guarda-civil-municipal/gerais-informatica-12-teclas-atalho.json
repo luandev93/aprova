@@ -20,7 +20,7 @@
     "objective": "Dominar teclas de atalho em conceitos, operações e situações práticas de prova.",
     "content_markdown": "# Aula 12 — Teclas de atalho\n\n## 1. Conceito\nAtalho de teclado executa comando por combinação de teclas. Ele depende do sistema, aplicativo, idioma e contexto; portanto, a função deve ser vinculada ao ambiente indicado. Ctrl é comum em Windows; Alt acessa menus e janelas; tecla Windows aciona recursos do sistema; teclas de função variam por programa.\n\n## 2. Edição universal\nCtrl+C copia, Ctrl+X recorta, Ctrl+V cola, Ctrl+Z desfaz e Ctrl+Y frequentemente refaz. Ctrl+A seleciona tudo no contexto; Ctrl+F localiza. Copiar mantém origem; recortar prepara movimentação. A área de transferência pode conter conteúdo sensível.\n\n## 3. Arquivos e impressão\nCtrl+S salva, Ctrl+O abre, Ctrl+N cria novo documento/janela conforme aplicativo e Ctrl+P abre impressão. F12 pode abrir Salvar como em alguns programas Office, mas não é universal. Salvar não é exportar nem criar backup independente.\n\n## 4. Formatação e revisão\nEm vários editores, Ctrl+B aplica negrito, Ctrl+I itálico e Ctrl+U sublinhado, mas versões localizadas podem apresentar diferenças históricas. Ctrl+K insere hiperlink em muitos aplicativos. F7 costuma iniciar verificação ortográfica no Office.\n\n## 5. Windows\nAlt+Tab alterna janelas; Alt+F4 fecha a janela ativa; Windows+D mostra/oculta área de trabalho; Windows+E abre Explorador; Windows+L bloqueia; Windows+R abre Executar; Ctrl+Shift+Esc abre Gerenciador de Tarefas.\n\n## 6. Navegadores\nCtrl+T abre aba; Ctrl+W fecha aba atual; Ctrl+Shift+T reabre aba fechada; Ctrl+L focaliza barra de endereços; Ctrl+R ou F5 atualiza; Ctrl+D adiciona favorito; Ctrl+H abre histórico; Ctrl+J abre downloads em navegadores comuns.\n\n## 7. Navegação em texto\nHome vai ao início da linha e End ao fim; com Ctrl, frequentemente vão ao início/fim do documento. Ctrl+setas avança por palavras ou blocos. Shift amplia seleção; Ctrl+Shift+seta seleciona por palavra. Page Up/Down desloca uma tela aproximada.\n\n## 8. Captura e segurança\nPrint Screen copia captura conforme configuração; Windows+Shift+S abre recorte. Ctrl+Alt+Delete apresenta tela segura do Windows com opções de bloqueio e Gerenciador. Windows+L é ação imediata recomendada ao afastar-se.\n\n## 9. Planilhas e apresentações\nF2 edita célula ativa no Excel; Ctrl+; insere data atual em muitas configurações. F5 inicia apresentação do começo e Shift+F5 do slide atual no PowerPoint. Referências absolutas podem alternar com F4 no Excel, enquanto Alt+F4 fecha a janela.\n\n## 10. Pegadinhas\nCtrl+W fecha aba/documento; Alt+F4 fecha janela/aplicativo. Delete apaga seleção ou envia arquivo à Lixeira; Shift+Delete evita a Lixeira em condições usuais. Atalho não confirma salvamento nem neutraliza políticas do sistema. Leia sempre o contexto.",
     "question_pool_policy": {
-      "minimum_target": 15,
+      "minimum_target": 25,
       "official_first": true,
       "original_questions_only_when_official_is_insufficient": true
     },
@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "recorta.",
+            "body": "fecha.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "recorta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "copia.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "cola.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "salva.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "fecha.",
+            "body": "salva.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "recorta.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "abre navegador.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "bloqueia o computador.",
             "is_correct": true
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "fecha aba.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "imprime.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "recorta.",
             "is_correct": false
           }
         ],
@@ -147,28 +147,28 @@
         "options": [
           {
             "position": 1,
-            "body": "fecha janela.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "alterna entre janelas.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "abre arquivo.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "salva como.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "bloqueia.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fecha janela.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "alterna entre janelas.",
+            "is_correct": true
           }
         ],
         "explanation": "Percorre tarefas abertas.",
@@ -185,27 +185,27 @@
         "options": [
           {
             "position": 1,
-            "body": "desfaz.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "abre e-mail.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
             "body": "abre impressão.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "abre Gerenciador de Tarefas.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "reinicia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "desfaz.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "abre e-mail.",
             "is_correct": false
           }
         ],
@@ -261,27 +261,27 @@
         "options": [
           {
             "position": 1,
-            "body": "abre planilha.",
+            "body": "cola.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "bloqueia Windows.",
+            "body": "abre planilha.",
             "is_correct": false
           },
           {
             "position": 3,
+            "body": "bloqueia Windows.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
             "body": "focaliza barra de endereços.",
             "is_correct": true
           },
           {
-            "position": 4,
-            "body": "abre Lixeira.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "cola.",
+            "body": "abre Lixeira.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "alternar tipos de referência durante edição.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
-            "body": "abrir navegador.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "imprimir.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "bloquear.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "fechar Windows.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "alternar tipos de referência durante edição.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "abrir navegador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "imprimir.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "renomeia.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "desfaz.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "cria pasta.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "copia.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "exclui sem enviar à Lixeira.",
             "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "renomeia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "desfaz.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "cria pasta.",
+            "is_correct": false
           }
         ],
         "explanation": "É exclusão direta no fluxo comum.",
@@ -453,27 +453,27 @@
         "options": [
           {
             "position": 1,
-            "body": "fecha janela.",
+            "body": "bloqueia.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "fecha janela.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "alterna entre janelas.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "abre arquivo.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "salva como.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "bloqueia.",
+            "body": "salva como.",
             "is_correct": false
           }
         ],
@@ -493,28 +493,28 @@
         "options": [
           {
             "position": 1,
-            "body": "fecha janela.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "abre downloads.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "limpa histórico.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "nova aba vazia.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "reabre aba fechada.",
             "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "fecha janela.",
+            "is_correct": false
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Recupera a aba recente.",
@@ -533,27 +533,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Só offline.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "Se houver Shift.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "Sim.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "Não; geralmente fecham janela e aba/documento, respectivamente.",
             "is_correct": true
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Só no Excel.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Só offline.",
             "is_correct": false
           }
         ],
@@ -573,28 +573,28 @@
         "options": [
           {
             "position": 1,
-            "body": "cria pasta.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "copia.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "body": "exclui sem enviar à Lixeira.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "renomeia.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "desfaz.",
             "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "cria pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "copia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exclui sem enviar à Lixeira.",
+            "is_correct": true
           }
         ],
         "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. É exclusão direta no fluxo comum.",
@@ -603,6 +603,408 @@
           "Arquivos",
           "GCM Trindade-PE",
           "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-12-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um simulado avançado para a GCM de Trindade-PE, alt+Tab:",
+        "options": [
+          {
+            "position": 1,
+            "body": "salva como.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "bloqueia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "fecha janela.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "alterna entre janelas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "abre arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Percorre tarefas abertas.",
+        "topic_tags": [
+          "Teclas de atalho",
+          "Windows",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-12-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando uma situação prática compatível com o edital, em questão elaborada no padrão observado nas provas anteriores de guardas municipais, ctrl+C normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "copia.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "cola.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "salva.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fecha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "recorta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Copia a seleção.",
+        "topic_tags": [
+          "Teclas de atalho",
+          "Edição",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-12-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em treinamento preparatório para a atuação municipal, windows+L:",
+        "options": [
+          {
+            "position": 1,
+            "body": "recorta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "abre navegador.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "bloqueia o computador.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "fecha aba.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "imprime.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Protege rapidamente a sessão.",
+        "topic_tags": [
+          "Teclas de atalho",
+          "Windows",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-12-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo estudado nesta aula, shift+Delete em arquivo normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "copia.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "exclui sem enviar à Lixeira.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "renomeia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "desfaz.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "cria pasta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. É exclusão direta no fluxo comum.",
+        "topic_tags": [
+          "Teclas de atalho",
+          "Arquivos",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-12-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma análise de nível elevado, ctrl+V normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "imprime.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "localiza.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "bloqueia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "desfaz.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "cola.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Insere conteúdo da área de transferência.",
+        "topic_tags": [
+          "Teclas de atalho",
+          "Edição",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-12-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a revisão final para a prova, f4 no Excel pode:",
+        "options": [
+          {
+            "position": 1,
+            "body": "alternar tipos de referência durante edição.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "abrir navegador.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "imprimir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "bloquear.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fechar Windows.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Pode alternar A1, $A$1, A$1 e $A1.",
+        "topic_tags": [
+          "Teclas de atalho",
+          "Planilhas",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-12-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o seguinte problema aplicado ao serviço público municipal: ctrl+C normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "recorta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "copia.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "cola.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "salva.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fecha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Copia a seleção.",
+        "topic_tags": [
+          "Teclas de atalho",
+          "Edição",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-12-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em questão inspirada no padrão das provas anteriores anexadas, alt+F4 e Ctrl+W são idênticos sempre?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Só no Excel.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Só offline.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Se houver Shift.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não; geralmente fecham janela e aba/documento, respectivamente.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. O escopo do fechamento difere.",
+        "topic_tags": [
+          "Teclas de atalho",
+          "Pegadinha",
+          "GCM Trindade-PE",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-12-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Para resolver um caso hipotético de prova, em um exercício de consolidação inspirado no perfil das provas anexadas, shift+Delete em arquivo normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "desfaz.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "cria pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "copia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exclui sem enviar à Lixeira.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "renomeia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. É exclusão direta no fluxo comum.",
+        "topic_tags": [
+          "Teclas de atalho",
+          "Arquivos",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "nível avançado"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-12-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em uma avaliação que exige atenção às exceções, ctrl+L no navegador:",
+        "options": [
+          {
+            "position": 1,
+            "body": "focaliza barra de endereços.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "abre Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "cola.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "abre planilha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "bloqueia Windows.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral de consolidação, calibrada pelas provas anteriores anexadas e pelo edital de Trindade-PE. Permite digitar URL ou pesquisa.",
+        "topic_tags": [
+          "Teclas de atalho",
+          "Navegador",
+          "GCM Trindade-PE",
+          "nível avançado"
         ]
       }
     ]
