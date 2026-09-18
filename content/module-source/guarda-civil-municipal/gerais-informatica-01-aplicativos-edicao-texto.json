@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "apenas fechar.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "criar cópia com outro nome, local ou formato.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "imprimir.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "desfazer.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "recortar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas fechar.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "cola.",
+            "body": "seleciona tudo.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "cola.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "desfaz ação recente.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "imprime.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "salva como.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "seleciona tudo.",
+            "body": "salva como.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "arquivo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "parágrafo.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "impressora.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "extensão.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "janela.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "parágrafo.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "impressora.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "inconsistência.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "estrutura e alteração global.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "perda de texto.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "malware.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "exclusão automática.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "inconsistência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "estrutura e alteração global.",
+            "is_correct": true
           }
         ],
         "explanation": "Estilos combinam semântica e aparência consistente.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "sempre altera texto.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "permite observação paralela para colaboração.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "aceita revisão.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "substitui arquivo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "é quebra de página.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sempre altera texto.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "não funciona.",
+            "body": "só busca imagens.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "não funciona.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "pode alterar ocorrências indesejadas.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "sempre fecha arquivo.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "remove estilos apenas.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "só busca imagens.",
+            "body": "remove estilos apenas.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "vários espaços.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "quebra de página.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "muitos Enter.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "aumentar fonte.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "colar linhas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "vários espaços.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "quebra de página.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "muitos Enter.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "aceita alterações.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "não equivale necessariamente a aceitar alterações.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "exclui documento.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "exporta.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "remove comentários sempre.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "aceita alterações.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não equivale necessariamente a aceitar alterações.",
+            "is_correct": true
           }
         ],
         "explanation": "Exibição e estado da revisão são conceitos distintos.",
