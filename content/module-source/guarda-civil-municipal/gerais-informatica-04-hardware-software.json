@@ -33,27 +33,27 @@
         "options": [
           {
             "position": 1,
-            "body": "a programas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "a componentes físicos.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "somente ao sistema operacional.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "a arquivos na nuvem.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "a licenças.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a programas.",
             "is_correct": false
           }
         ],
@@ -109,27 +109,27 @@
         "options": [
           {
             "position": 1,
-            "body": "teclado.",
+            "body": "microfone.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "teclado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "impressora.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "scanner.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "mouse.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "microfone.",
+            "body": "mouse.",
             "is_correct": false
           }
         ],
@@ -147,27 +147,27 @@
         "options": [
           {
             "position": 1,
-            "body": "substituir todo SSD.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "reduzir a espera da CPU por dados frequentes.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "armazenar arquivos por anos.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "ligar USB.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "imprimir.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "substituir todo SSD.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "reduzir a espera da CPU por dados frequentes.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "armazenar arquivos por anos.",
             "is_correct": false
           }
         ],
@@ -185,28 +185,28 @@
         "options": [
           {
             "position": 1,
-            "body": "edita texto.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "permite comunicação com hardware específico.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "substitui CPU.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "cria energia.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "é sempre firmware.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "edita texto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "permite comunicação com hardware específico.",
+            "is_correct": true
           }
         ],
         "explanation": "Ele apresenta o dispositivo ao sistema operacional.",
@@ -223,27 +223,27 @@
         "options": [
           {
             "position": 1,
-            "body": "voláteis.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
             "body": "meios de armazenamento não volátil.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "processadores.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "sistemas operacionais.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "apenas entrada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "voláteis.",
             "is_correct": false
           }
         ],
@@ -299,27 +299,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Sim, sempre.",
+            "body": "Se estiver offline.",
             "is_correct": false
           },
           {
             "position": 2,
+            "body": "Sim, sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
             "body": "Não; preço e liberdades da licença são critérios diferentes.",
             "is_correct": true
           },
           {
-            "position": 3,
+            "position": 4,
             "body": "Só no Windows.",
             "is_correct": false
           },
           {
-            "position": 4,
-            "body": "Se tiver driver.",
-            "is_correct": false
-          },
-          {
             "position": 5,
-            "body": "Se estiver offline.",
+            "body": "Se tiver driver.",
             "is_correct": false
           }
         ],
@@ -337,27 +337,27 @@
         "options": [
           {
             "position": 1,
-            "body": "Sim.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "Não; arquitetura, núcleos e carga também importam.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "body": "Somente com HDD.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
             "body": "Sempre em 32 bits.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 2,
             "body": "Se não houver RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Sim.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Não; arquitetura, núcleos e carga também importam.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Somente com HDD.",
             "is_correct": false
           }
         ],
@@ -375,28 +375,28 @@
         "options": [
           {
             "position": 1,
-            "body": "edita planilhas.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "body": "inicializa hardware e localiza o processo de boot.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
             "body": "é memória RAM.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 2,
             "body": "envia e-mail.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 3,
             "body": "substitui o sistema operacional.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "edita planilhas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "inicializa hardware e localiza o processo de boot.",
+            "is_correct": true
           }
         ],
         "explanation": "O firmware prepara a máquina antes do carregamento do SO.",
