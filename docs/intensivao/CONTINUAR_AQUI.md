@@ -27,6 +27,10 @@ Conteúdo escrito em rascunho:
 
 Total atual: 216 missões planejadas, 8 missões redigidas e 96 atividades em rascunho. O Português está completo apenas em autoria inicial. Todas as missões exigem segunda revisão, variantes próprias de diagnóstico/revisão, acessibilidade e verificação de similaridade antes de validação.
 
+## Apresentação do progresso
+
+Usar barras horizontais como visão principal, conforme `docs/intensivao/PROGRESSO_HORIZONTAL.md`. Não substituir estados diferentes por uma porcentagem única: redigido, validado, publicado e domínio do aluno são métricas separadas.
+
 ## Próxima ação concreta
 
 1. Escrever integralmente as Missões 2–6 da Unidade 1 de Matemática.
