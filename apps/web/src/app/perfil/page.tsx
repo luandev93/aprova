@@ -104,7 +104,6 @@ export default function ProfilePage() {
   useEffect(() => {
     if (!user) return;
     let active = true;
-    setPerformanceLoading(true);
     getTopicPerformance(selectedModuleIds)
       .then((data) => {
         if (active) {
@@ -238,7 +237,10 @@ export default function ProfilePage() {
               type="button"
               className={selectedModuleIds.length === 0 ? "is-selected" : ""}
               aria-pressed={selectedModuleIds.length === 0}
-              onClick={() => setSelectedModuleIds([])}
+              onClick={() => {
+                setPerformanceLoading(true);
+                setSelectedModuleIds([]);
+              }}
             >
               Todos
             </button>
@@ -250,11 +252,14 @@ export default function ProfilePage() {
                   type="button"
                   className={selected ? "is-selected" : ""}
                   aria-pressed={selected}
-                  onClick={() => setSelectedModuleIds((current) =>
-                    current.includes(module.id)
-                      ? current.filter((id) => id !== module.id)
-                      : [...current, module.id]
-                  )}
+                  onClick={() => {
+                    setPerformanceLoading(true);
+                    setSelectedModuleIds((current) =>
+                      current.includes(module.id)
+                        ? current.filter((id) => id !== module.id)
+                        : [...current, module.id]
+                    );
+                  }}
                 >
                   {module.name}
                 </button>
