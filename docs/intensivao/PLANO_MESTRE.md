@@ -6,11 +6,11 @@
 
 ## 1. Objetivo e limites desta entrega
 
-Criar dentro do APROVA um intensivão de Português e Matemática, com liberação por aluno, aprendizado em pequenas etapas, prática ativa, revisão espaçada e acompanhamento de evolução. A inspiração em Duolingo é o hábito de estudar e avançar; a identidade, os exercícios e o percurso serão próprios, voltados a adultos que se preparam para concursos.
+Criar dentro do APROVA um intensivão de Português e Matemática, com liberação por aluno, aprendizado em pequenas etapas, prática ativa, revisão espaçada e acompanhamento de evolução. As duas trilhas começam do zero e avançam até o nível intermediário exigido com maior frequência em concursos. A inspiração em Duolingo é o hábito de estudar e avançar; a identidade, os exercícios e o percurso serão próprios, voltados a adultos que se preparam para concursos.
 
 O pedido desta sessão é analisar, criar branch e entregar um plano durável com status. Esta entrega altera somente documentação. Não representa feature implementada, conteúdo escrito, migração aplicada ou autorização de deploy. O desenvolvimento começa pela fase F1 na próxima execução.
 
-Decisões explícitas do usuário: integrado ao APROVA; acesso mediante liberação; primeiras matérias Português e Matemática; experiência própria; preservar continuidade entre chats.
+Decisões explícitas do usuário: integrado ao APROVA; acesso mediante liberação; Português e Matemática do nível zero ao intermediário; foco no núcleo de maior recorrência em concursos; experiência própria, bastante próxima da dinâmica progressiva do Duolingo sem reprodução visual ou funcional integral; preservar continuidade entre chats.
 
 As escolhas abaixo são propostas técnicas de execução, registradas para revisão e implementação. Preço, venda por matéria, validade de acesso e promessa de cobertura de edital não foram definidos: não implementar cobrança nem expiração presumida.
 
@@ -20,9 +20,20 @@ As escolhas abaixo são propostas técnicas de execução, registradas para revi
 
 O ciclo de uma missão será: objetivo claro → explicação curta → exemplo resolvido → prática guiada → desafio sem ajuda → devolutiva → próxima revisão. Sessões planejadas para aproximadamente 5–10 minutos, sem cronômetro obrigatório ou promessa de duração real.
 
+### Escopo de proficiência
+
+O produto terá uma fronteira pedagógica deliberada: construir base sólida, avançar até o intermediário e treinar aplicação em questões de concurso. “Intermediário” não significará somente quantidade de aulas; cada habilidade deverá demonstrar compreensão, execução sem ajuda e retenção posterior.
+
+- **Português:** alfabetização gramatical funcional para adultos, leitura e interpretação, ortografia, morfologia essencial, sintaxe aplicada, concordância, regência, crase, pontuação, coesão, coerência, semântica e gêneros textuais.
+- **Matemática:** fundamentos numéricos e resolução de problemas, operações, divisibilidade, frações, decimais, razão, proporção, regra de três, porcentagem, juros simples, equações básicas, medidas, geometria plana, leitura de gráficos/tabelas, estatística e probabilidade básicas.
+- **Fora do núcleo inicial:** gramática acadêmica de alta especialização, literatura/história literária, cálculo avançado, trigonometria aprofundada, matrizes, logaritmos e outros tópicos que não pertençam ao recorte majoritário definido.
+- **Cobertura por edital:** o intensivão será uma base transversal robusta. Nenhum nível, isoladamente, garante aprovação em “qualquer concurso”; editais com tópicos avançados ou específicos poderão exigir extensões posteriores claramente identificadas.
+
+O percurso começará com um diagnóstico opcional. Quem errar fundamentos inicia do começo; quem demonstrar domínio poderá avançar, mas continuará recebendo revisões. O aluno sempre poderá estudar desde a primeira unidade.
+
 | Elemento | Primeira entrega funcional | Evolução posterior |
 |---|---|---|
-| Entrada | Escolher Português ou Matemática e continuar a última missão | Diagnóstico de nivelamento opcional |
+| Entrada | Escolher Português ou Matemática, fazer diagnóstico opcional e continuar a última missão | Recomendações mais finas conforme evidências |
 | Aprendizado | Microaula, exemplo e exercício com explicação | Sequências adaptadas por habilidade |
 | Exercícios | Múltipla escolha A–E e resposta numérica | Lacunas e ordenação/classificação acessíveis |
 | Revisão | Erros e revisões vencidas | Intercalação por retenção e dificuldade |
@@ -134,12 +145,12 @@ Matemática precisa de uma matriz dedicada: localizar um tópico de raciocínio 
 
 | Trilha | Sequência editorial proposta |
 |---|---|
-| Português — fundamentos | Leitura e interpretação; sentido das palavras; ortografia; acentuação |
-| Português — estrutura | Classes de palavras; termos da oração; verbos e pronomes |
-| Português — aplicação | Concordância; regência; crase; pontuação; coesão/coerência; gêneros textuais |
-| Matemática — fundamentos | Operações e sinais; prioridade de operações; divisibilidade, MMC/MDC; frações e decimais |
-| Matemática — aplicação | Razão e proporção; regra de três; porcentagem; juros simples; equações |
-| Matemática — problemas | Medidas e conversões; geometria plana; gráficos e tabelas; estatística básica; probabilidade básica |
+| Português — nível zero/base | Comunicação escrita essencial; leitura literal; palavras, sílabas e tonicidade aplicadas; ortografia e acentuação |
+| Português — básico | Classes de palavras em contexto; estrutura da oração; verbos, pronomes e sentido das palavras |
+| Português — intermediário | Interpretação e inferência; concordância; regência; crase; pontuação; coesão, coerência e gêneros textuais |
+| Matemática — nível zero/base | Números, quatro operações, sinais, prioridade de operações e resolução de problemas simples |
+| Matemática — básico | Divisibilidade, MMC/MDC, frações, decimais, razão, proporção e regra de três |
+| Matemática — intermediário | Porcentagem, juros simples, equações básicas, medidas, geometria plana, gráficos/tabelas, estatística e probabilidade básicas |
 
 **Piloto delimitado:** 2 unidades por trilha × 3 missões por unidade = 12 missões. Cada missão: microaula, exemplo resolvido e pelo menos 8 atividades distintas, totalizando no mínimo 96 atividades, incluindo variantes suficientes para não repetir imediatamente o mesmo item na correção/revisão. Português: interpretação e acentuação. Matemática: operações e frações. Reservar itens diferentes para diagnóstico, prática e revisão; quantidade final aumenta se os testes pedagógicos exigirem.
 
