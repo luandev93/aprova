@@ -357,10 +357,13 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 		rows, err := pool.Query(req.Context(), `
 			SELECT me.id, me.course_id, c.title, me.mode, me.feedback_mode, me.question_count, me.created_at::text, me.submitted_at::text,
 				(SELECT COUNT(DISTINCT question_id) FROM user_question_attempts WHERE mock_exam_id = me.id) AS answered_count,
-				(SELECT COUNT(*) FROM (
-					SELECT DISTINCT ON (question_id) is_correct FROM user_question_attempts
-					WHERE mock_exam_id = me.id ORDER BY question_id, answered_at DESC
-				) latest WHERE latest.is_correct) AS correct_count
+				CASE
+					WHEN me.feedback_mode = 'traditional' AND me.submitted_at IS NULL THEN 0
+					ELSE (SELECT COUNT(*) FROM (
+						SELECT DISTINCT ON (question_id) is_correct FROM user_question_attempts
+						WHERE mock_exam_id = me.id ORDER BY question_id, answered_at DESC
+					) latest WHERE latest.is_correct)
+				END AS correct_count
 			FROM mock_exams me
 			JOIN courses c ON c.id = me.course_id
 			WHERE me.user_id = $1
