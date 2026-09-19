@@ -21,17 +21,17 @@ Há três matrizes, todas com chaves estáveis:
 
 Conteúdo escrito em rascunho:
 
-- Português `PT-U01-M01`: 12 atividades.
+- Português `PT-U01-M01` a `PT-U01-M06`: Unidade 1 completa em autoria inicial, 72 atividades.
 - Matemática `MT-U01-M01`: 12 atividades.
 - Raciocínio Lógico — Unidade 1, Missão 1: 12 atividades.
 
-Total atual: 216 missões planejadas, 3 missões redigidas e 36 atividades em rascunho. Todas exigem segunda revisão, variantes próprias de diagnóstico/revisão, acessibilidade e verificação de similaridade antes de validação.
+Total atual: 216 missões planejadas, 8 missões redigidas e 96 atividades em rascunho. O Português está completo apenas em autoria inicial. Todas as missões exigem segunda revisão, variantes próprias de diagnóstico/revisão, acessibilidade e verificação de similaridade antes de validação.
 
 ## Próxima ação concreta
 
-1. Fazer segunda revisão das três Missões 1, corrigindo qualquer ambiguidade.
-2. Escrever integralmente as Missões 2–6 das Unidades 1 de Português, Matemática e Raciocínio Lógico.
-3. Produzir variantes distintas para diagnóstico e revisão.
+1. Escrever integralmente as Missões 2–6 da Unidade 1 de Matemática.
+2. Completar as Missões 2–6 da Unidade 1 de Raciocínio Lógico.
+3. Fazer segunda revisão das missões e produzir variantes distintas de diagnóstico/revisão, começando por Português.
 4. Depois concluir os contratos técnicos de acesso/modalidade, sessão, idempotência, publicação e critérios de domínio.
 5. Só então preparar migration/importador e validar baseline com Postgres de teste.
 
