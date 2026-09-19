@@ -112,6 +112,22 @@ func TestAdminStudentMonitoring(t *testing.T) {
 	if student["study_seconds_total"].(float64) != 2700 {
 		t.Fatalf("list students: want 2700 seconds, got %v", student["study_seconds_total"])
 	}
+	if student["is_online"] != true {
+		t.Fatalf("list students: recent heartbeat should mark student online, got %v", student["is_online"])
+	}
+
+	if _, err := pool.Exec(ctx, `UPDATE user_study_time SET updated_at = now() - INTERVAL '3 minutes' WHERE user_id = $1`, userID); err != nil {
+		t.Fatalf("age heartbeat: %v", err)
+	}
+	code, list = doJSON(t, router, http.MethodGet, "/?q="+email, nil)
+	if code != http.StatusOK {
+		t.Fatalf("refresh students after heartbeat age: want 200, got %d (%v)", code, list)
+	}
+	students = list["students"].([]any)
+	student = students[0].(map[string]any)
+	if student["is_online"] != false {
+		t.Fatalf("list students: stale heartbeat should mark student offline, got %v", student["is_online"])
+	}
 
 	code, updated := doJSON(t, router, http.MethodPut, "/"+userID+"/payment-status", map[string]any{"payment_status": "partial"})
 	if code != http.StatusOK || updated["payment_status"] != "partial" {
