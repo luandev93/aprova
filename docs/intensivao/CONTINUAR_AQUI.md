@@ -2,40 +2,62 @@
 
 ## Contexto mínimo
 
-O usuário pediu uma feature grande inspirada no aprendizado progressivo do Duolingo, com identidade própria, dentro do APROVA, liberada por aluno. Escopo confirmado: Português e Matemática geral começam do zero e avançam até o nível intermediário; Raciocínio Lógico fica dentro de Matemática e vai do zero ao avançado, priorizando os conteúdos recorrentes em concursos. Trata-se de uma base transversal robusta, sem promessa absoluta de aprovação em todo edital. Nesta primeira etapa foram solicitados análise, branch e plano durável; somente documentação foi entregue.
+Feature progressiva inspirada no hábito do Duolingo, com identidade própria, dentro do APROVA e liberada por aluno. Português e Matemática geral vão do zero ao intermediário; Raciocínio Lógico pertence a Matemática e vai do zero ao avançado. É base transversal robusta, sem promessa de aprovação universal. Nenhum conteúdo está publicado e nenhum deploy foi autorizado.
 
 ## Fonte de verdade
 
 1. Repositório `luandev93/aprova`, branch `feat/intensivao-adaptativo`.
-2. Ler `docs/intensivao/status.json` e `PLANO_MESTRE.md` nessa branch.
-3. Consultar `ANALISE_REPOSITORIO.md` para caminhos e limitações da inspeção.
-4. A base inicial é `cf961c2702ba4cf40ba85758d454b32ea1b6b039`, da branch `claude/aprova-app-structure-build-sjjy5p`. A branch padrão do GitHub é outra, de infraestrutura.
+2. Ler primeiro `docs/intensivao/status.json`, `PLANO_MESTRE.md` e este arquivo.
+3. Base inicial: `cf961c2702ba4cf40ba85758d454b32ea1b6b039`, branch `claude/aprova-app-structure-build-sjjy5p`.
+4. A branch padrão do GitHub é de infraestrutura; não usá-la como base funcional por engano.
+
+## Estado editorial atual
+
+Há três matrizes, todas com chaves estáveis:
+
+- `MATRIZ_PORTUGUES.md`: 12 unidades, 72 missões, zero ao intermediário.
+- `MATRIZ_MATEMATICA.md`: 12 unidades, 72 missões, zero ao intermediário.
+- `MATRIZ_RACIOCINIO_LOGICO.md`: 12 unidades, 72 missões, zero ao avançado.
+
+Conteúdo escrito em rascunho:
+
+- Português `PT-U01-M01`: 12 atividades.
+- Matemática `MT-U01-M01`: 12 atividades.
+- Raciocínio Lógico — Unidade 1, Missão 1: 12 atividades.
+
+Total atual: 216 missões planejadas, 3 missões redigidas e 36 atividades em rascunho. Todas exigem segunda revisão, variantes próprias de diagnóstico/revisão, acessibilidade e verificação de similaridade antes de validação.
 
 ## Próxima ação concreta
 
-Começar F1: obter checkout completo da branch, conferir AGENTS.md e mudanças desde o checkpoint, comparar a canônica e `feat/admin-student-monitoring`, derivar as matrizes de Português e Matemática do blueprint consolidado, revisar a matriz de 12 unidades/72 missões de Raciocínio Lógico, completar as missões 2–6 da Unidade 1 e escrever o contrato de acesso/modalidade, sessões, idempotência, publicação e critérios pedagógicos. Em seguida validar baseline com Postgres de teste antes da primeira migration. Não reiniciar o plano e não declarar funcionalidade existente.
+1. Fazer segunda revisão das três Missões 1, corrigindo qualquer ambiguidade.
+2. Escrever integralmente as Missões 2–6 das Unidades 1 de Português, Matemática e Raciocínio Lógico.
+3. Produzir variantes distintas para diagnóstico e revisão.
+4. Depois concluir os contratos técnicos de acesso/modalidade, sessão, idempotência, publicação e critérios de domínio.
+5. Só então preparar migration/importador e validar baseline com Postgres de teste.
 
-O relatório técnico 2015–2025 fornecido pelo responsável foi integralmente roteado em `docs/intensivao/INCORPORACAO_RELATORIO_2015_2025.md`. Tratar estrelas, percentuais, tendências e cotas como hipóteses não verificadas; não levá-las à interface ou marketing sem auditoria reproduzível. Redação Oficial segue o MRPR 3ª edição e extensões matemáticas avançadas continuam condicionadas ao edital.
+Não reiniciar o plano nem declarar funcionalidade existente.
 
-Arquivos novos já iniciados: `docs/intensivao/MATRIZ_RACIOCINIO_LOGICO.md` e `content/intensivao/raciocinio-logico/unidade-01-atencao-regras-conclusoes.md`. A Missão 1 possui 12 atividades em rascunho e exige segunda revisão antes de validação.
+## Evidência e limites
 
-Preservar stack Go/Next/PostgreSQL/Firebase Auth. Liberação por `user_modules`; proposta de módulo único `intensivao` com Português/Matemática. Progresso de missões separado do progresso de aulas e simulados. Corrigir no servidor. Novos exercícios sem cópia literal do banco de cursos. Piloto planejado: 12 missões e pelo menos 96 atividades revisadas.
+O relatório técnico 2015–2025 do responsável foi integralmente roteado em `INCORPORACAO_RELATORIO_2015_2025.md`. Estrelas, percentuais, tendências, pesos e cotas sem corpus continuam hipóteses: não entram na interface ou marketing. Redação Oficial segue o MRPR 3ª edição e é extensão por edital. Matemática avançada/setorial também é extensão por edital.
 
-## Cuidados que não podem se perder
+Preservar Go/Next/PostgreSQL/Firebase Auth. Acesso por `user_modules`, com proposta de módulo único `intensivao`. Progresso do intensivão é separado de aulas e simulados; correção é do servidor; atividades são inéditas.
 
-- Não mesclar automaticamente a branch de monitoramento: ela contém trabalho válido que precisa de integração consciente.
-- Não usar a maior migration conhecida (000021) para reservar número sem reler a branch atual.
-- Não criar outro StudyTimeTracker: já existe um global, com dados aproximados.
-- Não usar o importador v3 como se suportasse numérico/lacunas; ele exige cinco alternativas.
-- Não liberar intensivão automaticamente para quem já possui curso, nem cursos para quem possui intensivão.
-- Não alterar cobrança, expiração ou roles por suposição.
-- Não publicar conteúdo, aplicar SQL em produção ou executar Cloud Build de release sem autorização correspondente.
-- Não confundir fonte parcial local com checkout; obter o repositório completo para testes.
+## Cuidados permanentes
 
-## Checkpoint ao encerrar cada sessão
+- Não mesclar automaticamente `feat/admin-student-monitoring`.
+- Não reservar migration sem reler a branch atual.
+- Não criar outro `StudyTimeTracker`.
+- Não presumir que o importador v3 aceita numérico/lacunas.
+- Não cruzar liberações entre intensivão e cursos.
+- Não inventar preço, expiração ou roles.
+- Não publicar conteúdo, aplicar SQL em produção ou executar release sem autorização.
+- Não confundir fonte parcial local com checkout completo.
 
-Atualizar status das tarefas e evidências; registrar decisões novas e bloqueios; commitar/push na branch; confirmar SHA remoto; deixar a próxima tarefa explícita. Não armazenar credenciais ou dados de alunos nos documentos. Percentual global de implementação fica indefinido até haver escopo estimável; planejamento concluído não significa feature concluída.
+## Checkpoint obrigatório
 
-## Texto curto para abrir outro chat
+Ao encerrar: atualizar status/evidências, registrar decisões e bloqueios, commitar na branch, confirmar o SHA remoto e deixar a próxima tarefa explícita. Não guardar credenciais nem dados de alunos.
 
-> Continue o Intensivão do APROVA no repositório luandev93/aprova, branch feat/intensivao-adaptativo. Leia primeiro docs/intensivao/CONTINUAR_AQUI.md, status.json e PLANO_MESTRE.md. Retome a próxima tarefa pendente, preserve os cursos atuais e atualize o checkpoint a cada entrega. Não faça deploy sem autorização.
+## Texto para outro chat
+
+> Continue o Intensivão do APROVA em luandev93/aprova, branch feat/intensivao-adaptativo. Leia docs/intensivao/CONTINUAR_AQUI.md, status.json e PLANO_MESTRE.md. Retome a próxima tarefa; preserve cursos existentes e atualize o checkpoint. Não faça deploy sem autorização.
