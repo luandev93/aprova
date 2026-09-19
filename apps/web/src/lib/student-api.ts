@@ -35,6 +35,10 @@ export type StudyTimeDay = { date: string; seconds: number };
 export type StudyTime = { total_seconds: number; by_day: StudyTimeDay[] };
 export type TopicPerformanceItem = { subject_title: string; topic_title: string; count: number };
 export type TopicPerformance = { correct: TopicPerformanceItem[]; wrong: TopicPerformanceItem[] };
+export type StudentModuleSummary = {
+  id: string; name: string; slug: string; exam_date: string | null;
+  courses: { id: string; title: string; description: string }[];
+};
 
 export type MockExamMode = "complete" | "subject" | "wrong";
 export type Difficulty = "FACIL" | "MEDIO" | "DIFICIL";
@@ -77,7 +81,13 @@ export const submitStudyAnswer = (courseId: string, questionId: string, optionPo
 // lesson/question totals and exam dates get summed/mixed across modules.
 export const getDashboard = (moduleId?: string) => request<DashboardStats>(`/api/student/dashboard${moduleId ? `?module_id=${moduleId}` : ""}`);
 export const getSubjectProgress = (moduleId?: string) => request<SubjectProgress[]>(`/api/student/progress${moduleId ? `?module_id=${moduleId}` : ""}`);
-export const getTopicPerformance = () => request<TopicPerformance>("/api/student/progress/topics");
+export const getStudentModules = () => request<StudentModuleSummary[]>("/api/student/modules");
+export const getTopicPerformance = (moduleIds: string[] = []) => {
+  const params = new URLSearchParams();
+  moduleIds.forEach((moduleId) => params.append("module_id", moduleId));
+  const query = params.toString();
+  return request<TopicPerformance>(`/api/student/progress/topics${query ? `?${query}` : ""}`);
+};
 export const completeLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "PUT" });
 export const uncompleteLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "DELETE" });
 /** Clears only this lesson's answered questions — narrower than resetAllAnswers, which wipes the whole account. */
