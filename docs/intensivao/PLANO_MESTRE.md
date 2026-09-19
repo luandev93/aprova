@@ -2,7 +2,7 @@
 
 > Atualizado em 19/09/2026. Estado: planejamento concluído; implementação não iniciada.
 > Branch: `feat/intensivao-adaptativo`. Base: `cf961c2702ba4cf40ba85758d454b32ea1b6b039`, da branch `claude/aprova-app-structure-build-sjjy5p`.
-> Entrada para outro chat: [CONTINUAR_AQUI.md](CONTINUAR_AQUI.md). Progresso operacional: [status.json](status.json). Evidências: [ANALISE_REPOSITORIO.md](ANALISE_REPOSITORIO.md).
+> Entrada para outro chat: [CONTINUAR_AQUI.md](CONTINUAR_AQUI.md). Progresso operacional: [status.json](status.json). Evidências: [ANALISE_REPOSITORIO.md](ANALISE_REPOSITORIO.md). Blueprint editorial consolidado: [INCORPORACAO_RELATORIO_2015_2025.md](INCORPORACAO_RELATORIO_2015_2025.md).
 
 ## 1. Objetivo e limites desta entrega
 
@@ -14,6 +14,8 @@ Decisões explícitas do usuário: integrado ao APROVA; acesso mediante liberaç
 
 As escolhas abaixo são propostas técnicas de execução, registradas para revisão e implementação. Preço, venda por matéria, validade de acesso e promessa de cobertura de edital não foram definidos: não implementar cobrança nem expiração presumida.
 
+O relatório interno de frequência 2015–2025 fornecido pelo responsável foi incorporado integralmente por roteamento: núcleo, extensão por edital, calibração de banca ou fila de validação. Suas estrelas, percentuais, tendências e volumes não são tratados como dados oficiais enquanto não houver corpus reproduzível. A cobertura temática consolidada e todos os contrastes estão documentados no blueprint editorial citado acima.
+
 ## 2. Produto e experiência
 
 **Nome de trabalho:** Intensivão APROVA. **Proposta:** aprender uma habilidade por vez, entender os erros e praticar novamente até ganhar autonomia.
@@ -24,8 +26,8 @@ O ciclo de uma missão será: objetivo claro → explicação curta → exemplo 
 
 O produto terá uma fronteira pedagógica deliberada: construir base sólida, avançar até o intermediário e treinar aplicação em questões de concurso. “Intermediário” não significará somente quantidade de aulas; cada habilidade deverá demonstrar compreensão, execução sem ajuda e retenção posterior.
 
-- **Português:** alfabetização gramatical funcional para adultos, leitura e interpretação, ortografia, morfologia essencial, sintaxe aplicada, concordância, regência, crase, pontuação, coesão, coerência, semântica e gêneros textuais.
-- **Matemática:** fundamentos numéricos e resolução de problemas, operações, divisibilidade, frações, decimais, razão, proporção, regra de três, porcentagem, juros simples, equações básicas, medidas, geometria plana, leitura de gráficos/tabelas, estatística e probabilidade básicas.
+- **Português:** alfabetização gramatical funcional para adultos, leitura e interpretação, ortografia, morfologia aplicada, sintaxe, concordância, regência, crase, pontuação, coesão, coerência, semântica, reescritura e gêneros textuais. A aplicação chega a DP-4; Redação Oficial é extensão condicionada ao edital.
+- **Matemática:** núcleo do zero ao intermediário com números, operações, divisibilidade, potências/raízes, frações, decimais, razão, proporção, regra de três simples/composta, porcentagem, financeira essencial, álgebra, funções essenciais, PA/PG aplicadas, medidas, geometria, contagem, probabilidade, gráficos e estatística. Tópicos fiscais, bancários, militares e de engenharia permanecem no catálogo de extensões por edital.
 - **Raciocínio Lógico — trilha interna de Matemática:** do zero ao avançado, incluindo atenção a condições, padrões, proposições, tabelas-verdade, equivalências, argumentos, conjuntos, diagramas, ordenação e associação, quantificadores, primeira ordem, contagem, probabilidade, problemas matriciais e desafios multirrestrição. Matriz detalhada em [`MATRIZ_RACIOCINIO_LOGICO.md`](MATRIZ_RACIOCINIO_LOGICO.md).
 - **Fora do núcleo inicial:** gramática acadêmica de alta especialização, literatura/história literária, cálculo avançado, trigonometria aprofundada, matrizes, logaritmos e outros tópicos que não pertençam ao recorte majoritário definido.
 - **Cobertura por edital:** o intensivão será uma base transversal robusta. Nenhum nível, isoladamente, garante aprovação em “qualquer concurso”; editais com tópicos avançados ou específicos poderão exigir extensões posteriores claramente identificadas.
@@ -162,7 +164,7 @@ Cada atividade registra habilidade, pré-requisito, dificuldade, tipo, enunciado
 
 Criar `content/intensivao/` com schema próprio e `cmd/intensivao-import`, com validação estrita, dry-run e importação transacional idempotente por chave/versão. Não alargar silenciosamente o schema v3, que hoje exige cinco alternativas. Questões A–E mantêm a política de balanceamento existente; atividades numéricas não usam distribuição por letra. Ordenação aleatória deve evitar pistas, preservar referências como “alternativas acima” e não impor alternância previsível.
 
-Auditoria: exatidão de todas as soluções, ambiguidade, dificuldade, explicação, adequação ao público, duplicação dentro/fora da trilha e consistência de unidades numéricas. Fonte de calibração não transforma autoria nova em questão oficial. A indicação “validada” exige revisão registrada; scripts estruturais não substituem revisão pedagógica.
+Auditoria: exatidão de todas as soluções, ambiguidade, dificuldade, explicação, adequação ao público, duplicação dentro/fora da trilha e consistência de unidades numéricas. Toda afirmação de frequência por banca exige corpus, denominador, classificação reproduzível e URL oficial; até lá, é hipótese editorial e não aparece ao aluno. Fonte de calibração não transforma autoria nova em questão oficial. A indicação “validada” exige revisão registrada; scripts estruturais não substituem revisão pedagógica.
 
 ## 5. Execução por fases e critérios de aceite
 
