@@ -52,6 +52,7 @@ export type AccessUser = {
   email: string;
   display_name: string;
   role: string;
+  is_active: boolean;
 };
 
 export type AccessCourse = {
@@ -222,6 +223,15 @@ export const deletePlan = (id: string) => request<void>(`/api/admin/plans/${id}`
 export const listAccessUsers = () => request<AccessUser[]>("/api/admin/access/users");
 export const createAccessUser = (input: { email: string; password: string; display_name?: string }) =>
   request<AccessUser>("/api/admin/access/users", json(input));
+export const updateAccessUser = (userId: string, input: { email: string; display_name: string }) =>
+  request<AccessUser>(`/api/admin/access/users/${userId}`, { ...json(input), method: "PUT" });
+export const setAccessUserStatus = (userId: string, isActive: boolean) =>
+  request<AccessUser>(`/api/admin/access/users/${userId}/status`, {
+    ...json({ is_active: isActive }),
+    method: "PUT",
+  });
+export const deleteAccessUser = (userId: string) =>
+  request<void>(`/api/admin/access/users/${userId}`, { method: "DELETE" });
 export const getUserModuleAccess = (userId: string) =>
   request<AccessModule[]>(`/api/admin/access/users/${userId}/modules`);
 export const setUserModuleAccess = (userId: string, moduleIds: string[]) =>

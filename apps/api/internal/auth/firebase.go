@@ -92,7 +92,25 @@ func (v *Verifier) CreateUser(ctx context.Context, email, password string) (stri
 	return created.UID, nil
 }
 
-// UserFromContext returns the authenticated user attached by Middleware.
+// UpdateUser synchronizes editable profile fields in Firebase Auth.
+func (v *Verifier) UpdateUser(ctx context.Context, uid, email, displayName string) error {
+	params := (&auth.UserToUpdate{}).Email(email).DisplayName(displayName)
+	_, err := v.client.UpdateUser(ctx, uid, params)
+	return err
+}
+
+// SetUserDisabled blocks or restores login in Firebase Auth.
+func (v *Verifier) SetUserDisabled(ctx context.Context, uid string, disabled bool) error {
+	_, err := v.client.UpdateUser(ctx, uid, (&auth.UserToUpdate{}).Disabled(disabled))
+	return err
+}
+
+// DeleteUser permanently removes a Firebase Auth account.
+func (v *Verifier) DeleteUser(ctx context.Context, uid string) error {
+	return v.client.DeleteUser(ctx, uid)
+}
+
+
 func UserFromContext(ctx context.Context) (User, bool) {
 	u, ok := ctx.Value(userContextKey).(User)
 	return u, ok

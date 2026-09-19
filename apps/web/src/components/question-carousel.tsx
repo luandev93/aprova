@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type CSSProperties } from "react";
+import { useState, type CSSProperties, type ReactNode } from "react";
 
 import { AwardIcon, ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
 import type { MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
@@ -69,6 +69,8 @@ export type QuestionCarouselProps = {
   onComplete?: () => void;
   /** Already-recorded answers to rehydrate on mount — resumes an in-progress mock exam after a reload. */
   initialAnswers?: MockExamAnswer[];
+  /** Optional contextual action displayed beside "Rever questões" in the local summary. */
+  summaryAction?: ReactNode;
 };
 
 /**
@@ -78,7 +80,7 @@ export type QuestionCarouselProps = {
  * different endpoints), and a confirmed answer locks: it can't be silently
  * changed after correction.
  */
-export function QuestionCarousel({ questions, onAnswer, title = "Questões da aula", onComplete, initialAnswers }: QuestionCarouselProps) {
+export function QuestionCarousel({ questions, onAnswer, title = "Questões da aula", onComplete, initialAnswers, summaryAction }: QuestionCarouselProps) {
   const [index, setIndex] = useState(0);
   const [outcomes, setOutcomes] = useState<Record<string, Outcome>>(() => initialOutcomes(questions, initialAnswers));
   const [pending, setPending] = useState<number | null>(null);
@@ -111,6 +113,7 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
           setFinished(false);
           setIndex(0);
         }}
+        summaryAction={summaryAction}
       />
     );
   }
@@ -306,10 +309,12 @@ function CarouselSummary({
   outcomes,
   total,
   onReview,
+  summaryAction,
 }: {
   outcomes: Record<string, Outcome>;
   total: number;
   onReview: () => void;
+  summaryAction?: ReactNode;
 }) {
   const values = Object.values(outcomes);
   const correct = values.filter((o) => o.state === "CORRETA").length;
@@ -357,9 +362,12 @@ function CarouselSummary({
           <p style={{ margin: "4px 0 0" }}>Recomendação: {tier.recommendation}.</p>
         </div>
       )}
-      <button type="button" className="btn-secondary" style={{ marginTop: 14 }} onClick={onReview}>
-        Rever questões
-      </button>
+      <div className="carousel-summary-actions">
+        <button type="button" className="btn-secondary" onClick={onReview}>
+          Rever questões
+        </button>
+        {summaryAction}
+      </div>
     </div>
   );
 }

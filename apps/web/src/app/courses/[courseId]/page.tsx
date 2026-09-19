@@ -40,8 +40,7 @@ function LessonCard({
 }) {
   const [saving, setSaving] = useState(false);
 
-  async function toggleDone(event: React.MouseEvent) {
-    event.stopPropagation();
+  async function toggleDone() {
     setSaving(true);
     try {
       if (completed) {
@@ -121,7 +120,7 @@ function LessonCard({
             <button
               type="button"
               className={completed ? "btn-secondary" : "btn-primary"}
-              onClick={toggleDone}
+              onClick={() => void toggleDone()}
               disabled={saving}
               title={completed ? "Desmarcar como concluída" : undefined}
             >
@@ -139,6 +138,18 @@ function LessonCard({
                 questions={visibleQuestions}
                 initialAnswers={initialAnswers}
                 onAnswer={(q, pos) => submitStudyAnswer(courseId, q.id, pos)}
+                summaryAction={
+                  <button
+                    type="button"
+                    className={completed ? "btn-secondary" : "btn-primary"}
+                    onClick={() => void toggleDone()}
+                    disabled={saving}
+                    title={completed ? "Desmarcar como concluída" : undefined}
+                  >
+                    <CheckIcon size={16} />
+                    {saving ? "Salvando..." : completed ? "Concluída" : "Concluir aula"}
+                  </button>
+                }
               />
             )}
           </div>

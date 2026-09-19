@@ -5,12 +5,8 @@ type LogoProps = { size?: number; className?: string };
  * default avatar. Geometry mirrors the static icon files exactly
  * (src/app/icon.svg, apple-icon.svg, public/icon-192.svg, icon-512.svg) —
  * keep them in sync if this changes.
- *
- * `checkPop` animates the checkmark detaching from the A and popping back
- * in (loading state only — the static icon files and the topbar/login
- * lockup stay still).
  */
-export function LogoMark({ size = 32, className, checkPop = false }: LogoProps & { checkPop?: boolean }) {
+export function LogoMark({ size = 32, className }: LogoProps) {
   return (
     <svg
       width={size}
@@ -19,7 +15,6 @@ export function LogoMark({ size = 32, className, checkPop = false }: LogoProps &
       role="img"
       aria-label="APROVA"
       className={className}
-      style={checkPop ? { overflow: "visible" } : undefined}
     >
       <defs>
         <linearGradient id="aprova-bg" x1="14" y1="6" x2="176" y2="188">
@@ -74,7 +69,6 @@ export function LogoMark({ size = 32, className, checkPop = false }: LogoProps &
         strokeLinecap="round"
         strokeLinejoin="round"
         filter="url(#aprova-shadow-check)"
-        className={checkPop ? "aprova-check-pop" : undefined}
       />
     </svg>
   );
