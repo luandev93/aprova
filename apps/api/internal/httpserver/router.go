@@ -21,7 +21,7 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 	r.Use(cors.Handler(cors.Options{AllowedOrigins: allowedOrigins, AllowedMethods: []string{"GET","POST","PUT","PATCH","DELETE","OPTIONS"}, AllowedHeaders: []string{"Authorization","Content-Type"}, AllowCredentials: true}))
 	r.Get("/health", healthHandler(pool))
 	r.Route("/api", func(r chi.Router) {
-		r.Use(verifier.Middleware); r.Use(syncUserMiddleware(pool)); r.Get("/me", meHandler)
+		r.Use(verifier.Middleware); r.Use(syncUserMiddleware(pool)); r.Use(singleActiveLoginMiddleware(pool)); r.Get("/me", meHandler)
 		r.Get("/student/modules", studentModulesHandler(pool))
 		r.Get("/student/subjects/{subjectID}", studentSubjectHandler(pool))
 		// courseStudyRouter owns both course listing (GET /) and a single
