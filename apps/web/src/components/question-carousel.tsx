@@ -3,7 +3,7 @@
 import { useState, type CSSProperties, type ReactNode } from "react";
 
 import { AwardIcon, ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
-import type { MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
+import type { DeferredMockExamAnswer, MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
 // A origem detalhada continua preservada nos metadados para auditoria,
@@ -21,17 +21,13 @@ function describeSource(source: QuestionSource | null): { label: string; officia
   }
 }
 
-/**
- * PULAR ≠ ERRAR: skipping is a distinct, explicit action from getting a
- * question wrong, and a question the student never touched stays
- * NAO_RESPONDIDA rather than being folded into either bucket.
- */
-type AnswerState = "CORRETA" | "ERRADA" | "PULADA" | "NAO_RESPONDIDA";
+type AnswerState = "CORRETA" | "ERRADA" | "RESPONDIDA" | "NAO_RESPONDIDA";
 
 type Outcome = { state: AnswerState; selectedPosition: number | null; result: StudyAnswer | null };
 
-// Skips are never persisted server-side (there's nothing to grade), so a
-// reload always forgets them — only confirmed answers rehydrate.
+// Traditional simulados rehydrate the selected alternative without exposing
+// correctness or explanation before submission. Immediate-feedback answers
+// retain the richer StudyAnswer payload.
 function initialOutcomes(questions: StudyQuestion[], initialAnswers?: MockExamAnswer[]): Record<string, Outcome> {
   const out: Record<string, Outcome> = {};
   for (const question of questions) {
@@ -39,6 +35,14 @@ function initialOutcomes(questions: StudyQuestion[], initialAnswers?: MockExamAn
   }
   for (const a of initialAnswers ?? []) {
     if (!out[a.question_id]) continue;
+    if (typeof a.correct !== "boolean" || typeof a.correct_option_position !== "number" || typeof a.explanation !== "string") {
+      out[a.question_id] = {
+        state: "RESPONDIDA",
+        selectedPosition: a.selected_position,
+        result: null,
+      };
+      continue;
+    }
     out[a.question_id] = {
       state: a.correct ? "CORRETA" : "ERRADA",
       selectedPosition: a.selected_position,
@@ -55,8 +59,8 @@ function initialOutcomes(questions: StudyQuestion[], initialAnswers?: MockExamAn
 
 export type QuestionCarouselProps = {
   questions: StudyQuestion[];
-  /** Grades one answer server-side — the carousel never decides correctness itself. */
-  onAnswer: (question: StudyQuestion, position: number) => Promise<StudyAnswer>;
+  /** Grades or records one answer server-side — the carousel never decides correctness itself. */
+  onAnswer: (question: StudyQuestion, position: number) => Promise<StudyAnswer | DeferredMockExamAnswer>;
   /** Panel heading — "Questões da aula" by default, override for other contexts (e.g. a simulado). */
   title?: string;
   /**
@@ -120,7 +124,7 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
 
   const question = questions[index];
   const outcome = outcomes[question.id];
-  const isLocked = outcome.state === "CORRETA" || outcome.state === "ERRADA";
+  const isLocked = outcome.state !== "NAO_RESPONDIDA";
   const selectedPosition = isLocked ? outcome.selectedPosition : pending;
   const answeredCount = Object.values(outcomes).filter((o) => o.state !== "NAO_RESPONDIDA").length;
   const isLast = index === questions.length - 1;
@@ -131,11 +135,19 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
     setError("");
     try {
       const result = await onAnswer(question, pending);
-      setOutcomes((prev) => ({
-        ...prev,
-        [question.id]: { state: result.correct ? "CORRETA" : "ERRADA", selectedPosition: pending, result },
-      }));
-      setAnnouncement(result.correct ? "Resposta correta." : "Resposta incorreta. Veja a explicação abaixo.");
+      if ("deferred" in result && result.deferred) {
+        setOutcomes((prev) => ({
+          ...prev,
+          [question.id]: { state: "RESPONDIDA", selectedPosition: pending, result: null },
+        }));
+        setAnnouncement("Resposta registrada.");
+      } else {
+        setOutcomes((prev) => ({
+          ...prev,
+          [question.id]: { state: result.correct ? "CORRETA" : "ERRADA", selectedPosition: pending, result },
+        }));
+        setAnnouncement(result.correct ? "Resposta correta." : "Resposta incorreta. Veja a explicação abaixo.");
+      }
     } catch (e) {
       setError(toUserMessage(e));
     } finally {
@@ -143,12 +155,6 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
     }
   }
 
-  function skip() {
-    if (isLocked || submitting) return;
-    setOutcomes((prev) => ({ ...prev, [question.id]: { state: "PULADA", selectedPosition: null, result: null } }));
-    setAnnouncement("Questão pulada.");
-    if (!isLast) setIndex((i) => i + 1);
-  }
 
   return (
     <div className="panel" style={{ marginTop: 16 }}>
@@ -238,12 +244,6 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
         </div>
       )}
 
-      {outcome.state === "PULADA" && (
-        <p className="stat-help" style={{ marginTop: 10 }}>
-          Você pulou esta questão. Pode respondê-la a qualquer momento.
-        </p>
-      )}
-
       {isLocked && outcome.result && (
         <div
           style={{
@@ -285,11 +285,6 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
         </div>
         <div style={{ display: "flex", gap: 8 }}>
           {!isLocked && (
-            <button type="button" className="btn-secondary" onClick={skip} disabled={submitting}>
-              Pular
-            </button>
-          )}
-          {!isLocked && (
             <button type="button" className="btn-primary" onClick={confirm} disabled={!pending || submitting}>
               {submitting ? "Enviando..." : "Responder"}
             </button>
@@ -319,7 +314,6 @@ function CarouselSummary({
   const values = Object.values(outcomes);
   const correct = values.filter((o) => o.state === "CORRETA").length;
   const wrong = values.filter((o) => o.state === "ERRADA").length;
-  const skipped = values.filter((o) => o.state === "PULADA").length;
   const unanswered = values.filter((o) => o.state === "NAO_RESPONDIDA").length;
   const graded = correct + wrong;
   const percent = graded > 0 ? Math.round((correct / graded) * 100) : 0;
@@ -336,7 +330,7 @@ function CarouselSummary({
         <h2>Resumo da rodada</h2>
         <span>{total} questões</span>
       </div>
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0,1fr))", gap: 12, fontSize: 13 }}>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0,1fr))", gap: 12, fontSize: 13 }}>
         <div>
           <div className="stat-help">Corretas</div>
           <div style={{ fontSize: 20, fontWeight: 800, color: "var(--success)" }}>{correct}</div>
@@ -344,10 +338,6 @@ function CarouselSummary({
         <div>
           <div className="stat-help">Erradas</div>
           <div style={{ fontSize: 20, fontWeight: 800, color: "var(--danger)" }}>{wrong}</div>
-        </div>
-        <div>
-          <div className="stat-help">Puladas</div>
-          <div style={{ fontSize: 20, fontWeight: 800 }}>{skipped}</div>
         </div>
         <div>
           <div className="stat-help">Não respondidas</div>
