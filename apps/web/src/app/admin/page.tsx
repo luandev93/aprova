@@ -10,7 +10,17 @@ export default function AdminHomePage() {
         </p>
       </div>
 
-      <div className="grid max-w-2xl gap-4 sm:grid-cols-2">
+      <div className="grid max-w-4xl gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <Link
+          href="/admin/students"
+          className="rounded border border-black/10 p-5 transition hover:bg-black/[0.03] dark:border-white/20 dark:hover:bg-white/[0.03]"
+        >
+          <h3 className="font-semibold">Acompanhamento</h3>
+          <p className="mt-1 text-sm opacity-70">
+            Veja tempo de estudo, atividade e progresso de cada aluno.
+          </p>
+        </Link>
+
         <Link
           href="/admin/access"
           className="rounded border border-black/10 p-5 transition hover:bg-black/[0.03] dark:border-white/20 dark:hover:bg-white/[0.03]"

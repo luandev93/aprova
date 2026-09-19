@@ -74,6 +74,55 @@ export type CourseModule = {
   module_name: string | null;
 };
 
+export type AdminStudentSummary = {
+  id: string;
+  email: string;
+  display_name: string;
+  created_at: string;
+  module_count: number;
+  study_seconds_total: number;
+  study_seconds_today: number;
+  study_seconds_7_days: number;
+  study_seconds_30_days: number;
+  last_activity_at: string | null;
+};
+
+export type AdminStudentList = {
+  students: AdminStudentSummary[];
+  page: number;
+  page_size: number;
+  total: number;
+};
+
+export type AdminStudentModule = {
+  id: string;
+  name: string;
+  slug: string;
+  course_count: number;
+  total_lessons: number;
+  completed_lessons: number;
+  total_questions: number;
+  answered_questions: number;
+  correct_questions: number;
+};
+
+export type AdminStudentDetail = {
+  student: AdminStudentSummary;
+  metrics: {
+    study_seconds_total: number;
+    study_seconds_today: number;
+    study_seconds_7_days: number;
+    study_seconds_30_days: number;
+    completed_lessons: number;
+    answered_questions: number;
+    correct_questions: number;
+    submitted_exams: number;
+    last_activity_at: string | null;
+  };
+  modules: AdminStudentModule[];
+  by_day: { date: string; seconds: number }[];
+};
+
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await apiFetch(path, init);
   if (!res.ok) {
@@ -177,3 +226,17 @@ export const setUserModuleAccess = (userId: string, moduleIds: string[]) =>
     ...json({ module_ids: moduleIds }),
     method: "PUT",
   });
+
+// Student monitoring (admin only)
+
+export const listAdminStudents = (input: { query?: string; page?: number; pageSize?: number } = {}) => {
+  const params = new URLSearchParams({
+    page: String(input.page ?? 1),
+    page_size: String(input.pageSize ?? 20),
+  });
+  if (input.query?.trim()) params.set("q", input.query.trim());
+  return request<AdminStudentList>(`/api/admin/students?${params}`);
+};
+
+export const getAdminStudent = (userId: string, days = 30) =>
+  request<AdminStudentDetail>(`/api/admin/students/${userId}?days=${days}`);
