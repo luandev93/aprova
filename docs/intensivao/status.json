@@ -9,10 +9,10 @@
   "implementation_started": true,
   "production_changed": false,
   "deployment_authorized": false,
-  "last_implementation_commit": "bd21b767f466e53af4ed63fbf285f09ea163ca0a",
+  "last_implementation_commit": "7d838e392d011ee50e1659bb2c368cd98611691d",
   "implementation_percent": null,
   "current_phase": "F1",
-  "next_action": "Derivar matrizes de habilidades com chaves estáveis para Português e Matemática a partir de INCORPORACAO_RELATORIO_2015_2025.md; revisar pedagogicamente a Missão 1 de Raciocínio Lógico e completar as missões 2–6; manter afirmações de frequência bloqueadas até auditoria reproduzível.",
+  "next_action": "Realizar segunda revisão das três Missões 1 já escritas; escrever integralmente as Missões 2–6 das Unidades 1 de Português, Matemática e Raciocínio Lógico; criar variantes separadas de diagnóstico e revisão; manter afirmações de frequência bloqueadas até auditoria reproduzível.",
   "tasks": [
     {
       "id": "F0",
@@ -32,7 +32,11 @@
         "F0"
       ],
       "evidence": [
+        "docs/intensivao/MATRIZ_PORTUGUES.md",
+        "docs/intensivao/MATRIZ_MATEMATICA.md",
         "docs/intensivao/MATRIZ_RACIOCINIO_LOGICO.md",
+        "content/intensivao/portugues/unidade-01-leitura-comando-informacao.md",
+        "content/intensivao/matematica/unidade-01-numeros-operacoes.md",
         "content/intensivao/raciocinio-logico/unidade-01-atencao-regras-conclusoes.md",
         "docs/intensivao/INCORPORACAO_RELATORIO_2015_2025.md"
       ]
@@ -101,10 +105,10 @@
   "verification": {
     "repository_tree": "READ_COMPLETE_NOT_TRUNCATED",
     "non_vendor_files_in_inventory": 880,
-    "application_tests": "NOT_RUN_DOCUMENTATION_ONLY",
+    "application_tests": "NOT_RUN_DOCUMENTATION_AND_CONTENT_ONLY",
     "database": "NOT_ACCESSED",
     "browser": "NOT_RUN_NO_UI_IMPLEMENTED",
-    "editorial_review": "NOT_RUN_SAMPLE_INSPECTED_ONLY"
+    "editorial_review": "PENDING_SECOND_REVIEW_FOR_THREE_DRAFTED_MISSIONS"
   },
   "integration_watch": [
     {
@@ -117,26 +121,30 @@
   ],
   "open_decisions": [
     "Critérios de domínio e valores de pontos",
-    "Revisão pedagógica da matriz de 72 missões de Raciocínio Lógico e calibração do nível avançado",
+    "Revisão pedagógica das três matrizes e calibração do nível avançado de Raciocínio Lógico",
     "Eventual venda por matéria, preço e expiração fora do escopo atual",
     "Quais extensões por edital serão produzidas primeiro após o núcleo: Redação Oficial, Matemática Financeira avançada ou outra demanda real"
   ],
   "session_log": [
     {
       "date": "2026-09-19",
-      "summary": "Inventariada árvore e inspecionados contratos centrais. Criada branch isolada. Elaborados plano, análise, status e instruções de retomada. Nenhuma implementação ou publicação."
+      "summary": "Inventariada árvore e inspecionados contratos centrais. Criada branch isolada. Elaborados plano, análise, status e instruções de retomada. Nenhuma publicação."
     },
     {
       "date": "2026-09-19",
-      "summary": "Escopo pedagógico confirmado: Português e Matemática do zero ao intermediário, priorizando o núcleo mais recorrente em concursos e mantendo dinâmica progressiva inspirada no Duolingo."
+      "summary": "Escopo confirmado: Português e Matemática geral do zero ao intermediário; Raciocínio Lógico do zero ao avançado dentro de Matemática."
     },
     {
       "date": "2026-09-19",
-      "summary": "Raciocínio Lógico ampliado do zero ao avançado dentro de Matemática. Criada matriz de 12 unidades/72 missões com referências oficiais e iniciada Unidade 1: Missão 1 completa com 12 atividades, missões 2–6 roteirizadas."
+      "summary": "Raciocínio Lógico estruturado em 12 unidades/72 missões e Unidade 1 iniciada com Missão 1 e 12 atividades."
     },
     {
       "date": "2026-09-19",
-      "summary": "Relatório 2015–2025 incorporado integralmente: temas roteados para núcleo, extensões, perfis de banca ou validação. Frequências, tendências, pesos e cotas sem corpus foram bloqueados como fatos. Identificada necessidade de atualizar Redação Oficial pelo MRPR 3ª edição."
+      "summary": "Relatório 2015–2025 integralmente roteado; frequências e percentuais sem corpus bloqueados; Redação Oficial alinhada ao MRPR 3ª edição."
+    },
+    {
+      "date": "2026-09-19",
+      "summary": "Criadas matrizes estáveis de Português e Matemática geral, cada uma com 12 unidades e 72 missões. Iniciadas as Unidades 1 das duas trilhas, com uma Missão 1 completa e 12 atividades autorais por trilha. Total atual: 3 missões e 36 atividades em rascunho, nenhuma publicada."
     }
   ],
   "product_scope": {
@@ -147,6 +155,24 @@
     "logic": "ZERO_TO_ADVANCED_WITHIN_MATHEMATICS"
   },
   "content_progress": {
+    "portuguese": {
+      "curriculum_units_planned": 12,
+      "missions_planned": 72,
+      "units_started": 1,
+      "missions_drafted": 1,
+      "activities_drafted": 12,
+      "published": false,
+      "editorial_state": "DRAFT_REVIEW_REQUIRED"
+    },
+    "mathematics": {
+      "curriculum_units_planned": 12,
+      "missions_planned": 72,
+      "units_started": 1,
+      "missions_drafted": 1,
+      "activities_drafted": 12,
+      "published": false,
+      "editorial_state": "DRAFT_REVIEW_REQUIRED"
+    },
     "logic": {
       "curriculum_units_planned": 12,
       "missions_planned": 72,
@@ -155,6 +181,14 @@
       "activities_drafted": 12,
       "published": false,
       "editorial_state": "DRAFT_REVIEW_REQUIRED"
+    },
+    "total": {
+      "curriculum_units_planned": 36,
+      "missions_planned": 216,
+      "units_started": 3,
+      "missions_drafted": 3,
+      "activities_drafted": 36,
+      "published": false
     }
   },
   "source_report_integration": {
