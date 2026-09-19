@@ -6,11 +6,11 @@
 
 ## 1. Objetivo e limites desta entrega
 
-Criar dentro do APROVA um intensivão de Português e Matemática, com liberação por aluno, aprendizado em pequenas etapas, prática ativa, revisão espaçada e acompanhamento de evolução. As duas trilhas começam do zero e avançam até o nível intermediário exigido com maior frequência em concursos. A inspiração em Duolingo é o hábito de estudar e avançar; a identidade, os exercícios e o percurso serão próprios, voltados a adultos que se preparam para concursos.
+Criar dentro do APROVA um intensivão de Português e Matemática, com liberação por aluno, aprendizado em pequenas etapas, prática ativa, revisão espaçada e acompanhamento de evolução. As duas trilhas começam do zero. Português e o núcleo matemático avançam até o nível intermediário exigido com maior frequência em concursos; **Raciocínio Lógico**, dentro de Matemática, terá percurso próprio do zero ao avançado. A inspiração em Duolingo é o hábito de estudar e avançar; a identidade, os exercícios e o percurso serão próprios, voltados a adultos que se preparam para concursos.
 
 O pedido desta sessão é analisar, criar branch e entregar um plano durável com status. Esta entrega altera somente documentação. Não representa feature implementada, conteúdo escrito, migração aplicada ou autorização de deploy. O desenvolvimento começa pela fase F1 na próxima execução.
 
-Decisões explícitas do usuário: integrado ao APROVA; acesso mediante liberação; Português e Matemática do nível zero ao intermediário; foco no núcleo de maior recorrência em concursos; experiência própria, bastante próxima da dinâmica progressiva do Duolingo sem reprodução visual ou funcional integral; preservar continuidade entre chats.
+Decisões explícitas do usuário: integrado ao APROVA; acesso mediante liberação; Português e Matemática geral do nível zero ao intermediário; Raciocínio Lógico do zero ao avançado dentro de Matemática; foco no núcleo de maior recorrência em concursos; experiência própria, bastante próxima da dinâmica progressiva do Duolingo sem reprodução visual ou funcional integral; preservar continuidade entre chats.
 
 As escolhas abaixo são propostas técnicas de execução, registradas para revisão e implementação. Preço, venda por matéria, validade de acesso e promessa de cobertura de edital não foram definidos: não implementar cobrança nem expiração presumida.
 
@@ -26,6 +26,7 @@ O produto terá uma fronteira pedagógica deliberada: construir base sólida, av
 
 - **Português:** alfabetização gramatical funcional para adultos, leitura e interpretação, ortografia, morfologia essencial, sintaxe aplicada, concordância, regência, crase, pontuação, coesão, coerência, semântica e gêneros textuais.
 - **Matemática:** fundamentos numéricos e resolução de problemas, operações, divisibilidade, frações, decimais, razão, proporção, regra de três, porcentagem, juros simples, equações básicas, medidas, geometria plana, leitura de gráficos/tabelas, estatística e probabilidade básicas.
+- **Raciocínio Lógico — trilha interna de Matemática:** do zero ao avançado, incluindo atenção a condições, padrões, proposições, tabelas-verdade, equivalências, argumentos, conjuntos, diagramas, ordenação e associação, quantificadores, primeira ordem, contagem, probabilidade, problemas matriciais e desafios multirrestrição. Matriz detalhada em [`MATRIZ_RACIOCINIO_LOGICO.md`](MATRIZ_RACIOCINIO_LOGICO.md).
 - **Fora do núcleo inicial:** gramática acadêmica de alta especialização, literatura/história literária, cálculo avançado, trigonometria aprofundada, matrizes, logaritmos e outros tópicos que não pertençam ao recorte majoritário definido.
 - **Cobertura por edital:** o intensivão será uma base transversal robusta. Nenhum nível, isoladamente, garante aprovação em “qualquer concurso”; editais com tópicos avançados ou específicos poderão exigir extensões posteriores claramente identificadas.
 
@@ -151,8 +152,9 @@ Matemática precisa de uma matriz dedicada: localizar um tópico de raciocínio 
 | Matemática — nível zero/base | Números, quatro operações, sinais, prioridade de operações e resolução de problemas simples |
 | Matemática — básico | Divisibilidade, MMC/MDC, frações, decimais, razão, proporção e regra de três |
 | Matemática — intermediário | Porcentagem, juros simples, equações básicas, medidas, geometria plana, gráficos/tabelas, estatística e probabilidade básicas |
+| Raciocínio Lógico — zero ao avançado | 12 unidades e 72 missões: atenção e regras; padrões; lógica proposicional; tabelas-verdade; conjuntos; argumentos; puzzles; contagem e probabilidade; primeira ordem; inferências avançadas; matrizes; desafios integradores |
 
-**Piloto delimitado:** 2 unidades por trilha × 3 missões por unidade = 12 missões. Cada missão: microaula, exemplo resolvido e pelo menos 8 atividades distintas, totalizando no mínimo 96 atividades, incluindo variantes suficientes para não repetir imediatamente o mesmo item na correção/revisão. Português: interpretação e acentuação. Matemática: operações e frações. Reservar itens diferentes para diagnóstico, prática e revisão; quantidade final aumenta se os testes pedagógicos exigirem.
+**Piloto ampliado:** Português e Matemática geral mantêm 2 unidades por trilha × 3 missões = 12 missões, com pelo menos 8 atividades por missão (mínimo 96). Raciocínio Lógico acrescenta sua Unidade 1 com 6 missões e pelo menos 12 atividades inéditas por missão (mínimo 72). Total mínimo do piloto: **18 missões e 168 atividades**, incluindo variantes suficientes para não repetir imediatamente o mesmo item na correção/revisão. Português: interpretação e acentuação. Matemática geral: operações e frações. Lógica: atenção, regras, conclusões, classificação, ordenação e suficiência de dados. Reservar itens diferentes para diagnóstico, prática e revisão; a quantidade final aumenta se os testes pedagógicos exigirem.
 
 **Expansão:** concluir a matriz por unidades aprovadas; medir cobertura de objetivos, não perseguir quantidade vazia. Não anunciar “completo” enquanto houver objetivos sem ensino, prática e revisão.
 
