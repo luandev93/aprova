@@ -20,6 +20,9 @@ const (
 	mockExamModeSubject  = "subject"
 	mockExamModeWrong    = "wrong"
 
+	mockExamFeedbackImmediate   = "immediate"
+	mockExamFeedbackTraditional = "traditional"
+
 	mockExamMaxQuestions = 200
 )
 
@@ -36,9 +39,9 @@ type mockExamQuestionOut struct {
 type mockExamAnswerOut struct {
 	QuestionID            uuid.UUID `json:"question_id"`
 	SelectedPosition      int32     `json:"selected_position"`
-	Correct               bool      `json:"correct"`
-	CorrectOptionPosition int32     `json:"correct_option_position"`
-	Explanation           string    `json:"explanation"`
+	Correct               *bool     `json:"correct,omitempty"`
+	CorrectOptionPosition *int32    `json:"correct_option_position,omitempty"`
+	Explanation           *string   `json:"explanation,omitempty"`
 }
 
 type mockExamSubjectResult struct {
@@ -61,6 +64,7 @@ type mockExamOut struct {
 	ID              uuid.UUID             `json:"id"`
 	CourseID        uuid.UUID             `json:"course_id"`
 	Mode            string                `json:"mode"`
+	FeedbackMode    string                `json:"feedback_mode"`
 	QuestionCount   int                   `json:"question_count"`
 	DurationMinutes *int32                `json:"duration_minutes"`
 	SubmittedAt     *string               `json:"submitted_at"`
@@ -74,6 +78,7 @@ type mockExamListItem struct {
 	CourseID      uuid.UUID `json:"course_id"`
 	CourseTitle   string    `json:"course_title"`
 	Mode          string    `json:"mode"`
+	FeedbackMode  string    `json:"feedback_mode"`
 	QuestionCount int       `json:"question_count"`
 	AnsweredCount int       `json:"answered_count"`
 	CorrectCount  int       `json:"correct_count"`
@@ -99,6 +104,7 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 		var input struct {
 			CourseID        string  `json:"course_id"`
 			Mode            string  `json:"mode"`
+			FeedbackMode    string  `json:"feedback_mode"`
 			SubjectID       *string `json:"subject_id"`
 			Difficulty      *string `json:"difficulty"`
 			Quantity        int     `json:"quantity"`
@@ -121,6 +127,13 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 		}
 		if input.Mode != mockExamModeComplete && input.Mode != mockExamModeSubject && input.Mode != mockExamModeWrong {
 			writeError(w, http.StatusBadRequest, "mode must be complete, subject or wrong")
+			return
+		}
+		if input.FeedbackMode == "" {
+			input.FeedbackMode = mockExamFeedbackImmediate
+		}
+		if input.FeedbackMode != mockExamFeedbackImmediate && input.FeedbackMode != mockExamFeedbackTraditional {
+			writeError(w, http.StatusBadRequest, "feedback_mode must be immediate or traditional")
 			return
 		}
 		if input.Quantity < 1 || input.Quantity > mockExamMaxQuestions {
@@ -294,9 +307,9 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 
 		var examID uuid.UUID
 		if err := tx.QueryRow(req.Context(), `
-			INSERT INTO mock_exams (user_id, course_id, mode, subject_id, difficulty, question_count, duration_minutes)
-			VALUES ($1, $2, $3, $4, $5, $6, $7) RETURNING id`,
-			userID, courseID, input.Mode, subjectFilter, difficulty, len(picks), input.DurationMinutes,
+			INSERT INTO mock_exams (user_id, course_id, mode, feedback_mode, subject_id, difficulty, question_count, duration_minutes)
+			VALUES ($1, $2, $3, $4, $5, $6, $7, $8) RETURNING id`,
+			userID, courseID, input.Mode, input.FeedbackMode, subjectFilter, difficulty, len(picks), input.DurationMinutes,
 		).Scan(&examID); err != nil {
 			writeError(w, http.StatusInternalServerError, "create mock exam")
 			return
@@ -342,7 +355,7 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 			return
 		}
 		rows, err := pool.Query(req.Context(), `
-			SELECT me.id, me.course_id, c.title, me.mode, me.question_count, me.created_at::text, me.submitted_at::text,
+			SELECT me.id, me.course_id, c.title, me.mode, me.feedback_mode, me.question_count, me.created_at::text, me.submitted_at::text,
 				(SELECT COUNT(DISTINCT question_id) FROM user_question_attempts WHERE mock_exam_id = me.id) AS answered_count,
 				(SELECT COUNT(*) FROM (
 					SELECT DISTINCT ON (question_id) is_correct FROM user_question_attempts
@@ -362,7 +375,7 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 		for rows.Next() {
 			var item mockExamListItem
 			var submittedAt *string
-			if err := rows.Scan(&item.ID, &item.CourseID, &item.CourseTitle, &item.Mode, &item.QuestionCount, &item.CreatedAt, &submittedAt, &item.AnsweredCount, &item.CorrectCount); err != nil {
+			if err := rows.Scan(&item.ID, &item.CourseID, &item.CourseTitle, &item.Mode, &item.FeedbackMode, &item.QuestionCount, &item.CreatedAt, &submittedAt, &item.AnsweredCount, &item.CorrectCount); err != nil {
 				writeError(w, http.StatusInternalServerError, "scan mock exam")
 				return
 			}
@@ -414,7 +427,8 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 			}
 
 			var submitted bool
-			if err := pool.QueryRow(req.Context(), `SELECT submitted_at IS NOT NULL FROM mock_exams WHERE id = $1`, examID).Scan(&submitted); err != nil {
+			var feedbackMode string
+			if err := pool.QueryRow(req.Context(), `SELECT submitted_at IS NOT NULL, feedback_mode FROM mock_exams WHERE id = $1`, examID).Scan(&submitted, &feedbackMode); err != nil {
 				writeError(w, http.StatusInternalServerError, "get mock exam")
 				return
 			}
@@ -460,6 +474,14 @@ func mockExamsRouter(pool *pgxpool.Pool) chi.Router {
 				userID, questionID, input.OptionPosition, correct, examID,
 			); err != nil {
 				writeError(w, http.StatusInternalServerError, "record answer")
+				return
+			}
+
+			if feedbackMode == mockExamFeedbackTraditional {
+				writeJSON(w, http.StatusOK, map[string]any{
+					"selected_position": input.OptionPosition,
+					"deferred":          true,
+				})
 				return
 			}
 
@@ -682,9 +704,9 @@ func loadMockExam(ctx context.Context, pool *pgxpool.Pool, examID, userID uuid.U
 	var out mockExamOut
 	var submittedAt *string
 	if err := pool.QueryRow(ctx, `
-		SELECT id, course_id, mode, question_count, duration_minutes, submitted_at::text
+		SELECT id, course_id, mode, feedback_mode, question_count, duration_minutes, submitted_at::text
 		FROM mock_exams WHERE id = $1`, examID,
-	).Scan(&out.ID, &out.CourseID, &out.Mode, &out.QuestionCount, &out.DurationMinutes, &submittedAt); err != nil {
+	).Scan(&out.ID, &out.CourseID, &out.Mode, &out.FeedbackMode, &out.QuestionCount, &out.DurationMinutes, &submittedAt); err != nil {
 		return mockExamOut{}, err
 	}
 	out.SubmittedAt = submittedAt
@@ -743,13 +765,23 @@ func loadMockExam(ctx context.Context, pool *pgxpool.Pool, examID, userID uuid.U
 		return mockExamOut{}, err
 	}
 	out.Answers = []mockExamAnswerOut{}
+	revealFeedback := out.FeedbackMode == mockExamFeedbackImmediate || out.SubmittedAt != nil
 	for answerRows.Next() {
-		var a mockExamAnswerOut
-		if err := answerRows.Scan(&a.QuestionID, &a.SelectedPosition, &a.Correct, &a.Explanation, &a.CorrectOptionPosition); err != nil {
+		var questionID uuid.UUID
+		var selectedPosition, correctOptionPosition int32
+		var correct bool
+		var explanation string
+		if err := answerRows.Scan(&questionID, &selectedPosition, &correct, &explanation, &correctOptionPosition); err != nil {
 			answerRows.Close()
 			return mockExamOut{}, err
 		}
-		out.Answers = append(out.Answers, a)
+		answer := mockExamAnswerOut{QuestionID: questionID, SelectedPosition: selectedPosition}
+		if revealFeedback {
+			answer.Correct = &correct
+			answer.CorrectOptionPosition = &correctOptionPosition
+			answer.Explanation = &explanation
+		}
+		out.Answers = append(out.Answers, answer)
 	}
 	answerRows.Close()
 	if err := answerRows.Err(); err != nil {
