@@ -2,7 +2,7 @@
 
 ## Contexto mínimo
 
-O usuário pediu uma feature grande inspirada no aprendizado progressivo do Duolingo, com identidade própria, dentro do APROVA, liberada por aluno. Primeiras trilhas: Português e Matemática. Nesta primeira sessão foram solicitados análise, branch e plano durável; somente documentação foi entregue.
+O usuário pediu uma feature grande inspirada no aprendizado progressivo do Duolingo, com identidade própria, dentro do APROVA, liberada por aluno. Escopo confirmado das duas trilhas: Português e Matemática começam do zero e avançam até o nível intermediário, priorizando os conteúdos de maior recorrência em concursos. Trata-se de uma base transversal robusta, sem promessa absoluta de aprovação em todo edital. Nesta primeira etapa foram solicitados análise, branch e plano durável; somente documentação foi entregue.
 
 ## Fonte de verdade
 
@@ -13,7 +13,7 @@ O usuário pediu uma feature grande inspirada no aprendizado progressivo do Duol
 
 ## Próxima ação concreta
 
-Começar F1: obter checkout completo da branch, conferir AGENTS.md e mudanças desde o checkpoint, comparar a canônica e `feat/admin-student-monitoring`, e escrever o contrato de acesso/modalidade, sessões, idempotência, publicação e critérios pedagógicos. Em seguida validar baseline com Postgres de teste antes da primeira migration. Não reiniciar o plano e não declarar funcionalidade existente.
+Começar F1: obter checkout completo da branch, conferir AGENTS.md e mudanças desde o checkpoint, comparar a canônica e `feat/admin-student-monitoring`, detalhar a matriz de habilidades do zero ao intermediário nas duas matérias e escrever o contrato de acesso/modalidade, sessões, idempotência, publicação e critérios pedagógicos. Em seguida validar baseline com Postgres de teste antes da primeira migration. Não reiniciar o plano e não declarar funcionalidade existente.
 
 Preservar stack Go/Next/PostgreSQL/Firebase Auth. Liberação por `user_modules`; proposta de módulo único `intensivao` com Português/Matemática. Progresso de missões separado do progresso de aulas e simulados. Corrigir no servidor. Novos exercícios sem cópia literal do banco de cursos. Piloto planejado: 12 missões e pelo menos 96 atividades revisadas.
 
