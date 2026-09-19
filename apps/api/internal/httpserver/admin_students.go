@@ -24,6 +24,7 @@ type adminStudentSummary struct {
 	StudySeconds7Days  int        `json:"study_seconds_7_days"`
 	StudySeconds30Days int        `json:"study_seconds_30_days"`
 	LastActivityAt     *time.Time `json:"last_activity_at"`
+	IsOnline           bool       `json:"is_online"`
 }
 
 type adminStudentListResponse struct {
@@ -161,7 +162,8 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 					COALESCE(s.today, 0) AS study_today,
 					COALESCE(s.seven_days, 0) AS study_seven_days,
 					COALESCE(s.thirty_days, 0) AS study_thirty_days,
-					a.last_activity
+					a.last_activity,
+					COALESCE(s.last_study >= now() - INTERVAL '90 seconds', false) AS is_online
 				FROM users u
 				LEFT JOIN study s ON s.user_id = u.id
 				LEFT JOIN activity a ON a.user_id = u.id
@@ -171,7 +173,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 			)
 			SELECT id, email, display_name, created_at, payment_status, module_count,
 				study_total, study_today, study_seven_days, study_thirty_days,
-				last_activity, COUNT(*) OVER()::int
+				last_activity, is_online, COUNT(*) OVER()::int
 			FROM filtered
 			ORDER BY last_activity DESC NULLS LAST, LOWER(email) ASC
 			LIMIT $2 OFFSET $3`, query, pageSize, (page-1)*pageSize, adminEmail)
@@ -186,7 +188,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 			var student adminStudentSummary
 			if err := rows.Scan(&student.ID, &student.Email, &student.DisplayName, &student.CreatedAt, &student.PaymentStatus,
 				&student.ModuleCount, &student.StudySecondsTotal, &student.StudySecondsToday,
-				&student.StudySeconds7Days, &student.StudySeconds30Days, &student.LastActivityAt, &out.Total); err != nil {
+				&student.StudySeconds7Days, &student.StudySeconds30Days, &student.LastActivityAt, &student.IsOnline, &out.Total); err != nil {
 				writeError(w, http.StatusInternalServerError, "decode students")
 				return
 			}
@@ -210,9 +212,10 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 		out := adminStudentDetailResponse{Modules: make([]adminStudentModule, 0), ByDay: make([]adminStudyDay, 0)}
 		err = pool.QueryRow(req.Context(), `
 			SELECT u.id, u.email, u.display_name, u.created_at, COALESCE(u.payment_status, 'pending') AS payment_status,
-				(SELECT COUNT(*)::int FROM user_modules um WHERE um.user_id = u.id)
+				(SELECT COUNT(*)::int FROM user_modules um WHERE um.user_id = u.id),
+				COALESCE((SELECT MAX(updated_at) >= now() - INTERVAL '90 seconds' FROM user_study_time WHERE user_id = u.id), false)
 			FROM users u WHERE u.id = $1 AND u.role = 'student' AND LOWER(u.email) <> LOWER($2)`, userID, adminEmail).Scan(
-			&out.Student.ID, &out.Student.Email, &out.Student.DisplayName, &out.Student.CreatedAt, &out.Student.PaymentStatus, &out.Student.ModuleCount)
+			&out.Student.ID, &out.Student.Email, &out.Student.DisplayName, &out.Student.CreatedAt, &out.Student.PaymentStatus, &out.Student.ModuleCount, &out.Student.IsOnline)
 		if err != nil {
 			if err == pgx.ErrNoRows {
 				writeError(w, http.StatusNotFound, "student not found")
