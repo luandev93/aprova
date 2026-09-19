@@ -56,9 +56,8 @@ export default function AdminStudentsPage() {
 
   useEffect(() => {
     let active = true;
-    const fetchStudents = (silent = false) => {
-      if (!silent) setLoading(true);
-      return listAdminStudents({ query: committedQuery, page, pageSize: PAGE_SIZE })
+    const fetchStudents = (surfaceError: boolean) =>
+      listAdminStudents({ query: committedQuery, page, pageSize: PAGE_SIZE })
         .then((result) => {
           if (active) {
             setData(result);
@@ -66,16 +65,15 @@ export default function AdminStudentsPage() {
           }
         })
         .catch((caught) => {
-          if (active && !silent) setError(toUserMessage(caught));
+          if (active && surfaceError) setError(toUserMessage(caught));
         })
         .finally(() => {
-          if (active && !silent) setLoading(false);
+          if (active && surfaceError) setLoading(false);
         });
-    };
 
-    void fetchStudents();
+    void fetchStudents(true);
     const presenceRefresh = window.setInterval(() => {
-      void fetchStudents(true);
+      void fetchStudents(false);
     }, 30_000);
 
     return () => {
