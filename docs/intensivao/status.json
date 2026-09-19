@@ -9,10 +9,10 @@
   "implementation_started": true,
   "production_changed": false,
   "deployment_authorized": false,
-  "last_implementation_commit": "8a92ece2e07f8a58c86b0794dab089d572b48eb8",
+  "last_implementation_commit": "bd21b767f466e53af4ed63fbf285f09ea163ca0a",
   "implementation_percent": null,
   "current_phase": "F1",
-  "next_action": "Revisar pedagogicamente a Missão 1 de Raciocínio Lógico, escrever as variantes de revisão e completar as missões 2–6 da Unidade 1; em paralelo, fechar contratos de conteúdo/sessão antes de converter o Markdown para o schema importável.",
+  "next_action": "Derivar matrizes de habilidades com chaves estáveis para Português e Matemática a partir de INCORPORACAO_RELATORIO_2015_2025.md; revisar pedagogicamente a Missão 1 de Raciocínio Lógico e completar as missões 2–6; manter afirmações de frequência bloqueadas até auditoria reproduzível.",
   "tasks": [
     {
       "id": "F0",
@@ -33,7 +33,8 @@
       ],
       "evidence": [
         "docs/intensivao/MATRIZ_RACIOCINIO_LOGICO.md",
-        "content/intensivao/raciocinio-logico/unidade-01-atencao-regras-conclusoes.md"
+        "content/intensivao/raciocinio-logico/unidade-01-atencao-regras-conclusoes.md",
+        "docs/intensivao/INCORPORACAO_RELATORIO_2015_2025.md"
       ]
     },
     {
@@ -117,7 +118,8 @@
   "open_decisions": [
     "Critérios de domínio e valores de pontos",
     "Revisão pedagógica da matriz de 72 missões de Raciocínio Lógico e calibração do nível avançado",
-    "Eventual venda por matéria, preço e expiração fora do escopo atual"
+    "Eventual venda por matéria, preço e expiração fora do escopo atual",
+    "Quais extensões por edital serão produzidas primeiro após o núcleo: Redação Oficial, Matemática Financeira avançada ou outra demanda real"
   ],
   "session_log": [
     {
@@ -131,6 +133,10 @@
     {
       "date": "2026-09-19",
       "summary": "Raciocínio Lógico ampliado do zero ao avançado dentro de Matemática. Criada matriz de 12 unidades/72 missões com referências oficiais e iniciada Unidade 1: Missão 1 completa com 12 atividades, missões 2–6 roteirizadas."
+    },
+    {
+      "date": "2026-09-19",
+      "summary": "Relatório 2015–2025 incorporado integralmente: temas roteados para núcleo, extensões, perfis de banca ou validação. Frequências, tendências, pesos e cotas sem corpus foram bloqueados como fatos. Identificada necessidade de atualizar Redação Oficial pelo MRPR 3ª edição."
     }
   ],
   "product_scope": {
@@ -150,5 +156,12 @@
       "published": false,
       "editorial_state": "DRAFT_REVIEW_REQUIRED"
     }
+  },
+  "source_report_integration": {
+    "source": "Relatório técnico-estratégico 2015–2025 fornecido pelo responsável",
+    "status": "INTEGRATED_WITH_EVIDENCE_GATES",
+    "coverage": "ALL_SECTIONS_ROUTED",
+    "frequency_claims": "UNVERIFIED_NOT_PRODUCT_VISIBLE",
+    "output": "docs/intensivao/INCORPORACAO_RELATORIO_2015_2025.md"
   }
 }
