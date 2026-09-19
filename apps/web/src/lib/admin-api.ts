@@ -89,6 +89,7 @@ export type AdminStudentSummary = {
   study_seconds_7_days: number;
   study_seconds_30_days: number;
   last_activity_at: string | null;
+  is_online: boolean;
 };
 
 export type AdminStudentList = {
