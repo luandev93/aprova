@@ -1,0 +1,37 @@
+# Retomar o Intensivão APROVA
+
+## Contexto mínimo
+
+O usuário pediu uma feature grande inspirada no aprendizado progressivo do Duolingo, com identidade própria, dentro do APROVA, liberada por aluno. Primeiras trilhas: Português e Matemática. Nesta primeira sessão foram solicitados análise, branch e plano durável; somente documentação foi entregue.
+
+## Fonte de verdade
+
+1. Repositório `luandev93/aprova`, branch `feat/intensivao-adaptativo`.
+2. Ler `docs/intensivao/status.json` e `PLANO_MESTRE.md` nessa branch.
+3. Consultar `ANALISE_REPOSITORIO.md` para caminhos e limitações da inspeção.
+4. A base inicial é `cf961c2702ba4cf40ba85758d454b32ea1b6b039`, da branch `claude/aprova-app-structure-build-sjjy5p`. A branch padrão do GitHub é outra, de infraestrutura.
+
+## Próxima ação concreta
+
+Começar F1: obter checkout completo da branch, conferir AGENTS.md e mudanças desde o checkpoint, comparar a canônica e `feat/admin-student-monitoring`, e escrever o contrato de acesso/modalidade, sessões, idempotência, publicação e critérios pedagógicos. Em seguida validar baseline com Postgres de teste antes da primeira migration. Não reiniciar o plano e não declarar funcionalidade existente.
+
+Preservar stack Go/Next/PostgreSQL/Firebase Auth. Liberação por `user_modules`; proposta de módulo único `intensivao` com Português/Matemática. Progresso de missões separado do progresso de aulas e simulados. Corrigir no servidor. Novos exercícios sem cópia literal do banco de cursos. Piloto planejado: 12 missões e pelo menos 96 atividades revisadas.
+
+## Cuidados que não podem se perder
+
+- Não mesclar automaticamente a branch de monitoramento: ela contém trabalho válido que precisa de integração consciente.
+- Não usar a maior migration conhecida (000021) para reservar número sem reler a branch atual.
+- Não criar outro StudyTimeTracker: já existe um global, com dados aproximados.
+- Não usar o importador v3 como se suportasse numérico/lacunas; ele exige cinco alternativas.
+- Não liberar intensivão automaticamente para quem já possui curso, nem cursos para quem possui intensivão.
+- Não alterar cobrança, expiração ou roles por suposição.
+- Não publicar conteúdo, aplicar SQL em produção ou executar Cloud Build de release sem autorização correspondente.
+- Não confundir fonte parcial local com checkout; obter o repositório completo para testes.
+
+## Checkpoint ao encerrar cada sessão
+
+Atualizar status das tarefas e evidências; registrar decisões novas e bloqueios; commitar/push na branch; confirmar SHA remoto; deixar a próxima tarefa explícita. Não armazenar credenciais ou dados de alunos nos documentos. Percentual global de implementação fica indefinido até haver escopo estimável; planejamento concluído não significa feature concluída.
+
+## Texto curto para abrir outro chat
+
+> Continue o Intensivão do APROVA no repositório luandev93/aprova, branch feat/intensivao-adaptativo. Leia primeiro docs/intensivao/CONTINUAR_AQUI.md, status.json e PLANO_MESTRE.md. Retome a próxima tarefa pendente, preserve os cursos atuais e atualize o checkpoint a cada entrega. Não faça deploy sem autorização.

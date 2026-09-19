@@ -2,6 +2,10 @@
 
 Plataforma SaaS de preparação para concursos. Monorepo com backend Go, frontend Next.js e infraestrutura Google Cloud, com foco em desenvolvimento enxuto, controle de custos e deploy de produção deliberado.
 
+## Intensivão — Português e Matemática
+
+Planejamento da nova experiência de aprendizado progressivo, com liberação por aluno, na branch `feat/intensivao-adaptativo`. Implementação ainda não iniciada. Consulte o [plano mestre](docs/intensivao/PLANO_MESTRE.md), o [status](docs/intensivao/status.json) e as [instruções de continuidade](docs/intensivao/CONTINUAR_AQUI.md).
+
 ## Conteúdo
 
 - [`apps/api/`](apps/api/) — backend Go (`chi`, `pgx`/`sqlc`, `golang-migrate`, verificação de Firebase ID token). API pública e operações administrativas no mesmo serviço.
