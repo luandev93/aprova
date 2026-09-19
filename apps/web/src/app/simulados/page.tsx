@@ -127,6 +127,13 @@ export default function SimuladosPage() {
 
   const field = "select-field";
 
+  function selectCourse(nextCourseId: string) {
+    setSubjects([]);
+    setSubjectId("");
+    setError("");
+    setCourseId(nextCourseId);
+  }
+
   async function generate() {
     if (!courseId) {
       setError("Selecione um curso.");
@@ -199,7 +206,7 @@ export default function SimuladosPage() {
           </label>
           <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
             <span>Curso</span>
-            <select className={field} value={courseId} onChange={(e) => setCourseId(e.target.value)}>
+            <select className={field} value={courseId} onChange={(e) => selectCourse(e.target.value)}>
               {courses.length === 0 && <option value="">Nenhum curso liberado</option>}
               {courses.map((c) => (
                 <option key={c.id} value={c.id}>
