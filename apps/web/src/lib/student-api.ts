@@ -41,26 +41,34 @@ export type StudentModuleSummary = {
 };
 
 export type MockExamMode = "complete" | "subject" | "wrong";
+export type MockExamFeedbackMode = "immediate" | "traditional";
 export type Difficulty = "FACIL" | "MEDIO" | "DIFICIL";
 export type MockExamQuestion = { id: string; subject_id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null };
 export type MockExamAnswer = {
-  question_id: string; selected_position: number; correct: boolean;
-  correct_option_position: number; explanation: string;
+  question_id: string;
+  selected_position: number;
+  correct?: boolean;
+  correct_option_position?: number;
+  explanation?: string;
+};
+export type DeferredMockExamAnswer = {
+  selected_position: number;
+  deferred: true;
 };
 export type MockExamSubjectResult = { subject_id: string; subject_title: string; total: number; correct: number; wrong: number };
 export type MockExamResult = { total: number; correct: number; wrong: number; unanswered: number; by_subject: MockExamSubjectResult[] };
 export type MockExam = {
-  id: string; course_id: string; mode: MockExamMode; question_count: number;
+  id: string; course_id: string; mode: MockExamMode; feedback_mode: MockExamFeedbackMode; question_count: number;
   duration_minutes: number | null; submitted_at: string | null;
   questions: MockExamQuestion[]; answers: MockExamAnswer[]; result: MockExamResult | null;
 };
 export type MockExamListItem = {
-  id: string; course_id: string; course_title: string; mode: MockExamMode;
+  id: string; course_id: string; course_title: string; mode: MockExamMode; feedback_mode: MockExamFeedbackMode;
   question_count: number; answered_count: number; correct_count: number;
   created_at: string; submitted_at: string | null;
 };
 export type CreateMockExamInput = {
-  course_id: string; mode: MockExamMode; subject_id?: string; difficulty?: Difficulty;
+  course_id: string; mode: MockExamMode; feedback_mode?: MockExamFeedbackMode; subject_id?: string; difficulty?: Difficulty;
   quantity: number; duration_minutes?: number; repeat_answered?: boolean;
 };
 
@@ -104,6 +112,6 @@ export const createMockExam = (input: CreateMockExamInput) =>
 export const getMockExam = (examId: string) => request<MockExam>(`/api/student/mock-exams/${examId}`);
 export const listMockExams = () => request<MockExamListItem[]>("/api/student/mock-exams");
 export const submitMockExamAnswer = (examId: string, questionId: string, optionPosition: number) =>
-  request<StudyAnswer>(`/api/student/mock-exams/${examId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
+  request<StudyAnswer | DeferredMockExamAnswer>(`/api/student/mock-exams/${examId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
 export const submitMockExam = (examId: string) =>
   request<MockExamResult>(`/api/student/mock-exams/${examId}/submit`, { method: "POST" });
