@@ -5,14 +5,14 @@
   "branch": "feat/intensivao-adaptativo",
   "base_branch": "claude/aprova-app-structure-build-sjjy5p",
   "base_commit": "cf961c2702ba4cf40ba85758d454b32ea1b6b039",
-  "state": "PLANNING_COMPLETE_IMPLEMENTATION_NOT_STARTED",
-  "implementation_started": false,
+  "state": "F1_IN_PROGRESS_CONTENT_AUTHORING_STARTED",
+  "implementation_started": true,
   "production_changed": false,
   "deployment_authorized": false,
-  "last_implementation_commit": null,
+  "last_implementation_commit": "8a92ece2e07f8a58c86b0794dab089d572b48eb8",
   "implementation_percent": null,
   "current_phase": "F1",
-  "next_action": "Obter checkout completo; comparar branches atuais; transformar o recorte zero→intermediário de Português e Matemática em matriz de habilidades e critérios de domínio; especificar contratos de acesso/modalidade, sessões, idempotência e publicação; registrar baseline com PostgreSQL de teste antes de migrar.",
+  "next_action": "Revisar pedagogicamente a Missão 1 de Raciocínio Lógico, escrever as variantes de revisão e completar as missões 2–6 da Unidade 1; em paralelo, fechar contratos de conteúdo/sessão antes de converter o Markdown para o schema importável.",
   "tasks": [
     {
       "id": "F0",
@@ -27,9 +27,13 @@
     {
       "id": "F1",
       "title": "Contratos técnicos, matriz pedagógica e mapa de UI",
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "depends_on": [
         "F0"
+      ],
+      "evidence": [
+        "docs/intensivao/MATRIZ_RACIOCINIO_LOGICO.md",
+        "content/intensivao/raciocinio-logico/unidade-01-atencao-regras-conclusoes.md"
       ]
     },
     {
@@ -112,7 +116,7 @@
   ],
   "open_decisions": [
     "Critérios de domínio e valores de pontos",
-    "Detalhamento e revisão da matriz de habilidades zero→intermediário para as duas trilhas",
+    "Revisão pedagógica da matriz de 72 missões de Raciocínio Lógico e calibração do nível avançado",
     "Eventual venda por matéria, preço e expiração fora do escopo atual"
   ],
   "session_log": [
@@ -123,12 +127,28 @@
     {
       "date": "2026-09-19",
       "summary": "Escopo pedagógico confirmado: Português e Matemática do zero ao intermediário, priorizando o núcleo mais recorrente em concursos e mantendo dinâmica progressiva inspirada no Duolingo."
+    },
+    {
+      "date": "2026-09-19",
+      "summary": "Raciocínio Lógico ampliado do zero ao avançado dentro de Matemática. Criada matriz de 12 unidades/72 missões com referências oficiais e iniciada Unidade 1: Missão 1 completa com 12 atividades, missões 2–6 roteirizadas."
     }
   ],
   "product_scope": {
     "portuguese": "ZERO_TO_INTERMEDIATE_CONTEST_CORE",
     "mathematics": "ZERO_TO_INTERMEDIATE_CONTEST_CORE",
     "experience": "PROGRESSIVE_DUOLINGO_INSPIRED_WITH_OWN_IDENTITY",
-    "coverage_claim": "TRANSVERSAL_FOUNDATION_NOT_UNIVERSAL_APPROVAL_GUARANTEE"
+    "coverage_claim": "TRANSVERSAL_FOUNDATION_NOT_UNIVERSAL_APPROVAL_GUARANTEE",
+    "logic": "ZERO_TO_ADVANCED_WITHIN_MATHEMATICS"
+  },
+  "content_progress": {
+    "logic": {
+      "curriculum_units_planned": 12,
+      "missions_planned": 72,
+      "units_started": 1,
+      "missions_drafted": 1,
+      "activities_drafted": 12,
+      "published": false,
+      "editorial_state": "DRAFT_REVIEW_REQUIRED"
+    }
   }
 }
