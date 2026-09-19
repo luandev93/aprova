@@ -9,7 +9,7 @@
   "implementation_started": true,
   "production_changed": false,
   "deployment_authorized": false,
-  "last_implementation_commit": "c5b65b0fae0661a105f1b8b83a6996ab3cec2f44",
+  "last_implementation_commit": "597ff0218a6f43f475917bc6fe108af8cfd98c59",
   "implementation_percent": null,
   "current_phase": "F1",
   "next_action": "Escrever integralmente as Missões 2–6 da Unidade 1 de Matemática; depois completar as Missões 2–6 da Unidade 1 de Raciocínio Lógico. Em paralelo editorial, criar variantes próprias de diagnóstico/revisão para Português e manter todas as missões sem publicação até segunda revisão.",
@@ -149,6 +149,10 @@
     {
       "date": "2026-09-19",
       "summary": "Concluída a autoria inicial da Unidade 1 de Português: 6 missões e 72 atividades. Missões 2–6 cobrem informação explícita, verbos de comando, ideia central, sequência textual e leitura multimodal. Conteúdo não publicado; segunda revisão e variantes permanecem pendentes."
+    },
+    {
+      "date": "2026-09-19",
+      "summary": "Adotada barra horizontal como representação principal do progresso do projeto e do futuro produto. Estados redigido, validado, publicado e domínio do aluno permanecem separados; especificação registrada em PROGRESSO_HORIZONTAL.md."
     }
   ],
   "product_scope": {
@@ -201,5 +205,30 @@
     "coverage": "ALL_SECTIONS_ROUTED",
     "frequency_claims": "UNVERIFIED_NOT_PRODUCT_VISIBLE",
     "output": "docs/intensivao/INCORPORACAO_RELATORIO_2015_2025.md"
+  },
+  "progress_presentation": {
+    "primary_format": "HORIZONTAL_PROGRESS_BARS",
+    "specification": "docs/intensivao/PROGRESSO_HORIZONTAL.md",
+    "planned_missions": {
+      "current": 216,
+      "max": 216,
+      "percent": 100
+    },
+    "drafted_missions": {
+      "current": 8,
+      "max": 216,
+      "percent": 3.7
+    },
+    "validated_missions": {
+      "current": 0,
+      "max": 216,
+      "percent": 0
+    },
+    "published_missions": {
+      "current": 0,
+      "max": 216,
+      "percent": 0
+    },
+    "rules": "SEPARATE_DRAFT_VALIDATED_PUBLISHED_AND_STUDENT_MASTERY"
   }
 }
