@@ -390,6 +390,14 @@ func TestMockExamAnswerAndSubmit(t *testing.T) {
 		t.Fatalf("answer q2 wrong: want 200/correct=false, got %d (%v)", code, answer)
 	}
 
+	code, list := doAuthedJSONList(t, exams, fx, http.MethodGet, "/")
+	if code != http.StatusOK || len(list) != 1 {
+		t.Fatalf("list unfinished traditional exam: want 200/1 item, got %d (%v)", code, list)
+	}
+	if list[0]["correct_count"] != 0.0 {
+		t.Fatalf("unfinished traditional exam must hide score, got %v", list[0])
+	}
+
 	code, result := doAuthedJSON(t, exams, fx, http.MethodPost, "/"+examID+"/submit", nil)
 	if code != http.StatusOK {
 		t.Fatalf("submit: want 200, got %d (%v)", code, result)
@@ -442,11 +450,11 @@ func TestMockExamTraditionalDefersFeedbackUntilSubmission(t *testing.T) {
 	questionID := questions[0].(map[string]any)["id"].(string)
 
 	code, answer := doAuthedJSON(t, exams, fx, http.MethodPost, "/"+examID+"/questions/"+questionID+"/answer",
-		map[string]any{"option_position": 2})
+		map[string]any{"option_position": 1})
 	if code != http.StatusOK {
 		t.Fatalf("answer traditional exam: want 200, got %d (%v)", code, answer)
 	}
-	if answer["deferred"] != true || answer["selected_position"] != 2.0 {
+	if answer["deferred"] != true || answer["selected_position"] != 1.0 {
 		t.Fatalf("traditional answer should only acknowledge the selected option, got %v", answer)
 	}
 	for _, key := range []string{"correct", "correct_option_position", "explanation"} {
@@ -464,8 +472,8 @@ func TestMockExamTraditionalDefersFeedbackUntilSubmission(t *testing.T) {
 		t.Fatalf("want one saved traditional answer, got %d (%v)", len(answers), unfinished)
 	}
 	saved := answers[0].(map[string]any)
-	if saved["selected_position"] != 2.0 {
-		t.Fatalf("want selected_position=2, got %v", saved)
+	if saved["selected_position"] != 1.0 {
+		t.Fatalf("want selected_position=1, got %v", saved)
 	}
 	for _, key := range []string{"correct", "correct_option_position", "explanation"} {
 		if _, exists := saved[key]; exists {
@@ -477,8 +485,8 @@ func TestMockExamTraditionalDefersFeedbackUntilSubmission(t *testing.T) {
 	if code != http.StatusOK {
 		t.Fatalf("submit traditional exam: want 200, got %d (%v)", code, result)
 	}
-	if result["wrong"] != 1.0 {
-		t.Fatalf("position 2 should be wrong after submission, got %v", result)
+	if result["correct"] != 1.0 {
+		t.Fatalf("position 1 should be correct after submission, got %v", result)
 	}
 
 	code, submitted := doAuthedJSON(t, exams, fx, http.MethodGet, "/"+examID, nil)
@@ -487,7 +495,7 @@ func TestMockExamTraditionalDefersFeedbackUntilSubmission(t *testing.T) {
 	}
 	answers, _ = submitted["answers"].([]any)
 	revealed := answers[0].(map[string]any)
-	if revealed["correct"] != false || revealed["correct_option_position"] != 1.0 || revealed["explanation"] != "Explicação." {
+	if revealed["correct"] != true || revealed["correct_option_position"] != 1.0 || revealed["explanation"] != "Explicação." {
 		t.Fatalf("submitted traditional exam should reveal grading data, got %v", revealed)
 	}
 }
