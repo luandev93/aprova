@@ -12,7 +12,14 @@ import { apiFetch } from "@/lib/api";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { useTheme } from "@/components/theme-provider";
 import { toUserMessage } from "@/lib/errors";
-import { getStudyTime, getTopicPerformance, type StudyTime, type TopicPerformance } from "@/lib/student-api";
+import {
+  getStudentModules,
+  getStudyTime,
+  getTopicPerformance,
+  type StudentModuleSummary,
+  type StudyTime,
+  type TopicPerformance,
+} from "@/lib/student-api";
 
 function formatDuration(totalSeconds: number) {
   const hours = Math.floor(totalSeconds / 3600);
@@ -53,6 +60,8 @@ export default function ProfilePage() {
   const [topicPerformance, setTopicPerformance] = useState<TopicPerformance>({ correct: [], wrong: [] });
   const [performanceLoading, setPerformanceLoading] = useState(true);
   const [performanceError, setPerformanceError] = useState("");
+  const [modules, setModules] = useState<StudentModuleSummary[]>([]);
+  const [selectedModuleIds, setSelectedModuleIds] = useState<string[]>([]);
   const [studyTime, setStudyTime] = useState<StudyTime | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -82,7 +91,21 @@ export default function ProfilePage() {
   useEffect(() => {
     if (!user) return;
     let active = true;
-    getTopicPerformance()
+    getStudentModules()
+      .then((data) => {
+        if (active) setModules(data);
+      })
+      .catch(() => undefined);
+    return () => {
+      active = false;
+    };
+  }, [user]);
+
+  useEffect(() => {
+    if (!user) return;
+    let active = true;
+    setPerformanceLoading(true);
+    getTopicPerformance(selectedModuleIds)
       .then((data) => {
         if (active) {
           setTopicPerformance(data);
@@ -98,7 +121,7 @@ export default function ProfilePage() {
     return () => {
       active = false;
     };
-  }, [user]);
+  }, [user, selectedModuleIds]);
 
   useEffect(() => {
     if (!user) return;
@@ -203,6 +226,43 @@ export default function ProfilePage() {
         <h1 style={{ fontSize: 28, fontWeight: 800, margin: "6px 0" }}>Meu Perfil</h1>
         <p style={{ fontSize: 13, color: "var(--muted)" }}>Foto, tema e dados de estudo.</p>
       </div>
+
+      {modules.length > 1 && (
+        <section className="profile-topic-filter" aria-label="Filtrar desempenho por cargo">
+          <div className="profile-topic-filter-copy">
+            <strong>Desempenho por cargo</strong>
+            <span>Combine um ou mais cargos ou veja todos juntos.</span>
+          </div>
+          <div className="profile-topic-filter-options">
+            <button
+              type="button"
+              className={selectedModuleIds.length === 0 ? "is-selected" : ""}
+              aria-pressed={selectedModuleIds.length === 0}
+              onClick={() => setSelectedModuleIds([])}
+            >
+              Todos
+            </button>
+            {modules.map((module) => {
+              const selected = selectedModuleIds.includes(module.id);
+              return (
+                <button
+                  key={module.id}
+                  type="button"
+                  className={selected ? "is-selected" : ""}
+                  aria-pressed={selected}
+                  onClick={() => setSelectedModuleIds((current) =>
+                    current.includes(module.id)
+                      ? current.filter((id) => id !== module.id)
+                      : [...current, module.id]
+                  )}
+                >
+                  {module.name}
+                </button>
+              );
+            })}
+          </div>
+        </section>
+      )}
 
       {performanceLoading ? (
         <section className="panel" style={{ marginTop: 20 }} aria-live="polite">
