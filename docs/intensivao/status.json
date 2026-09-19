@@ -12,17 +12,86 @@
   "last_implementation_commit": null,
   "implementation_percent": null,
   "current_phase": "F1",
-  "next_action": "Obter checkout completo; comparar branches atuais; especificar contratos de acesso/modalidade, sessões, idempotência, publicação e critérios pedagógicos; registrar baseline com PostgreSQL de teste antes de migrar.",
+  "next_action": "Obter checkout completo; comparar branches atuais; transformar o recorte zero→intermediário de Português e Matemática em matriz de habilidades e critérios de domínio; especificar contratos de acesso/modalidade, sessões, idempotência e publicação; registrar baseline com PostgreSQL de teste antes de migrar.",
   "tasks": [
-    {"id": "F0", "title": "Análise, branch e plano persistente", "status": "COMPLETED", "evidence": ["ANALISE_REPOSITORIO.md", "PLANO_MESTRE.md", "CONTINUAR_AQUI.md"]},
-    {"id": "F1", "title": "Contratos técnicos, matriz pedagógica e mapa de UI", "status": "PENDING", "depends_on": ["F0"]},
-    {"id": "F2", "title": "Migration aditiva, acesso e domínio", "status": "PENDING", "depends_on": ["F1"]},
-    {"id": "F3", "title": "Importador e piloto editorial", "status": "PENDING", "depends_on": ["F1", "F2"]},
-    {"id": "F4", "title": "Hub, trilhas e sessões retomáveis", "status": "PENDING", "depends_on": ["F2", "F3"]},
-    {"id": "F5", "title": "Revisão, progresso e metas", "status": "PENDING", "depends_on": ["F4"]},
-    {"id": "F6", "title": "Administração e expansão curricular", "status": "PENDING", "depends_on": ["F5"]},
-    {"id": "F7", "title": "Regressão, piloto e pacote de release", "status": "PENDING", "depends_on": ["F4", "F5", "F6"]},
-    {"id": "F8", "title": "Release e observação", "status": "NOT_AUTHORIZED", "depends_on": ["F7"]}
+    {
+      "id": "F0",
+      "title": "Análise, branch e plano persistente",
+      "status": "COMPLETED",
+      "evidence": [
+        "ANALISE_REPOSITORIO.md",
+        "PLANO_MESTRE.md",
+        "CONTINUAR_AQUI.md"
+      ]
+    },
+    {
+      "id": "F1",
+      "title": "Contratos técnicos, matriz pedagógica e mapa de UI",
+      "status": "PENDING",
+      "depends_on": [
+        "F0"
+      ]
+    },
+    {
+      "id": "F2",
+      "title": "Migration aditiva, acesso e domínio",
+      "status": "PENDING",
+      "depends_on": [
+        "F1"
+      ]
+    },
+    {
+      "id": "F3",
+      "title": "Importador e piloto editorial",
+      "status": "PENDING",
+      "depends_on": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "id": "F4",
+      "title": "Hub, trilhas e sessões retomáveis",
+      "status": "PENDING",
+      "depends_on": [
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "id": "F5",
+      "title": "Revisão, progresso e metas",
+      "status": "PENDING",
+      "depends_on": [
+        "F4"
+      ]
+    },
+    {
+      "id": "F6",
+      "title": "Administração e expansão curricular",
+      "status": "PENDING",
+      "depends_on": [
+        "F5"
+      ]
+    },
+    {
+      "id": "F7",
+      "title": "Regressão, piloto e pacote de release",
+      "status": "PENDING",
+      "depends_on": [
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "id": "F8",
+      "title": "Release e observação",
+      "status": "NOT_AUTHORIZED",
+      "depends_on": [
+        "F7"
+      ]
+    }
   ],
   "verification": {
     "repository_tree": "READ_COMPLETE_NOT_TRUNCATED",
@@ -32,7 +101,34 @@
     "browser": "NOT_RUN_NO_UI_IMPLEMENTED",
     "editorial_review": "NOT_RUN_SAMPLE_INSPECTED_ONLY"
   },
-  "integration_watch": [{"branch": "feat/admin-student-monitoring", "observed_commit": "9adfea18bafc6c885fae0609c793ed1005cd5bcb", "ahead_of_base": 1, "behind_base": 0, "merged": false}],
-  "open_decisions": ["Critérios de domínio e valores de pontos", "Confirmação da matriz curricular completa", "Eventual venda por matéria, preço e expiração fora do escopo atual"],
-  "session_log": [{"date": "2026-09-19", "summary": "Inventariada árvore e inspecionados contratos centrais. Criada branch isolada. Elaborados plano, análise, status e instruções de retomada. Nenhuma implementação ou publicação."}]
+  "integration_watch": [
+    {
+      "branch": "feat/admin-student-monitoring",
+      "observed_commit": "9adfea18bafc6c885fae0609c793ed1005cd5bcb",
+      "ahead_of_base": 1,
+      "behind_base": 0,
+      "merged": false
+    }
+  ],
+  "open_decisions": [
+    "Critérios de domínio e valores de pontos",
+    "Detalhamento e revisão da matriz de habilidades zero→intermediário para as duas trilhas",
+    "Eventual venda por matéria, preço e expiração fora do escopo atual"
+  ],
+  "session_log": [
+    {
+      "date": "2026-09-19",
+      "summary": "Inventariada árvore e inspecionados contratos centrais. Criada branch isolada. Elaborados plano, análise, status e instruções de retomada. Nenhuma implementação ou publicação."
+    },
+    {
+      "date": "2026-09-19",
+      "summary": "Escopo pedagógico confirmado: Português e Matemática do zero ao intermediário, priorizando o núcleo mais recorrente em concursos e mantendo dinâmica progressiva inspirada no Duolingo."
+    }
+  ],
+  "product_scope": {
+    "portuguese": "ZERO_TO_INTERMEDIATE_CONTEST_CORE",
+    "mathematics": "ZERO_TO_INTERMEDIATE_CONTEST_CORE",
+    "experience": "PROGRESSIVE_DUOLINGO_INSPIRED_WITH_OWN_IDENTITY",
+    "coverage_claim": "TRANSVERSAL_FOUNDATION_NOT_UNIVERSAL_APPROVAL_GUARANTEE"
+  }
 }
