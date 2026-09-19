@@ -1,7 +1,7 @@
 # Matriz curricular — Raciocínio Lógico do zero ao avançado
 
 > Projeto: APROVA Intensivão. Estado editorial: **MATRIZ INICIAL EM REVISÃO**.
-> Atualização: 19/09/2026. Esta matriz orienta autoria; não representa conteúdo publicado.
+> Atualização: 19/09/2026. Esta matriz orienta autoria; não representa conteúdo publicado. O relatório interno 2015–2025 foi confrontado integralmente em [`INCORPORACAO_RELATORIO_2015_2025.md`](INCORPORACAO_RELATORIO_2015_2025.md).
 
 ## Finalidade
 
@@ -32,6 +32,8 @@ Os editais foram usados para mapear incidência, não para copiar questões. A B
 | **Total planejado** | **12** | **72** | Cobertura vertical com revisões cumulativas |
 
 Cada missão deverá conter: objetivo observável; microaula; ao menos dois exemplos; prática guiada; prática autônoma; explicação de todos os distratores; síntese; revisão futura. Quantidade mínima proposta: 12 atividades inéditas por missão, sendo pelo menos 4 variantes reservadas para revisão. O alvo editorial completo será, portanto, **no mínimo 864 atividades**, sujeito a aumento após auditoria. Isso é meta, não contagem entregue.
+
+Marcadores transversais incorporados do relatório: **RL-F** (lógica formal), **RL-I** (argumentação e lógica informal), **RL-P** (sequências, padrões e pensamento computacional) e **RL-D** (associação, ordenação e dedução). Cada missão recebe ao menos um marcador e uma faixa DP-1 a DP-4. Perfis de banca serão variantes verificadas, não definições da habilidade.
 
 ## Nível zero — aprender a pensar com condições
 
