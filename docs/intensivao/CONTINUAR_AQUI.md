@@ -13,7 +13,9 @@ O usuário pediu uma feature grande inspirada no aprendizado progressivo do Duol
 
 ## Próxima ação concreta
 
-Começar F1: obter checkout completo da branch, conferir AGENTS.md e mudanças desde o checkpoint, comparar a canônica e `feat/admin-student-monitoring`, revisar a matriz de 12 unidades/72 missões de Raciocínio Lógico, completar as missões 2–6 da Unidade 1, detalhar as demais matrizes e escrever o contrato de acesso/modalidade, sessões, idempotência, publicação e critérios pedagógicos. Em seguida validar baseline com Postgres de teste antes da primeira migration. Não reiniciar o plano e não declarar funcionalidade existente.
+Começar F1: obter checkout completo da branch, conferir AGENTS.md e mudanças desde o checkpoint, comparar a canônica e `feat/admin-student-monitoring`, derivar as matrizes de Português e Matemática do blueprint consolidado, revisar a matriz de 12 unidades/72 missões de Raciocínio Lógico, completar as missões 2–6 da Unidade 1 e escrever o contrato de acesso/modalidade, sessões, idempotência, publicação e critérios pedagógicos. Em seguida validar baseline com Postgres de teste antes da primeira migration. Não reiniciar o plano e não declarar funcionalidade existente.
+
+O relatório técnico 2015–2025 fornecido pelo responsável foi integralmente roteado em `docs/intensivao/INCORPORACAO_RELATORIO_2015_2025.md`. Tratar estrelas, percentuais, tendências e cotas como hipóteses não verificadas; não levá-las à interface ou marketing sem auditoria reproduzível. Redação Oficial segue o MRPR 3ª edição e extensões matemáticas avançadas continuam condicionadas ao edital.
 
 Arquivos novos já iniciados: `docs/intensivao/MATRIZ_RACIOCINIO_LOGICO.md` e `content/intensivao/raciocinio-logico/unidade-01-atencao-regras-conclusoes.md`. A Missão 1 possui 12 atividades em rascunho e exige segunda revisão antes de validação.
 
