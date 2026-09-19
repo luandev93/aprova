@@ -1,7 +1,7 @@
 # Português — Unidade 1: Ler o comando e localizar informação
 
 > Estado editorial: **EM ELABORAÇÃO** · Versão 0.1 — 19/09/2026  
-> Missão 1 escrita; missões 2–6 roteirizadas. Conteúdo autoral APROVA, não publicado.
+> As seis missões da unidade foram escritas em autoria inicial. Missões 2–6 estão em `unidade-01-missoes-02-06.md`. Conteúdo autoral APROVA, não publicado.
 
 ## Missão PT-U01-M01 — Dado, comando e resposta
 
@@ -131,13 +131,9 @@ A. quinta-feira e terça-feira · B. no auditório e até terça-feira · C. na 
 
 Aviso de horário, pequena notícia, instrução de serviço, legenda de gráfico, mensagem de e-mail e quadro de agenda. Não reutilizar literalmente os itens acima.
 
-## Roteiro das missões restantes
+## Continuação da unidade
 
-- `PT-U01-M02` Informação explícita: pessoa, ação, tempo, lugar e causa declarada.
-- `PT-U01-M03` Palavras de comando: identificar, comparar, justificar, concluir e inferir.
-- `PT-U01-M04` Ideia central: assunto, recorte e informação secundária.
-- `PT-U01-M05` Sequência textual: fatos, instruções e marcadores temporais.
-- `PT-U01-M06` Leitura multimodal: título, legenda, tabela e texto curto.
+As missões `PT-U01-M02` a `PT-U01-M06`, com 60 atividades, estão em [`unidade-01-missoes-02-06.md`](unidade-01-missoes-02-06.md).
 
 ## Gate pendente
 
