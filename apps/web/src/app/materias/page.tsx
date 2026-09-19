@@ -18,12 +18,31 @@ export default function SubjectsPage() {
   const [subjects, setSubjects] = useState<SubjectProgress[]>([]);
   const [error, setError] = useState("");
 
-  // Matérias are module-scoped — wait for a module to be selected instead
-  // of fetching an unscoped (all-modules-mixed) fallback.
+  // Matérias are module-scoped. The visible list is cleared immediately
+  // when the user changes module, and stale in-flight requests are ignored.
   useEffect(() => {
     if (!selectedId) return;
-    getSubjectProgress(selectedId).then(setSubjects).catch((err) => setError(toUserMessage(err)));
+    let active = true;
+    getSubjectProgress(selectedId)
+      .then((data) => {
+        if (active) {
+          setSubjects(data);
+          setError("");
+        }
+      })
+      .catch((err) => {
+        if (active) setError(toUserMessage(err));
+      });
+    return () => {
+      active = false;
+    };
   }, [selectedId]);
+
+  function selectModule(moduleId: string) {
+    setSubjects([]);
+    setError("");
+    select(moduleId);
+  }
 
   if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para acessar suas matérias.</p>;
@@ -34,7 +53,7 @@ export default function SubjectsPage() {
       <h1 style={{ fontSize: 28, fontWeight: 800, margin: "6px 0" }}>Matérias</h1>
       <p style={{ fontSize: 13, color: "var(--muted)" }}>Estude uma matéria isoladamente, com aula e questões.</p>
     </div>
-    <ModuleSelector modules={modules} selectedId={selectedId} onSelect={select} />
+    <ModuleSelector modules={modules} selectedId={selectedId} onSelect={selectModule} />
     {(error || Boolean(modulesError)) && <div className="notice" style={{ marginTop: 16 }}>{modulesError ? toUserMessage(modulesError) : error}</div>}
     {subjects.length === 0 ? <div className="panel" style={{ marginTop: 20 }}>Nenhuma matéria disponível.</div> : <div className="course-grid" style={{ marginTop: 20 }}>{subjects.map((subject) => {
       const percentage = subject.total_lessons > 0 ? Math.round((subject.completed_lessons / subject.total_lessons) * 100) : 0;
