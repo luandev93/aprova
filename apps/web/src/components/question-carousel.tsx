@@ -25,6 +25,12 @@ type AnswerState = "CORRETA" | "ERRADA" | "RESPONDIDA" | "NAO_RESPONDIDA";
 
 type Outcome = { state: AnswerState; selectedPosition: number | null; result: StudyAnswer | null };
 
+function isDeferredMockExamAnswer(
+  result: StudyAnswer | DeferredMockExamAnswer,
+): result is DeferredMockExamAnswer {
+  return "deferred" in result && result.deferred === true;
+}
+
 // Traditional simulados rehydrate the selected alternative without exposing
 // correctness or explanation before submission. Immediate-feedback answers
 // retain the richer StudyAnswer payload.
@@ -135,18 +141,23 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
     setError("");
     try {
       const result = await onAnswer(question, pending);
-      if ("deferred" in result && result.deferred) {
+      if (isDeferredMockExamAnswer(result)) {
         setOutcomes((prev) => ({
           ...prev,
           [question.id]: { state: "RESPONDIDA", selectedPosition: pending, result: null },
         }));
         setAnnouncement("Resposta registrada.");
       } else {
+        const gradedResult: StudyAnswer = result;
         setOutcomes((prev) => ({
           ...prev,
-          [question.id]: { state: result.correct ? "CORRETA" : "ERRADA", selectedPosition: pending, result },
+          [question.id]: {
+            state: gradedResult.correct ? "CORRETA" : "ERRADA",
+            selectedPosition: pending,
+            result: gradedResult,
+          },
         }));
-        setAnnouncement(result.correct ? "Resposta correta." : "Resposta incorreta. Veja a explicação abaixo.");
+        setAnnouncement(gradedResult.correct ? "Resposta correta." : "Resposta incorreta. Veja a explicação abaixo.");
       }
     } catch (e) {
       setError(toUserMessage(e));
@@ -198,8 +209,9 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
           <legend className="sr-only">Alternativas</legend>
           {question.options.map((option) => {
             const isSelected = selectedPosition === option.position;
-            const feedbackRevealed = outcome.result !== null;
-            const isCorrectOption = feedbackRevealed && outcome.result.correct_option_position === option.position;
+            const grading = outcome.result;
+            const feedbackRevealed = grading !== null;
+            const isCorrectOption = grading !== null && grading.correct_option_position === option.position;
             const isWrongSelected = feedbackRevealed && isSelected && !isCorrectOption;
 
             return (
