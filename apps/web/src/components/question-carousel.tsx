@@ -198,8 +198,9 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
           <legend className="sr-only">Alternativas</legend>
           {question.options.map((option) => {
             const isSelected = selectedPosition === option.position;
-            const isCorrectOption = isLocked && outcome.result?.correct_option_position === option.position;
-            const isWrongSelected = isLocked && isSelected && !isCorrectOption;
+            const feedbackRevealed = outcome.result !== null;
+            const isCorrectOption = feedbackRevealed && outcome.result.correct_option_position === option.position;
+            const isWrongSelected = feedbackRevealed && isSelected && !isCorrectOption;
 
             return (
               <label
