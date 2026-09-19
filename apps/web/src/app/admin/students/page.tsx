@@ -56,20 +56,32 @@ export default function AdminStudentsPage() {
 
   useEffect(() => {
     let active = true;
-    listAdminStudents({ query: committedQuery, page, pageSize: PAGE_SIZE })
-      .then((result) => {
-        if (active) {
-          setData(result);
-          setError("");
-        }
-      })
-      .catch((caught) => {
-        if (active) setError(toUserMessage(caught));
-      })
-      .finally(() => {
-        if (active) setLoading(false);
-      });
-    return () => { active = false; };
+    const fetchStudents = (silent = false) => {
+      if (!silent) setLoading(true);
+      return listAdminStudents({ query: committedQuery, page, pageSize: PAGE_SIZE })
+        .then((result) => {
+          if (active) {
+            setData(result);
+            setError("");
+          }
+        })
+        .catch((caught) => {
+          if (active && !silent) setError(toUserMessage(caught));
+        })
+        .finally(() => {
+          if (active && !silent) setLoading(false);
+        });
+    };
+
+    void fetchStudents();
+    const presenceRefresh = window.setInterval(() => {
+      void fetchStudents(true);
+    }, 30_000);
+
+    return () => {
+      active = false;
+      window.clearInterval(presenceRefresh);
+    };
   }, [committedQuery, page]);
 
   async function updatePaymentStatus(userId: string, paymentStatus: PaymentStatus) {
@@ -177,8 +189,16 @@ export default function AdminStudentsPage() {
                 {data?.students.map((student) => (
                   <tr key={student.id}>
                     <td data-label="Aluno">
-                      <strong>{student.display_name || "Nome não informado"}</strong>
-                      <span>{student.email}</span>
+                      <div className="admin-student-name-line">
+                        <span
+                          className={`admin-presence-dot ${student.is_online ? "is-online" : "is-offline"}`}
+                          role="img"
+                          aria-label={student.is_online ? "Online" : "Offline"}
+                          title={student.is_online ? "Online" : "Offline"}
+                        />
+                        <strong>{student.display_name || "Nome não informado"}</strong>
+                      </div>
+                      <span className="admin-student-email">{student.email}</span>
                     </td>
                     <td data-label="Pagamento">
                       <fieldset className="admin-payment-status" disabled={paymentSaving === student.id} aria-label={`Pagamento de ${student.display_name || student.email}`}>
