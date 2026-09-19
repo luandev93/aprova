@@ -8,7 +8,7 @@ import {
   signInWithEmailAndPassword,
 } from "firebase/auth";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { getFirebaseAuth } from "@/lib/firebase";
 import { Logo } from "@/components/logo";
@@ -48,6 +48,13 @@ export default function LoginPage() {
   const [info, setInfo] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [shareLabel, setShareLabel] = useState("Compartilhar");
+
+  useEffect(() => {
+    const notice = window.sessionStorage.getItem("aprova.login.notice");
+    if (!notice) return;
+    window.sessionStorage.removeItem("aprova.login.notice");
+    setInfo(notice);
+  }, []);
 
   async function handleSubmit(event: React.FormEvent) {
     event.preventDefault();
