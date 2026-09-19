@@ -67,6 +67,13 @@ export default function MockExamPage({ params }: PageProps<"/simulados/[examId]"
           </p>
           <h1 style={{ fontSize: 28, fontWeight: 800, margin: "6px 0" }}>{modeTitle[exam.mode]}</h1>
 
+          {exam.feedback_mode === "traditional" && !exam.result && (
+            <div className="notice" style={{ marginTop: 12 }}>
+              <strong>Modo tradicional.</strong>{" "}
+              Suas respostas são registradas sem mostrar acerto, erro, gabarito ou explicação durante o simulado.
+            </div>
+          )}
+
           {exam.result ? (
             <MockExamResult result={exam.result} />
           ) : (
