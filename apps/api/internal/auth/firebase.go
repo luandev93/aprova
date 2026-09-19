@@ -21,8 +21,9 @@ const userContextKey contextKey = "aprova.user"
 
 // User is the identity established from a verified Firebase ID token.
 type User struct {
-	UID   string
-	Email string
+	UID      string
+	Email    string
+	AuthTime int64
 }
 
 // Verifier wraps a Firebase Auth client to verify incoming ID tokens.
@@ -72,8 +73,9 @@ func (v *Verifier) Middleware(next http.Handler) http.Handler {
 
 		email, _ := decoded.Claims["email"].(string)
 		ctx := context.WithValue(r.Context(), userContextKey, User{
-			UID:   decoded.UID,
-			Email: email,
+			UID:      decoded.UID,
+			Email:    email,
+			AuthTime: decoded.AuthTime,
 		})
 
 		next.ServeHTTP(w, r.WithContext(ctx))
