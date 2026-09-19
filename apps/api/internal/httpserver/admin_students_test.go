@@ -34,6 +34,19 @@ func TestPositiveInt(t *testing.T) {
 	}
 }
 
+func TestValidPaymentStatus(t *testing.T) {
+	for _, status := range []string{"pending", "partial", "paid"} {
+		if !validPaymentStatus(status) {
+			t.Fatalf("expected %q to be valid", status)
+		}
+	}
+	for _, status := range []string{"", "active", "PAID"} {
+		if validPaymentStatus(status) {
+			t.Fatalf("expected %q to be invalid", status)
+		}
+	}
+}
+
 func TestAdminOnlyUsesVerifiedEmail(t *testing.T) {
 	next := http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) { w.WriteHeader(http.StatusNoContent) })
 	handler := adminOnly(next)
@@ -93,8 +106,16 @@ func TestAdminStudentMonitoring(t *testing.T) {
 		t.Fatalf("list students: want one result, got %v", list)
 	}
 	student := students[0].(map[string]any)
+	if student["payment_status"] != "pending" {
+		t.Fatalf("list students: want pending payment status, got %v", student["payment_status"])
+	}
 	if student["study_seconds_total"].(float64) != 2700 {
 		t.Fatalf("list students: want 2700 seconds, got %v", student["study_seconds_total"])
+	}
+
+	code, updated := doJSON(t, router, http.MethodPut, "/"+userID+"/payment-status", map[string]any{"payment_status": "partial"})
+	if code != http.StatusOK || updated["payment_status"] != "partial" {
+		t.Fatalf("update payment status: want partial, got %d (%v)", code, updated)
 	}
 
 	code, detail := doJSON(t, router, http.MethodGet, "/"+userID+"?days=30", nil)

@@ -74,11 +74,14 @@ export type CourseModule = {
   module_name: string | null;
 };
 
+export type PaymentStatus = "pending" | "partial" | "paid";
+
 export type AdminStudentSummary = {
   id: string;
   email: string;
   display_name: string;
   created_at: string;
+  payment_status: PaymentStatus;
   module_count: number;
   study_seconds_total: number;
   study_seconds_today: number;
@@ -240,3 +243,10 @@ export const listAdminStudents = (input: { query?: string; page?: number; pageSi
 
 export const getAdminStudent = (userId: string, days = 30) =>
   request<AdminStudentDetail>(`/api/admin/students/${userId}?days=${days}`);
+
+
+export const setAdminStudentPaymentStatus = (userId: string, paymentStatus: PaymentStatus) =>
+  request<{ payment_status: PaymentStatus }>(`/api/admin/students/${userId}/payment-status`, {
+    ...json({ payment_status: paymentStatus }),
+    method: "PUT",
+  });

@@ -17,6 +17,7 @@ type adminStudentSummary struct {
 	Email              string     `json:"email"`
 	DisplayName        string     `json:"display_name"`
 	CreatedAt          time.Time  `json:"created_at"`
+	PaymentStatus      string     `json:"payment_status"`
 	ModuleCount        int        `json:"module_count"`
 	StudySecondsTotal  int        `json:"study_seconds_total"`
 	StudySecondsToday  int        `json:"study_seconds_today"`
@@ -79,8 +80,54 @@ func positiveInt(raw string, fallback, maximum int) int {
 	return n
 }
 
+func validPaymentStatus(status string) bool {
+	switch status {
+	case "pending", "partial", "paid":
+		return true
+	default:
+		return false
+	}
+}
+
 func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 	r := chi.NewRouter()
+
+	r.Put("/{userID}/payment-status", func(w http.ResponseWriter, req *http.Request) {
+		userID, err := uuid.Parse(chi.URLParam(req, "userID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid user id")
+			return
+		}
+		var input struct {
+			PaymentStatus string `json:"payment_status"`
+		}
+		if err := decodeJSON(req, &input); err != nil {
+			writeError(w, http.StatusBadRequest, "invalid body")
+			return
+		}
+		input.PaymentStatus = strings.TrimSpace(strings.ToLower(input.PaymentStatus))
+		if !validPaymentStatus(input.PaymentStatus) {
+			writeError(w, http.StatusBadRequest, "invalid payment status")
+			return
+		}
+
+		var paymentStatus string
+		err = pool.QueryRow(req.Context(), `
+			UPDATE users
+			SET payment_status = $2, updated_at = now()
+			WHERE id = $1 AND role = 'student' AND LOWER(email) <> LOWER($3)
+			RETURNING payment_status
+		`, userID, input.PaymentStatus, adminEmail).Scan(&paymentStatus)
+		if err != nil {
+			if err == pgx.ErrNoRows {
+				writeError(w, http.StatusNotFound, "student not found")
+				return
+			}
+			writeError(w, http.StatusInternalServerError, "update payment status")
+			return
+		}
+		writeJSON(w, http.StatusOK, map[string]string{"payment_status": paymentStatus})
+	})
 
 	r.Get("/", func(w http.ResponseWriter, req *http.Request) {
 		page := positiveInt(req.URL.Query().Get("page"), 1, 1000000)
@@ -108,7 +155,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 				) a ON true
 				GROUP BY u.id
 			), filtered AS (
-				SELECT u.id, u.email, u.display_name, u.created_at,
+				SELECT u.id, u.email, u.display_name, u.created_at, COALESCE(u.payment_status, 'pending'),
 					(SELECT COUNT(*)::int FROM user_modules um WHERE um.user_id = u.id) AS module_count,
 					COALESCE(s.total, 0) AS study_total,
 					COALESCE(s.today, 0) AS study_today,
@@ -122,7 +169,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 					AND LOWER(u.email) <> LOWER($4)
 					AND ($1 = '' OR u.email ILIKE '%' || $1 || '%' OR u.display_name ILIKE '%' || $1 || '%')
 			)
-			SELECT id, email, display_name, created_at, module_count,
+			SELECT id, email, display_name, created_at, payment_status, module_count,
 				study_total, study_today, study_seven_days, study_thirty_days,
 				last_activity, COUNT(*) OVER()::int
 			FROM filtered
@@ -137,7 +184,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 		out := adminStudentListResponse{Students: make([]adminStudentSummary, 0), Page: page, PageSize: pageSize}
 		for rows.Next() {
 			var student adminStudentSummary
-			if err := rows.Scan(&student.ID, &student.Email, &student.DisplayName, &student.CreatedAt,
+			if err := rows.Scan(&student.ID, &student.Email, &student.DisplayName, &student.CreatedAt, &student.PaymentStatus,
 				&student.ModuleCount, &student.StudySecondsTotal, &student.StudySecondsToday,
 				&student.StudySeconds7Days, &student.StudySeconds30Days, &student.LastActivityAt, &out.Total); err != nil {
 				writeError(w, http.StatusInternalServerError, "decode students")
@@ -162,10 +209,10 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 
 		out := adminStudentDetailResponse{Modules: make([]adminStudentModule, 0), ByDay: make([]adminStudyDay, 0)}
 		err = pool.QueryRow(req.Context(), `
-			SELECT u.id, u.email, u.display_name, u.created_at,
+			SELECT u.id, u.email, u.display_name, u.created_at, COALESCE(u.payment_status, 'pending'),
 				(SELECT COUNT(*)::int FROM user_modules um WHERE um.user_id = u.id)
 			FROM users u WHERE u.id = $1 AND u.role = 'student' AND LOWER(u.email) <> LOWER($2)`, userID, adminEmail).Scan(
-			&out.Student.ID, &out.Student.Email, &out.Student.DisplayName, &out.Student.CreatedAt, &out.Student.ModuleCount)
+			&out.Student.ID, &out.Student.Email, &out.Student.DisplayName, &out.Student.CreatedAt, &out.Student.PaymentStatus, &out.Student.ModuleCount)
 		if err != nil {
 			if err == pgx.ErrNoRows {
 				writeError(w, http.StatusNotFound, "student not found")

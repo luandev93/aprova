@@ -4,10 +4,21 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
 import { ChevronLeftIcon, ChevronRightIcon, TimerIcon, UserIcon } from "@/components/icons";
-import { listAdminStudents, type AdminStudentList } from "@/lib/admin-api";
+import {
+  listAdminStudents,
+  setAdminStudentPaymentStatus,
+  type AdminStudentList,
+  type PaymentStatus,
+} from "@/lib/admin-api";
 import { toUserMessage } from "@/lib/errors";
 
 const PAGE_SIZE = 20;
+
+const PAYMENT_OPTIONS: { value: PaymentStatus; label: string }[] = [
+  { value: "paid", label: "Efetuado" },
+  { value: "pending", label: "Pendente" },
+  { value: "partial", label: "Parcial" },
+];
 
 function formatDuration(seconds: number) {
   if (seconds < 60) return seconds > 0 ? "< 1 min" : "0 min";
@@ -28,6 +39,8 @@ export default function AdminStudentsPage() {
   const [page, setPage] = useState(1);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [paymentSaving, setPaymentSaving] = useState("");
+  const [paymentError, setPaymentError] = useState("");
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -58,6 +71,32 @@ export default function AdminStudentsPage() {
       });
     return () => { active = false; };
   }, [committedQuery, page]);
+
+  async function updatePaymentStatus(userId: string, paymentStatus: PaymentStatus) {
+    const previous = data?.students.find((student) => student.id === userId)?.payment_status;
+    if (!previous || previous === paymentStatus) return;
+    setPaymentSaving(userId);
+    setPaymentError("");
+    setData((current) => current ? {
+      ...current,
+      students: current.students.map((student) =>
+        student.id === userId ? { ...student, payment_status: paymentStatus } : student
+      ),
+    } : current);
+    try {
+      await setAdminStudentPaymentStatus(userId, paymentStatus);
+    } catch (caught) {
+      setData((current) => current ? {
+        ...current,
+        students: current.students.map((student) =>
+          student.id === userId ? { ...student, payment_status: previous } : student
+        ),
+      } : current);
+      setPaymentError(toUserMessage(caught));
+    } finally {
+      setPaymentSaving("");
+    }
+  }
 
   function submitSearch(event: React.FormEvent) {
     event.preventDefault();
@@ -103,6 +142,8 @@ export default function AdminStudentsPage() {
         <button type="submit" className="btn-primary">Buscar</button>
       </form>
 
+      {paymentError && <div className="notice admin-payment-error" role="alert">{paymentError}</div>}
+
       {error ? (
         <section className="admin-state panel" role="alert">
           <strong>Não foi possível carregar os alunos.</strong>
@@ -123,6 +164,7 @@ export default function AdminStudentsPage() {
               <thead>
                 <tr>
                   <th>Aluno</th>
+                  <th>Pagamento</th>
                   <th>Módulos</th>
                   <th>Hoje</th>
                   <th>7 dias</th>
@@ -137,6 +179,22 @@ export default function AdminStudentsPage() {
                     <td data-label="Aluno">
                       <strong>{student.display_name || "Nome não informado"}</strong>
                       <span>{student.email}</span>
+                    </td>
+                    <td data-label="Pagamento">
+                      <fieldset className="admin-payment-status" disabled={paymentSaving === student.id} aria-label={`Pagamento de ${student.display_name || student.email}`}>
+                        {PAYMENT_OPTIONS.map((option) => (
+                          <label key={option.value} className={student.payment_status === option.value ? `is-${option.value}` : ""}>
+                            <input
+                              type="radio"
+                              name={`payment-${student.id}`}
+                              value={option.value}
+                              checked={student.payment_status === option.value}
+                              onChange={() => void updatePaymentStatus(student.id, option.value)}
+                            />
+                            <span>{option.label}</span>
+                          </label>
+                        ))}
+                      </fieldset>
                     </td>
                     <td data-label="Módulos">{student.module_count}</td>
                     <td data-label="Hoje">{formatDuration(student.study_seconds_today)}</td>
