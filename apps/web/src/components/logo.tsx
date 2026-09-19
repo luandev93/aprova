@@ -64,6 +64,15 @@ export function LogoMark({ size = 32, className }: LogoProps) {
       <path
         d="M58 114 88 138 158 72"
         fill="none"
+        stroke="#0b4f9c"
+        strokeWidth="27"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      />
+      <path
+        d="M58 114 88 138 158 72"
+        fill="none"
         stroke="url(#aprova-check)"
         strokeWidth="21"
         strokeLinecap="round"
