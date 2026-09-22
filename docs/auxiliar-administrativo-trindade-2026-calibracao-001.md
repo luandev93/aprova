@@ -71,10 +71,10 @@ O balanceamento exato foi usado apenas como trava de calibração. Na produção
 Após retificação do lote:
 - tamanho médio da correta: **77,5 caracteres**;
 - tamanho médio dos distratores: **66,5 caracteres**;
-- razão média correta/distrator: **1,17**;
+- razão média correta/distrator: **1,16**;
 - nenhum item ficou fora da faixa de alerta usada nesta auditoria (<0,60 ou >1,65).
 
-Foram retificados itens em que a alternativa correta inicialmente se destacava pelo tamanho. A correção não alterou o fundamento da questão.
+Foram retificados itens em que a alternativa correta inicialmente se destacava pelo tamanho. Também foram removidas duas formulações potencialmente ambíguas em Português antes do fechamento da amostra. As correções não alteraram o fundamento pretendido.
 
 ## Unicidade contra o acervo versionado
 
