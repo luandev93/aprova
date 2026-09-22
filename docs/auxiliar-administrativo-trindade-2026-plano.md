@@ -290,3 +290,16 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - fonte de poder de polícia corrigida para CTN, art. 78;
 - lote permanece `importable=false` e `PENDENTE`: **não conta ainda** para o gate de 1.000 validadas;
 - banco de produção: não acessado nem alterado.
+
+
+### Lote F4.4 — AUX-POR-04 Coesão textual
+- aula e banco bruto do tópico produzidos em `module-source/portugues-04-coesao-textual.json`;
+- meta bruta do tópico atingida: **24/24 questões**;
+- dificuldade: **7 fácil / 10 média / 7 difícil**;
+- gabarito atual: **A5/B5/C5/D5/E4**;
+- auditoria estrutural desta atualização: **24/24** com cinco alternativas, exatamente uma correta e posições 1–5 válidas;
+- duplicatas exatas internas de enunciado: **0**;
+- status: **RASCUNHO_COMPLETO_PENDENTE_AUDITORIA** — ainda não elevado a RASCUNHO_AUDITADO porque a comparação global depende do baseline real de produção;
+- produção acumulada da frente: **156 questões** = 50 de calibração + 106 em quatro tópicos de Português;
+- questões globalmente validadas: **0/1.000**;
+- PostgreSQL de produção, migrations, importação, publicação e deploy: **não tocados**.
