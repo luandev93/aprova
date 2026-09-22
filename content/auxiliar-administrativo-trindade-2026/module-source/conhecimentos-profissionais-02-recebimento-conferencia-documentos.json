@@ -99,14 +99,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "reorganizar por suposição e completar a numeração manualmente.",
-            "is_correct": false
+            "body": "registrar a ocorrência/pendência conforme o fluxo e evitar alterar o documento sem autorização.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registrar a ocorrência/pendência conforme o fluxo e evitar alterar o documento sem autorização.",
-            "is_correct": true
+            "body": "reorganizar por suposição e completar a numeração manualmente.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -207,8 +207,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "identificar e classificar os documentos segundo critérios padronizados do setor.",
-            "is_correct": true
+            "body": "remover capas e referências para reduzir volume.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -219,8 +219,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "remover capas e referências para reduzir volume.",
-            "is_correct": false
+            "body": "identificar e classificar os documentos segundo critérios padronizados do setor.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -462,8 +462,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "verificar se ambas têm função no processo, assinaturas, autenticações, anexos ou destinação distintas.",
-            "is_correct": true
+            "body": "misturar as páginas das duas vias.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -480,8 +480,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "misturar as páginas das duas vias.",
-            "is_correct": false
+            "body": "verificar se ambas têm função no processo, assinaturas, autenticações, anexos ou destinação distintas.",
+            "is_correct": true
           }
         ],
         "explanation": "Duplicidade aparente não autoriza descarte automático; diferenças formais ou funcionais podem ser relevantes.",
@@ -507,8 +507,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "escolher o arquivo maior.",
-            "is_correct": false
+            "body": "confirmar a versão válida com a origem/responsável e registrar a referência correta antes do uso.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -519,8 +519,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "confirmar a versão válida com a origem/responsável e registrar a referência correta antes do uso.",
-            "is_correct": true
+            "body": "escolher o arquivo maior.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -621,14 +621,14 @@
           {
             "position": 3,
             "label": "C",
-            "body": "solicitar ou providenciar nova digitalização/cópia legível conforme o fluxo.",
-            "is_correct": true
+            "body": "alterar contraste e preencher manualmente dados que continuam ilegíveis.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar contraste e preencher manualmente dados que continuam ilegíveis.",
-            "is_correct": false
+            "body": "solicitar ou providenciar nova digitalização/cópia legível conforme o fluxo.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -723,8 +723,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "registrar/encaminhar corretamente segundo o fluxo, preservando a rastreabilidade.",
-            "is_correct": true
+            "body": "alterar o destinatário no documento original.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -735,8 +735,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o destinatário no documento original.",
-            "is_correct": false
+            "body": "registrar/encaminhar corretamente segundo o fluxo, preservando a rastreabilidade.",
+            "is_correct": true
           }
         ],
         "explanation": "O erro de destino deve ser corrigido no fluxo, mantendo registro quando exigido.",
@@ -876,8 +876,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "não atestar conformidade e orientar a regularização conforme o procedimento.",
-            "is_correct": true
+            "body": "desconsiderar a divergência se o usuário estiver com pressa.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -888,8 +888,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "desconsiderar a divergência se o usuário estiver com pressa.",
-            "is_correct": false
+            "body": "não atestar conformidade e orientar a regularização conforme o procedimento.",
+            "is_correct": true
           }
         ],
         "explanation": "Autenticação de cópia pressupõe correspondência com o original; divergência impede atestar conformidade.",
@@ -972,8 +972,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "aplicar acesso conforme necessidade e regras institucionais, evitando exposição desnecessária.",
-            "is_correct": true
+            "body": "usar conta compartilhada sem controle.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -984,8 +984,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "usar conta compartilhada sem controle.",
-            "is_correct": false
+            "body": "aplicar acesso conforme necessidade e regras institucionais, evitando exposição desnecessária.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -1017,8 +1017,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "escolher o número que aparece primeiro.",
-            "is_correct": false
+            "body": "registrar a inconsistência e solicitar esclarecimento/correção antes de consolidar o cadastro.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -1029,8 +1029,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "registrar a inconsistência e solicitar esclarecimento/correção antes de consolidar o cadastro.",
-            "is_correct": true
+            "body": "escolher o número que aparece primeiro.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -1080,14 +1080,14 @@
           {
             "position": 3,
             "label": "C",
-            "body": "avaliar a validade segundo o tipo documental e o procedimento, registrando a ocorrência e buscando regularização quando necessária.",
-            "is_correct": true
+            "body": "apagar digitalmente a rasura.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar digitalmente a rasura.",
-            "is_correct": false
+            "body": "avaliar a validade segundo o tipo documental e o procedimento, registrando a ocorrência e buscando regularização quando necessária.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -1227,8 +1227,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "usar identificadores estáveis do processo/documento e critérios padronizados de classificação.",
-            "is_correct": true
+            "body": "ordenar apenas por tamanho do arquivo.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -1245,8 +1245,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "ordenar apenas por tamanho do arquivo.",
-            "is_correct": false
+            "body": "usar identificadores estáveis do processo/documento e critérios padronizados de classificação.",
+            "is_correct": true
           }
         ],
         "explanation": "Identificadores estáveis e classificação padronizada reduzem ambiguidades e facilitam recuperação.",
@@ -1329,8 +1329,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "pode ser cabível quando houver dúvida de autenticidade, conforme a regra aplicável.",
-            "is_correct": true
+            "body": "depende apenas da preferência do usuário.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -1341,8 +1341,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "depende apenas da preferência do usuário.",
-            "is_correct": false
+            "body": "pode ser cabível quando houver dúvida de autenticidade, conforme a regra aplicável.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -1437,8 +1437,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas I e III estão corretas.",
-            "is_correct": true
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -1449,8 +1449,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "I, II e III estão corretas.",
-            "is_correct": false
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
           }
         ],
         "explanation": "I e III estão corretas. II é falsa porque a destinação do original depende de regras de gestão documental e temporalidade.",
