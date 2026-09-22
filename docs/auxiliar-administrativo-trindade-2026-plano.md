@@ -27,7 +27,7 @@ Etapas de acompanhamento, com peso igual apenas como checklist (não como estima
 2. [x] Confirmar acesso e criar branch isolada.
 3. [x] Extrair disciplinas, pesos e 59 tópicos do edital fornecido.
 4. [x] Conferir retificações oficiais e corpus IGEDUC. **Fechado para produção editorial:** edital atualizado de 17/09/2026 conferido; corpus principal com 13 cadernos administrativos IGEDUC, 800 questões e 13 gabaritos; 59/59 tópicos possuem evidência documental mapeada. Isso não é afirmação de frequência estatística.
-5. [ ] Inventariar acervo global e dependências técnicas. **Em andamento:** baseline GitHub/staging documentado em `docs/auxiliar-administrativo-trindade-2026-inventario.md`; 7.063 questões principais + 1.116 de desafio-simulado inventariadas. Exportação real do PostgreSQL de produção ainda pendente. **Em andamento:** 8 manifestos schema v3 da linha atual inventariados (7.753 questões / 38.765 alternativas); module-source/staging/simulados identificados; exportação do banco de produção sem PII ainda pendente.
+5. [ ] Inventariar acervo global e dependências técnicas. **Em andamento:** baseline GitHub/staging documentado em `docs/auxiliar-administrativo-trindade-2026-inventario.md`; 7.753 questões principais + 1.116 de desafio-simulado inventariadas. Exportação real do PostgreSQL de produção ainda pendente. **Em andamento:** 8 manifestos schema v3 da linha atual inventariados (7.753 questões / 38.765 alternativas); module-source/staging/simulados identificados; exportação do banco de produção sem PII ainda pendente.
 6. [ ] Fechar alocação quantitativa por tópico. **Dossiê documental concluído:** 59/59 tópicos com evidência; alocação numérica final continua dependente da produção/revisão e não será inferida como frequência da banca.
 7. [ ] Concluir aulas e produção de questões.
 8. [ ] Aprovar revisões e auditorias globais.
@@ -159,7 +159,7 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - banco de produção: não acessado nem alterado.
 
 ### Lote F2.1 — inventário GitHub/staging
-- manifests schema v3 principais inventariados: 7 cursos, 393 aulas, 7.063 questões e 35.315 alternativas;
+- manifests schema v3 principais inventariados: 8 cursos, 459 aulas, 7.753 questões e 38.765 alternativas;
 - bancos `desafio-simulado`: 1.116 questões adicionais;
 - todos os manifests principais analisados estão com `is_published=false` no arquivo e `review_status=VALIDADA`;
 - baseline de duplicidade normalizada revelou 1.015 grupos repetidos; 896 atravessam cursos e 2.228 questões pertencem a grupos de repetição entre cursos;
@@ -273,3 +273,20 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - status: **RASCUNHO_AUDITADO, 22 PENDENTES**;
 - total produzido da frente: **132**; globalmente validado: 0;
 - produção PostgreSQL permanece intocada.
+
+
+### Lote F3.1 — calibração em formato de prova
+- produzidas **50 questões originais** no padrão 10/10/15/15 do edital;
+- cobertura da amostra: **59/59 tópicos oficiais**;
+- alternativas: **250**, sempre A–E e uma única correta;
+- dificuldade: **15 fácil / 20 média / 15 difícil = 30%/40%/30%**;
+- gabarito: **A=10, B=10, C=10, D=10, E=10**;
+- 0 duplicatas internas;
+- 0 duplicatas exatas contra 7.753 questões dos manifests principais e 1.116 de desafio-simulado;
+- 0 candidatos com Jaccard de tokens >= 0,55 no enunciado contra o acervo versionado;
+- maior similaridade observada: 0,423 nos manifests e 0,293 em desafio-simulado;
+- itens com pista de tamanho da alternativa correta foram retificados;
+- ambiguidade em questão de pontuação foi removida;
+- fonte de poder de polícia corrigida para CTN, art. 78;
+- lote permanece `importable=false` e `PENDENTE`: **não conta ainda** para o gate de 1.000 validadas;
+- banco de produção: não acessado nem alterado.
