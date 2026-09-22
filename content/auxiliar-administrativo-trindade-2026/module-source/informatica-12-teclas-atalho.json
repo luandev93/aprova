@@ -99,8 +99,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Ctrl+C.",
-            "is_correct": true
+            "body": "Alt+F4.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -117,8 +117,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Alt+F4.",
-            "is_correct": false
+            "body": "Ctrl+C.",
+            "is_correct": true
           }
         ],
         "explanation": "Ctrl+C copia o item selecionado sem removê-lo do local original.",
