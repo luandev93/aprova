@@ -235,3 +235,16 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - fontes normativas e técnicas primárias registradas;
 - Fase 1 passa a **CONCLUÍDA como gate**, sem impedir expansão futura do corpus;
 - nenhuma produção foi tocada para concluir esse marco.
+
+
+### Lote F4.1 — AUX-POR-01 Acentuação gráfica
+- primeira unidade didática de produção criada em `module-source/portugues-01-acentuacao-grafica.json`;
+- aula robusta cobrindo classificação tônica, regras gerais, hiatos, Acordo Ortográfico e acentos diferenciais;
+- **18 questões originais**, conforme meta do tópico;
+- dificuldade: 5 fácil / 8 média / 5 difícil;
+- gabarito: A3/B4/C4/D4/E3;
+- auditoria mecânica: 18/18 com cinco opções, uma correta e posições completas;
+- comparação contra 8.229 questões versionadas + calibração: 0 exatas e 0 candidatos lexicais >=0,55 após retificação;
+- status: **RASCUNHO_AUDITADO, 18 PENDENTES**;
+- validadas globais continuam 0 até comparação com produção e revisão final;
+- banco de produção: não alterado.
