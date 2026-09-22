@@ -1,0 +1,1164 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-15",
+    "topic": "Recebimento, registro e encaminhamento de solicitações internas e externas",
+    "position": 15,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 22,
+    "produced_in_this_file": 22
+  },
+  "lesson": {
+    "title": "Aula 15 — Recebimento, registro e encaminhamento de solicitações",
+    "objective": "Receber, registrar e encaminhar demandas internas e externas com identificação, competência, prazo, status e rastreabilidade, tratando duplicidades e pendências.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 15 — Solicitações internas e externas\n\n## 1. Recebimento\nCompreenda a demanda e verifique os elementos necessários.\n\n## 2. Registro\nRegistre origem/interessado, data, assunto e identificador de acompanhamento quando previsto.\n\n## 3. Encaminhamento\nEnvie ao setor competente conforme o fluxo.\n\n## 4. Pendências\nAusência de documento ou informação deve ser registrada e comunicada.\n\n## 5. Duplicidade\nPedidos por múltiplos canais podem ser duplicados. Confirme antes de gerar registros redundantes.\n\n## 6. Status\nA movimentação precisa aparecer no controle.\n\n## 7. Prioridade\nAplique critérios institucionais de urgência/prioridade sem eliminar rastreabilidade.\n\n## 8. Solicitação verbal\nQuando houver exigência de registro formal, oriente o usuário ao canal previsto.\n\n## 9. Dependências\nAcompanhe informações pendentes e riscos de prazo.\n\n## 10. Perfil IGEDUC\nPão de Açúcar/AL 2026 fornece evidência direta de recebimento, registro e encaminhamento ao setor responsável.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+        "scope": "Lei 13.460/2017 — manifestações e atendimento"
+      },
+      {
+        "provider": "CONARQ",
+        "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "scope": "e-ARQ Brasil v2 — registro e tramitação"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 22,
+      "current_batch": 22,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-SOL-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "recebimento",
+        "statement": "Ao receber solicitação administrativa válida, o primeiro cuidado é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "encaminhar sem ler.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "identificar a demanda e verificar os elementos necessários para registrá-la corretamente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar o pedido.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "arquivar como concluída.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "atribuir responsável aleatório.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Compreender a demanda precede registro e encaminhamento.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "registro",
+        "statement": "O registro da solicitação deve permitir:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas contar quantas solicitações existem.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "dispensar qualquer data.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "substituir o conteúdo do pedido.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ocultar o setor responsável.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "identificar interessado/origem, data, assunto e referência de acompanhamento quando prevista.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Registro útil precisa conter elementos de identificação e rastreabilidade.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "encaminhamento",
+        "statement": "Depois do registro, a solicitação deve ser enviada:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ao setor ou responsável competente segundo o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ao setor com menor fila.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a qualquer servidor disponível.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "sempre à chefia máxima.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ao próprio solicitante.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Competência define o destino, não conveniência aleatória.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "solicitação interna",
+        "statement": "Uma unidade pede material a outra por canal institucional. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "tratar como pedido pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar por ser interna.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar canal particular.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "registrar/encaminhar conforme o procedimento interno aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "considerar atendida sem confirmação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Solicitação interna também precisa de rastreabilidade quando o fluxo exige.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "solicitação externa",
+        "statement": "Uma solicitação externa chega ao setor errado. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "descartar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "encerrar sem resposta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "redirecionar pelo fluxo adequado e orientar o solicitante quando necessário.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o conteúdo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "devolver sem qualquer orientação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Erro de destino deve ser corrigido com orientação e registro adequados.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "data",
+        "statement": "Registrar a data de recebimento ajuda a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "definir automaticamente o mérito.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "substituir o protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "eliminar prioridades legais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "controlar prazo e ordem de tratamento.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dispensar responsável.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Data é marco para acompanhamento.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "comprovante",
+        "statement": "Quando o sistema gera número de protocolo, ele serve principalmente para:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "identificar a solicitação e permitir acompanhamento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "garantir deferimento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "substituir anexos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "eliminar análise.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "autorizar alteração livre do pedido.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Protocolo identifica o ingresso; não decide o mérito.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "pedido incompleto",
+        "statement": "Uma solicitação externa chegou sem documento indispensável previsto. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "preencher o documento por conta própria.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "considerar completa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "recusar sem explicação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "criar anexo fictício.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "registrar a pendência e orientar a complementação conforme o fluxo.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Pendência deve ser tratada de forma transparente.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "duplicidade",
+        "statement": "O mesmo pedido chega por formulário e e-mail no mesmo dia. Antes de gerar dois registros, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar sempre duas vezes.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar ambos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "verificar se é a mesma demanda e tratar a duplicidade conforme o procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o assunto de um.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "encaminhar a setores diferentes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Múltiplos canais podem gerar registros redundantes.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "competência",
+        "statement": "A solicitação envolve dois setores. Qual abordagem é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "criar versões divergentes sem vínculo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "identificar o fluxo e, quando previsto, encaminhar ou distribuir responsabilidades mantendo uma referência comum.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "enviar a todos sem critério.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "deixar parada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pedir ao usuário que escolha o setor técnico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Demandas intersetoriais precisam de coordenação e referência única.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "status",
+        "statement": "Uma solicitação foi encaminhada ao setor responsável. O registro deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "continuar como “não recebida”.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ser apagado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "marcar como concluída automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ter a data removida.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "refletir a movimentação e o novo status conforme o sistema.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Status deve acompanhar a tramitação real.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "retorno ao solicitante",
+        "statement": "O pedido ainda depende de análise. Ao responder consulta, o auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "prometer resultado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "informar o status confirmado e o canal/prazo de acompanhamento quando houver.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "inventar data de conclusão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "divulgar informação restrita.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "encerrar o protocolo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Comunicação deve refletir a situação real.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "solicitação urgente",
+        "statement": "Uma demanda é classificada como urgente segundo critério institucional. O tratamento correto é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ignorar todo o fluxo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar data de entrada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar solicitações anteriores.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aplicar a prioridade prevista, mantendo registro e rastreabilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar canal pessoal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Urgência altera prioridade, não elimina controles.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "reencaminhamento",
+        "statement": "O setor destinatário informa formalmente que não tem competência. A próxima ação deve ser:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "corrigir o encaminhamento conforme o fluxo e manter registro do redirecionamento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar o histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "encerrar sem resposta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "criar nova solicitação sem vínculo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "devolver ao usuário sem orientação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Redirecionamento precisa manter contexto e histórico.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "solicitação verbal",
+        "statement": "Uma solicitação verbal trata de serviço cujo fluxo exige registro formal. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "tratar a fala como protocolo definitivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar a pessoa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "orientar e realizar/viabilizar o registro no canal previsto.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "anotar apenas em papel pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "inventar número de protocolo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O usuário deve ser conduzido ao mecanismo formal aplicável.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "conflito de dados",
+        "statement": "O pedido informa um número de processo no texto e outro no anexo. Antes do encaminhamento, é adequado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar a inconsistência e confirmar a referência correta.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "escolher o primeiro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "encaminhar ambos como corretos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o anexo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar terceiro número.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Referência conflitante pode direcionar a demanda ao processo errado.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "demanda múltipla",
+        "statement": "Uma única mensagem contém três pedidos independentes destinados a unidades diferentes. Qual conduta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "encaminhar tudo a uma unidade aleatória.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar dois pedidos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar três versões com conteúdos diferentes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aplicar o procedimento institucional para desmembrar/relacionar as demandas ou coordenar os encaminhamentos, preservando a origem comum.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar a mensagem original.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Demandas múltiplas precisam de tratamento que preserve contexto e responsabilidades.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "prazo e dependência",
+        "statement": "Uma solicitação vence amanhã, mas depende de informação de outro setor. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "marcar como concluída.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar/acompanhá-la, cobrar a dependência pelo fluxo e sinalizar o risco de prazo ao responsável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "esperar sem ação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar a data de entrada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "encerrar a demanda.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Dependências próximas ao prazo exigem acompanhamento ativo.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "sigilo",
+        "statement": "Uma solicitação externa contém dados sensíveis e foi encaminhada por engano a grupo amplo. A prioridade é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "reenviar ao mesmo grupo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "publicar o conteúdo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar todos os registros sem comunicar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar porque já ocorreu.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "seguir o procedimento de incidente/controle de acesso, limitar nova exposição e corrigir o fluxo.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Exposição indevida exige contenção e tratamento conforme a política.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "indicador de atendimento",
+        "statement": "Um setor mede tempo entre recebimento e primeiro encaminhamento. Se registros de data forem incompletos, o indicador:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "continua exato.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "melhora automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "fica pouco confiável e pode distorcer a avaliação do fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "dispensa auditoria.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "torna o prazo irrelevante.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Indicadores dependem da qualidade dos registros.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Solicitação deve ser registrada com elementos que permitam acompanhamento.\nII. Encaminhamento ao setor errado deve ser corrigido com rastreabilidade.\nIII. Protocolo equivale a deferimento do pedido.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SOL-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Uma solicitação chegou duplicada, com anexo faltante e foi encaminhada ao setor errado. Qual sequência é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "criar terceiro protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "encerrar todos os registros.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "confirmar a duplicidade, registrar a pendência do anexo e corrigir o encaminhamento preservando a referência principal.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar o conteúdo do pedido.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O caso exige resolver três falhas sem perder rastreabilidade.",
+        "topic_tags": [
+          "Recebimento, registro e encaminhamento de solicitações internas e externas"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — recebimento, registro e encaminhamento ao setor responsável"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      }
+    ]
+  }
+}
