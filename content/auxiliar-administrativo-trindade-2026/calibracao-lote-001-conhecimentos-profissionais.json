@@ -511,6 +511,256 @@
         }
       ],
       "explanation": "Controle de demandas exige considerar prazo, impacto e dependências. Acionar o responsável pela informação e continuar as atividades independentes reduz risco de atraso sem mascarar o status real."
+    },
+    {
+      "id": "AUX-CAL-CP-011",
+      "topic_keys": [
+        "AUX-CP-08"
+      ],
+      "style": "formatação de documento em situação funcional",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Tuparetama/PE 2024 — redação oficial e uso funcional de editor de texto"
+      ],
+      "statement": "Um ofício está com títulos, margens e espaçamentos diferentes em cada página. Antes do envio, qual ação é mais adequada?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "padronizar a formatação segundo o modelo institucional e revisar se a alteração não modificou o conteúdo do documento.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "substituir trechos do texto por abreviações pessoais para reduzir o número de páginas.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "aplicar fontes aleatórias para destacar cada parágrafo.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "remover cabeçalhos e identificação do órgão para simplificar o arquivo.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "converter o documento em imagem antes de conferir a legibilidade.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A formatação administrativa deve seguir o padrão institucional e preservar o conteúdo. Mudanças visuais não justificam alterar informações ou remover elementos essenciais."
+    },
+    {
+      "id": "AUX-CAL-CP-012",
+      "topic_keys": [
+        "AUX-CP-09"
+      ],
+      "style": "escolha do documento administrativo",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Belo Jardim 2023 — redação oficial",
+        "Tuparetama/PE 2024 — comunicação administrativa"
+      ],
+      "statement": "Uma unidade precisa solicitar formalmente a outro setor do mesmo órgão o envio de dados necessários a um levantamento interno. Considerando que o órgão possua modelo próprio de comunicação interna, a conduta mais adequada é:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "enviar mensagem por conta pessoal sem identificação do processo.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "usar o instrumento institucional previsto para comunicação interna, com assunto, identificação e pedido objetivo.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "emitir uma declaração em nome do destinatário.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "preencher um requerimento como se a solicitação fosse feita por usuário externo.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "aguardar contato informal do outro setor para evitar registro.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A comunicação interna deve usar o instrumento previsto pelo órgão e deixar claro quem solicita, o assunto e o que precisa ser providenciado. A nomenclatura do documento pode variar conforme a organização."
+    },
+    {
+      "id": "AUX-CAL-CP-013",
+      "topic_keys": [
+        "AUX-CP-10",
+        "AUX-CP-11"
+      ],
+      "style": "cadastro em sistema com conferência",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Craíbas/AL 2025 — rotina de sistema e controle administrativo"
+      ],
+      "statement": "Durante a atualização de um cadastro, o sistema exibe dado divergente do documento apresentado pelo usuário. O auxiliar administrativo deve:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "manter obrigatoriamente o dado antigo porque sistemas nunca contêm erro.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "alterar o registro para qualquer valor que permita concluir o atendimento.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "conferir a fonte documental e seguir o procedimento de correção ou validação previsto, registrando a alteração quando o sistema exigir rastreabilidade.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "criar um segundo cadastro para o mesmo usuário sem verificar duplicidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "apagar todo o histórico do cadastro antes de inserir o novo dado.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A divergência exige conferência e correção pelo fluxo autorizado. Duplicar cadastro ou alterar sem evidência compromete a integridade da informação."
+    },
+    {
+      "id": "AUX-CAL-CP-014",
+      "topic_keys": [
+        "AUX-CP-15",
+        "AUX-CP-17"
+      ],
+      "style": "solicitação e relatório de acompanhamento",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Craíbas/AL 2025 — relatório e controle de rotinas",
+        "Parnamirim 2025 — situação administrativa aplicada"
+      ],
+      "statement": "Um setor recebe solicitações por diferentes canais e precisa apresentar à chefia um levantamento semanal. Qual conjunto de práticas produz informação mais confiável?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "contar apenas as solicitações concluídas e ignorar as pendentes.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "registrar somente pedidos recebidos por e-mail, pois os demais canais não precisam de controle.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "somar todas as mensagens recebidas, ainda que sejam duplicadas, para demonstrar maior volume.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "registrar as solicitações com identificador, origem, data, situação e encaminhamento; tratar duplicidades segundo regra definida; e consolidar o relatório a partir desses registros.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "preencher o relatório por estimativa quando o setor estiver com grande volume de trabalho.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Um levantamento confiável depende de registros estruturados e critérios consistentes. Duplicidades, pendências e canais distintos precisam ser tratados de modo rastreável."
+    },
+    {
+      "id": "AUX-CAL-CP-015",
+      "topic_keys": [
+        "AUX-CP-17",
+        "AUX-CP-20"
+      ],
+      "style": "análise de dados administrativos",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Craíbas/AL 2025 — relatório administrativo e controle de atividades"
+      ],
+      "statement": "Um relatório mensal mostra 120 solicitações recebidas, 100 concluídas e 20 ainda em andamento na data de fechamento. Qual apresentação preserva melhor a informação?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "informar apenas as 100 concluídas e declarar que o setor recebeu 100 solicitações.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "classificar as 20 em andamento como concluídas para fechar o relatório sem pendências.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "omitir o total recebido e apresentar somente o percentual de conclusão, sem base de cálculo.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "informar 140 solicitações para somar recebidas e pendentes como grupos independentes.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "apresentar 120 recebidas, 100 concluídas e 20 em andamento, esclarecendo que as situações compõem o total recebido na data de fechamento.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "A alternativa E preserva os totais e diferencia situação de entrada de situação de processamento, evitando dupla contagem ou ocultação de pendências."
     }
   ]
 }
