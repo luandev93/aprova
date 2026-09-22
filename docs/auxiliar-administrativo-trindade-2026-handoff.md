@@ -4,7 +4,7 @@
 **Repositório privado:** `luandev93/aprova`  
 **Branch exclusiva:** `content/auxiliar-administrativo-trindade-2026`  
 **Commit-base:** `07ca69f35f9b96d18e8ac95d7d1c772b37a6ae57`  
-**Estado:** planejamento e matriz concluídos; Fase 1 avançada com edital retificado reconferido e corpus de 7 cadernos/450 questões IGEDUC documentado; Fase 2 em andamento com inventário GitHub/staging, baseline de duplicidade e correção preventiva do importador; produção editorial ainda não iniciada.
+**Estado:** planejamento e matriz concluídos; Fase 1 avançada com corpus de 7 cadernos/450 questões IGEDUC; Fase 2 em andamento com inventário GitHub/staging e importador protegido; Fase 3 iniciada com 40 questões originais de calibração, todas ainda PENDENTE e fora do banco.
 
 ---
 
@@ -130,7 +130,7 @@ Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/20
 ### Estado editorial
 
 - tópicos extraídos: **59/59**;
-- questões produzidas: **0**;
+- questões produzidas: **40 (calibração 001, todas PENDENTE)**;
 - questões validadas: **0/1.000**;
 - aulas concluídas: **0/59 unidades planejadas**;
 - corpus IGEDUC documentado: **7 cadernos administrativos, 450 questões e 7 gabaritos; expansão adicional ainda possível**;
@@ -378,6 +378,21 @@ Se não houver uma exportação integral, não afirmar que houve auditoria globa
 
 Produzir um primeiro lote pequeno cobrindo as quatro disciplinas. Revisar estilo, explicações, dificuldade, distratores, taxonomia, proveniência e similaridade antes de gerar lotes grandes.
 
+### Fase 3 — calibração: estado atual
+
+O lote `AUX-CAL-001` foi produzido com **40 questões originais** (10 por disciplina), cobrindo 48/59 chaves oficiais. Todas permanecem `PENDENTE`, em arquivos marcados `importable: false`.
+
+Auditoria do lote:
+- 5 alternativas e uma correta: 40/40;
+- dificuldade: 12 fácil, 16 média, 12 difícil;
+- gabarito: 8 A, 8 B, 8 C, 8 D, 8 E; maior repetição consecutiva = 2;
+- duplicata exata contra 7.063 questões dos manifests principais e 1.116 de desafio-simulado: zero;
+- nenhum caso atingiu Jaccard lexical >= 0,55 na comparação automatizada;
+- alternativas foram retificadas para reduzir viés de tamanho;
+- itens inicialmente próximos demais da operação cognitiva de provas históricas foram reestruturados antes do fechamento.
+
+Relatório: `docs/auxiliar-administrativo-trindade-2026-calibracao-001.md`.
+
 ### Fase 4 — Produção
 
 Produzir aulas e questões em commits pequenos, por disciplina/tópico. Usar status `PENDENTE` até revisão técnica e editorial. Não gerar 1.200 variações mecânicas.
@@ -436,9 +451,9 @@ Atualize este quadro somente com evidência:
 | Matriz do edital | Concluído |
 | Retificações e corpus IGEDUC | Em andamento avançado — edital atualizado de 17/09/2026 conferido; matriz 59/59 preservada; 7 cadernos/450 questões e 7 gabaritos documentados |
 | Inventário global | Em andamento — baseline GitHub: 8 manifestos / 7.753 questões; produção sem PII ainda não exportada |
-| Dossiê e alocação final | Pendente |
+| Dossiê e alocação final | Em andamento — corpus e perfil editorial documentados; alocação final ainda não fechada |
 | Aulas | 0/59 |
-| Questões validadas | 0/1.000 |
+| Questões validadas | 0/1.000 — 40 produzidas em calibração e ainda PENDENTE |
 | Auditorias globais | Pendente |
 | Manifesto final | Pendente |
 | Ensaio transacional | Pendente — correção de colisão de `question_sources` e testes de integração já versionados, ainda não executados contra PostgreSQL |
