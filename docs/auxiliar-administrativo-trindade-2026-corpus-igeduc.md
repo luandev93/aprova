@@ -285,9 +285,117 @@ Evidências novas aderentes a lacunas da matriz de Trindade:
 
 Conteúdo específico da regulamentação veterinária não deve ser transportado para o curso de Trindade.
 
+### 2.10 Município de Tuparetama/PE — Auxiliar Administrativo — Edital 001/2023
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/3/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/3/anexos/30dbb9604b9a9a250752deb0a3fa36a767229.pdf
+
+Gabarito definitivo:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/3/anexos/HgOtltFmSvyIkrRguvX2LGihBYBJP2dilY5hd15j.pdf
+
+Estrutura observada:
+- 100 itens em formato V/F;
+- 70 itens de conhecimentos específicos e 30 de conhecimentos gerais;
+- proposições compactas, com falsidade construída por absolutização, troca de função e generalização indevida;
+- utilidade elevada para calibrar Auxiliar Administrativo por identidade de cargo.
+
+Evidência que fecha lacuna da matriz:
+- AUX-INF-11: Q33 — Microsoft PowerPoint; o item contrapõe a finalidade de apresentação à execução de cálculos/análise por fórmulas, típica de planilhas.
+
+### 2.11 Município de São José do Campestre/RN — Agente Administrativo — Edital 001/2025
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/126/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/126/anexos/64fbef56-9121-4e53-88f5-1f0246878653.pdf
+
+Gabarito definitivo:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/126/anexos/987792af-b28f-4bea-a175-44fadb74fd8f.pdf
+
+Estrutura observada:
+- 40 questões de quatro alternativas;
+- situações funcionais curtas e aplicação direta de conceitos administrativos;
+- forte proximidade com o núcleo profissional de Auxiliar Administrativo.
+
+Evidência que fecha lacuna da matriz:
+- AUX-CP-04: Q29 — requerimento como instrumento formal para solicitar providência ou direito à autoridade competente.
+
+### 2.12 Município de Serraria/PB — Agente Administrativo — Edital 001/2025
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/133/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/133/anexos/3ab7ce4f-96ac-4771-94c2-a86e590f4e8d.pdf
+
+Gabarito definitivo:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/133/anexos/62be8fd6-fc55-4be8-bd07-6cbed8462c90.pdf
+
+Estrutura observada:
+- 40 questões de quatro alternativas;
+- enunciados contextualizados em repartição pública, seguidos de alternativas conceituais curtas;
+- alta incidência de situações de arquivo, patrimônio, atendimento, organização e Direito Administrativo.
+
+Evidências que fecham lacunas da matriz:
+- AUX-DA-01: Q14 — deveres do agente/servidor, cumprimento de ordem legal e limite diante de ordem manifestamente ilegal;
+- AUX-DA-03: Q16 — controle, registro, conservação e uso correto do patrimônio público.
+
+### 2.13 Corpus suplementar para lacunas temáticas
+
+O corpus principal de calibração continua priorizando cargos administrativos de nível médio. Para tópicos em que os 12 cadernos principais não forneceram incidência direta suficiente, foram consultados cadernos IGEDUC especializados. Eles servem para comprovar forma de cobrança do tópico, **não** para elevar artificialmente a dificuldade do curso.
+
+#### Serraria/PB — Professor Fundamental II — Português — 2026
+
+Caderno:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/133/anexos/e6061c46-aa70-42ba-bddb-9661dbdd8486.pdf
+
+Evidência:
+- AUX-POR-03: Q27 — coerência como construção global integrada de sentido e articulação lógica/progressiva das ideias; o mesmo item também distingue mecanismos de coesão.
+
+#### Câmara Municipal de Bezerros/PE — Técnico de Controle Interno — 2025
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/104/
+
+Caderno:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/104/anexos/643a01cb-1965-4753-962b-542426a3f30f.pdf
+
+Gabarito definitivo:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/104/anexos/84f5d936-0849-49cb-ae33-e8f86d4be30d.pdf
+
+Evidência:
+- AUX-DA-14: Q9 — controle externo exercido pelo Poder Legislativo com auxílio do Tribunal de Contas, diretamente aderente ao tópico de competências/natureza do Tribunal de Contas.
+
+#### Câmara Municipal de Bezerros/PE — Analista Jurídico — 2025
+
+Caderno:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/104/anexos/aa67d68c-6534-4f34-9f54-313b10cea82c.pdf
+
+Evidência:
+- AUX-DA-12: Q24 — responsabilidade civil do Estado em situação de omissão específica, com dano e nexo causal.
+
+#### Câmara de Araripina/PE — Analista Jurídico — 2024
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/76/
+
+Caderno:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/76/anexos/KedxTagn7ugYVYG5JvkHXcAHU0JOPYjksJG7vaMD.pdf
+
+Gabarito definitivo do turno:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/76/anexos/zzv4o9VcyemiI4N0LZQ3fVzJzIw7CpXENu0c9ktd.pdf
+
+Evidências:
+- AUX-DA-11: Q47 — revisão/anulação de atos e limite temporal à autotutela, útil para prescrição/decadência administrativa; a regra final do curso deve ser fechada pela Lei nº 9.784/1999 vigente;
+- AUX-DA-12: Q13 — responsabilidade civil objetiva do Estado e ação regressiva, como reforço documental.
+
 ## 3. Perfil editorial consolidado para questões originais APROVA
 
-A amostra de três cadernos revela variação real de formato ao longo do tempo. Para aproximar a experiência da IGEDUC sem copiar:
+O corpus administrativo e suplementar revela variação real de formato ao longo do tempo. Para aproximar a experiência da IGEDUC sem copiar:
 1. privilegiar enunciado claro e relativamente curto, mas usar casos de trabalho quando o tópico permitir;
 2. alternar pergunta direta, caso concreto, assertivas I–IV, associação e sequência V/F apresentada como alternativa;
 3. construir distratores por troca de competência, finalidade, etapa, exceção, atributo, prazo ou comando semelhante;
@@ -326,13 +434,14 @@ Regra editorial: explicitar o ambiente quando o comportamento variar por versão
 
 ## 6. Estado do corpus
 
-- provas/cadernos administrativos IGEDUC analisados: 9 (3 de Auxiliar Administrativo + 4 de Agente/Auxiliar Administrativo de nível médio + 2 de Assistente Administrativo);
-- questões históricas lidas: 560;
-- gabaritos definitivos/publicados conferidos: 9;
+- provas/cadernos administrativos IGEDUC analisados no corpus principal: **12** (Auxiliar, Assistente e Agente Administrativo de nível médio);
+- questões históricas do corpus principal lidas: **740**;
+- gabaritos definitivos/publicados correspondentes conferidos: **12**;
 - matriz vigente de Trindade reconferida: 59/59 tópicos;
-- corpus suficiente para iniciar amostra de calibração: SIM — 280 itens V/F e 170 questões de quatro alternativas, permitindo modelar tanto a lógica assertiva histórica quanto o formato objetivo mais recente;
-- corpus suficiente para afirmar frequência estatística completa da IGEDUC em todos os 59 tópicos: NÃO;
-- próximas ampliações: localizar mais provas IGEDUC de Assistente/Agente/Auxiliar de Administração de nível médio para preencher lacunas de Conhecimentos Profissionais e tópicos jurídicos ainda sem incidência direta nas três provas.
+- composição do corpus principal: **380 itens V/F + 300 questões de quatro alternativas + 60 questões de cinco alternativas**;
+- corpus suficiente para iniciar e ampliar a calibração: **SIM**;
+- corpus suficiente para afirmar frequência estatística completa da IGEDUC em todos os 59 tópicos: **NÃO**; presença documental por tópico não será convertida em frequência sem amostra adequada;
+- próximas ampliações serão dirigidas por necessidade editorial, não para forçar uma frequência estatística inexistente.
 
 
 ## 7. Cobertura documental por tópico
@@ -341,13 +450,9 @@ O `plan.json` agora registra somente evidências **explicitamente mapeadas** nes
 
 Estado em 22/09/2026:
 - tópicos oficiais: **59**;
-- tópicos com pelo menos uma referência IGEDUC documental registrada: **51**;
-- tópicos ainda sem referência direta registrada: **8**.
+- tópicos com pelo menos uma referência IGEDUC documental registrada: **59**;
+- tópicos ainda sem referência documental registrada: **0**.
 
-Os 8 pendentes são:
-- Português: AUX-POR-03;
-- Informática: AUX-INF-11;
-- Conhecimentos Profissionais: AUX-CP-04;
-- Direito Administrativo: AUX-DA-01, AUX-DA-03, AUX-DA-11, AUX-DA-12, AUX-DA-14.
+As últimas oito lacunas foram fechadas por Tuparetama/PE, São José do Campestre/RN, Serraria/PB e pelo corpus suplementar jurídico/Português acima. Nos tópicos apoiados por cargo especializado, a evidência serve apenas para forma de cobrança; dificuldade e contexto continuam calibrados pelo corpus administrativo de nível médio.
 
-A ausência de referência direta na amostra não significa baixa incidência da banca. Significa apenas que ainda não foi documentado um item aderente no corpus classificado. Não converter esse estado em estatística de frequência.
+Ter 59/59 tópicos com ao menos uma referência documental **não** significa que a banca cobre todos com a mesma frequência. O fechamento é de cobertura documental, não de incidência estatística.
