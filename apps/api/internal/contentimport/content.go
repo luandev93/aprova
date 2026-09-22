@@ -306,7 +306,7 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 	err = tx.QueryRow(ctx, `SELECT id, module_id, is_published FROM courses WHERE slug = $1`, payload.Course.Slug).Scan(&existing, &existingModuleID, &existingIsPublished)
 	if err == nil {
 		if !replace {
-			return Stats{}, fmt.Errorf("course slug %q already exists; rerun with --replace to replace it", payload.Course.Slug)
+			return Stats{}, fmt.Errorf("course slug %q already exists; refusing non-additive import", payload.Course.Slug)
 		}
 		replacingExisting = true
 		if _, err := tx.Exec(ctx, `DELETE FROM courses WHERE id = $1`, existing); err != nil {
