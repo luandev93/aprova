@@ -320,14 +320,14 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Tema da apresentação.",
-            "is_correct": true
+            "body": "Filtro de dados.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Filtro de dados.",
-            "is_correct": false
+            "body": "Tema da apresentação.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -417,8 +417,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Layout/tema para padronização, transições entre slides e animações nos objetos.",
-            "is_correct": true
+            "body": "Somente Salvar Como, pois ele aplica automaticamente todos esses efeitos.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -441,8 +441,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Somente Salvar Como, pois ele aplica automaticamente todos esses efeitos.",
-            "is_correct": false
+            "body": "Layout/tema para padronização, transições entre slides e animações nos objetos.",
+            "is_correct": true
           }
         ],
         "explanation": "Layout/tema organiza e padroniza o visual; transições atuam entre slides; animações controlam efeitos em objetos.",
