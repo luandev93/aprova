@@ -207,3 +207,23 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - edital/retificação, matriz, perfil de estilo, evidência por tópico e fontes primárias de Direito/Informática estão documentados;
 - Fase 1 passa a **CONCLUÍDA PARA PRODUÇÃO EDITORIAL**;
 - corpus pode ser ampliado oportunisticamente, sem reabrir o gate, se surgir prova administrativa IGEDUC mais aderente.
+
+
+### Lote F1.3 — corpus direto ampliado
+- adicionadas duas provas de alta aderência: Auxiliar Administrativo do Município de Tuparetama/PE (100 itens V/F) e Assistente Administrativo da Câmara de Abreu e Lima/PE (100 itens V/F);
+- corpus administrativo IGEDUC: **9 cadernos, 650 questões e 9 gabaritos**;
+- composição: 480 itens V/F + 170 questões de quatro alternativas;
+- o material reforça poderes administrativos, princípios, Lei 14.133, Windows, navegadores, Word/atalhos, redação oficial, reuniões e tópicos de Português;
+- nenhuma questão histórica foi copiada para o banco novo.
+
+### Lote F3.1 — simulado de calibração 50 questões
+- produzido lote original no mesmo quantitativo da prova: 10 Português + 10 Informática + 15 Conhecimentos Profissionais + 15 Direito Administrativo;
+- 50 questões, 250 alternativas, todas ainda `PENDENTE`;
+- gabarito: A/B/C/D/E = 10/10/10/10/10;
+- dificuldade: 15 fácil, 20 média, 15 difícil = 30/40/30;
+- 0 duplicatas internas;
+- comparação automática contra 8.179 questões versionadas: 0 coincidências exatas e 0 candidatos lexicais com Jaccard >= 0,55;
+- fundamentos jurídicos sensíveis reconferidos em fontes oficiais;
+- auditoria registrada em `docs/auxiliar-administrativo-trindade-2026-calibracao-001-auditoria.md`;
+- lote não importável e não contabilizado como questão validada globalmente;
+- produção: não alterada.
