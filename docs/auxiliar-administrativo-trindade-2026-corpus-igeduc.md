@@ -535,3 +535,25 @@ Estado em 22/09/2026:
 As últimas oito lacunas foram fechadas por Tuparetama/PE, São José do Campestre/RN, Serraria/PB e pelo corpus suplementar jurídico/Português; o caderno de Assistente Administrativo da Policlínica de Paulo Afonso/BA reforçou diretamente Coerência textual, PowerPoint e Agentes públicos em cargo administrativo de nível médio. Nos tópicos apoiados por cargo especializado, a evidência serve apenas para forma de cobrança; dificuldade e contexto continuam calibrados pelo corpus administrativo de nível médio.
 
 Ter 59/59 tópicos com ao menos uma referência documental **não** significa que a banca cobre todos com a mesma frequência. O fechamento é de cobertura documental, não de incidência estatística.
+
+
+## 7. Cobertura documental da matriz
+
+Após a expansão do corpus e o mapeamento de referências:
+- tópicos oficiais: **59**;
+- com evidência direta IGEDUC documentada: **58**;
+- com evidência adjacente documentada: **1** — `AUX-CP-14` (planilhas e controles administrativos);
+- sem qualquer evidência documentada: **0**.
+
+A distinção entre evidência direta e adjacente é intencional. Para `AUX-CP-14`, há cobrança de Excel/planilhas em cadernos administrativos, mas a amostra disponível não sustenta afirmar incidência forte do tópico completo de “elaboração e atualização de planilhas e controles administrativos” como bloco profissional autônomo.
+
+### Conclusão da Fase 1 documental
+
+A reconstrução documental necessária para iniciar produção controlada está concluída:
+1. página oficial e edital atualizado de 17/09/2026 conferidos;
+2. matriz de 59 tópicos reconfirmada;
+3. corpus IGEDUC com cadernos e gabaritos montado;
+4. estilo e incidências documentados sem inventar frequência;
+5. fontes primárias de Direito Administrativo e Informática registradas.
+
+O corpus pode continuar sendo ampliado durante a produção, mas a Fase 1 deixa de ser bloqueadora.
