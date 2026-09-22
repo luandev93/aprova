@@ -1,0 +1,517 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-04",
+    "topic": "Conceitos básicos de hardware e software",
+    "position": 4,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 10,
+    "produced_in_this_file": 10
+  },
+  "lesson": {
+    "title": "Aula 04 — Conceitos básicos de hardware e software",
+    "objective": "Distinguir componentes físicos, tipos de software e funções básicas de CPU, memória, armazenamento, sistema operacional, aplicativos, drivers e firmware.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 04 — Conceitos básicos de hardware e software\n\n## 1. Hardware\nHardware é a parte física do sistema:\n- processador;\n- memória RAM;\n- SSD/HDD;\n- placa-mãe;\n- teclado, mouse, monitor e impressora.\n\n## 2. Software\nSoftware corresponde a programas, instruções e dados executáveis pelo computador.\n\nDuas categorias úteis:\n- **software de sistema:** sistema operacional, drivers e utilitários;\n- **software aplicativo:** Word, Excel, navegadores, sistemas administrativos etc.\n\n## 3. CPU\nA unidade central de processamento executa instruções e operações lógicas/aritméticas.\n\n## 4. Memória RAM\nÉ memória de trabalho:\n- rápida;\n- usada por programas em execução;\n- volátil: seu conteúdo não é preservado após desligamento.\n\n## 5. Armazenamento\nSSD e HDD guardam sistema operacional, aplicativos e arquivos de forma não volátil.\n\n## 6. Sistema operacional\nGerencia recursos de hardware e oferece serviços para aplicativos e usuário.\n\n## 7. Driver\nÉ software que possibilita a comunicação adequada entre sistema operacional e determinados dispositivos.\n\n## 8. Firmware\nÉ software de baixo nível associado ao controle do dispositivo, normalmente armazenado em memória não volátil.\n\n## 9. Armadilhas de prova\n- RAM não é sinônimo de espaço em disco;\n- SSD/HDD não executam instruções como a CPU;\n- sistema operacional não é hardware;\n- periférico externo não é necessariamente entrada;\n- falha de aplicativo não prova, sozinha, defeito físico.",
+    "primary_sources": [
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/windows/experience/compatibility/windows-11-system-requirements",
+        "scope": "CPU e RAM como requisitos de hardware do Windows 11"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 10,
+      "current_batch": 10,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-HWSW-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "classificação básica",
+        "statement": "Assinale a alternativa que apresenta apenas componentes de hardware.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Processador, memória RAM e SSD.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Windows, Excel e processador.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Teclado, navegador e planilha eletrônica.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Word, monitor e scanner.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Linux, mouse e impressora.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Hardware corresponde aos componentes físicos do sistema. Processador, RAM e SSD são componentes físicos; Windows, Linux, Word, Excel e navegadores são softwares.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q89/Q100 — armazenamento e processador"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-HWSW-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "função de componente",
+        "statement": "Em um computador, qual componente executa instruções de programas e realiza operações aritméticas e lógicas?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Monitor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Processador (CPU).",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Impressora.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "SSD.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Mouse.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A CPU executa instruções e realiza operações lógicas e aritméticas. O SSD armazena dados; monitor, impressora e mouse são periféricos com outras funções.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q100 — função do processador"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-HWSW-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "memória e armazenamento",
+        "statement": "Qual afirmação diferencia corretamente RAM e armazenamento permanente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "A RAM preserva os dados sem energia, enquanto SSD e HDD perdem seu conteúdo ao desligar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "RAM e SSD são ambos voláteis e perdem todos os dados ao desligar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "A RAM é memória de trabalho volátil; SSD e HDD armazenam dados de forma não volátil.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "O HDD executa instruções e a RAM apenas exibe imagens.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "SSD e HDD existem apenas para aumentar a velocidade da internet.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A RAM é usada como memória de trabalho e é volátil; SSD e HDD mantêm dados mesmo sem alimentação. A principal armadilha é confundir memória de trabalho com armazenamento.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q89 — HDD"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-HWSW-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "situação de desempenho",
+        "statement": "Um computador possui pouco espaço livre no disco, mas também apresenta lentidão ao manter muitas aplicações abertas simultaneamente. Qual análise é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "A falta de espaço e a lentidão apontam necessariamente para defeito no monitor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "A troca do teclado resolverá ambos os sintomas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "O problema é obrigatoriamente causado pela impressora padrão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "A capacidade de armazenamento e a quantidade de RAM são recursos distintos; ambos podem afetar o uso, mas por razões diferentes.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "RAM e armazenamento são exatamente o mesmo recurso, apenas com nomes diferentes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Armazenamento guarda arquivos e programas de modo persistente; RAM sustenta dados em uso pelos processos. Pouco espaço em disco e pressão de memória podem coexistir, mas não são o mesmo problema.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 — hardware e software"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-HWSW-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "software de sistema x aplicativo",
+        "statement": "Assinale a alternativa que classifica corretamente os elementos apresentados.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Windows: aplicativo; Word: sistema operacional; SSD: software.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Windows: firmware; Excel: periférico; RAM: aplicativo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Windows: sistema operacional; Word: aplicativo; SSD: hardware de armazenamento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Windows: hardware; Word: driver; SSD: sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Windows: navegador; Word: sistema operacional; SSD: memória volátil.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Windows é sistema operacional, Word é software aplicativo e SSD é hardware de armazenamento. A questão exige distinguir categorias que convivem no mesmo ambiente computacional.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 — hardware e software"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-HWSW-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "papel do sistema operacional",
+        "statement": "Qual função está diretamente associada ao sistema operacional?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Gerenciar recursos de hardware, executar aplicativos e fornecer serviços básicos ao usuário e aos programas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Substituir fisicamente a memória RAM quando ela se esgota.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Converter qualquer arquivo em PDF independentemente do aplicativo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Aumentar fisicamente a capacidade do SSD por software.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Funcion ar exclusivamente como editor de textos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O sistema operacional gerencia recursos do computador e fornece ambiente para execução de aplicativos. Ele não altera fisicamente a capacidade de hardware nem se limita a uma única aplicação.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 — hardware e software"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-HWSW-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "driver de dispositivo",
+        "statement": "Ao conectar uma impressora, o sistema precisa de um componente de software que permita a comunicação adequada entre o sistema operacional e o dispositivo. Esse componente é, tipicamente:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "um arquivo PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "um driver de dispositivo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "uma planilha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "um cache de navegador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "um antivírus.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Drivers fazem a mediação entre o sistema operacional e determinados componentes/periféricos. Não devem ser confundidos com aplicativos de produtividade ou arquivos de usuário.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 — hardware e software"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-HWSW-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas conceituais",
+        "statement": "Analise:\nI. Software corresponde a programas e instruções executadas pelo computador.\nII. Firmware é software armazenado em memória não volátil e associado ao controle de dispositivos.\nIII. Todo componente físico conectado externamente é necessariamente um dispositivo de entrada.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas III está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa porque periféricos externos podem ser de entrada, saída ou ambos — por exemplo, um monitor comum é saída e uma impressora é saída.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 — hardware e software"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-HWSW-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um computador inicializa normalmente, mas um aplicativo específico deixou de funcionar após atualização. Outros programas continuam operando e o hardware é reconhecido pelo sistema. Qual conclusão é mais prudente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "O defeito é necessariamente físico no processador.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "O SSD deixou obrigatoriamente de armazenar dados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "O problema pode estar no próprio software, em dependências ou compatibilidade, sem que isso prove falha física do equipamento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "A RAM deixou de ser volátil.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "O monitor está impedindo a execução do aplicativo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O fato de o sistema e outros aplicativos funcionarem não exclui totalmente falha de hardware, mas torna inadequado concluir automaticamente por defeito físico. Compatibilidade, instalação ou dependências do software são hipóteses plausíveis.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 — hardware e software"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-HWSW-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "relação entre recursos",
+        "statement": "Assinale a alternativa tecnicamente adequada sobre CPU, RAM e SSD/HDD.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "A CPU executa instruções; a RAM mantém temporariamente dados em uso; SSD/HDD preservam arquivos e programas de forma não volátil.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "A CPU armazena permanentemente todos os arquivos; a RAM executa as instruções; o SSD apenas exibe resultados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "A RAM substitui o sistema operacional; CPU e SSD são periféricos de saída.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "O SSD é volátil, enquanto a RAM mantém dados após desligamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "CPU, RAM e SSD são softwares de sistema.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa A descreve as funções básicas corretamente. As demais trocam funções ou classificam hardware como software.",
+        "topic_tags": [
+          "Conceitos básicos de hardware e software"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q89/Q100 — armazenamento e processador"
+        ],
+        "source_basis": []
+      }
+    ]
+  }
+}
