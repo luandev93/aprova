@@ -414,6 +414,64 @@ Evidências:
 - AUX-DA-11: Q47 — revisão/anulação de atos e limite temporal à autotutela, útil para prescrição/decadência administrativa; a regra final do curso deve ser fechada pela Lei nº 9.784/1999 vigente;
 - AUX-DA-12: Q13 — responsabilidade civil objetiva do Estado e ação regressiva, como reforço documental.
 
+### 2.8 Município de Tuparetama/PE — Auxiliar Administrativo — Edital 001/2023-2024
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/3/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/3/anexos/30dbb9604b9a9a250752deb0a3fa36a767229.pdf
+
+Gabarito definitivo:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/3/anexos/HgOtltFmSvyIkrRguvX2LGihBYBJP2dilY5hd15j.pdf
+
+Estrutura observada:
+- 100 itens em formato V/F;
+- 70 itens específicos e 30 gerais;
+- prova direta do mesmo cargo e nível de escolaridade do curso de Trindade;
+- forte presença de poderes administrativos, princípios, informática, redação oficial, reuniões e tomada de decisão;
+- padrão recorrente de item falso por absolutização (“sempre”, “sem qualquer limite”, “exclusivamente”) e inversão de finalidade.
+
+Evidências aderentes à matriz de Trindade:
+- AUX-CP-12: Q2, Q24 e Q40 — organização e produtividade de reuniões;
+- AUX-DA-08/AUX-DA-09: Q3, Q17, Q29, Q34, Q37, Q45, Q49 e Q56 — poder de polícia e poder discricionário;
+- AUX-DA-10: Q29, Q38, Q51 e Q52 — princípios e limites da atuação administrativa;
+- AUX-INF-08: Q7 e Q23 — navegadores e navegação;
+- AUX-INF-10: Q25, Q36 e Q44 — Windows;
+- AUX-INF-13: Q42 e Q48 — dispositivos de entrada/saída;
+- AUX-INF-11: Q33 — PowerPoint;
+- AUX-INF-09/AUX-INF-15: Q28 — atualização como prática de segurança contra malware;
+- AUX-CP-09: Q14, Q50 e Q53 — redação oficial;
+- AUX-POR-03/AUX-POR-04: Q73, Q80, Q83 e Q86 — coerência, referenciação e coesão;
+- AUX-POR-08: Q93, Q94 e Q97 — ortografia/hífen.
+
+### 2.9 Câmara Municipal de Abreu e Lima/PE — Assistente Administrativo — Edital 001/2024
+
+Página oficial:
+- https://igeduc.org.br/informacoes/57/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/57/anexos/isaLOhZ86AGnPTzUCHa83jUeFsKalm5IDYwZzAHW.pdf
+
+Gabarito definitivo:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/57/anexos/dc8mIDxYQE38xI3ea1VEQkB2vzhetyYydjwUTnNW.pdf
+
+Estrutura observada:
+- 100 itens em formato V/F;
+- 70 itens específicos e 30 gerais;
+- cargo administrativo de nível médio com forte aderência temática;
+- cobrança curta e conceitual, com erros criados por exceção indevida, generalização e troca de função de software/norma.
+
+Evidências aderentes à matriz de Trindade:
+- AUX-INF-10: Q17, Q33 e Q54 — Windows;
+- AUX-INF-08: Q19, Q22, Q28, Q47, Q56 e Q62 — navegadores;
+- AUX-INF-11: Q38 — PowerPoint;
+- AUX-INF-01/AUX-INF-07/AUX-INF-12: Q39, Q64 e Q70 — Word e atalhos;
+- AUX-DA-09: Q18 e Q35 — poderes administrativos;
+- AUX-DA-07: Q29, Q41, Q44, Q45, Q52 e Q61 — Lei 14.133/2021;
+- AUX-POR-03/AUX-POR-04: Q73, Q80, Q83 e Q86 — coerência, referenciação e coesão;
+- AUX-POR-08: Q93, Q94 e Q97 — ortografia/hífen.
+
 ## 3. Perfil editorial consolidado para questões originais APROVA
 
 O corpus administrativo e suplementar revela variação real de formato ao longo do tempo. Para aproximar a experiência da IGEDUC sem copiar:
