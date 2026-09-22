@@ -1,0 +1,895 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-13",
+    "topic": "Controle e organização de materiais e documentos utilizados no setor",
+    "position": 13,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 18,
+    "produced_in_this_file": 18
+  },
+  "lesson": {
+    "title": "Aula 13 — Controle de materiais e documentos do setor",
+    "objective": "Controlar materiais e documentos de uso interno com registros confiáveis, organização, identificação, reposição, versionamento e conferência periódica.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 13 — Controle e organização de materiais e documentos do setor\n\n## 1. Movimentação\nRegistre entradas, saídas, devoluções e ajustes conforme o procedimento.\n\n## 2. Saldo físico x registrado\nConferências periódicas ajudam a detectar divergências.\n\n## 3. Identificação\nItens semelhantes devem ter descrição/código suficientemente claros.\n\n## 4. Reposição\nConsidere consumo, estoque mínimo, criticidade e prazo de reposição.\n\n## 5. Validade\nQuando aplicável, monitore datas e organize o uso para reduzir perdas.\n\n## 6. Documentos de uso corrente\nModelos e formulários precisam de versão vigente claramente identificada.\n\n## 7. Rastreabilidade\nQuando o tipo de material exigir, registre lote, quantidade, data e destino.\n\n## 8. Perfil IGEDUC\nCRMV-BA 2025 fornece evidência de conferência, armazenamento e controle de materiais. O APROVA amplia para estoque, inventário, reposição e versionamento documental.",
+    "primary_sources": [],
+    "question_pool_policy": {
+      "target": 18,
+      "current_batch": 18,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-MAT-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "controle de saldo",
+        "statement": "Um setor controla papel A4, canetas e pastas. Qual prática melhora o controle?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "anotar somente quando faltar material.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar entradas e saídas e conferir periodicamente o saldo físico com o registrado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "registrar apenas compras.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar movimentações antigas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar estimativas sem conferência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Movimentações tempestivas e inventário periódico ajudam a detectar divergências.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "identificação",
+        "statement": "Materiais semelhantes, mas com especificações diferentes, devem:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ficar todos na mesma caixa sem rótulo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar o mesmo código.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ser diferenciados apenas pela memória dos servidores.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ter descrição genérica.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ser identificados de forma clara para evitar troca no uso ou na reposição.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Identificação correta reduz erro de separação e consumo.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "armazenamento",
+        "statement": "Documentos e materiais de uso frequente devem ser guardados:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "em local definido, acessível aos autorizados e organizado segundo critério conhecido pelo setor.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "em mesas aleatórias.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "em locais diferentes a cada semana.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "sem identificação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "em área aberta ao público.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Localização padronizada reduz tempo de procura e extravio.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "requisição",
+        "statement": "Ao retirar material do estoque interno quando o setor exige registro, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "retirar sem registro se for pouca quantidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "anotar apenas no fim do ano.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar material de outro setor sem informar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "registrar a saída conforme o procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar o saldo diretamente sem movimentação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A saída precisa refletir o consumo real.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "validade",
+        "statement": "Materiais com prazo de validade devem:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ser misturados sem data.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ter etiquetas removidas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ser acompanhados por data de validade e critério de uso que evite perdas, conforme o tipo de item.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ser usados apenas pela ordem de chegada, mesmo se outro vencer antes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ser descartados antes do vencimento sem necessidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle por validade reduz perdas e risco de uso inadequado.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "documentos de uso corrente",
+        "statement": "Modelos e formulários utilizados diariamente devem:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ser impressos em grande volume sem controle de versão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ser alterados por qualquer servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "misturar versões antigas e novas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ficar organizados e atualizados, com identificação da versão vigente.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ser guardados sem nome.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Versão vigente precisa ser facilmente identificável.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "estoque mínimo",
+        "statement": "O consumo médio de determinado item indica risco de falta antes da próxima compra. Uma medida adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar parâmetro de estoque mínimo/ponto de reposição definido pelo setor e iniciar reposição em tempo adequado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "aguardar zerar sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "comprar quantidade aleatória.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ocultar o consumo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "trocar o item sem autorização.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Planejamento de reposição deve considerar consumo e tempo de abastecimento.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "inventário",
+        "statement": "A planilha informa 25 unidades, mas a contagem física mostra 21. O correto é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "alterar a contagem física para 25.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar entradas antigas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ajustar o sistema sem investigar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar diferença pequena.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "investigar movimentações, registrar a divergência e ajustar somente pelo procedimento autorizado.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Divergência exige reconciliação entre registro e realidade.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "material danificado",
+        "statement": "Um lote de pastas chegou com parte danificada. Antes de registrar tudo como disponível, deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "considerar todo o lote utilizável.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "descartar sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "conferir quantidade e condição, separar a ocorrência e registrar apenas o que estiver conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar os itens danificados primeiro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar a nota fiscal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Quantidade recebida e condição precisam ser compatíveis com o registro.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "documento compartilhado",
+        "statement": "Uma planilha de controle é editada por várias pessoas e surgem sobrescritas. Qual melhoria é adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "permitir edição anônima.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "definir responsáveis/permissões e usar mecanismo de histórico ou controle de versão.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar várias cópias sem coordenação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar arquivos pessoais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Responsabilidade e versionamento reduzem conflito.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "organização física",
+        "statement": "Itens de alta frequência de uso devem, em regra:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ficar sempre no ponto mais distante.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ser misturados com itens raros.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ser colocados fora do local definido.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ser deixados sem identificação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ser posicionados de modo a facilitar acesso operacional, sem comprometer segurança e controle.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Organização física deve equilibrar acesso, segurança e controle.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "requisição interna",
+        "statement": "Uma unidade solicita 50 unidades, mas o estoque disponível é 30. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar saída de 50 mesmo entregando 30.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a disponibilidade real e seguir o fluxo de atendimento parcial/pendência ou reposição.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "informar saldo fictício.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "zerar o controle.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "entregar material diferente sem autorização.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Registro deve refletir o que realmente foi atendido.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "documento obsoleto",
+        "statement": "O setor encontra formulário antigo ainda sendo usado. A conduta adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "manter ambas sem identificação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar a antiga até acabar o papel.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar manualmente cada cópia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "retirar de circulação a versão obsoleta conforme o procedimento e disponibilizar a versão vigente.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar o problema.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Versões obsoletas geram dados inconsistentes e retrabalho.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "consumo anormal",
+        "statement": "O consumo mensal de um item triplicou sem justificativa aparente. O controle deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "sinalizar a variação e verificar registros, uso e possíveis erros antes de concluir por desperdício.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "bloquear todo consumo automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "acusar responsável sem análise.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar números para a média.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar a variação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Anomalia exige investigação baseada em dados.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "priorização de reposição",
+        "statement": "Dois materiais estão abaixo do mínimo, mas apenas um é crítico para continuidade do serviço e tem prazo longo de reposição. Qual decisão é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "comprar primeiro o item mais barato.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "seguir apenas ordem alfabética.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "priorizar a reposição considerando criticidade, saldo, consumo e lead time, sem abandonar o controle do outro item.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "comprar quantidades iguais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "esperar ambos zerarem.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Criticidade e tempo de reposição são critérios relevantes para priorização.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "rastreabilidade",
+        "statement": "Um item controlado por lote foi distribuído a vários setores. Qual registro melhora rastreabilidade?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "lote, quantidade, data e destino de cada saída, quando o procedimento exigir.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apenas o saldo final.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente o nome do item.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "cor da embalagem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "nome de quem criou a planilha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Rastreabilidade exige ligação entre lote e destino.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Controle de materiais depende de registros de entrada e saída.\nII. Divergência entre estoque físico e sistema deve ser investigada.\nIII. Formulários obsoletos podem permanecer em uso indefinidamente se ainda houver impressos.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa porque versão obsoleta pode gerar erro e deve seguir procedimento de retirada.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-MAT-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "O setor tem saldo divergente, material próximo do vencimento e formulário antigo misturado ao vigente. Qual ação é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "corrigir apenas o saldo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "separar os problemas, reconciliar o saldo, priorizar uso/gestão do item por validade e retirar o formulário obsoleto conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "descartar tudo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar o formulário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "comprar mais material antes de investigar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O caso exige tratar cada risco com controle específico.",
+        "topic_tags": [
+          "Controle e organização de materiais e documentos utilizados no setor"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — conferência, armazenamento e controle de materiais"
+        ],
+        "source_basis": []
+      }
+    ]
+  }
+}
