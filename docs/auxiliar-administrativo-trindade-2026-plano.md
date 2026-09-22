@@ -14,7 +14,7 @@ O usuário autorizou planejamento, execução editorial, desenvolvimento e escri
 - A branch padrão claude/aprova-gcp-infrastructure-5wia6r contém documentação antiga; não foi usada como base.
 - Último commit consultado da branch claude/aprova-app-structure-build-sjjy5p: cf961c2702ba4cf40ba85758d454b32ea1b6b039 (18/09).
 - Revisão ativa, digest da imagem e commit realmente servido pelo Cloud Run: NÃO VERIFICADOS diretamente nesta sessão. Reconferir antes de integrar/implantar; não confundir base informada com comprovação ao vivo.
-- Edital fornecido extraído: 4 disciplinas e 59 tópicos oficiais (9 + 15 + 20 + 15).
+- Edital vigente reconferido na página oficial do IGEDUC e na versão atualizada em 17/09/2026: 4 disciplinas e 59 tópicos oficiais (9 + 15 + 20 + 15), sem alteração da matriz. A primeira retificação alterou a distribuição de vagas de Auxiliar Administrativo para 19 AC + 2 PCD (21 no total).
 - Código do CLI e implementação do importador v3 inspecionados. Existem riscos específicos descritos abaixo.
 - Inventário integral do banco de produção: PENDENTE. Conteúdo no GitHub não prova que o acervo em produção é idêntico.
 - Questões produzidas nesta frente: 0. Questões validadas: 0. Aulas concluídas: 0.
@@ -26,7 +26,7 @@ Etapas de acompanhamento, com peso igual apenas como checklist (não como estima
 1. [x] Consolidar escopo, critérios editoriais e proteção de produção.
 2. [x] Confirmar acesso e criar branch isolada.
 3. [x] Extrair disciplinas, pesos e 59 tópicos do edital fornecido.
-4. [ ] Conferir retificações oficiais e corpus IGEDUC.
+4. [ ] Conferir retificações oficiais e corpus IGEDUC. **Em andamento:** edital atualizado de 17/09/2026 conferido; corpus inicial com 3 provas de Auxiliar Administrativo, 190 questões e 3 gabaritos documentado em `docs/auxiliar-administrativo-trindade-2026-corpus-igeduc.md`.
 5. [ ] Inventariar acervo global e dependências técnicas.
 6. [ ] Fechar alocação por tópico e dossiê de incidência.
 7. [ ] Concluir aulas e produção de questões.
@@ -38,7 +38,7 @@ Checklist inicial: 3/10 etapas. Banco validado: 0/1.000 mínimo. Cobertura didá
 Atualizar este arquivo e os relatórios a cada lote/commit; registrar produzido, revisado, bloqueado e aprovado separadamente. Não apresentar 30% do checklist como 30% do curso pronto.
 
 ## Matriz e metas
-Fonte: edital anexado, páginas impressas/PDF 10 (pontuação), 48 (requisito), 50 (gerais), 68 (específicos). Requisito: Ensino Médio completo na posse. Quadro de vagas: 21 vagas (20 AC + 1 PCD), 30 horas semanais, remuneração R$ 1.621,00 no documento fornecido. Confirmar eventuais retificações antes de divulgação.
+Fonte de trabalho inicial: edital anexado. Fonte vigente reconferida: edital IGEDUC atualizado em 17/09/2026. Requisito: Ensino Médio completo na posse. Quadro de vagas vigente: 21 vagas (19 AC + 2 PCD), 30 horas semanais, remuneração R$ 1.621,00. A matriz de conteúdo permanece 9 + 15 + 20 + 15 = 59 tópicos.
 
 | Disciplina | Prova | Pontos por questão | Total | Tópicos | Meta bruta inicial |
 |---|---:|---:|---:|---:|---:|
@@ -124,3 +124,16 @@ Commits pequenos: plano → matriz → evidências → aulas/lotes por disciplin
 ## Critérios finais de pronto
 59/59 tópicos cobertos didaticamente; >=1.000 questões únicas e aprovadas; 5 alternativas por item; comentários úteis; normas e fontes verificadas; diversidade cognitiva; auditoria global aprovada; manifesto consistente; testes de preservação aprovados; backup restaurável e rollback específico. Quantidade bruta não encerra trabalho.
 Publicação é marco separado. Relatório final deve listar branch/base/commits, disciplinas/tópicos/aulas/questões/alternativas, origens, dificuldade, gabaritos, duplicidades, retificações, fontes, testes executados/pulados, migration/importação/deploy e pendências reais.
+
+
+## Log de execução — 22/09/2026
+
+### Lote F1.1 — retificação e corpus inicial
+- página oficial de Trindade e edital consolidado de 17/09/2026 reconferidos;
+- primeira retificação identificada e correção de vagas registrada: 19 AC + 2 PCD;
+- 59/59 tópicos oficiais reconfirmados sem alteração;
+- três provas de Auxiliar Administrativo fornecidas pelo usuário confrontadas com as páginas oficiais do IGEDUC: Belo Jardim/PE, Parnamirim/PE e AESGA/Garanhuns;
+- 190 questões históricas e três gabaritos publicados/definitivos analisados;
+- padrões de linguagem, formato, distratores e incidências aderentes à matriz registrados no dossiê;
+- produção APROVA permanece em 0 questões e 0/59 aulas: este lote foi documental, sem inflar progresso editorial;
+- banco de produção: não acessado nem alterado; migration/importação/publicação/deploy: não executados.
