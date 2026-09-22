@@ -110,3 +110,18 @@ Nunca versione a `DATABASE_URL` nem qualquer segredo.
 O schema v3 depende da taxonomia e proveniência criadas pelas migrations correspondentes (`curriculum_topics`, `question_sources`, `lesson_topics`, `question_topics` e colunas editoriais de `questions`). Antes de importar, confirme a versão real de produção e `dirty = false`.
 
 O Postgres de produção permanece privado. Gerar ou validar um manifesto não significa importá-lo; importar não significa publicar. Novos cursos devem entrar com `is_published: false` e só podem ser liberados após revisão editorial e autorização expressa.
+
+
+## Segurança de `question_sources`
+
+O schema v3 identifica uma fonte por `source_type + question_ref + source_url` (com valores nulos tratados como vazios pelo índice). O importador não deve alterar metadados de uma fonte já usada por outro curso.
+
+Comportamento seguro:
+- fonte identificada ainda inexistente: cria a linha;
+- fonte identificada já existente e com metadados equivalentes: reutiliza o mesmo `source_id`;
+- fonte identificada já existente com metadados divergentes: aborta a importação e preserva a linha anterior;
+- `INEDITA_APROVA_VALIDADA` sem `question_ref` e `source_url`: reutiliza a identidade autoral compartilhada sem atualizar metadados antigos.
+
+A última regra mantém compatibilidade com manifests históricos que armazenavam notas editoriais diferentes em objetos autorais sem referência/URL. O índice atual não consegue representar essas notas por questão; portanto, elas não podem ser promovidas silenciosamente a metadado global da fonte compartilhada.
+
+Não invente `question_ref` ou `source_url` apenas para evitar colisão.
