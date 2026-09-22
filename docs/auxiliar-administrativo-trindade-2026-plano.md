@@ -17,7 +17,7 @@ O usuário autorizou planejamento, execução editorial, desenvolvimento e escri
 - Edital vigente reconferido na página oficial do IGEDUC e na versão atualizada em 17/09/2026: 4 disciplinas e 59 tópicos oficiais (9 + 15 + 20 + 15), sem alteração da matriz. A primeira retificação alterou a distribuição de vagas de Auxiliar Administrativo para 19 AC + 2 PCD (21 no total).
 - Código do CLI e implementação do importador v3 inspecionados. Existem riscos específicos descritos abaixo.
 - Inventário integral do banco de produção: PENDENTE. O GitHub/staging já foi inventariado, mas não prova que o acervo em produção é idêntico.
-- Questões produzidas nesta frente: **290** = 50 de calibração + **240 questões tópicas de Português**. Todas permanecem PENDENTE; questões globalmente validadas: **0/1.000**. As 9 unidades de Português possuem aula e meta bruta atingida, mas ainda não contam como aulas globalmente concluídas.
+- Questões produzidas nesta frente: **324** = 50 de calibração + **240 questões tópicas de Português** + **34 questões tópicas de Informática**. Todas permanecem PENDENTE; questões globalmente validadas: **0/1.000**. Há **12/59 tópicos com aula em rascunho**: Português 9/9 e Informática 3/15.
 - Migration, importação, publicação e deploy: NÃO EXECUTADOS.
 
 ## Progresso verificável
@@ -34,7 +34,7 @@ Etapas de acompanhamento, com peso igual apenas como checklist (não como estima
 9. [ ] Aprovar ensaio transacional e pacote de implantação.
 10. [ ] Implantar após autorização e confirmar funcionamento.
 
-Checklist estrutural: 4 etapas concluídas; Fase 1 concluída para produção editorial, Fase 2 permanece aberta no baseline real de produção, Fase 3 possui calibração de 50 questões e a Fase 4 já completou a produção bruta de Português. Banco validado: 0/1.000 mínimo. Produzidas: 290 PENDENTE. Cobertura com aula produzida: **9/59 tópicos**; cobertura globalmente concluída continua 0/59 até auditoria final.
+Checklist estrutural: 4 etapas concluídas; Fase 1 concluída para produção editorial, Fase 2 permanece aberta no baseline real de produção, Fase 3 possui calibração de 50 questões e a Fase 4 completou Português e iniciou Informática sob gate editorial sênior. Banco validado: 0/1.000 mínimo. Produzidas: **324 PENDENTE**. Cobertura com aula produzida: **12/59 tópicos**; cobertura globalmente concluída continua 0/59 até auditoria final.
 Atualizar este arquivo e os relatórios a cada lote/commit; registrar produzido, revisado, bloqueado e aprovado separadamente. Não apresentar 30% do checklist como 30% do curso pronto.
 
 ## Matriz e metas
@@ -370,3 +370,41 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - somatório das questões tópicas: 18 + 42 + 22 + 24 + 26 + 28 + 28 + 28 + 24 = **240**;
 - todas continuam `PENDENTE`; nenhuma foi promovida a VALIDADA sem baseline real de produção;
 - banco de produção, migrations, importação, publicação e deploy: **zero alterações**.
+
+
+## Gate editorial sênior
+A partir do marco de Português completo, a produção e a revisão retroativa passam a obedecer ao documento `docs/auxiliar-administrativo-trindade-2026-gate-editorial-senior.md`.
+
+Regras principais:
+- eliminar distratores caricaturais, sobretudo em itens médios e difíceis;
+- exigir pelo menos dois distratores plausíveis à primeira leitura em itens médios/difíceis;
+- dificuldade por operação cognitiva, não por tamanho;
+- comentários médios/difíceis devem explicar a armadilha central;
+- variar formato de enunciado;
+- usar fonte primária quando a resposta depender de versão de software ou norma.
+
+Retificação retroativa iniciada em AUX-POR-05 e AUX-POR-06: itens com alternativas excessivamente fáceis foram reescritos sem alterar a contagem do banco.
+
+### Lote F4.10 — AUX-INF-01 Aplicativos de edição de texto
+- **16/16 questões** e aula produzidas;
+- dificuldade: **5 fácil / 6 média / 5 difícil**;
+- gabarito: **A3/B3/C4/D3/E3**;
+- 16 formatos/abordagens editoriais registrados, sem prompt duplicado;
+- base: Parnamirim/PE 2025 + Belo Jardim/PE 2023 + Microsoft Support;
+- status: PENDENTE.
+
+### Lote F4.11 — AUX-INF-02 Armazenamento em nuvem
+- **8/8 questões** e aula produzidas;
+- dificuldade: **2 fácil / 3 média / 3 difícil**;
+- foco em sincronização, Arquivos Sob Demanda, permissões e Histórico de versões;
+- base técnica: Microsoft Support;
+- status: PENDENTE.
+
+### Lote F4.12 — AUX-INF-03 Backup de dados
+- **10/10 questões** e aula produzidas;
+- dificuldade: **3 fácil / 4 média / 3 difícil**;
+- gabarito: **A2/B2/C2/D2/E2**;
+- base: Parnamirim/PE 2025 Q20, NIST e CISA;
+- status: PENDENTE.
+
+Produção acumulada: **324 questões** = 50 calibração + 240 Português + 34 Informática. PostgreSQL de produção continua intocado.
