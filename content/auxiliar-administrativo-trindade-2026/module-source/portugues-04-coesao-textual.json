@@ -115,28 +115,28 @@
         "options": [
           {
             "position": 1,
-            "body": "à revisão do formulário.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "aos erros de preenchimento.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "à equipe.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "ao preenchimento anterior.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "ao resultado estatístico.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "à revisão do formulário.",
+            "is_correct": true
           }
         ],
         "explanation": "A expressão retoma a ação anterior, “revisou o formulário”, evitando repetição e mantendo a ligação entre as frases.",
@@ -740,18 +740,18 @@
           },
           {
             "position": 3,
-            "body": "Se o anexo estiver ausente, o setor registrará a pendência antes do encaminhamento.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "Se o anexo estiver ausente, a ausência comprova que ele está presente.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "Se o anexo estiver ausente, contudo, logo, porque.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se o anexo estiver ausente, o setor registrará a pendência antes do encaminhamento.",
+            "is_correct": true
           }
         ],
         "explanation": "A alternativa C estabelece condição (“se”) e consequência administrativa compatível, com estrutura sintática clara.",
@@ -986,18 +986,18 @@
           },
           {
             "position": 3,
-            "body": "O protocolo encaminhou o pedido à comissão; ela registrou a decisão no sistema.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "João entregou a Pedro seu documento e saiu.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "A diretora avisou à coordenadora que seu relatório seria revisto.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O protocolo encaminhou o pedido à comissão; ela registrou a decisão no sistema.",
+            "is_correct": true
           }
         ],
         "explanation": "Em C, “ela” retoma de forma clara “a comissão”, único referente feminino singular compatível. Nas demais, o possessivo pode referir-se a mais de uma pessoa.",
