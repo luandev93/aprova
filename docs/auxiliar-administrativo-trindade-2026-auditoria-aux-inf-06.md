@@ -15,7 +15,7 @@ Status: **RASCUNHO_COMPLETO_PENDENTE_AUDITORIA / 18 questões PENDENTES**.
 - cinco alternativas distintas: **18/18**;
 - exatamente uma correta: **18/18**;
 - dificuldade: **5 fácil / 7 média / 6 difícil**;
-- gabarito final: **A4/B4/C3/D4/E3**;
+- gabarito final após balanceamento agregado: **A4/B3/C3/D4/E4**;
 - prompts duplicados internos: **0**;
 - cobertura: fórmulas, referências relativas/absolutas/mistas, funções condicionais, filtros, classificação multinível e gráficos;
 - duas chaves foram redistribuídas para reduzir viés de posição sem alterar conteúdo.
