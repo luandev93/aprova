@@ -6,9 +6,9 @@ Lote: `AUX-CAL-001`.
 
 ## Objetivo
 
-Validar um lote pequeno antes da produção em escala. A amostra foi construída para reproduzir o **perfil de cobrança** observado no corpus IGEDUC — extensão, linguagem, contexto de repartição, combinação de assertivas, julgamento lógico, situações-problema e distratores — sem copiar enunciados, alternativas ou raciocínios distintivos de questões oficiais.
+Validar um lote pequeno antes da produção em escala. A amostra reproduz o perfil de cobrança observado no corpus IGEDUC — linguagem, contexto de repartição, questões diretas, assertivas, julgamento lógico, situações-problema e distratores — sem copiar enunciados, alternativas ou combinações distintivas das provas históricas.
 
-Os arquivos são deliberadamente marcados com `importable: false` e todas as questões permanecem `PENDENTE`. Este lote não foi enviado ao PostgreSQL.
+Os arquivos permanecem com `importable: false` e as questões continuam `PENDENTE`. Nada deste lote foi enviado ao PostgreSQL.
 
 ## Arquivos
 
@@ -22,112 +22,143 @@ Os arquivos são deliberadamente marcados com `importable: false` e todas as que
 | Disciplina | Questões | Tópicos oficiais tocados |
 |---|---:|---:|
 | Língua Portuguesa | 10 | 9/9 |
-| Informática | 10 | 12/15 |
-| Conhecimentos Profissionais | 10 | 14/20 |
-| Direito Administrativo | 10 | 13/15 |
-| **Total** | **40** | **48/59** |
+| Informática | 10 | 15/15 |
+| Conhecimentos Profissionais | 15 | 20/20 |
+| Direito Administrativo | 15 | 15/15 |
+| **Total** | **50** | **59/59** |
 
-Tópicos ainda não tocados nesta amostra, sem significar ausência no curso final:
-- Informática: AUX-INF-08, AUX-INF-11, AUX-INF-14;
-- Conhecimentos Profissionais: AUX-CP-08, AUX-CP-09, AUX-CP-10, AUX-CP-11, AUX-CP-15, AUX-CP-17;
-- Direito Administrativo: AUX-DA-01, AUX-DA-03.
+A distribuição 10/10/15/15 replica a estrutura objetiva do edital. Alguns itens de Informática e Direito foram conscientemente ligados a mais de um tópico quando a operação cognitiva realmente cobre ambos; não foram usadas tags apenas para inflar cobertura.
 
 ## Integridade estrutural
 
 Resultado da auditoria automática:
-- 40/40 questões com exatamente cinco alternativas;
-- 40/40 com exatamente uma correta;
+- 50/50 questões com exatamente cinco alternativas;
+- 50/50 com exatamente uma correta;
 - posições A–E completas e sem duplicidade;
-- 40/40 com `review_status=PENDENTE`;
-- 40/40 com `source_type=INEDITA_APROVA_VALIDADA`;
+- 50/50 com explicação pedagógica;
+- 50/50 com tópico válido entre os 59 oficiais;
+- 50/50 com `review_status=PENDENTE`;
+- 50/50 com `source_type=INEDITA_APROVA_VALIDADA`;
 - zero enunciados duplicados dentro do lote;
-- zero alternativas duplicadas dentro da mesma questão.
+- zero alternativas duplicadas dentro da mesma questão;
+- zero falhas estruturais encontradas.
 
 ## Distribuição de dificuldade
 
-- Fácil: 12/40 = **30%**;
-- Médio: 16/40 = **40%**;
-- Difícil: 12/40 = **30%**.
+- Fácil: 15/50 = **30%**;
+- Médio: 20/50 = **40%**;
+- Difícil: 15/50 = **30%**.
 
-A classificação continua editorialmente revisável. O objetivo desta amostra foi testar também a faixa cognitiva antes de produzir centenas de itens.
+A amostra atinge exatamente a meta 30/40/30. A dificuldade foi atribuída por demanda cognitiva e combinação de regras, não por redação obscura.
 
 ## Distribuição de gabarito
 
-- A: 8;
-- B: 8;
-- C: 8;
-- D: 8;
-- E: 8.
+- A: 10;
+- B: 10;
+- C: 10;
+- D: 10;
+- E: 10.
 
-Sequência do lote:
-`CAEBDBADCEDCBEAADEBCEBDACDCAEBBEACDCDBAE`
+Cada letra representa exatamente 20% da amostra. Isso serve como trava de calibração, não como padrão de alternância para os lotes grandes.
 
-Maior sequência da mesma letra: **2**.
+Sequência atual:
+`CAEBDBADCEDCBEAADEBCEBDACDCAEBABCDEBEACDCDBAEDABCE`
 
-O balanceamento exato foi usado apenas como trava de calibração. Na produção final, a meta permanece aproximadamente 18%–22% por letra, sem impor alternância artificial.
+Maior sequência da mesma letra: 2.
 
 ## Viés por tamanho da alternativa correta
 
-Após retificação do lote:
-- tamanho médio da correta: **77,5 caracteres**;
-- tamanho médio dos distratores: **66,5 caracteres**;
-- razão média correta/distrator: **1,16**;
-- nenhum item ficou fora da faixa de alerta usada nesta auditoria (<0,60 ou >1,65).
+A primeira versão apresentou alertas em itens profissionais e jurídicos porque a correta era visivelmente mais longa que os distratores.
 
-Foram retificados itens em que a alternativa correta inicialmente se destacava pelo tamanho. Também foram removidas duas formulações potencialmente ambíguas em Português antes do fechamento da amostra. As correções não alteraram o fundamento pretendido.
+Foram retificados:
+- AUX-CAL-CP-011;
+- AUX-CAL-CP-012;
+- AUX-CAL-CP-013;
+- AUX-CAL-CP-014;
+- AUX-CAL-DA-011;
+- AUX-CAL-DA-012;
+- AUX-CAL-DA-014;
+- AUX-CAL-DA-015.
+
+Também foi corrigida uma ambiguidade de pontuação em AUX-CAL-POR-001.
+
+O objetivo foi reduzir pista visual sem simplificar o fundamento correto. O lote deve continuar passando por essa trava nos lotes seguintes.
 
 ## Unicidade contra o acervo versionado
 
-Comparação realizada contra:
-- **7.753** questões dos oito manifests schema v3 principais;
-- **1.116** questões dos arquivos `desafio-simulado`.
+Baseline principal atualmente acessível na branch:
+- **8 manifests schema v3**;
+- **7.753 questões principais**;
+- **38.765 alternativas**;
+- **459 aulas**;
+- **3.761 tópicos versionados**.
 
-Resultados:
-- duplicatas exatas normalizadas contra os oito manifests principais: **0**;
-- duplicatas exatas normalizadas contra desafio-simulado: **0**;
-- similaridade lexical por Jaccard >= 0,55 no enunciado ou no conjunto enunciado+alternativas: **0**, inclusive contra as 690 questões de Professor do Ensino Infantil adicionadas ao baseline;
-- maior Jaccard observado no baseline anterior de sete manifests: **0,447** no enunciado e **0,382** no conjunto completo; no oitavo manifest (Professor do Ensino Infantil), máximos adicionais foram **0,222** e **0,260**, sem alerta;
-- maior Jaccard observado contra desafio-simulado: **0,368** no enunciado e **0,378** no conjunto completo.
+Banco adicional:
+- **1.116 questões** em `content/desafio-simulado`.
 
-A similaridade automática é triagem, não certificação semântica. Revisão editorial continua obrigatória.
+Universo versionado comparado: **8.869 questões**.
 
-## Originalidade em relação às provas IGEDUC fornecidas
+Resultados da calibração:
+- duplicatas exatas normalizadas dentro do lote: **0**;
+- duplicatas exatas contra os manifests principais: **0**;
+- duplicatas exatas contra `desafio-simulado`: **0**;
+- candidatos com Jaccard de tokens >= 0,55 no enunciado contra os manifests principais: **0**;
+- maior similaridade observada nos manifests: **0,423**, em um item sobre ransomware;
+- candidatos com Jaccard >= 0,55 contra `desafio-simulado`: **0**;
+- maior similaridade observada em `desafio-simulado`: **0,293**.
 
-A primeira redação de alguns itens reproduzia de perto a **operação cognitiva** de questões de Parnamirim, embora com texto novo. Esses itens foram deliberadamente reestruturados antes de fechar o lote:
-- coesão: de simples substituição pronominal para retomada nominal contextual;
-- Word: de identificação isolada de “Comentários” para combinação `Controlar Alterações + Comentários`;
-- Excel: de julgamento genérico sobre classificação para ordenação multinível em uma tabela de protocolos;
-- backup incremental: de definição direta para reconstrução de uma cadeia de restauração;
-- atendimento ao público: de orientação genérica para tratamento de orientações institucionais conflitantes.
+A similaridade automática é triagem, não certificação semântica. O gate final continua exigindo revisão humana e comparação contra o PostgreSQL de produção.
 
-Isso aplica a regra do handoff: trocar nomes, palavras ou ordem de alternativas não basta para caracterizar questão inédita.
+## Achado do legado
 
-## Fontes atuais
+No acervo principal versionado, a normalização de enunciados encontrou:
+- 7.753 questões;
+- 6.216 enunciados normalizados únicos;
+- 1.015 grupos de repetição;
+- 896 grupos repetidos entre cursos;
+- 119 grupos repetidos dentro do mesmo curso;
+- 2.228 questões pertencentes a grupos de repetição entre cursos.
 
-Informática:
-- Microsoft Support para atalhos do Windows, Comentários no Word, classificação no Excel e backup do OneDrive.
+O novo Auxiliar Administrativo não deve repetir esse padrão legado. Trocar nomes, números, cargo ou ordem de alternativas não será aceito como originalidade.
 
-Direito Administrativo:
+## Fontes e revisão factual
+
+Direito Administrativo foi confrontado com fontes oficiais vigentes:
 - Constituição Federal compilada;
-- Lei nº 14.133/2021;
 - Lei nº 8.429/1992, texto compilado;
-- Lei nº 9.784/1999.
+- Lei nº 9.784/1999;
+- Lei nº 14.133/2021;
+- CTN, art. 78, para poder de polícia;
+- Código Civil, nos itens de bens públicos.
 
-Questões jurídicas com dependência normativa registram a fonte primária no próprio item. A redação legal deve ser reconferida no fechamento editorial antes da validação final.
+Informática usa documentação oficial da Microsoft quando o comportamento depende de produto/versão:
+- Explorador de Arquivos / Windows + E;
+- Word;
+- Excel;
+- OneDrive;
+- atalhos do Windows.
+
+Retificação específica:
+- AUX-CAL-DA-007 passou a usar o CTN como base normativa primária do conceito de poder de polícia.
 
 ## Gate deste lote
 
-**Produzidas:** 40.
-**PENDENTE:** 40.
-**VALIDADA:** 0.
-**BLOQUEADA:** 0.
-**Importável:** não.
+**Produzidas:** 50.  
+**PENDENTE:** 50.  
+**VALIDADA para o gate de 1.000:** 0.  
+**BLOQUEADA:** 0.  
+**Cobertura da matriz na amostra:** 59/59.  
+**Importável:** não.  
 **Escrita no banco de produção:** não.
 
-Próximo passo editorial:
-1. revisão humana/técnica das 40;
-2. corrigir ou bloquear qualquer ambiguidade;
-3. somente depois promover itens aprovados a `VALIDADA`;
-4. usar os padrões aprovados para iniciar lotes maiores por tópico.
+### Resultado
 
-A Fase 2 continua aberta até existir exportação real, sem dados pessoais, do PostgreSQL de produção e confirmação de `schema_migrations dirty=false`, módulos/slugs, `is_active`, fontes e questões de simulados efetivamente persistidas.
+**CALIBRAÇÃO ESTRUTURAL APROVADA PARA SERVIR DE PADRÃO DE PRODUÇÃO.**
+
+Antes de promover qualquer item a `VALIDADA`:
+1. executar revisão editorial final;
+2. comparar com a exportação real do PostgreSQL de produção;
+3. executar auditoria semântica dos candidatos próximos;
+4. transformar os aprovados em lotes finais/manifesto schema v3.
+
+A Fase 2 continua aberta porque a sessão ainda não possui acesso ao PostgreSQL privado de produção. O script somente-leitura de baseline já está versionado e pronto para execução sem dados pessoais.
