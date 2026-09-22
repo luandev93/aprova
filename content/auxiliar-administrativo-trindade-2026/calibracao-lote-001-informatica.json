@@ -271,7 +271,7 @@
         "AUX-INF-03"
       ],
       "style": "assertivas sobre nuvem e backup",
-      "difficulty": "MEDIO",
+      "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
       "source": {
         "source_type": "INEDITA_APROVA_VALIDADA"
@@ -386,31 +386,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "Assunto.",
+          "body": "Assunto, usado para resumir o tema da mensagem enviada.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Anexo.",
+          "body": "Anexo, usado para adicionar arquivos que acompanham a mensagem.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Para, obrigatoriamente.",
+          "body": "Para, que normalmente deixa visíveis aos demais os destinatários informados.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Cc, obrigatoriamente.",
+          "body": "Cc, que envia cópia e normalmente exibe os endereços inseridos nesse campo.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "Cco/Bcc.",
+          "body": "Cco/Bcc, que oculta dos demais destinatários os endereços incluídos nesse campo.",
           "is_correct": true
         }
       ],
