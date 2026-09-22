@@ -79,14 +79,14 @@ Foram retificados itens em que a alternativa correta inicialmente se destacava p
 ## Unicidade contra o acervo versionado
 
 Comparação realizada contra:
-- **7.063** questões dos sete manifests schema v3 principais;
+- **7.753** questões dos oito manifests schema v3 principais;
 - **1.116** questões dos arquivos `desafio-simulado`.
 
 Resultados:
-- duplicatas exatas normalizadas contra manifests principais: **0**;
+- duplicatas exatas normalizadas contra os oito manifests principais: **0**;
 - duplicatas exatas normalizadas contra desafio-simulado: **0**;
-- similaridade lexical por Jaccard >= 0,55 no enunciado ou no conjunto enunciado+alternativas: **0**;
-- maior Jaccard observado contra manifests principais: **0,447** no enunciado e **0,382** no conjunto completo;
+- similaridade lexical por Jaccard >= 0,55 no enunciado ou no conjunto enunciado+alternativas: **0**, inclusive contra as 690 questões de Professor do Ensino Infantil adicionadas ao baseline;
+- maior Jaccard observado no baseline anterior de sete manifests: **0,447** no enunciado e **0,382** no conjunto completo; no oitavo manifest (Professor do Ensino Infantil), máximos adicionais foram **0,222** e **0,260**, sem alerta;
 - maior Jaccard observado contra desafio-simulado: **0,368** no enunciado e **0,378** no conjunto completo.
 
 A similaridade automática é triagem, não certificação semântica. Revisão editorial continua obrigatória.
