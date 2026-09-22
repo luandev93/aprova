@@ -226,6 +226,65 @@ Evidências aderentes à matriz de Trindade:
 - AUX-DA-09: Q66–Q69 — poder discricionário e vinculado;
 - demais blocos são aproveitáveis somente quando coincidentes com o edital; conteúdo legislativo específico da Câmara e contabilidade não deve contaminar a matriz de Trindade.
 
+### 2.8 Município de Pão de Açúcar/AL — Assistente Administrativo — Edital 001/2026
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/129/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/129/anexos/4d268029-b65e-404f-803b-827d289eaf46.pdf
+
+Gabarito definitivo:
+- https://anexos-r2.selecao.net.br/uploads/797/concursos/129/anexos/b04fbc55-ce1f-4a54-b4f9-d2958153f97b.pdf
+
+Estrutura observada:
+- 60 questões, com cinco alternativas A–E;
+- prova recente e muito próxima do formato operacional desejado para Trindade;
+- uso intenso de assertivas, casos de repartição pública, rotinas administrativas, protocolo, gestão documental e legislação aplicada;
+- o próprio caderno determina considerar versões atuais de software e legislação na data da prova.
+
+Evidências novas aderentes a lacunas da matriz de Trindade:
+- AUX-POR-02: Q9 — compreensão/interpretação do texto-base;
+- AUX-CP-02: Q25 — recebimento de correspondência, conferência de destinatário e registro de entrada;
+- AUX-CP-06: Q29 e Q40 — fluxo/tramitação de processos e registro em protocolo;
+- AUX-CP-07: Q16 e Q25 — e-mail corporativo e comunicação/correspondência institucional;
+- AUX-CP-10: Q23 — manutenção organizada e atualizada de registros funcionais;
+- AUX-CP-15: Q25 — recebimento, registro e encaminhamento ao setor responsável;
+- AUX-CP-16: Q25 — conferência de destinatário e dados de entrada antes do encaminhamento;
+- AUX-DA-06: Q51 e Q54 — improbidade administrativa e elemento subjetivo/sanções;
+- AUX-DA-15: Q43, Q52, Q55 e Q58 — direitos no processo, autotutela e princípios da Lei nº 9.784/1999.
+
+Também reforça tópicos já documentados de protocolo, atendimento, organização de rotinas, sigilo funcional e princípios administrativos.
+
+### 2.9 CRMV-BA — Assistente Administrativo — Edital 001/2025
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/75/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/75/anexos/962ffced-2b2f-4c38-af5a-1ffc1c66cf8c.pdf
+
+Gabarito definitivo:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/75/anexos/932d0d32-4ba8-42e6-892f-1e6ea71df279.pdf
+
+Estrutura observada:
+- 50 questões de quatro alternativas, além de prova discursiva;
+- bloco inicial de Português/Informática seguido de Conhecimentos Específicos;
+- situações profissionais curtas, associação de conceitos e V/F convertidos em alternativa;
+- bom valor para calibrar informática aplicada e rotinas de apoio administrativo.
+
+Evidências novas aderentes a lacunas da matriz de Trindade:
+- AUX-POR-02: Q3 — análise de afirmativas de compreensão textual;
+- AUX-INF-02: Q6 — backup em armazenamento em nuvem, com Google Drive;
+- AUX-CP-08: Q7 — compatibilidade/formatação de documento .docx;
+- AUX-CP-10: Q24 — cadastro de fornecedores e necessidade de atualização periódica;
+- AUX-CP-11: Q22 — registro de materiais em sistema de controle;
+- AUX-CP-13: Q22 — conferência, armazenamento e controle de materiais;
+- AUX-CP-14: evidência adjacente no caderno administrativo por uso de Excel/planilhas; manter a produção vinculada ao controle administrativo, não apenas à operação de software;
+- AUX-CP-16: Q22 — conferência de nota fiscal, quantidade e qualidade antes do registro.
+
+Conteúdo específico da regulamentação veterinária não deve ser transportado para o curso de Trindade.
+
 ## 3. Perfil editorial consolidado para questões originais APROVA
 
 A amostra de três cadernos revela variação real de formato ao longo do tempo. Para aproximar a experiência da IGEDUC sem copiar:
@@ -267,9 +326,9 @@ Regra editorial: explicitar o ambiente quando o comportamento variar por versão
 
 ## 6. Estado do corpus
 
-- provas/cadernos administrativos IGEDUC analisados: 7 (3 de Auxiliar Administrativo + 4 de Agente/Auxiliar Administrativo de nível médio);
-- questões históricas lidas: 450;
-- gabaritos definitivos/publicados conferidos: 7;
+- provas/cadernos administrativos IGEDUC analisados: 9 (3 de Auxiliar Administrativo + 4 de Agente/Auxiliar Administrativo de nível médio + 2 de Assistente Administrativo);
+- questões históricas lidas: 560;
+- gabaritos definitivos/publicados conferidos: 9;
 - matriz vigente de Trindade reconferida: 59/59 tópicos;
 - corpus suficiente para iniciar amostra de calibração: SIM — 280 itens V/F e 170 questões de quatro alternativas, permitindo modelar tanto a lógica assertiva histórica quanto o formato objetivo mais recente;
 - corpus suficiente para afirmar frequência estatística completa da IGEDUC em todos os 59 tópicos: NÃO;
@@ -282,13 +341,13 @@ O `plan.json` agora registra somente evidências **explicitamente mapeadas** nes
 
 Estado em 22/09/2026:
 - tópicos oficiais: **59**;
-- tópicos com pelo menos uma referência IGEDUC documental registrada: **37**;
-- tópicos ainda sem referência direta registrada: **22**.
+- tópicos com pelo menos uma referência IGEDUC documental registrada: **51**;
+- tópicos ainda sem referência direta registrada: **8**.
 
-Os 22 pendentes são:
-- Português: AUX-POR-02, AUX-POR-03;
-- Informática: AUX-INF-02, AUX-INF-11;
-- Conhecimentos Profissionais: AUX-CP-02, AUX-CP-04, AUX-CP-06, AUX-CP-07, AUX-CP-08, AUX-CP-10, AUX-CP-11, AUX-CP-13, AUX-CP-14, AUX-CP-15, AUX-CP-16;
-- Direito Administrativo: AUX-DA-01, AUX-DA-03, AUX-DA-06, AUX-DA-11, AUX-DA-12, AUX-DA-14, AUX-DA-15.
+Os 8 pendentes são:
+- Português: AUX-POR-03;
+- Informática: AUX-INF-11;
+- Conhecimentos Profissionais: AUX-CP-04;
+- Direito Administrativo: AUX-DA-01, AUX-DA-03, AUX-DA-11, AUX-DA-12, AUX-DA-14.
 
 A ausência de referência direta na amostra não significa baixa incidência da banca. Significa apenas que ainda não foi documentado um item aderente no corpus classificado. Não converter esse estado em estatística de frequência.
