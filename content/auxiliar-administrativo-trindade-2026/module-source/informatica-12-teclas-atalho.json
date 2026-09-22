@@ -1,0 +1,637 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-12",
+    "topic": "Teclas de atalho",
+    "position": 12,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 12,
+    "produced_in_this_file": 12
+  },
+  "lesson": {
+    "title": "Aula 12 — Teclas de atalho",
+    "objective": "Reconhecer e aplicar atalhos padrão do Windows para edição, navegação, gerenciamento de arquivos, multitarefa, atualização e bloqueio.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 12 — Teclas de atalho\n\n## 1. Edição\n- **Ctrl+X:** recortar;\n- **Ctrl+C:** copiar;\n- **Ctrl+V:** colar;\n- **Ctrl+Z:** desfazer.\n\n## 2. Janelas\n- **Alt+Tab:** alternar aplicativos;\n- **Alt+F4:** fechar item/aplicativo ativo.\n\n## 3. Tecla Windows\n- **Windows+E:** Explorador de Arquivos;\n- **Windows+I:** Configurações;\n- **Windows+L:** bloquear computador;\n- **Windows+D:** mostrar/ocultar área de trabalho.\n\n## 4. Explorador de Arquivos\n- **F2:** renomear item;\n- **F3:** pesquisar;\n- **F5:** atualizar.\n\n## 5. Estratégia de prova\nAtalhos devem ser memorizados por **função**, não por posição de alternativa.\n\nAtenção: alguns aplicativos podem redefinir atalhos. Este tópico prioriza os atalhos padrão documentados do Windows, evitando depender de localização de comandos específicos do Office.",
+    "primary_sources": [
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+        "scope": "Atalhos padrão do Windows"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 12,
+      "current_batch": 12,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-KEY-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "atalho de edição",
+        "statement": "Qual atalho padrão recorta o item selecionado no Windows?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Ctrl+X.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Ctrl+C.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Ctrl+V.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Ctrl+Z.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Alt+Tab.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ctrl+X recorta o item selecionado. Ctrl+C copia e Ctrl+V cola.",
+        "topic_tags": [
+          "Teclas de atalho"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Ctrl+X e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-KEY-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "atalho de edição",
+        "statement": "Qual atalho padrão copia o item selecionado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Ctrl+V.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Ctrl+C.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Ctrl+X.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Ctrl+Z.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Alt+F4.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ctrl+C copia o item selecionado sem removê-lo do local original.",
+        "topic_tags": [
+          "Teclas de atalho"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Ctrl+X e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-KEY-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "atalho de edição",
+        "statement": "Qual atalho padrão cola o conteúdo da área de transferência?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Ctrl+X.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Ctrl+Z.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Ctrl+V.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Windows+E.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "F2.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ctrl+V cola o conteúdo disponível na área de transferência.",
+        "topic_tags": [
+          "Teclas de atalho"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Ctrl+X e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-KEY-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "desfazer",
+        "statement": "Após mover um item por engano, qual atalho geral do Windows é associado a desfazer a ação quando suportado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Alt+Tab.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Windows+D.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "F5.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Ctrl+Z.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Windows+L.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ctrl+Z desfaz a ação anterior quando o contexto oferece suporte.",
+        "topic_tags": [
+          "Teclas de atalho"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Ctrl+X e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-KEY-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "alternância de aplicativos",
+        "statement": "Qual combinação alterna entre aplicativos abertos?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Windows+E.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Alt+Tab.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "F2.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Ctrl+C.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Windows+I.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Alt+Tab alterna entre aplicativos/janelas abertos.",
+        "topic_tags": [
+          "Teclas de atalho"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Ctrl+X e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-KEY-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "explorador",
+        "statement": "Qual associação está correta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Windows+E — abrir o Explorador de Arquivos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Windows+E — bloquear computador.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Windows+E — abrir Configurações.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Windows+E — mostrar área de trabalho.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Windows+E — fechar aplicativo ativo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Windows+E abre o Explorador de Arquivos.",
+        "topic_tags": [
+          "Teclas de atalho"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Ctrl+X e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-KEY-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "bloqueio",
+        "statement": "Um servidor vai se afastar da estação e quer bloquear imediatamente a sessão. Qual atalho é apropriado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Windows+D.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Windows+I.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Windows+L.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "F2.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Ctrl+V.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Windows+L bloqueia o computador e exige autenticação para retorno.",
+        "topic_tags": [
+          "Teclas de atalho"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Ctrl+X e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-KEY-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "renomear",
+        "statement": "No Explorador de Arquivos, qual tecla renomeia o item selecionado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "F1.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "F3.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "F5.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "F10.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "F2.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "F2 renomeia o item selecionado.",
+        "topic_tags": [
+          "Teclas de atalho"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Ctrl+X e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-KEY-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "sequência funcional",
+        "statement": "Um servidor precisa copiar um arquivo, colá-lo em outra pasta e desfazer a última ação. Qual sequência corresponde a essas operações?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Ctrl+X → Ctrl+C → Ctrl+V.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Ctrl+C → Ctrl+V → Ctrl+Z.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Ctrl+V → Ctrl+X → Alt+Tab.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Windows+E → F2 → F5.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Ctrl+Z → Ctrl+C → Ctrl+X.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Copiar = Ctrl+C; colar = Ctrl+V; desfazer = Ctrl+Z.",
+        "topic_tags": [
+          "Teclas de atalho"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Ctrl+X e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-KEY-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "associações",
+        "statement": "Assinale a alternativa em que todas as associações estão corretas.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Windows+I — Configurações; Windows+E — Explorador; Windows+L — bloquear.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Windows+I — Explorador; Windows+E — Configurações; Windows+L — área de trabalho.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Windows+D — bloquear; Alt+Tab — renomear; F2 — alternar aplicativos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "F5 — fechar aplicativo; Alt+F4 — atualizar; Ctrl+Z — colar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Ctrl+C — recortar; Ctrl+X — copiar; Ctrl+V — desfazer.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "As três associações da alternativa A são atalhos padrão do Windows.",
+        "topic_tags": [
+          "Teclas de atalho"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Ctrl+X e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-KEY-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "identificação de troca",
+        "statement": "Qual alternativa apresenta uma associação INCORRETA?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Ctrl+X — recortar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Ctrl+C — copiar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "F5 — atualizar a janela ativa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Alt+Tab — alternar aplicativos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Windows+D — abrir Configurações.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Windows+D mostra/oculta a área de trabalho. Quem abre Configurações é Windows+I.",
+        "topic_tags": [
+          "Teclas de atalho"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Ctrl+X e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-KEY-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um usuário quer abrir o Explorador, renomear um arquivo selecionado, atualizar a janela e depois bloquear o computador. Qual sequência é compatível?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Windows+I → F3 → F2 → Windows+D.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Alt+Tab → F5 → Ctrl+Z → Windows+E.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Windows+L → F2 → F5 → Windows+E.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Windows+E → F2 → F5 → Windows+L.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Ctrl+X → Ctrl+V → F3 → Alt+F4.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Windows+E abre o Explorador; F2 renomeia; F5 atualiza; Windows+L bloqueia.",
+        "topic_tags": [
+          "Teclas de atalho"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Ctrl+X e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      }
+    ]
+  }
+}
