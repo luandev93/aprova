@@ -11,7 +11,7 @@
     ],
     "scope": "Edital oficial reconferido na versão atualizada de 17/09/2026; matriz de 59 tópicos preservada. Corpus IGEDUC de calibração: 13 cadernos administrativos, 800 questões e 13 gabaritos."
   },
-  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PORTUGUES_240_COMPLETO_INFORMATICA_34_DE_180",
+  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PORTUGUES_240_INFORMATICA_180_COMPLETOS_BRUTOS",
   "minimum_validated_questions": 1000,
   "production_target": 1200,
   "subjects": [
@@ -196,31 +196,35 @@
         {
           "key": "AUX-INF-04",
           "official_title": "Conceitos básicos de hardware e software",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "10_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 10,
           "official_evidence_refs": [
             "Belo Jardim/PE 2023 Q27/Q87/Q89/Q100",
             "Craíbas/AL 2025 Q13"
-          ]
+          ],
+          "produced_questions": 10,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-05",
           "official_title": "Correio eletrônico (e-mail)",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "10_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 10,
           "official_evidence_refs": [
             "Belo Jardim/PE 2023 Q94"
-          ]
+          ],
+          "produced_questions": 10,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-06",
           "official_title": "Ferramentas de planilhas eletrônicas",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "18_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 18,
           "official_evidence_refs": [
@@ -228,113 +232,133 @@
             "Calumbi/PE 2025 Q17",
             "Araripina/PE 2024 Q29/Q62",
             "Craíbas/AL 2025 Q14"
-          ]
+          ],
+          "produced_questions": 18,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-07",
           "official_title": "Formatação de documentos",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "12_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 12,
           "official_evidence_refs": [
             "Belo Jardim/PE 2023 Q85",
             "Parnamirim/PE 2025 Q12/Q17",
             "Craíbas/AL 2025 Q11"
-          ]
+          ],
+          "produced_questions": 12,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-08",
           "official_title": "Internet e navegação em navegadores",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "10_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 10,
           "official_evidence_refs": [
             "Tuparetama/PE 2024 Q17-Q20"
-          ]
+          ],
+          "produced_questions": 10,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-09",
           "official_title": "Noções de segurança da informação",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "14_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 14,
           "official_evidence_refs": [
             "Parnamirim/PE 2025 Q11/Q14",
             "Araripina/PE 2024 Q10/Q68"
-          ]
+          ],
+          "produced_questions": 14,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-10",
           "official_title": "Sistema operacional Windows",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "18_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 18,
           "official_evidence_refs": [
             "Belo Jardim/PE 2023 Q84",
             "Araripina/PE 2024 Q1/Q16/Q21/Q22",
             "Craíbas/AL 2025 Q12"
-          ]
+          ],
+          "produced_questions": 18,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-11",
           "official_title": "Softwares de apresentação",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "8_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 8,
           "official_evidence_refs": [
             "CISRP Paulo Afonso/BA 2026 Q15",
             "Tuparetama/PE 2023 Q33"
-          ]
+          ],
+          "produced_questions": 8,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-12",
           "official_title": "Teclas de atalho",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "12_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 12,
           "official_evidence_refs": [
             "Parnamirim/PE 2025 Q15/Q19",
             "Craíbas/AL 2025 Q12"
-          ]
+          ],
+          "produced_questions": 12,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-13",
           "official_title": "Uso de periféricos (impressora, scanner, teclado e mouse)",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "8_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 8,
           "official_evidence_refs": [
             "Belo Jardim/PE 2023 Q17/Q34/Q60"
-          ]
+          ],
+          "produced_questions": 8,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-14",
           "official_title": "Uso de pastas e gerenciamento de arquivos",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "14_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 14,
           "official_evidence_refs": [
             "Craíbas/AL 2025 Q12"
-          ]
+          ],
+          "produced_questions": 14,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-15",
           "official_title": "Vírus e malware",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "12_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 12,
           "official_evidence_refs": [
             "Parnamirim/PE 2025 Q13"
-          ]
+          ],
+          "produced_questions": 12,
+          "globally_validated_questions": 0
         }
       ]
     },
@@ -782,19 +806,33 @@
     "documentary_phase_status": "CONCLUIDA",
     "direct_igeduc_topic_evidence": 58,
     "adjacent_igeduc_topic_evidence": 1,
-    "total_questions_produced": 324,
-    "course_staging_questions_produced": 274,
+    "total_questions_produced": 470,
+    "course_staging_questions_produced": 420,
     "locally_audited_topic_lessons": 3,
     "portuguese_planned_questions": 240,
     "portuguese_questions_produced": 240,
     "portuguese_topics_with_lesson": 9,
     "portuguese_topics_structurally_complete": 9,
     "informatics_planned_questions": 180,
-    "informatics_questions_produced": 34,
-    "informatics_topics_with_lesson": 3,
-    "total_topics_with_lesson_draft": 12,
+    "informatics_questions_produced": 180,
+    "informatics_topics_with_lesson": 15,
+    "total_topics_with_lesson_draft": 24,
     "senior_editorial_gate_status": "ATIVO",
-    "senior_gate_new_informatics_topics_structurally_audited": 3
+    "senior_gate_new_informatics_topics_structurally_audited": 3,
+    "informatics_topics_structurally_complete": 15,
+    "senior_gate_informatics_questions_structurally_audited": 180,
+    "informatics_answer_distribution": {
+      "A": 36,
+      "B": 36,
+      "C": 36,
+      "D": 36,
+      "E": 36
+    },
+    "informatics_difficulty_distribution": {
+      "FACIL": 52,
+      "MEDIO": 70,
+      "DIFICIL": 58
+    }
   },
   "allocation_basis": {
     "version": "v1",
