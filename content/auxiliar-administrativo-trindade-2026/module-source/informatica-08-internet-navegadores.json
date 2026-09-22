@@ -1,0 +1,554 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-08",
+    "topic": "Internet e navegação em navegadores",
+    "position": 8,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 10,
+    "produced_in_this_file": 10
+  },
+  "lesson": {
+    "title": "Aula 08 — Internet e navegação em navegadores",
+    "objective": "Compreender recursos de navegação, Favoritos, histórico, downloads, cache, cookies, modo privado e sincronização de dados do navegador.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 08 — Internet e navegação em navegadores\n\n## 1. Navegador\nNavegador é o software usado para acessar e interagir com páginas e aplicações Web, como Microsoft Edge, Google Chrome e Mozilla Firefox.\n\n## 2. Favoritos\nPermitem salvar páginas para acesso rápido e organizar sites recorrentes.\n\n## 3. Histórico\nRegistra páginas visitadas e informações de visita, conforme configurações do navegador.\n\n## 4. Downloads\nO navegador mantém uma lista de arquivos baixados. Limpar o histórico/lista de downloads não significa necessariamente apagar os arquivos já gravados no dispositivo.\n\n## 5. Cache\nGuarda cópias locais temporárias de recursos de páginas para tornar acessos futuros mais rápidos.\n\n## 6. Cookies\nSão dados armazenados por sites para funções como sessão, preferências e personalização.\n\n## 7. Navegação privada\nNo Edge, o modo InPrivate reduz a persistência local de histórico, cookies e outros dados após o fechamento da sessão.\n\n**Importante:** navegação privada não torna o usuário invisível para sites, rede corporativa, escola ou provedor.\n\n## 8. Favoritos e downloads no modo privado\nFavoritos adicionados e arquivos baixados podem continuar no dispositivo após o encerramento da sessão privada.\n\n## 9. Sincronização\nQuando ativada, pode disponibilizar favoritos, histórico, senhas e outros dados do perfil em dispositivos vinculados.\n\n## 10. Estratégia de prova\nDesconfie de palavras absolutas:\n- “anônimo”;\n- “invisível”;\n- “sempre apaga”;\n- “nunca registra”.\nQuestões de navegador frequentemente cobram a diferença entre privacidade local e anonimato na rede.",
+    "primary_sources": [
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/edge/browse-inprivate-in-microsoft-edge",
+        "scope": "InPrivate"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/edge/view-and-delete-browser-history-in-microsoft-edge",
+        "scope": "Histórico, downloads, cookies e cache"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/microsoft-edge/adicionar-um-site-aos-meus-favoritos-no-microsoft-edge-eb40d818-fd1f-cb19-d943-6fcfd1d9a935",
+        "scope": "Favoritos"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/edge/change-and-customize-sync-settings-in-microsoft-edge",
+        "scope": "Sincronização"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 10,
+      "current_batch": 10,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-WEB-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito de navegador",
+        "statement": "Qual alternativa apresenta um navegador da Web?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Microsoft Edge.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Microsoft Excel.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Windows Defender Firewall.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Explorador de Arquivos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Bloco de Notas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Microsoft Edge é navegador. Excel é planilha; Explorador de Arquivos gerencia arquivos; Bloco de Notas é editor simples; firewall é recurso de segurança.",
+        "topic_tags": [
+          "Internet e navegação em navegadores"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — navegação e navegadores em contexto administrativo"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/microsoft-edge/adicionar-um-site-aos-meus-favoritos-no-microsoft-edge-eb40d818-fd1f-cb19-d943-6fcfd1d9a935"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WEB-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "favoritos",
+        "statement": "Um servidor acessa diariamente o mesmo portal institucional e quer guardar um atalho dentro do navegador para acesso rápido. O recurso mais adequado é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Histórico de downloads.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Favoritos/indicadores.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Cache obrigatório.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Janela InPrivate.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Impressão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Favoritos permitem salvar páginas para acesso rápido e organização posterior.",
+        "topic_tags": [
+          "Internet e navegação em navegadores"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — navegação e navegadores em contexto administrativo"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/microsoft-edge/adicionar-um-site-aos-meus-favoritos-no-microsoft-edge-eb40d818-fd1f-cb19-d943-6fcfd1d9a935"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WEB-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "histórico",
+        "statement": "O histórico de navegação de um navegador registra, tipicamente:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente arquivos que foram impressos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apenas senhas digitadas pelo usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "endereços/URLs visitados e informações de visita.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "todos os arquivos existentes no disco rígido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "somente páginas abertas em modo privado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O histórico registra páginas visitadas, incluindo URLs e informações como data/hora conforme o navegador. Sessões privadas seguem regras próprias.",
+        "topic_tags": [
+          "Internet e navegação em navegadores"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — navegação e navegadores em contexto administrativo"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/edge/view-and-delete-browser-history-in-microsoft-edge"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WEB-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "cache",
+        "statement": "Qual afirmação descreve corretamente o cache do navegador?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "É um antivírus embutido que remove malware de qualquer arquivo baixado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "É uma lista de favoritos obrigatoriamente sincronizada na nuvem.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "É o protocolo usado para enviar e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Armazena cópias temporárias de conteúdo para acelerar carregamentos futuros, podendo ser limpo quando necessário.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "É uma senha temporária criada para cada site.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O cache guarda cópias locais de recursos de páginas para acelerar acessos. Ele pode ser limpo, mas não substitui antivírus nem é protocolo de e-mail.",
+        "topic_tags": [
+          "Internet e navegação em navegadores"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — navegação e navegadores em contexto administrativo"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/edge/view-and-delete-browser-history-in-microsoft-edge"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WEB-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "cookies",
+        "statement": "Cookies de sites são corretamente descritos como:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "arquivos executáveis obrigatoriamente maliciosos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "drivers necessários para abrir páginas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cópias completas do sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "atalhos que substituem URLs.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dados que sites podem armazenar no dispositivo para manter preferências, sessões e outras informações.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Cookies são dados de site usados, por exemplo, para preferências e sessão. Não são, por definição, malware.",
+        "topic_tags": [
+          "Internet e navegação em navegadores"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — navegação e navegadores em contexto administrativo"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/edge/view-and-delete-browser-history-in-microsoft-edge"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WEB-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "modo privado",
+        "statement": "Sobre o modo InPrivate do Microsoft Edge, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Ele reduz registros locais da sessão após o fechamento, mas não torna o usuário invisível para sites, organização ou provedor de internet.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Ele impede tecnicamente qualquer site de identificar o endereço IP do usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Ele criptografa automaticamente todos os arquivos do computador.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Ele apaga os arquivos baixados ao encerrar a janela.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Ele garante anonimato absoluto na internet.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O InPrivate limita dados de navegação mantidos localmente após a sessão, mas não garante anonimato. A Microsoft informa que organização, escola e provedor ainda podem ter visibilidade.",
+        "topic_tags": [
+          "Internet e navegação em navegadores"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — navegação e navegadores em contexto administrativo"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/edge/browse-inprivate-in-microsoft-edge"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WEB-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "downloads",
+        "statement": "Ao limpar apenas o histórico de downloads no navegador, o que acontece com os arquivos que já foram baixados para o computador?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Eles são necessariamente apagados do disco.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Eles são convertidos em favoritos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Em regra, a lista de downloads é removida, mas os arquivos baixados permanecem no dispositivo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Todos são enviados para a nuvem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Eles se tornam inacessíveis até reiniciar o navegador.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A documentação do Edge diferencia a lista/histórico de downloads dos arquivos efetivamente baixados. Limpar a lista não elimina necessariamente os arquivos.",
+        "topic_tags": [
+          "Internet e navegação em navegadores"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — navegação e navegadores em contexto administrativo"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/edge/view-and-delete-browser-history-in-microsoft-edge"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WEB-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "privacidade e persistência",
+        "statement": "Um usuário navega em modo InPrivate, adiciona uma página aos Favoritos e baixa um PDF. Depois fecha todas as janelas privadas. Qual comportamento é compatível com o Edge?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Favorito e PDF são apagados obrigatoriamente junto com o histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Favorito e arquivo baixado podem permanecer, embora dados de navegação da sessão privada sejam limpos conforme as regras do modo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "O PDF permanece, mas qualquer Favorito criado é sempre apagado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "O Favorito permanece, mas todo download é destruído.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Nenhum dado pode persistir em hipótese alguma.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Favoritos e arquivos baixados podem permanecer depois da sessão InPrivate. O modo privado limpa diversos dados da navegação, mas não elimina automaticamente esses itens.",
+        "topic_tags": [
+          "Internet e navegação em navegadores"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — navegação e navegadores em contexto administrativo"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/edge/browse-inprivate-in-microsoft-edge"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WEB-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "sincronização de navegador",
+        "statement": "Um usuário entra no Edge em dois computadores e ativa sincronização de Favoritos. Qual resultado é esperado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Os Favoritos deixam de existir localmente e passam a funcionar apenas offline.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "O navegador converte todos os Favoritos em histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "A sincronização só afeta arquivos baixados, nunca Favoritos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Os Favoritos podem ser disponibilizados nos dispositivos vinculados à mesma conta conforme as configurações de sincronização.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Cada dispositivo apaga os Favoritos do outro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A sincronização pode disponibilizar favoritos e outros dados do perfil em diferentes dispositivos vinculados, conforme a configuração escolhida.",
+        "topic_tags": [
+          "Internet e navegação em navegadores"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — navegação e navegadores em contexto administrativo"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/edge/change-and-customize-sync-settings-in-microsoft-edge"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WEB-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um servidor quer: (1) guardar um portal para acesso recorrente; (2) consultar páginas visitadas ontem; (3) testar uma sessão que deixe menos rastros locais após o fechamento. Qual combinação associa corretamente recurso e finalidade?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Cache para guardar portal; Favoritos para histórico; Downloads para privacidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Histórico para guardar portal; Cache para páginas visitadas; Favoritos para privacidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Downloads para guardar portal; InPrivate para histórico; Cache para privacidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Favoritos para guardar portal; Downloads para histórico; Sincronização para privacidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Favoritos para guardar portal; Histórico para páginas visitadas; InPrivate para reduzir registros locais da sessão.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Favoritos atendem ao acesso recorrente; Histórico permite consultar visitas anteriores; InPrivate reduz persistência local da sessão, sem prometer anonimato absoluto.",
+        "topic_tags": [
+          "Internet e navegação em navegadores"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — navegação e navegadores em contexto administrativo"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/microsoft-edge/adicionar-um-site-aos-meus-favoritos-no-microsoft-edge-eb40d818-fd1f-cb19-d943-6fcfd1d9a935",
+          "https://support.microsoft.com/pt-br/edge/view-and-delete-browser-history-in-microsoft-edge",
+          "https://support.microsoft.com/pt-br/edge/browse-inprivate-in-microsoft-edge"
+        ]
+      }
+    ]
+  }
+}
