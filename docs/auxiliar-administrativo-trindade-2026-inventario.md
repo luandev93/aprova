@@ -1,3 +1,7 @@
+# OBSOLETO COMO BASELINE CANÔNICO — manter apenas como histórico da varredura inicial
+
+> O baseline canônico de manifests é `docs/auxiliar-administrativo-trindade-2026-inventario-acervo.md` (8 manifests / 7.753 questões / 38.765 alternativas). Este arquivo documenta uma varredura anterior de 7 manifests e os bancos `desafio-simulado`; suas contagens menores não devem ser usadas como estado atual do acervo versionado.
+
 # Auxiliar Administrativo — inventário técnico/editorial do acervo
 
 Atualizado: 2026-09-22.
