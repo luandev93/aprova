@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-05",
+    "topic": "Correio eletrônico (e-mail)",
+    "position": 5,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 10,
+    "produced_in_this_file": 10
+  },
+  "lesson": {
+    "title": "Aula 05 — Correio eletrônico (e-mail)",
+    "objective": "Compreender estrutura de mensagens, campos de destinatário, anexos, respostas e noções básicas dos protocolos SMTP, IMAP e POP3.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 05 — Correio eletrônico (e-mail)\n\n## 1. Conceito\nCorreio eletrônico é um serviço de troca de mensagens por redes de computadores. Pode incluir texto e anexos.\n\n## 2. Campos principais\n- **Para:** destinatário principal.\n- **Cc:** cópia visível para outros destinatários.\n- **Cco/Bcc:** cópia oculta; os demais destinatários não veem os endereços incluídos nesse campo.\n- **Assunto:** resumo do tema.\n- **Corpo:** conteúdo da mensagem.\n\n## 3. Anexos\nArquivos podem ser adicionados como anexos. Um caminho local do computador não equivale a anexar o arquivo.\n\n## 4. Responder x Responder a Todos\n- **Responder:** envia resposta ao remetente.\n- **Responder a Todos:** inclui os participantes aplicáveis da mensagem original.\n\nUse Responder a Todos apenas quando todos realmente precisarem da informação.\n\n## 5. Encaminhar\nEncaminhar cria nova mensagem a partir de uma recebida, permitindo enviá-la a outros destinatários.\n\n## 6. Protocolos\n- **SMTP:** envio/transporte de mensagens.\n- **IMAP:** acesso e gerenciamento de mensagens mantidas no servidor, favorecendo sincronização entre dispositivos.\n- **POP3:** protocolo de recuperação de mensagens, historicamente orientado ao download para o cliente.\n\n## 7. Boas práticas administrativas\n- assunto claro;\n- destinatários corretos;\n- verificar anexos;\n- evitar exposição desnecessária de endereços;\n- revisar a mensagem antes do envio.\n\n## 8. Armadilhas IGEDUC\n- confundir correio eletrônico com serviço postal físico;\n- tratar Cc como oculto;\n- confundir SMTP com IMAP/POP;\n- assumir que um caminho local disponibiliza o arquivo ao destinatário.",
+    "primary_sources": [
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/outlook/mail/create-an-email-message-in-outlook",
+        "scope": "Campos Para/Cc/Cco, assunto e anexos"
+      },
+      {
+        "provider": "IETF RFC 5321",
+        "url": "https://datatracker.ietf.org/doc/html/rfc5321",
+        "scope": "SMTP"
+      },
+      {
+        "provider": "IETF RFC 9051",
+        "url": "https://datatracker.ietf.org/doc/html/rfc9051",
+        "scope": "IMAP"
+      },
+      {
+        "provider": "IETF RFC 1939",
+        "url": "https://datatracker.ietf.org/doc/html/rfc1939",
+        "scope": "POP3"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 10,
+      "current_batch": 10,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-EMAIL-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito funcional",
+        "statement": "Correio eletrônico é corretamente entendido como:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "serviço digital para envio e recebimento de mensagens e arquivos por redes de computadores.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "serviço dos Correios destinado exclusivamente a encomendas sem atendimento presencial.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "recurso usado apenas para conversas em tempo real por vídeo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "tipo de armazenamento local que não utiliza rede.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "aplicativo destinado apenas a editar documentos de texto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "E-mail é um serviço eletrônico de mensagens em rede. A questão retoma a armadilha observada na prova histórica de Belo Jardim, que confundia correio eletrônico com o serviço postal físico.",
+        "topic_tags": [
+          "Correio eletrônico (e-mail)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q94 — conceito de correio eletrônico"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/outlook/mail/create-an-email-message-in-outlook"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EMAIL-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "campos da mensagem",
+        "statement": "Ao redigir uma mensagem no Outlook, o campo “Assunto” tem como finalidade principal:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "armazenar o anexo enviado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "resumir o tema ou propósito da mensagem.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ocultar todos os destinatários.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "definir a senha da conta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "especificar o servidor SMTP.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O campo Assunto resume o tema da mensagem. Destinatários são informados em Para, Cc ou Cco; anexos são adicionados separadamente.",
+        "topic_tags": [
+          "Correio eletrônico (e-mail)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q94 — conceito de correio eletrônico"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/outlook/mail/create-an-email-message-in-outlook"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EMAIL-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "cópia oculta",
+        "statement": "Um comunicado será enviado a muitos destinatários externos, e o remetente não quer expor os endereços entre eles. O campo mais apropriado é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Para.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Cc.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Cco/Bcc.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Assunto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Anexo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cco/Bcc é usado para cópia oculta, evitando que os destinatários vejam os endereços inseridos nesse campo.",
+        "topic_tags": [
+          "Correio eletrônico (e-mail)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q94 — conceito de correio eletrônico"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/outlook/mail/create-an-email-message-in-outlook"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EMAIL-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "para x cc x cco",
+        "statement": "Um chefe envia uma demanda diretamente ao responsável e deseja apenas manter outro servidor informado, sem indicar que esse segundo destinatário é o executor principal. A configuração mais apropriada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "colocar ambos apenas em Cco, pois Cco sempre indica responsabilidade principal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "colocar o responsável em Cc e o informado em Para.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "colocar o responsável no Assunto e o informado em Cc.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "colocar o responsável em Para e o servidor apenas informado em Cc.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "colocar o informado em Para e retirar o responsável da mensagem.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O campo Para identifica destinatários principais; Cc é adequado para cópia informativa. Cco serve à ocultação, não à indicação de responsabilidade.",
+        "topic_tags": [
+          "Correio eletrônico (e-mail)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q94 — conceito de correio eletrônico"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/outlook/mail/create-an-email-message-in-outlook"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EMAIL-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "responder x responder a todos",
+        "statement": "Um servidor recebeu mensagem enviada a ele e a outros três membros da equipe. Sua resposta precisa ser conhecida por todos os participantes originais. Qual ação é mais apropriada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Encaminhar para si mesmo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Responder somente ao remetente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Salvar a mensagem como rascunho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apagar os destinatários e criar uma nova mensagem sem referência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Usar Responder a Todos, verificando antes se todos realmente precisam receber a resposta.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Responder a Todos inclui o remetente e os demais destinatários aplicáveis. A checagem é importante para evitar exposição ou tráfego desnecessário.",
+        "topic_tags": [
+          "Correio eletrônico (e-mail)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q94 — conceito de correio eletrônico"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/outlook/mail/create-an-email-message-in-outlook"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EMAIL-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "anexo e corpo da mensagem",
+        "statement": "Um setor precisa enviar um PDF juntamente com uma mensagem explicativa. Qual procedimento corresponde ao uso normal de e-mail?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Anexar o arquivo à mensagem e descrevê-lo no corpo, verificando se o anexo foi incluído antes do envio.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Renomear o PDF para `.txt` e colá-lo no campo Assunto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Colocar o caminho local `C:\\Documentos\\arquivo.pdf` no corpo e assumir que o destinatário terá acesso ao computador do remetente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Inserir o endereço do destinatário no nome do arquivo e enviar a mensagem vazia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Colocar o arquivo no campo Cc.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Anexos são incluídos por recurso próprio da mensagem. Informar apenas um caminho local não disponibiliza o arquivo ao destinatário.",
+        "topic_tags": [
+          "Correio eletrônico (e-mail)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q94 — conceito de correio eletrônico"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/outlook/mail/create-an-email-message-in-outlook"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EMAIL-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "protocolo de envio",
+        "statement": "No funcionamento tradicional do correio eletrônico, qual protocolo está diretamente associado ao envio/transferência de mensagens entre servidores de e-mail?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "HTTP.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "FTP.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "SMTP.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "IMAP.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "POP3.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "SMTP é o protocolo padrão associado ao transporte de e-mail. IMAP e POP tratam principalmente de acesso/recuperação de mensagens por clientes.",
+        "topic_tags": [
+          "Correio eletrônico (e-mail)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q94 — conceito de correio eletrônico"
+        ],
+        "source_basis": [
+          "https://datatracker.ietf.org/doc/html/rfc5321",
+          "https://datatracker.ietf.org/doc/html/rfc9051",
+          "https://datatracker.ietf.org/doc/html/rfc1939"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EMAIL-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "comparação de protocolos",
+        "statement": "Assinale a alternativa que diferencia adequadamente IMAP e POP3 em uso típico.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "IMAP é usado apenas para enviar mensagens, enquanto POP3 é usado apenas para criptografá-las.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "IMAP mantém uma visão sincronizada das mensagens no servidor entre clientes; POP3 é orientado à recuperação/download de mensagens e pode operar de forma mais local, conforme configuração.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "POP3 substitui o SMTP no envio entre servidores.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "IMAP funciona apenas sem internet, enquanto POP3 exige conexão permanente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "IMAP e POP3 são nomes diferentes do mesmo protocolo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "IMAP foi projetado para acesso e gerenciamento de caixas postais no servidor, favorecendo sincronização entre clientes. POP3 é orientado à recuperação das mensagens e historicamente favorece download para o cliente. SMTP continua sendo o protocolo de envio.",
+        "topic_tags": [
+          "Correio eletrônico (e-mail)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q94 — conceito de correio eletrônico"
+        ],
+        "source_basis": [
+          "https://datatracker.ietf.org/doc/html/rfc9051",
+          "https://datatracker.ietf.org/doc/html/rfc1939",
+          "https://datatracker.ietf.org/doc/html/rfc5321"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EMAIL-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso de privacidade",
+        "statement": "Um setor enviará um aviso a 80 cidadãos sem relação entre si. O endereço eletrônico de cada cidadão não deve ser revelado aos demais. Qual configuração reduz diretamente esse risco?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Colocar todos em Cc.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Colocar todos em Para.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Usar o campo Assunto para inserir os endereços.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Enviar a lista como anexo e usar Para para todos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Usar Cco/Bcc para os destinatários, evitando exposição da lista entre eles.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Cco/Bcc oculta os endereços dos destinatários entre si. Para e Cc normalmente tornam os destinatários visíveis aos demais participantes.",
+        "topic_tags": [
+          "Correio eletrônico (e-mail)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q94 — conceito de correio eletrônico"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/outlook/mail/create-an-email-message-in-outlook"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EMAIL-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "fluxo completo",
+        "statement": "Um servidor redige e-mail para encaminhar um relatório ao gestor, com cópia informativa para outro setor e sem necessidade de ocultação. Qual organização é a mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Gestor em Para; outro setor em Cc; assunto descritivo; relatório anexado; corpo identificando o documento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Gestor em Cco; outro setor em Assunto; relatório no campo Para.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Gestor em Cc; outro setor em Anexo; relatório convertido em endereço de e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Gestor e setor em Cco apenas, porque Cco é obrigatório para qualquer mensagem institucional.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Gestor no corpo da mensagem e outro setor fora de qualquer campo de destinatário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa A usa os campos conforme suas finalidades: destinatário principal em Para, cópia informativa em Cc, assunto descritivo e anexo separado. Cco só é necessário quando houver razão para ocultação.",
+        "topic_tags": [
+          "Correio eletrônico (e-mail)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q94 — conceito de correio eletrônico"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/outlook/mail/create-an-email-message-in-outlook"
+        ]
+      }
+    ]
+  }
+}
