@@ -4,7 +4,7 @@
 **Repositório privado:** `luandev93/aprova`  
 **Branch exclusiva:** `content/auxiliar-administrativo-trindade-2026`  
 **Commit-base:** `07ca69f35f9b96d18e8ac95d7d1c772b37a6ae57`  
-**Estado:** Fase 1 concluída para produção editorial: 13 cadernos administrativos/800 questões/13 gabaritos e evidência IGEDUC em 59/59 tópicos. Fase 2 segue aberta pelo baseline real de produção e pelos testes PostgreSQL isolados; o importador está protegido na branch. Fase 3 possui 50 questões originais de calibração. Fase 4 possui 106 questões tópicas em quatro aulas de Português. Todas permanecem PENDENTE e fora do banco; 0/1.000 estão globalmente validadas.
+**Estado:** Fase 1 concluída para produção editorial: 13 cadernos administrativos/800 questões/13 gabaritos e evidência IGEDUC em 59/59 tópicos. Fase 2 segue aberta pelo baseline real de produção e pelos testes PostgreSQL isolados; o importador está protegido na branch. Fase 3 possui 50 questões originais de calibração. Fase 4 concluiu a produção bruta de Português: 9/9 aulas e 240/240 questões tópicas. Total da frente: 290 questões PENDENTE, fora do banco; 0/1.000 globalmente validadas.
 
 ---
 
@@ -130,9 +130,9 @@ Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/20
 ### Estado editorial
 
 - tópicos extraídos: **59/59**;
-- questões produzidas: **156 no total (50 de calibração + 106 tópicas), todas PENDENTE e fora do banco**;
+- questões produzidas: **290 no total (50 de calibração + 240 tópicas de Português), todas PENDENTE e fora do banco**;
 - questões validadas: **0/1.000**;
-- aulas concluídas: **0/59 unidades planejadas**;
+- aulas produzidas em rascunho: **9/59 tópicos (Português 9/9)**; aulas globalmente concluídas após auditoria: **0/59**;
 - corpus IGEDUC documentado: **13 cadernos administrativos, 800 questões e 13 gabaritos; 59/59 tópicos com evidência documental mapeada**;
 - inventário do acervo versionado: **8 manifestos schema v3, 7.753 questões e 38.765 alternativas; 1.116 questões adicionais de desafio-simulado; exportação do banco de produção sem PII e inventário global ainda pendentes**;
 - manifesto v3 final: **pendente**;
@@ -452,8 +452,8 @@ Atualize este quadro somente com evidência:
 | Retificações e corpus IGEDUC | Concluído para produção editorial — edital atualizado de 17/09/2026; 13 cadernos administrativos/800 questões/13 gabaritos; evidência documental 59/59 tópicos |
 | Inventário global | Em andamento — baseline GitHub: 8 manifestos / 7.753 questões; produção sem PII ainda não exportada |
 | Dossiê e alocação final | Dossiê documental concluído 59/59; alocação quantitativa final ainda aberta, sem inventar frequência estatística |
-| Aulas | 0/59 |
-| Questões validadas | 0/1.000 — 40 produzidas em calibração e ainda PENDENTE |
+| Aulas | 9/59 produzidas em rascunho; 0/59 globalmente concluídas |
+| Questões validadas | 0/1.000 — 290 produzidas no total (50 calibração + 240 Português), todas PENDENTE |
 | Auditorias globais | Pendente |
 | Manifesto final | Pendente |
 | Ensaio transacional | Pendente — correção de colisão de `question_sources` e testes de integração já versionados, ainda não executados contra PostgreSQL |
@@ -466,7 +466,7 @@ Atualize este quadro somente com evidência:
 
 ### Lote de calibração 001
 
-Produzidas 40 questões originais (10 por disciplina), todas ainda `PENDENTE` e marcadas como não importáveis. Auditoria estrutural: 5 alternativas e 1 correta em 40/40; dificuldade 12 fácil / 16 média / 12 difícil; gabarito A–E com 8 itens por letra; 0 duplicatas exatas internas; 0 sobreposições exatas contra 7.063 questões dos manifests principais e 1.116 de desafio; triagem lexical Jaccard >=0,55 sem candidatos. Isso não substitui auditoria semântica contra a exportação real de produção.
+Produzidas 50 questões originais no formato 10 Português + 10 Informática + 15 Conhecimentos Profissionais + 15 Direito Administrativo, todas ainda `PENDENTE` e marcadas como não importáveis. Auditoria estrutural: 5 alternativas e 1 correta em 50/50; dificuldade 15 fácil / 20 média / 15 difícil; gabarito A–E com 10 itens por letra; 0 duplicatas exatas internas; 0 sobreposições exatas contra o baseline versionado consultado; triagem lexical sem candidatos >=0,55. Isso não substitui auditoria semântica contra a exportação real de produção.
 
 ## 13. CRITÉRIO DE PRONTO
 
@@ -520,3 +520,16 @@ Sincronize a branch sem sobrescrever os commits existentes, leia os arquivos obr
 - produção acumulada: **156 questões** = 50 de calibração + 106 tópicas;
 - validadas globalmente: **0/1.000**;
 - banco de produção, migration, importação, publicação e deploy: **não executados**.
+
+
+### Lote F4-POR — Português bruto completo
+
+- os **9/9 tópicos de Língua Portuguesa** possuem aula em `module-source`;
+- metas tópicas atingidas: **240/240 questões**;
+- distribuição por tópico: Acentuação 18; Interpretação 42; Coerência 22; Coesão 24; Concordância nominal 26; Concordância verbal 28; Crase 28; Ortografia 28; Pontuação 24;
+- os cinco últimos lotes foram calibrados diretamente com as provas anexadas de Garanhuns, Parnamirim e Belo Jardim, preservando a operação cognitiva da IGEDUC sem copiar enunciados;
+- auditoria estrutural dos lotes AUX-POR-05 a AUX-POR-09: **134/134 questões com cinco alternativas e uma única correta; 0 prompts duplicados internos após retificações**;
+- total da frente: **290 questões PENDENTE** = 50 calibração + 240 tópicas;
+- validadas globalmente: **0/1.000**;
+- próximo bloco editorial natural: **Informática — 15 tópicos / meta bruta 180**;
+- PostgreSQL de produção, migration, importação, publicação e deploy: **não executados**.
