@@ -27,7 +27,7 @@ Etapas de acompanhamento, com peso igual apenas como checklist (não como estima
 2. [x] Confirmar acesso e criar branch isolada.
 3. [x] Extrair disciplinas, pesos e 59 tópicos do edital fornecido.
 4. [ ] Conferir retificações oficiais e corpus IGEDUC. **Em andamento:** edital atualizado de 17/09/2026 conferido; corpus inicial com 3 provas de Auxiliar Administrativo, 190 questões e 3 gabaritos documentado em `docs/auxiliar-administrativo-trindade-2026-corpus-igeduc.md`.
-5. [ ] Inventariar acervo global e dependências técnicas.
+5. [ ] Inventariar acervo global e dependências técnicas. **Em andamento:** 8 manifestos schema v3 da linha atual inventariados (7.753 questões / 38.765 alternativas); module-source/staging/simulados identificados; exportação do banco de produção sem PII ainda pendente.
 6. [ ] Fechar alocação por tópico e dossiê de incidência.
 7. [ ] Concluir aulas e produção de questões.
 8. [ ] Aprovar revisões e auditorias globais.
@@ -137,3 +137,14 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - padrões de linguagem, formato, distratores e incidências aderentes à matriz registrados no dossiê;
 - produção APROVA permanece em 0 questões e 0/59 aulas: este lote foi documental, sem inflar progresso editorial;
 - banco de produção: não acessado nem alterado; migration/importação/publicação/deploy: não executados.
+
+
+### Lote F2.1 — inventário versionado e segurança transacional
+- inventário versionado consolidado em `docs/auxiliar-administrativo-trindade-2026-inventario-acervo.md`: 8 manifestos schema v3, 7.753 questões e 38.765 alternativas, com blobs SHA registrados;
+- Farmacêutico (1.200 questões) e GCM (1.300) na branch atual conferem com os blobs das branches de retificação consultadas;
+- migration da taxonomia na linha atual confirmada como `000008_content_taxonomy`; a migration `000007_question_bank` permanece separada. Há branch histórica divergente que usou o número 000007 também para taxonomia; o estado aplicado em produção não será inferido por Git;
+- `question_sources` deixou de usar `DO UPDATE` silencioso no conflito. A nova resolução reutiliza somente metadados equivalentes e falha com rollback quando a identidade possui metadados divergentes;
+- testes de integração para fonte equivalente e fonte divergente foram adicionados, porém não executados nesta sessão por falta de PostgreSQL isolado/conectado e ausência de workflow automático no commit;
+- colisão de slug sem `replace` continua sendo recusada; a mensagem de erro não direciona mais automaticamente para a operação destrutiva;
+- banco de produção, usuários, respostas e progresso: **zero alterações**;
+- exportação de produção sem PII e confirmação de migrations/dirty/módulo/slug ainda são gates reais da Fase 2.
