@@ -1,0 +1,445 @@
+# HANDOFF OFICIAL — APROVA: AUXILIAR ADMINISTRATIVO — TRINDADE/PE 2026
+
+**Atualizado em:** 22/09/2026  
+**Repositório privado:** `luandev93/aprova`  
+**Branch exclusiva:** `content/auxiliar-administrativo-trindade-2026`  
+**Commit-base:** `07ca69f35f9b96d18e8ac95d7d1c772b37a6ae57`  
+**Estado:** planejamento e matriz inicial concluídos; produção editorial ainda não iniciada.
+
+---
+
+## 1. INSTRUÇÃO PARA O NOVO CHAT
+
+Continue a execução do curso **Auxiliar Administrativo — Trindade/PE 2026** no APROVA. Você possui autorização para trabalhar no repositório privado, pesquisar fontes, produzir conteúdo, criar commits e atualizar a branch exclusiva. Trabalhe com autonomia até deixar o pacote completo e revisável.
+
+Antes de qualquer alteração, leia integralmente:
+
+1. `docs/auxiliar-administrativo-trindade-2026-handoff.md` — este documento;
+2. `docs/auxiliar-administrativo-trindade-2026-plano.md`;
+3. `docs/auxiliar-administrativo-trindade-2026-matriz.md`;
+4. `content/auxiliar-administrativo-trindade-2026/plan.json`;
+5. `docs/content-import.md`;
+6. `apps/api/cmd/content-import/main.go`;
+7. `apps/api/internal/contentimport/content.go`;
+8. `docs/app-handoff.md` e `docs/infra-handoff.md`;
+9. qualquer `AGENTS.md` aplicável ao diretório que será alterado.
+
+Leia também os dois anexos originais desta frente, caso estejam disponíveis no novo chat:
+
+- `Markdown(10).md colado` — especificação editorial geral;
+- `Markdown (2).md colado` — especificação obrigatória de Auxiliar Administrativo;
+- `Edital-001.2026-Trindade-PE-04.09.26(6).pdf` — edital fornecido.
+
+Se os anexos não estiverem disponíveis, o plano e este handoff preservam os requisitos essenciais; use o edital oficial e suas retificações como fonte máxima.
+
+Não reinicie o planejamento. Continue da fase de pesquisa documental, inventário e calibração editorial. Atualize o status nos documentos a cada lote real. Não declare porcentagem do curso com base apenas no número de itens do checklist.
+
+---
+
+## 2. OBJETIVO
+
+Criar e integrar ao APROVA um curso completo para:
+
+- **Cargo:** Auxiliar Administrativo;
+- **Escolaridade:** Ensino Médio;
+- **Concurso:** Prefeitura de Trindade/PE, Edital nº 001/2026;
+- **Banca:** IGEDUC;
+- **Meta bruta:** aproximadamente 1.200 questões;
+- **Gate final:** pelo menos 1.000 questões ativas, válidas, únicas e aprovadas após todas as auditorias;
+- **Cobertura:** 100% dos 59 tópicos oficiais;
+- **Aulas:** conteúdo didático suficiente em todos os tópicos;
+- **Alternativas:** exatamente cinco por questão e uma única correta;
+- **Dificuldade final aproximada:** 30% fácil, 40% média, 30% difícil;
+- **Unicidade:** dentro do curso e contra todo o banco do APROVA.
+
+Volume bruto não encerra o trabalho. Se após a auditoria restarem 997 questões válidas, o curso continua incompleto.
+
+---
+
+## 3. REGRA PRINCIPAL DE SEGURANÇA
+
+O banco está em produção e contém usuários ativos. Toda implementação deverá ser aditiva e preservar:
+
+- usuários e autenticação;
+- assinaturas, módulos e acessos;
+- cursos e questões existentes;
+- respostas e tentativas;
+- progresso de estudo;
+- simulados;
+- histórico e métricas.
+
+Não usar `--replace` para o novo curso. Não apagar ou recriar IDs. Não executar limpeza global, reset, seed destrutivo, importador contra slug existente, migration ou deploy automático.
+
+A autorização atual cobre pesquisa, conteúdo, código, testes, commits e preparação do pacote. **Importação no banco de produção, publicação do curso, migration e deploy exigem autorização expressa do usuário quando o pacote concreto estiver pronto e validado.**
+
+---
+
+## 4. ESTADO REAL CONCLUÍDO
+
+### GitHub
+
+O acesso ao repositório foi confirmado com permissão administrativa, leitura e escrita.
+
+A branch foi criada:
+
+`content/auxiliar-administrativo-trindade-2026`
+
+Base utilizada:
+
+`07ca69f35f9b96d18e8ac95d7d1c772b37a6ae57`
+
+Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/2026. A branch padrão do repositório continha documentação antiga e não foi usada como base.
+
+### Commits já realizados
+
+1. `fa0af79d21430656d9d654f96f82dfbfb47e30fd`  
+   `docs: define execution and production safety plan for auxiliar administrativo`
+
+2. `245798cc5246d82737e35c78932a1d3b4e8abc9c`  
+   `content: map 59 official topics for auxiliar administrativo`
+
+3. `ce2184127908ab5459d8075ae2dffde2c45bfe47`  
+   `docs: add readable curriculum progress for auxiliar administrativo`
+
+### Arquivos criados
+
+- `docs/auxiliar-administrativo-trindade-2026-plano.md`;
+- `docs/auxiliar-administrativo-trindade-2026-matriz.md`;
+- `content/auxiliar-administrativo-trindade-2026/plan.json`.
+
+### Estado editorial
+
+- tópicos extraídos: **59/59**;
+- questões produzidas: **0**;
+- questões validadas: **0/1.000**;
+- aulas concluídas: **0/59 unidades planejadas**;
+- corpus IGEDUC documentado: **pendente**;
+- inventário global do acervo: **pendente**;
+- manifesto v3 final: **pendente**;
+- migration: **não executada**;
+- importação: **não executada**;
+- publicação: **não executada**;
+- deploy: **não executado**.
+
+---
+
+## 5. MATRIZ OFICIAL EXTRAÍDA
+
+A prova possui 50 questões e 100 pontos.
+
+| Disciplina | Questões da prova | Valor por questão | Pontos | Tópicos | Meta bruta inicial |
+|---|---:|---:|---:|---:|---:|
+| Língua Portuguesa | 10 | 2,0 | 20 | 9 | 240 |
+| Informática | 10 | 1,4 | 14 | 15 | 180 |
+| Conhecimentos Profissionais | 15 | 2,7 | 40,5 | 20 | 480 |
+| Direito Administrativo | 15 | 1,7 | 25,5 | 15 | 300 |
+| **Total** | **50** | — | **100** | **59** | **1.200** |
+
+A distribuição é provisória. Ajuste por tópico somente depois do levantamento de incidência da IGEDUC. Conhecimentos específicos somam 66 pontos e justificam maior concentração inicial.
+
+### Português — 9 tópicos
+
+1. Acentuação gráfica;
+2. Análise e interpretação de textos;
+3. Coerência textual;
+4. Coesão textual;
+5. Concordância nominal;
+6. Concordância verbal;
+7. Emprego da crase;
+8. Ortografia oficial;
+9. Pontuação.
+
+### Informática — 15 tópicos
+
+1. Aplicativos de edição de texto;
+2. Armazenamento em nuvem;
+3. Backup de dados;
+4. Conceitos básicos de hardware e software;
+5. Correio eletrônico;
+6. Ferramentas de planilhas eletrônicas;
+7. Formatação de documentos;
+8. Internet e navegação em navegadores;
+9. Noções de segurança da informação;
+10. Sistema operacional Windows;
+11. Softwares de apresentação;
+12. Teclas de atalho;
+13. Uso de periféricos;
+14. Uso de pastas e gerenciamento de arquivos;
+15. Vírus e malware.
+
+### Conhecimentos Profissionais — 20 tópicos
+
+1. Atendimento ao público e orientação aos usuários;
+2. Recebimento, conferência e organização de documentos;
+3. Protocolo, registro e encaminhamento de documentos e processos;
+4. Formulários, requerimentos e documentos administrativos;
+5. Arquivamento físico e digital;
+6. Controle de entrada, saída e tramitação de processos;
+7. Atendimento telefônico e comunicação institucional;
+8. Digitação, edição e formatação de documentos;
+9. Ofícios, memorandos, declarações e comunicações internas;
+10. Cadastros e registros em sistemas;
+11. Consulta e lançamento de informações;
+12. Agendas, reuniões e compromissos;
+13. Controle de materiais e documentos;
+14. Planilhas e controles administrativos;
+15. Solicitações internas e externas;
+16. Conferência de dados em documentos;
+17. Relatórios e levantamentos;
+18. Localização e disponibilização de documentos;
+19. Controle de prazos e demandas;
+20. Rotinas administrativas e apoio aos setores.
+
+### Direito Administrativo — 15 tópicos
+
+1. Agentes públicos;
+2. Atos administrativos;
+3. Bens públicos;
+4. Controle interno e externo;
+5. Fiscalização e gestão de contratos;
+6. Improbidade administrativa;
+7. Lei nº 14.133/2021;
+8. Poder de polícia;
+9. Poderes administrativos;
+10. Princípios da Administração Pública;
+11. Prescrição e decadência;
+12. Responsabilidade civil do Estado;
+13. Sanções e processo sancionador;
+14. Tribunal de Contas;
+15. Lei nº 9.784/1999.
+
+Os títulos integrais e suas chaves estão no `plan.json` e na matriz versionada.
+
+---
+
+## 6. REQUISITOS DO EDITAL JÁ IDENTIFICADOS
+
+No documento fornecido:
+
+- requisito: Ensino Médio completo no momento da posse;
+- jornada: 30 horas semanais;
+- remuneração indicada: R$ 1.621,00;
+- vagas: 20 ampla concorrência + 1 PCD = 21;
+- eliminação: pontuação total inferior a 50 pontos ou nota zero em qualquer disciplina;
+- a prova pode usar textos, gráficos, imagens e situações-problema.
+
+Essas informações precisam ser verificadas contra retificações oficiais antes de divulgação pública.
+
+---
+
+## 7. PADRÃO EDITORIAL OBRIGATÓRIO
+
+A produção deve refletir evidências reais da IGEDUC, priorizando:
+
+1. IGEDUC + Auxiliar Administrativo;
+2. IGEDUC + Assistente Administrativo;
+3. IGEDUC + Agente/Auxiliar de Administração;
+4. IGEDUC + cargos administrativos de nível médio;
+5. concursos municipais semelhantes;
+6. outras bancas somente para lacunas.
+
+Registrar prova, ano, cargo, órgão, questão, URL, tópico, forma de cobrança, nível aparente, armadilha e fundamento. Não inventar referência, frequência ou comportamento da banca.
+
+Cada questão precisa avaliar conhecimento real por formatos variados: conceito, distinção, aplicação, situação prática, sequência, associação, assertivas e regra/exceção. Negativas e “INCORRETA” devem aparecer apenas quando forem úteis.
+
+Os distratores devem ser plausíveis e baseados em erros reais: etapa errada, finalidade trocada, competência incorreta, regra usada na exceção, prazo próximo, princípio confundido, comando parecido ou classificação parcialmente correta.
+
+Questão difícil exige maior domínio ou raciocínio. Redação confusa e ambiguidade não contam como dificuldade.
+
+Toda questão precisa de explicação útil: fundamento da correta, raciocínio, ponto-chave e armadilha. Explicações genéricas não passam.
+
+---
+
+## 8. UNICIDADE E AUDITORIA
+
+Auditar o novo curso contra todos os cursos, questões ativas/inativas, simulados e staging acessíveis.
+
+Não considerar inédita uma questão que apenas altere:
+
+- palavras do enunciado;
+- ordem das alternativas;
+- nomes de personagens;
+- números do mesmo cálculo;
+- pergunta afirmativa para negativa;
+- cargo da situação;
+- mesma pegadinha ou mesmo raciocínio;
+- mesma combinação de distratores.
+
+A auditoria precisa abranger texto, semântica, raciocínio, situação, distratores e fundamento. Similaridade automática serve para selecionar casos; a decisão editorial precisa ser registrada.
+
+Também auditar:
+
+- distribuição A–E, visando aproximadamente 18%–22% por letra;
+- maior sequência de uma letra;
+- padrões AB/ABC e alternância artificial;
+- correlação entre dificuldade e gabarito;
+- tamanho da correta contra distratores;
+- alternativas repetidas;
+- explicações repetidas;
+- cinco opções distintas;
+- uma única resposta defensável;
+- tópico, dificuldade, revisão e fonte;
+- questões fora do edital;
+- normas revogadas ou desatualizadas.
+
+A conclusão exige zero duplicatas exatas, zero similaridades críticas não resolvidas e pelo menos 1.000 aprovadas líquidas.
+
+---
+
+## 9. ACHADOS TÉCNICOS QUE O NOVO CHAT NÃO PODE IGNORAR
+
+### `--replace` é destrutivo
+
+O importador consulta o curso pelo slug. Com `--replace`, executa exclusão do curso existente e recria sua árvore. Para esta frente, o procedimento deve proibir `--replace`.
+
+Sem `--replace`, slug existente provoca erro dentro da transação. Isso evita duplicação, mas não representa um upsert idempotente.
+
+### Fontes podem afetar cursos antigos
+
+No schema v3, `question_sources` usa conflito por:
+
+`source_type + COALESCE(question_ref, '') + COALESCE(source_url, '')`
+
+e executa `DO UPDATE` dos metadados. Uma carga nova pode alterar uma fonte compartilhada com questão antiga. Autorais vazias em referência e URL podem colidir entre si.
+
+Antes da carga real, implementar ou comprovar uma solução segura:
+
+- reutilizar uma fonte existente apenas quando os metadados forem equivalentes;
+- abortar quando houver divergência;
+- não atualizar fonte de outro curso silenciosamente;
+- não inventar URL ou referência para evitar colisão;
+- cobrir isso com teste de integração real.
+
+Mudança compartilhada no importador deve ficar em commit separado do conteúdo.
+
+### Outros cuidados
+
+- O módulo referenciado precisa existir;
+- curso novo deve entrar com `is_published: false`;
+- `-dry-run` valida o manifesto em memória, mas não testa escrita, transação ou preservação do banco;
+- workflows antigos de professor e expansão fixam outras branches e podem escrever conteúdo; não reutilizá-los como atalho;
+- `cloudbuild-release.yaml` cria imagens, implanta API/WEB e move tráfego; não serve para uma simples carga editorial;
+- preferir zero migrations e zero deploy de aplicação se o schema e o importador corrigido suportarem a carga.
+
+---
+
+## 10. SEQUÊNCIA EXATA PARA CONTINUAR
+
+### Fase 1 — Reconstrução documental
+
+1. Verificar a página oficial do concurso e todas as retificações;
+2. confirmar que a matriz de 59 tópicos continua vigente;
+3. montar corpus de provas e gabaritos definitivos IGEDUC;
+4. criar dossiê de incidência e estilo por disciplina;
+5. registrar fontes primárias vigentes para Direito Administrativo e Informática.
+
+### Fase 2 — Inventário técnico e editorial
+
+1. Inventariar manifestos de todas as branches relevantes;
+2. obter exportação do banco em produção sem dados pessoais;
+3. incluir questões ativas, inativas, de simulados e staging;
+4. registrar origem, data, hash e escopo do baseline;
+5. conferir migrations aplicadas, `dirty=false`, constraints e relacionamentos;
+6. testar colisões de slug, módulo e fontes.
+
+Se não houver uma exportação integral, não afirmar que houve auditoria global.
+
+### Fase 3 — Amostra de calibração
+
+Produzir um primeiro lote pequeno cobrindo as quatro disciplinas. Revisar estilo, explicações, dificuldade, distratores, taxonomia, proveniência e similaridade antes de gerar lotes grandes.
+
+### Fase 4 — Produção
+
+Produzir aulas e questões em commits pequenos, por disciplina/tópico. Usar status `PENDENTE` até revisão técnica e editorial. Não gerar 1.200 variações mecânicas.
+
+### Fase 5 — Auditoria e reposição
+
+Executar auditorias, corrigir ou bloquear itens e repor perdas até restarem pelo menos 1.000 questões validadas.
+
+### Fase 6 — Manifesto e ensaio
+
+Gerar manifesto schema v3 com curso oculto. Validar em memória e em PostgreSQL isolado compatível. Testar:
+
+- primeira carga;
+- repetição da carga;
+- slug existente;
+- falha intermediária e rollback;
+- módulo ausente;
+- fonte compartilhada igual e divergente;
+- preservação de registros antigos;
+- progresso de aluno existente;
+- aluno com vários cursos;
+- acesso ao curso oculto;
+- simulado na proporção 10/10/15/15.
+
+### Fase 7 — Pacote para autorização
+
+Entregar manifesto congelado e hash, relatório editorial, auditoria global, resultados de testes, inventário antes/depois, plano de carga, backup/restauração comprovada e rollback específico. Somente então solicitar autorização para importação/publicação/deploy necessários.
+
+---
+
+## 11. PROTEÇÃO E RECUPERAÇÃO
+
+Antes de produção:
+
+- confirmar revisão, digest da imagem e commit servidos no Cloud Run;
+- confirmar versão real do schema;
+- criar backup recente;
+- restaurar o backup em ambiente isolado e validar;
+- capturar snapshot consistente do banco;
+- verificar slug, módulo e fontes;
+- usar conta com privilégios mínimos;
+- definir janela e critérios de aborto.
+
+Depois da carga, a primeira contenção é ocultar o novo curso. Não apagar um curso que já recebeu respostas. Restaurar o banco inteiro pode apagar progresso posterior ao backup; recuperação deve ser seletiva sempre que possível.
+
+---
+
+## 12. STATUS A SER MANTIDO
+
+Atualize este quadro somente com evidência:
+
+| Marco | Estado |
+|---|---|
+| Escopo e proteção | Concluído |
+| Branch isolada | Concluído |
+| Matriz do edital | Concluído |
+| Retificações e corpus IGEDUC | Pendente |
+| Inventário global | Pendente |
+| Dossiê e alocação final | Pendente |
+| Aulas | 0/59 |
+| Questões validadas | 0/1.000 |
+| Auditorias globais | Pendente |
+| Manifesto final | Pendente |
+| Ensaio transacional | Pendente |
+| Importação em produção | Não executada |
+| Publicação | Não executada |
+| Deploy | Não executado |
+
+---
+
+## 13. CRITÉRIO DE PRONTO
+
+O pacote editorial só estará pronto quando houver:
+
+- 59/59 tópicos cobertos;
+- aulas completas;
+- pelo menos 1.000 questões únicas e aprovadas;
+- distribuição de dificuldade saudável;
+- gabaritos sem vício;
+- fontes verificáveis;
+- zero duplicatas exatas;
+- zero conflitos críticos;
+- zero questões sem explicação, tópico, dificuldade ou cinco alternativas;
+- auditoria contra todo o acervo;
+- manifesto v3 consistente;
+- build/testes relevantes aprovados;
+- preservação dos cursos e progressos demonstrada.
+
+A implantação só estará pronta depois da autorização, carga controlada, validações funcionais e monitoramento.
+
+---
+
+## 14. PRIMEIRA AÇÃO RECOMENDADA NO NOVO CHAT
+
+Sincronize a branch sem sobrescrever os commits existentes, leia os arquivos obrigatórios e informe um status curto. Em seguida, comece imediatamente a Fase 1 e a Fase 2: retificações, corpus IGEDUC, fontes oficiais, inventário do acervo e correção/teste do risco de `question_sources`. Não peça nova confirmação para pesquisa, commits ou preparação, pois isso já foi autorizado. Não faça importação, publicação, migration ou deploy até o pacote concreto estar pronto para autorização final.
