@@ -104,12 +104,28 @@ Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/20
 4. `6431b5cb85dac6928fdf65599c7c4cc1e5b905ad`  
    `docs: document IGEDUC corpus for auxiliar administrativo`
 
+5. `9e452e06cf9f6ece19a5fca4a81e76bdf90018fb`  
+   `fix: prevent question source metadata overwrite`
+
+6. `423a2a12b776968de1a65dc12b4d088e005d19fb`  
+   `test: guard shared question source metadata`
+
+7. `c14c0222541b937bf829328d79a8ad127482b7fe`  
+   `docs: document safe shared source import behavior`
+
+8. `1b5a764feda2d503f0e6d00924076698e6266b62`  
+   `fix: make slug collision refusal non-destructive`
+
+9. `60d3a864389877f1ed74321b079745b6db7133ee`  
+   `docs: inventory versioned question corpus for auxiliar administrativo`
+
 ### Arquivos criados
 
 - `docs/auxiliar-administrativo-trindade-2026-plano.md`;
 - `docs/auxiliar-administrativo-trindade-2026-matriz.md`;
 - `content/auxiliar-administrativo-trindade-2026/plan.json`;
-- `docs/auxiliar-administrativo-trindade-2026-corpus-igeduc.md`.
+- `docs/auxiliar-administrativo-trindade-2026-corpus-igeduc.md`;
+- `docs/auxiliar-administrativo-trindade-2026-inventario-acervo.md`.
 
 ### Estado editorial
 
@@ -118,7 +134,7 @@ Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/20
 - questões validadas: **0/1.000**;
 - aulas concluídas: **0/59 unidades planejadas**;
 - corpus IGEDUC documentado: **inicial — 3 provas de Auxiliar Administrativo, 190 questões e 3 gabaritos; expansão ainda pendente**;
-- inventário global do acervo: **pendente**;
+- inventário do acervo versionado: **inicial concluído — 8 manifestos schema v3, 7.753 questões e hashes registrados; exportação do banco de produção e inventário global ainda pendentes**;
 - manifesto v3 final: **pendente**;
 - migration: **não executada**;
 - importação: **não executada**;
@@ -409,13 +425,13 @@ Atualize este quadro somente com evidência:
 | Branch isolada | Concluído |
 | Matriz do edital | Concluído |
 | Retificações e corpus IGEDUC | Em andamento — edital atualizado de 17/09/2026 conferido; matriz 59/59 preservada; 3 provas/190 questões e 3 gabaritos documentados |
-| Inventário global | Pendente |
+| Inventário global | Em andamento — baseline GitHub: 8 manifestos / 7.753 questões; produção sem PII ainda não exportada |
 | Dossiê e alocação final | Pendente |
 | Aulas | 0/59 |
 | Questões validadas | 0/1.000 |
 | Auditorias globais | Pendente |
 | Manifesto final | Pendente |
-| Ensaio transacional | Pendente |
+| Ensaio transacional | Pendente — correção de colisão de `question_sources` e testes de integração já versionados, ainda não executados contra PostgreSQL |
 | Importação em produção | Não executada |
 | Publicação | Não executada |
 | Deploy | Não executado |
@@ -447,3 +463,18 @@ A implantação só estará pronta depois da autorização, carga controlada, va
 ## 14. PRIMEIRA AÇÃO RECOMENDADA NO NOVO CHAT
 
 Sincronize a branch sem sobrescrever os commits existentes, leia os arquivos obrigatórios e informe um status curto. Em seguida, comece imediatamente a Fase 1 e a Fase 2: retificações, corpus IGEDUC, fontes oficiais, inventário do acervo e correção/teste do risco de `question_sources`. Não peça nova confirmação para pesquisa, commits ou preparação, pois isso já foi autorizado. Não faça importação, publicação, migration ou deploy até o pacote concreto estar pronto para autorização final.
+
+
+## 15. LOG DE CONTINUIDADE — 22/09/2026
+
+### Lote F2.1 — inventário e proteção do importador
+
+- baseline de 8 manifestos schema v3 reconstruído na branch: **7.753 questões / 38.765 alternativas**;
+- hashes dos blobs e contagens registrados em `docs/auxiliar-administrativo-trindade-2026-inventario-acervo.md`;
+- linha atual de migrations confirmada com `000007_question_bank`, `000008_content_taxonomy` e migrations posteriores; foi registrada uma divergência histórica de numeração em branch antiga, sem inferir o estado aplicado em produção;
+- o risco de `question_sources` foi corrigido: fonte existente só é reutilizada se todos os metadados forem equivalentes; divergência aborta a transação sem `DO UPDATE` destrutivo;
+- dois testes de integração foram adicionados para reutilização segura e conflito divergente/rollback;
+- mensagem de colisão de slug deixou de instruir automaticamente o operador a usar `--replace`;
+- **testes PostgreSQL ainda não executados nesta sessão** e não houve workflow automático; portanto, o marco continua pendente de evidência de execução;
+- PostgreSQL de produção não foi acessado nem alterado. Exportação sem PII, migrations aplicadas/dirty, módulo e colisões reais continuam pendentes;
+- migration, importação, publicação e deploy: **não executados**.
