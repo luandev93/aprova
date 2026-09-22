@@ -11,7 +11,7 @@
     ],
     "scope": "Edital oficial reconferido na versão atualizada de 17/09/2026; matriz de 59 tópicos preservada. Corpus IGEDUC de calibração: 13 cadernos administrativos, 800 questões e 13 gabaritos."
   },
-  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PORTUGUES_240_PRODUZIDAS",
+  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PORTUGUES_240_COMPLETO_INFORMATICA_34_DE_180",
   "minimum_validated_questions": 1000,
   "production_target": 1200,
   "subjects": [
@@ -155,37 +155,43 @@
         {
           "key": "AUX-INF-01",
           "official_title": "Aplicativos de edição de texto",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "16_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 16,
           "official_evidence_refs": [
             "Belo Jardim/PE 2023 Q85",
             "Parnamirim/PE 2025 Q12/Q17",
             "Craíbas/AL 2025 Q11"
-          ]
+          ],
+          "produced_questions": 16,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-02",
           "official_title": "Armazenamento em nuvem",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "8_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 8,
           "official_evidence_refs": [
             "CRMV-BA 2025 Q6"
-          ]
+          ],
+          "produced_questions": 8,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-03",
           "official_title": "Backup de dados",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "10_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 10,
           "official_evidence_refs": [
             "Parnamirim/PE 2025 Q20"
-          ]
+          ],
+          "produced_questions": 10,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-INF-04",
@@ -776,13 +782,19 @@
     "documentary_phase_status": "CONCLUIDA",
     "direct_igeduc_topic_evidence": 58,
     "adjacent_igeduc_topic_evidence": 1,
-    "total_questions_produced": 290,
-    "course_staging_questions_produced": 240,
+    "total_questions_produced": 324,
+    "course_staging_questions_produced": 274,
     "locally_audited_topic_lessons": 3,
     "portuguese_planned_questions": 240,
     "portuguese_questions_produced": 240,
     "portuguese_topics_with_lesson": 9,
-    "portuguese_topics_structurally_complete": 9
+    "portuguese_topics_structurally_complete": 9,
+    "informatics_planned_questions": 180,
+    "informatics_questions_produced": 34,
+    "informatics_topics_with_lesson": 3,
+    "total_topics_with_lesson_draft": 12,
+    "senior_editorial_gate_status": "ATIVO",
+    "senior_gate_new_informatics_topics_structurally_audited": 3
   },
   "allocation_basis": {
     "version": "v1",
