@@ -1,0 +1,767 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic_key": "AUX-POR-01",
+    "topic": "Acentuação gráfica",
+    "position": 1,
+    "source_section": "Edital Trindade/PE 2026 — Língua Portuguesa",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 18
+  },
+  "lesson": {
+    "title": "Aula 01 — Acentuação gráfica",
+    "objective": "Dominar as regras de acentuação cobradas pela IGEDUC, incluindo classificação tônica, hiatos, ditongos abertos e acentos diferenciais vigentes.",
+    "status": "PENDENTE_REVISAO_EDITORIAL",
+    "content_markdown": "# Aula 01 — Acentuação gráfica\n\n## 1. Primeiro passo: localizar a sílaba tônica\nA classificação depende da posição da sílaba tônica:\n- **oxítona**: última sílaba tônica — café, também;\n- **paroxítona**: penúltima sílaba tônica — fácil, júri;\n- **proparoxítona**: antepenúltima sílaba tônica — médico, público, lâmpada.\n\nToda proparoxítona é acentuada.\n\n## 2. Monossílabos tônicos\nAcentuam-se os monossílabos tônicos terminados em **a(s), e(s), o(s)**: pá, pés, pó. Monossílabos átonos como de, se, me não recebem acento por essa regra.\n\n## 3. Oxítonas\nA regra geral acentua oxítonas terminadas em **a(s), e(s), o(s), em, ens**: sofá, você, cipó, também, parabéns.\n\n## 4. Paroxítonas\nAcentuam-se paroxítonas em diversas terminações menos usuais, como **l, n, r, x, ps, i(s), u(s), um/uns, ã(s), ão(s)** e ditongos, entre outras previstas pela norma: fácil, hífen, caráter, tórax, bíceps, júri, vírus, álbum, órfã.\n\nEm prova objetiva, identifique primeiro a tonicidade e só depois aplique a regra da terminação.\n\n## 5. Hiatos com i e u tônicos\nO **i** ou **u** tônico pode receber acento quando forma hiato e atende às condições da regra: saída, saúde, baú, Piauí. Há restrições importantes, como casos diante de **nh** e alterações introduzidas pelo Acordo Ortográfico.\n\n## 6. Mudanças relevantes do Acordo Ortográfico\nPerderam acento, entre outros casos:\n- ditongos abertos **éi/ói** em palavras paroxítonas: ideia, assembleia, heroico, jiboia;\n- sequências **oo** e **ee** em formas como voo, enjoo, leem;\n- **i/u tônicos após ditongo em paroxítonas**, em casos como feiura.\n\nAtenção: oxítonas com ditongo aberto continuam acentuadas, como herói.\n\n## 7. Acentos diferenciais que continuam importantes\n- **pôde** (pretérito) × **pode** (presente);\n- **pôr** (verbo) × **por** (preposição);\n- **tem/têm** e **vem/vêm** para distinguir singular e plural.\n\n## 8. Estratégia de prova IGEDUC\nA banca costuma usar:\n1. palavra isolada com justificativa;\n2. lista em que todas devem estar corretas;\n3. assertivas V/F;\n4. grafias antigas do Acordo Ortográfico como distrator;\n5. classificação tônica trocada;\n6. regra correta aplicada à palavra errada.\n\nEvite decorar só exemplos. Classifique a tonicidade, observe a terminação e verifique se há hiato, ditongo aberto ou acento diferencial.\n\n## 9. Revisão rápida\n- proparoxítona: sempre acentuada;\n- oxítona em a/e/o/em/ens: regra frequente;\n- paroxítonas: atenção às terminações específicas;\n- hiato: verifique i/u tônico e exceções;\n- ideia/heroico/jiboia: sem acento;\n- herói: com acento;\n- pôde/pode, pôr/por, têm/tem e vêm/vem: contrastes essenciais.",
+    "question_pool_policy": {
+      "target": 18,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-POR-ACENT-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Em um memorando, foi necessário distinguir o presente do pretérito do verbo poder. Assinale a frase corretamente grafada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Ontem, a chefia pode concluir a análise antes do prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Ontem, a chefia pôde concluir a análise antes do prazo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Hoje, a chefia pôde concluir a análise se receber os anexos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A chefia não pôde analisar o processo neste momento, pois ainda aguarda os documentos de hoje.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe sempre pôde acessar o sistema quando ele está disponível.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Pôde” é a forma do pretérito perfeito e recebe acento diferencial para se distinguir de “pode”, forma do presente. Na frase correta, o marcador “ontem” exige o passado.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — acento diferencial em proposição curta"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que as duas palavras estão de acordo com as regras atuais de acentuação.",
+        "options": [
+          {
+            "position": 1,
+            "body": "herói — ideia",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "heroi — idéia",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "heróí — idéia",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "heroi — ideia",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "herói — idéia",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Herói” é oxítona com ditongo aberto tônico e mantém o acento. “Ideia” é paroxítona com ditongo aberto e perdeu o acento com o Acordo Ortográfico.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — ortografia e acentuação em julgamento",
+          "Belo Jardim 2023 — regra de acentuação"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Sobre o acento em “saída”, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O acento ocorre porque a palavra é proparoxítona.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O acento decorre de regra aplicável a toda palavra terminada em “a”.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O “i” tônico forma hiato, fica sozinho na sílaba e recebe acento nas condições da regra.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O acento é diferencial e serve para distinguir “saída” de outra palavra homógrafa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A palavra é oxítona terminada em ditongo aberto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Em “saída” (sa-í-da), o “i” é tônico e forma hiato, ficando sozinho na sílaba. A regra do hiato justifica o acento.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — hiato e acentuação"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa que contém somente palavras proparoxítonas.",
+        "options": [
+          {
+            "position": 1,
+            "body": "relatório — possível — caráter",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "médico — público — lâmpada",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "também — alguém — parabéns",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "saída — saúde — baú",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fácil — júri — tórax",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Médico”, “público” e “lâmpada” têm a sílaba tônica na antepenúltima posição; todas as proparoxítonas são acentuadas.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Garanhuns 2025 — classificação e regra em alternativa objetiva"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Qual palavra está corretamente acentuada por ser oxítona terminada em “em”?",
+        "options": [
+          {
+            "position": 1,
+            "body": "item",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "jovem",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "também",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "ordem",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "origem",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Também” é oxítona terminada em “em”, por isso recebe acento. As demais são paroxítonas e não recebem acento pela regra apresentada.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — regra de oxítonas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Analise as afirmativas.\nI. Todas as proparoxítonas são acentuadas.\nII. Oxítonas terminadas em “a”, “e”, “o”, “em” e “ens” podem receber acento conforme a regra geral.\nIII. Toda paroxítona terminada em “a” deve receber acento.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Apenas III.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Apenas I.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Apenas II e III.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Apenas I e II.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "I, II e III.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. A afirmativa III é falsa: a terminação “a” é comum em paroxítonas não acentuadas, como “casa”.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "AESGA/Garanhuns 2025 — assertivas combinadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a frase em que o acento diferencial está corretamente empregado.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O servidor saiu cedo pôr causa da reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "É necessário por o número do processo no campo indicado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A equipe decidiu pôr os documentos na pasta correta.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O setor deve pôrque a data no cabeçalho.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O formulário foi enviado pôr e-mail.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Pôr”, verbo, recebe acento diferencial; a preposição “por” não recebe. A frase C usa o verbo no sentido de colocar.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — acento diferencial"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta quanto às formas do verbo ter.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O setor têm três computadores disponíveis.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Os setores tem três computadores disponíveis.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A unidade têm um servidor responsável pelo arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "As unidades têm procedimentos próprios de conferência.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "A chefia e o protocolo tem acesso ao sistema.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na terceira pessoa do plural, usa-se “têm”; na terceira pessoa do singular, “tem”. “As unidades têm” está correto.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — regra gramatical aplicada a frase funcional"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "De acordo com a ortografia vigente, assinale a forma correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "vôo",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "enjôo",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "vôos",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "enjoo",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "lêem",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com o Acordo Ortográfico, palavras como “voo” e “enjoo” perderam o circunflexo, assim como “leem”. Entre as opções, “enjoo” está correta.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — cobrança de forma atual da ortografia"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa em que a ausência de acento está correta segundo a regra dos hiatos após ditongo em palavras paroxítonas.",
+        "options": [
+          {
+            "position": 1,
+            "body": "feiúra",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "feiura",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "bocaiúva",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "baú",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "saída",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Feiura” perdeu o acento no “u” porque, em palavra paroxítona, o “i” ou “u” tônico após ditongo não recebe acento nessa configuração. “Baú” e “saída” seguem outras condições e mantêm o acento.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — atualização ortográfica por regra específica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que a palavra deve permanecer acentuada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "ideia",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "assembleia",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "heroico",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "jiboia",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Piauí",
+            "is_correct": true
+          }
+        ],
+        "explanation": "“Piauí” mantém o acento no “i” tônico em hiato. “Ideia”, “assembleia”, “heroico” e “jiboia” são exemplos de formas que perderam o acento dos ditongos abertos em paroxítonas.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "AESGA/Garanhuns 2025 — ortografia/acordo ortográfico"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que todas as palavras estão corretamente grafadas.",
+        "options": [
+          {
+            "position": 1,
+            "body": "fácil — júri — tórax",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "facil — júri — tórax",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "fácil — juri — toráx",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fácíl — júri — tórax",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fácil — júri — torax",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Fácil”, “júri” e “tórax” são paroxítonas que recebem acento em razão de suas terminações.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — lista de palavras para julgamento"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Considere as formas “tem/têm” e “vem/vêm”. Assinale a alternativa inteiramente correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Ele têm acesso; eles tem acesso; ele vêm cedo; eles vem cedo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Ele tem acesso; eles têm acesso; ele vem cedo; eles vêm cedo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Ele têm acesso; eles têm acesso; ele vem cedo; eles vem cedo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Ele tem acesso; eles tem acesso; ele vêm cedo; eles vêm cedo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Ele tem acesso; eles têm acesso; ele vêm cedo; eles vem cedo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Singular: “ele tem”, “ele vem”. Plural: “eles têm”, “eles vêm”. Os acentos diferenciais marcam a forma plural.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — concordância verbal e forma gráfica em alternativa"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "A palavra “lâmpada” recebe acento porque é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "oxítona terminada em “a”.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "paroxítona terminada em ditongo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "monossílabo tônico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "proparoxítona.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "paroxítona terminada em “r”.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Lâmpada” é proparoxítona, pois a sílaba tônica é a antepenúltima. Toda proparoxítona é acentuada.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — regra direta em item curto"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Em um documento, foi digitada a forma “gratuíto”. Segundo a norma-padrão brasileira, a correção adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "manter “gratuíto”, pois todo “i” tônico recebe acento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "substituir por “gratúito”.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "substituir por “gratuito”, sem acento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "substituir por “gratuîtó”.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "as duas formas, “gratuito” e “gratuíto”, são equivalentes na escrita formal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A grafia padrão é “gratuito”, sem acento gráfico. A sequência “ui” funciona como ditongo na pronúncia-padrão indicada para a forma escrita.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "AESGA/Garanhuns 2025 — identificação de grafia correta"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Julgue as proposições.\n(__) “Pôde” e “pode” distinguem pretérito e presente.\n(__) “Pôr”, verbo, distingue-se graficamente da preposição “por”.\n(__) “Ideia” mantém o acento agudo obrigatório na ortografia atual.\nAssinale a sequência correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "V, F, V.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "F, V, F.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "V, V, V.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "F, F, V.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "V, V, F.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "As duas primeiras são verdadeiras. “Ideia” não recebe mais acento na ortografia vigente.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — sequência V/F",
+          "Belo Jardim 2023 — acento diferencial"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa em que a justificativa da acentuação está correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "“Baú” recebe acento porque é proparoxítona.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "“Você” recebe acento porque é paroxítona terminada em “e”.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "“Tórax” recebe acento porque é oxítona terminada em “x”.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "“Público” recebe acento por ser paroxítona terminada em “o”.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "“Saúde” recebe acento no “u” por regra de hiato.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Em “saúde”, o “u” tônico forma hiato e recebe acento nas condições da regra. As classificações apresentadas nos demais itens estão erradas.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — justificativa de regra"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-ACENT-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que nenhuma palavra deve receber acento gráfico.",
+        "options": [
+          {
+            "position": 1,
+            "body": "ideia — jiboia — heroico",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "idéia — jibóia — heróico",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "saude — bau — saida",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "facil — torax — juri",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "voce — tambem — parabens",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na ortografia atual, “ideia”, “jiboia” e “heroico” são escritas sem acento. As demais alternativas contêm palavras que exigem acento ou grafias antigas.",
+        "topic_tags": [
+          "Acentuação gráfica"
+        ],
+        "inspiration_refs": [
+          "AESGA/Garanhuns 2025 — ortografia após o Acordo Ortográfico"
+        ]
+      }
+    ]
+  }
+}
