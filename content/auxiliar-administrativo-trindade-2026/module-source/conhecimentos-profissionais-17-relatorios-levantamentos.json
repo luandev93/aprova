@@ -85,8 +85,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "indicar claramente o período a que os dados se referem.",
-            "is_correct": true
+            "body": "usar sempre o ano inteiro.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -109,8 +109,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "usar sempre o ano inteiro.",
-            "is_correct": false
+            "body": "indicar claramente o período a que os dados se referem.",
+            "is_correct": true
           }
         ],
         "explanation": "Sem período, o número perde contexto.",
