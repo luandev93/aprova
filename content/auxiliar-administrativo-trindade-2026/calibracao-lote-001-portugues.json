@@ -1,0 +1,509 @@
+{
+  "artifact_type": "APROVA_EDITORIAL_CALIBRATION_SUBJECT",
+  "schema_version": 1,
+  "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+  "batch_id": "AUX-CAL-001",
+  "subject": "Língua Portuguesa",
+  "status": "PENDENTE_REVISAO_EDITORIAL",
+  "importable": false,
+  "created_at": "2026-09-22",
+  "questions": [
+    {
+      "id": "AUX-CAL-POR-001",
+      "topic_keys": [
+        "AUX-POR-09"
+      ],
+      "style": "alternativa direta em contexto administrativo",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "AESGA/Garanhuns 2025 — pontuação em alternativa direta",
+        "Parnamirim 2025 — enunciado curto e objetivo"
+      ],
+      "statement": "Assinale a alternativa em que a pontuação está plenamente adequada à norma-padrão.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "O servidor conferiu, os anexos e registrou o recebimento do processo.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "Quando chegou ao setor o requerimento, foi imediatamente protocolado.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "O setor, após conferir os documentos, encaminhou o processo à chefia.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Os documentos que estavam completos, seguiram para análise técnica.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "A chefia informou que, o prazo seria mantido até sexta-feira.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A alternativa C isola corretamente o trecho intercalado “após conferir os documentos”. As demais inserem ou omitem vírgulas em posições que separam termos sintaticamente ligados ou prejudicam a estrutura do período."
+    },
+    {
+      "id": "AUX-CAL-POR-002",
+      "topic_keys": [
+        "AUX-POR-02"
+      ],
+      "style": "texto curto com inferência",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — pequeno texto-base seguido de pergunta de compreensão"
+      ],
+      "statement": "Leia o trecho: “Após a implantação do protocolo digital, o setor passou a localizar processos em menos tempo. Entretanto, a conferência dos documentos continuou sendo feita antes de cada encaminhamento.” Com base no trecho, assinale a conclusão correta.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "A digitalização tornou mais rápida a localização, mas não eliminou a etapa de conferência.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "A conferência documental passou a ocorrer somente após o encaminhamento.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "O protocolo digital tornou desnecessário verificar a documentação recebida.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "O setor deixou de controlar a tramitação dos processos após a digitalização.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "A implantação do protocolo digital aumentou o tempo de localização dos processos.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "O trecho informa melhora no tempo de localização e manutenção da conferência antes do encaminhamento. As demais alternativas contradizem o texto ou acrescentam conclusões não autorizadas."
+    },
+    {
+      "id": "AUX-CAL-POR-003",
+      "topic_keys": [
+        "AUX-POR-03"
+      ],
+      "style": "coerência por relação lógica",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Belo Jardim 2023 — proposição curta com inversão lógica como distrator",
+        "Garanhuns 2025 — alternativa conceitual"
+      ],
+      "statement": "Considere a frase inicial: “O relatório apresentou divergências entre os valores registrados e os comprovantes anexados.” Qual continuação preserva melhor a coerência do período?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Por isso, os comprovantes foram descartados antes de qualquer conferência.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "Ainda assim, concluiu-se que não havia qualquer dado a verificar.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Logo, a divergência demonstrou que todos os valores eram necessariamente idênticos.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Embora houvesse divergências, decidiu-se ignorar os documentos que permitiriam esclarecê-las.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "Por esse motivo, o setor refez a conferência antes de validar o relatório.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "A alternativa E estabelece consequência coerente com a divergência detectada: refazer a conferência antes da validação. As demais produzem contradições ou conclusões sem suporte."
+    },
+    {
+      "id": "AUX-CAL-POR-004",
+      "topic_keys": [
+        "AUX-POR-04"
+      ],
+      "style": "referenciação pronominal",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — retomada pronominal em frase breve"
+      ],
+      "statement": "Leia: “A recepcionista entregou o formulário à usuária e explicou que ele deveria ser assinado no campo final.” No trecho, o pronome “ele” retoma:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "a recepcionista.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "o formulário.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "a usuária.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "o campo final.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "a explicação.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "O pronome masculino singular “ele” retoma “o formulário”, mantendo a coesão referencial do período."
+    },
+    {
+      "id": "AUX-CAL-POR-005",
+      "topic_keys": [
+        "AUX-POR-05"
+      ],
+      "style": "alternativa direta de concordância",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "AESGA/Garanhuns 2025 — concordância nominal em alternativas",
+        "Parnamirim 2025 — frases curtas para julgamento normativo"
+      ],
+      "statement": "Assinale a alternativa em que a concordância nominal está de acordo com a norma-padrão.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Seguem anexo as cópias solicitadas pelo setor.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "As servidoras permaneceram meia preocupadas com o prazo.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "É necessária autorização e documento originais para concluir o cadastro.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Seguem anexas as cópias solicitadas, e as servidoras permaneceram meio preocupadas com o prazo.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "Foram encaminhado ao arquivo as declarações e os formulários preenchidos.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Em D, “anexas” concorda com “cópias”, e “meio”, com valor de advérbio, permanece invariável em “meio preocupadas”. As demais apresentam desvio de concordância."
+    },
+    {
+      "id": "AUX-CAL-POR-006",
+      "topic_keys": [
+        "AUX-POR-06"
+      ],
+      "style": "assertivas I–III",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "AESGA/Garanhuns 2025 — bloco de assertivas com combinação",
+        "Parnamirim 2025 — seleção de afirmativas corretas"
+      ],
+      "statement": "Analise as afirmativas sobre concordância verbal:\nI. Em “Houve atrasos no protocolo”, o verbo permanece no singular porque “haver”, com sentido de existir, é impessoal.\nII. Em “Faz dois meses que o sistema foi atualizado”, o verbo “fazer” permanece no singular por indicar tempo decorrido.\nIII. Em “Devem haver documentos pendentes”, a locução está de acordo com a norma-padrão porque o auxiliar deve concordar com “documentos”.\nAssinale a alternativa correta.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Apenas III está correta.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "Apenas I e II estão corretas.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Apenas I e III estão corretas.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Apenas II e III estão corretas.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "I, II e III estão corretas.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "I e II estão corretas. Na locução com “haver” impessoal, o auxiliar também permanece no singular: “deve haver documentos pendentes”."
+    },
+    {
+      "id": "AUX-CAL-POR-007",
+      "topic_keys": [
+        "AUX-POR-07"
+      ],
+      "style": "emprego da crase em situação funcional",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "AESGA/Garanhuns 2025 — emprego da crase em alternativa direta"
+      ],
+      "statement": "Assinale a alternativa em que o acento indicativo de crase foi empregado corretamente.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "O processo foi encaminhado àquela comissão responsável pela análise.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "A servidora entregou o documento à ele antes da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "O atendimento ocorre de segunda à sexta, das oito às treze horas.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "O relatório foi redigido à lápis para facilitar as correções.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "A equipe ficou frente à frente e iniciou a conferência.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Há crase em “àquela” pela fusão da preposição exigida no contexto com o “a” inicial do pronome demonstrativo “aquela”. Não há crase antes de pronome pessoal masculino, na expressão “de segunda a sexta”, antes de palavra masculina ou em “frente a frente”."
+    },
+    {
+      "id": "AUX-CAL-POR-008",
+      "topic_keys": [
+        "AUX-POR-08"
+      ],
+      "style": "ortografia em lista lexical",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "AESGA/Garanhuns 2025 — ortografia em alternativas"
+      ],
+      "statement": "Assinale a alternativa em que todas as palavras estão grafadas corretamente.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "excessão, análise, paralização, requerimento.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "exceção, análize, paralisação, requerimento.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "exceção, análise, paralização, requerimento.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "exceção, análise, paralisação, requerimento.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "excessão, análise, paralisação, requirimento.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "As grafias corretas são “exceção”, “análise”, “paralisação” e “requerimento”."
+    },
+    {
+      "id": "AUX-CAL-POR-009",
+      "topic_keys": [
+        "AUX-POR-01"
+      ],
+      "style": "regra de acentuação",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Belo Jardim 2023 — julgamento de regra de acentuação",
+        "AESGA/Garanhuns 2025 — questão objetiva de norma-padrão"
+      ],
+      "statement": "Assinale a alternativa em que as duas palavras recebem acento gráfico pela mesma regra de tonicidade e terminação.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "saúde — relatório.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "órgão — também.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "público — lâmpada.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "fácil — você.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "história — saída.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "“Público” e “lâmpada” são proparoxítonas, e todas as proparoxítonas são acentuadas. As demais duplas reúnem palavras acentuadas por regras diferentes."
+    },
+    {
+      "id": "AUX-CAL-POR-010",
+      "topic_keys": [
+        "AUX-POR-02",
+        "AUX-POR-03"
+      ],
+      "style": "sequência V/F convertida em alternativa",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — sequência V/F apresentada como alternativa",
+        "Belo Jardim 2023 — julgamento de proposições"
+      ],
+      "statement": "Leia: “O setor implantou um formulário eletrônico para reduzir erros de preenchimento. No primeiro mês, as devoluções diminuíram, mas ainda ocorreram falhas em campos obrigatórios.” Julgue as proposições.\n(__) A implantação eliminou completamente os erros de preenchimento.\n(__) Houve redução das devoluções no primeiro mês.\n(__) O texto admite que persistiram falhas após a implantação.\nAssinale a sequência correta.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "V, V, V.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "V, F, V.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "F, F, V.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "V, V, F.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "F, V, V.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "A primeira proposição é falsa, pois ainda ocorreram falhas. A segunda e a terceira reproduzem informações expressas no trecho."
+    }
+  ]
+}
