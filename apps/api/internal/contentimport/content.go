@@ -434,23 +434,98 @@ func topicPriority(priority string) string {
 	return priority
 }
 
+
+func resolveQuestionSource(ctx context.Context, tx pgx.Tx, s Source) (uuid.UUID, error) {
+	var sourceID uuid.UUID
+	err := tx.QueryRow(ctx, `
+		INSERT INTO question_sources
+			(source_type, board, exam_title, organization, role, exam_year, question_ref, source_url, definitive_answer, notes)
+		VALUES ($1, NULLIF($2,''), NULLIF($3,''), NULLIF($4,''), NULLIF($5,''), $6, NULLIF($7,''), NULLIF($8,''), NULLIF($9,''), NULLIF($10,''))
+		ON CONFLICT (source_type, (COALESCE(question_ref, '')), (COALESCE(source_url, '')))
+		DO NOTHING
+		RETURNING id
+	`, s.SourceType, s.Board, s.ExamTitle, s.Organization, s.Role, s.ExamYear, s.QuestionRef, s.SourceURL, s.DefinitiveAnswer, s.Notes).Scan(&sourceID)
+	if err == nil {
+		return sourceID, nil
+	}
+	if !errors.Is(err, pgx.ErrNoRows) {
+		return uuid.Nil, fmt.Errorf("create question source: %w", err)
+	}
+
+	var existing Source
+	var existingYear int32
+	existing.SourceType = s.SourceType
+	err = tx.QueryRow(ctx, `
+		SELECT id,
+			COALESCE(board, ''),
+			COALESCE(exam_title, ''),
+			COALESCE(organization, ''),
+			COALESCE(role, ''),
+			COALESCE(exam_year, 0),
+			COALESCE(question_ref, ''),
+			COALESCE(source_url, ''),
+			COALESCE(definitive_answer, ''),
+			COALESCE(notes, '')
+		FROM question_sources
+		WHERE source_type = $1
+		  AND COALESCE(question_ref, '') = $2
+		  AND COALESCE(source_url, '') = $3
+	`, s.SourceType, s.QuestionRef, s.SourceURL).Scan(
+		&sourceID,
+		&existing.Board,
+		&existing.ExamTitle,
+		&existing.Organization,
+		&existing.Role,
+		&existingYear,
+		&existing.QuestionRef,
+		&existing.SourceURL,
+		&existing.DefinitiveAnswer,
+		&existing.Notes,
+	)
+	if err != nil {
+		return uuid.Nil, fmt.Errorf("read conflicting question source: %w", err)
+	}
+	if existingYear != 0 {
+		existing.ExamYear = &existingYear
+	}
+	if !sameSourceMetadata(s, existing) {
+		return uuid.Nil, fmt.Errorf(
+			"question source identity collision has divergent metadata (source_type=%q, question_ref=%q, source_url=%q)",
+			s.SourceType, s.QuestionRef, s.SourceURL,
+		)
+	}
+	return sourceID, nil
+}
+
+func sameSourceMetadata(a, b Source) bool {
+	return a.SourceType == b.SourceType &&
+		a.Board == b.Board &&
+		a.ExamTitle == b.ExamTitle &&
+		a.Organization == b.Organization &&
+		a.Role == b.Role &&
+		sameInt32Ptr(a.ExamYear, b.ExamYear) &&
+		a.QuestionRef == b.QuestionRef &&
+		a.SourceURL == b.SourceURL &&
+		a.DefinitiveAnswer == b.DefinitiveAnswer &&
+		a.Notes == b.Notes
+}
+
+func sameInt32Ptr(a, b *int32) bool {
+	if a == nil || b == nil {
+		return a == nil && b == nil
+	}
+	return *a == *b
+}
+
 func importQuestions(ctx context.Context, tx pgx.Tx, schemaVersion int, subjectID, lessonID uuid.UUID, topicIDs map[string]uuid.UUID, questions []Question, stats *Stats) error {
 	for position, question := range questions {
 		var questionID uuid.UUID
 		var err error
 		if schemaVersion == 3 {
-			var sourceID uuid.UUID
-			s := question.Source
-			err = tx.QueryRow(ctx, `
-				INSERT INTO question_sources
-					(source_type, board, exam_title, organization, role, exam_year, question_ref, source_url, definitive_answer, notes)
-				VALUES ($1, NULLIF($2,''), NULLIF($3,''), NULLIF($4,''), NULLIF($5,''), $6, NULLIF($7,''), NULLIF($8,''), NULLIF($9,''), NULLIF($10,''))
-				ON CONFLICT (source_type, (COALESCE(question_ref, '')), (COALESCE(source_url, '')))
-				DO UPDATE SET board=EXCLUDED.board, exam_title=EXCLUDED.exam_title, organization=EXCLUDED.organization,
-					role=EXCLUDED.role, exam_year=EXCLUDED.exam_year, definitive_answer=EXCLUDED.definitive_answer, notes=EXCLUDED.notes
-				RETURNING id
-			`, s.SourceType, s.Board, s.ExamTitle, s.Organization, s.Role, s.ExamYear, s.QuestionRef, s.SourceURL, s.DefinitiveAnswer, s.Notes).Scan(&sourceID)
-			if err == nil {
+			sourceID, sourceErr := resolveQuestionSource(ctx, tx, *question.Source)
+			if sourceErr != nil {
+				err = sourceErr
+			} else {
 				stats.Sources++
 				err = tx.QueryRow(ctx, `
 					INSERT INTO questions (subject_id, statement, explanation, source_id, difficulty, review_status)
