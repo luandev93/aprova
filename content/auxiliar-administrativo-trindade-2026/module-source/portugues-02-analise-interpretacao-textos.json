@@ -8,16 +8,16 @@
     "source_section": "Edital Trindade/PE 2026 — Língua Portuguesa",
     "course_slug": "auxiliar-administrativo-trindade-pe-2026",
     "planned_questions": 42,
-    "produced_in_this_file": 21
+    "produced_in_this_file": 42
   },
   "lesson": {
     "title": "Aula 02 — Análise e interpretação de textos",
     "objective": "Identificar informações explícitas, inferências válidas, ideia central, finalidade, relações lógicas e limites do que o texto permite concluir.",
-    "status": "EM_PRODUCAO_LOTE_1",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
     "content_markdown": "# Aula 02 — Análise e interpretação de textos\n\n## 1. O que a banca cobra\nInterpretar não é “dar opinião” sobre o texto. É responder com base no que foi **dito** e no que pode ser **inferido com segurança**.\n\nA IGEDUC costuma explorar textos curtos, situações funcionais, relações lógicas, retomadas, finalidade, regra/exceção e conclusões que extrapolam o conteúdo.\n\n## 2. Informação explícita\nÉ aquela que aparece diretamente no texto. Procure marcadores de tempo, causa, quantidade, ordem e condição.\n\nExemplo: “O documento será enviado após a conferência.”  \nConclusão segura: a conferência antecede o envio.\n\n## 3. Inferência\nInferir é concluir algo que decorre das informações apresentadas sem inventar fatos.\n\nUma inferência forte:\n- usa dados do texto;\n- não amplia além do necessário;\n- evita palavras absolutas quando o texto não é absoluto.\n\nDesconfie de alternativas com “sempre”, “nunca”, “todos”, “somente” quando o texto usa “alguns”, “pode”, “em regra” ou admite exceção.\n\n## 4. Ideia central\nA ideia central resume o ponto principal sem se prender a detalhe secundário.\n\nPergunte:\n- qual problema ou mudança o texto apresenta?\n- qual resultado ou conclusão recebe maior destaque?\n- quais informações são apoio e quais são núcleo?\n\n## 5. Finalidade\nTextos administrativos podem informar, orientar, solicitar, registrar, advertir, justificar ou comunicar mudança.\n\nA finalidade deve ser extraída do texto, não da preferência do leitor.\n\n## 6. Relações lógicas\nConectivos orientam a interpretação:\n- **porque**: causa/explicação;\n- **portanto, logo**: conclusão;\n- **embora, apesar de**: concessão;\n- **mas, porém, contudo**: oposição;\n- **se**: condição;\n- **para que, a fim de**: finalidade.\n\n## 7. Referenciação\nPronomes e expressões como “essa medida”, “esse procedimento”, “tal situação” retomam termos anteriores. Identifique o referente compatível em gênero, número e sentido.\n\n## 8. Regra e exceção\nQuando o texto diz “em regra”, “salvo”, “exceto” ou “desde que”, a alternativa correta deve preservar a exceção. Transformar uma regra relativa em absoluta é uma armadilha frequente.\n\n## 9. Dados e percentuais\nNão conclua além dos números fornecidos.\n- aumento de um subconjunto não informa, sozinho, a variação do total;\n- “80% concluídos” não significa “20% cancelados” se o texto apenas diz “pendentes”;\n- coincidência temporal não prova causalidade exclusiva.\n\n## 10. Técnica de prova\n1. Leia o comando antes das alternativas.\n2. Marque palavras de restrição: apenas, todos, nunca, pode, em regra.\n3. Volte ao trecho exato que sustenta a resposta.\n4. Elimine alternativas que contradizem o texto.\n5. Elimine extrapolações sem apoio.\n6. Entre duas opções próximas, prefira a que exige menos suposições.",
     "question_pool_policy": {
       "target": 42,
-      "current_batch": 21,
+      "current_batch": 42,
       "original_questions": true,
       "igeduc_style_calibrated": true,
       "review_status_required": "PENDENTE",
@@ -883,6 +883,867 @@
         ],
         "inspiration_refs": [
           "Craíbas/AL 2025 — finalidade de rotina administrativa"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “Os cadastros incompletos serão devolvidos ao setor de origem. Somente após a correção dos campos obrigatórios poderão seguir para validação.” Qual condição deve ser cumprida antes da validação?",
+        "options": [
+          {
+            "position": 1,
+            "body": "A correção dos campos obrigatórios.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A impressão de uma nova via, ainda que os dados permaneçam incompletos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O arquivamento definitivo do cadastro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A exclusão do registro anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A troca do setor responsável.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O texto condiciona o avanço para validação à correção dos campos obrigatórios.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — ordem e condição em item objetivo"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “A implantação de etiquetas com código de barras permitiu registrar empréstimos de pastas com maior rapidez. O setor também passou a localizar com mais facilidade quem estava responsável por cada documento.” Qual título resume melhor o trecho?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Fim do arquivo físico no setor público.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Rastreabilidade e agilidade no controle de pastas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Obrigatoriedade de eliminar documentos emprestados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Substituição da equipe por leitores de código de barras.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Redução do número de documentos produzidos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O núcleo do trecho é a melhoria de rapidez e rastreabilidade no empréstimo/localização de pastas.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 — ideia central em contexto de rotina"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “A nova rotina reduziu o tempo de espera, mas aumentou o número de conferências necessárias antes do encerramento do atendimento.” Qual alternativa contradiz o texto?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O tempo de espera foi reduzido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A rotina nova alterou mais de um aspecto do atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A quantidade de conferências diminuiu depois da nova rotina.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O texto apresenta um efeito positivo e outro que aumentou uma etapa de controle.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A mudança não é descrita como eliminação de conferências.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O texto afirma aumento, não diminuição, do número de conferências.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Abreu e Lima 2024 — identificação de proposição incompatível"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “Depois da atualização, o sistema voltou a emitir o comprovante automaticamente.” O emprego de “voltou a” pressupõe que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o comprovante nunca havia sido emitido automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a emissão automática começou pela primeira vez após a atualização.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "o sistema foi substituído por outro sem emissão de comprovante.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a emissão automática ocorria antes e, em algum momento, deixou de ocorrer.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "o comprovante passou a ser emitido apenas manualmente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A expressão “voltou a” pressupõe uma situação anterior existente, interrompida e posteriormente retomada.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — interpretação de pressuposto implícito"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “Alguns requerimentos recebidos ontem precisaram de complementação documental.” A partir dessa frase, é correto concluir que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "nenhum requerimento estava completo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "todos os requerimentos precisaram de complementação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a maioria obrigatoriamente estava incompleta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exatamente metade dos requerimentos tinha pendência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pelo menos parte dos requerimentos precisou de complementação, sem informação suficiente sobre os demais.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "“Alguns” indica parte do conjunto. O texto não permite transformar essa parte em todos, maioria ou metade.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — armadilha por quantificador absoluto"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-027",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “Se a solicitação chegar após as 17h, será registrada no próximo dia útil.” Uma solicitação recebida às 18h, nas condições descritas, será:",
+        "options": [
+          {
+            "position": 1,
+            "body": "registrada no próximo dia útil.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "automaticamente cancelada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "registrada retroativamente antes das 17h.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "encaminhada sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "considerada recebida no dia anterior.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A condição “se chegar após as 17h” aplica-se ao caso das 18h; o efeito previsto é o registro no próximo dia útil.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — condição expressa em frase funcional"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-028",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “A adoção do novo fluxo pode reduzir retrabalho quando os dados forem conferidos na entrada.” O verbo “pode” indica que o texto apresenta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "uma certeza absoluta de que nunca haverá retrabalho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "uma proibição de conferir os dados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "uma previsão impossível de ser avaliada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "uma ordem para eliminar a conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "uma possibilidade condicionada, e não garantia absoluta de resultado.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "“Pode” modaliza a afirmação como possibilidade. Além disso, a redução é relacionada à condição de conferência na entrada.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — modalização e limite da conclusão"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-029",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “Primeiro, o pedido é registrado. Em seguida, os anexos são conferidos. Se estiver tudo regular, o processo é distribuído ao setor competente.” Qual etapa ocorre imediatamente antes da distribuição?",
+        "options": [
+          {
+            "position": 1,
+            "body": "o recebimento da decisão final.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a conferência dos anexos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "o arquivamento permanente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o pagamento de taxa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a publicação do resultado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A sequência textual coloca a conferência dos anexos imediatamente antes da distribuição, condicionada à regularidade.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 — sequência procedimental"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-030",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “Em janeiro, 70% dos pedidos foram respondidos em até dois dias; em fevereiro, esse percentual chegou a 82%.” O trecho permite afirmar que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "fevereiro teve menos pedidos em números absolutos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "todos os pedidos de fevereiro foram respondidos em dois dias.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "o percentual de respostas em até dois dias foi maior em fevereiro.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "janeiro teve exatamente 12 pedidos a menos que fevereiro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o número absoluto de respostas rápidas cresceu necessariamente 12 unidades.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O dado seguro é a comparação percentual: 82% é maior que 70%. Sem os totais de pedidos, não se pode concluir sobre quantidades absolutas.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — leitura percentual sem conversão indevida"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-031",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “O setor passou a enviar lembretes três dias antes do vencimento, a fim de reduzir atrasos evitáveis.” A relação entre as duas partes do período é de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "comparação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "oposição.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "condição.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "finalidade.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "concessão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A expressão “a fim de” introduz a finalidade da ação de enviar lembretes.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Abreu e Lima 2024 — relação semântica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-032",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “No primeiro trimestre, foram registrados 30 pedidos de segunda via. No segundo, foram 18.” Qual informação está expressa no trecho?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O segundo trimestre teve 12 pedidos a menos que o primeiro.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O segundo trimestre teve o dobro de pedidos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os dois trimestres tiveram o mesmo volume.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A queda ocorreu necessariamente por digitalização.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O ano terminou com 48 pedidos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A diferença entre 30 e 18 é 12. O texto não informa causa nem permite concluir sobre o restante do ano.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — compreensão direta de dado numérico"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-033",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O usuário apresentou o comprovante fora do prazo. Isso exigiu nova análise da situação.” O pronome “Isso” refere-se principalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "à existência do usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "à apresentação do comprovante fora do prazo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "à nova análise já concluída.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ao desaparecimento do comprovante.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ao prazo futuro de atendimento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Isso” retoma o fato imediatamente anterior: a apresentação do comprovante fora do prazo.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — retomada referencial"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-034",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “Após a publicação do guia, as dúvidas registradas no balcão diminuíram. O levantamento não investigou se, no mesmo período, houve redução do número de usuários atendidos.” Qual leitura é mais cuidadosa?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O guia comprovadamente causou sozinho a redução das dúvidas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A redução das dúvidas prova que o número de usuários aumentou.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Não houve qualquer mudança no balcão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O guia e a queda das dúvidas ocorreram em sequência, mas falta controlar outro fator relevante antes de afirmar causalidade exclusiva.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "O levantamento demonstra que todos os usuários leram o guia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O texto associa temporalmente os eventos, mas reconhece uma variável não examinada. Isso impede afirmar causa exclusiva.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — inferência causal com variável não controlada"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-035",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O protocolo não rejeita automaticamente documentos com pendência; ele registra a ocorrência e orienta sobre a complementação necessária.” Qual paráfrase preserva o sentido?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Todo documento pendente é recusado sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Pendências são ignoradas para evitar retrabalho.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O recebimento com pendência pode ser registrado, acompanhado de orientação para correção.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "A complementação é proibida depois do protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O registro elimina a necessidade de qualquer documento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa C mantém os dois elementos centrais: registro da ocorrência e orientação para complementação, sem transformar a regra em rejeição automática.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — paráfrase e preservação de sentido"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-036",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “O atendimento será presencial, exceto para os pedidos que o regulamento autoriza enviar pelo portal.” Assinale a interpretação correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Nenhum pedido pode ser enviado pelo portal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Todo atendimento é obrigatoriamente digital.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O regulamento foi revogado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Há uma regra de atendimento presencial com exceção prevista para determinados pedidos digitais.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Os pedidos digitais não dependem de autorização normativa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Exceto” introduz a exceção à regra geral de atendimento presencial.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Garanhuns 2025 — regra/exceção"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-037",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “Antes de comparecer à unidade, verifique no portal se o serviço exige agendamento e quais documentos devem ser apresentados.” O destinatário mais provável dessa orientação é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o usuário que pretende buscar atendimento na unidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "somente a equipe de desenvolvimento do portal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclusivamente o responsável pelo arquivo morto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "um fornecedor em processo de licitação, necessariamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas servidores em férias.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O texto orienta quem pretende comparecer à unidade a consultar previamente requisitos e agendamento.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — identificação de destinatário/finalidade"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-038",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “Segundo o levantamento interno, 92% dos atendimentos avaliados receberam classificação ‘satisfatória’ ou ‘muito satisfatória’.” Qual reescrita é compatível com o grau de certeza do texto?",
+        "options": [
+          {
+            "position": 1,
+            "body": "É indiscutível que todo usuário está plenamente satisfeito.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O serviço é perfeito e não precisa de melhoria.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O levantamento indica avaliação positiva na maior parte dos atendimentos avaliados, sem autorizar conclusão sobre todos os usuários.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Os 8% restantes foram necessariamente classificados como péssimos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A pesquisa prova que não existiu qualquer reclamação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O texto descreve o conjunto avaliado e um percentual alto de avaliações positivas, mas não sustenta generalizações absolutas sobre todos os usuários ou sobre as categorias restantes.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — interpretação de dado e alcance da amostra"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-039",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “A unidade ampliou o horário de atendimento em duas horas às quartas-feiras.” Qual afirmação extrapola o texto?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Houve ampliação de horário às quartas-feiras.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A ampliação foi de duas horas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O texto não informa mudança nos demais dias.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O horário de quarta-feira ficou maior que antes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O atendimento passou a funcionar vinte e quatro horas por dia.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Nada no trecho indica funcionamento por 24 horas. Essa alternativa amplia indevidamente a informação.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — item falso por absolutização/extrapolação"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-040",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “Mesmo que o usuário já tenha cadastro, será necessário apresentar o comprovante atualizado quando o procedimento exigir esse documento.” A expressão “Mesmo que” introduz:",
+        "options": [
+          {
+            "position": 1,
+            "body": "causa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "concessão.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "conclusão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "finalidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "explicação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Mesmo que” introduz uma concessão: a existência prévia de cadastro não elimina a exigência quando o procedimento requer comprovante atualizado.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Abreu e Lima 2024 — relação concessiva"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-041",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “As demandas urgentes serão analisadas prioritariamente, conforme os critérios definidos no regulamento.” O termo “prioritariamente” permite concluir que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente demandas urgentes podem ser analisadas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "toda demanda urgente será automaticamente deferida.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "os critérios do regulamento deixam de ser aplicáveis às urgentes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "as urgentes devem receber precedência de análise conforme os critérios, sem que isso signifique aprovação automática ou exclusividade.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "as demandas não urgentes foram canceladas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Prioridade diz respeito à precedência no processamento, não ao mérito da decisão nem à exclusão das demais demandas.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — alcance semântico de advérbio e limite da conclusão"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-042",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “De 50 solicitações selecionadas para conferência, 45 estavam completas.” Qual percentual da amostra estava completo?",
+        "options": [
+          {
+            "position": 1,
+            "body": "90%.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "45%.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "50%.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "95%.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "80%.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "45 de 50 corresponde a 45/50 = 0,9 = 90%.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — leitura quantitativa simples em contexto administrativo"
         ]
       }
     ]
