@@ -1,0 +1,1177 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic_key": "AUX-POR-07",
+    "topic": "Emprego da crase",
+    "position": 7,
+    "source_section": "Edital Trindade/PE 2026 — Língua Portuguesa",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 28,
+    "produced_in_this_file": 28
+  },
+  "lesson": {
+    "title": "Aula 07 — Emprego da crase",
+    "objective": "Reconhecer quando ocorre a fusão da preposição a com artigo ou demonstrativo e aplicar a crase em contextos de redação administrativa e uso formal.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 07 — Emprego da crase\n\n## 1. O que é crase\nCrase é a fusão de dois sons/vogais “a”. O caso mais comum é:\n- preposição **a** + artigo feminino **a/as** = **à/às**.\n\nExemplo:\n- dirigir-se **a** + **a** recepção → dirigir-se **à recepção**.\n\n## 2. Primeiro teste: há preposição “a”?\nAntes de pensar no acento grave, verifique se o termo anterior exige preposição “a”:\n- obedecer **a**;\n- referir-se **a**;\n- dirigir-se **a**;\n- fazer referência **a**.\n\n## 3. Segundo teste: o termo seguinte admite artigo?\nSe o substantivo feminino admite artigo “a”, pode haver fusão:\n- à recepção;\n- à norma;\n- à comissão.\n\n## 4. Antes de verbo\nNão há artigo antes de verbo:\n- começou **a emitir**;\n- voltou **a trabalhar**.\n\n## 5. Pronomes pessoais\nNão se usa crase antes de pronomes pessoais:\n- entregou o documento **a ela**.\n\n## 6. Demonstrativos\nPode haver crase com:\n- **àquele**;\n- **àquela**;\n- **àqueles**;\n- **àquelas**;\n- **àquilo**.\nO gênero masculino de “aquele” não impede a crase: o acento marca a fusão da preposição “a” com o “a” inicial do demonstrativo.\n\n## 7. Horas\nEm hora determinada:\n- reunião **às 8 horas**;\n- das 9h **às 11h**.\n\n## 8. Locuções femininas\nExemplos frequentes:\n- **à tarde**;\n- **à espera de**;\n- **às pressas**;\n- **à vista**;\n- **à disposição de**;\n- **à medida que**;\n- **à proporção que**;\n- **à moda de**.\n\n## 9. Palavras masculinas\nEm regra, não há crase:\n- a prazo;\n- a dinheiro.\n\n## 10. Palavras repetidas\nNão se usa crase:\n- frente a frente;\n- face a face;\n- folha a folha.\n\n## 11. Topônimos\nA crase depende de o nome do lugar admitir artigo:\n- vou **a Recife**;\n- vou **à Bahia**.\nUm teste útil é observar construções como “volto de/da”.\n\n## 12. “Casa”\nSem especificação, geralmente não recebe artigo:\n- voltou a casa.\nCom especificação:\n- voltou **à casa dos pais**.\n\n## 13. Distância\nQuando determinada, é comum a crase:\n- **à distância de dois metros**.\nSem determinação, o uso pode mudar conforme a construção; em prova objetiva, examine o contexto inteiro.\n\n## 14. Pronome relativo\nSe a regência exigir preposição “a”:\n- a norma **à qual** o servidor se referiu.\n\n## 15. Estratégia IGEDUC\n1. identifique a regência;\n2. teste a presença de artigo;\n3. descarte crase antes de verbo e pronome pessoal;\n4. memorize locuções femininas recorrentes;\n5. confira demonstrativos iniciados por “a”;\n6. trate horas e topônimos com atenção especial.",
+    "question_pool_policy": {
+      "target": 28,
+      "current_batch": 28,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-POR-CR-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa em que o acento indicativo de crase foi empregado corretamente.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O servidor dirigiu-se à recepção para entregar o documento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O servidor dirigiu-se á recepção para entregar o documento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O servidor dirigiu-se à o protocolo para entregar o documento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O servidor dirigiu-se a à recepção para entregar o documento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O servidor dirigiu-se à receber o documento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O verbo “dirigir-se” rege a preposição “a”, e “recepção” admite artigo feminino “a”: a + a = à.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Em qual frase não deve ocorrer crase?",
+        "options": [
+          {
+            "position": 1,
+            "body": "A servidora chegou à repartição às oito horas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A servidora entregou o formulário a ela.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "A servidora retornou à sala de arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A servidora compareceu à reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A servidora dirigiu-se à chefia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Antes de pronome pessoal, como “ela”, não se usa artigo feminino; portanto, escreve-se apenas “a ela”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa correta quanto ao emprego da crase antes de horas.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O atendimento começa as 8 horas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O atendimento começa à 8 horas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O atendimento começa às 8 horas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O atendimento começa às oito hora.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O atendimento começa à oito horas e à dez horas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na indicação de hora determinada, ocorre crase: “às 8 horas”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Qual redação está correta?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O relatório foi entregue à prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O relatório foi entregue à o prazo previsto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O relatório foi entregue á prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O relatório foi entregue a prazo.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "O relatório foi entregue às prazo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na locução “a prazo”, o núcleo é masculino; não há crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O setor funciona a tarde.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O setor funciona á tarde.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O setor funciona à tardes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O setor funciona às tarde.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O setor funciona à tarde.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Locuções adverbiais femininas como “à tarde” recebem acento indicativo de crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Quanto ao emprego da crase antes de verbo, assinale a forma correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O sistema começou a emitir os comprovantes.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O sistema começou à emitir os comprovantes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O sistema começou á emitir os comprovantes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O sistema começou às emitir os comprovantes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O sistema começou à emissão os comprovantes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Antes de verbo no infinitivo não há artigo; portanto, não ocorre crase: “começou a emitir”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a frase correta com pronome demonstrativo.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O servidor referiu-se aquela norma.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O servidor referiu-se àquela norma.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "O servidor referiu-se à aquele norma.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O servidor referiu-se áquela norma.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O servidor referiu-se àsquela norma.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A preposição “a” exigida por “referir-se” funde-se ao “a” inicial de “aquela”: “àquela”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q91 — crase com demonstrativos"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Em qual alternativa a locução foi grafada corretamente?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O usuário aguardou a espera de orientação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O usuário aguardou á espera de orientação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O usuário aguardou à espera de orientação.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O usuário aguardou às espera de orientação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O usuário aguardou à esperas de orientação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A locução feminina “à espera de” recebe crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Considere a regência do verbo “obedecer”. Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O servidor obedeceu a norma interna.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O servidor obedeceu à o regulamento interno.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O servidor obedeceu á norma interna.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O servidor obedeceu à norma interna.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "O servidor obedeceu às norma interna.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Obedecer” rege preposição “a”; “norma” admite artigo “a”. A fusão resulta em “à norma”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Quanto aos topônimos, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O servidor viajou à Recife para participar do curso.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O servidor retornou à de Recife após o curso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O servidor viajou às Recife para participar do curso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O servidor viajou á Recife para participar do curso.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O servidor viajou a Recife para participar do curso.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Em uso padrão, “Recife” normalmente aparece sem artigo feminino nessa construção; portanto, “viajou a Recife”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta quanto à expressão de horário.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A reunião ocorrerá das 9h às 11h.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A reunião ocorrerá das 9h as 11h.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A reunião ocorrerá de 9h à 11h.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A reunião ocorrerá às 9h a às 11h.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A reunião ocorrerá da 9h às 11h.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na correlação “das 9h às 11h”, há artigo definido nas duas extremidades; usa-se crase em “às 11h”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Qual alternativa está correta quanto à locução conjuntiva?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O atendimento melhorou a medida que novos servidores chegaram.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O atendimento melhorou à medida que novos servidores chegaram.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "O atendimento melhorou à medidas que novos servidores chegaram.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O atendimento melhorou as medida que novos servidores chegaram.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O atendimento melhorou á medida que novos servidores chegaram.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A locução conjuntiva feminina “à medida que” é grafada com crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a frase em que o emprego da crase está correto.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O usuário ficou frente à frente com o atendente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O usuário ficou face à face com o atendente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O usuário ficou frente a frente com o atendente.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O usuário ficou à frente à frente com o atendente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O usuário ficou frente ás frente com o atendente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Em locuções com palavras repetidas, como “frente a frente” e “face a face”, não se emprega crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Considere a expressão “à moda de”. Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O restaurante serviu um prato a moda regional.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O restaurante serviu um prato á moda regional.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O restaurante serviu um prato às moda regional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O restaurante serviu um prato à moda regional.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "O restaurante serviu um prato à modas regional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na locução “à moda de”, mesmo quando “de” fica implícito, ocorre crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta quanto ao uso de crase com “aquilo”.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O despacho fez referência aquilo que constava no processo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O despacho fez referência à aquilo que constava no processo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O despacho fez referência às aquilo que constava no processo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O despacho fez referência áquilo que constava no processo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O despacho fez referência àquilo que constava no processo.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A preposição “a” exigida por “referência” funde-se ao “a” inicial de “aquilo”: “àquilo”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q91 — crase com demonstrativos"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Em qual alternativa a expressão está grafada corretamente?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O servidor saiu às pressas para atender a ocorrência.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O servidor saiu as pressas para atender a ocorrência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O servidor saiu à pressas para atender a ocorrência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O servidor saiu ás pressas para atender a ocorrência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O servidor saiu à pressaS para atender a ocorrência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A locução adverbial feminina plural é “às pressas”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O público ficou à distância para aguardar o atendimento, sem qualquer especificação de medida.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O equipamento foi instalado à distância de dois metros da parede.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "O equipamento foi instalado a à distância de dois metros da parede.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O equipamento foi instalado às distância de dois metros da parede.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O equipamento foi instalado á distância de dois metros da parede.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Quando a distância vem determinada, como em “à distância de dois metros”, o uso de crase é consagrado na norma-padrão.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Quanto ao uso de crase diante de palavra masculina, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O pagamento foi feito à dinheiro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O pagamento foi feito à prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O pagamento foi feito a prazo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O pagamento foi feito às prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O pagamento foi feito á prazo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Antes de palavra masculina, não há artigo feminino; “a prazo” é grafado sem crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta quanto ao pronome relativo “a qual”.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Esta é a norma a qual o servidor se referiu.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Esta é a norma à qual o servidor referiu.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Esta é a norma a qual o servidor se referiu à.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Esta é a norma à qual o servidor se referiu.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Esta é a norma às qual o servidor se referiu.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Referir-se” rege preposição “a”; o relativo feminino admite artigo, formando “à qual”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Em qual alternativa a locução adverbial está corretamente grafada?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O usuário pagou a vista.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O usuário pagou á vista.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O usuário pagou às vista.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O usuário pagou à vistas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O usuário pagou à vista.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A locução adverbial feminina “à vista” recebe crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a frase correta quanto à crase em sequência distributiva.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Os documentos foram conferidos folha a folha.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Os documentos foram conferidos folha à folha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os documentos foram conferidos à folha a folha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Os documentos foram conferidos folha às folha.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os documentos foram conferidos à folha à folha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Em expressões com palavras repetidas, como “folha a folha”, não se emprega crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o termo “casa”. Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Depois do expediente, a servidora voltou à casa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Depois do expediente, a servidora voltou à casa dos pais.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Depois do expediente, a servidora voltou a à casa dos pais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Depois do expediente, a servidora voltou às casa dos pais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Depois do expediente, a servidora voltou á casa dos pais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Quando “casa” vem especificada (“dos pais”), pode admitir artigo e, com a preposição exigida pelo verbo, ocorre crase: “à casa dos pais”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa correta quanto à locução prepositiva.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O servidor permaneceu a disposição da chefia.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O servidor permaneceu às disposição da chefia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O servidor permaneceu à disposição da chefia.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O servidor permaneceu á disposição da chefia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O servidor permaneceu à disposições da chefia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A locução “à disposição de” é feminina e recebe crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Em qual alternativa a crase foi empregada corretamente diante de demonstrativo masculino?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O parecer fez alusão aquele procedimento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O parecer fez alusão à aquele procedimento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O parecer fez alusão àsquele procedimento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O parecer fez alusão àquele procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "O parecer fez alusão áquele procedimento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A crase também ocorre antes de “aquele”, “aqueles” e “aquilo” quando há preposição “a”: “àquele procedimento”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q91 — crase com demonstrativos"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa correta quanto à locução proporcional.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A proporção que os processos chegavam, a equipe os registrava.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "À proporções que os processos chegavam, a equipe os registrava.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "As proporção que os processos chegavam, a equipe os registrava.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Á proporção que os processos chegavam, a equipe os registrava.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "À proporção que os processos chegavam, a equipe os registrava.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A locução conjuntiva “à proporção que” é grafada com crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa em que todos os empregos de “a/à” estão corretos.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O servidor foi à secretaria, entregou o documento a atendente e voltou a trabalhar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O servidor foi a secretaria, entregou o documento à atendente e voltou à trabalhar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O servidor foi à secretaria, entregou o documento à atendente e voltou a trabalhar.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O servidor foi à secretaria, entregou o documento à atendente e voltou à trabalhar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O servidor foi a secretaria, entregou o documento a atendente e voltou a trabalhar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Há crase em “à secretaria” e “à atendente” pela fusão de preposição e artigo; antes de verbo (“trabalhar”), não há crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-027",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Quanto à expressão de dias da semana, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O setor atende de segunda à sexta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O setor atende de segunda a sexta.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "O setor atende da segunda a sexta, obrigatoriamente com crase.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O setor atende à segunda a sexta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O setor atende de segunda às sexta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na correlação sem artigo “de segunda a sexta”, não ocorre crase.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q7 — emprego da crase em alternativas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CR-028",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa correta quanto ao uso combinado de demonstrativo e hora.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O servidor se referiu àquela reunião marcada as 14h.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O servidor se referiu aquela reunião marcada às 14h.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O servidor se referiu à aquela reunião marcada às 14h.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O servidor se referiu àquela reunião marcada a 14h.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O servidor se referiu àquela reunião marcada às 14h.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "“Referiu-se àquela” resulta da fusão da preposição com o demonstrativo; a hora determinada exige “às 14h”.",
+        "topic_tags": [
+          "Emprego da crase"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q91 — crase com demonstrativos"
+        ]
+      }
+    ]
+  }
+}
