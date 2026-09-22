@@ -4,7 +4,7 @@
 **Repositório privado:** `luandev93/aprova`  
 **Branch exclusiva:** `content/auxiliar-administrativo-trindade-2026`  
 **Commit-base:** `07ca69f35f9b96d18e8ac95d7d1c772b37a6ae57`  
-**Estado:** Fase 1 concluída para produção editorial: 13 cadernos administrativos/800 questões/13 gabaritos e evidência IGEDUC em 59/59 tópicos. Fase 2 segue aberta pelo baseline real de produção e pelos testes PostgreSQL isolados; o importador está protegido na branch. Fase 3 possui 50 questões originais de calibração. Fase 4 concluiu a produção bruta de Português: 9/9 aulas e 240/240 questões tópicas. Total da frente: 290 questões PENDENTE, fora do banco; 0/1.000 globalmente validadas.
+**Estado:** Fase 1 concluída para produção editorial. Fase 2 segue aberta pelo baseline real de produção e testes PostgreSQL isolados. Fase 3 possui 50 questões de calibração. Fase 4 concluiu Português (240/240) e iniciou Informática com 34/180 questões em 3/15 tópicos. Total da frente: **324 questões PENDENTE** e **12/59 aulas em rascunho**; 0/1.000 globalmente validadas. Gate editorial sênior ativo.
 
 ---
 
@@ -130,9 +130,9 @@ Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/20
 ### Estado editorial
 
 - tópicos extraídos: **59/59**;
-- questões produzidas: **290 no total (50 de calibração + 240 tópicas de Português), todas PENDENTE e fora do banco**;
+- questões produzidas: **324 no total (50 de calibração + 240 tópicas de Português + 34 tópicas de Informática), todas PENDENTE e fora do banco**;
 - questões validadas: **0/1.000**;
-- aulas produzidas em rascunho: **9/59 tópicos (Português 9/9)**; aulas globalmente concluídas após auditoria: **0/59**;
+- aulas produzidas em rascunho: **12/59 tópicos (Português 9/9; Informática 3/15)**; aulas globalmente concluídas após auditoria: **0/59**;
 - corpus IGEDUC documentado: **13 cadernos administrativos, 800 questões e 13 gabaritos; 59/59 tópicos com evidência documental mapeada**;
 - inventário do acervo versionado: **8 manifestos schema v3, 7.753 questões e 38.765 alternativas; 1.116 questões adicionais de desafio-simulado; exportação do banco de produção sem PII e inventário global ainda pendentes**;
 - manifesto v3 final: **pendente**;
@@ -452,8 +452,8 @@ Atualize este quadro somente com evidência:
 | Retificações e corpus IGEDUC | Concluído para produção editorial — edital atualizado de 17/09/2026; 13 cadernos administrativos/800 questões/13 gabaritos; evidência documental 59/59 tópicos |
 | Inventário global | Em andamento — baseline GitHub: 8 manifestos / 7.753 questões; produção sem PII ainda não exportada |
 | Dossiê e alocação final | Dossiê documental concluído 59/59; alocação quantitativa final ainda aberta, sem inventar frequência estatística |
-| Aulas | 9/59 produzidas em rascunho; 0/59 globalmente concluídas |
-| Questões validadas | 0/1.000 — 290 produzidas no total (50 calibração + 240 Português), todas PENDENTE |
+| Aulas | 12/59 produzidas em rascunho; 0/59 globalmente concluídas |
+| Questões validadas | 0/1.000 — 324 produzidas no total (50 calibração + 240 Português + 34 Informática), todas PENDENTE |
 | Auditorias globais | Pendente |
 | Manifesto final | Pendente |
 | Ensaio transacional | Pendente — correção de colisão de `question_sources` e testes de integração já versionados, ainda não executados contra PostgreSQL |
@@ -532,4 +532,16 @@ Sincronize a branch sem sobrescrever os commits existentes, leia os arquivos obr
 - total da frente: **290 questões PENDENTE** = 50 calibração + 240 tópicas;
 - validadas globalmente: **0/1.000**;
 - próximo bloco editorial natural: **Informática — 15 tópicos / meta bruta 180**;
+- PostgreSQL de produção, migration, importação, publicação e deploy: **não executados**.
+
+
+### Gate editorial sênior e início de Informática
+- criado `docs/auxiliar-administrativo-trindade-2026-gate-editorial-senior.md`;
+- regra passa a exigir distratores plausíveis, dificuldade cognitiva real, comentários que expliquem armadilhas e fonte primária para conteúdo dependente de versão/norma;
+- revisão retroativa iniciada em Concordância nominal e verbal para remover alternativas caricaturais;
+- AUX-INF-01: **16/16**;
+- AUX-INF-02: **8/8**;
+- AUX-INF-03: **10/10**;
+- Informática acumulada: **34/180** em **3/15 tópicos**;
+- total da frente: **324 questões PENDENTE**;
 - PostgreSQL de produção, migration, importação, publicação e deploy: **não executados**.
