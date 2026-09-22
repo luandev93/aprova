@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-13",
+    "topic": "Uso de periféricos (impressora, scanner, teclado e mouse)",
+    "position": 13,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 8,
+    "produced_in_this_file": 8
+  },
+  "lesson": {
+    "title": "Aula 13 — Uso de periféricos",
+    "objective": "Distinguir periféricos de entrada e saída e aplicar conceitos básicos de impressora, scanner, teclado e mouse em rotinas administrativas.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 13 — Uso de periféricos\n\n## 1. Entrada e saída\n- teclado: entrada;\n- mouse: entrada;\n- scanner: entrada;\n- impressora: saída;\n- monitor: saída.\n\n## 2. Scanner\nDigitaliza documentos físicos. A digitalização pode gerar imagem; para obter texto pesquisável/editável pode ser necessário OCR.\n\n## 3. Impressoras\n### Laser\nUsa toner e é frequentemente adotada em ambientes de maior volume de documentos.\n\n### Jato/tanque de tinta\nUsa tinta líquida. O perfil de custo e qualidade depende do modelo e do tipo de uso.\n\nEvite generalizações absolutas: a melhor escolha depende de volume, cor, manutenção, custo por página e finalidade.\n\n## 4. Impressora de rede\nPode receber trabalhos de múltiplos usuários autorizados.\n\n## 5. Fila de impressão\nPermite visualizar trabalhos pendentes e, conforme permissões, cancelar itens.\n\n## 6. Estratégia de prova\nAssocie cada periférico à função concreta. A IGEDUC pode usar afirmações absolutas sobre custo, mobilidade ou superioridade; desconfie de “sempre”, “nunca” e “em qualquer cenário”.",
+    "question_pool_policy": {
+      "target": 8,
+      "current_batch": 8,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-PER-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "entrada e saída",
+        "statement": "Qual alternativa apresenta, nessa ordem, um periférico de entrada e um de saída?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Teclado e impressora.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Monitor e mouse.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Impressora e scanner.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Caixa de som e teclado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Projetor e mouse.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Teclado envia dados/comandos ao computador, enquanto a impressora produz saída física. Monitor, caixa de som e projetor são saída; mouse e scanner são entrada.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q17/Q34/Q60 — impressoras e periféricos"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-PER-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "scanner",
+        "statement": "A principal função de um scanner de documentos é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "imprimir páginas em papel.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "digitalizar conteúdo físico, convertendo-o em imagem/dado digital.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "armazenar permanentemente o sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substituir o teclado em qualquer tarefa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "gerenciar o firewall.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Scanner captura conteúdo físico e o transforma em representação digital. Não é dispositivo de impressão nem armazenamento principal.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 — periféricos"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-PER-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "impressora em rede",
+        "statement": "Uma impressora de rede é compartilhada por vários computadores do setor. Qual vantagem funcional isso pode oferecer?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Dispensar qualquer configuração de rede ou permissão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Permitir que vários usuários autorizados enviem trabalhos ao mesmo equipamento pela rede.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Transformar automaticamente todo documento em imagem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Eliminar a necessidade de drivers ou compatibilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Impedir qualquer fila de impressão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Uma impressora em rede pode atender vários usuários autorizados. Ainda pode exigir configuração, drivers, filas e permissões.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q34 — conectividade de impressoras"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-PER-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "fila de impressão",
+        "statement": "Um documento foi enviado duas vezes por engano e ainda aguarda impressão. Qual ação é mais apropriada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Excluir o arquivo original do computador.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Abrir a fila de impressão e cancelar o trabalho duplicado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Desligar permanentemente a impressora.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apagar o driver.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Trocar o teclado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A fila de impressão permite visualizar e, conforme permissões, cancelar trabalhos pendentes. Excluir o arquivo original não cancela necessariamente o job já enviado.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 — uso administrativo de impressoras"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-PER-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "mouse e teclado",
+        "statement": "Um usuário precisa selecionar texto com precisão e depois digitar uma correção. Qual combinação descreve corretamente o papel dos periféricos?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Mouse para apontar/selecionar e teclado para entrada de caracteres/comandos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Teclado para imprimir e mouse para digitalizar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Mouse para armazenar arquivos e teclado para projetar imagens.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Teclado para controlar toner e mouse para configurar a rede.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Mouse e teclado são ambos dispositivos exclusivamente de saída.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mouse e teclado são periféricos de entrada. O mouse facilita apontamento/seleção; o teclado insere caracteres e comandos.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 — periféricos"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-PER-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "scanner e OCR",
+        "statement": "Um setor digitaliza formulários impressos e depois deseja tornar o texto pesquisável/editável. Qual afirmação é correta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Digitalizar uma página sempre produz automaticamente texto editável, independentemente do software.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "O scanner gera a captura; um recurso de OCR pode ser necessário para reconhecer caracteres e convertê-los em texto pesquisável/editável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "O OCR é um tipo de toner.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Scanner e OCR são exatamente o mesmo hardware.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Uma impressora laser substitui o OCR.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O scanner captura a página; OCR é tecnologia de reconhecimento de caracteres que pode transformar texto da imagem em conteúdo pesquisável/editável. A simples digitalização pode resultar apenas em imagem.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 — scanner/periféricos"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-PER-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "tipos de impressora",
+        "statement": "Sobre impressoras laser e jato de tinta, qual afirmação é mais defensável em termos gerais?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Impressoras laser usam toner e são frequentemente escolhidas para alto volume de documentos; jato de tinta usa tinta líquida e pode ser adequada a outros perfis de uso.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Jato de tinta nunca imprime cores.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Laser sempre possui menor custo total em qualquer cenário, sem exceção.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Jato de tinta dispensa manutenção e insumos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Ambas utilizam exatamente o mesmo mecanismo de impressão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Laser e jato de tinta usam tecnologias e insumos diferentes. A adequação depende do volume, tipo de documento e custo de uso; por isso, evita-se afirmar superioridade absoluta em todos os cenários.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q17/Q60 — tipos de impressora"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-PER-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um setor precisa: (1) capturar um requerimento em papel para arquivo digital; (2) digitar metadados; (3) imprimir uma via protocolada. Qual sequência de periféricos corresponde melhor às três tarefas?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Impressora → mouse → monitor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Scanner → teclado → impressora.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Teclado → scanner → mouse.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Monitor → impressora → teclado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Mouse → projetor → scanner.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Scanner digitaliza o papel; teclado permite inserir dados; impressora gera a via física.",
+        "topic_tags": [
+          "Uso de periféricos (impressora, scanner, teclado e mouse)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q17/Q34/Q60 — periféricos"
+        ],
+        "source_basis": []
+      }
+    ]
+  }
+}
