@@ -76,40 +76,40 @@
       "inspiration_refs": [
         "Parnamirim 2025 — recurso do Word aplicado à revisão de documento"
       ],
-      "statement": "Uma servidora está revisando um ofício no Microsoft Word e deseja registrar uma observação sobre um trecho sem substituir o texto original. Qual recurso é mais adequado?",
+      "statement": "Dois servidores revisam uma minuta no Word. Eles querem que inserções e exclusões feitas no texto fiquem identificáveis e, em pontos específicos, desejam acrescentar justificativas sem incorporá-las ao corpo do documento. Qual combinação atende às duas necessidades?",
       "options": [
         {
           "position": 1,
           "label": "A",
-          "body": "Quebra de página.",
+          "body": "Mala Direta para registrar mudanças e Quebra de Página para justificar trechos.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Mala direta.",
+          "body": "Localizar e Substituir para registrar mudanças e Marca d’água para justificar trechos.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Comentário.",
+          "body": "Controlar Alterações para rastrear edições e Comentários para registrar justificativas.",
           "is_correct": true
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Marca d’água.",
+          "body": "Contagem de Palavras para rastrear edições e Cabeçalho para registrar justificativas.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "Contagem de palavras.",
+          "body": "Modo de Leitura para rastrear edições e Rodapé para registrar justificativas.",
           "is_correct": false
         }
       ],
-      "explanation": "Comentários permitem associar observações a trechos do documento sem substituir o conteúdo. São apropriados para revisão e acompanhamento.",
+      "explanation": "O Controle de Alterações registra edições feitas no documento; Comentários permitem acrescentar observações associadas a trechos sem inserir a justificativa no corpo do texto.",
       "source_basis": [
         "https://support.microsoft.com/pt-br/word/add-or-view-comments-in-a-document"
       ]
@@ -128,40 +128,40 @@
       "inspiration_refs": [
         "Parnamirim 2025 — assertivas sobre classificação no Excel"
       ],
-      "statement": "Sobre a classificação de dados no Microsoft Excel, analise:\nI. É possível classificar textos em ordem alfabética.\nII. É possível classificar por mais de uma coluna, como departamento e, depois, nome.\nIII. A classificação está limitada a números e não pode usar datas.\nAssinale a alternativa correta.",
+      "statement": "Uma planilha contém as colunas Setor, Número do Protocolo e Data de Entrada. O usuário precisa agrupar os registros por Setor e, dentro de cada setor, ordenar as datas da mais antiga para a mais recente. Qual procedimento é adequado no Excel?",
       "options": [
         {
           "position": 1,
           "label": "A",
-          "body": "Apenas III está correta.",
+          "body": "Aplicar apenas um filtro de texto na coluna Setor, pois filtros definem automaticamente a ordem das demais colunas.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Apenas I e II estão corretas.",
+          "body": "Usar a classificação personalizada, definindo Setor como primeiro nível e Data de Entrada como segundo nível.",
           "is_correct": true
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Apenas I e III estão corretas.",
+          "body": "Congelar a primeira linha e ordenar somente a coluna Número do Protocolo.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Apenas II e III estão corretas.",
+          "body": "Converter os dados em gráfico, pois o gráfico reorganiza permanentemente as linhas da tabela.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "I, II e III estão corretas.",
+          "body": "Ocultar a coluna Data de Entrada e aplicar classificação alfabética ao Número do Protocolo.",
           "is_correct": false
         }
       ],
-      "explanation": "O Excel permite classificar textos, números e datas, inclusive por vários critérios/colunas. Assim, I e II são verdadeiras e III é falsa.",
+      "explanation": "A classificação personalizada permite ordenar um intervalo ou tabela por mais de uma coluna, em níveis sucessivos; nesse caso, primeiro Setor e depois Data de Entrada.",
       "source_basis": [
         "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel"
       ]
@@ -180,40 +180,40 @@
       "inspiration_refs": [
         "Parnamirim 2025 — backup em situação de servidor público"
       ],
-      "statement": "Um setor realizou um backup completo no domingo. Na segunda-feira, deseja copiar apenas os arquivos alterados desde o último backup realizado, independentemente de ele ter sido completo ou incremental. Qual descrição corresponde ao backup incremental?",
+      "statement": "Um setor fez backup completo no domingo, incremental na segunda-feira e incremental novamente na terça-feira. Se o conjunto original for perdido na quarta-feira, qual conjunto de cópias é necessário, em regra, para restaurar o estado existente após o backup de terça?",
       "options": [
         {
           "position": 1,
           "label": "A",
-          "body": "Copia sempre todos os arquivos do conjunto selecionado.",
+          "body": "Somente o incremental de terça-feira, porque ele contém automaticamente todo o conteúdo anterior.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Copia somente arquivos escolhidos manualmente pelo usuário, sem considerar alterações.",
+          "body": "Somente o backup completo de domingo, porque incrementais servem apenas para conferência.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Substitui automaticamente os arquivos originais por atalhos na nuvem.",
+          "body": "O backup completo de domingo e apenas o incremental de terça-feira, dispensando o de segunda.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Copia somente os arquivos alterados desde o último backup completo, ignorando backups posteriores.",
+          "body": "Os dois incrementais, sem o backup completo, porque juntos substituem a cópia-base.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "Copia os dados alterados desde o backup anterior, reduzindo o volume em relação a uma cópia completa.",
+          "body": "O backup completo de domingo, o incremental de segunda e o incremental de terça-feira.",
           "is_correct": true
         }
       ],
-      "explanation": "No modelo incremental, cada execução copia as alterações ocorridas desde o backup anterior. Isso tende a reduzir o volume de dados de cada execução em comparação com um backup completo."
+      "explanation": "Em uma cadeia incremental, cada incremental guarda mudanças desde o backup anterior. Para reconstruir o estado de terça-feira, é necessário o backup completo de base e todos os incrementais posteriores da cadeia."
     },
     {
       "id": "AUX-CAL-INF-005",
