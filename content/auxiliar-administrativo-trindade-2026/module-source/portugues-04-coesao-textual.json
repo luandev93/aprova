@@ -1,0 +1,1013 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic_key": "AUX-POR-04",
+    "topic": "Coesão textual",
+    "position": 4,
+    "source_section": "Edital Trindade/PE 2026 — Língua Portuguesa",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 24,
+    "produced_in_this_file": 24
+  },
+  "lesson": {
+    "title": "Aula 04 — Coesão textual",
+    "objective": "Dominar mecanismos de referenciação, substituição, conexão e progressão que ligam partes do texto sem criar ambiguidade.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 04 — Coesão textual\n\n## 1. Coesão e coerência não são a mesma coisa\nA **coesão** diz respeito aos mecanismos linguísticos que ligam palavras, orações e parágrafos. A **coerência** diz respeito ao sentido global e à compatibilidade das ideias. Um texto pode ter conectivos e pronomes, mas continuar incoerente.\n\n## 2. Referenciação\nPronomes e expressões retomam ou antecipam referentes:\n- ele, ela, o, a, os, as;\n- este, esse, aquele;\n- “essa medida”, “o procedimento”, “o software”.\n\nA retomada deve ser clara. Em documentos administrativos, evite possessivos ambíguos como “seu” quando há dois possíveis referentes.\n\n## 3. Anáfora e catáfora\n- **anáfora**: retoma algo já mencionado;\n- **catáfora**: antecipa algo que será explicado depois.\n\nA maioria das questões de prova cobra a identificação do referente, mesmo sem usar esses nomes técnicos.\n\n## 4. Substituição lexical\nSinônimos, hiperônimos e expressões equivalentes evitam repetição excessiva:\n“o sistema” → “o software”; “o requerimento” → “o pedido”.\n\nA substituição deve preservar o referente. Trocar por termo amplo demais pode gerar imprecisão.\n\n## 5. Conectivos\nRelações frequentes:\n- causa: porque, visto que;\n- consequência/conclusão: por isso, portanto, logo;\n- oposição: mas, porém, contudo, entretanto;\n- concessão: embora, ainda que, mesmo que;\n- condição: se, caso;\n- finalidade: para que, a fim de;\n- sequência: depois, em seguida.\n\nO conectivo precisa combinar com a relação real entre as ideias.\n\n## 6. Demonstrativos e distância referencial\nEm construções com dois referentes, “este” tende a retomar o mais próximo e “aquele” o mais distante, em usos formais que exploram essa oposição.\n\n## 7. Elipse e repetição\nOmissão de termo recuperável pode evitar repetição. Porém, nem toda repetição é defeito: repetir o referente pode ser a melhor escolha quando um pronome criaria ambiguidade.\n\n## 8. Correlação\nEstruturas como **não apenas... mas também...** exigem pares compatíveis. Misturar conectivos rompe o encadeamento.\n\n## 9. Estratégia IGEDUC\nAo resolver:\n1. identifique o referente de cada pronome;\n2. troque mentalmente o conectivo por sua relação semântica;\n3. verifique se a substituição mantém o mesmo referente;\n4. prefira clareza a economia excessiva;\n5. desconfie de pronomes possessivos com dois possíveis antecedentes.",
+    "question_pool_policy": {
+      "target": 24,
+      "current_batch": 24,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-POR-COES-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “O setor recebeu o requerimento e o encaminhou à comissão. Ela fará a análise na próxima reunião.” O pronome “Ela” retoma:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o setor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a comissão.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "a próxima reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a análise.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o requerimento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Ela” retoma “a comissão”, termo feminino singular mencionado na frase anterior.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — retomada pronominal"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Complete o período com o conectivo que estabelece oposição: “O cadastro estava completo; ______, foi devolvido porque a assinatura era ilegível.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "portanto",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "por isso",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "assim",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "contudo",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "logo",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Contudo” é conectivo adversativo e introduz contraste entre o cadastro estar completo e a devolução por outro problema.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "Abreu e Lima 2024 — relação semântica por conectivo"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “A equipe revisou o formulário. Essa medida reduziu erros de preenchimento.” A expressão “Essa medida” refere-se:",
+        "options": [
+          {
+            "position": 1,
+            "body": "à revisão do formulário.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "aos erros de preenchimento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "à equipe.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ao preenchimento anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ao resultado estatístico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A expressão retoma a ação anterior, “revisou o formulário”, evitando repetição e mantendo a ligação entre as frases.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — referenciação anafórica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Qual alternativa usa um conectivo de conclusão de forma adequada?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O prazo terminou; embora o processo foi arquivado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O usuário anexou o documento; porque, a pendência foi resolvida.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O sistema falhou; entretanto, por causa disso necessariamente foi atualizado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equipe conferiu os dados; porém, portanto a solicitação foi recebida.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os campos obrigatórios foram preenchidos; portanto, o formulário pôde seguir para a etapa seguinte.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "“Portanto” introduz conclusão decorrente da condição apresentada na primeira oração.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — conectivo e relação lógica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O auxiliar conferiu os anexos antes de enviá-los ao arquivo.” O pronome “los” em “enviá-los” substitui:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o auxiliar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "o arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "os anexos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "a conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o envio.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O pronome oblíquo “-los” retoma “os anexos”, evitando repetição lexical.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — coesão por pronome"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “O diretor informou ao chefe do protocolo que seu relatório precisava de correção.” O trecho pode gerar ambiguidade porque “seu” pode retomar:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas “diretor”, obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas “protocolo”, obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "somente “correção”.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o diretor ou o chefe do protocolo, conforme o contexto.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "nenhum termo anterior.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O possessivo “seu” pode referir-se a mais de um participante masculino, causando ambiguidade referencial. Uma reescrita deve explicitar de quem é o relatório.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — ambiguidade referencial"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa em que “por isso” estabelece adequadamente relação de consequência.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O documento estava sem assinatura; por isso, foi devolvido para regularização.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O documento estava sem assinatura; por isso, embora estivesse assinado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O documento estava sem assinatura; por isso, antes de não existir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O documento estava sem assinatura; por isso, mas foi porque entretanto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O documento estava sem assinatura; por isso, a ausência de assinatura deixou de ser ausência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A falta de assinatura pode motivar devolução para regularização; “por isso” expressa consequência.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — relação causal em item curto"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “A unidade implantou um novo sistema. O software permite acompanhar a tramitação em tempo real.” A expressão “O software” contribui para a coesão por:",
+        "options": [
+          {
+            "position": 1,
+            "body": "introduzir tema sem relação com a frase anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "negar a existência do sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "retomar “um novo sistema” por substituição lexical relacionada.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "marcar oposição entre duas ideias.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "eliminar qualquer referente anterior.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“O software” retoma semanticamente o “novo sistema”, produzindo continuidade sem repetir a mesma expressão.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — coesão lexical"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a reescrita que elimina a ambiguidade de “A servidora avisou à coordenadora que seu acesso seria bloqueado”, deixando claro que o acesso é da coordenadora.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A servidora avisou à coordenadora sobre o bloqueio do acesso da coordenadora.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A servidora avisou que seu acesso da coordenadora seria bloqueado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A servidora avisou à coordenadora que seu acesso dela seria bloqueado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A servidora avisou à coordenadora, seu acesso seria bloqueado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A servidora avisou à coordenadora que o acesso seria bloqueado, sem indicar de quem.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A repetição controlada de “da coordenadora” remove a ambiguidade. Em textos administrativos, clareza referencial é preferível a um pronome ambíguo.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — reescrita para clareza"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Complete: “O pedido foi protocolado. ______, será encaminhado ao setor técnico.” Qual expressão indica sequência temporal?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Apesar disso",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Em seguida",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Porque",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Embora",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Caso contrário",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Em seguida” marca progressão temporal entre o protocolo e o encaminhamento.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 — sequência procedimental"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “A equipe recebeu os formulários e separou os incompletos dos completos. Estes seguiram para análise; aqueles voltaram para complementação.” Nesse contexto, “Estes” e “aqueles” retomam, respectivamente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "os incompletos e os completos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a equipe e os formulários.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "os completos e os incompletos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "a análise e a complementação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "os formulários e a equipe.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "No contraste apresentado, “Estes” retoma o referente mais próximo, “os completos”; “aqueles” retoma “os incompletos”.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — referenciação com demonstrativos"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “O setor não apenas reduziu o tempo de cadastro, ______ também diminuiu o número de erros.” A expressão que completa corretamente a correlação é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "portanto",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "porque",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "embora",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "mas",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "caso",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A construção correlativa padrão é “não apenas... mas também...”.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — correlação coesiva"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Em “O prazo foi prorrogado porque o sistema ficou indisponível”, a palavra “porque” introduz:",
+        "options": [
+          {
+            "position": 1,
+            "body": "causa.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "conclusão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "oposição.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "condição.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "comparação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Porque” introduz a causa da prorrogação: a indisponibilidade do sistema.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "Abreu e Lima 2024 — relação causal"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Qual alternativa evita repetição excessiva sem perder clareza?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O protocolo recebeu o processo. O protocolo conferiu o processo. O protocolo encaminhou o processo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O protocolo recebeu o processo. A unidade o conferiu e, depois, o encaminhou ao setor responsável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "O protocolo recebeu. Ele conferiu. Ele encaminhou. Tudo isso sem qualquer referente claro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O processo recebeu o protocolo e encaminhou o protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O protocolo, protocolo, processo, processo, encaminhou.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa B usa substituição lexical e pronominal com referentes claros, preservando a continuidade.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — coesão por substituição"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “A chefia solicitou dois levantamentos: um sobre prazos e outro sobre custos. O primeiro será apresentado hoje; o segundo, amanhã.” A expressão “o segundo” retoma:",
+        "options": [
+          {
+            "position": 1,
+            "body": "prazos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a chefia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "o levantamento sobre custos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "hoje.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a solicitação inteira.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A sequência “um... outro” é retomada por “o primeiro” e “o segundo”; o segundo corresponde ao levantamento sobre custos.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — retomada por numeral ordinal"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Complete de modo coesivo: “Os documentos estavam corretos. ______, faltava a assinatura do requerente, motivo pelo qual o protocolo não foi finalizado.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "Logo",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Por conseguinte",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Assim",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Entretanto",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Portanto",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Entretanto” marca contraste entre a correção dos documentos e a pendência de assinatura.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — oposição por conectivo"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “O servidor digitalizou os ofícios e depois os salvou na pasta do setor.” O segundo “os” retoma:",
+        "options": [
+          {
+            "position": 1,
+            "body": "os ofícios.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "o servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o setor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o ato de digitalizar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O pronome “os” retoma “os ofícios”, objeto já mencionado.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — anáfora pronominal"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Qual alternativa apresenta encadeamento adequado entre condição e consequência?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Se o anexo estiver ausente, embora o formulário estará completo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Se o anexo estiver ausente, portanto porque nenhuma verificação será necessária.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Se o anexo estiver ausente, o setor registrará a pendência antes do encaminhamento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Se o anexo estiver ausente, a ausência comprova que ele está presente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Se o anexo estiver ausente, contudo, logo, porque.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa C estabelece condição (“se”) e consequência administrativa compatível, com estrutura sintática clara.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — condição em contexto funcional"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “Foram atualizados os cadastros de João e Maria. Aquele apresentou novo endereço; esta corrigiu o telefone.” “Aquele” e “esta” referem-se, respectivamente, a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Maria e João.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "João e Maria.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "João e telefone.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "endereço e Maria.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "cadastros e telefone.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na oposição tradicional, “aquele” retoma o termo mais distante (João) e “esta” o mais próximo (Maria).",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — demonstrativos na retomada"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa em que o conectivo está semanticamente inadequado.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O prazo terminou; por isso, o sistema bloqueou novos envios.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Embora o atendimento tivesse terminado, a equipe permaneceu no setor para concluir tarefas internas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O formulário estava incompleto; portanto, foi solicitada complementação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O sistema foi atualizado; contudo, a versão antiga foi substituída pela nova, exatamente como planejado.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Se houver pendência, o usuário será orientado sobre a regularização.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Contudo” sugere oposição, mas a substituição da versão antiga pela nova é apresentada como resultado esperado da atualização, sem contraste. Outro conectivo ou simples justaposição seria mais adequado.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — adequação semântica do conectivo"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Em qual alternativa a repetição lexical ajuda, em vez de prejudicar, a clareza?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O protocolo deve registrar o pedido. O protocolo também deve registrar a data de recebimento, quando a repetição evita dúvida sobre o sujeito.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O protocolo protocolo registra registra pedido pedido.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O pedido registra o protocolo e o protocolo pede o pedido sem referente claro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Ele registra ele porque ele fez isso nele.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O processo é processo porque processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Repetir “o protocolo” pode ser adequado quando evita ambiguidade sobre quem pratica a segunda ação. Coesão não exige eliminar toda repetição.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — clareza referencial"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “A equipe revisou os modelos, atualizou os campos e testou o preenchimento. Depois disso, publicou as novas versões.” A expressão “Depois disso” retoma:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente a publicação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "o conjunto de ações anteriores.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apenas a revisão dos modelos, excluindo as demais ações.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "um fato futuro não mencionado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a equipe como pessoa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Depois disso” resume a sequência anterior de revisão, atualização e teste, marcando avanço temporal.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 — encadeamento de etapas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “O sistema recusou o envio, visto que faltava um campo obrigatório.” Sem alterar o sentido básico, “visto que” pode ser substituído por:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ainda que",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "portanto",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "porque",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "se",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "contudo",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Visto que” tem valor causal no contexto e pode ser substituído por “porque”.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "Abreu e Lima 2024 — substituição de conectivo preservando sentido"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COES-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que a referenciação está clara e sem ambiguidade.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Carlos informou a Paulo que seu acesso expirou.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A analista falou com a gerente sobre sua senha, sem indicar de quem era a senha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O protocolo encaminhou o pedido à comissão; ela registrou a decisão no sistema.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "João entregou a Pedro seu documento e saiu.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A diretora avisou à coordenadora que seu relatório seria revisto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Em C, “ela” retoma de forma clara “a comissão”, único referente feminino singular compatível. Nas demais, o possessivo pode referir-se a mais de uma pessoa.",
+        "topic_tags": [
+          "Coesão textual"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — referenciação pronominal"
+        ]
+      }
+    ]
+  }
+}
