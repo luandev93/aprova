@@ -1,0 +1,1266 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-07",
+    "topic": "Atendimento telefônico e comunicação por e-mail e outros canais institucionais",
+    "position": 7,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 24,
+    "produced_in_this_file": 24
+  },
+  "lesson": {
+    "title": "Aula 07 — Atendimento telefônico, e-mail e canais institucionais",
+    "objective": "Comunicar-se de forma clara, cortês, segura e rastreável por telefone, e-mail e demais canais oficiais, preservando destinatários, dados e contexto da demanda.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 07 — Atendimento telefônico, e-mail e canais institucionais\n\n## 1. Atendimento telefônico\n- identifique órgão/setor;\n- ouça a demanda;\n- confirme dados críticos;\n- oriente ou transfira corretamente;\n- registre contatos relevantes quando o fluxo exigir.\n\n## 2. Recados\nRegistre, quando pertinente:\n- nome;\n- contato;\n- assunto;\n- data/hora;\n- destinatário.\n\n## 3. E-mail institucional\nUse:\n- assunto claro;\n- destinatários corretos;\n- linguagem objetiva;\n- assinatura/identificação institucional;\n- anexos revisados.\n\n## 4. Para, Cc e Cco\n- Para: destinatário principal;\n- Cc: cópia informativa;\n- Cco/Bcc: oculta endereços dos demais destinatários.\n\n## 5. Proteção de dados\nNão divulgue informação sensível sem verificar legitimidade e regras de acesso.\n\n## 6. Múltiplos canais\nTelefone, e-mail e formulário podem integrar o mesmo atendimento. Evite duplicidade e preserve vínculo com o registro institucional.\n\n## 7. Linguagem simples\nExplique siglas e termos técnicos necessários.\n\n## 8. Decisões e formalização\nComunicação verbal pode precisar de confirmação/registro no canal oficial quando a rotina exigir.\n\n## 9. Perfil IGEDUC\nPão de Açúcar/AL 2026 oferece evidência de e-mail corporativo e comunicação/correspondência institucional. O banco APROVA amplia isso para telefone, privacidade, anexos, encaminhamento e multicanalidade.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+        "scope": "Lei 13.460/2017 — atendimento, linguagem e direitos do usuário"
+      },
+      {
+        "provider": "Gov.br/Casa Civil",
+        "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+        "scope": "Manual de Redação da Presidência da República — comunicação oficial"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 24,
+      "current_batch": 24,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-COM-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "atendimento telefônico",
+        "statement": "Ao atender uma ligação institucional, a melhor abertura é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "identificar o órgão/setor e cumprimentar de forma profissional.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "responder apenas “alô”.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "pedir CPF antes de qualquer identificação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar apelido pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "manter silêncio até o usuário falar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Identificação do órgão/setor e saudação profissional reduzem ruído e situam o usuário.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "anotação de recado",
+        "statement": "Se o responsável não estiver disponível e o usuário deixar recado, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "anotar nome, contato, assunto e horário quando pertinente e encaminhar ao responsável.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "memorizar apenas o primeiro nome.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "inventar retorno.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "descartar o recado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pedir que ligue indefinidamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Recado precisa conter elementos suficientes para retorno e contexto.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "e-mail institucional",
+        "statement": "Um e-mail institucional deve preferir:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "assunto claro e corpo objetivo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "assunto vazio e texto informal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "abreviações particulares sem explicação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "mensagem sem identificação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "texto em letras maiúsculas para impor urgência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Assunto descritivo e linguagem objetiva melhoram clareza e rastreabilidade.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "canal oficial",
+        "statement": "Se o órgão define canal oficial para determinada solicitação, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "orientar o uso do canal previsto e explicar o procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "aceitar qualquer canal pessoal como protocolo oficial.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "encaminhar para rede social pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar a solicitação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar novo canal individual.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Uso do canal institucional reduz perda de registro e assegura tratamento uniforme.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "transferência de ligação",
+        "statement": "Antes de transferir uma ligação, é adequado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "identificar a demanda e informar para qual setor será transferida, quando possível.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "transferir aleatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "desligar sem aviso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "fornecer dados internos desnecessários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pedir ao usuário que adivinhe o ramal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Triagem mínima reduz transferências incorretas e retrabalho.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "confirmação",
+        "statement": "Ao receber por telefone uma informação crítica, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "confirmar dados essenciais repetindo-os ou registrando-os conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "presumir que entendeu.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "evitar perguntas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar a informação para abreviar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "não registrar nada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Confirmação reduz erros de nome, número, data e contato.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "cortesia",
+        "statement": "Um usuário fala de forma ríspida. A conduta profissional é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "manter tom respeitoso e focar na solução possível.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "responder de forma igualmente agressiva.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "desligar imediatamente sem motivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "divulgar a conversa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "recusar qualquer orientação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Urbanidade deve ser mantida mesmo em situações tensas.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "retorno por e-mail",
+        "statement": "Se uma resposta depende de análise ainda não concluída, o e-mail deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "informar o status real e, quando houver, prazo/canal de acompanhamento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "prometer aprovação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "silenciar indefinidamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "expor documentos restritos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "inventar uma decisão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A comunicação deve refletir a situação real da demanda.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "destinatários",
+        "statement": "Uma mensagem precisa ser enviada ao responsável principal e copiada para outro setor apenas para ciência. A organização adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "responsável em Para e setor em Cc.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "todos em Cco obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "setor em Assunto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "responsável em Anexo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ambos fora dos campos de destinatário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Para identifica destinatário principal; Cc indica cópia visível/informativa.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "dados pessoais",
+        "statement": "Durante ligação, o usuário pede informação pessoal sensível sobre terceiro. O servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "divulgar se o usuário souber o nome completo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "verificar legitimidade/autorização e respeitar as regras de acesso antes de fornecer qualquer dado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "informar parcialmente para ajudar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "enviar por conta pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pedir apenas que prometa sigilo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Canal de atendimento não elimina regras de proteção e acesso à informação.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "registro de contato",
+        "statement": "Uma orientação relevante foi dada por telefone sobre processo administrativo. Se o fluxo exige rastreabilidade, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar o contato e a orientação relevante no mecanismo institucional apropriado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "confiar apenas na memória.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "salvar em celular pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "não registrar por ser ligação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar o processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Comunicações relevantes podem precisar de registro para preservar histórico.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "e-mail com anexo",
+        "statement": "Antes de enviar um e-mail com documento anexo, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "verificar destinatários, assunto, texto e se o anexo correto foi realmente incluído.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "enviar primeiro e conferir depois.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "renomear extensão sem converter.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar conta pessoal obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "colocar o arquivo no campo Cc.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Revisão prévia evita exposição e envio incorreto.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "mensagem recebida fora do expediente",
+        "statement": "Uma mensagem institucional chega fora do horário de expediente. A resposta adequada depende:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "das regras do órgão e dos prazos do serviço, não de promessa pessoal de atendimento 24h.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "de responder imediatamente sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "de ignorar definitivamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "de encaminhar para conta pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "de alterar a data.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Disponibilidade do canal não significa atendimento humano permanente, salvo previsão institucional.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "linguagem simples",
+        "statement": "Um e-mail ao cidadão contém muitas siglas internas. A melhor revisão é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "manter todas sem explicação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "explicar siglas necessárias e usar linguagem simples.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "substituir por mais jargões.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "remover informações essenciais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar frases mais longas e ambíguas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 13.460/2017 orienta linguagem simples e compreensível.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "urgência",
+        "statement": "Uma ligação é marcada como “urgente” pelo usuário, mas não há critério institucional de urgência para o caso. O servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "criar prioridade automática.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "avaliar conforme regras objetivas e orientar sem prometer tratamento especial indevido.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ignorar toda urgência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "transferir para chefia sempre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Prioridade deve observar critérios, não pressão individual.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "Cco e privacidade",
+        "statement": "Um comunicado será enviado a dezenas de cidadãos sem relação entre si. Para reduzir exposição dos endereços, é adequado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar Cco/Bcc ou solução institucional equivalente quando compatível com o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "colocar todos em Para.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "colocar todos em Cc.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "listar e-mails no corpo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "enviar a lista como anexo público.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cco oculta endereços dos demais destinatários; o uso depende do procedimento institucional.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "encaminhamento de e-mail",
+        "statement": "Um servidor recebe mensagem de cidadão que deveria ser tratada por outro setor. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "encaminhar pelo fluxo institucional, preservando contexto e orientando o usuário quando necessário.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar a mensagem.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "responder com setor aleatório.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "mudar o conteúdo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "publicar a mensagem.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Encaminhamento deve manter contexto e destino correto.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "recado incompleto",
+        "statement": "Um recado telefônico tem apenas “ligar de volta urgente”, sem nome ou número. O problema principal é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "falta de dados para retorno e priorização adequada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "excesso de formalidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "uso de canal telefônico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "presença de palavra urgente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ausência de e-mail.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Recado precisa de identificação, contato e contexto mínimo.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso multicanal",
+        "statement": "Um usuário envia a mesma demanda por telefone, e-mail e formulário eletrônico. Qual ação é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar três processos automaticamente sem verificar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "identificar possível duplicidade, consolidar/relacionar conforme o fluxo e informar o canal válido de acompanhamento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ignorar os três contatos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "responder apenas pelo canal pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar os registros.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Múltiplos canais podem gerar duplicidade; é preciso preservar rastreabilidade e evitar registros redundantes.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "phishing institucional",
+        "statement": "Um e-mail aparenta ser da chefia, pede envio urgente de planilha com dados pessoais e vem de endereço externo incomum. O servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "enviar para evitar atraso.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "verificar a solicitação por canal oficial antes de compartilhar dados e reportar suspeita conforme a política.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "responder com a planilha sem anexos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "encaminhar a colegas para testar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "desativar controles de segurança.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Solicitação atípica com dados sensíveis deve ser verificada antes de qualquer envio.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "registro de decisão",
+        "statement": "Uma chefia toma decisão por telefone e pede execução imediata. Se a rotina exige formalização, o auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "executar e apagar qualquer registro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "buscar registro/confirmação no canal institucional previsto, preservando a orientação recebida.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar documento em nome da chefia sem autorização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar a chefia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "publicar a ligação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Decisões relevantes devem observar o nível de formalização e rastreabilidade exigido.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "resposta incompleta",
+        "statement": "Um e-mail institucional responde corretamente ao mérito, mas omite prazo e próximos passos necessários. O provável efeito é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "redução garantida de contatos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "retorno do usuário e retrabalho por falta de orientação completa.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "eliminação de dúvidas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "invalidação automática do processo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "nenhum efeito.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Resposta incompleta pode gerar nova demanda mesmo quando a informação principal está correta.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Atendimento telefônico profissional exige identificação e escuta.\nII. E-mail institucional pode dispensar clareza porque deixa registro escrito.\nIII. Dados sensíveis exigem cuidado independentemente do canal.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretas. Registro escrito não elimina necessidade de clareza.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-COM-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "O setor recebe pedido por e-mail, precisa confirmar uma informação por telefone e finalizar com resposta formal. Qual fluxo é mais adequado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar cada canal sem qualquer registro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "manter o pedido vinculado ao registro institucional, documentar a confirmação relevante e responder pelo canal oficial previsto.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar três solicitações independentes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar somente conta pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar o e-mail após a ligação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Canais diferentes podem integrar o mesmo atendimento, desde que o vínculo e a rastreabilidade sejam preservados.",
+        "topic_tags": [
+          "Atendimento telefônico e comunicação por e-mail e outros canais institucionais"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q16/Q25 — e-mail corporativo e comunicação institucional"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      }
+    ]
+  }
+}
