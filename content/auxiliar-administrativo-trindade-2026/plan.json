@@ -51,14 +51,16 @@
         {
           "key": "AUX-POR-03",
           "official_title": "Coerência textual",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_AUDITADO",
+          "question_status": "22_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 22,
           "official_evidence_refs": [
             "CISRP Paulo Afonso/BA 2026 Q7",
             "Serraria/PB Professor Fundamental II — Português 2026 Q27"
-          ]
+          ],
+          "produced_questions": 22,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-POR-04",
@@ -762,9 +764,9 @@
     "documentary_phase_status": "CONCLUIDA",
     "direct_igeduc_topic_evidence": 58,
     "adjacent_igeduc_topic_evidence": 1,
-    "total_questions_produced": 110,
-    "course_staging_questions_produced": 60,
-    "locally_audited_topic_lessons": 2
+    "total_questions_produced": 132,
+    "course_staging_questions_produced": 82,
+    "locally_audited_topic_lessons": 3
   },
   "allocation_basis": {
     "version": "v1",
