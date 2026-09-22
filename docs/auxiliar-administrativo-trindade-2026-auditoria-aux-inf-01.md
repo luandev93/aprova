@@ -15,7 +15,7 @@ Status: **RASCUNHO_COMPLETO_PENDENTE_AUDITORIA / 16 questões PENDENTES**.
 - cinco alternativas distintas: **16/16**;
 - exatamente uma correta: **16/16**;
 - dificuldade: **5 fácil / 6 média / 5 difícil**;
-- gabarito: **A3/B3/C4/D3/E3**;
+- gabarito final após balanceamento agregado: **A3/B3/C3/D4/E3**;
 - prompts duplicados internos: **0**;
 - formatos editoriais distintos no lote: **16**;
 - comentários das questões médias/difíceis registram a armadilha principal, não apenas repetem o gabarito.
