@@ -1,0 +1,1207 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-16",
+    "topic": "Conferência de dados e informações constantes em documentos administrativos",
+    "position": 16,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 24,
+    "produced_in_this_file": 24
+  },
+  "lesson": {
+    "title": "Aula 16 — Conferência de dados e informações",
+    "objective": "Conferir dados críticos, anexos, referências, cálculos, versões e assinaturas de documentos administrativos, identificando inconsistências sem inventar ou alterar informações arbitrariamente.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 16 — Conferência de dados e informações\n\n## 1. O que conferir\n- nomes;\n- identificadores;\n- datas;\n- números de processo;\n- destinatários;\n- assinaturas;\n- anexos;\n- valores e cálculos;\n- referências internas;\n- versão.\n\n## 2. Conferência cruzada\nCompare formulário, anexos, sistema e fonte oficial quando necessário.\n\n## 3. Divergência\nNão escolha um valor por conveniência. Registre a inconsistência e confirme a informação correta.\n\n## 4. Legibilidade\nInformação ilegível não deve ser estimada.\n\n## 5. Cálculos\nVerifique somas, quantidades e coerência matemática quando forem relevantes para o procedimento.\n\n## 6. Escopo\nUm relatório pode estar matematicamente correto e ainda estar errado para a demanda se usar período ou filtro inadequado.\n\n## 7. Versão\nMinuta, cópia e documento emitido podem conter diferenças. Identifique a versão válida.\n\n## 8. Autenticidade\nQuando houver mecanismo oficial de verificação, aparência visual não substitui a validação.\n\n## 9. Propagação de erros\nUm erro de origem pode contaminar cadastro, ofício, relatório e indicadores. Corrija de forma coordenada.\n\n## 10. Perfil IGEDUC\nPão de Açúcar/AL 2026 fornece evidência de conferência de destinatário e dados de entrada; CRMV-BA 2025 reforça conferência antes do registro.",
+    "primary_sources": [],
+    "question_pool_policy": {
+      "target": 24,
+      "current_batch": 24,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-CONF-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conferência de nome",
+        "statement": "Um requerimento apresenta nome diferente do documento de identificação. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "escolher a grafia mais curta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar o documento de identidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar ambas as formas no mesmo campo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "registrar a divergência e confirmar o dado correto antes de consolidar o registro.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar a diferença.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Dados divergentes precisam ser reconciliados em fonte confiável.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "número de processo",
+        "statement": "Antes de encaminhar um ofício que cita processo específico, é adequado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "conferir se o número do processo corresponde ao assunto e ao interessado corretos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar qualquer número existente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "retirar a referência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "copiar número de documento anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "considerar correto se tiver mesma quantidade de dígitos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Número incorreto pode vincular a comunicação ao processo errado.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "data",
+        "statement": "Qual situação exige correção antes do uso do documento?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "data legível e coerente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "data confirmada no sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "data impossível ou incompatível com o evento registrado.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "data acompanhada de assinatura.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "data em formato institucional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Datas impossíveis ou contraditórias são indício claro de inconsistência.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "anexos",
+        "statement": "Um documento declara possuir quatro anexos, mas foram recebidos três. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "considerar completo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "renumerar os anexos sem autorização.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar anexo vazio.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar a referência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "registrar a ausência e providenciar a regularização conforme o fluxo.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Conferência inclui quantidade e correspondência dos anexos.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "destinatário",
+        "statement": "Antes de expedir comunicação, deve-se conferir:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas a cor do papel.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "se destinatário e unidade correspondem à finalidade do documento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente o tamanho do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "nome do computador usado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "quantidade de parágrafos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Destinatário errado compromete o encaminhamento.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "assinatura",
+        "statement": "Se documento exige assinatura e o campo está vazio:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o auxiliar pode assinar pelo responsável.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a ausência deve ser tratada como pendência conforme o procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a assinatura pode ser copiada de outro documento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o documento sempre permanece válido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "basta carimbar como conferido.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Assinatura exigida não pode ser suprida informalmente por terceiro.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "legibilidade",
+        "statement": "Uma cópia está ilegível em campo essencial. A conduta adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "adivinhar o conteúdo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "preencher com valor provável.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ignorar o campo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "recortar a área ilegível.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "obter cópia ou digitalização legível antes de usar a informação.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Informação não legível não deve ser presumida.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "consistência cruzada",
+        "statement": "O endereço no formulário diverge do comprovante anexado. Qual ação é correta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "escolher o endereço mais recente sem prova.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar ambos simultaneamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "confirmar qual informação é válida e registrar/solicitar correção conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o comprovante.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar porque o nome coincide.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Conferência cruzada busca consistência entre fontes.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "quantidade e documento fiscal",
+        "statement": "Um documento registra entrega de 100 itens, mas a conferência física mostra 96. O sistema ainda não foi atualizado. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar a quantidade efetivamente conferida e a divergência conforme o procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "lançar 100 para coincidir com o documento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar a quantidade física.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar diferença pequena.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "duplicar quatro itens no sistema.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Registro deve refletir a realidade verificada e a divergência deve ser tratada.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "cálculo",
+        "statement": "Uma planilha anexada informa 12 parcelas de R$100, mas totaliza R$1.100. A conferência deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "aceitar o total porque está preenchido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar uma parcela sem autorização.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar a média.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "sinalizar a inconsistência matemática antes de usar o total.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar cálculo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Conferência inclui coerência aritmética quando relevante.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "referência interna",
+        "statement": "O corpo do documento menciona “item 4”, mas a numeração possui apenas três itens. O melhor procedimento é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "criar item 4 vazio.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "remover toda numeração.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "manter o erro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "verificar a referência e corrigir a inconsistência antes da emissão.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar o título.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Referências internas precisam apontar para elementos existentes.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "CPF/CNPJ",
+        "statement": "Um cadastro contém identificador numérico com dígito digitado incorretamente. Antes de corrigir, deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "testar números até o sistema aceitar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "confirmar o identificador em fonte/documento confiável e aplicar a correção autorizada.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar identificador de outro cadastro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o registro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "trocar apenas o último dígito por conveniência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Correção deve ser baseada em evidência.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "duplicidade de informações",
+        "statement": "O mesmo documento repete a data de vencimento em dois lugares com valores diferentes. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "tratar a divergência antes de executar qualquer ação dependente do prazo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar a primeira data.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar a segunda data.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "calcular média entre as datas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar porque ambas estão no documento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Divergência em dado crítico impede uso seguro até esclarecimento.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "versão",
+        "statement": "Uma minuta e a versão assinada possuem valores diferentes. Para execução, deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar a minuta por ser mais antiga.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somar os valores.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "escolher o menor.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar a versão assinada silenciosamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "identificar qual documento é a versão válida/emitida e verificar se a diferença está autorizada.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Versão final deve prevalecer conforme o fluxo, mas divergência material precisa ser entendida.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "conferência por amostragem",
+        "statement": "Em lote grande de registros, o procedimento prevê conferência por amostragem. Isso significa:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "olhar qualquer registro sem critério.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "dispensar toda conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "aplicar o método e tamanho de amostra definidos, registrando os resultados conforme o controle.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "escolher apenas registros perfeitos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar a amostra após ver o resultado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Amostragem precisa seguir critério definido para ter utilidade.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "fonte confiável",
+        "statement": "Qual fonte é mais adequada para resolver divergência de dado cadastral?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "comentário informal de colega.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "mensagem sem identificação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a fonte oficial ou documento válido definido pelo procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "memória do servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "registro de terceiro não relacionado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Conferência depende de fonte apropriada.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "erro material",
+        "statement": "Após emissão, percebe-se erro de um dígito no número do processo. Qual resposta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "seguir o procedimento de correção/reemissão e preservar rastreabilidade, em vez de editar silenciosamente a versão emitida.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar o PDF sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ignorar o erro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar todos os arquivos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "trocar apenas o nome do documento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Documento emitido exige correção controlada.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "dados coerentes mas fonte errada",
+        "statement": "Um relatório tem cálculos coerentes, mas foi produzido com base em período diferente do solicitado. A conferência deve concluir que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "está correto porque os cálculos fecham.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o período é irrelevante.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "basta mudar o título.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o relatório não atende ao recorte solicitado, apesar de os cálculos internos estarem corretos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "os dados podem ser usados sem ressalva.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Conferência envolve adequação ao escopo, não apenas aritmética.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "autenticidade aparente",
+        "statement": "Um documento apresenta aparência regular, mas seu código de verificação não é reconhecido no canal oficial. A conduta adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "considerar autêntico pela formatação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "não presumir autenticidade apenas pela aparência e verificar pelo procedimento competente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar o código.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar impressão como prova suficiente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar a falha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Aparência não substitui validação quando existe mecanismo de verificação.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "conferência em cadeia",
+        "statement": "Um dado errado é copiado de cadastro para ofício e depois para relatório. Qual risco existe?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o erro desaparecer automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente o relatório ser afetado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "nenhum, porque os documentos concordam entre si.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a assinatura corrigir o dado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a inconsistência se propagar entre documentos e sistemas, exigindo correção coordenada na origem e nos derivados quando aplicável.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Consistência entre documentos não prova verdade se todos herdaram a mesma origem errada.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Conferência inclui consistência entre documento e anexos.\nII. Dado ilegível pode ser estimado se o prazo estiver próximo.\nIII. Divergência em identificador deve ser resolvida antes de consolidar o registro.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "I e III estão corretas. II é falsa: prazo não autoriza estimativa de dado.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso de múltiplas inconsistências",
+        "statement": "Um documento possui nome divergente, anexo faltante e total matemático incorreto. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "corrigir tudo por conta própria.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar apenas o nome correto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "registrar as inconsistências e interromper o uso decisório dos dados afetados até regularização conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar o cálculo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "encaminhar como completo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Várias inconsistências precisam ser tratadas antes de confiar no documento.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "conferência documental",
+        "statement": "Qual prática caracteriza conferência profissional?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "confiar na aparência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "comparar dados críticos com fontes adequadas, verificar coerência interna e registrar divergências sem alterar conteúdo arbitrariamente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "corrigir documentos alheios sem autorização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "verificar apenas ortografia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "aceitar qualquer informação repetida.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Conferência é análise sistemática, não mera leitura superficial.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-CONF-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um requerimento correto no texto traz CPF divergente no anexo, data inválida e assinatura ausente. Qual sequência é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "escolher o CPF do texto e ignorar o resto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "preencher a data e assinar pelo interessado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "considerar o texto suficiente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "identificar e registrar cada pendência, confirmar o CPF, corrigir a data pelo responsável e obter a assinatura conforme o procedimento antes de concluir.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar novo requerimento sem vínculo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cada inconsistência exige regularização própria antes da conclusão.",
+        "topic_tags": [
+          "Conferência de dados e informações constantes em documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
+          "CRMV-BA 2025 Q22 — conferência antes do registro"
+        ],
+        "source_basis": []
+      }
+    ]
+  }
+}
