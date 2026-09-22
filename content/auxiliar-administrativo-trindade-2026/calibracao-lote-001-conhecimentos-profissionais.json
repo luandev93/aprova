@@ -1,0 +1,516 @@
+{
+  "artifact_type": "APROVA_EDITORIAL_CALIBRATION_SUBJECT",
+  "schema_version": 1,
+  "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+  "batch_id": "AUX-CAL-001",
+  "subject": "Conhecimentos Profissionais",
+  "status": "PENDENTE_REVISAO_EDITORIAL",
+  "importable": false,
+  "created_at": "2026-09-22",
+  "questions": [
+    {
+      "id": "AUX-CAL-CP-001",
+      "topic_keys": [
+        "AUX-CP-01"
+      ],
+      "style": "situação de atendimento ao público",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — atendimento ao público em situação funcional",
+        "Craíbas/AL 2025 — contexto de setor público"
+      ],
+      "statement": "Uma usuária procura o setor administrativo, mas não sabe o nome do serviço de que precisa. Ela relata o objetivo do pedido e apresenta documentos relacionados. Qual conduta é mais adequada ao auxiliar administrativo?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "encerrar o atendimento até que a usuária descubra sozinha o nome exato do serviço.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "escolher qualquer procedimento semelhante e protocolá-lo para evitar demora.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "solicitar que a usuária procure diretamente a chefia, independentemente do assunto.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "reter os documentos até que outro setor identifique o pedido, sem registrar o atendimento.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "ouvir a demanda, esclarecer as informações necessárias e orientar ou encaminhar a usuária ao fluxo competente.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "O atendimento administrativo deve identificar a necessidade, prestar orientação clara e encaminhar a demanda ao fluxo competente. A pressa não justifica registrar assunto incorreto nem transferir o problema sem triagem."
+    },
+    {
+      "id": "AUX-CAL-CP-002",
+      "topic_keys": [
+        "AUX-CP-02",
+        "AUX-CP-16"
+      ],
+      "style": "conferência documental antes do protocolo",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Craíbas/AL 2025 — tramitação e padronização documental",
+        "Belo Jardim 2023 — proposições de rotina administrativa"
+      ],
+      "statement": "Ao receber um requerimento acompanhado de anexos, qual procedimento deve anteceder o encaminhamento para análise?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "alterar os dados preenchidos pelo interessado para padronizar o documento.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "conferir identificação, integridade e presença dos documentos exigidos, registrando eventual pendência conforme o fluxo.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "separar os anexos do requerimento e enviá-los a setores diferentes sem registro.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "descartar cópias consideradas repetitivas sem autorização.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "aguardar o fim do expediente para decidir se o recebimento será registrado.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A conferência de dados e anexos antes do encaminhamento reduz devoluções e permite registrar pendências de forma rastreável. O auxiliar não deve alterar conteúdo do interessado ou descartar documentos sem regra ou autorização."
+    },
+    {
+      "id": "AUX-CAL-CP-003",
+      "topic_keys": [
+        "AUX-CP-03",
+        "AUX-CP-06"
+      ],
+      "style": "tramitação de processo",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Craíbas/AL 2025 — rastreabilidade e tramitação",
+        "Araripina/PE 2024 — proposição curta de rotina"
+      ],
+      "statement": "Um processo físico precisa ser remetido do protocolo ao setor de compras. Para manter a rastreabilidade, o procedimento mais adequado é:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "entregar o processo diretamente a qualquer servidor do setor, sem registro, desde que no mesmo prédio.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "anotar somente o nome do destinatário na capa, sem data ou identificação do remetente.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "digitalizar a capa e eliminar o processo físico antes de confirmar a política de guarda.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "registrar a movimentação, a data e o destino no mecanismo de controle adotado e efetivar o encaminhamento.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "retirar documentos internos para reduzir o volume antes da remessa.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "O controle de tramitação exige registro da movimentação e do destino, com elementos que permitam localizar o processo e reconstruir seu percurso."
+    },
+    {
+      "id": "AUX-CAL-CP-004",
+      "topic_keys": [
+        "AUX-CP-04"
+      ],
+      "style": "preenchimento de formulário",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — pergunta objetiva em situação administrativa"
+      ],
+      "statement": "Ao preencher um formulário administrativo a partir de documentos apresentados pelo interessado, o auxiliar deve:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "transcrever os dados de forma fiel, conferir os campos obrigatórios e sinalizar inconsistências sem inventar informações.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "completar por estimativa qualquer campo não comprovado para evitar pendências.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "substituir o nome civil por abreviação própria sempre que o campo for estreito.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "alterar datas incompatíveis sem consultar o interessado ou a unidade responsável.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "deixar campos obrigatórios em branco sempre que o sistema permitir salvar.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Registros administrativos devem refletir dados verificáveis. Inconsistências devem ser tratadas pelo fluxo adequado, não preenchidas por suposição."
+    },
+    {
+      "id": "AUX-CAL-CP-005",
+      "topic_keys": [
+        "AUX-CP-05",
+        "AUX-CP-18"
+      ],
+      "style": "arquivo e localização",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Craíbas/AL 2025 — arquivamento e rastreabilidade",
+        "Belo Jardim 2023 — proposição conceitual curta"
+      ],
+      "statement": "Um setor recebe pedidos frequentes de consulta a documentos já encerrados. Qual medida favorece simultaneamente localização e preservação do arquivo?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "guardar os documentos sem classificação para evitar alterar a ordem de chegada.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "permitir retirada sem registro quando o solicitante pertencer ao mesmo órgão.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "adotar critérios padronizados de classificação, identificação e controle de acesso ou retirada.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "misturar documentos correntes e permanentes em uma única sequência sem índice.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "renomear arquivos digitais livremente a cada consulta, conforme preferência do usuário.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Classificação, identificação e controle de acesso ou retirada tornam a recuperação mais previsível e reduzem perdas ou extravios."
+    },
+    {
+      "id": "AUX-CAL-CP-006",
+      "topic_keys": [
+        "AUX-CP-06",
+        "AUX-CP-19"
+      ],
+      "style": "controle de prazo e tramitação",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — assertivas aplicadas",
+        "Tuparetama/PE 2024 — blocos de julgamento"
+      ],
+      "statement": "Analise as práticas de controle de processos:\nI. Registrar data de entrada e setor responsável ajuda a acompanhar prazo e localização.\nII. Uma demanda vencida deve permanecer sem registro de ocorrência para não alterar os indicadores do setor.\nIII. Mudanças de responsável ou de destino devem ser registradas quando o sistema de controle exigir rastreabilidade.\nAssinale a alternativa correta.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Apenas II está correta.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "Apenas I e II estão corretas.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Apenas II e III estão corretas.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Apenas I e III estão corretas.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "I, II e III estão corretas.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "I e III são práticas compatíveis com rastreabilidade. O vencimento não deve ser ocultado; deve ser tratado e registrado segundo o fluxo do órgão."
+    },
+    {
+      "id": "AUX-CAL-CP-007",
+      "topic_keys": [
+        "AUX-CP-07"
+      ],
+      "style": "comunicação institucional",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Craíbas/AL 2025 — rotina administrativa contextualizada"
+      ],
+      "statement": "Ao responder um e-mail institucional sobre uma solicitação ainda pendente de decisão da chefia, o auxiliar administrativo deve:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "informar que o pedido foi aprovado, para evitar nova cobrança.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "ignorar a mensagem até existir decisão definitiva.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "informar objetivamente o estágio da demanda, sem antecipar decisão que não foi tomada, e indicar o canal ou prazo disponível quando houver.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "encaminhar documentos internos sigilosos para demonstrar que o setor está trabalhando.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "usar linguagem informal e abreviações pessoais, pois o e-mail não integra a comunicação institucional.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A comunicação deve ser objetiva e fiel ao estado real da demanda. Não se deve antecipar decisão, expor informação restrita ou deixar de responder quando o fluxo prevê retorno."
+    },
+    {
+      "id": "AUX-CAL-CP-008",
+      "topic_keys": [
+        "AUX-CP-12"
+      ],
+      "style": "organização de reunião",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Belo Jardim 2023 — reuniões e agenda",
+        "Parnamirim 2025 — situação funcional"
+      ],
+      "statement": "Antes de uma reunião de setor com vários participantes, qual ação contribui mais diretamente para sua organização?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "confirmar horário, participantes, pauta e recursos necessários, comunicando alterações em tempo hábil.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "iniciar a reunião sem pauta para que os assuntos surjam espontaneamente.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "marcar dois compromissos para o mesmo responsável no mesmo horário e decidir depois qual manter.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "omitir a duração prevista para evitar que os participantes se preparem.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "alterar o local minutos antes sem comunicar os convidados.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Agenda, pauta, participantes e recursos precisam ser coordenados antes da reunião. Mudanças devem ser comunicadas para reduzir conflito e atraso."
+    },
+    {
+      "id": "AUX-CAL-CP-009",
+      "topic_keys": [
+        "AUX-CP-13",
+        "AUX-CP-14"
+      ],
+      "style": "controle administrativo por planilha",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Craíbas/AL 2025 — controle de rotina",
+        "Parnamirim 2025 — planilhas em contexto administrativo"
+      ],
+      "statement": "O setor controla materiais de expediente em uma planilha com item, saldo, entradas, saídas e data da última atualização. Qual prática melhora a confiabilidade desse controle?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "apagar os registros antigos sempre que o saldo mudar.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "registrar somente as entradas, pois as saídas podem ser deduzidas no fim do mês.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "permitir que qualquer pessoa altere fórmulas e cabeçalhos sem regra de acesso.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "usar valores estimados quando não houver comprovante, sem sinalizar a estimativa.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "registrar as movimentações de forma tempestiva e conferir periodicamente o saldo registrado com a situação observada.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Registros tempestivos e conferência periódica ajudam a detectar divergências entre controle e realidade. Apagar histórico ou omitir saídas reduz a auditabilidade."
+    },
+    {
+      "id": "AUX-CAL-CP-010",
+      "topic_keys": [
+        "AUX-CP-19",
+        "AUX-CP-20"
+      ],
+      "style": "priorização de demandas",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Craíbas/AL 2025 — planejamento e controle de rotinas",
+        "Garanhuns 2025 — situação administrativa com decisão aplicada"
+      ],
+      "statement": "No início do expediente, o setor possui cinco demandas com prazos e impactos diferentes. Duas vencem no mesmo dia, mas uma delas depende de informação de outro setor. Qual conduta é administrativamente mais adequada?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "atender apenas por ordem de chegada, ignorando prazos e dependências.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "mapear prazo, prioridade e dependências, solicitar imediatamente a informação externa necessária e organizar a execução das demais demandas sem perder o acompanhamento.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "deixar a demanda dependente sem qualquer ação até o outro setor se manifestar espontaneamente.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "considerar concluída a demanda dependente para que não apareça como pendente.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "interromper todas as atividades até receber a informação externa.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Controle de demandas exige considerar prazo, impacto e dependências. Acionar o responsável pela informação e continuar as atividades independentes reduz risco de atraso sem mascarar o status real."
+    }
+  ]
+}
