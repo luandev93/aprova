@@ -16,7 +16,7 @@ O usuário autorizou planejamento, execução editorial, desenvolvimento e escri
 - Revisão ativa, digest da imagem e commit realmente servido pelo Cloud Run: NÃO VERIFICADOS diretamente nesta sessão. Reconferir antes de integrar/implantar; não confundir base informada com comprovação ao vivo.
 - Edital vigente reconferido na página oficial do IGEDUC e na versão atualizada em 17/09/2026: 4 disciplinas e 59 tópicos oficiais (9 + 15 + 20 + 15), sem alteração da matriz. A primeira retificação alterou a distribuição de vagas de Auxiliar Administrativo para 19 AC + 2 PCD (21 no total).
 - Código do CLI e implementação do importador v3 inspecionados. Existem riscos específicos descritos abaixo.
-- Inventário integral do banco de produção: PENDENTE. Conteúdo no GitHub não prova que o acervo em produção é idêntico.
+- Inventário integral do banco de produção: PENDENTE. O GitHub/staging já foi inventariado, mas não prova que o acervo em produção é idêntico.
 - Questões produzidas nesta frente: 0. Questões validadas: 0. Aulas concluídas: 0.
 - Migration, importação, publicação e deploy: NÃO EXECUTADOS.
 
@@ -26,8 +26,8 @@ Etapas de acompanhamento, com peso igual apenas como checklist (não como estima
 1. [x] Consolidar escopo, critérios editoriais e proteção de produção.
 2. [x] Confirmar acesso e criar branch isolada.
 3. [x] Extrair disciplinas, pesos e 59 tópicos do edital fornecido.
-4. [ ] Conferir retificações oficiais e corpus IGEDUC. **Em andamento:** edital atualizado de 17/09/2026 conferido; corpus inicial com 3 provas de Auxiliar Administrativo, 190 questões e 3 gabaritos documentado em `docs/auxiliar-administrativo-trindade-2026-corpus-igeduc.md`.
-5. [ ] Inventariar acervo global e dependências técnicas. **Em andamento:** 8 manifestos schema v3 da linha atual inventariados (7.753 questões / 38.765 alternativas); module-source/staging/simulados identificados; exportação do banco de produção sem PII ainda pendente.
+4. [ ] Conferir retificações oficiais e corpus IGEDUC. **Em andamento avançado:** edital atualizado de 17/09/2026 conferido; 7 cadernos administrativos IGEDUC, 450 questões e 7 gabaritos documentados em `docs/auxiliar-administrativo-trindade-2026-corpus-igeduc.md`.
+5. [ ] Inventariar acervo global e dependências técnicas. **Em andamento:** baseline GitHub/staging documentado em `docs/auxiliar-administrativo-trindade-2026-inventario.md`; 7.063 questões principais + 1.116 de desafio-simulado inventariadas. Exportação real do PostgreSQL de produção ainda pendente. **Em andamento:** 8 manifestos schema v3 da linha atual inventariados (7.753 questões / 38.765 alternativas); module-source/staging/simulados identificados; exportação do banco de produção sem PII ainda pendente.
 6. [ ] Fechar alocação por tópico e dossiê de incidência.
 7. [ ] Concluir aulas e produção de questões.
 8. [ ] Aprovar revisões e auditorias globais.
@@ -148,3 +148,29 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - colisão de slug sem `replace` continua sendo recusada; a mensagem de erro não direciona mais automaticamente para a operação destrutiva;
 - banco de produção, usuários, respostas e progresso: **zero alterações**;
 - exportação de produção sem PII e confirmação de migrations/dirty/módulo/slug ainda são gates reais da Fase 2.
+
+
+### Lote F1.2 — expansão do corpus
+- corpus ampliado de 3 para 7 cadernos administrativos IGEDUC;
+- total histórico analisado: 450 questões e 7 gabaritos publicados/definitivos;
+- incorporados Calumbi/PE (Agente Administrativo), Araripina/PE (Agente Administrativo), Craíbas/AL (Agente Administrativo) e Tuparetama/PE (Agente Administrativo/Auxiliar Legislativo);
+- mix observado: 280 itens V/F e 170 questões de quatro alternativas;
+- padrão editorial consolidado sem copiar enunciados: contexto funcional, assertivas, associação/sequência, casos curtos e distratores por inversão de conceito, competência, finalidade, etapa e exceção;
+- banco de produção: não acessado nem alterado.
+
+### Lote F2.1 — inventário GitHub/staging
+- manifests schema v3 principais inventariados: 7 cursos, 393 aulas, 7.063 questões e 35.315 alternativas;
+- bancos `desafio-simulado`: 1.116 questões adicionais;
+- todos os manifests principais analisados estão com `is_published=false` no arquivo e `review_status=VALIDADA`;
+- baseline de duplicidade normalizada revelou 1.015 grupos repetidos; 896 atravessam cursos e 2.228 questões pertencem a grupos de repetição entre cursos;
+- esse achado passa a ser blacklist obrigatória para o novo Auxiliar Administrativo;
+- produção real ainda não auditada; não confundir este lote com inventário global concluído.
+
+### Lote F2.2 — segurança do importador
+- removida a atualização silenciosa de metadados em conflitos de `question_sources`;
+- fontes identificadas iguais são reutilizadas; divergência aborta a transação;
+- fontes autorais compartilhadas sem ref/URL são reutilizadas sem sobrescrever metadados legados, preservando compatibilidade com manifests existentes que carregam notas distintas;
+- testes de integração adicionados para fonte idêntica, fonte divergente, rollback e fonte autoral compartilhada;
+- os testes estão versionados, mas ainda não foram executados contra PostgreSQL isolado;
+- script somente-leitura `content/tools/export-production-content-baseline.sh` criado para gerar baseline sem dados pessoais, com SHA-256 dos arquivos exportados;
+- migration/importação/publicação/deploy: não executados.
