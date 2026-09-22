@@ -1,0 +1,881 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-01",
+    "topic": "Aplicativos de edição de texto",
+    "position": 1,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 16,
+    "produced_in_this_file": 16
+  },
+  "lesson": {
+    "title": "Aula 01 — Aplicativos de edição de texto",
+    "objective": "Dominar recursos essenciais de edição, revisão, organização e salvamento de documentos, com foco no Microsoft Word e em operações funcionais recorrentes em provas da IGEDUC.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 01 — Aplicativos de edição de texto\n\n## 1. Editor de texto: função central\nUm editor de texto permite criar, revisar, organizar, salvar, compartilhar e imprimir documentos. Em concursos, a cobrança costuma ocorrer por **finalidade do recurso**: qual ferramenta resolve determinada situação.\n\n## 2. Inserção e conversão de tabelas\nNo Word, tabelas podem ser inseridas por **Inserir > Tabela**. Também é possível converter texto já separado por delimitadores, como tabulações, em tabela.\n\n## 3. Recortar, copiar e colar\n- **Copiar:** preserva o conteúdo original e envia uma cópia para a área de transferência.\n- **Recortar:** remove o conteúdo selecionado do local atual e o envia para a área de transferência.\n- **Colar:** insere o conteúdo armazenado no destino escolhido.\n\nA Área de Transferência do Office pode manter vários itens copiados ou recortados.\n\n## 4. Localizar e Substituir\nÉ usado quando o usuário precisa:\n- encontrar uma palavra ou expressão;\n- navegar entre ocorrências;\n- substituir uma ou várias ocorrências;\n- refinar a pesquisa, por exemplo, diferenciando maiúsculas de minúsculas.\n\nNão confunda localizar/substituir com revisão colaborativa.\n\n## 5. Comentários\nComentários servem para:\n- fazer observações;\n- registrar dúvidas;\n- sugerir ajustes;\n- discutir um trecho sem inserir a observação diretamente no corpo do documento.\n\n## 6. Controlar Alterações\nControlar Alterações registra edições efetuadas no documento, como inserções e exclusões. Na revisão, essas mudanças podem ser examinadas, aceitas ou rejeitadas.\n\n**Comentários e alterações controladas são recursos diferentes.**\n\n## 7. Estilos\nEstilos ajudam a manter formatação consistente. Um estilo pode ser aplicado a vários trechos e, se sua definição for modificada, os trechos associados podem acompanhar a alteração.\n\n## 8. Salvar, Salvar Como e Salvar uma Cópia\nSalvar preserva as mudanças no arquivo. Para criar outra versão, mudar nome/local ou selecionar outro formato, usa-se Salvar Como/Salvar uma Cópia conforme a versão do Word.\n\nO formato padrão atual é normalmente **.docx**. Outros formatos podem ser escolhidos quando a finalidade exigir.\n\n## 9. PDF\nPDF é útil para distribuição preservando o layout. O Word pode exportar/salvar uma cópia em PDF.\n\nTambém é possível abrir certos PDFs no Word para edição. Nesse caso, o Word cria uma conversão editável, e a correspondência visual com o PDF original pode não ser perfeita.\n\n## 10. Estratégia de prova\nAntes de marcar uma alternativa, pergunte:\n1. qual é a necessidade concreta do usuário?\n2. o recurso citado realmente executa essa função?\n3. a alternativa afirma que algo é “obrigatório”, “único” ou “automático” sem ser?\n4. há confusão entre Comentários e Controlar Alterações?\n5. há confusão entre salvar o arquivo original e gerar outra cópia?\n\n## 11. Perfil IGEDUC observado\nNo caderno de Parnamirim/PE 2025, a banca cobrou Word por situações de rotina: inserir tabela, recortar conteúdo e registrar comentários. No caderno de Belo Jardim/PE 2023, apareceu proposição sobre salvamento. O APROVA preserva esse caráter funcional, mas amplia a qualidade dos distratores e usa cinco alternativas originais.",
+    "primary_sources": [
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/training/insert-a-table",
+        "scope": "Inserção e conversão de tabelas"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/training/track-changes-in-word",
+        "scope": "Controlar Alterações"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/insert-delete-or-change-a-comment",
+        "scope": "Comentários"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/training/find-and-replace-text-in-word",
+        "scope": "Localizar e Substituir"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/en-us/word/copy-and-paste-using-the-office-clipboard",
+        "scope": "Área de Transferência"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/training/save-a-document",
+        "scope": "Salvamento"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/training/edit-a-pdf",
+        "scope": "Edição/conversão de PDF"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/export-word-document-as-pdf",
+        "scope": "Exportação para PDF"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 16,
+      "current_batch": 16,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-EDT-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "situação funcional",
+        "statement": "Um servidor precisa organizar, no Word, uma relação com três colunas — nome, matrícula e setor — e várias linhas. Qual recurso atende diretamente a essa necessidade?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Converter o documento em PDF antes de digitar os dados.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Inserir uma tabela e definir a quantidade necessária de linhas e colunas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Ativar o Controle de Alterações e registrar cada servidor como uma revisão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Inserir comentários sucessivos, usando um comentário para cada coluna.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Usar Localizar e Substituir para transformar cada parágrafo em uma coluna.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa B é a adequada porque o Word possui recurso próprio para inserir tabelas com quantidade definida de linhas e colunas. Comentários, Controle de Alterações e Localizar/Substituir têm outras finalidades e não estruturam diretamente os dados em células.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q12 — inserção de tabela no Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/insert-a-table"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "diferenciação de recursos",
+        "statement": "Durante a revisão de uma minuta, a chefia quer deixar uma observação associada a uma frase, sem substituir o texto da frase nem registrar a observação como parte do corpo do documento. O recurso mais apropriado é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Mala Direta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Salvar Como.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Localizar e Substituir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Comentários.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Controle de Alterações.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Comentários permitem registrar observações vinculadas a pontos do documento sem inserir a justificativa no corpo do texto. Controle de Alterações, por sua vez, serve para rastrear edições feitas no conteúdo.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q17 — comentários no Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/insert-delete-or-change-a-comment",
+          "https://support.microsoft.com/pt-br/word/training/track-changes-in-word"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "procedimento de edição",
+        "statement": "Uma expressão aparece 37 vezes em um documento e precisa ser trocada por outra em todas as ocorrências. Qual recurso é mais adequado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Localizar e Substituir.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Contagem de Palavras.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Controlar Alterações.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Comentários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Inserir Tabela.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Localizar e Substituir foi feito para localizar uma palavra ou expressão e substituí-la, inclusive em múltiplas ocorrências. Os demais recursos não executam essa alteração em massa.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — cobrança de edição textual no Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/find-and-replace-text-in-word"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito aplicado",
+        "statement": "Um parágrafo foi selecionado e precisa ser removido do ponto atual, ficando disponível para inserção em outro trecho do documento. Qual operação corresponde a essa ação?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Copiar, porque duplica o conteúdo e remove o original.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Salvar, porque transfere o parágrafo para a área de transferência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Recortar, porque remove a seleção e a coloca na área de transferência.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Localizar, porque move o parágrafo para a próxima ocorrência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Comentar, porque retira temporariamente o texto do documento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Recortar remove o conteúdo selecionado do local original e o coloca na área de transferência para posterior colagem. Copiar mantém o original; os demais recursos não têm essa função.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — função Recortar"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/en-us/word/copy-and-paste-using-the-office-clipboard"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "gestão de arquivo",
+        "statement": "Um documento já foi salvo como `relatorio.docx`. O servidor quer criar uma segunda versão com outro nome, preservando o arquivo original. A ação mais apropriada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Fechar o Word sem salvar e renomear o arquivo pelo navegador.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Usar somente Desfazer até voltar à versão anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Ativar Comentários e digitar o novo nome no primeiro comentário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Substituir todo o conteúdo e salvar no mesmo arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Usar Salvar uma Cópia/Salvar Como, escolhendo novo nome ou local.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Para criar outra versão sem sobrescrever o arquivo original, o caminho apropriado é salvar uma cópia ou usar Salvar Como, escolhendo outro nome/local. Salvar no mesmo arquivo altera a versão já existente.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q85 — operação de salvar no Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/save-a-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "situação de revisão",
+        "statement": "Dois servidores editam uma minuta. A chefia precisa identificar inclusões e exclusões feitas no texto e, depois, decidir individualmente se cada alteração será incorporada à versão final. Qual procedimento atende melhor ao objetivo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Usar Comentários e, ao final, apagar todos os comentários; isso incorpora automaticamente as alterações.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Ativar Controlar Alterações e, na revisão, aceitar ou rejeitar cada modificação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Usar Localizar e Substituir e, na revisão, converter cada substituição em comentário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Salvar o documento como PDF e aprovar as alterações diretamente no PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Ativar somente a Contagem de Palavras, que registra quem modificou cada trecho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controlar Alterações registra inserções, exclusões e outras edições para revisão posterior, permitindo aceitar ou rejeitar modificações. Comentários não substituem esse mecanismo e sua exclusão não incorpora alterações automaticamente.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — revisão de documentos no Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/track-changes-in-word",
+          "https://support.microsoft.com/pt-br/word/insert-delete-or-change-a-comment"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "análise de recurso",
+        "statement": "Um documento possui diversos títulos que precisam manter padrão uniforme. O servidor deseja aplicar uma configuração reutilizável e, se necessário, alterar depois esse padrão para todos os trechos que o utilizam. Qual recurso do Word é mais adequado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Comentários, porque atualizam automaticamente a aparência do texto comentado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Mala Direta, porque replica a formatação entre todos os parágrafos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Estilos, porque permitem aplicar e modificar conjuntos de formatação de modo consistente.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Área de Transferência, porque mantém um modelo de formatação permanente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Localizar, porque converte automaticamente títulos em um mesmo padrão visual.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Estilos são apropriados para aplicar conjuntos consistentes de formatação e podem ser modificados de forma centralizada. Os demais recursos não foram projetados para administrar padrões reutilizáveis de formatação.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — cobrança funcional de recursos de editor de texto"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/customize-or-create-new-styles"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "situação de compartilhamento",
+        "statement": "Um ofício está pronto para envio externo. O setor quer gerar uma cópia em formato que preserve o layout e seja apropriada para leitura, mantendo o arquivo `.docx` original para futuras edições. A conduta mais adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Renomear a extensão `.docx` manualmente para `.pdf`.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Copiar o conteúdo para um comentário e excluir o texto original.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Imprimir o documento e digitalizá-lo novamente obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Exportar/salvar uma cópia em PDF e manter o `.docx` como arquivo editável.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Ativar Controlar Alterações, pois esse recurso transforma o documento em PDF.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Word permite gerar uma cópia em PDF preservando o documento editável original. Alterar apenas a extensão não converte o formato, e Controle de Alterações não é mecanismo de exportação.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — situação funcional de produção documental"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/export-word-document-as-pdf",
+          "https://support.microsoft.com/pt-br/word/training/save-a-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "procedimento com tabela",
+        "statement": "Um arquivo possui linhas de texto com campos separados por tabulações. O servidor quer transformar esse conteúdo já digitado em uma tabela no Word, sem redigitar todos os dados. Qual procedimento é compatível com o recurso nativo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Converter primeiro o arquivo em imagem e inserir a imagem como tabela.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Aplicar Comentários às tabulações e aceitar os comentários.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Usar Localizar para ocultar as tabulações e criar colunas automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Recortar cada campo individualmente e montar a tabela célula por célula.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Selecionar o texto e usar Inserir > Tabela > Converter Texto em Tabela.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O Word permite selecionar texto delimitado — por exemplo, por tabulações — e convertê-lo em tabela. As demais opções ou não criam uma tabela real ou exigem trabalho desnecessário.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q12 — trabalho com tabelas"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/insert-a-table"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "comparação de ferramentas",
+        "statement": "Um revisor quer sugerir uma redação alternativa para um parágrafo, mas não deseja que sua sugestão seja confundida com uma modificação já aplicada ao texto. Qual escolha é mais apropriada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Registrar a sugestão em um comentário associado ao trecho.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apagar o parágrafo e confiar no histórico do sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Substituir o parágrafo e desativar qualquer mecanismo de revisão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Exportar o arquivo como PDF antes de registrar a sugestão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Usar Salvar Como exclusivamente, pois uma nova cópia identifica a sugestão no trecho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Comentário é adequado para sugestões e observações vinculadas a um trecho sem tratá-las como edição incorporada. Controlar Alterações seria a ferramenta adequada caso a intenção fosse efetivamente editar o texto mantendo o histórico da modificação.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q17 — comentários durante revisão"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/insert-delete-or-change-a-comment",
+          "https://support.microsoft.com/pt-br/word/training/track-changes-in-word"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "análise de opção avançada",
+        "statement": "Um documento contém `Setor`, `setor` e `SETOR`. O usuário quer substituir apenas as ocorrências com a mesma combinação de maiúsculas e minúsculas do termo pesquisado. No recurso Localizar e Substituir, deve utilizar uma opção equivalente a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Pesquisar somente em comentários.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Substituir apenas a primeira ocorrência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Diferenciar maiúsculas de minúsculas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Converter automaticamente a pesquisa em tabela.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Controlar Alterações por autor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Word oferece a opção de diferenciar maiúsculas de minúsculas na pesquisa/substituição. Isso restringe a correspondência ao padrão de caixa informado; as demais opções não cumprem esse objetivo.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — cobrança de recurso funcional do editor"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/find-and-replace-text-in-word"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Sobre a Área de Transferência do Office e as operações de edição, analise:\nI. Recortar remove o conteúdo selecionado de sua posição e o coloca na área de transferência.\nII. Copiar mantém o conteúdo original e coloca uma cópia na área de transferência.\nIII. O painel Área de Transferência do Office pode manter vários itens copiados ou recortados, não apenas o último.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas III está correta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "As três assertivas estão corretas. Recortar e copiar diferem quanto à permanência do conteúdo no local original; o painel da Área de Transferência do Office pode armazenar vários itens. Um erro comum é confundir a área de transferência simples com a capacidade do painel do Office.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q15 — Recortar e área de transferência"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/en-us/word/copy-and-paste-using-the-office-clipboard"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso colaborativo",
+        "statement": "Uma minuta foi revisada por três pessoas com Controlar Alterações ativado. Há também comentários que discutem a justificativa de determinadas mudanças. Antes de emitir a versão final, qual procedimento é tecnicamente mais adequado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Excluir todos os comentários; isso aceita automaticamente todas as alterações controladas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Examinar as alterações, aceitá-las ou rejeitá-las conforme decisão editorial e tratar os comentários separadamente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Desativar Controlar Alterações; isso remove automaticamente todas as marcações existentes e incorpora apenas as aprovadas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Converter o documento em imagem; isso registra quais alterações foram aceitas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Executar Localizar e Substituir em branco; isso resolve alterações e comentários.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Alterações controladas e comentários são recursos distintos. As alterações precisam ser aceitas ou rejeitadas; comentários são resolvidos/excluídos separadamente. Simplesmente desativar o rastreamento não resolve automaticamente as alterações já registradas.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — revisão colaborativa em editor de texto"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/track-changes-in-word",
+          "https://support.microsoft.com/pt-br/word/insert-delete-or-change-a-comment"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "compatibilidade de formato",
+        "statement": "Um destinatário utiliza software antigo e não consegue abrir adequadamente determinado formato recente. O servidor precisa gerar outra cópia do documento em formato compatível, sem apagar o arquivo original. Qual procedimento é mais defensável?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Trocar manualmente a extensão do arquivo, sem alterar o formato interno.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Copiar o documento para a Área de Transferência e enviá-la por e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Ativar Controlar Alterações e salvar no mesmo arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Converter o documento em comentário e exportar o comentário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Usar Salvar Como/Salvar uma Cópia e escolher um formato compatível disponível, como RTF quando apropriado.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Salvar Como/Salvar uma Cópia permite escolher outro tipo de arquivo. A documentação da Microsoft cita, por exemplo, RTF como alternativa de compatibilidade. Renomear a extensão não converte o conteúdo interno do arquivo.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q85 — salvamento de documento"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/create-or-save-a-document-for-earlier-versions-of-word",
+          "https://support.microsoft.com/pt-br/word/training/save-a-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "regra e limitação",
+        "statement": "Um servidor abre no Word um PDF predominantemente textual para corrigir pequenos trechos. Sobre esse procedimento, assinale a afirmação correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "O Word pode criar uma cópia convertida para edição, mas a correspondência de layout com o PDF original pode não ser perfeita.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "O Word altera obrigatoriamente o PDF original assim que o arquivo é aberto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "A conversão preserva sempre, sem exceção, todas as quebras de linha e página do PDF original.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Somente PDFs compostos exclusivamente por imagens podem ser convertidos pelo Word.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Ao abrir o PDF, o Word desativa permanentemente a possibilidade de salvá-lo novamente como PDF.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ao abrir um PDF, o Word pode convertê-lo para uma cópia editável; a Microsoft alerta que o layout pode não corresponder perfeitamente ao original. Abertura/conversão não significa alteração automática do PDF original.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — aplicação prática de editor de texto"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/edit-a-pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-EDT-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "fluxo de trabalho",
+        "statement": "Um setor recebeu uma minuta para revisão. A exigência é: (1) manter identificáveis as modificações feitas no texto; (2) registrar observações que não devem integrar o corpo; (3) ao final, gerar uma cópia em PDF sem perder o `.docx` editável. Qual sequência combina corretamente os recursos do Word?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Comentários para registrar todas as edições → Localizar para aprová-las → renomear `.docx` para `.pdf`.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Salvar Como para rastrear cada alteração → Área de Transferência para comentários → excluir o `.docx`.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Controlar Alterações para as edições → Comentários para observações → revisar/aceitar ou rejeitar mudanças → exportar uma cópia em PDF.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Exportar primeiro para PDF → editar somente o PDF → usar Comentários para reconstruir o `.docx`.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Localizar e Substituir para rastrear autores → Controlar Alterações para converter em PDF → apagar comentários.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A sequência C atribui a cada recurso sua função: Controlar Alterações rastreia edições; Comentários registram observações; a revisão resolve as alterações; e a exportação gera o PDF mantendo o arquivo editável. As demais opções confundem funções ou propõem conversões inexistentes.",
+        "topic_tags": [
+          "Aplicativos de edição de texto"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q17 — revisão de documento",
+          "Belo Jardim/PE 2023 Q85 — salvamento"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/track-changes-in-word",
+          "https://support.microsoft.com/pt-br/word/insert-delete-or-change-a-comment",
+          "https://support.microsoft.com/pt-br/word/export-word-document-as-pdf"
+        ]
+      }
+    ]
+  }
+}
