@@ -110,18 +110,21 @@ A migration `000008` define a identidade de `question_sources` por:
 
 Risco confirmado: o importador fazia `ON CONFLICT ... DO UPDATE` em `question_sources`, podendo sobrescrever silenciosamente metadados de uma fonte compartilhada por curso antigo.
 
-Correção versionada:
-- commit `9e452e06cf9f6ece19a5fca4a81e76bdf90018fb`;
-- inserção usa `DO NOTHING`;
-- se a identidade já existir, o importador lê a fonte existente;
+Correção versionada e refinada:
+- `9e452e06cf9f6ece19a5fca4a81e76bdf90018fb`: remove o `DO UPDATE` destrutivo;
+- `1515d80c044724fd0eb6513bf1aa2874e8558621`: trata a identidade autoral compartilhada sem quebrar manifests históricos;
+- fontes oficiais/identificadas usam `DO NOTHING` + leitura e comparação de metadados;
 - metadados equivalentes reutilizam o mesmo `source_id`;
-- metadados divergentes abortam a transação;
+- metadados divergentes de uma fonte identificada abortam a transação;
+- `INEDITA_APROVA_VALIDADA` sem `question_ref/source_url` reutiliza a fonte compartilhada existente sem sobrescrever seus metadados;
+- notas por questão presentes em manifests antigos não são promovidas a metadado global da fonte compartilhada, porque o índice atual não consegue representá-las individualmente;
 - nenhum metadado preexistente é atualizado silenciosamente.
 
+A varredura dos manifests mostrou por que esse refinamento é necessário: ACS, ACE, Enfermeiro, Farmacêutico e Técnico possuem duas variantes de objeto autoral (sem notas e com nota de expansão); Professor I possui dezenas de notas autorais por tópico; GCM usa uma única variante. Todas colidem na mesma identidade do índice quando `question_ref/source_url` estão vazios.
+
 Testes adicionados:
-- commit `89fa39cf4b8814d6799fa76b186952f7af34dd4e`;
-- reutilização segura de fonte idêntica;
-- colisão divergente deve abortar;
+- `89fa39cf4b8814d6799fa76b186952f7af34dd4e`: reutilização segura de fonte identificada e colisão divergente;
+- `2e9d0613a320bc973c9d317f2d616b9312ec8783`: fonte autoral compartilhada não pode ter metadados antigos sobrescritos por notas novas;
 - verificação de rollback do curso novo;
 - verificação de que os metadados antigos permanecem intactos.
 
