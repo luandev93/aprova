@@ -568,3 +568,69 @@ func TestImportAuthorialSharedSourceDoesNotOverwriteExistingMetadata(t *testing.
 		t.Fatalf("expected imported authorial questions to reuse one shared source, got %d", distinctSources)
 	}
 }
+
+
+func TestImportExistingSlugWithoutReplacePreservesExistingTree(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+
+	payload := validPayload()
+	payload.Course.Slug = "test-existing-slug-no-replace"
+	payload.Course.Title = "Curso original"
+	payload.Subjects[0].Lessons[0].Questions[0].Statement = "Questão original preservada"
+	t.Cleanup(func() {
+		pool.Exec(context.Background(), `DELETE FROM courses WHERE slug = $1`, payload.Course.Slug)
+	})
+
+	if _, err := Import(ctx, pool, payload, false); err != nil {
+		t.Fatalf("initial import: %v", err)
+	}
+
+	second := validPayload()
+	second.Course.Slug = payload.Course.Slug
+	second.Course.Title = "Curso que nao pode sobrescrever"
+	second.Subjects[0].Lessons[0].Questions[0].Statement = "Questão que nao pode sobrescrever"
+
+	if _, err := Import(ctx, pool, second, false); err == nil {
+		t.Fatal("expected existing slug without replace to be rejected")
+	}
+
+	var title, statement string
+	if err := pool.QueryRow(ctx, `
+		SELECT c.title, q.statement
+		FROM courses c
+		JOIN subjects s ON s.course_id = c.id
+		JOIN questions q ON q.subject_id = s.id
+		WHERE c.slug = $1
+		LIMIT 1
+	`, payload.Course.Slug).Scan(&title, &statement); err != nil {
+		t.Fatalf("read preserved course tree: %v", err)
+	}
+	if title != "Curso original" || statement != "Questão original preservada" {
+		t.Fatalf("existing course changed after rejected import: title=%q statement=%q", title, statement)
+	}
+}
+
+func TestImportMissingModuleRollsBackWithoutCreatingCourse(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+
+	payload := validPayload()
+	payload.Course.Slug = "test-missing-module"
+	payload.Course.ModuleSlug = "module-that-must-not-exist-for-contentimport-test"
+	t.Cleanup(func() {
+		pool.Exec(context.Background(), `DELETE FROM courses WHERE slug = $1`, payload.Course.Slug)
+	})
+
+	if _, err := Import(ctx, pool, payload, false); err == nil {
+		t.Fatal("expected missing module to abort import")
+	}
+
+	var count int
+	if err := pool.QueryRow(ctx, `SELECT count(*) FROM courses WHERE slug = $1`, payload.Course.Slug).Scan(&count); err != nil {
+		t.Fatalf("check course after missing-module failure: %v", err)
+	}
+	if count != 0 {
+		t.Fatalf("missing-module failure left %d course row(s)", count)
+	}
+}
