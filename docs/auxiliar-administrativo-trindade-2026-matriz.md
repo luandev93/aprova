@@ -1,7 +1,7 @@
 # Auxiliar Administrativo — Matriz oficial e acompanhamento
 
 Fonte: edital fornecido, páginas 50 e 68. Títulos preservados. Distribuição provisória por disciplina; alocação por tópico depende do dossiê IGEDUC. Status inicial de todas as aulas, questões e evidências: PENDENTE.
-
+\n> Calibração 001 (22/09/2026): 40 questões foram produzidas como amostra, cobrindo 48/59 chaves ao menos uma vez, mas todas permanecem `PENDENTE` e `importable: false`. Portanto, as colunas de **Questões validadas** abaixo continuam em zero.\n
 ## Língua Portuguesa
 
 Prova: 10 questões, 2 pontos por questão. Meta bruta inicial: 240 questões.
