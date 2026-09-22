@@ -534,6 +534,269 @@
       "source_basis": [
         "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
       ]
+    },
+    {
+      "id": "AUX-CAL-DA-011",
+      "topic_keys": [
+        "AUX-DA-01"
+      ],
+      "style": "classificação de agente público",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Garanhuns 2025 — cobrança literal de legislação em alternativa objetiva"
+      ],
+      "statement": "Para fins da Lei nº 8.429/1992, considera-se agente público:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "somente o servidor efetivo aprovado em concurso público.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "apenas quem recebe remuneração dos cofres públicos.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "somente agentes políticos e servidores estatutários.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades alcançadas pela lei.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "apenas pessoa que ocupe cargo em comissão.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A Lei nº 8.429/1992 adota conceito amplo de agente público, abrangendo exercício transitório e até não remunerado nas formas previstas no art. 2º.",
+      "source_basis": [
+        "https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm"
+      ]
+    },
+    {
+      "id": "AUX-CAL-DA-012",
+      "topic_keys": [
+        "AUX-DA-03"
+      ],
+      "style": "classificação de bens públicos",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Belo Jardim 2023 — proposição conceitual curta com inversão de classificação"
+      ],
+      "statement": "Nos termos do Código Civil, uma praça pública municipal destinada ao uso coletivo é classificada, em regra, como bem:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "de uso comum do povo.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "dominical de pessoa jurídica privada.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "particular afetado ao serviço público.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "de uso especial por ser utilizada pela Administração.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "sem natureza pública, porque o acesso é livre.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Praças são exemplo clássico de bens de uso comum do povo. A destinação coletiva não retira sua natureza de bem público.",
+      "source_basis": [
+        "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      ]
+    },
+    {
+      "id": "AUX-CAL-DA-013",
+      "topic_keys": [
+        "AUX-DA-07",
+        "AUX-DA-13"
+      ],
+      "style": "sanção em contratação pública com processo",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Garanhuns 2025 — sanção administrativa com garantia procedimental"
+      ],
+      "statement": "Em contratação regida pela Lei nº 14.133/2021, a Administração identifica conduta do contratado que pode gerar sanção administrativa. Assinale a alternativa correta.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "A sanção pode ser aplicada sem processo se o fiscal do contrato estiver convicto da irregularidade.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "A Administração deve observar o procedimento e as garantias previstos em lei, inclusive defesa do interessado nos casos aplicáveis, antes da imposição da penalidade.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Toda infração contratual gera automaticamente declaração de inidoneidade.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "A autoridade deve encaminhar toda infração diretamente ao Poder Judiciário, pois não existem sanções administrativas contratuais.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "Advertência, multa e demais sanções podem ser escolhidas livremente, sem relação com a infração e com os critérios legais.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A Lei nº 14.133/2021 disciplina sanções administrativas e exige procedimento compatível com contraditório e defesa conforme a penalidade e o rito legal. Não há aplicação automática nem escolha desvinculada dos critérios previstos.",
+      "source_basis": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      ]
+    },
+    {
+      "id": "AUX-CAL-DA-014",
+      "topic_keys": [
+        "AUX-DA-02",
+        "AUX-DA-15"
+      ],
+      "style": "anulação e convalidação em processo administrativo",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Garanhuns 2025 — atributo/invalidação de ato administrativo em alternativa objetiva"
+      ],
+      "statement": "À luz da Lei nº 9.784/1999, assinale a alternativa correta sobre atos administrativos.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Todo defeito, inclusive sanável, obriga a Administração a revogar o ato por motivo de conveniência.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "A Administração só pode anular ato ilegal mediante autorização judicial.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Atos com defeitos sanáveis podem ser convalidados pela própria Administração quando não houver lesão ao interesse público nem prejuízo a terceiros.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "A convalidação é obrigatória mesmo quando causar prejuízo a terceiro.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "Revogação e anulação são expressões equivalentes e decorrem sempre de ilegalidade.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "O art. 55 admite convalidação de atos com defeitos sanáveis, desde que não resulte lesão ao interesse público nem prejuízo a terceiros. Anulação decorre de ilegalidade; revogação relaciona-se a conveniência e oportunidade.",
+      "source_basis": [
+        "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      ]
+    },
+    {
+      "id": "AUX-CAL-DA-015",
+      "topic_keys": [
+        "AUX-DA-14",
+        "AUX-DA-04"
+      ],
+      "style": "competência constitucional do Tribunal de Contas",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Garanhuns 2025 — controle externo/Tribunal de Contas em assertivas"
+      ],
+      "statement": "Segundo a Constituição Federal, compete ao Tribunal de Contas da União, no exercício do controle externo:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "julgar crimes comuns cometidos por servidores federais.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "editar leis federais sobre licitações com força equivalente à do Congresso Nacional.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "nomear ministros de Estado para corrigir falhas de gestão.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "substituir o controle interno de todos os Poderes e extinguir seus órgãos.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "apreciar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio, entre outras competências constitucionais.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "A Constituição atribui ao TCU, entre outras competências, apreciar as contas anuais do Presidente da República mediante parecer prévio. O Tribunal não substitui os controles internos nem exerce as funções legislativas ou judiciais descritas nos distratores.",
+      "source_basis": [
+        "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      ]
     }
   ]
 }
