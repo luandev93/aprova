@@ -52,7 +52,7 @@ Proporção: **30% / 40% / 30%**, igual à meta editorial definida para o curso.
 ## Comparação com o acervo versionado
 
 Universo versionado já inventariado:
-- 7.063 questões nos manifests schema v3 principais;
+- 7.753 questões nos oito manifests schema v3 principais;
 - 1.116 questões em `desafio-simulado`.
 
 Resultados para as 40 questões novas:
