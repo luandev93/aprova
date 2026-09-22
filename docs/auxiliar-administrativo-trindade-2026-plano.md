@@ -1,0 +1,126 @@
+# APROVA — Plano de execução: Auxiliar Administrativo
+Atualizado: 2026-09-22. Responsável pela execução: Codex, sob autorização do usuário.
+Branch: `content/auxiliar-administrativo-trindade-2026`.
+Base: `07ca69f35f9b96d18e8ac95d7d1c772b37a6ae57`.
+
+## Objetivo e limites
+Entregar curso de nível médio para Trindade/PE, IGEDUC, com pelo menos 1.000 questões únicas e aprovadas após auditoria global, aulas para todos os tópicos e integração aditiva que preserve usuários ativos. Meta inicial de produção: 1.200 questões e 6.000 alternativas.
+
+O usuário autorizou planejamento, execução editorial, desenvolvimento e escrita no GitHub. Migration, importação em produção, publicação e deploy permanecem sujeitos à autorização expressa conforme o handoff. Não alterar arquitetura, autenticação, infraestrutura, cursos anteriores ou progresso para adicionar conteúdo.
+
+## Estado real e evidências
+- Acesso administrativo e push no GitHub confirmado pela API.
+- Branch criada com a base indicada no handoff; essa base corresponde à ponta consultada de audit/aaa-product-ux em 22/09.
+- A branch padrão claude/aprova-gcp-infrastructure-5wia6r contém documentação antiga; não foi usada como base.
+- Último commit consultado da branch claude/aprova-app-structure-build-sjjy5p: cf961c2702ba4cf40ba85758d454b32ea1b6b039 (18/09).
+- Revisão ativa, digest da imagem e commit realmente servido pelo Cloud Run: NÃO VERIFICADOS diretamente nesta sessão. Reconferir antes de integrar/implantar; não confundir base informada com comprovação ao vivo.
+- Edital fornecido extraído: 4 disciplinas e 59 tópicos oficiais (9 + 15 + 20 + 15).
+- Código do CLI e implementação do importador v3 inspecionados. Existem riscos específicos descritos abaixo.
+- Inventário integral do banco de produção: PENDENTE. Conteúdo no GitHub não prova que o acervo em produção é idêntico.
+- Questões produzidas nesta frente: 0. Questões validadas: 0. Aulas concluídas: 0.
+- Migration, importação, publicação e deploy: NÃO EXECUTADOS.
+
+## Progresso verificável
+Não usar quantidade gerada como quantidade aprovada. Cada etapa somente muda para concluída quando sua evidência estiver registrada.
+Etapas de acompanhamento, com peso igual apenas como checklist (não como estimativa de esforço):
+1. [x] Consolidar escopo, critérios editoriais e proteção de produção.
+2. [x] Confirmar acesso e criar branch isolada.
+3. [x] Extrair disciplinas, pesos e 59 tópicos do edital fornecido.
+4. [ ] Conferir retificações oficiais e corpus IGEDUC.
+5. [ ] Inventariar acervo global e dependências técnicas.
+6. [ ] Fechar alocação por tópico e dossiê de incidência.
+7. [ ] Concluir aulas e produção de questões.
+8. [ ] Aprovar revisões e auditorias globais.
+9. [ ] Aprovar ensaio transacional e pacote de implantação.
+10. [ ] Implantar após autorização e confirmar funcionamento.
+
+Checklist inicial: 3/10 etapas. Banco validado: 0/1.000 mínimo. Cobertura didática: 0/59 tópicos.
+Atualizar este arquivo e os relatórios a cada lote/commit; registrar produzido, revisado, bloqueado e aprovado separadamente. Não apresentar 30% do checklist como 30% do curso pronto.
+
+## Matriz e metas
+Fonte: edital anexado, páginas impressas/PDF 10 (pontuação), 48 (requisito), 50 (gerais), 68 (específicos). Requisito: Ensino Médio completo na posse. Quadro de vagas: 21 vagas (20 AC + 1 PCD), 30 horas semanais, remuneração R$ 1.621,00 no documento fornecido. Confirmar eventuais retificações antes de divulgação.
+
+| Disciplina | Prova | Pontos por questão | Total | Tópicos | Meta bruta inicial |
+|---|---:|---:|---:|---:|---:|
+| Língua Portuguesa | 10 | 2,0 | 20 | 9 | 240 |
+| Informática | 10 | 1,4 | 14 | 15 | 180 |
+| Conhecimentos Profissionais | 15 | 2,7 | 40,5 | 20 | 480 |
+| Direito Administrativo | 15 | 1,7 | 25,5 | 15 | 300 |
+| Total | 50 | — | 100 | 59 | 1.200 |
+
+A distribuição do banco é provisória, baseada em peso e amplitude, não em incidência comprovada. Os 66 pontos dos específicos justificam concentração inicial. Ajustar após o corpus, mantendo cobertura completa. Não forçar divisão uniforme por tópico.
+A matriz legível e o JSON de planejamento guardam títulos oficiais e chaves editoriais próprias. O JSON NÃO é manifesto importável.
+
+Meta didática: pelo menos uma unidade de aula por tópico (59 unidades planejadas); unir/dividir aulas somente com rastreabilidade de cobertura. Conteúdo: conceito, regra, aplicação, exceções pertinentes, erros recorrentes, exemplos e revisão. Nenhuma aula será considerada concluída somente pelo tamanho.
+
+## Sequência de execução e entregáveis
+### 1. Corpus, fontes e edital vigente
+Localizar página oficial do concurso, retificações e provas/gabaritos definitivos IGEDUC. Priorizar Auxiliar/Assistente Administrativo e cargos administrativos municipais de nível médio. Registrar URL, órgão, cargo, ano, questão, tópico, forma de cobrança, data de consulta e limitações do corpus. Não inventar frequência com amostra insuficiente.
+Conferir normas em fontes primárias e versões de software. O edital não informa versões na lista extraída: explicitar versão quando a resposta depender dela.
+Saída: dossiê IGEDUC, registro de retificações, bibliografia por tópico e alocação quantitativa revisada.
+
+### 2. Inventário e compatibilidade
+Inventariar manifestos de todas as branches relevantes, staging e banco ativo/inativo, incluindo questões de simulados. Exportar somente conteúdo e identificadores necessários, sem dados pessoais dos alunos no Git.
+Registrar data, origem, hash e escopo de cada exportação. Ausência de exportação integral impede afirmar unicidade global.
+Inspecionar schema real, migrations aplicadas e dirty=false, constraints, cascatas, tabelas de módulo/acesso, mecanismos de progresso e seleção de simulados. Identificar curso/módulo por slug e IDs sem reaproveitar os antigos.
+Saída: baseline reproduzível, mapa de dependências e riscos, relatório de colisões.
+
+### 3. Produção editorial
+Produzir em lotes pequenos por tópico, começando por amostra de calibração que cubra as quatro disciplinas; revisar antes de ampliar.
+Usar aproximadamente 30% fácil, 40% médio e 30% difícil (360/480/360 na meta bruta). Dificuldade por demanda cognitiva, não extensão.
+Cada item terá chave editorial estável, tópico, cinco alternativas, uma correta, explicação útil, dificuldade, origem e status de revisão. PENDENTE até revisão.
+A adaptação substancial de questão oficial não será apresentada como transcrição oficial. Preservar evidência da inspiração em metadados internos; usar classificação compatível com o schema, sem atribuição enganosa.
+Não incluir tópicos genéricos fora das 59 entradas só porque aparecem em outros cargos.
+Saída: aulas, lotes autorais, registro de revisão e fontes.
+
+### 4. Auditoria e retificação
+Comparar novo curso contra si e todo o acervo: normalização textual, similaridade lexical, análise semântica e revisão dos casos próximos. Mesmo fundamento normativo, isoladamente, não prova duplicidade; analisar caso, operação cognitiva e distratores.
+Detecção automática seleciona candidatos; não certifica ausência de ambiguidade ou unicidade semântica sozinha. Registrar decisões e exemplos.
+Auditar gabarito (referência 18%–22% por letra), sequências, alternância artificial, correlação com dificuldade, comprimento e estilo das opções, explicações repetidas e moldes. Repetições naturais de letras são permitidas.
+Exigir zero duplicatas exatas, zero conflitos críticos sem solução, nenhuma questão sem comentário/tópico/dificuldade, cinco alternativas distintas, uma resposta defensável e fontes verificadas.
+Saída: relatório global, itens retificados/bloqueados e contagem líquida >=1.000. Repor perdas até atingir o mínimo.
+
+### 5. Manifesto e testes de integração
+Gerar schema v3, curso oculto (is_published=false), slug próprio e referência de módulo previamente verificada. Produzir manifesto e hash, sem executar carga.
+Validar com o CLI -dry-run: ele valida estrutura sem acessar PostgreSQL e NÃO prova segurança transacional.
+Rodar testes do importador e integração contra PostgreSQL isolado compatível. Não contar testes pulados como aprovados.
+Ensaio deve incluir: carga nova; tentativa repetida sem duplicar; slug/ID em colisão; falha intermediária com rollback integral; módulo ausente; fonte compartilhada divergente; leitura e progresso de aluno já existente; aluno com múltiplos acessos; curso oculto e bloqueio de acesso direto; simulado na proporção 10/10/15/15.
+Comparar valores e identidades dos registros antigos em snapshot consistente antes/depois. Em produção com usuários ativos, contagens globais podem aumentar legitimamente; monitorar alterações da importação e integridade referencial, sem tratar atividade dos alunos como regressão.
+Saída: testes reproduzíveis e evidência de preservação.
+
+## Achados técnicos e medidas obrigatórias
+1. O CLI aceita -replace. O código executa DELETE FROM courses WHERE id=$1 nesse caminho. Proibir esse argumento no procedimento do novo curso.
+2. Sem replace, slug existente causa recusa dentro da transação. Isso evita duplicação por repetição, mas não é upsert idempotente: documentar a recusa esperada e nunca sugerir replace como recuperação.
+3. question_sources usa ON CONFLICT(source_type, COALESCE(question_ref,''), COALESCE(source_url,'')) DO UPDATE. Fontes podem ser compartilhadas com cursos antigos; uma importação nova pode sobrescrever metadados antigos. Autorais sem referência/URL podem colidir. Antes da carga, estabelecer identidade editorial real e exclusiva para fontes novas ou implementar modo seguro que reutilize fonte idêntica e aborte na divergência, sem UPDATE de fonte preexistente. Não inventar referências de provas para contornar constraint.
+4. O módulo precisa existir. Não assumir que cadastrar course basta para exibir o novo cargo. Verificar inserção aditiva, permissão e catálogo no modelo real.
+5. Não regenerar manifestos de cursos antigos para criar este. Não executar workflows de Professor/expansão como atalho: alguns fixam outra branch e escrevem conteúdo.
+6. cloudbuild-release.yaml faz build e deploy de API e WEB e altera tráfego. Não usar esse pipeline para mera carga editorial.
+7. Preferência: nenhuma migration e nenhum deploy de aplicação se schema/importador atuais suportarem a carga segura. Qualquer ajuste necessário recebe commit e avaliação separados. Neste ponto essa necessidade ainda NÃO foi descartada.
+
+## Plano de implantação e recuperação
+Pré-condições: corpus e auditorias aprovados; manifesto congelado; revisão/digest/commit de produção verificados; schema compatível; backup recente com restauração testada em ambiente isolado; janela operacional e autorização expressa para a carga.
+
+1. Capturar inventário e evidências consistentes, versão e permissões do banco, colisões de slugs/fontes e hash do manifesto.
+2. Usar conta com privilégios mínimos compatíveis; impedir operações destrutivas nos objetos antigos. Validar permissões no ensaio.
+3. Criar módulo novo se necessário com escopo explícito; registrar seu ID. Importar apenas curso novo, oculto, numa transação e com limites de tempo/bloqueio definidos e testados.
+4. Verificar contagens, relações e metadados de fontes; confirmar preservação de cursos, usuários, acessos, respostas e histórico.
+5. Testar conta autorizada e não autorizada, estudo, explicação, progresso, múltiplos cursos e simulado. Publicar somente após aprovação.
+6. Monitorar erros, latência, bloqueios e relatos; registrar horário, operador, hashes e IDs inseridos.
+
+Antes do commit da transação: abortar e desfazer carga. Depois da carga: ocultar o novo curso como primeira contenção. Não apagar curso que já recebeu respostas; preservar tentativas e corrigir aditivamente. Remover dados exclusivos de carga somente se comprovadamente sem dependentes e com escopo auditado.
+Se aplicação tiver sido alterada, reverter tráfego para revisão anterior validada sem restaurar dados indiscriminadamente.
+Backup integral não é rollback rotineiro: pode apagar progresso posterior. Restaurar cópia isolada e planejar recuperação seletiva se houver incidente.
+
+## Arquivos previstos e commits
+- docs/auxiliar-administrativo-trindade-2026-plano.md — plano vivo e status.
+- docs/auxiliar-administrativo-trindade-2026-matriz.md — 59 tópicos legíveis.
+- content/auxiliar-administrativo-trindade-2026/plan.json — matriz de planejamento.
+- Diretório exclusivo do curso para fontes, aulas, lotes e relatórios.
+- content/auxiliar-administrativo-trindade-pe-2026-v3.json — manifesto final futuro.
+- Ferramentas e testes específicos somente após inventário; mudanças compartilhadas justificadas em commits separados.
+
+Commits pequenos: plano → matriz → evidências → aulas/lotes por disciplina → auditorias/retificações → manifesto → ensaio/runbook. PR de conteúdo em rascunho quando houver pacote revisável; destino de integração a confirmar pela linha de produção vigente, sem merge automático.
+
+## Critérios finais de pronto
+59/59 tópicos cobertos didaticamente; >=1.000 questões únicas e aprovadas; 5 alternativas por item; comentários úteis; normas e fontes verificadas; diversidade cognitiva; auditoria global aprovada; manifesto consistente; testes de preservação aprovados; backup restaurável e rollback específico. Quantidade bruta não encerra trabalho.
+Publicação é marco separado. Relatório final deve listar branch/base/commits, disciplinas/tópicos/aulas/questões/alternativas, origens, dificuldade, gabaritos, duplicidades, retificações, fontes, testes executados/pulados, migration/importação/deploy e pendências reais.
