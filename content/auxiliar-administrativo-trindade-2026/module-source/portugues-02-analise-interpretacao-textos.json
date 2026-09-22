@@ -238,28 +238,28 @@
         "options": [
           {
             "position": 1,
-            "body": "informar mudança temporária no horário de atendimento.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "convencer o público a não utilizar o serviço.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "avaliar a qualidade da manutenção elétrica.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "criticar a empresa responsável pela energia.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "descrever a rotina semanal completa do setor.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "informar mudança temporária no horário de atendimento.",
+            "is_correct": true
           }
         ],
         "explanation": "O trecho tem finalidade informativa: comunica uma alteração temporária no horário e apresenta seu motivo.",
@@ -289,18 +289,18 @@
           },
           {
             "position": 3,
-            "body": "todos os 40 processos pendentes aguardavam exclusivamente documento do interessado.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
             "body": "havia processos dependentes de manifestação de outro setor.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "80% dos processos foram concluídos sem pendência.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "todos os 40 processos pendentes aguardavam exclusivamente documento do interessado.",
+            "is_correct": true
           }
         ],
         "explanation": "O texto divide os 40 restantes em pelo menos dois grupos. Não permite afirmar que todos aguardavam exclusivamente documento do interessado.",
@@ -853,28 +853,28 @@
         "options": [
           {
             "position": 1,
-            "body": "reduzir o risco de perda de prazo.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "aumentar o número de pendências.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "eliminar a necessidade de registrar demandas.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "substituir a definição de prioridades.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "impedir qualquer nova solicitação.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reduzir o risco de perda de prazo.",
+            "is_correct": true
           }
         ],
         "explanation": "A finalidade está expressa no início do período: evitar perda de prazo.",
