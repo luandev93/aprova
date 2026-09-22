@@ -1,0 +1,991 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-12",
+    "topic": "Organização de agendas, reuniões e compromissos do setor",
+    "position": 12,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 20,
+    "produced_in_this_file": 20
+  },
+  "lesson": {
+    "title": "Aula 12 — Agendas, reuniões e compromissos",
+    "objective": "Organizar compromissos, preparar reuniões, prevenir conflitos de agenda, registrar decisões e acompanhar responsáveis e prazos.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 12 — Organização de agendas, reuniões e compromissos\n\n## 1. Agenda\nRegistre:\n- data;\n- horário;\n- responsável;\n- participantes;\n- local/canal;\n- finalidade;\n- observações necessárias.\n\n## 2. Conflitos\nIdentifique compromissos incompatíveis com antecedência. Avalie prazo, prioridade, possibilidade de delegação e remarcação.\n\n## 3. Preparação de reunião\nConfirme:\n- pauta;\n- participantes;\n- local ou link;\n- início e término;\n- equipamentos;\n- documentos e apresentações.\n\n## 4. Pauta\nA pauta organiza assuntos e ajuda a distribuir o tempo.\n\n## 5. Participantes\nConvide quem precisa decidir, informar, executar ou ser diretamente afetado.\n\n## 6. Materiais prévios\nQuando necessário, envie documentos com antecedência e indique o objetivo da leitura.\n\n## 7. Decisão\nDecisões de qualidade devem considerar problema, dados, critérios e contribuições relevantes.\n\n## 8. Registro\nDecisões, responsáveis e prazos precisam ser registrados no instrumento adotado pelo setor.\n\n## 9. Acompanhamento\nReunião não termina na discussão. Acompanhe tarefas e pendências até conclusão ou replanejamento.\n\n## 10. Perfil IGEDUC\nBelo Jardim/PE 2023 cobra preparação de reuniões, definição de local/cronograma/participantes, técnicas de decisão, encerramento e rejeita decisão puramente impulsiva. O APROVA transforma esse padrão em casos administrativos de agenda e follow-up.",
+    "primary_sources": [],
+    "question_pool_policy": {
+      "target": 20,
+      "current_batch": 20,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-AGEN-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "agenda",
+        "statement": "Ao registrar um compromisso na agenda do setor, qual informação é essencial?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas o nome do organizador.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente o local.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cor preferida dos participantes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "quantidade de páginas do material.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "data, horário, responsável/participantes e finalidade do compromisso.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Agenda precisa conter dados suficientes para identificar e preparar o compromisso.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conflito de horário",
+        "statement": "Dois compromissos foram marcados para o mesmo responsável no mesmo horário. A primeira providência deve ser:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "manter ambos sem aviso.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "identificar o conflito e verificar prioridade/disponibilidade para remarcação ou delegação conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cancelar o mais antigo automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "cancelar o mais novo automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "deixar o responsável descobrir no horário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Conflitos precisam ser tratados antes do compromisso, com critério objetivo.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "pauta",
+        "statement": "A pauta de reunião serve principalmente para:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substituir a ata.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar somente presenças.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "eliminar necessidade de horário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "organizar os assuntos que serão tratados e orientar a preparação dos participantes.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "impedir inclusão de qualquer informação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Pauta organiza o conteúdo e ajuda a manter foco.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "convocação",
+        "statement": "Antes de uma reunião com vários setores, é adequado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "confirmar participantes, horário, local/canal e pauta com antecedência suficiente.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "informar o local apenas após o início.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "não enviar pauta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "convidar todos os servidores do órgão independentemente do tema.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "marcar sem verificar disponibilidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Preparação adequada reduz atrasos e ausências.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "recursos",
+        "statement": "Uma reunião virtual depende de apresentação e videoconferência. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "testar tudo somente após o início.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "enviar link incorreto para evitar acesso externo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "verificar previamente acesso, link, equipamentos e material de apoio.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "dispensar qualquer material.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar conta pessoal obrigatoriamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Checagem prévia de recursos reduz interrupções.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "duração",
+        "statement": "Definir horário de início e término ajuda a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "organizar a agenda e controlar o tempo disponível para a pauta.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "eliminar necessidade de pauta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "garantir decisão unânime.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substituir participantes ausentes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "impedir qualquer discussão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Limites de tempo ajudam no planejamento e na disciplina da reunião.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "prioridade de agenda",
+        "statement": "Dois compromissos conflitam e um possui prazo legal no mesmo dia. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "escolher o compromisso com mais participantes.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "manter ambos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "avaliar prioridade objetiva e reorganizar a agenda, comunicando alterações aos envolvidos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "cancelar o de prazo legal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "decidir pela preferência pessoal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Prioridade deve considerar prazo, impacto e regras institucionais.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "mudança de local",
+        "statement": "O local da reunião muda no mesmo dia. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "alterar apenas a própria agenda.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "não avisar para evitar mensagens.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "manter convites antigos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "cancelar sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "atualizar a agenda e avisar os participantes pelos canais adequados o quanto antes.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Alterações precisam ser comunicadas para evitar ausência e atraso.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "material prévio",
+        "statement": "Uma reunião exige leitura de relatório antes da discussão. Qual prática melhora a qualidade do encontro?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "entregar somente após a reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "enviar o material com antecedência razoável e indicar o que deverá ser analisado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "omitir o objetivo da leitura.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "enviar versão não validada sem aviso.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir o relatório por resumo oral improvisado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Preparação prévia permite decisões mais informadas.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "participantes",
+        "statement": "Quem deve ser incluído em uma reunião de decisão sobre processo específico?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "todos os servidores do órgão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apenas pessoas do mesmo cargo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente quem já concorda com a decisão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "participantes necessários à decisão, informação ou execução, evitando convites sem relação com a pauta.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "qualquer pessoa disponível.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Participação deve ser adequada ao objetivo, evitando excesso ou ausência de atores essenciais.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "registro de decisão",
+        "statement": "Ao final de reunião que definiu responsáveis e prazos, é importante:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "confiar apenas na memória.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar apenas quem falou mais.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "omitir prazos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "registrar decisões, responsáveis e prazos no instrumento adotado pelo setor.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar a pauta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Decisões sem registro favorecem divergência e perda de acompanhamento.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "follow-up",
+        "statement": "Uma tarefa foi atribuída com prazo para a semana seguinte. O apoio administrativo deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar o compromisso e acompanhar a data conforme o método de controle do setor.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "considerar concluída no momento da reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar da agenda.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aguardar indefinidamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "mudar o responsável sem autorização.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Follow-up transforma decisão em ação acompanhável.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "remarcação",
+        "statement": "Um participante essencial comunica impossibilidade de comparecer. A melhor resposta depende:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "de cancelar sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "da necessidade de sua participação, da urgência e da possibilidade de substituição ou remarcação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "de manter sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "de excluir o participante definitivamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "de alterar a pauta sem comunicar ninguém.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Nem todo impedimento exige cancelamento; deve-se avaliar o papel do participante e o objetivo.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "agenda compartilhada",
+        "statement": "Em agenda compartilhada, qual prática reduz conflitos?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "permitir alterações anônimas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "criar eventos duplicados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "manter agendas paralelas sem sincronização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar títulos genéricos como “reunião” para tudo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "registrar compromissos de forma atualizada, com horários e responsáveis claros, evitando edições sem identificação.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Agenda confiável depende de informação atualizada e identificável.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "tomada de decisão",
+        "statement": "Uma reunião precisa escolher entre três alternativas com impactos distintos. Qual abordagem é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "decidir por impulso para economizar tempo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "seguir sempre a primeira opinião.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "definir critérios relevantes, analisar dados disponíveis e registrar a decisão e seus fundamentos essenciais.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "evitar dados para não influenciar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "escolher a opção defendida pelo participante mais antigo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Belo Jardim explora a importância de analisar problema, dados e contribuições, rejeitando decisão puramente impulsiva.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "pauta excessiva",
+        "statement": "Uma reunião de 30 minutos possui 12 assuntos complexos. Qual ajuste é mais adequado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "manter todos sem limite.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "eliminar qualquer preparação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "priorizar assuntos, estimar tempo e redistribuir ou agendar itens que não cabem realisticamente no encontro.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aumentar participantes para acelerar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "decidir todos por votação rápida sem discussão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Pauta precisa ser compatível com o tempo disponível.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "reuniões recorrentes",
+        "statement": "Uma reunião semanal repete os mesmos problemas porque decisões anteriores não são acompanhadas. Qual melhoria é mais efetiva?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "trocar o nome da reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "aumentar duração sem registrar ações.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "convidar mais pessoas sem critério.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "eliminar atas e registros.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "iniciar com acompanhamento das ações anteriores e manter responsáveis/prazos registrados.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Follow-up fecha o ciclo entre decisão e execução.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "conflito de agendas",
+        "statement": "A chefia tem reunião externa inadiável e reunião interna importante no mesmo horário. Qual alternativa demonstra melhor apoio administrativo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ocultar o conflito.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "levantar opções de delegação/remarcação da reunião interna, preservar informações essenciais e comunicar a solução aos participantes.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cancelar a reunião externa sem consultar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "manter ambas e esperar a chefia escolher no momento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "remover os dois eventos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O apoio deve antecipar conflito e apresentar solução com comunicação adequada.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "encerramento",
+        "statement": "Ao encerrar reunião produtiva, qual prática ajuda a transformar discussão em execução?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "recapitular decisões, responsáveis e prazos e confirmar próximos passos quando necessários.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "encerrar sem registrar nada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar a pauta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "deixar todas as tarefas sem responsável.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "marcar nova reunião automaticamente sem necessidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Encerramento deve consolidar o que foi decidido e o que acontecerá depois.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-AGEN-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Reunião eficaz exige preparação compatível com pauta, participantes e recursos.\nII. Decisão por impulso, sem dados ou consulta quando disponíveis, é sempre a técnica mais eficiente.\nIII. Registrar responsáveis e prazos favorece acompanhamento posterior.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretas. II é falsa: decisão deve considerar contexto, informação e critérios, não impulso como regra.",
+        "topic_tags": [
+          "Organização de agendas, reuniões e compromissos do setor"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q33/Q36/Q40/Q63/Q76 — reuniões, preparação e tomada de decisão"
+        ],
+        "source_basis": []
+      }
+    ]
+  }
+}
