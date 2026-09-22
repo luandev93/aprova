@@ -248,3 +248,16 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - status: **RASCUNHO_AUDITADO, 18 PENDENTES**;
 - validadas globais continuam 0 até comparação com produção e revisão final;
 - banco de produção: não alterado.
+
+
+### Lote F4.2 — AUX-POR-02 Análise e interpretação de textos
+- aula criada e meta bruta do tópico atingida: **42/42 questões**;
+- produção feita em dois commits de 21 itens para manter lotes revisáveis;
+- dificuldade: 12 fácil / 18 média / 12 difícil;
+- gabarito: A9/B8/C8/D9/E8;
+- 42/42 com cinco alternativas, uma correta e posições válidas;
+- 0 duplicatas internas;
+- comparação contra 8.247 questões externas ao tópico: 0 exatas e 0 candidatos lexicais >=0,55;
+- status: **RASCUNHO_AUDITADO, 42 PENDENTES**;
+- total produzido da frente: **110**; globalmente validado: 0;
+- produção PostgreSQL permanece intocada.
