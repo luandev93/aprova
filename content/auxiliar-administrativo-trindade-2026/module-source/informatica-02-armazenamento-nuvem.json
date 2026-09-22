@@ -69,8 +69,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Ela mantém correspondência entre arquivos do dispositivo e da nuvem, propagando alterações conforme a sincronização.",
-            "is_correct": true
+            "body": "Ela cria obrigatoriamente uma cópia offline imutável de cada arquivo.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -87,8 +87,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Ela cria obrigatoriamente uma cópia offline imutável de cada arquivo.",
-            "is_correct": false
+            "body": "Ela mantém correspondência entre arquivos do dispositivo e da nuvem, propagando alterações conforme a sincronização.",
+            "is_correct": true
           }
         ],
         "explanation": "A sincronização mantém os arquivos locais e os armazenados no OneDrive alinhados. Alterações, inclusões e exclusões podem ser propagadas entre os lados; isso não equivale a compactação, conversão para PDF ou cópia offline imutável.",
