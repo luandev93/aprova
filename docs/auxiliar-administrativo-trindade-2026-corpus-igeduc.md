@@ -274,3 +274,21 @@ Regra editorial: explicitar o ambiente quando o comportamento variar por versão
 - corpus suficiente para iniciar amostra de calibração: SIM — 280 itens V/F e 170 questões de quatro alternativas, permitindo modelar tanto a lógica assertiva histórica quanto o formato objetivo mais recente;
 - corpus suficiente para afirmar frequência estatística completa da IGEDUC em todos os 59 tópicos: NÃO;
 - próximas ampliações: localizar mais provas IGEDUC de Assistente/Agente/Auxiliar de Administração de nível médio para preencher lacunas de Conhecimentos Profissionais e tópicos jurídicos ainda sem incidência direta nas três provas.
+
+
+## 7. Cobertura documental por tópico
+
+O `plan.json` agora registra somente evidências **explicitamente mapeadas** neste corpus, sem inferir frequência onde não houve classificação documental suficiente.
+
+Estado em 22/09/2026:
+- tópicos oficiais: **59**;
+- tópicos com pelo menos uma referência IGEDUC documental registrada: **37**;
+- tópicos ainda sem referência direta registrada: **22**.
+
+Os 22 pendentes são:
+- Português: AUX-POR-02, AUX-POR-03;
+- Informática: AUX-INF-02, AUX-INF-11;
+- Conhecimentos Profissionais: AUX-CP-02, AUX-CP-04, AUX-CP-06, AUX-CP-07, AUX-CP-08, AUX-CP-10, AUX-CP-11, AUX-CP-13, AUX-CP-14, AUX-CP-15, AUX-CP-16;
+- Direito Administrativo: AUX-DA-01, AUX-DA-03, AUX-DA-06, AUX-DA-11, AUX-DA-12, AUX-DA-14, AUX-DA-15.
+
+A ausência de referência direta na amostra não significa baixa incidência da banca. Significa apenas que ainda não foi documentado um item aderente no corpus classificado. Não converter esse estado em estatística de frequência.
