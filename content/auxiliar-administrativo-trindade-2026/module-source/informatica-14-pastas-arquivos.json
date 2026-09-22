@@ -364,8 +364,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas o nome/extensão foi alterado; o conteúdo interno não foi convertido necessariamente.",
-            "is_correct": true
+            "body": "O documento é enviado para a nuvem.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -376,8 +376,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "O documento é enviado para a nuvem.",
-            "is_correct": false
+            "body": "Apenas o nome/extensão foi alterado; o conteúdo interno não foi convertido necessariamente.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -414,8 +414,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Agrupar um ou mais arquivos e, em muitos casos, reduzir o espaço ocupado para armazenamento/transporte.",
-            "is_correct": true
+            "body": "Garantir criptografia forte automática em qualquer ZIP.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -432,8 +432,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Garantir criptografia forte automática em qualquer ZIP.",
-            "is_correct": false
+            "body": "Agrupar um ou mais arquivos e, em muitos casos, reduzir o espaço ocupado para armazenamento/transporte.",
+            "is_correct": true
           }
         ],
         "explanation": "ZIP é formato de compactação/agrupamento. A redução varia conforme o tipo de arquivo, e compactação comum não deve ser tratada como garantia universal de criptografia.",
@@ -559,8 +559,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Classificar/ordenar a exibição pela data de modificação.",
-            "is_correct": true
+            "body": "Mover todos para a Lixeira.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -577,8 +577,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Mover todos para a Lixeira.",
-            "is_correct": false
+            "body": "Classificar/ordenar a exibição pela data de modificação.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -615,8 +615,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Compactação e proteção de acesso são conceitos diferentes; é necessário avaliar criptografia e controles adequados.",
-            "is_correct": true
+            "body": "Compactação impede cópia do arquivo.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -633,8 +633,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Compactação impede cópia do arquivo.",
-            "is_correct": false
+            "body": "Compactação e proteção de acesso são conceitos diferentes; é necessário avaliar criptografia e controles adequados.",
+            "is_correct": true
           }
         ],
         "explanation": "Compactação organiza/reduz tamanho, mas não deve ser confundida com controle de acesso ou criptografia robusta. A própria Microsoft alerta sobre aspectos de arquivos criptografados ao compactar/descompactar.",
