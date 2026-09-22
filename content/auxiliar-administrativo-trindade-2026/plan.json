@@ -9,9 +9,9 @@
       50,
       68
     ],
-    "scope": "Edital oficial reconferido na versão atualizada de 17/09/2026; matriz de 59 tópicos preservada. Corpus IGEDUC de calibração: 9 cadernos administrativos, 650 questões e 9 gabaritos."
+    "scope": "Edital oficial reconferido na versão atualizada de 17/09/2026; matriz de 59 tópicos preservada. Corpus IGEDUC de calibração: 13 cadernos administrativos, 800 questões e 13 gabaritos."
   },
-  "status": "FASES_1_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_PRODUZIDA",
+  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_PRODUZIDA_FASE_4_106_QUESTOES_TOPICAS",
   "minimum_validated_questions": 1000,
   "production_target": 1200,
   "subjects": [
@@ -65,13 +65,15 @@
         {
           "key": "AUX-POR-04",
           "official_title": "Coesão textual",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "24_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 24,
           "official_evidence_refs": [
             "Parnamirim/PE 2025 Q9"
-          ]
+          ],
+          "produced_questions": 24,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-POR-05",
@@ -746,10 +748,10 @@
   ],
   "execution_status": {
     "updated_at": "2026-09-22",
-    "corpus_exams": 9,
-    "corpus_questions": 650,
-    "corpus_answer_keys": 9,
-    "github_main_manifest_questions": 7063,
+    "corpus_exams": 13,
+    "corpus_questions": 800,
+    "corpus_answer_keys": 13,
+    "github_main_manifest_questions": 7753,
     "desafio_simulado_questions": 1116,
     "calibration_questions_produced": 50,
     "calibration_questions_pending": 50,
@@ -764,8 +766,8 @@
     "documentary_phase_status": "CONCLUIDA",
     "direct_igeduc_topic_evidence": 58,
     "adjacent_igeduc_topic_evidence": 1,
-    "total_questions_produced": 132,
-    "course_staging_questions_produced": 82,
+    "total_questions_produced": 156,
+    "course_staging_questions_produced": 106,
     "locally_audited_topic_lessons": 3
   },
   "allocation_basis": {
