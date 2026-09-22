@@ -19,11 +19,12 @@ Limitação crítica: este documento NÃO é uma exportação do PostgreSQL de p
 | Técnico de Enfermagem | `tecnico-enfermagem-trindade-pe-2026` | `ebc52888a1f6ab0c6defce96914895a96c3b5d17` | 4 | 421 | 59 | 767 | 3.835 | false |
 | Professor I — Anos Iniciais | `professor-i-anos-iniciais-trindade-pe-2026` | `1742def6c18b565d01ef7b9054990efecefda674` | 4 | 289 | 66 | 922 | 4.610 | false |
 | Guarda Civil Municipal | `guarda-civil-municipal-trindade-pe-2026` | `247ac610c89b1a759677d0761a7e8cf58bc9b048` | 4 | 591 | 35 | 1.300 | 6.500 | false |
-| **Total versionado** | — | — | **28** | **3.695** | **393** | **7.063** | **35.315** | — |
+| Professor — Ensino Infantil | `professor-ensino-infantil-trindade-pe-2026` | `7da160ff7f56d785a74345802af9ae245f49d3f6` | 4 | 66 | 66 | 690 | 3.450 | false |
+| **Total versionado** | — | — | **32** | **3.761** | **459** | **7.753** | **38.765** | — |
 
 Observações:
-- todos os 7.063 itens desses manifests estão com `review_status=VALIDADA`;
-- todos estão classificados como `INEDITA_APROVA_VALIDADA`;
+- todos os 7.753 itens desses manifests estão com `review_status=VALIDADA`;
+- 7.723 estão classificados como `INEDITA_APROVA_VALIDADA` e 30 itens do curso Professor — Ensino Infantil estão classificados como `OFICIAL_IGEDUC`;
 - nenhum desses manifests, isoladamente, comprova publicação ou presença em produção;
 - os manifests não carregam `is_active`; essa coluna existe no banco por migration posterior e precisa ser exportada diretamente do PostgreSQL para uma auditoria global real.
 
@@ -40,6 +41,7 @@ Observações:
 | Técnico de Enfermagem | 215 | 273 | 279 |
 | Professor I | 198 | 264 | 460 |
 | Guarda Civil Municipal | 257 | 330 | 713 |
+| Professor — Ensino Infantil | 198 | 264 | 228 |
 
 O acervo existente não segue uma única proporção 30/40/30. Farmacêutico e GCM concentram itens difíceis. Para Auxiliar Administrativo, manter a meta própria definida no handoff; não copiar automaticamente a distribuição histórica dos outros cursos.
 
@@ -54,6 +56,7 @@ O acervo existente não segue uma única proporção 30/40/30. Farmacêutico e G
 | Técnico de Enfermagem | 154 | 152 | 154 | 154 | 153 |
 | Professor I | 185 | 184 | 183 | 184 | 186 |
 | Guarda Civil Municipal | 260 | 260 | 260 | 260 | 260 |
+| Professor — Ensino Infantil | 138 | 139 | 140 | 135 | 138 |
 
 O balanceamento agregado por letra é muito regular. Para o novo curso, preservar faixa aproximada de 18%–22% sem produzir alternância artificial perceptível.
 
@@ -75,15 +78,15 @@ Nesta varredura textual normalizada, não houve enunciado exatamente igual entre
 
 ## 4. Baseline de duplicidade já existente no GitHub
 
-Foi executada normalização dos 7.063 enunciados principais:
+Foi executada normalização dos 7.753 enunciados principais:
 - remoção de acentos para comparação;
 - caixa baixa;
 - remoção de pontuação;
 - compactação de espaços.
 
 Resultado:
-- questões analisadas: **7.063**;
-- enunciados normalizados únicos: **5.526**;
+- questões analisadas: **7.753**;
+- enunciados normalizados únicos: **6.216**;
 - grupos com repetição exata normalizada: **1.015**;
 - grupos que atravessam cursos: **896**;
 - grupos restritos ao mesmo curso: **119**;
