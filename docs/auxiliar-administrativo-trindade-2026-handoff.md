@@ -4,7 +4,7 @@
 **Repositório privado:** `luandev93/aprova`  
 **Branch exclusiva:** `content/auxiliar-administrativo-trindade-2026`  
 **Commit-base:** `07ca69f35f9b96d18e8ac95d7d1c772b37a6ae57`  
-**Estado:** Fase 1 concluída para produção editorial: 13 cadernos administrativos/800 questões/13 gabaritos e evidência IGEDUC em 59/59 tópicos. Fase 2 segue aberta por depender do baseline real de produção; importador está protegido. Fase 3 possui 40 questões originais de calibração, todas PENDENTE e fora do banco.
+**Estado:** Fase 1 concluída para produção editorial: 13 cadernos administrativos/800 questões/13 gabaritos e evidência IGEDUC em 59/59 tópicos. Fase 2 segue aberta pelo baseline real de produção e pelos testes PostgreSQL isolados; o importador está protegido na branch. Fase 3 possui 50 questões originais de calibração. Fase 4 possui 106 questões tópicas em quatro aulas de Português. Todas permanecem PENDENTE e fora do banco; 0/1.000 estão globalmente validadas.
 
 ---
 
@@ -130,11 +130,11 @@ Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/20
 ### Estado editorial
 
 - tópicos extraídos: **59/59**;
-- questões produzidas: **40 (calibração 001, todas PENDENTE)**;
+- questões produzidas: **156 no total (50 de calibração + 106 tópicas), todas PENDENTE e fora do banco**;
 - questões validadas: **0/1.000**;
 - aulas concluídas: **0/59 unidades planejadas**;
-- corpus IGEDUC documentado: **7 cadernos administrativos, 450 questões e 7 gabaritos; 37/59 tópicos com evidência direta registrada; 22 lacunas documentais ainda abertas**;
-- inventário do acervo versionado: **inicial concluído — 8 manifestos schema v3, 7.753 questões e hashes registrados; exportação do banco de produção e inventário global ainda pendentes**;
+- corpus IGEDUC documentado: **13 cadernos administrativos, 800 questões e 13 gabaritos; 59/59 tópicos com evidência documental mapeada**;
+- inventário do acervo versionado: **8 manifestos schema v3, 7.753 questões e 38.765 alternativas; 1.116 questões adicionais de desafio-simulado; exportação do banco de produção sem PII e inventário global ainda pendentes**;
 - manifesto v3 final: **pendente**;
 - migration: **não executada**;
 - importação: **não executada**;
@@ -508,3 +508,15 @@ Sincronize a branch sem sobrescrever os commits existentes, leia os arquivos obr
 - **testes PostgreSQL ainda não executados nesta sessão** e não houve workflow automático; portanto, o marco continua pendente de evidência de execução;
 - PostgreSQL de produção não foi acessado nem alterado. Exportação sem PII, migrations aplicadas/dirty, módulo e colisões reais continuam pendentes;
 - migration, importação, publicação e deploy: **não executados**.
+
+
+### Lote F4.4 — Coesão textual e sincronização de status
+
+- `AUX-POR-04` atingiu **24/24 questões brutas** e possui aula correspondente;
+- dificuldade: **7 fácil / 10 média / 7 difícil**;
+- gabarito atual: **A5/B5/C5/D5/E4**;
+- auditoria estrutural: 24/24 com cinco alternativas e uma única correta; 0 duplicatas exatas internas de enunciado;
+- status mantido em **RASCUNHO_COMPLETO_PENDENTE_AUDITORIA** porque o baseline real do PostgreSQL de produção ainda não foi exportado;
+- produção acumulada: **156 questões** = 50 de calibração + 106 tópicas;
+- validadas globalmente: **0/1.000**;
+- banco de produção, migration, importação, publicação e deploy: **não executados**.
