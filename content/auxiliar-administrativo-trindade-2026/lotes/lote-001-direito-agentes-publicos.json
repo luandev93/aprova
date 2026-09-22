@@ -24,27 +24,27 @@
         "options": [
           {
             "position": 1,
-            "body": "somente servidores ocupantes de cargo efetivo.",
+            "body": "somente servidores efetivos submetidos a regime estatutário.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "apenas agentes políticos eleitos.",
+            "body": "apenas agentes políticos escolhidos por eleição popular.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "somente empregados públicos remunerados.",
+            "body": "somente empregados públicos remunerados e contratados por prazo indeterminado.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "agentes políticos, servidores públicos e também quem exerça transitoriamente ou sem remuneração mandato, cargo, emprego ou função nas entidades alcançadas pela lei.",
+            "body": "quem exerça mandato, cargo, emprego ou função, inclusive transitoriamente ou sem remuneração.",
             "is_correct": true
           },
           {
             "position": 5,
-            "body": "apenas pessoas aprovadas em concurso público.",
+            "body": "apenas pessoas aprovadas em concurso e já em exercício permanente.",
             "is_correct": false
           }
         ],
@@ -65,27 +65,27 @@
         "options": [
           {
             "position": 1,
-            "body": "indicação da chefia imediata.",
+            "body": "indicação da chefia imediata, independentemente de processo seletivo.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "aprovação prévia em concurso público de provas ou de provas e títulos, ressalvada a hipótese constitucional dos cargos em comissão.",
+            "body": "aprovação prévia em concurso, ressalvados os cargos em comissão previstos em lei.",
             "is_correct": true
           },
           {
             "position": 3,
-            "body": "contratação temporária em qualquer situação.",
+            "body": "contratação temporária, mesmo sem necessidade excepcional prevista em lei.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "aprovação do Tribunal de Contas para cada nomeação.",
+            "body": "aprovação do Tribunal de Contas antes de cada nomeação individual.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "eleição direta.",
+            "body": "eleição direta pela população do ente federativo.",
             "is_correct": false
           }
         ],
@@ -249,7 +249,7 @@
           },
           {
             "position": 5,
-            "body": "incorreta, pois a Lei nº 8.112 rege o regime jurídico federal nela previsto; o regime municipal aplicável deve ser verificado na legislação competente.",
+            "body": "incorreta: a Lei nº 8.112 rege servidores federais, não é estatuto automático de todos os municípios.",
             "is_correct": true
           }
         ],
@@ -352,7 +352,7 @@
         "options": [
           {
             "position": 1,
-            "body": "incorreta, porque a lei admite, para seus fins, exercício de função pública até sem remuneração.",
+            "body": "incorreta: a lei admite exercício sem remuneração para seus fins.",
             "is_correct": true
           },
           {
@@ -408,7 +408,7 @@
           },
           {
             "position": 4,
-            "body": "atender necessidade temporária de excepcional interesse público, nos casos estabelecidos em lei.",
+            "body": "atender necessidade temporária de excepcional interesse público, nos casos legais.",
             "is_correct": true
           },
           {
