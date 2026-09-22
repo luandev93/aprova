@@ -1,0 +1,1062 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-08",
+    "topic": "Digitação, edição e formatação de documentos administrativos",
+    "position": 8,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 20,
+    "produced_in_this_file": 20
+  },
+  "lesson": {
+    "title": "Aula 08 — Digitação, edição e formatação de documentos administrativos",
+    "objective": "Digitar, revisar, editar e formatar documentos administrativos com fidelidade, clareza, uniformidade, controle de versão e uso adequado dos recursos do editor de texto.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 08 — Digitação, edição e formatação de documentos administrativos\n\n## 1. Fidelidade\nDigitação não autoriza alterar o conteúdo aprovado. Confira nomes, números, datas e referências.\n\n## 2. Revisão\nAntes da emissão: ortografia; destinatário; identificação; datas; anexos; formatação; consistência de referências.\n\n## 3. Padronização\nSiga modelo institucional para fonte, margens, espaçamento, títulos, cabeçalhos e rodapés.\n\n## 4. Recursos estruturados\nPrefira estilos, tabulações e tabelas a ajustes manuais com espaços.\n\n## 5. Revisão colaborativa\nComentários registram observações/sugestões. Controlar Alterações registra edições para aceitar ou rejeitar.\n\n## 6. Localizar e Substituir\nÚtil para correções repetidas, com revisão das ocorrências.\n\n## 7. Versões\nEvite múltiplos nomes informais de versão. Use controle de versão institucional.\n\n## 8. PDF\nGere PDF por exportação/salvamento adequado; renomear extensão não converte o arquivo.\n\n## 9. Redação administrativa\nClareza, precisão, objetividade, concisão, impessoalidade e padronização são atributos desejáveis.\n\n## 10. Perfil IGEDUC\nCRMV-BA 2025 fornece evidência de compatibilidade/formatação de documento .docx. O APROVA amplia para revisão, versão, colaboração e emissão.",
+    "primary_sources": [
+      {
+        "provider": "Gov.br/Casa Civil",
+        "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+        "scope": "Manual de Redação da Presidência da República"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/format-your-word-document",
+        "scope": "Formatação de documentos no Word"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 20,
+      "current_batch": 20,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-DOC-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "digitação fiel",
+        "statement": "Ao digitar documento a partir de minuta aprovada, o auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "reproduzir o conteúdo fielmente e conferir antes do envio.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar trechos para melhorar o sentido sem autorização.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "substituir nomes por abreviações próprias.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "remover datas consideradas desnecessárias.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "inserir opinião pessoal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Digitação administrativa deve preservar o conteúdo autorizado e detectar erros de transcrição.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "formatação uniforme",
+        "statement": "Um documento apresenta fontes diferentes sem justificativa. A melhor ação é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "padronizar conforme o modelo institucional.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "adicionar mais estilos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "transformar cada parágrafo em imagem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar fonte aleatória em títulos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "remover o texto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Uniformidade visual melhora legibilidade e conformidade.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "revisão",
+        "statement": "Antes de enviar documento oficial, é adequado revisar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ortografia, dados, destinatário, datas e formatação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente a cor da fonte.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apenas o tamanho do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "nada, se o texto foi digitado uma vez.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "somente o nome do arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Revisão deve abranger conteúdo e apresentação, especialmente dados críticos.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "alinhamento",
+        "statement": "Um título deve ficar centralizado. O recurso apropriado é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "alinhamento centralizado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "margem superior.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cabeçalho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "comentário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "zoom.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Centralização é recurso de alinhamento de parágrafo.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "margens",
+        "statement": "Para ajustar a distância entre o texto e as bordas da página, deve-se alterar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "margens.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "comentários.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "área de transferência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "atalhos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Margens controlam a área útil da página.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "espaçamento",
+        "statement": "Para aumentar distância entre linhas sem inserir linhas vazias manualmente, usa-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "espaçamento entre linhas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "quebra de página.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "comentário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "zoom.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "impressão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Espaçamento entre linhas é a configuração correta.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "estilos",
+        "statement": "Em documento longo, títulos precisam manter padrão idêntico. A melhor prática é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar estilos ou modelo padronizado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "formatar cada título de modo diferente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar espaços para alinhar visualmente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "copiar imagens dos títulos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar o zoom.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Estilos/modelos reduzem inconsistência e facilitam manutenção.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "controle de versão",
+        "statement": "Um servidor edita `oficio_final.docx`, enquanto outro trabalha em `oficio_final_novo.docx`. Qual risco existe?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "conflito de versões e uso do arquivo errado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "aumento automático de segurança.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "garantia de backup.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "conversão automática em PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "nenhum.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Nomes informais sem controle favorecem divergência.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "localizar e substituir",
+        "statement": "Uma expressão incorreta aparece 25 vezes em documento. Qual recurso é mais eficiente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Localizar e Substituir, com revisão das ocorrências.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "reabrir o arquivo a cada alteração.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o documento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "converter para imagem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar cabeçalho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Localizar/Substituir permite tratar ocorrências repetidas, mas deve ser revisado para evitar trocas indevidas.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "comentários x alteração",
+        "statement": "Um revisor quer sugerir mudança sem alterar diretamente o texto. Qual recurso é apropriado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Comentários.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Excluir.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Imprimir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Margens.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Rodapé.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Comentários registram observações sem incorporar automaticamente a alteração.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "controle de alterações",
+        "statement": "Quando várias pessoas revisam uma minuta e a chefia precisa aceitar ou rejeitar edições, o recurso adequado é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Controlar Alterações.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Somente Zoom.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Quebra de Página.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Favoritos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Compactação ZIP.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle de Alterações rastreia edições para revisão.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "PDF",
+        "statement": "O setor quer enviar versão de leitura preservando o `.docx` editável. A conduta mais adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "exportar/salvar uma cópia em PDF e manter o original editável.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "renomear `.docx` para `.pdf`.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o `.docx`.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "imprimir e digitalizar obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar Cco.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Exportação cria versão de distribuição sem destruir a editável.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "tabulação",
+        "statement": "Para alinhar dados em colunas simples dentro de documento, o uso de tabulações ou tabela é preferível a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "sequências de espaços manuais.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "estilos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "margens.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "cabeçalhos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "comentários.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Espaços manuais são frágeis e variam com fonte e edição.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "compatibilidade",
+        "statement": "Um destinatário usa software antigo e não abre corretamente o arquivo. Qual solução é mais defensável?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar Salvar Como/Exportar para formato compatível disponível, preservando o original.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apenas renomear a extensão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar o conteúdo para texto sem formatação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "enviar captura de tela como única solução.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar o arquivo original.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Compatibilidade exige conversão por recurso apropriado, não mera troca de extensão.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "documento oficial",
+        "statement": "Qual conjunto melhor representa atributos desejáveis de redação e apresentação administrativa?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "clareza, precisão, objetividade, concisão, impessoalidade e padronização.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "subjetividade, ornamentação e ambiguidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "jargões, informalidade e excesso de adjetivos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "abreviações pessoais e opinião.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "variação visual sem padrão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Manual de Redação privilegia clareza, precisão, objetividade, concisão, impessoalidade e padronização.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "erro de dado crítico",
+        "statement": "Após formatar um ofício, o servidor percebe que o número do processo no cabeçalho diverge do corpo. O mais adequado é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "confirmar a referência correta e corrigir antes da emissão.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "escolher qualquer um.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "manter ambos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o número.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "enviar e corrigir depois.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Dado crítico divergente precisa ser verificado antes da emissão.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "formatação x conteúdo",
+        "statement": "A chefia pede “ajuste apenas de formatação”. Qual ação ultrapassa esse escopo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "reescrever argumento e alterar sentido do texto sem autorização.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "padronizar fonte.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ajustar margens.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "uniformizar espaçamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "corrigir alinhamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Alterar sentido é mudança de conteúdo, não mera formatação.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso colaborativo",
+        "statement": "Três servidores revisam uma minuta. A chefia quer identificar edições, receber observações e emitir PDF final. Qual fluxo é mais adequado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Controlar Alterações para edições, Comentários para observações, revisão/aceite e exportação final em PDF.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Comentários para editar tudo e renomear extensão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "editar cópias isoladas sem comparação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "imprimir cada versão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar apenas zoom.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cada recurso atende uma função distinta no fluxo colaborativo.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "formatação consistente",
+        "statement": "Um documento tem 60 páginas e cabeçalhos inconsistentes. A melhor estratégia é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar recursos estruturados como estilos/cabeçalho e revisar o padrão global.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "corrigir visualmente página por página sem padrão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "inserir espaços até alinhar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "converter tudo em imagem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar um arquivo por página.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Recursos estruturados reduzem divergências em documentos longos.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-DOC-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Trocar a extensão de um arquivo não garante conversão real do formato.\nII. Controlar Alterações e Comentários têm finalidades distintas.\nIII. Padronização visual pode ser feita ignorando o modelo institucional.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa porque a formatação administrativa deve observar padrões institucionais.",
+        "topic_tags": [
+          "Digitação, edição e formatação de documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q7 — compatibilidade/formatação de documento .docx"
+        ],
+        "source_basis": [
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      }
+    ]
+  }
+}
