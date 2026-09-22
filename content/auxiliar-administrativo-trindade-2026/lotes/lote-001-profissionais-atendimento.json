@@ -1,0 +1,410 @@
+{
+  "artifact_type": "APROVA_EDITORIAL_TOPIC_BATCH",
+  "schema_version": 1,
+  "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+  "status": "PENDENTE_REVISAO_EDITORIAL",
+  "importable": false,
+  "created_at": "2026-09-22",
+  "topic": {
+    "key": "AUX-CP-01",
+    "title": "Atendimento ao público e orientação aos usuários dos serviços administrativos",
+    "position": 1
+  },
+  "lesson": {
+    "title": "Aula 01 — Atendimento ao público e orientação",
+    "objective": "Organizar o atendimento administrativo com escuta, identificação da demanda, orientação clara, encaminhamento correto, registro e preservação de informações.",
+    "content_markdown": "# Atendimento ao público e orientação aos usuários\n\n## 1. Atendimento é um processo\nAtender não significa apenas responder uma pergunta. O fluxo básico é: **acolher → compreender a demanda → confirmar informações necessárias → orientar ou encaminhar → registrar quando cabível → concluir informando o próximo passo**.\n\n## 2. Escuta e clareza\nO atendente deve evitar presumir o pedido apenas por uma palavra isolada. Perguntas objetivas ajudam a identificar a necessidade. A orientação deve usar linguagem compreensível, sem jargão desnecessário e sem prometer decisão que depende de outra autoridade.\n\n## 3. Encaminhamento\nEncaminhar corretamente exige conhecer competências e canais. “Passar adiante” sem identificar o setor adequado gera retrabalho. Quando a demanda depende de outro setor, o usuário deve receber orientação sobre o próximo passo disponível.\n\n## 4. Informação confiável\nO auxiliar deve distinguir informação confirmada de suposição. Se houver dúvida sobre prazo, documento ou competência, a atitude adequada é consultar a fonte institucional ou o responsável, em vez de inventar resposta.\n\n## 5. Registro e continuidade\nQuando o procedimento exigir protocolo, número de atendimento ou registro, ele permite rastreabilidade. O usuário deve receber as informações necessárias para acompanhar a demanda.\n\n## 6. Postura profissional\nUrbanidade, objetividade, imparcialidade e preservação de informações são essenciais. Situações de tensão não autorizam tratamento hostil. A mesma regra deve ser aplicada a casos equivalentes, ressalvadas prioridades ou tratamentos diferenciados previstos no fluxo aplicável.\n\n## 7. Pegadinhas típicas\n- “resolver rápido” registrando pedido errado;\n- prometer deferimento sem competência;\n- expor dados de outro usuário;\n- encaminhar sem explicar o próximo passo;\n- omitir pendência documental para evitar conflito.",
+    "questions": [
+      {
+        "id": "AUX-CP-01-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "review_status": "PENDENTE",
+        "statement": "Uma pessoa chega ao setor e descreve o problema, mas utiliza o nome incorreto do serviço. A melhor primeira conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "corrigir a pessoa de forma ríspida e encerrar o atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "registrar imediatamente o serviço citado, mesmo que não corresponda à demanda.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "fazer perguntas objetivas para compreender a necessidade antes de orientar o fluxo adequado.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "mandar o usuário procurar todos os setores até encontrar o responsável.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "informar que somente pedidos tecnicamente nomeados podem ser atendidos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O atendimento começa pela compreensão da necessidade. Confirmar a demanda evita protocolo incorreto e encaminhamento desnecessário.",
+        "inspiration_refs": [
+          "IGEDUC — situação prática de atendimento"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-CP-01-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "review_status": "PENDENTE",
+        "statement": "Durante o atendimento, o usuário pergunta se seu requerimento será deferido. O auxiliar sabe apenas que o processo ainda será analisado pela autoridade competente. Deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "informar o estágio real do processo e evitar antecipar uma decisão que não lhe compete.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "garantir o deferimento para tranquilizar o usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "afirmar que será indeferido, pois ainda não existe decisão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ocultar que a análise está pendente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "alterar o requerimento para aumentar a chance de aprovação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O atendente deve transmitir informação verdadeira sobre o estágio da demanda e não prometer resultado que depende de decisão futura.",
+        "inspiration_refs": [
+          "IGEDUC — competência e comunicação institucional"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-CP-01-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "review_status": "PENDENTE",
+        "statement": "Analise as práticas de atendimento.\nI. Confirmar a compreensão do pedido reduz erros de encaminhamento.\nII. Quando houver dúvida sobre exigência documental, é preferível consultar a orientação institucional a improvisar uma resposta.\nIII. Para acelerar o atendimento, é aceitável informar prazo não confirmado, desde que pareça provável.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Apenas III está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "I e II são boas práticas. A informação de prazo deve ser confiável; estimativa apresentada como certeza pode induzir o usuário a erro.",
+        "inspiration_refs": [
+          "IGEDUC — assertivas sobre atendimento e orientação"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-CP-01-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "review_status": "PENDENTE",
+        "statement": "Um usuário retorna alegando que foi orientado a levar um documento que outro servidor disse ser desnecessário. A conduta mais adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "escolher uma das versões ao acaso para encerrar a dúvida.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "verificar a orientação institucional aplicável ao procedimento e explicar ao usuário qual regra deve ser seguida.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "atribuir publicamente o erro ao outro servidor sem verificar o caso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "receber qualquer documento e registrar que todos são obrigatórios.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "recusar atendimento porque houve informação divergente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Quando há orientações conflitantes, a solução é verificar a fonte institucional aplicável e comunicar o resultado de modo claro.",
+        "inspiration_refs": [
+          "IGEDUC — conflito de informações em rotina administrativa"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-CP-01-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "review_status": "PENDENTE",
+        "statement": "Qual alternativa representa comunicação mais adequada no atendimento?",
+        "options": [
+          {
+            "position": 1,
+            "body": "“Isso não é problema deste setor; descubra onde resolver.”",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "“Volte outro dia; talvez alguém saiba.”",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "“Seu pedido está errado, mas não vou explicar por quê.”",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "“Vou verificar qual setor trata dessa demanda e informar o próximo passo disponível.”",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "“Deixe os documentos aqui sem protocolo e aguarde.”",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa D combina orientação, busca de competência e indicação do próximo passo, sem prometer resultado indevido.",
+        "inspiration_refs": [
+          "IGEDUC — escolha da conduta funcional"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-CP-01-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "review_status": "PENDENTE",
+        "statement": "Um cidadão pede ao atendente dados de outro requerente para comparar seu processo. O atendente não possui autorização nem base institucional para fornecer essas informações. Qual conduta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "body": "entregar os dados, pois todos os documentos administrativos são necessariamente públicos em qualquer circunstância.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "mostrar apenas parte do cadastro pessoal para demonstrar transparência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "explicar que não pode disponibilizar aqueles dados naquele atendimento e orientar o canal apropriado para eventual solicitação de acesso.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "fotografar a tela e permitir que o cidadão escolha quais dados deseja.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "informar verbalmente os dados, evitando apenas entregar cópia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O atendente não deve divulgar dados de terceiro sem base adequada. Deve preservar a informação e indicar o procedimento institucional para eventual pedido de acesso.",
+        "inspiration_refs": [
+          "IGEDUC — preservação de informação em atendimento"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-CP-01-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "review_status": "PENDENTE",
+        "statement": "O setor utiliza protocolo para solicitações formais. Depois de registrar corretamente a demanda, é importante informar ao usuário:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente o nome do atendente, sem qualquer referência ao pedido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "que o protocolo não serve para acompanhamento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "que não deve procurar o órgão novamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o número ou referência de acompanhamento e o próximo passo previsto no fluxo, quando disponíveis.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "que o resultado já está garantido pelo simples protocolo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O protocolo favorece rastreabilidade. Informar a referência e o próximo passo ajuda o usuário a acompanhar a demanda sem confundir registro com deferimento.",
+        "inspiration_refs": [
+          "IGEDUC — protocolo associado ao atendimento"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-CP-01-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "review_status": "PENDENTE",
+        "statement": "Em atendimento presencial, linguagem excessivamente técnica pode prejudicar principalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a compreensão da orientação pelo usuário.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "a existência do protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a numeração do processo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a competência do setor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a validade do documento apresentado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A comunicação deve ser compreensível ao usuário. Jargão desnecessário pode impedir que ele entenda o que precisa fazer.",
+        "inspiration_refs": [
+          "IGEDUC — comunicação clara"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-CP-01-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "review_status": "PENDENTE",
+        "statement": "Duas pessoas apresentam demandas equivalentes, sem qualquer prioridade diferenciada aplicável. O atendente decide favorecer uma delas por amizade pessoal. Sob a ótica da boa prática administrativa, a conduta é inadequada porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a amizade obriga o atendente a transferir a demanda para outro município.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "o atendimento equivalente deve seguir critérios objetivos do serviço, e não preferência pessoal.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "qualquer pessoa conhecida deve receber atendimento somente por escrito.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "relações pessoais tornam o requerimento automaticamente inválido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a ordem de atendimento nunca pode admitir qualquer exceção institucional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Casos equivalentes devem seguir critérios objetivos do serviço. Preferência pessoal rompe a imparcialidade da atuação.",
+        "inspiration_refs": [
+          "IGEDUC — situação de favorecimento no atendimento"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-CP-01-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "review_status": "PENDENTE",
+        "statement": "Ao final de um atendimento que depende de complementação documental, qual encerramento é mais adequado?",
+        "options": [
+          {
+            "position": 1,
+            "body": "afirmar que o processo está concluído, mesmo faltando documento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "reter todos os originais sem explicar a razão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "encerrar sem informar o que falta para reduzir o tempo de fila.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "orientar apenas que “procure na internet”.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "informar claramente a pendência, como apresentá-la e qual será o próximo passo após a complementação, conforme o fluxo do órgão.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Um bom encerramento deixa claro o que está pendente e como a demanda prossegue, evitando retorno sem solução.",
+        "inspiration_refs": [
+          "IGEDUC — fechamento de atendimento com orientação"
+        ],
+        "source_basis": []
+      }
+    ]
+  }
+}
