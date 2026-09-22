@@ -1,0 +1,1348 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-14",
+    "topic": "Elaboração e atualização de planilhas e controles administrativos",
+    "position": 14,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 24,
+    "produced_in_this_file": 24
+  },
+  "lesson": {
+    "title": "Aula 14 — Planilhas e controles administrativos",
+    "objective": "Estruturar, atualizar e auditar planilhas administrativas com critérios definidos, validação, fórmulas corretas, filtros, classificação, versionamento e controle de integridade.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 14 — Planilhas e controles administrativos\n\n## 1. Estrutura\nDefina colunas com significado claro: identificador, responsável, data, prazo, situação e observações necessárias.\n\n## 2. Padronização\nUse valores controlados para campos como status e setor.\n\n## 3. Fórmulas\nRevise intervalos, referências e critérios. Fórmula sem erro de sintaxe pode produzir resultado errado.\n\n## 4. Filtros\nExibem subconjuntos sem excluir os demais registros.\n\n## 5. Classificação\nPode usar múltiplos níveis, como setor e prazo.\n\n## 6. Gráficos\nA qualidade do gráfico depende da qualidade e organização dos dados de origem.\n\n## 7. Versionamento\nEvite cópias paralelas sem coordenação. Defina fonte principal e responsabilidade de atualização.\n\n## 8. Proteção\nQuando necessário, proteja fórmulas e campos críticos, mantendo editáveis os campos de entrada.\n\n## 9. Reconciliação\nDiferenças entre planilha e sistema precisam ser investigadas por período, filtro e critério.\n\n## 10. Perfil IGEDUC\nParnamirim/PE 2025 cobra gráficos e classificação no Excel. O tópico de Trindade exige ir além da operação do software: aplicar a ferramenta a controles administrativos confiáveis.",
+    "primary_sources": [
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+        "scope": "Fórmulas e referências"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+        "scope": "Filtros"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+        "scope": "Classificação"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish",
+        "scope": "Gráficos"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 24,
+      "current_batch": 24,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-PLA-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "estrutura",
+        "statement": "Uma planilha de controle de demandas deve possuir, no mínimo, colunas que permitam identificar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "demanda, responsável, data/prazo e situação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente cor da linha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apenas nome do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "somente observações livres.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "qualquer informação sem padrão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Campos estruturados tornam o controle pesquisável e acompanhável.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "atualização",
+        "statement": "A planilha registra demandas concluídas e pendentes. Qual prática é adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar todas as concluídas imediatamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar apenas no fim do ano.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "duplicar cada linha a cada atualização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "atualizar a situação quando houver mudança, preservando o histórico necessário.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir dados por cores sem legenda.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle precisa refletir o estado atual sem perder rastreabilidade relevante.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "filtro",
+        "statement": "Para visualizar apenas itens “Pendentes” sem excluir as demais linhas, deve-se usar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "exclusão manual.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "filtro por situação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "classificação aleatória.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "mesclagem de células.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "gráfico de pizza.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Filtro oculta temporariamente registros que não atendem ao critério.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "classificação",
+        "statement": "Para listar prazos do mais próximo ao mais distante, é apropriado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar as datas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ordenar pela cor da fonte.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "converter a planilha em imagem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar apenas filtro de texto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "classificar pela coluna de data em ordem crescente.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Classificação por data organiza a sequência sem alterar o conteúdo das células.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "fórmula de soma",
+        "statement": "Uma coluna contém valores de despesas. Para obter o total, é adequado usar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "contagem de linhas apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "média no lugar do total.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "uma fórmula de soma no intervalo correto.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ordenação alfabética.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "comentários.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "SOMA agrega valores numéricos no intervalo.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "cabeçalho",
+        "statement": "Cabeçalhos claros em uma planilha ajudam a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substituir os dados.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "identificar o significado de cada coluna e reduzir erros de lançamento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dispensar validação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "eliminar necessidade de fonte.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "tornar qualquer valor correto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Rótulos claros melhoram compreensão e consistência.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "data de atualização",
+        "statement": "Registrar “última atualização” em controle administrativo ajuda a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "garantir que os dados nunca envelheçam.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "substituir o responsável.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "eliminar versões.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "dispensar revisão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "avaliar a atualidade das informações e orientar conferências.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A data fornece contexto temporal, mas não garante exatidão sozinha.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "validação de dados",
+        "statement": "Uma coluna deve aceitar apenas “Pendente”, “Em andamento” ou “Concluída”. Qual medida reduz variações como “pend”, “concluido” e “ok”?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "permitir texto livre sem regra.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar cores sem valores.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar lista/validação padronizada de valores quando disponível.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o cabeçalho.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar coluna nova para cada variação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Validação padroniza entradas e melhora filtros e relatórios.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "fórmula copiada",
+        "statement": "Uma fórmula é copiada para várias linhas e algumas referências deveriam permanecer fixas. O risco de não usar referência adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o cálculo passar a usar células erradas nas linhas copiadas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a planilha virar PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "os filtros desaparecerem sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o arquivo ser excluído.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a data do sistema mudar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Referências relativas/absolutas afetam o comportamento ao copiar fórmulas.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "classificação multinível",
+        "statement": "Para organizar primeiro por setor e, dentro de cada setor, por prazo, deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar a coluna setor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "criar um gráfico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "filtrar somente uma linha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar classificação com múltiplos níveis.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "mesclar todos os setores.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A classificação personalizada permite níveis sucessivos.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "indicador",
+        "statement": "Uma planilha possui 120 demandas, das quais 30 estão atrasadas. Para acompanhar o indicador, é útil:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "alterar datas para reduzir atrasos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "excluir linhas atrasadas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "contar visualmente sem critério.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "manter critérios de atraso definidos e calcular/contar com base em dados consistentes.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar cor aleatória como única fonte.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Indicador depende de regra objetiva e dados confiáveis.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "gráfico",
+        "statement": "Um gráfico de demandas por situação apresenta resultado estranho. Antes de mudar o tipo de gráfico, deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "verificar os dados e o intervalo de origem.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "assumir que o gráfico está correto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar linhas divergentes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "trocar todas as cores.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "converter para imagem.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Parnamirim destaca que qualidade do gráfico depende também da qualidade e organização dos dados.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "controle de versão",
+        "statement": "Dois servidores mantêm cópias separadas da mesma planilha e fazem alterações simultâneas. Qual risco existe?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "garantia de backup perfeito.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "aumento automático de precisão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "eliminação de duplicidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "sincronização automática em qualquer ambiente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "divergência de versões e consolidação incorreta.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Cópias paralelas sem governança podem gerar dados incompatíveis.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "proteção de fórmula",
+        "statement": "Uma coluna contém fórmula crítica e usuários devem editar apenas campos de entrada. Uma medida apropriada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "permitir edição total.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "proteger células/fórmulas conforme o recurso e a política do arquivo, mantendo editáveis apenas os campos necessários.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ocultar a fórmula em cor branca.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "remover a fórmula.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "copiar valores manualmente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Proteção reduz alteração acidental de lógica.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "reconciliação",
+        "statement": "O total da planilha difere do relatório do sistema. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "forçar o total da planilha a coincidir.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar o sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "comparar período, filtros, critérios e registros antes de ajustar qualquer valor.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar a média dos dois.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar a diferença.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Diferenças devem ser explicadas, não mascaradas.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "entrada de dados",
+        "statement": "Uma planilha recebe números de protocolo. Qual prática ajuda a preservar zeros à esquerda quando fazem parte do identificador?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somar os protocolos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar formato percentual.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "definir o campo como texto ou formato adequado, conforme a natureza do identificador.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "converter em data.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar zeros.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Identificador não é necessariamente número para cálculo.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "auditoria de fórmula",
+        "statement": "Uma fórmula totaliza B2:B100, mas novos registros foram inseridos até B120. O relatório ficou subestimado. Qual problema ocorreu?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o filtro alterou os valores.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o intervalo da fórmula não acompanhou o crescimento dos dados.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o Excel apagou linhas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a classificação somou valores.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o cabeçalho foi renomeado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Intervalos fixos podem excluir novos registros se a estrutura não for atualizada.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "filtro e impressão",
+        "statement": "Um servidor filtra somente “Pendentes” e imprime a planilha para reunião. Qual cuidado evita interpretação errada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar os registros ocultos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "remover o cabeçalho.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar o total geral sem explicar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "deixar claro que a visualização está filtrada e não representa todos os registros.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "desativar o filtro depois da impressão e assumir que todos entenderão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Filtro muda a visualização; leitores precisam saber o escopo.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "controle de prazo",
+        "statement": "Uma demanda tem data de entrada, prazo de 10 dias úteis e data de conclusão. Para medir atraso corretamente, é necessário:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "subtrair datas sem considerar a regra.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar apenas cor da célula.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ignorar feriados sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar prazo em dias corridos por padrão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "definir regra de contagem de prazo e usar datas válidas conforme o calendário aplicável.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Cálculo de prazo depende da regra definida.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "erro em massa",
+        "statement": "Uma fórmula errada foi copiada para 2.000 linhas. Qual resposta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "interromper o uso do resultado, corrigir a lógica, recalcular e verificar impactos antes de republicar.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "corrigir somente a primeira linha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar a planilha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "manter resultados já enviados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar manualmente alguns valores.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Erro replicado em massa exige correção sistemática e avaliação dos efeitos.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "integridade de controle",
+        "statement": "Qual prática mais compromete a confiabilidade de uma planilha administrativa?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar cabeçalhos claros.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar datas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "aplicar filtros.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "documentar critérios.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "permitir alteração de fórmulas e dados críticos sem controle, validação ou histórico.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Controles sem governança podem ser facilmente corrompidos.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Filtrar não significa excluir os registros ocultos.\nII. Classificação multinível pode organizar por mais de um critério.\nIII. Um gráfico de qualidade independe dos dados de origem.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa, como explorado na prova de Parnamirim.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Uma planilha de demandas contém status livres, fórmulas editáveis e cópias diferentes em três computadores. Qual melhoria é prioritária?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "padronizar status, centralizar/controlar a versão e proteger a lógica de cálculo conforme a necessidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "criar mais cópias.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar mais cores sem legenda.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "remover fórmulas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar demandas antigas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Os três problemas afetam consistência, versão e integridade do controle.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PLA-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "controle administrativo",
+        "statement": "Qual afirmação sintetiza melhor o uso profissional de planilhas administrativas?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "planilha é apenas ferramenta visual.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "qualquer fórmula está correta se não gerar erro de sintaxe.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cores substituem dados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "planilhas devem ter estrutura, critérios, validações e responsabilidade definidos, e seus resultados precisam ser conferidos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "uma cópia local de cada usuário é a melhor forma de colaboração.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A qualidade do controle depende tanto da ferramenta quanto da governança dos dados.",
+        "topic_tags": [
+          "Elaboração e atualização de planilhas e controles administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel",
+          "Craíbas/AL 2025 Q14 — controle administrativo por planilha"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      }
+    ]
+  }
+}
