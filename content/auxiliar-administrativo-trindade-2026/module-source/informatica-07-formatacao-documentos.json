@@ -471,8 +471,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Primeira Página Diferente nas opções de cabeçalho/rodapé.",
-            "is_correct": true
+            "body": "Salvar a capa como planilha.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -495,8 +495,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Salvar a capa como planilha.",
-            "is_correct": false
+            "body": "Primeira Página Diferente nas opções de cabeçalho/rodapé.",
+            "is_correct": true
           }
         ],
         "explanation": "A opção Primeira Página Diferente permite tratar o cabeçalho/rodapé da primeira página separadamente, evitando soluções manuais frágeis.",
@@ -528,8 +528,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Margens de página + Estilos + Espaçamento entre linhas.",
-            "is_correct": true
+            "body": "Filtro + Classificação + Cabeçalho.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -546,8 +546,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Filtro + Classificação + Cabeçalho.",
-            "is_correct": false
+            "body": "Margens de página + Estilos + Espaçamento entre linhas.",
+            "is_correct": true
           }
         ],
         "explanation": "Cada requisito corresponde a um recurso próprio: margens controlam a área útil da página, estilos padronizam títulos e espaçamento controla a distância vertical entre linhas.",
@@ -575,8 +575,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Aplicar negrito ao texto selecionado.",
-            "is_correct": true
+            "body": "Inserir quebra de seção.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -587,8 +587,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Inserir quebra de seção.",
-            "is_correct": false
+            "body": "Aplicar negrito ao texto selecionado.",
+            "is_correct": true
           },
           {
             "position": 4,
