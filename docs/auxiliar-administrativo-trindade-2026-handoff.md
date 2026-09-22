@@ -133,7 +133,7 @@ Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/20
 - questões produzidas: **40 (calibração 001, todas PENDENTE)**;
 - questões validadas: **0/1.000**;
 - aulas concluídas: **0/59 unidades planejadas**;
-- corpus IGEDUC documentado: **7 cadernos administrativos, 450 questões e 7 gabaritos; expansão adicional ainda possível**;
+- corpus IGEDUC documentado: **7 cadernos administrativos, 450 questões e 7 gabaritos; 37/59 tópicos com evidência direta registrada; 22 lacunas documentais ainda abertas**;
 - inventário do acervo versionado: **inicial concluído — 8 manifestos schema v3, 7.753 questões e hashes registrados; exportação do banco de produção e inventário global ainda pendentes**;
 - manifesto v3 final: **pendente**;
 - migration: **não executada**;
