@@ -1,0 +1,931 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic_key": "AUX-POR-03",
+    "topic": "Coerência textual",
+    "position": 3,
+    "source_section": "Edital Trindade/PE 2026 — Língua Portuguesa",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 22,
+    "produced_in_this_file": 22
+  },
+  "lesson": {
+    "title": "Aula 03 — Coerência textual",
+    "objective": "Reconhecer consistência lógica, não contradição, pertinência temática, progressão e conclusões compatíveis com as premissas do texto.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 03 — Coerência textual\n\n## 1. O que é coerência\nCoerência é a construção de sentido global do texto. Um texto coerente apresenta ideias compatíveis entre si, sequência possível, relação lógica entre causas e consequências e informações pertinentes ao tema.\n\n## 2. Princípio da não contradição\nDuas afirmações não podem ser tratadas como verdadeiras no mesmo contexto quando uma nega a outra.\n\nExemplo incoerente: “Nenhum pedido foi recebido. Três pedidos recebidos foram analisados.”\n\n## 3. Coerência temporal\nA ordem dos fatos deve ser possível. Expressões como antes, depois, em seguida, na véspera e no dia seguinte precisam combinar com a sequência narrada.\n\n## 4. Coerência quantitativa\nTotais, subtotais e percentuais devem ser compatíveis. Se um relatório informa 120 casos totais, categorias mutuamente exclusivas não podem somar 130 sem explicação.\n\n## 5. Pertinência temática\nInformações que não contribuem para o objetivo do parágrafo podem quebrar a unidade temática.\n\n## 6. Causa e consequência\nUma conclusão precisa decorrer das premissas. A banca usa como distrator:\n- generalização de um caso isolado;\n- conclusão absoluta a partir de dado parcial;\n- inversão entre causa e efeito;\n- consequência que contradiz a premissa.\n\n## 7. Progressão\nUm texto coerente avança: apresenta problema, informação, explicação, consequência ou solução sem repetir ou negar indevidamente o que já foi estabelecido.\n\n## 8. Regra, condição e exceção\nSe uma regra tem condição ou exceção, o texto precisa preservá-la. Transformar “apenas solicitações completas seguem diretamente” em “toda solicitação segue diretamente” gera incoerência.\n\n## 9. Estratégia de prova\nPergunte:\n1. as frases podem ser verdadeiras ao mesmo tempo?\n2. a ordem dos fatos é possível?\n3. os números fecham?\n4. a conclusão decorre das premissas?\n5. a informação pertence ao tema?\n6. há palavra absoluta apagando uma exceção?",
+    "question_pool_policy": {
+      "target": 22,
+      "current_batch": 22,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-POR-COER-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Qual sequência forma um texto coerente sobre o recebimento de documentos?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O requerimento foi recebido; em seguida, os anexos foram conferidos; depois, o protocolo foi registrado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O processo foi arquivado definitivamente antes de ser criado e, depois disso, começou a existir.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O documento foi enviado ao setor responsável antes de ter sido recebido pelo órgão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A conferência confirmou que faltavam anexos e, por isso, declarou que nenhum anexo faltava.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O sistema permaneceu indisponível durante todo o dia e, ao mesmo tempo, funcionou normalmente durante todo o expediente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa A apresenta uma sequência temporal e lógica compatível. As demais contêm contradições ou inversões impossíveis.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — item curto por consistência/inconsistência lógica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O setor adotou uma lista de conferência para reduzir devoluções. ______, os servidores passaram a verificar os campos obrigatórios antes do encaminhamento.” Qual expressão completa o período de modo coerente?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Apesar disso",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Com esse objetivo",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Em sentido contrário",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Sem qualquer relação",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Por acaso, embora o procedimento não tivesse finalidade",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Com esse objetivo” conecta a medida adotada à ação usada para alcançar a redução de devoluções.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — relação lógica entre ações"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa que mantém a coerência da ideia: “A reunião foi adiada porque o relatório principal ainda estava incompleto.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "A reunião foi adiada, embora o relatório já estivesse completo e sua conclusão fosse o único motivo do adiamento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O relatório foi concluído depois da reunião, que ocorreu antes de ser adiada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Como o relatório ainda estava incompleto, decidiu-se remarcar a reunião.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O relatório não tinha qualquer relação com a reunião, razão pela qual foi a única causa do adiamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A reunião ocorreu no horário original e, por isso, foi adiada para o mesmo horário já realizado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa C preserva a relação causal apresentada: a incompletude do relatório motivou a remarcação.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — causa e consequência em proposição"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “Foram recebidos 120 pedidos. O relatório informa que 90 foram concluídos e 40 permaneceram pendentes, sem mencionar cancelamentos ou duplicidades.” O problema de coerência decorre de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "uso de linguagem formal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ausência de título.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "excesso de conectivos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a soma das categorias ultrapassar o total informado.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "emprego de números absolutos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Se as categorias forem exaustivas e sem duplicidade, 90 + 40 = 130, valor maior que os 120 pedidos recebidos. Há inconsistência quantitativa.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — leitura lógica de dados"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Qual frase é mais coerente com um relatório que afirma ter havido “redução gradual das pendências ao longo de três meses”?",
+        "options": [
+          {
+            "position": 1,
+            "body": "As pendências aumentaram todos os meses e, por isso, houve redução gradual.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Não houve qualquer variação, o que comprova redução contínua.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "As pendências foram eliminadas antes do período analisado, mas cresceram durante os três meses.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O relatório não possui dados de pendências, embora conclua que elas diminuíram.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os totais caíram de 80 para 65 e depois para 50.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A sequência 80 → 65 → 50 corresponde a uma redução gradual ao longo dos três meses.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — coerência entre conclusão e dados"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Em qual alternativa não há contradição interna?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O atendimento encerrou às 17h e nenhum usuário foi atendido após esse horário.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Nenhum documento foi recebido, mas todos os documentos recebidos foram protocolados naquele dia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O sistema nunca ficou disponível e permaneceu disponível durante todo o expediente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A reunião não ocorreu, mas foi concluída normalmente com todos presentes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O setor não possui arquivo físico e guarda todos os seus documentos exclusivamente em pastas físicas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa A é compatível: encerrar às 17h e não atender depois disso não gera contradição. As demais combinam afirmações incompatíveis.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — verdadeiro/falso por contradição"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “A unidade quer reduzir o tempo de resposta sem eliminar a conferência documental.” Qual medida é mais coerente com esse objetivo?",
+        "options": [
+          {
+            "position": 1,
+            "body": "dispensar toda conferência para ganhar velocidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "aumentar etapas sem revisar o fluxo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "padronizar a conferência e eliminar retrabalho desnecessário, preservando o controle.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "suspender o recebimento de novas solicitações.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "arquivar pedidos ainda não analisados como se estivessem concluídos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A medida compatível é tornar a conferência mais eficiente, não eliminá-la nem mascarar pendências.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 — objetivo e medida administrativa"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O sistema ficou indisponível pela manhã. ______, o atendimento presencial continuou com formulários de contingência.” Qual conectivo mantém a coerência?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Por isso, obrigatoriamente foi encerrado",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Da mesma forma, nenhum atendimento ocorreu",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Antes disso, a indisponibilidade aconteceu depois",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "No entanto",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Logo, os formulários deixaram de existir",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“No entanto” introduz contraste entre a indisponibilidade do sistema e a continuidade do atendimento por contingência.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Abreu e Lima 2024 — conectivo compatível com relação lógica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Qual alternativa apresenta progressão lógica adequada?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Primeiro, o processo foi encerrado; depois, foi aberto; por fim, ainda não existia.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O usuário entregou os documentos; o setor conferiu os anexos; o pedido seguiu para análise.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "A resposta foi enviada antes da elaboração e antes do pedido existir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A reunião terminou; depois disso, começou no dia anterior e ainda não havia sido marcada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O relatório foi aprovado porque foi rejeitado pelo mesmo motivo e no mesmo ato.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa B apresenta uma sequência administrativa temporalmente possível e logicamente encadeada.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — sequência de ações"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “A norma prevê atendimento prioritário em situações definidas. O texto do manual, porém, afirma que todos os usuários devem ser atendidos rigorosamente pela ordem de chegada, sem qualquer exceção.” A relação entre as duas afirmações é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "perfeitamente equivalente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "de causa e consequência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "de exemplificação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "de complementaridade sem conflito.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "incoerente, porque a segunda elimina exceções previstas na primeira.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Se a norma prevê prioridades, um manual não pode afirmar ordem de chegada sem qualquer exceção. A segunda afirmação contradiz a primeira.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — regra e absolutização indevida"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Qual frase completa coerentemente o trecho? “A conferência identificou divergência entre o cadastro e o documento apresentado. ______.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "Por isso, o dado foi submetido ao procedimento de correção previsto.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Assim, concluiu-se que os dados eram necessariamente idênticos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Logo, a divergência deixou de existir antes de ser analisada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Em consequência, o documento foi considerado igual ao cadastro sem qualquer verificação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Portanto, a conferência comprovou que nunca houve divergência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Identificada divergência, encaminhar o dado ao fluxo de correção é consequência coerente. As demais negam a própria premissa.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 — situação administrativa com consequência"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O setor pretende ampliar o atendimento digital, mas manterá apoio presencial para usuários com dificuldade de acesso.” Qual alternativa preserva o sentido sem criar incoerência?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O apoio presencial será eliminado para garantir que todos usem o canal digital.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O atendimento digital será encerrado assim que for ampliado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A ampliação digital não ocorrerá porque já ocorreu integralmente no passado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O setor deixará de atender usuários com dificuldade de acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A ampliação do canal digital coexistirá com suporte presencial para parte do público.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O texto prevê coexistência entre expansão digital e manutenção de apoio presencial.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — coexistência de medidas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “A equipe afirmou que nenhum pedido foi recebido na sexta-feira. No parágrafo seguinte, registrou que três pedidos recebidos na sexta foram analisados no mesmo dia.” A falha principal é de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "pontuação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ortografia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "coerência por contradição factual interna.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "regência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "acentuação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "As duas afirmações são incompatíveis quanto à existência de pedidos recebidos na sexta-feira.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — contradição interna explícita"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Qual informação é irrelevante para um parágrafo cujo objetivo exclusivo é explicar como protocolar um requerimento?",
+        "options": [
+          {
+            "position": 1,
+            "body": "o canal de recebimento aceito pelo órgão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a cor preferida do servidor que trabalha no setor.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "os documentos obrigatórios.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a forma de registrar a entrada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o setor responsável pelo encaminhamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A preferência pessoal de um servidor não contribui para explicar o procedimento de protocolo e quebra a pertinência temática.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — pertinência de informação"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O prazo termina na sexta-feira. A equipe decidiu revisar as pendências na quinta-feira.” A relação entre as frases é coerente porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a revisão ocorre depois do prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "quinta-feira vem depois de sexta-feira.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "o prazo deixa de existir quando há revisão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a revisão antes do término pode ajudar a identificar pendências ainda solucionáveis.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "a revisão prova que nenhuma pendência existe.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Revisar na quinta, antes do prazo de sexta, é uma estratégia temporalmente coerente para tratar pendências.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 — controle de prazos"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa em que a conclusão decorre das premissas apresentadas sem salto lógico.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Todos os processos deste lote foram conferidos. O processo X pertence ao lote. Logo, o processo X foi conferido.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Alguns pedidos atrasaram. Logo, todos os pedidos atrasarão sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O sistema apresentou uma falha. Logo, ele nunca funciona.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Dois usuários pediram orientação. Logo, nenhum usuário entende o procedimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Um documento veio incompleto. Logo, todos os documentos do setor são inválidos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Se todos os elementos do lote foram conferidos e X pertence ao lote, então X foi conferido. As demais conclusões generalizam indevidamente casos particulares.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — raciocínio dedutivo e generalização"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “A equipe não conseguiu concluir a digitalização hoje. Mesmo assim, finalizou a conferência dos documentos já digitalizados.” O trecho é coerente porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "concluir a conferência de parte do material não exige que toda a digitalização esteja concluída.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "a digitalização foi concluída, embora o texto diga o contrário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "nenhum documento havia sido digitalizado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "conferir e digitalizar são exatamente a mesma ação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o texto afirma que todas as tarefas foram encerradas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É possível não finalizar toda a digitalização e, ainda assim, conferir os documentos que já foram digitalizados.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — concessão sem contradição"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Qual alternativa mantém unidade temática em um parágrafo sobre organização de arquivos?",
+        "options": [
+          {
+            "position": 1,
+            "body": "classificação, identificação, localização e controle de retirada de documentos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "classificação de documentos, resultado de futebol, receita culinária e previsão do tempo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "arquivo físico, decoração de festas, turismo e manutenção de veículos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pastas, jogos eletrônicos, jardinagem e cinema.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "localização de documentos, moda, música e esportes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Somente a alternativa A reúne informações pertinentes ao mesmo tema: organização de arquivos.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — unidade temática"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “A chefia informou que o novo procedimento entra em vigor na segunda-feira. O comunicado foi publicado na sexta-feira anterior para permitir que a equipe se preparasse.” A sequência é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "incoerente, pois uma publicação nunca pode ocorrer antes da vigência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "coerente, porque a divulgação antecede a entrada em vigor e permite preparação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "incoerente, porque sexta sempre ocorre depois de segunda no mesmo contexto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "coerente apenas se o procedimento já estiver revogado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "impossível de interpretar temporalmente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Publicar antes da entrada em vigor é temporalmente coerente e corresponde à finalidade informada de preparar a equipe.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — cronologia"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “Apenas solicitações completas seguem diretamente para análise. O pedido de Ana estava incompleto.” Qual conclusão é coerente com essas informações?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O pedido de Ana necessariamente seguiu diretamente para análise.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O pedido de Ana foi automaticamente aprovado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A regra permite concluir que o pedido de Ana não atende à condição para seguir diretamente à análise.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O pedido de Ana nunca poderá ser corrigido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Ana não apresentou qualquer documento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A condição para seguir diretamente é estar completo. Como o pedido está incompleto, ele não atende a essa condição. O texto não permite inferir impossibilidade de correção ou ausência total de documentos.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — condição e conclusão lógica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a continuação mais coerente: “O formulário foi atualizado para incluir um campo obrigatório de contato. Assim, ...”",
+        "options": [
+          {
+            "position": 1,
+            "body": "o setor passou a solicitar essa informação no preenchimento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "o campo deixou de existir imediatamente após ser criado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a informação de contato tornou-se proibida pelo próprio formulário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "nenhum usuário poderia preencher o novo campo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a atualização eliminou o formulário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A criação de campo obrigatório é coerente com a solicitação daquela informação durante o preenchimento.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 — finalidade de formulário"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-COER-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “A unidade recebeu menos reclamações neste mês, mas também atendeu menos usuários. O relatório recomenda analisar a taxa de reclamações por atendimento antes de concluir que houve melhora.” A recomendação é coerente porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o número absoluto de reclamações nunca importa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "menos usuários atendidos sempre significam serviço melhor.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a taxa é desnecessária quando há qualquer redução absoluta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o relatório já provou que o atendimento piorou.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a queda absoluta de reclamações pode ser influenciada pela redução do volume de atendimentos.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Se o volume de atendimentos caiu, o número absoluto de reclamações pode cair sem melhora proporcional. A taxa por atendimento ajuda a comparar contextos.",
+        "topic_tags": [
+          "Coerência textual"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — coerência entre indicador e conclusão"
+        ]
+      }
+    ]
+  }
+}
