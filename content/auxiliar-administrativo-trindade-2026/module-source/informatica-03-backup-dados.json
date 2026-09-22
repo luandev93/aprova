@@ -1,0 +1,557 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-03",
+    "topic": "Backup de dados",
+    "position": 3,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 10,
+    "produced_in_this_file": 10
+  },
+  "lesson": {
+    "title": "Aula 03 — Backup de dados",
+    "objective": "Diferenciar backup completo, incremental e diferencial, compreender cadeias de restauração e aplicar boas práticas de resiliência e recuperação.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 03 — Backup de dados\n\n## 1. Finalidade\nBackup é uma cópia mantida para permitir recuperação quando dados são perdidos, corrompidos ou comprometidos.\n\n## 2. Backup completo\nCopia todo o conjunto selecionado.\n- vantagem: restauração simples;\n- desvantagem: maior tempo e uso de armazenamento por execução.\n\n## 3. Backup incremental\nCopia dados alterados desde o **último backup**, seja ele completo ou incremental.\n- vantagem: cópias menores e mais rápidas;\n- desvantagem: uma recuperação completa pode exigir o full e toda a cadeia de incrementais posteriores.\n\n## 4. Backup diferencial\nCopia dados alterados desde o **último backup completo**.\n- cresce a cada execução até o próximo full;\n- recuperação normalmente usa o full e o diferencial mais recente.\n\n## 5. Comparação\nExemplo:\n- domingo: full;\n- segunda: incremental I1;\n- terça: incremental I2.\n\nPara restaurar terça em cadeia incremental: Full + I1 + I2.\n\nEm diferencial:\n- domingo: full;\n- segunda: D1;\n- terça: D2.\n\nPara restaurar terça: Full + D2.\n\n## 6. Regra 3-2-1\nUma estratégia clássica recomenda:\n- 3 cópias dos dados;\n- 2 tipos de mídia;\n- 1 cópia fora do local principal.\n\n## 7. Ransomware\nBackups acessíveis pelo mesmo ambiente comprometido podem ser apagados ou criptografados. Por isso, recomenda-se manter cópias offline/isoladas quando apropriado e testar restauração.\n\n## 8. Teste de restauração\nBackup concluído sem erro não prova que a recuperação funcionará. Procedimentos de restauração devem ser testados.\n\n## 9. Armadilhas IGEDUC\n- incremental ≠ diferencial;\n- sincronização ≠ backup independente;\n- “último backup” no incremental ≠ “último full”;\n- ter uma cópia não significa ter estratégia de recuperação.",
+    "primary_sources": [
+      {
+        "provider": "NIST",
+        "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf",
+        "scope": "Full e incremental; recuperação"
+      },
+      {
+        "provider": "NIST",
+        "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-123.pdf",
+        "scope": "Incremental e diferencial"
+      },
+      {
+        "provider": "CISA",
+        "url": "https://www.cisa.gov/stopransomware/ransomware-guide",
+        "scope": "Backups offline e testes contra ransomware"
+      },
+      {
+        "provider": "CISA/US-CERT",
+        "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf",
+        "scope": "Regra 3-2-1"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 10,
+      "current_batch": 10,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-BKP-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito direto",
+        "statement": "Qual alternativa descreve corretamente um backup completo (full)?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Copia todos os arquivos selecionados para o conjunto de backup, independentemente de terem mudado desde a cópia anterior.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Copia apenas os arquivos alterados desde o último backup, seja ele completo ou incremental.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Copia somente os arquivos alterados desde o último backup completo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Armazena apenas atalhos para os arquivos originais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Sincroniza os arquivos sem manter cópia voltada à recuperação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Backup completo registra todo o conjunto selecionado. A alternativa B descreve incremental; C descreve diferencial. Atalho ou mera sincronização não equivalem a uma cópia completa para recuperação.",
+        "topic_tags": [
+          "Backup de dados"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q20 — backup incremental"
+        ],
+        "source_basis": [
+          "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf",
+          "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-123.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-BKP-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito aplicado",
+        "statement": "Um backup incremental realizado hoje deve copiar, em regra:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "todos os arquivos existentes no disco, mesmo sem alteração.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente os arquivos modificados desde o último backup, seja completo ou incremental.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente os arquivos modificados desde o último backup completo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apenas os arquivos que o usuário abriu, mesmo sem modificação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "somente arquivos maiores que os existentes no backup anterior.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O incremental registra mudanças desde o último backup de qualquer tipo. Essa característica reduz o volume de cada cópia, mas torna a restauração dependente da cadeia de incrementais.",
+        "topic_tags": [
+          "Backup de dados"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q20 — backup incremental"
+        ],
+        "source_basis": [
+          "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf",
+          "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-123.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-BKP-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "comparação de tipos",
+        "statement": "No backup diferencial, são copiados, em regra:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente arquivos alterados desde o último incremental.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "todos os arquivos do sistema em cada execução.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "os arquivos alterados desde o último backup completo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apenas arquivos excluídos desde o último backup.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "somente configurações do sistema operacional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O diferencial acumula mudanças desde o último backup completo. Por isso, tende a crescer até o próximo full, mas a restauração normalmente exige menos conjuntos que uma longa cadeia incremental.",
+        "topic_tags": [
+          "Backup de dados"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q20 — backup incremental"
+        ],
+        "source_basis": [
+          "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-123.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-BKP-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "cadeia de restauração",
+        "statement": "Um setor fez backup completo no domingo e incrementais na segunda, terça e quarta. O sistema falhou após o incremental de quarta. Para reconstruir o estado correspondente a quarta-feira, qual conjunto é necessário, em regra?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Somente o incremental de quarta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Somente o completo de domingo e o incremental de quarta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Somente os incrementais de segunda, terça e quarta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "O completo de domingo e os incrementais de segunda, terça e quarta.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "O completo de domingo e qualquer um dos incrementais, pois eles são cumulativos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cada incremental contém mudanças desde o backup imediatamente anterior. Para restaurar até quarta, é necessário o full de base e todos os incrementais subsequentes em ordem. A alternativa B confundiria incremental com diferencial.",
+        "topic_tags": [
+          "Backup de dados"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q20 — backup incremental"
+        ],
+        "source_basis": [
+          "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf",
+          "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-123.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-BKP-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "comparação de recuperação",
+        "statement": "Um setor fez backup completo no domingo e diferenciais na segunda, terça e quarta. Para restaurar o estado de quarta-feira, qual conjunto é normalmente suficiente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Somente o diferencial de quarta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "O completo de domingo e todos os diferenciais de segunda a quarta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Os diferenciais de terça e quarta, sem o completo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Somente o completo de domingo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "O completo de domingo e o diferencial mais recente, de quarta.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O diferencial de quarta acumula as mudanças desde o último full. Em regra, a restauração usa o backup completo de base e o diferencial mais recente.",
+        "topic_tags": [
+          "Backup de dados"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q20 — backup incremental"
+        ],
+        "source_basis": [
+          "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-123.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-BKP-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "segurança e recuperação",
+        "statement": "Por que manter pelo menos uma cópia de backup offline ou isolada pode reduzir o impacto de ransomware?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Porque todo backup offline é automaticamente criptografado e impossível de apagar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Porque ransomware nunca consegue afetar arquivos armazenados em qualquer mídia externa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Porque uma cópia não acessível pelo ambiente comprometido pode escapar da criptografia ou exclusão executada pelo ataque.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Porque backups offline eliminam a necessidade de atualização e testes de restauração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Porque a cópia offline substitui antivírus, controle de acesso e outras medidas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Uma cópia isolada pode permanecer fora do alcance do malware que comprometeu o ambiente principal. A CISA recomenda backups offline e testes regulares; isolamento não torna a mídia invulnerável nem substitui outros controles.",
+        "topic_tags": [
+          "Backup de dados"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q20 — backup incremental"
+        ],
+        "source_basis": [
+          "https://www.cisa.gov/stopransomware/ransomware-guide"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-BKP-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "regra 3-2-1",
+        "statement": "A estratégia de backup 3-2-1 é corretamente resumida como:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "três senhas, duas contas e um administrador.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "três cópias dos dados, em dois tipos de mídia, com uma cópia fora do local principal.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "três backups completos por dia, dois incrementais por hora e um diferencial semanal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "três arquivos na nuvem, dois usuários com acesso e uma senha compartilhada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "três discos idênticos conectados ao mesmo computador e uma sincronização.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A regra 3-2-1 recomenda três cópias ao todo, usando dois tipos de mídia, com uma cópia fora do local principal. A lógica é reduzir dependência de uma única falha ou evento.",
+        "topic_tags": [
+          "Backup de dados"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q20 — backup incremental"
+        ],
+        "source_basis": [
+          "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-BKP-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise as afirmações:\nI. Incrementais tendem a reduzir tempo e volume de cópia em comparação com fulls frequentes.\nII. Uma restauração após vários incrementais pode depender de múltiplos conjuntos de backup.\nIII. Um backup que nunca foi testado deve ser considerado comprovadamente restaurável apenas porque terminou sem erro.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas III está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas: incrementais economizam tempo/espaço, mas podem aumentar a complexidade de restauração. III é falsa: boas práticas recomendam testar a disponibilidade e a integridade das cópias; sucesso da execução não prova recuperação.",
+        "topic_tags": [
+          "Backup de dados"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q20 — backup incremental"
+        ],
+        "source_basis": [
+          "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf",
+          "https://www.cisa.gov/stopransomware/ransomware-guide"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-BKP-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso de continuidade",
+        "statement": "Um órgão mantém o arquivo de produção e uma única cópia sincronizada permanentemente em um local acessível pela mesma conta. Um ataque compromete a conta e apaga os dois conjuntos. Qual melhoria é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Adicionar cópias independentes, com pelo menos uma isolada/offline ou off-site, e testar periodicamente a restauração.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Aumentar a frequência da sincronização para que as exclusões sejam propagadas mais rapidamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Trocar os nomes dos arquivos antes de cada sincronização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Manter todas as cópias no mesmo dispositivo, mas em pastas diferentes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Desativar os registros de backup para reduzir exposição.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O problema central é a ausência de independência entre as cópias. Cópias isoladas/off-site e testes de restauração aumentam a resiliência. Sincronizar mais rápido pode propagar o dano com maior rapidez.",
+        "topic_tags": [
+          "Backup de dados"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q20 — backup incremental"
+        ],
+        "source_basis": [
+          "https://www.cisa.gov/stopransomware/ransomware-guide",
+          "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-BKP-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "decisão técnica",
+        "statement": "Uma equipe prioriza restauração mais simples, mas não quer executar um full diário. Entre incremental e diferencial, qual afirmação explica corretamente uma vantagem típica do diferencial para recuperação?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Cada diferencial contém somente mudanças desde o diferencial imediatamente anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "O diferencial dispensa completamente um backup completo de base.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "O diferencial é sempre menor que o incremental mais recente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "O diferencial nunca precisa ser testado antes de uma recuperação real.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Para restaurar, em regra, basta o último full e o diferencial mais recente, em vez de toda uma cadeia de incrementais.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O diferencial acumula mudanças desde o último full, de modo que a recuperação normalmente usa o full e o diferencial mais recente. Incrementais são menores por execução, mas a restauração pode exigir todos os incrementais posteriores ao full.",
+        "topic_tags": [
+          "Backup de dados"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q20 — backup incremental"
+        ],
+        "source_basis": [
+          "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-123.pdf"
+        ]
+      }
+    ]
+  }
+}
