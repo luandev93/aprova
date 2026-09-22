@@ -503,3 +503,68 @@ func TestImportRejectsDivergentQuestionSourceWithoutOverwritingExistingMetadata(
 		t.Fatalf("expected transaction rollback to remove new course, found %d row(s)", courseCount)
 	}
 }
+
+
+func TestImportAuthorialSharedSourceDoesNotOverwriteExistingMetadata(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+
+	const sourceType = "INEDITA_APROVA_VALIDADA"
+	if _, err := pool.Exec(ctx, `
+		INSERT INTO question_sources (source_type, notes)
+		VALUES ($1, 'nota legada preservada')
+		ON CONFLICT (source_type, (COALESCE(question_ref, '')), (COALESCE(source_url, '')))
+		DO UPDATE SET notes = 'nota legada preservada'
+	`, sourceType); err != nil {
+		t.Fatalf("seed shared authorial source: %v", err)
+	}
+	t.Cleanup(func() {
+		pool.Exec(context.Background(), `DELETE FROM courses WHERE slug = 'test-authorial-source-safe'`)
+	})
+
+	payload := validPayload()
+	payload.Course.Slug = "test-authorial-source-safe"
+	payload.Subjects[0].Lessons[0].Questions[0].Source = &Source{
+		SourceType: sourceType,
+		Notes:      "nota editorial nova que nao pode sobrescrever a fonte compartilhada",
+	}
+	second := payload.Subjects[0].Lessons[0].Questions[0]
+	second.Statement = "Segunda questão autoral válida"
+	second.Source = &Source{
+		SourceType: sourceType,
+		Notes:      "outra nota editorial por questao",
+	}
+	payload.Subjects[0].Lessons[0].Questions = append(payload.Subjects[0].Lessons[0].Questions, second)
+
+	if _, err := Import(ctx, pool, payload, false); err != nil {
+		t.Fatalf("import authorial questions sharing blank source identity: %v", err)
+	}
+
+	var notes string
+	if err := pool.QueryRow(ctx, `
+		SELECT COALESCE(notes, '')
+		FROM question_sources
+		WHERE source_type = $1
+		  AND COALESCE(question_ref, '') = ''
+		  AND COALESCE(source_url, '') = ''
+	`, sourceType).Scan(&notes); err != nil {
+		t.Fatalf("read shared authorial source: %v", err)
+	}
+	if notes != "nota legada preservada" {
+		t.Fatalf("shared authorial source metadata was overwritten: notes=%q", notes)
+	}
+
+	var distinctSources int
+	if err := pool.QueryRow(ctx, `
+		SELECT count(DISTINCT q.source_id)
+		FROM questions q
+		JOIN subjects s ON s.id = q.subject_id
+		JOIN courses c ON c.id = s.course_id
+		WHERE c.slug = 'test-authorial-source-safe'
+	`).Scan(&distinctSources); err != nil {
+		t.Fatalf("count imported authorial sources: %v", err)
+	}
+	if distinctSources != 1 {
+		t.Fatalf("expected imported authorial questions to reuse one shared source, got %d", distinctSources)
+	}
+}
