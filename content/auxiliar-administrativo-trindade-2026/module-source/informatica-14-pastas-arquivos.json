@@ -1,0 +1,754 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-14",
+    "topic": "Uso de pastas e gerenciamento de arquivos",
+    "position": 14,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 14,
+    "produced_in_this_file": 14
+  },
+  "lesson": {
+    "title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+    "objective": "Organizar, pesquisar, copiar, mover, renomear, exibir e compactar arquivos e pastas no Explorador de Arquivos do Windows.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 14 — Uso de pastas e gerenciamento de arquivos\n\n## 1. Arquivos e pastas\nPastas organizam arquivos e subpastas em estrutura hierárquica.\n\n## 2. Criar pasta\nNo Explorador, use **Novo > Pasta** e informe o nome.\n\n## 3. Copiar x mover\n- **Copiar + Colar:** mantém o original e cria outra cópia.\n- **Recortar + Colar:** move o item.\n\n## 4. Renomear\nMuda o nome do item. Renomear extensão não converte o formato interno.\n\n## 5. Pesquisa\nO Explorador permite pesquisar arquivos e pastas pelo nome e outros critérios.\n\n## 6. Exibição\nModos como ícones, lista e detalhes alteram a apresentação, não o conteúdo.\n\n## 7. Acesso rápido\nFixar uma pasta facilita a navegação sem necessariamente mover seu local físico.\n\n## 8. Caminhos\nExemplo:\n`C:\\Prefeitura\\RH\\2026\\ferias.xlsx`.\nO último elemento é o arquivo; os anteriores são unidade/pastas.\n\n## 9. Compactação\nZIP pode agrupar arquivos e reduzir tamanho. Compactação não deve ser confundida com criptografia ou controle de acesso.\n\n## 10. Estratégia de prova\nPriorize a finalidade:\n- manter original → copiar;\n- mudar de local → mover;\n- alterar identificação → renomear;\n- agrupar/reduzir → compactar;\n- encontrar → pesquisar/ordenar.",
+    "primary_sources": [
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows",
+        "scope": "Explorador de Arquivos"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/create-a-new-folder",
+        "scope": "Criação de pastas"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/zip-and-unzip-files",
+        "scope": "Compactação ZIP"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+        "scope": "Atalhos do Explorador"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 14,
+      "current_batch": 14,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-FILE-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito de pasta",
+        "statement": "Qual é a função principal de uma pasta no sistema de arquivos?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Organizar e agrupar arquivos e outras pastas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Executar cálculos de planilha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Substituir memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Controlar tráfego de rede.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Enviar e-mails.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Pastas organizam arquivos e podem conter subpastas. Elas não executam, por si, funções de planilha, rede ou e-mail.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "criação de pasta",
+        "statement": "No Explorador de Arquivos, um usuário precisa criar uma nova pasta no local atual. Qual ação corresponde a esse objetivo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Usar somente F5.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Selecionar Novo > Pasta e informar um nome.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Esvaziar a Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Abrir o Gerenciador de Tarefas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Alterar a extensão de um arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Explorador permite criar uma nova pasta no local atual e nomeá-la.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/create-a-new-folder"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "renomear",
+        "statement": "Qual ação altera o nome de um arquivo sem, por si só, alterar seu conteúdo interno?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Renomear.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Excluir.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Compactar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Restaurar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Imprimir.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Renomear muda o nome exibido do item. Alterar o nome ou a extensão não equivale automaticamente a converter o conteúdo interno.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "mover",
+        "statement": "Segundo o fluxo normal do Explorador, uma forma explícita de mover um arquivo para outra pasta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Copiar e copiar novamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Recortar o arquivo, navegar até o destino e Colar.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Renomear o arquivo para o nome da pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Abrir o arquivo e pressionar F5.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Adicionar aos Favoritos do navegador.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Recortar seguido de Colar move o item para o novo local. A Microsoft documenta esse fluxo no Explorador.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "copiar x mover",
+        "statement": "Um setor precisa manter o arquivo original na pasta A e criar outra cópia na pasta B. Qual procedimento é adequado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Recortar na pasta A e Colar na B.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Excluir na A e restaurar na B.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Copiar na A e Colar na B.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Renomear o arquivo na A.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Compactar e apagar o original.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Copiar e Colar preserva o original e cria outra cópia. Recortar e Colar tem finalidade de mover.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "acesso rápido",
+        "statement": "No Windows 11, fixar uma pasta no Acesso rápido tem como principal efeito:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "mover fisicamente a pasta para outra unidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar arquivos antigos da pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "converter a pasta em ZIP.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "criar acesso facilitado à pasta no Explorador, sem necessariamente mudar seu local físico.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "tornar todos os arquivos públicos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Acesso rápido é um mecanismo de navegação/atalho. Fixar uma pasta ali não implica mover fisicamente seu conteúdo.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "extensão",
+        "statement": "Um arquivo `relatorio.docx` é renomeado para `relatorio.pdf` sem conversão. Qual afirmação é correta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "O arquivo torna-se PDF válido em qualquer aplicativo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas o nome/extensão foi alterado; o conteúdo interno não foi convertido necessariamente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "O arquivo é automaticamente compactado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "O documento é enviado para a nuvem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "O Word converte o arquivo mesmo estando fechado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Renomear a extensão não executa conversão de formato. O conteúdo interno permanece no formato original até que um aplicativo faça conversão adequada.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "compactação ZIP",
+        "statement": "Qual finalidade típica de uma pasta compactada ZIP?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Substituir permanentemente o sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Agrupar um ou mais arquivos e, em muitos casos, reduzir o espaço ocupado para armazenamento/transporte.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Aumentar memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Executar arquivos sem extração em qualquer cenário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Garantir criptografia forte automática em qualquer ZIP.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "ZIP é formato de compactação/agrupamento. A redução varia conforme o tipo de arquivo, e compactação comum não deve ser tratada como garantia universal de criptografia.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/zip-and-unzip-files"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "pesquisa",
+        "statement": "Um usuário não sabe em qual subpasta salvou `contrato-final.pdf`. Qual recurso do Explorador é apropriado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Pesquisar pelo nome ou parte do nome no local relevante.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Alterar todas as extensões para `.pdf`.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Esvaziar a Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Desinstalar o aplicativo padrão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Criar nova conta de usuário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Explorador possui recurso de pesquisa para localizar arquivos e pastas por nome e outros critérios.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows",
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "exibição",
+        "statement": "Mudar a exibição do Explorador de “Ícones” para “Detalhes” tem qual efeito principal?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Converte os arquivos para outro formato.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apaga miniaturas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Altera a forma de apresentação dos itens e pode exibir colunas como nome, data e tipo, sem modificar o conteúdo dos arquivos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Muda a pasta física dos arquivos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Compacta automaticamente todos os itens.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Modos de exibição alteram como os itens são apresentados no Explorador, não o conteúdo dos arquivos.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso de organização",
+        "statement": "Uma pasta contém 300 documentos. O servidor precisa encontrar rapidamente os arquivos modificados mais recentemente sem alterar seus conteúdos. Qual ação é mais apropriada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Classificar/ordenar a exibição pela data de modificação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Renomear todos manualmente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Compactar todos e apagar os originais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Mover todos para a Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Alterar as extensões.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ordenar a exibição por data ajuda a localizar os mais recentes sem modificar os arquivos.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "compactação e segurança",
+        "statement": "Um setor pretende compactar documentos sensíveis apenas para “ficarem seguros”. Qual análise é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ZIP comum garante, por definição, confidencialidade forte contra qualquer acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Compactação e proteção de acesso são conceitos diferentes; é necessário avaliar criptografia e controles adequados.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Compactar elimina a necessidade de permissões.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Todo arquivo ZIP é invisível ao sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Compactação impede cópia do arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Compactação organiza/reduz tamanho, mas não deve ser confundida com controle de acesso ou criptografia robusta. A própria Microsoft alerta sobre aspectos de arquivos criptografados ao compactar/descompactar.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/zip-and-unzip-files"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caminho hierárquico",
+        "statement": "No caminho `C:\\Prefeitura\\RH\\2026\\ferias.xlsx`, qual afirmação está correta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "`ferias.xlsx` é a unidade; `C:` é o arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "`RH` é o arquivo e `2026` é a extensão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "`ferias.xlsx` é o arquivo; `2026` é a pasta imediatamente anterior.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "`Prefeitura` é a extensão do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Todo o caminho representa apenas um nome de arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O último componente é o arquivo; os componentes anteriores representam unidade e pastas hierárquicas.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FILE-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "fluxo de gerenciamento",
+        "statement": "Um servidor precisa manter o original, criar cópia em outra pasta, renomear a cópia e compactá-la para envio. Qual sequência é coerente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Recortar original → excluir → renomear pasta → imprimir.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Copiar original → Colar no destino → renomear a cópia → compactar a cópia.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Excluir original → restaurar → mover para Lixeira → compactar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Renomear original → esvaziar Lixeira → copiar atalho.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Fixar em Acesso rápido → apagar original → criar comentário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Copiar preserva o original; Colar cria a cópia no destino; depois ela pode ser renomeada e compactada. A sequência atende às quatro exigências.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — gerenciamento de arquivos no Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows",
+          "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/zip-and-unzip-files"
+        ]
+      }
+    ]
+  }
+}
