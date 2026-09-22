@@ -63,7 +63,7 @@
         "options": [
           {
             "position": 1,
-            "body": "informar o estágio real do processo e evitar antecipar uma decisão que não lhe compete.",
+            "body": "informar que a análise está pendente, sem prometer o resultado.",
             "is_correct": true
           },
           {
@@ -146,7 +146,7 @@
           },
           {
             "position": 2,
-            "body": "verificar a orientação institucional aplicável ao procedimento e explicar ao usuário qual regra deve ser seguida.",
+            "body": "consultar a orientação institucional e explicar a regra aplicável.",
             "is_correct": true
           },
           {
@@ -195,7 +195,7 @@
           },
           {
             "position": 4,
-            "body": "“Vou verificar qual setor trata dessa demanda e informar o próximo passo disponível.”",
+            "body": "“Vou confirmar o setor responsável e explicar o próximo passo.”",
             "is_correct": true
           },
           {
@@ -239,7 +239,7 @@
           },
           {
             "position": 5,
-            "body": "explicar que não pode disponibilizar aqueles dados naquele atendimento e orientar o canal apropriado para eventual solicitação de acesso.",
+            "body": "explicar a restrição e indicar o canal adequado para eventual pedido de acesso.",
             "is_correct": true
           }
         ],
@@ -273,7 +273,7 @@
           },
           {
             "position": 4,
-            "body": "o número ou referência de acompanhamento e o próximo passo previsto no fluxo, quando disponíveis.",
+            "body": "a referência de acompanhamento e o próximo passo previsto, quando disponíveis.",
             "is_correct": true
           },
           {
@@ -395,7 +395,7 @@
           },
           {
             "position": 5,
-            "body": "informar claramente a pendência, como apresentá-la e qual será o próximo passo após a complementação, conforme o fluxo do órgão.",
+            "body": "a pendência, a forma de complementação e o próximo passo do fluxo.",
             "is_correct": true
           }
         ],
