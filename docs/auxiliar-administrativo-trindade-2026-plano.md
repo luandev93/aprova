@@ -26,15 +26,15 @@ Etapas de acompanhamento, com peso igual apenas como checklist (não como estima
 1. [x] Consolidar escopo, critérios editoriais e proteção de produção.
 2. [x] Confirmar acesso e criar branch isolada.
 3. [x] Extrair disciplinas, pesos e 59 tópicos do edital fornecido.
-4. [ ] Conferir retificações oficiais e corpus IGEDUC. **Em andamento avançado:** edital atualizado de 17/09/2026 conferido; 7 cadernos administrativos IGEDUC, 450 questões e 7 gabaritos documentados em `docs/auxiliar-administrativo-trindade-2026-corpus-igeduc.md`.
+4. [x] Conferir retificações oficiais e corpus IGEDUC. **Fechado para produção editorial:** edital atualizado de 17/09/2026 conferido; corpus principal com 13 cadernos administrativos IGEDUC, 800 questões e 13 gabaritos; 59/59 tópicos possuem evidência documental mapeada. Isso não é afirmação de frequência estatística.
 5. [ ] Inventariar acervo global e dependências técnicas. **Em andamento:** baseline GitHub/staging documentado em `docs/auxiliar-administrativo-trindade-2026-inventario.md`; 7.063 questões principais + 1.116 de desafio-simulado inventariadas. Exportação real do PostgreSQL de produção ainda pendente. **Em andamento:** 8 manifestos schema v3 da linha atual inventariados (7.753 questões / 38.765 alternativas); module-source/staging/simulados identificados; exportação do banco de produção sem PII ainda pendente.
-6. [ ] Fechar alocação por tópico e dossiê de incidência.
+6. [ ] Fechar alocação quantitativa por tópico. **Dossiê documental concluído:** 59/59 tópicos com evidência; alocação numérica final continua dependente da produção/revisão e não será inferida como frequência da banca.
 7. [ ] Concluir aulas e produção de questões.
 8. [ ] Aprovar revisões e auditorias globais.
 9. [ ] Aprovar ensaio transacional e pacote de implantação.
 10. [ ] Implantar após autorização e confirmar funcionamento.
 
-Checklist estrutural: 3 etapas concluídas e Fases 1–3 em execução parcial. Banco validado: 0/1.000 mínimo. Produzidas em calibração: 40 PENDENTE. Cobertura didática: 0/59 tópicos.
+Checklist estrutural: 4 etapas concluídas; Fase 1 concluída para produção editorial, Fase 2 permanece aberta no baseline real de produção e Fase 3 está em calibração. Banco validado: 0/1.000 mínimo. Produzidas em calibração: 40 PENDENTE. Cobertura didática: 0/59 tópicos.
 Atualizar este arquivo e os relatórios a cada lote/commit; registrar produzido, revisado, bloqueado e aprovado separadamente. Não apresentar 30% do checklist como 30% do curso pronto.
 
 ## Matriz e metas
@@ -195,7 +195,15 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 
 ### Lote F1.3 — evidência por tópico
 - referências históricas explicitamente documentadas foram transpostas para `plan.json`;
-- 37/59 tópicos possuem ao menos uma evidência IGEDUC registrada;
-- 22/59 permanecem sem referência direta documentada e continuam `PENDENTE`;
-- nenhum tópico pendente foi rotulado como raro ou irrelevante;
-- o próximo incremento do corpus deve priorizar exatamente essas 22 lacunas, usando Assistente/Agente/Auxiliar Administrativo de nível médio.
+- **59/59 tópicos** possuem ao menos uma evidência IGEDUC registrada;
+- lacunas documentais restantes: **0/59**;
+- os últimos tópicos foram fechados com cadernos administrativos de Tuparetama/PE, São José do Campestre/RN e Serraria/PB e, quando necessário, corpus suplementar especializado claramente rotulado;
+- o caderno 2026 de Assistente Administrativo da Policlínica de Paulo Afonso/BA reforçou diretamente Coerência textual (Q7), PowerPoint (Q15) e Agentes públicos (Q31);
+- esse fechamento comprova presença documental do assunto, **não frequência estatística**.
+
+### Lote F1.4 — fechamento da Fase 1
+- corpus principal administrativo: **13 cadernos / 800 questões / 13 gabaritos**;
+- composição: 380 itens V/F + 300 questões de quatro alternativas + 120 questões de cinco alternativas;
+- edital/retificação, matriz, perfil de estilo, evidência por tópico e fontes primárias de Direito/Informática estão documentados;
+- Fase 1 passa a **CONCLUÍDA PARA PRODUÇÃO EDITORIAL**;
+- corpus pode ser ampliado oportunisticamente, sem reabrir o gate, se surgir prova administrativa IGEDUC mais aderente.
