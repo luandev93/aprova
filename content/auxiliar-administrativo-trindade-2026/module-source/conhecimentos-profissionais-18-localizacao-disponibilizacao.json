@@ -1,0 +1,1037 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-18",
+    "topic": "Localização e disponibilização de documentos e informações para os setores solicitantes",
+    "position": 18,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 20,
+    "produced_in_this_file": 20
+  },
+  "lesson": {
+    "title": "Aula 18 — Localização e disponibilização de documentos e informações",
+    "objective": "Localizar e disponibilizar documentos com precisão, versão correta, autorização, canal adequado e rastreabilidade da entrega.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 18 — Localização e disponibilização\n\n## 1. Localização\nUse identificadores, assunto, período, unidade e metadados.\n\n## 2. Ambiguidade\nHomônimos e pedidos vagos exigem refinamento antes da entrega.\n\n## 3. Versão\nDiferencie minuta, cópia, versão vigente e documento emitido.\n\n## 4. Acesso\nSolicitação interna não elimina restrições. Verifique autorização e necessidade funcional.\n\n## 5. Empréstimos e tramitação\nRegistros de retirada e movimentação ajudam a localizar documentos fora do arquivo.\n\n## 6. Disponibilização\nUse canal e formato institucional, preservando legibilidade e integridade.\n\n## 7. Registro de entrega\nQuando previsto, registre documento, destinatário, data e canal.\n\n## 8. Completude\nConfira volumes, anexos e índice antes da disponibilização.\n\n## 9. Incidentes\nEnvio ao destinatário errado, especialmente com informação restrita, exige contenção e tratamento.\n\n## 10. Perfil IGEDUC\nCraíbas/AL 2025 fornece evidência de rastreabilidade e arquivamento. O APROVA aplica esse raciocínio à recuperação e disponibilização entre setores.",
+    "primary_sources": [
+      {
+        "provider": "CONARQ",
+        "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "scope": "e-ARQ Brasil v2 — recuperação, metadados, acesso e rastreabilidade"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 20,
+      "current_batch": 20,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-LOC-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "localização",
+        "statement": "Para localizar documento com segurança, é preferível usar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas a cor da pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "identificador, assunto, data ou metadados padronizados do sistema de arquivo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "memória do servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "nome informal do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "tamanho do documento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Critérios padronizados tornam a recuperação mais confiável.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "pedido de setor",
+        "statement": "Um setor solicita cópia de processo específico. Antes de disponibilizar, o auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "enviar qualquer processo com nome parecido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar cópia de outro interessado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ignorar restrições de acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o conteúdo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "confirmar o identificador correto e a autorização/acesso aplicável.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Identificação e autorização precedem a entrega.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "versão",
+        "statement": "Há minuta e versão assinada do mesmo documento. Qual deve ser disponibilizada quando a demanda pede o documento final?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a versão válida/emitida identificada pelo controle documental.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a primeira encontrada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a minuta mais longa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "qualquer uma.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "uma mistura das duas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Versão final precisa ser distinguida da minuta.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "formato",
+        "statement": "Um setor solicita documento digital que existe em formato institucional. A disponibilização deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "converter sempre em imagem.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "renomear extensão sem conversão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "enviar por conta pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar o formato/canal previsto, preservando legibilidade e integridade.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar metadados essenciais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Entrega deve preservar uso e confiabilidade.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "prazo",
+        "statement": "Quando há prazo para fornecer informação interna, o controle deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar a demanda após encaminhar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "esperar cobrança.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "registrar a solicitação e acompanhar o atendimento até a entrega.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar a data.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "considerar concluída antes da entrega.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Acompanhamento evita perda de prazo.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "restrição",
+        "statement": "Documento classificado como restrito deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ser enviado a todo o órgão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ser publicado para facilitar busca.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ficar em pasta aberta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ser disponibilizado apenas conforme autorização e necessidade funcional.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ser entregue sem conferir solicitante.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Acesso restrito continua valendo no atendimento interno.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "homônimos",
+        "statement": "Dois processos têm interessados com o mesmo nome. Para evitar envio errado, deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "confirmar outros identificadores, como número do processo e documento do interessado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "escolher o mais recente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar apenas o primeiro nome.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "enviar ambos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "considerar que são o mesmo caso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Homônimo exige identificadores adicionais.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "pedido incompleto",
+        "statement": "Um setor pede “o relatório do mês”, sem indicar qual área ou período exato. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "enviar qualquer relatório.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "mandar todos os arquivos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ignorar o pedido.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "criar novo relatório.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "solicitar esclarecimento suficiente para identificar o documento correto.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Pedido ambíguo deve ser esclarecido antes da entrega.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "registro de entrega",
+        "statement": "Quando o procedimento exige rastreabilidade, a disponibilização deve registrar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas o nome do servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente a data.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o que foi entregue, a quem, quando e por qual referência/canal.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "cor do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "nenhuma informação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Registro de entrega permite reconstruir o atendimento.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "cópia controlada",
+        "statement": "Um documento atualizado substituiu versão antiga. Se um setor solicita cópia, é importante:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "sempre enviar a versão mais antiga.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "verificar qual versão está vigente e evitar disponibilizar versão obsoleta sem contexto.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "enviar todas sem identificação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "renomear ambas como final.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar o histórico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Versão errada pode produzir decisão incorreta.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "documento não localizado",
+        "statement": "A busca não encontra o arquivo esperado. Antes de concluir que está perdido, deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "criar outro documento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "informar perda definitiva.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar o protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar a solicitação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "revisar identificador, classificação, localização, empréstimos e registros de tramitação.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Busca deve explorar as trilhas disponíveis.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "disponibilização parcial",
+        "statement": "Um processo contém parte acessível e parte restrita. A resposta ao setor solicitante deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "entregar tudo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "seguir a regra de acesso aplicável, fornecendo somente o que estiver autorizado e preservando o restante.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "negar tudo automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar a parte restrita.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar conta pessoal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Acesso pode ser granular conforme a regra.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "documento físico emprestado",
+        "statement": "O documento físico está emprestado a outro setor. A melhor resposta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "afirmar que foi perdido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "criar cópia fictícia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ignorar a solicitação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "informar a situação, localizar o responsável pelo empréstimo e coordenar a disponibilização conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "retirar outro processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle de empréstimo permite localizar e coordenar acesso.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "pesquisa por metadados",
+        "statement": "Uma busca por assunto retorna muitos resultados. O próximo passo mais útil é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "refinar por período, unidade, identificador ou outro metadado relevante.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "abrir todos aleatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar resultados antigos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "renomear arquivos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar somente tamanho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Filtros sucessivos melhoram precisão da recuperação.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "entrega errada",
+        "statement": "Um documento foi enviado ao setor errado e contém dado restrito. A primeira resposta deve incluir:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "reenviar para mais pessoas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar todos os registros.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "acionar o procedimento de incidente/correção, limitar nova exposição e registrar o ocorrido conforme a política.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar porque foi interno.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pedir ao destinatário errado para decidir.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Erro de disponibilização restrita exige contenção e correção.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "rastreabilidade documental",
+        "statement": "Por que a relação entre classificação, metadados e tramitação ajuda na localização?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "porque fornece múltiplas pistas estruturadas para reconstruir onde o documento deveria estar e em qual contexto.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "porque substitui o documento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "porque elimina necessidade de identificador.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "porque torna qualquer usuário autorizado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "porque dispensa arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Rastreabilidade decorre da combinação de contexto e eventos.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "pedido amplo",
+        "statement": "Um setor solicita “todos os documentos sobre fornecedor X” para auditoria. A melhor abordagem é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "enviar tudo sem filtro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar apenas um nome aproximado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ignorar documentos digitais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "definir escopo, período e critérios de busca com o solicitante e recuperar o conjunto de forma documentada.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "selecionar somente arquivos recentes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Pedido amplo precisa de escopo reproduzível.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "verificação de completude",
+        "statement": "Antes de disponibilizar processo digital, qual prática ajuda a verificar se o conjunto está completo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "contar apenas arquivos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "comparar documentos/volumes esperados com o índice, registros e anexos previstos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar tamanho total do diretório.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "confiar no nome da pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar anexos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Completude depende da relação esperada entre peças, não só da contagem.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Localização pode usar metadados e identificadores.\nII. Solicitação interna elimina automaticamente qualquer restrição de acesso.\nIII. Controle de versão ajuda a evitar disponibilização de documento obsoleto.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "I e III estão corretas. II é falsa.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-LOC-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um setor pede documento final, mas há três versões, uma restrita e duas minutas. Qual ação é adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "enviar as três.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "escolher a maior.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "confirmar a versão emitida, verificar autorização de acesso e disponibilizar pelo canal previsto com registro da entrega.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "remover a restrição.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar a minuta mais recente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Versão, acesso e canal precisam ser resolvidos conjuntamente.",
+        "topic_tags": [
+          "Localização e disponibilização de documentos e informações para os setores solicitantes"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      }
+    ]
+  }
+}
