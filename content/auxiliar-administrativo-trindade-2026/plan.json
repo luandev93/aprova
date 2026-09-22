@@ -11,7 +11,7 @@
     ],
     "scope": "Edital oficial reconferido na versão atualizada de 17/09/2026; matriz de 59 tópicos preservada. Corpus IGEDUC de calibração: 13 cadernos administrativos, 800 questões e 13 gabaritos."
   },
-  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PORTUGUES_240_INFORMATICA_180_COMPLETOS_BRUTOS",
+  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PORTUGUES_240_INFORMATICA_180_CP_110_DE_480",
   "minimum_validated_questions": 1000,
   "production_target": 1200,
   "subjects": [
@@ -371,8 +371,8 @@
         {
           "key": "AUX-CP-01",
           "official_title": "Atendimento ao público e orientação aos usuários dos serviços administrativos",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "30_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 30,
           "official_evidence_refs": [
@@ -380,41 +380,49 @@
             "AESGA Garanhuns/PE 2025 Q41",
             "Calumbi/PE 2025 Q36",
             "Craíbas/AL 2025 Q40"
-          ]
+          ],
+          "produced_questions": 30,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-CP-02",
           "official_title": "Recebimento, conferência e organização de documentos",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "28_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 28,
           "official_evidence_refs": [
             "Pão de Açúcar/AL 2026 Q25"
-          ]
+          ],
+          "produced_questions": 28,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-CP-03",
           "official_title": "Protocolo, registro e encaminhamento de documentos e processos",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "30_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 30,
           "official_evidence_refs": [
             "AESGA Garanhuns/PE 2025 Q41",
             "Craíbas/AL 2025 Q39"
-          ]
+          ],
+          "produced_questions": 30,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-CP-04",
           "official_title": "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "22_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 22,
           "official_evidence_refs": [
             "São José do Campestre/RN 2025 Q29"
-          ]
+          ],
+          "produced_questions": 22,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-CP-05",
@@ -806,8 +814,8 @@
     "documentary_phase_status": "CONCLUIDA",
     "direct_igeduc_topic_evidence": 58,
     "adjacent_igeduc_topic_evidence": 1,
-    "total_questions_produced": 470,
-    "course_staging_questions_produced": 420,
+    "total_questions_produced": 580,
+    "course_staging_questions_produced": 530,
     "locally_audited_topic_lessons": 3,
     "portuguese_planned_questions": 240,
     "portuguese_questions_produced": 240,
@@ -816,7 +824,7 @@
     "informatics_planned_questions": 180,
     "informatics_questions_produced": 180,
     "informatics_topics_with_lesson": 15,
-    "total_topics_with_lesson_draft": 24,
+    "total_topics_with_lesson_draft": 28,
     "senior_editorial_gate_status": "ATIVO",
     "senior_gate_new_informatics_topics_structurally_audited": 3,
     "informatics_topics_structurally_complete": 15,
@@ -832,6 +840,22 @@
       "FACIL": 52,
       "MEDIO": 70,
       "DIFICIL": 58
+    },
+    "professional_planned_questions": 480,
+    "professional_questions_produced": 110,
+    "professional_topics_with_lesson": 4,
+    "senior_gate_professional_questions_structurally_audited": 110,
+    "professional_answer_distribution": {
+      "A": 23,
+      "B": 23,
+      "C": 22,
+      "D": 21,
+      "E": 21
+    },
+    "professional_difficulty_distribution": {
+      "FACIL": 33,
+      "MEDIO": 43,
+      "DIFICIL": 34
     }
   },
   "allocation_basis": {
