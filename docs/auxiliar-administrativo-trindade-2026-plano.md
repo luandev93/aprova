@@ -17,7 +17,7 @@ O usuário autorizou planejamento, execução editorial, desenvolvimento e escri
 - Edital vigente reconferido na página oficial do IGEDUC e na versão atualizada em 17/09/2026: 4 disciplinas e 59 tópicos oficiais (9 + 15 + 20 + 15), sem alteração da matriz. A primeira retificação alterou a distribuição de vagas de Auxiliar Administrativo para 19 AC + 2 PCD (21 no total).
 - Código do CLI e implementação do importador v3 inspecionados. Existem riscos específicos descritos abaixo.
 - Inventário integral do banco de produção: PENDENTE. O GitHub/staging já foi inventariado, mas não prova que o acervo em produção é idêntico.
-- Questões produzidas nesta frente: 40, todas no lote de calibração e ainda PENDENTE. Questões validadas: 0. Aulas concluídas: 0.
+- Questões produzidas nesta frente: **290** = 50 de calibração + **240 questões tópicas de Português**. Todas permanecem PENDENTE; questões globalmente validadas: **0/1.000**. As 9 unidades de Português possuem aula e meta bruta atingida, mas ainda não contam como aulas globalmente concluídas.
 - Migration, importação, publicação e deploy: NÃO EXECUTADOS.
 
 ## Progresso verificável
@@ -34,7 +34,7 @@ Etapas de acompanhamento, com peso igual apenas como checklist (não como estima
 9. [ ] Aprovar ensaio transacional e pacote de implantação.
 10. [ ] Implantar após autorização e confirmar funcionamento.
 
-Checklist estrutural: 4 etapas concluídas; Fase 1 concluída para produção editorial, Fase 2 permanece aberta no baseline real de produção e Fase 3 está em calibração. Banco validado: 0/1.000 mínimo. Produzidas em calibração: 40 PENDENTE. Cobertura didática: 0/59 tópicos.
+Checklist estrutural: 4 etapas concluídas; Fase 1 concluída para produção editorial, Fase 2 permanece aberta no baseline real de produção, Fase 3 possui calibração de 50 questões e a Fase 4 já completou a produção bruta de Português. Banco validado: 0/1.000 mínimo. Produzidas: 290 PENDENTE. Cobertura com aula produzida: **9/59 tópicos**; cobertura globalmente concluída continua 0/59 até auditoria final.
 Atualizar este arquivo e os relatórios a cada lote/commit; registrar produzido, revisado, bloqueado e aprovado separadamente. Não apresentar 30% do checklist como 30% do curso pronto.
 
 ## Matriz e metas
@@ -303,3 +303,70 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - produção acumulada da frente: **156 questões** = 50 de calibração + 106 em quatro tópicos de Português;
 - questões globalmente validadas: **0/1.000**;
 - PostgreSQL de produção, migrations, importação, publicação e deploy: **não tocados**.
+
+
+### Lote F4.5 — AUX-POR-05 Concordância nominal
+- aula produzida e meta bruta atingida: **26/26 questões**;
+- calibração direta: AESGA Garanhuns/PE 2025 Q5 e Parnamirim/PE 2025 Q6/Q8;
+- dificuldade: **8 fácil / 10 média / 8 difícil**;
+- gabarito: **A5/B5/C6/D5/E5**;
+- 26/26 com cinco alternativas distintas e exatamente uma correta;
+- enunciados internos repetidos detectados na primeira passagem: 2; **corrigidos para 0** antes do fechamento;
+- status: **RASCUNHO_COMPLETO_PENDENTE_AUDITORIA**;
+- produção acumulada: **182 questões**; validadas globalmente: 0;
+- relatório: `docs/auxiliar-administrativo-trindade-2026-auditoria-aux-por-05.md`;
+- produção não tocada.
+
+### Lote F4.6 — AUX-POR-06 Concordância verbal
+- aula produzida e meta bruta atingida: **28/28 questões**;
+- calibração direta: Parnamirim/PE 2025 Q6/Q8;
+- dificuldade: **8 fácil / 12 média / 8 difícil**;
+- gabarito: **A6/B6/C6/D5/E5**;
+- 28/28 com cinco alternativas distintas e exatamente uma correta;
+- enunciados genéricos repetidos foram retificados: **0 duplicatas internas ao final**;
+- status: **RASCUNHO_COMPLETO_PENDENTE_AUDITORIA**;
+- produção acumulada: **210 questões**; validadas globalmente: 0;
+- relatório: `docs/auxiliar-administrativo-trindade-2026-auditoria-aux-por-06.md`;
+- produção não tocada.
+
+### Lote F4.7 — AUX-POR-07 Emprego da crase
+- aula produzida e meta bruta atingida: **28/28 questões**;
+- calibração direta: AESGA Garanhuns/PE 2025 Q7 e Belo Jardim/PE 2023 Q91;
+- dificuldade: **8 fácil / 12 média / 8 difícil**;
+- gabarito: **A5/B6/C6/D5/E6**;
+- 28/28 com cinco alternativas distintas e uma correta;
+- prompt duplicado e distrator quase repetido foram retificados antes do fechamento;
+- status: **RASCUNHO_COMPLETO_PENDENTE_AUDITORIA**;
+- produção acumulada: **238 questões**; validadas globalmente: 0;
+- relatório: `docs/auxiliar-administrativo-trindade-2026-auditoria-aux-por-07.md`;
+- produção não tocada.
+
+### Lote F4.8 — AUX-POR-08 Ortografia oficial
+- aula produzida e meta bruta atingida: **28/28 questões**;
+- calibração direta: AESGA Garanhuns/PE 2025 Q8 e Belo Jardim/PE 2023 Q95/Q97;
+- dificuldade: **8 fácil / 12 média / 8 difícil**;
+- gabarito: **A6/B6/C6/D5/E5**;
+- 28/28 com cinco alternativas e uma correta;
+- alternativas repetidas em duas questões e prompts genéricos repetidos foram corrigidos antes do fechamento;
+- status: **RASCUNHO_COMPLETO_PENDENTE_AUDITORIA**;
+- produção acumulada: **266 questões**; validadas globalmente: 0;
+- relatório: `docs/auxiliar-administrativo-trindade-2026-auditoria-aux-por-08.md`;
+- produção não tocada.
+
+### Lote F4.9 — AUX-POR-09 Pontuação
+- aula produzida e meta bruta atingida: **24/24 questões**;
+- calibração direta: AESGA Garanhuns/PE 2025 Q1 e Belo Jardim/PE 2023 Q96;
+- dificuldade: **7 fácil / 10 média / 7 difícil**;
+- gabarito: **A5/B5/C5/D5/E4**;
+- 24/24 com cinco alternativas distintas, uma correta e 0 enunciados duplicados;
+- status: **RASCUNHO_COMPLETO_PENDENTE_AUDITORIA**;
+- produção acumulada: **290 questões** = 50 calibração + **240 Português**;
+- relatório: `docs/auxiliar-administrativo-trindade-2026-auditoria-aux-por-09.md`;
+- produção não tocada.
+
+### Marco F4-POR — Português bruto completo
+- **9/9 tópicos** possuem aula;
+- **240/240 questões tópicas** planejadas foram produzidas;
+- somatório das questões tópicas: 18 + 42 + 22 + 24 + 26 + 28 + 28 + 28 + 24 = **240**;
+- todas continuam `PENDENTE`; nenhuma foi promovida a VALIDADA sem baseline real de produção;
+- banco de produção, migrations, importação, publicação e deploy: **zero alterações**.
