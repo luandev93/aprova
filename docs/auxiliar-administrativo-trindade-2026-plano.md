@@ -17,7 +17,7 @@ O usuário autorizou planejamento, execução editorial, desenvolvimento e escri
 - Edital vigente reconferido na página oficial do IGEDUC e na versão atualizada em 17/09/2026: 4 disciplinas e 59 tópicos oficiais (9 + 15 + 20 + 15), sem alteração da matriz. A primeira retificação alterou a distribuição de vagas de Auxiliar Administrativo para 19 AC + 2 PCD (21 no total).
 - Código do CLI e implementação do importador v3 inspecionados. Existem riscos específicos descritos abaixo.
 - Inventário integral do banco de produção: PENDENTE. O GitHub/staging já foi inventariado, mas não prova que o acervo em produção é idêntico.
-- Questões produzidas nesta frente: **470** = 50 de calibração + **240 de Português** + **180 de Informática**. Todas permanecem PENDENTE; questões globalmente validadas: **0/1.000**. Há **24/59 tópicos com aula em rascunho**: Português 9/9 e Informática 15/15.
+- Questões produzidas nesta frente: **580** = 50 de calibração + **240 de Português** + **180 de Informática** + **110 de Conhecimentos Profissionais**. Todas permanecem PENDENTE; questões globalmente validadas: **0/1.000**. Há **28/59 tópicos com aula em rascunho**.
 - Migration, importação, publicação e deploy: NÃO EXECUTADOS.
 
 ## Progresso verificável
@@ -34,7 +34,7 @@ Etapas de acompanhamento, com peso igual apenas como checklist (não como estima
 9. [ ] Aprovar ensaio transacional e pacote de implantação.
 10. [ ] Implantar após autorização e confirmar funcionamento.
 
-Checklist estrutural: 4 etapas concluídas; Fase 1 concluída para produção editorial, Fase 2 permanece aberta no baseline real de produção, Fase 3 possui calibração de 50 questões e a Fase 4 concluiu a produção bruta de Português e Informática. Banco validado: 0/1.000 mínimo. Produzidas: **470 PENDENTE**. Cobertura com aula produzida: **24/59 tópicos**; cobertura globalmente concluída continua 0/59 até auditoria final.
+Checklist estrutural: 4 etapas concluídas; Fase 1 concluída para produção editorial, Fase 2 permanece aberta no baseline real de produção, Fase 3 possui calibração de 50 questões e a Fase 4 concluiu Português e Informática e avançou Conhecimentos Profissionais para **110/480**. Banco validado: 0/1.000 mínimo. Produzidas: **580 PENDENTE**. Cobertura com aula produzida: **28/59 tópicos**; cobertura globalmente concluída continua 0/59 até auditoria final.
 Atualizar este arquivo e os relatórios a cada lote/commit; registrar produzido, revisado, bloqueado e aprovado separadamente. Não apresentar 30% do checklist como 30% do curso pronto.
 
 ## Matriz e metas
@@ -423,4 +423,17 @@ Produção acumulada: **324 questões** = 50 calibração + 240 Português + 34 
 - aulas em rascunho: **24/59 tópicos**;
 - globalmente validadas: **0/1.000**;
 - próximo bloco editorial: **Conhecimentos Profissionais — 20 tópicos / meta bruta 480 questões**;
+- PostgreSQL de produção, migrations, importação, publicação e deploy: **não executados**.
+
+
+### Lotes F4.13–F4.16 — início de Conhecimentos Profissionais
+- AUX-CP-01 Atendimento ao público: **30/30**, dificuldade 9/12/9, gabarito **6 por letra**;
+- AUX-CP-02 Recebimento/conferência/organização documental: **28/28**, dificuldade 8/11/9, gabarito **A6/B6/C6/D5/E5**;
+- AUX-CP-03 Protocolo/registro/encaminhamento: **30/30**, dificuldade 9/12/9, gabarito **6 por letra**;
+- AUX-CP-04 Formulários/requerimentos/documentos administrativos: **22/22**, dificuldade 7/8/7, gabarito **A5/B5/C4/D4/E4**;
+- total do bloco: **110 questões / 550 alternativas**, todas estruturais válidas e com 0 prompts duplicados entre os quatro tópicos;
+- gabarito agregado do bloco: **A23/B23/C22/D21/E21** (18%–21% por letra);
+- total da frente: **580 questões PENDENTE** = 50 calibração + 530 tópicas;
+- aulas em rascunho: **28/59 tópicos**;
+- próximo tópico: **AUX-CP-05 Organização e arquivamento de documentos físicos e digitais — meta 30**;
 - PostgreSQL de produção, migrations, importação, publicação e deploy: **não executados**.
