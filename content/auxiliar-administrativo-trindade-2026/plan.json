@@ -9,9 +9,9 @@
       50,
       68
     ],
-    "scope": "Arquivo fornecido; retificações posteriores ainda precisam ser verificadas"
+    "scope": "Edital fornecido + página oficial IGEDUC e versão consolidada atualizada em 17/09/2026; matriz de 59 tópicos reconfirmada."
   },
-  "status": "MATRIZ_EXTRAIDA_DISTRIBUICAO_PROVISORIA",
+  "status": "FASES_1_E_2_EM_ANDAMENTO_CALIBRACAO_001_PENDENTE",
   "minimum_validated_questions": 1000,
   "production_target": 1200,
   "subjects": [
@@ -519,5 +519,33 @@
         }
       ]
     }
-  ]
+  ],
+  "execution_status": {
+    "updated_at": "2026-09-22",
+    "corpus_igeduc": {
+      "cadernos_administrativos": 7,
+      "historical_questions": 450,
+      "gabaritos": 7,
+      "status": "EM_ANDAMENTO"
+    },
+    "github_inventory": {
+      "main_manifest_questions": 7063,
+      "challenge_questions": 1116,
+      "status": "CONCLUIDO_NO_ESCOPO_VERSIONADO"
+    },
+    "production_inventory": {
+      "status": "PENDENTE_EXPORTACAO_READ_ONLY"
+    },
+    "calibration_001": {
+      "produced": 40,
+      "pending": 40,
+      "validated": 0,
+      "blocked": 0,
+      "official_topic_keys_touched": 48,
+      "importable": false
+    },
+    "lessons_completed": 0,
+    "minimum_validated_questions": 1000,
+    "production_database_changed": false
+  }
 }
