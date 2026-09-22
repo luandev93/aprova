@@ -11,7 +11,7 @@
     ],
     "scope": "Edital oficial reconferido na versão atualizada de 17/09/2026; matriz de 59 tópicos preservada. Corpus IGEDUC de calibração: 13 cadernos administrativos, 800 questões e 13 gabaritos."
   },
-  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PORTUGUES_240_INFORMATICA_180_CP_210_DE_480",
+  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PORTUGUES_240_INFORMATICA_180_CP_296_DE_480",
   "minimum_validated_questions": 1000,
   "production_target": 1200,
   "subjects": [
@@ -479,49 +479,57 @@
         {
           "key": "AUX-CP-09",
           "official_title": "Elaboração de ofícios, memorandos, declarações e comunicações internas",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "26_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 26,
           "official_evidence_refs": [
             "Belo Jardim/PE 2023 Q4/Q30/Q31/Q35/Q37",
             "Araripina/PE 2024 Q7",
             "Craíbas/AL 2025 Q38"
-          ]
+          ],
+          "produced_questions": 26,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-CP-10",
           "official_title": "Atualização de cadastros e registros em sistemas informatizados",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "20_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 20,
           "official_evidence_refs": [
             "Pão de Açúcar/AL 2026 Q23",
             "CRMV-BA 2025 Q24"
-          ]
+          ],
+          "produced_questions": 20,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-CP-11",
           "official_title": "Consulta e lançamento de informações em sistemas administrativos",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "20_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 20,
           "official_evidence_refs": [
             "CRMV-BA 2025 Q22"
-          ]
+          ],
+          "produced_questions": 20,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-CP-12",
           "official_title": "Organização de agendas, reuniões e compromissos do setor",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "20_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 20,
           "official_evidence_refs": [
             "Belo Jardim/PE 2023 Q15/Q33/Q36/Q40/Q63/Q76"
-          ]
+          ],
+          "produced_questions": 20,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-CP-13",
@@ -822,8 +830,8 @@
     "documentary_phase_status": "CONCLUIDA",
     "direct_igeduc_topic_evidence": 58,
     "adjacent_igeduc_topic_evidence": 1,
-    "total_questions_produced": 680,
-    "course_staging_questions_produced": 630,
+    "total_questions_produced": 766,
+    "course_staging_questions_produced": 716,
     "locally_audited_topic_lessons": 3,
     "portuguese_planned_questions": 240,
     "portuguese_questions_produced": 240,
@@ -832,7 +840,7 @@
     "informatics_planned_questions": 180,
     "informatics_questions_produced": 180,
     "informatics_topics_with_lesson": 15,
-    "total_topics_with_lesson_draft": 32,
+    "total_topics_with_lesson_draft": 36,
     "senior_editorial_gate_status": "ATIVO",
     "senior_gate_new_informatics_topics_structurally_audited": 3,
     "informatics_topics_structurally_complete": 15,
@@ -850,22 +858,23 @@
       "DIFICIL": 58
     },
     "professional_planned_questions": 480,
-    "professional_questions_produced": 210,
-    "professional_topics_with_lesson": 8,
-    "senior_gate_professional_questions_structurally_audited": 210,
+    "professional_questions_produced": 296,
+    "professional_topics_with_lesson": 12,
+    "senior_gate_professional_questions_structurally_audited": 296,
     "professional_answer_distribution": {
-      "A": 44,
-      "B": 43,
-      "C": 42,
-      "D": 41,
-      "E": 40
+      "A": 61,
+      "B": 60,
+      "C": 59,
+      "D": 59,
+      "E": 57
     },
     "professional_difficulty_distribution": {
-      "FACIL": 64,
-      "MEDIO": 83,
-      "DIFICIL": 63
+      "FACIL": 90,
+      "MEDIO": 119,
+      "DIFICIL": 87
     },
-    "professional_exact_duplicate_statements_across_completed_topics": 0
+    "professional_exact_duplicate_statements_across_completed_topics": 0,
+    "professional_topics_structurally_complete": 12
   },
   "allocation_basis": {
     "version": "v1",
