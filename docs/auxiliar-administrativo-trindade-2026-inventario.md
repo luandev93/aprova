@@ -126,7 +126,8 @@ Testes adicionados:
 - `89fa39cf4b8814d6799fa76b186952f7af34dd4e`: reutilização segura de fonte identificada e colisão divergente;
 - `2e9d0613a320bc973c9d317f2d616b9312ec8783`: fonte autoral compartilhada não pode ter metadados antigos sobrescritos por notas novas;
 - verificação de rollback do curso novo;
-- verificação de que os metadados antigos permanecem intactos.
+- verificação de que os metadados antigos permanecem intactos;
+- `cdac63ef55123848843395558fc25ee4f17d916f`: slug já existente sem `--replace` deve falhar preservando a árvore anterior; módulo inexistente deve abortar sem criar curso.
 
 Status dos testes: **versionados, ainda não executados em PostgreSQL isolado nesta sessão**. Não contabilizar como aprovados até execução real.
 
