@@ -689,23 +689,23 @@
         "options": [
           {
             "position": 1,
-            "body": "concluir a conferência de parte do material não exige que toda a digitalização esteja concluída.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "a digitalização foi concluída, embora o texto diga o contrário.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "nenhum documento havia sido digitalizado.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "conferir e digitalizar são exatamente a mesma ação.",
             "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "concluir a conferência de parte do material não exige que toda a digitalização esteja concluída.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -853,28 +853,28 @@
         "options": [
           {
             "position": 1,
-            "body": "o setor passou a solicitar essa informação no preenchimento.",
-            "is_correct": true
-          },
-          {
-            "position": 2,
             "body": "o campo deixou de existir imediatamente após ser criado.",
             "is_correct": false
           },
           {
-            "position": 3,
+            "position": 2,
             "body": "a informação de contato tornou-se proibida pelo próprio formulário.",
             "is_correct": false
           },
           {
-            "position": 4,
+            "position": 3,
             "body": "nenhum usuário poderia preencher o novo campo.",
             "is_correct": false
           },
           {
-            "position": 5,
+            "position": 4,
             "body": "a atualização eliminou o formulário.",
             "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o setor passou a solicitar essa informação no preenchimento.",
+            "is_correct": true
           }
         ],
         "explanation": "A criação de campo obrigatório é coerente com a solicitação daquela informação durante o preenchimento.",
