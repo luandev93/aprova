@@ -227,3 +227,11 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - auditoria registrada em `docs/auxiliar-administrativo-trindade-2026-calibracao-001-auditoria.md`;
 - lote não importável e não contabilizado como questão validada globalmente;
 - produção: não alterada.
+
+
+### Lote F1.4 — fechamento do gate documental
+- cobertura documental da matriz: 58/59 tópicos com evidência direta IGEDUC e 1/59 com evidência adjacente declarada (`AUX-CP-14`);
+- nenhum tópico ficou sem rastreabilidade de corpus;
+- fontes normativas e técnicas primárias registradas;
+- Fase 1 passa a **CONCLUÍDA como gate**, sem impedir expansão futura do corpus;
+- nenhuma produção foi tocada para concluir esse marco.
