@@ -191,3 +191,11 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - relatório: `docs/auxiliar-administrativo-trindade-2026-calibracao-001.md`;
 - **validadas: 0** — produção em escala continua bloqueada até revisão deste lote;
 - banco de produção: não acessado nem alterado; migration/importação/publicação/deploy: não executados.
+
+
+### Lote F1.3 — evidência por tópico
+- referências históricas explicitamente documentadas foram transpostas para `plan.json`;
+- 37/59 tópicos possuem ao menos uma evidência IGEDUC registrada;
+- 22/59 permanecem sem referência direta documentada e continuam `PENDENTE`;
+- nenhum tópico pendente foi rotulado como raro ou irrelevante;
+- o próximo incremento do corpus deve priorizar exatamente essas 22 lacunas, usando Assistente/Agente/Auxiliar Administrativo de nível médio.
