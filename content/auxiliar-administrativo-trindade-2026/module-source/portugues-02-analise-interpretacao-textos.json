@@ -1,0 +1,890 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic_key": "AUX-POR-02",
+    "topic": "Análise e interpretação de textos",
+    "position": 2,
+    "source_section": "Edital Trindade/PE 2026 — Língua Portuguesa",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 42,
+    "produced_in_this_file": 21
+  },
+  "lesson": {
+    "title": "Aula 02 — Análise e interpretação de textos",
+    "objective": "Identificar informações explícitas, inferências válidas, ideia central, finalidade, relações lógicas e limites do que o texto permite concluir.",
+    "status": "EM_PRODUCAO_LOTE_1",
+    "content_markdown": "# Aula 02 — Análise e interpretação de textos\n\n## 1. O que a banca cobra\nInterpretar não é “dar opinião” sobre o texto. É responder com base no que foi **dito** e no que pode ser **inferido com segurança**.\n\nA IGEDUC costuma explorar textos curtos, situações funcionais, relações lógicas, retomadas, finalidade, regra/exceção e conclusões que extrapolam o conteúdo.\n\n## 2. Informação explícita\nÉ aquela que aparece diretamente no texto. Procure marcadores de tempo, causa, quantidade, ordem e condição.\n\nExemplo: “O documento será enviado após a conferência.”  \nConclusão segura: a conferência antecede o envio.\n\n## 3. Inferência\nInferir é concluir algo que decorre das informações apresentadas sem inventar fatos.\n\nUma inferência forte:\n- usa dados do texto;\n- não amplia além do necessário;\n- evita palavras absolutas quando o texto não é absoluto.\n\nDesconfie de alternativas com “sempre”, “nunca”, “todos”, “somente” quando o texto usa “alguns”, “pode”, “em regra” ou admite exceção.\n\n## 4. Ideia central\nA ideia central resume o ponto principal sem se prender a detalhe secundário.\n\nPergunte:\n- qual problema ou mudança o texto apresenta?\n- qual resultado ou conclusão recebe maior destaque?\n- quais informações são apoio e quais são núcleo?\n\n## 5. Finalidade\nTextos administrativos podem informar, orientar, solicitar, registrar, advertir, justificar ou comunicar mudança.\n\nA finalidade deve ser extraída do texto, não da preferência do leitor.\n\n## 6. Relações lógicas\nConectivos orientam a interpretação:\n- **porque**: causa/explicação;\n- **portanto, logo**: conclusão;\n- **embora, apesar de**: concessão;\n- **mas, porém, contudo**: oposição;\n- **se**: condição;\n- **para que, a fim de**: finalidade.\n\n## 7. Referenciação\nPronomes e expressões como “essa medida”, “esse procedimento”, “tal situação” retomam termos anteriores. Identifique o referente compatível em gênero, número e sentido.\n\n## 8. Regra e exceção\nQuando o texto diz “em regra”, “salvo”, “exceto” ou “desde que”, a alternativa correta deve preservar a exceção. Transformar uma regra relativa em absoluta é uma armadilha frequente.\n\n## 9. Dados e percentuais\nNão conclua além dos números fornecidos.\n- aumento de um subconjunto não informa, sozinho, a variação do total;\n- “80% concluídos” não significa “20% cancelados” se o texto apenas diz “pendentes”;\n- coincidência temporal não prova causalidade exclusiva.\n\n## 10. Técnica de prova\n1. Leia o comando antes das alternativas.\n2. Marque palavras de restrição: apenas, todos, nunca, pode, em regra.\n3. Volte ao trecho exato que sustenta a resposta.\n4. Elimine alternativas que contradizem o texto.\n5. Elimine extrapolações sem apoio.\n6. Entre duas opções próximas, prefira a que exige menos suposições.",
+    "question_pool_policy": {
+      "target": 42,
+      "current_batch": 21,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-POR-INTERP-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “A secretaria passou a receber requerimentos também por meio digital. A mudança reduziu as filas presenciais, mas o atendimento no balcão foi mantido para quem precisa de apoio.” A ideia central do trecho é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o atendimento presencial foi encerrado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "o meio digital aumentou as filas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "todos os usuários passaram a usar exclusivamente o meio digital.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o balcão passou a atender apenas servidores.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a digitalização ampliou o canal de recebimento sem eliminar o apoio presencial.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O trecho destaca a ampliação dos canais: houve redução de filas com o meio digital, mas o atendimento presencial foi preservado.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — texto curto com conclusão objetiva"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O relatório registrou queda no número de documentos devolvidos por falta de assinatura após a inclusão de um aviso no formulário.” É possível inferir que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o aviso eliminou todos os erros de preenchimento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "o aviso pode ter contribuído para reduzir devoluções relacionadas à falta de assinatura.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "o formulário deixou de exigir assinatura.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "as devoluções aumentaram depois da mudança.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o relatório não permite qualquer relação entre o aviso e o resultado observado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A redução ocorreu após a inclusão do aviso, o que permite inferir contribuição provável, sem afirmar causalidade absoluta ou eliminação total dos erros.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — inferência a partir de pequena situação"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “Embora o sistema tenha ficado indisponível por trinta minutos, os atendimentos agendados foram concluídos no mesmo dia.” O conectivo “Embora” estabelece relação de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "causa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "conclusão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "explicação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "concessão.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "finalidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Embora” introduz uma ideia concessiva: reconhece um fato que poderia dificultar o resultado, mas que não impediu a conclusão dos atendimentos.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Abreu e Lima 2024 — relação lógica em proposição"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “O setor recebeu 80 solicitações na segunda-feira e 60 na terça. Na quarta-feira, recebeu menos solicitações que na segunda e mais que na terça.” Qual afirmação é necessariamente verdadeira?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Na quarta-feira, o setor recebeu entre 61 e 79 solicitações, se os números forem inteiros.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Na quarta-feira, foram recebidas exatamente 70 solicitações.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A soma de terça e quarta foi menor que 100.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Quarta-feira teve o maior volume dos três dias.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não é possível afirmar que quarta-feira superou terça-feira.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Se a quantidade é inteira e ficou acima de 60 e abaixo de 80, ela necessariamente está entre 61 e 79. O valor exato não é informado.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — interpretação de informação quantitativa em texto curto"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O manual recomenda conferir os anexos antes do protocolo. Essa etapa evita que o processo siga incompleto.” A expressão “Essa etapa” retoma:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o manual.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "o processo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a conferência dos anexos antes do protocolo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "a recomendação de arquivar o processo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o envio do processo incompleto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O demonstrativo “Essa” retoma a ação mencionada imediatamente antes: conferir os anexos antes do protocolo.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — retomada referencial"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “A chefia informou que o atendimento será encerrado às 16h na sexta-feira por causa de manutenção elétrica.” A finalidade principal do comunicado é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "informar mudança temporária no horário de atendimento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "convencer o público a não utilizar o serviço.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "avaliar a qualidade da manutenção elétrica.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "criticar a empresa responsável pela energia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "descrever a rotina semanal completa do setor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O trecho tem finalidade informativa: comunica uma alteração temporária no horário e apresenta seu motivo.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — identificação de finalidade textual"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “Dos 200 processos analisados, 160 foram concluídos sem pendência. Entre os demais, parte aguardava documento do interessado e parte dependia de manifestação de outro setor.” Assinale a conclusão que o texto NÃO permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "40 processos não foram concluídos sem pendência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "havia processos dependentes de documento do interessado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "todos os 40 processos pendentes aguardavam exclusivamente documento do interessado.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "havia processos dependentes de manifestação de outro setor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "80% dos processos foram concluídos sem pendência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O texto divide os 40 restantes em pelo menos dois grupos. Não permite afirmar que todos aguardavam exclusivamente documento do interessado.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — extrapolação indevida e leitura de proporção"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O arquivo físico continuará sendo consultado durante a digitalização. Depois que cada lote for conferido, os documentos digitais passarão a ser a principal referência de busca.” De acordo com o texto:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o arquivo físico foi descartado antes da conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a consulta aos documentos digitais só ocorrerá após a eliminação de todos os físicos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a digitalização impede qualquer consulta durante o processo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "há uma transição em etapas, com conferência antes de priorizar a busca digital.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "o texto determina que documentos físicos e digitais nunca coexistam.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O trecho descreve coexistência temporária e mudança gradual: consulta física durante a digitalização e prioridade digital após conferência de cada lote.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 — processo administrativo descrito em etapas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “A servidora explicou o procedimento com calma e confirmou se o usuário havia compreendido as etapas.” O comportamento descrito valoriza principalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a redução do número de servidores.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a clareza e a verificação da compreensão na comunicação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "o sigilo de todos os procedimentos administrativos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a substituição do atendimento presencial por mensagens automáticas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a eliminação de etapas do procedimento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O foco está em explicar com clareza e confirmar a compreensão do usuário; o texto não trata de redução de pessoal ou eliminação de etapas.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — interpretação em contexto de atendimento"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “O setor pretende reduzir o tempo médio de resposta sem diminuir a conferência dos documentos.” A partir dessa frase, é correto afirmar que o objetivo é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "eliminar a conferência para acelerar o fluxo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "reduzir o número de solicitações recebidas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ganhar agilidade preservando uma etapa de controle.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "substituir todos os documentos por declarações verbais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aumentar o tempo gasto em cada resposta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O texto apresenta dois objetivos simultâneos: diminuir o tempo de resposta e preservar a conferência documental.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — leitura de condição e objetivo em frase administrativa"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “A reunião foi remarcada para terça-feira porque dois relatórios ainda não estavam concluídos.” O motivo da remarcação foi:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a ausência de espaço físico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "o excesso de participantes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "uma falha no sistema de e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a mudança definitiva do calendário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a falta de conclusão de dois relatórios.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A causa aparece expressamente após “porque”: dois relatórios ainda não estavam concluídos.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — identificação de informação explícita"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O atendimento por telefone é adequado para orientações gerais. Solicitações que exigem assinatura ou anexos devem seguir o canal indicado no portal.” Assinale a interpretação correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Toda solicitação deve ser resolvida por telefone.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O telefone atende orientações gerais, mas algumas demandas exigem outro canal.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "O portal não recebe anexos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Assinaturas são proibidas nos procedimentos do órgão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O atendimento telefônico foi substituído integralmente pelo portal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O texto diferencia finalidades dos canais: telefone para orientações gerais e canal específico para solicitações que exigem assinatura ou anexos.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 — distinção de procedimentos por contexto"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “A redução das pendências coincidiu com a adoção de uma lista de conferência. O relatório, porém, não avaliou outros fatores que também poderiam ter influenciado o resultado.” Qual conclusão é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "body": "A lista pode estar associada à redução, mas o texto não prova que foi a única causa.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A lista foi certamente a única causa da redução.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O relatório comprova que fatores externos não tiveram influência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A redução ocorreu antes da adoção da lista.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não houve redução de pendências.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O texto registra coincidência temporal e admite fatores não avaliados. A inferência prudente é de associação possível, não causalidade exclusiva.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — cuidado com inferência causal"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O aviso foi publicado no site e afixado na recepção, de modo que usuários presenciais e remotos tivessem acesso à mesma informação.” A expressão “de modo que” introduz ideia de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "oposição.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "causa anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "comparação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "finalidade/resultado pretendido.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "condição impossível.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "No contexto, a publicação em dois canais foi feita com a finalidade de alcançar usuários presenciais e remotos.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Abreu e Lima 2024 — relação semântica entre segmentos"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “Nenhum documento será encaminhado antes da conferência dos campos obrigatórios.” De acordo com a frase:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a conferência ocorre depois do encaminhamento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "todos os documentos são encaminhados sem conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a conferência dos campos obrigatórios deve ocorrer antes do encaminhamento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "apenas documentos incompletos são conferidos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a conferência é opcional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A ordem é explícita: primeiro conferem-se os campos obrigatórios; depois o documento pode ser encaminhado.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Tuparetama/PE 2024 — julgamento direto de ordem procedural"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “O setor registrou aumento de 25% nas solicitações digitais, enquanto o volume presencial permaneceu estável.” Assinale a alternativa compatível com o trecho.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Houve crescimento no canal digital e ausência de variação informada no presencial.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O atendimento presencial caiu 25%.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os dois canais cresceram exatamente 25%.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O canal digital permaneceu estável.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O texto informa que o total geral necessariamente cresceu 25%.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O único crescimento quantificado é no canal digital. O presencial permaneceu estável; o texto não permite concluir a variação exata do total geral.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — leitura de dado percentual sem extrapolação"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “A chefia pediu que os relatórios fossem enviados até quinta-feira. Os documentos recebidos depois desse prazo seriam analisados apenas no ciclo seguinte, salvo situação excepcional devidamente justificada.” Um relatório entregue na sexta-feira:",
+        "options": [
+          {
+            "position": 1,
+            "body": "será necessariamente descartado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "será analisado antes de todos os demais.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "em regra, seguirá para o ciclo seguinte, mas o texto admite exceção justificada.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "será considerado automaticamente entregue no prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não poderá ser recebido pelo setor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A regra é encaminhar ao ciclo seguinte; há, contudo, exceção expressa para situação excepcional devidamente justificada.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Garanhuns 2025 — regra e exceção em caso concreto"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “O servidor conferiu o número do processo antes de registrar a movimentação.” Qual ação ocorreu primeiro?",
+        "options": [
+          {
+            "position": 1,
+            "body": "a conferência do número do processo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "o registro da movimentação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "o arquivamento definitivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a assinatura da chefia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a digitalização dos anexos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A locução “antes de” estabelece explicitamente a ordem: conferência primeiro, registro depois.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim 2023 — compreensão literal de sequência"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Leia: “Apesar de o formulário ter sido simplificado, alguns usuários ainda solicitaram ajuda para preenchê-lo.” O trecho mostra que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a simplificação tornou o formulário mais complexo para todos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a simplificação não eliminou totalmente a necessidade de orientação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "nenhum usuário precisou de ajuda.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o formulário deixou de ser utilizado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a ajuda foi proibida após a simplificação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Apesar de” introduz contraste: houve simplificação, mas a necessidade de ajuda permaneceu para alguns usuários.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim 2025 — contraste e inferência controlada"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Leia: “A meta mensal era concluir 500 solicitações. Foram concluídas 480, das quais 30 pertenciam ao estoque pendente do mês anterior.” Qual afirmação é correta?",
+        "options": [
+          {
+            "position": 1,
+            "body": "A meta mensal foi superada em 10 solicitações.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Foram concluídas 500 solicitações do mês corrente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "As 480 conclusões referem-se exclusivamente a solicitações recebidas no próprio mês.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O total concluído ficou 20 abaixo da meta, e parte desse total veio do estoque anterior.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "O texto informa que apenas 450 solicitações foram concluídas no total.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O total concluído foi 480, portanto 20 abaixo da meta de 500. Dessas 480, 30 eram do estoque anterior.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — interpretação quantitativa com informação acessória"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-INTERP-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Leia: “Para evitar perda de prazo, o setor passou a revisar diariamente a lista de demandas pendentes.” A revisão diária tem como finalidade:",
+        "options": [
+          {
+            "position": 1,
+            "body": "reduzir o risco de perda de prazo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "aumentar o número de pendências.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "eliminar a necessidade de registrar demandas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substituir a definição de prioridades.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "impedir qualquer nova solicitação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A finalidade está expressa no início do período: evitar perda de prazo.",
+        "topic_tags": [
+          "Análise e interpretação de textos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 — finalidade de rotina administrativa"
+        ]
+      }
+    ]
+  }
+}
