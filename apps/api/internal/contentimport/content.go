@@ -436,6 +436,40 @@ func topicPriority(priority string) string {
 
 
 func resolveQuestionSource(ctx context.Context, tx pgx.Tx, s Source) (uuid.UUID, error) {
+	// The schema intentionally collapses authorial APROVA sources with no
+	// question_ref/source_url into one shared identity. Older manifests use
+	// per-question notes on that shared identity, which cannot be represented
+	// losslessly by the current unique index. Never let those notes overwrite
+	// metadata for thousands of existing questions: reuse the shared row as-is.
+	if s.SourceType == "INEDITA_APROVA_VALIDADA" &&
+		strings.TrimSpace(s.QuestionRef) == "" &&
+		strings.TrimSpace(s.SourceURL) == "" {
+		var sourceID uuid.UUID
+		err := tx.QueryRow(ctx, `
+			INSERT INTO question_sources (source_type)
+			VALUES ($1)
+			ON CONFLICT (source_type, (COALESCE(question_ref, '')), (COALESCE(source_url, '')))
+			DO NOTHING
+			RETURNING id
+		`, s.SourceType).Scan(&sourceID)
+		if err == nil {
+			return sourceID, nil
+		}
+		if !errors.Is(err, pgx.ErrNoRows) {
+			return uuid.Nil, fmt.Errorf("create shared authorial question source: %w", err)
+		}
+		if err := tx.QueryRow(ctx, `
+			SELECT id
+			FROM question_sources
+			WHERE source_type = $1
+			  AND COALESCE(question_ref, '') = ''
+			  AND COALESCE(source_url, '') = ''
+		`, s.SourceType).Scan(&sourceID); err != nil {
+			return uuid.Nil, fmt.Errorf("read shared authorial question source: %w", err)
+		}
+		return sourceID, nil
+	}
+
 	var sourceID uuid.UUID
 	err := tx.QueryRow(ctx, `
 		INSERT INTO question_sources
