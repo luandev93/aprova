@@ -1,0 +1,1567 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-03",
+    "topic": "Protocolo, registro e encaminhamento de documentos e processos",
+    "position": 3,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 30,
+    "produced_in_this_file": 30
+  },
+  "lesson": {
+    "title": "Aula 03 — Protocolo, registro e encaminhamento de documentos e processos",
+    "objective": "Registrar o ingresso e a movimentação de documentos e processos com identificação, temporalidade, destino e status confiáveis, garantindo rastreabilidade e informação correta ao usuário.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 03 — Protocolo, registro e encaminhamento\n\n## 1. Protocolo\nProtocolo é parte do controle de entrada e tramitação. O registro atribui referência que permite identificar e acompanhar o documento ou processo.\n\n## 2. Número de protocolo\nO e-ARQ Brasil define número de protocolo como código atribuído no registro, com objetivo de permitir identificação e controle da tramitação.\n\n## 3. Entrada\nO registro de entrada deve ocorrer conforme o procedimento institucional, com elementos como:\n- identificador;\n- data;\n- origem;\n- assunto;\n- unidade responsável.\n\n## 4. Encaminhamento\nO documento deve seguir para a unidade competente segundo assunto e fluxo.\n\n## 5. Movimentação\nCada deslocamento relevante precisa manter rastreabilidade:\n- origem;\n- destino;\n- data/hora;\n- situação;\n- evento/responsável, conforme o sistema.\n\n## 6. Status\nStatus deve refletir o estado real registrado. Não se deve informar etapa presumida como fato.\n\n## 7. Erro de destino\nEncaminhamento incorreto deve ser corrigido pelo procedimento adequado, preservando o histórico necessário.\n\n## 8. Duplicidade\nAntes de cancelar protocolo duplicado, confirme se documentos, anexos e movimentações são realmente equivalentes.\n\n## 9. Prazo\nData de entrada e movimentações apoiam o controle de prazo.\n\n## 10. Atendimento\nO número de protocolo permite localizar a demanda e fornecer informação confirmada ao interessado, observadas restrições de acesso.\n\n## 11. Protocolo não é deferimento\nNúmero de protocolo comprova/identifica o recebimento; não significa aprovação do pedido.\n\n## 12. Perfil IGEDUC\nGaranhuns/PE 2025 explora atendimento sobre andamento de processo e consequência de informação vaga. A produção APROVA transforma esse padrão em casos de rastreabilidade, destino, status e correção de fluxo.",
+    "primary_sources": [
+      {
+        "provider": "CONARQ",
+        "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "scope": "e-ARQ Brasil v2 — registro, número de protocolo, tramitação e gestão documental"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 30,
+      "current_batch": 30,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-PROT-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito de protocolo",
+        "statement": "No contexto administrativo, o protocolo contribui principalmente para:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar o recebimento e permitir identificação e acompanhamento de documentos/processos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "substituir todo conteúdo do documento por um número.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dispensar encaminhamento ao setor competente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "eliminar qualquer necessidade de arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "permitir movimentação sem registro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O protocolo registra a entrada e fornece elementos para identificar e acompanhar a tramitação.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "número de protocolo",
+        "statement": "A atribuição de número de protocolo tem como finalidade central:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "definir automaticamente o mérito do pedido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "identificar o documento/processo e apoiar o controle de sua tramitação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "substituir o nome do interessado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "eliminar a data de recebimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dispensar registro de movimentações posteriores.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O e-ARQ Brasil define o número de protocolo como identificador atribuído no registro para permitir identificação e controle da tramitação.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "registro de entrada",
+        "statement": "Ao receber documento que deve ingressar formalmente no fluxo administrativo, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "deixá-lo sobre a mesa até alguém solicitar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "encaminhá-lo sem qualquer registro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "registrar a entrada conforme o sistema/procedimento e gerar a identificação aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o conteúdo para facilitar análise.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "arquivar como concluído antes da análise.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O ingresso formal exige registro segundo o procedimento adotado, permitindo rastreabilidade.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "destino",
+        "statement": "Após registrar um documento, o próximo passo depende do assunto e da competência. O encaminhamento deve ser feito:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ao setor competente identificado pelo fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ao setor com menor fila, mesmo sem competência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a qualquer servidor conhecido.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "sempre à chefia máxima.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ao próprio interessado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Encaminhamento adequado exige identificar o destino competente, evitando circulação aleatória.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "data e hora",
+        "statement": "Registrar data de recebimento ou movimentação é importante porque:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substitui o assunto do documento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "serve apenas para decoração do comprovante.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apoia controle de prazos e reconstrução do percurso.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "elimina necessidade de destino.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "impede qualquer atraso futuro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Marcação temporal ajuda a acompanhar prazos e reconstruir eventos da tramitação.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "comprovante",
+        "statement": "Quando o procedimento prevê emissão de comprovante de protocolo ao usuário, ele permite principalmente:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "acompanhar a solicitação por referência identificável.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar o teor do pedido depois do registro sem controle.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dispensar análise.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "garantir deferimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir todos os anexos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O comprovante fornece referência do recebimento; não antecipa decisão de mérito.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "registro de saída",
+        "statement": "Um processo deixa o setor A e segue ao setor B. Para manter controle, deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar a movimentação e o destino conforme o sistema adotado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar o histórico do setor A.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "trocar o número do processo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "retirar documentos para reduzir volume.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "encaminhar sem registro por estar no mesmo prédio.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cada movimentação relevante precisa manter rastreabilidade de origem/destino quando o fluxo assim exige.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "status",
+        "statement": "O status “em análise no setor X” deve ser usado quando:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "há registro confiável de que o processo se encontra nessa etapa/unidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o servidor imagina que provavelmente esteja lá.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o usuário prefere esse status.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o processo já foi concluído.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "não existe informação sobre a localização.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Status deve refletir o estado efetivamente registrado, não hipótese.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "encaminhamento incorreto",
+        "statement": "Se o processo foi enviado por engano ao setor errado, a conduta adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "deixá-lo parado até o usuário reclamar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "corrigir o encaminhamento pelo fluxo competente, registrando a nova movimentação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar o assunto do processo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "criar novo número e abandonar o antigo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar a movimentação equivocada sem deixar histórico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O erro deve ser corrigido com rastreabilidade, preservando o histórico necessário.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "rastreabilidade",
+        "statement": "Um cidadão pergunta onde está seu processo. O sistema mostra entrada no protocolo e remessa ao setor de compras, mas nenhuma movimentação posterior. O servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "informar que está com determinado analista sem confirmação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "explicar o último registro confirmado e orientar/verificar o andamento pelo fluxo competente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "afirmar que foi concluído.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o sistema para indicar análise.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "recusar qualquer informação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A orientação deve se limitar ao que está confirmado e buscar atualização pelo fluxo, evitando inventar localização.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "movimentação física",
+        "statement": "Um processo físico será entregue diretamente a outro setor. Qual combinação favorece controle?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "data, origem, destino e registro de entrega/movimentação conforme procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apenas o nome informal de quem levou.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente uma marca na capa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "nenhum registro se os setores forem próximos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "troca do número do processo a cada setor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Elementos de origem, destino e tempo permitem reconstruir o percurso.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "tramitação digital",
+        "statement": "Em sistema eletrônico, uma movimentação é registrada para unidade errada. Antes que haja análise de mérito, a melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar o processo inteiro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "criar outro processo idêntico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "corrigir/redirecionar a tramitação conforme permissões e registrar o evento de modo rastreável.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o conteúdo para justificar o destino.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "deixar a unidade errada decidir.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Correção deve ocorrer no mecanismo próprio de tramitação, preservando histórico e integridade.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "duplicidade de protocolo",
+        "statement": "O mesmo requerimento parece ter sido protocolado duas vezes. Antes de cancelar um registro, é necessário:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "confirmar se são realmente duplicados, verificar anexos, datas e movimentações e seguir o procedimento de tratamento da duplicidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "cancelar o mais antigo automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cancelar o mais novo sem conferir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "mesclar números informalmente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar ambos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Duplicidade aparente precisa ser confirmada; registros podem ter diferenças relevantes.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "encaminhamento por competência",
+        "statement": "Um documento trata de compras, mas foi endereçado genericamente à Prefeitura. O protocolo deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "decidir o mérito do pedido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "identificar o fluxo/competência e encaminhar à unidade responsável, preservando o registro.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "arquivar imediatamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "devolver sem análise do destino.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "enviar a todos os setores ao mesmo tempo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O protocolo faz triagem/encaminhamento conforme competência, sem substituir a análise material do setor responsável.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "registro mínimo",
+        "statement": "Qual conjunto de informações é mais útil para rastrear tramitação?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "cor do papel e tamanho do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "número/identificador, data, origem, destino e situação da movimentação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "nome do computador usado apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "preferência do usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "quantidade de páginas sem qualquer outro dado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Identificador, tempo e unidades de origem/destino são elementos essenciais de rastreabilidade.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "prazo",
+        "statement": "Um processo entrou em 10/09 e tem prazo interno de resposta. Por que a data de entrada precisa estar registrada corretamente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "para permitir cálculo e acompanhamento do prazo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "para definir automaticamente a decisão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "para dispensar análise.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "para substituir a assinatura.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "para evitar qualquer necessidade de prioridade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle de prazo depende de marco temporal confiável.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "recebimento incompleto",
+        "statement": "O processo chega ao setor de destino sem um anexo que constava no protocolo inicial. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ignorar a falta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a ocorrência, verificar o histórico e providenciar a regularização conforme fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar anexo substituto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar a referência ao anexo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "abrir novo processo sem vínculo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A divergência entre o conjunto registrado e recebido deve ser investigada e regularizada com rastreabilidade.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "retorno ao protocolo",
+        "statement": "Após análise, o setor devolve processo ao protocolo para encaminhamento externo. Qual cuidado é essencial?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "manter o mesmo histórico/identificador e registrar a nova movimentação, conforme o procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar movimentações anteriores.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "atribuir novo número sem necessidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "remover documentos analisados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "registrar apenas depois da entrega externa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O processo deve preservar continuidade de identificação e histórico ao longo da tramitação.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "encaminhamento urgente",
+        "statement": "Um documento urgente precisa ser encaminhado com prioridade prevista em norma interna. A conduta correta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "omitir o registro para ganhar tempo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a prioridade e a movimentação segundo o fluxo, usando o tratamento previsto.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar urgência informal sem base.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar todos os demais procedimentos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar a data de recebimento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Urgência não elimina rastreabilidade; deve seguir o procedimento aplicável.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "informação ao usuário",
+        "statement": "O usuário fornece o número do protocolo e pergunta a situação. O servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "consultar o registro e informar o status disponível de forma clara, observadas restrições de acesso.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "informar qualquer etapa provável.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "divulgar dados restritos de terceiros.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o status para “concluído”.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pedir novo requerimento para cada consulta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O número de protocolo permite localizar o registro e comunicar a situação efetiva, respeitando acesso.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "encaminhamento por e-mail",
+        "statement": "Um processo formal precisa tramitar por sistema próprio, mas um servidor envia apenas o PDF por e-mail ao setor seguinte sem registrar movimentação. O principal problema é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o PDF fica maior.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a tramitação pode perder rastreabilidade oficial e controle de prazo/localização.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o e-mail sempre invalida o conteúdo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o arquivo vira cópia física.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o número do processo é automaticamente cancelado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Se o sistema formal exige registro, o e-mail isolado não substitui a movimentação institucional.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso de múltiplas movimentações",
+        "statement": "O histórico mostra protocolo → setor A → setor B → setor A. O processo está fisicamente no setor B, mas o último registro indica setor A. Qual conduta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "alterar silenciosamente o histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a divergência, verificar a movimentação real e corrigir o controle conforme o procedimento, preservando rastreabilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "considerar correto o local físico e apagar o sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "considerar correto o sistema e ignorar o processo físico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar novo processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Divergência entre realidade e registro precisa ser conciliada com evidência, sem apagar histórico de forma arbitrária.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "número e mérito",
+        "statement": "Um usuário acredita que possuir número de protocolo significa que seu pedido foi aprovado. O servidor deve explicar que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o número comprova deferimento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o protocolo identifica/registre o recebimento e tramitação, mas não substitui a decisão de mérito.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "todo protocolo gera direito automático.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o número só existe após decisão final.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o protocolo dispensa análise.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Protocolo comprova ingresso/identificação; deferimento depende de análise do mérito.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "falha de registro",
+        "statement": "Um documento foi entregue ao setor competente, mas ninguém registrou a saída do protocolo. Dias depois, o usuário consulta e o sistema ainda indica “no protocolo”. Qual falha ocorreu?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "excesso de informação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "perda de rastreabilidade da movimentação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "duplicidade de assinatura.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "erro de formatação do documento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "falha de impressão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A ausência de registro da movimentação faz o sistema divergir da localização real e prejudica rastreabilidade.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "protocolo e cópia",
+        "statement": "Um processo físico é digitalizado para consulta, mas continua tramitando em papel. Qual cuidado evita confusão?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "tratar qualquer cópia digital como novo processo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "manter identificação e vínculo claros entre a representação digital e o processo original, conforme o sistema de gestão.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o número do original.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar nomes aleatórios para cada arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "encaminhar cópias sem referência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Representações digitais precisam permanecer vinculadas ao contexto e identificador do processo para não criar duplicidade/confusão.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "auditoria de percurso",
+        "statement": "Qual conjunto de registros permite melhor reconstruir o percurso de um processo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas o número final de páginas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente a data de abertura.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "sequência de movimentações com datas, unidades de origem/destino e responsáveis/eventos conforme o sistema.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "uma anotação sem data.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o nome do interessado apenas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Rastreabilidade exige sequência de eventos e metadados suficientes para reconstruir o percurso.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-027",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "status incoerente",
+        "statement": "Um processo foi concluído, mas o sistema permanece “em análise”. Qual risco administrativo existe?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "nenhum, porque o documento existe.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "informação incorreta ao usuário e indicadores/prazos distorcidos, exigindo atualização conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o processo se torna inválido automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o número de protocolo deixa de existir.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o arquivo é apagado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Status desatualizado compromete informação, gestão e acompanhamento.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-028",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. O número de protocolo auxilia identificação e controle da tramitação.\nII. Movimentações podem ser dispensadas de registro sempre que ocorrerem dentro do mesmo prédio.\nIII. O status informado ao usuário deve corresponder ao registro confiável disponível.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretas. A proximidade física não elimina necessidade de registro quando o fluxo exige rastreabilidade.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-029",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um processo foi recebido, protocolado e encaminhado ao setor errado; o erro foi percebido no mesmo dia. Qual sequência é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar toda a movimentação e fingir que não ocorreu.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "corrigir o destino pelo procedimento, registrar o redirecionamento e preservar o número/histórico aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar novo processo e descartar o anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o assunto do documento para combinar com o setor errado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "esperar o setor errado devolver sem registrar nada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A correção deve preservar a identidade do processo e registrar o redirecionamento.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-PROT-030",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "controle e transparência",
+        "statement": "Um protocolo bem controlado melhora o atendimento porque permite:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "prometer resultado antes da análise.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "dispensar qualquer prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "localizar o processo, informar etapas confirmadas e identificar atrasos ou desvios de tramitação.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar documentos sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ocultar movimentações internas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Rastreabilidade melhora gestão e comunicação ao usuário sem antecipar o mérito.",
+        "topic_tags": [
+          "Protocolo, registro e encaminhamento de documentos e processos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — andamento de processo",
+          "IGEDUC — rastreabilidade documental"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      }
+    ]
+  }
+}
