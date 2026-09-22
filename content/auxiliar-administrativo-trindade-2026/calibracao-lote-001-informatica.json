@@ -1,0 +1,521 @@
+{
+  "artifact_type": "APROVA_EDITORIAL_CALIBRATION_SUBJECT",
+  "schema_version": 1,
+  "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+  "batch_id": "AUX-CAL-001",
+  "subject": "Informática",
+  "status": "PENDENTE_REVISAO_EDITORIAL",
+  "importable": false,
+  "created_at": "2026-09-22",
+  "questions": [
+    {
+      "id": "AUX-CAL-INF-001",
+      "topic_keys": [
+        "AUX-INF-10",
+        "AUX-INF-12"
+      ],
+      "style": "situação funcional com atalho do Windows",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — informática contextualizada em rotina de servidor"
+      ],
+      "statement": "Em um computador com Windows 11, um servidor precisa abrir rapidamente o Explorador de Arquivos para localizar uma pasta compartilhada. Qual atalho padrão realiza essa ação?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Windows + R.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "Windows + I.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Windows + L.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Windows + E.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "Windows + D.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "No Windows 10 e 11, Windows + E abre o Explorador de Arquivos. Os demais atalhos executam outras funções do sistema.",
+      "source_basis": [
+        "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+      ]
+    },
+    {
+      "id": "AUX-CAL-INF-002",
+      "topic_keys": [
+        "AUX-INF-01",
+        "AUX-INF-07"
+      ],
+      "style": "situação funcional no Word",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — recurso do Word aplicado à revisão de documento"
+      ],
+      "statement": "Uma servidora está revisando um ofício no Microsoft Word e deseja registrar uma observação sobre um trecho sem substituir o texto original. Qual recurso é mais adequado?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Quebra de página.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "Mala direta.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Comentário.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Marca d’água.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "Contagem de palavras.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Comentários permitem associar observações a trechos do documento sem substituir o conteúdo. São apropriados para revisão e acompanhamento.",
+      "source_basis": [
+        "https://support.microsoft.com/pt-br/word/add-or-view-comments-in-a-document"
+      ]
+    },
+    {
+      "id": "AUX-CAL-INF-003",
+      "topic_keys": [
+        "AUX-INF-06"
+      ],
+      "style": "assertivas sobre classificação no Excel",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — assertivas sobre classificação no Excel"
+      ],
+      "statement": "Sobre a classificação de dados no Microsoft Excel, analise:\nI. É possível classificar textos em ordem alfabética.\nII. É possível classificar por mais de uma coluna, como departamento e, depois, nome.\nIII. A classificação está limitada a números e não pode usar datas.\nAssinale a alternativa correta.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Apenas III está correta.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "Apenas I e II estão corretas.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Apenas I e III estão corretas.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Apenas II e III estão corretas.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "I, II e III estão corretas.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "O Excel permite classificar textos, números e datas, inclusive por vários critérios/colunas. Assim, I e II são verdadeiras e III é falsa.",
+      "source_basis": [
+        "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel"
+      ]
+    },
+    {
+      "id": "AUX-CAL-INF-004",
+      "topic_keys": [
+        "AUX-INF-03"
+      ],
+      "style": "conceito aplicado de backup",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — backup em situação de servidor público"
+      ],
+      "statement": "Um setor realizou um backup completo no domingo. Na segunda-feira, deseja copiar apenas os arquivos alterados desde o último backup realizado, independentemente de ele ter sido completo ou incremental. Qual descrição corresponde ao backup incremental?",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Copia sempre todos os arquivos do conjunto selecionado.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "Copia somente arquivos escolhidos manualmente pelo usuário, sem considerar alterações.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Substitui automaticamente os arquivos originais por atalhos na nuvem.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Copia somente os arquivos alterados desde o último backup completo, ignorando backups posteriores.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "Copia os dados alterados desde o backup anterior, reduzindo o volume em relação a uma cópia completa.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "No modelo incremental, cada execução copia as alterações ocorridas desde o backup anterior. Isso tende a reduzir o volume de dados de cada execução em comparação com um backup completo."
+    },
+    {
+      "id": "AUX-CAL-INF-005",
+      "topic_keys": [
+        "AUX-INF-09"
+      ],
+      "style": "situação-problema de segurança",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — segurança da informação em situação concreta"
+      ],
+      "statement": "Um servidor recebe mensagem que imita o portal institucional, pede “recadastramento urgente” e direciona para uma página externa que solicita senha. A conduta mais segura é:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "não informar credenciais, verificar o endereço por canal oficial e comunicar a tentativa suspeita.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "acessar o link e alterar a senha apenas se a página exibir o logotipo do órgão.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "encaminhar a mensagem a todos os colegas para que testem se o link funciona.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "digitar uma senha antiga para confirmar se o site reconhece a conta.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "desativar temporariamente o antivírus para evitar bloqueio do formulário.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A mensagem apresenta sinais típicos de phishing. Credenciais não devem ser inseridas em link suspeito; a verificação deve ocorrer por canal oficial e o evento deve ser reportado."
+    },
+    {
+      "id": "AUX-CAL-INF-006",
+      "topic_keys": [
+        "AUX-INF-02",
+        "AUX-INF-03"
+      ],
+      "style": "assertivas sobre nuvem e backup",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — conceito objetivo aplicado ao ambiente de trabalho"
+      ],
+      "statement": "Sobre armazenamento em nuvem e cópia de segurança, analise:\nI. Sincronização e backup podem ter finalidades relacionadas, mas não são conceitos necessariamente idênticos.\nII. O OneDrive permite configurar backup de pastas importantes do Windows, como Área de Trabalho e Documentos.\nIII. Manter uma única cópia de um arquivo em um único local elimina a necessidade de política de backup.\nAssinale a alternativa correta.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Apenas I e II estão corretas.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "Apenas II está correta.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Apenas I e III estão corretas.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Apenas III está correta.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "I, II e III estão corretas.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "I e II estão corretas. A Microsoft disponibiliza backup de pastas conhecidas pelo OneDrive. Uma única cópia, mesmo armazenada na nuvem, não substitui por si só uma política de continuidade e recuperação.",
+      "source_basis": [
+        "https://support.microsoft.com/pt-BR/onedrive/back-up-your-folders-with-onedrive"
+      ]
+    },
+    {
+      "id": "AUX-CAL-INF-007",
+      "topic_keys": [
+        "AUX-INF-04",
+        "AUX-INF-13"
+      ],
+      "style": "classificação hardware/software",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Belo Jardim 2023 — conceitos de hardware/periféricos em proposições"
+      ],
+      "statement": "Assinale a alternativa que apresenta, nessa ordem, um dispositivo de entrada, um dispositivo de saída e um software.",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Monitor — teclado — scanner.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "Impressora — mouse — Windows.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Teclado — scanner — monitor.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Teclado — monitor — Windows.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "Windows — impressora — teclado.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Teclado é dispositivo de entrada, monitor é dispositivo de saída e Windows é software."
+    },
+    {
+      "id": "AUX-CAL-INF-008",
+      "topic_keys": [
+        "AUX-INF-05"
+      ],
+      "style": "e-mail institucional em situação prática",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — perguntas diretas em rotina administrativa"
+      ],
+      "statement": "Ao enviar um comunicado por e-mail a muitos destinatários externos que não devem visualizar os endereços uns dos outros, o campo mais adequado para inserir esses destinatários é:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Assunto.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "Anexo.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Para, obrigatoriamente.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Cc, obrigatoriamente.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "Cco/Bcc.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "O campo Cco/Bcc envia cópia oculta e evita expor a lista de destinatários entre si."
+    },
+    {
+      "id": "AUX-CAL-INF-009",
+      "topic_keys": [
+        "AUX-INF-15"
+      ],
+      "style": "identificação de malware",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — conceito de segurança em cenário curto"
+      ],
+      "statement": "Após abrir um anexo malicioso, os arquivos de uma estação foram criptografados e apareceu uma mensagem exigindo pagamento para liberá-los. Esse comportamento é característico de:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "adware usado apenas para exibir publicidade.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "ransomware.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "driver de dispositivo.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "cookie de sessão.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "compactador de arquivos.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Ransomware é malware que pode bloquear ou criptografar dados e exigir pagamento como condição para suposta recuperação."
+    },
+    {
+      "id": "AUX-CAL-INF-010",
+      "topic_keys": [
+        "AUX-INF-12"
+      ],
+      "style": "sequência de atalhos padrão",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA"
+      },
+      "inspiration_refs": [
+        "Parnamirim 2025 — cobrança objetiva de teclas de atalho"
+      ],
+      "statement": "No Windows e em muitos aplicativos, considere as ações: copiar, colar e desfazer. A sequência padrão de atalhos correspondente é:",
+      "options": [
+        {
+          "position": 1,
+          "label": "A",
+          "body": "Ctrl+X, Ctrl+C e Ctrl+P.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "label": "B",
+          "body": "Ctrl+V, Ctrl+X e Ctrl+Y.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "label": "C",
+          "body": "Ctrl+C, Ctrl+V e Ctrl+Z.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "label": "D",
+          "body": "Ctrl+P, Ctrl+S e Ctrl+F.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "label": "E",
+          "body": "Ctrl+A, Ctrl+N e Ctrl+Z.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Os atalhos gerais são Ctrl+C para copiar, Ctrl+V para colar e Ctrl+Z para desfazer.",
+      "source_basis": [
+        "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+      ]
+    }
+  ]
+}
