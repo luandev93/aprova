@@ -1,0 +1,1177 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic_key": "AUX-POR-06",
+    "topic": "Concordância verbal",
+    "position": 6,
+    "source_section": "Edital Trindade/PE 2026 — Língua Portuguesa",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 28,
+    "produced_in_this_file": 28
+  },
+  "lesson": {
+    "title": "Aula 06 — Concordância verbal",
+    "objective": "Aplicar a concordância do verbo com sujeitos simples e compostos e dominar casos especiais recorrentes em provas de nível médio.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 06 — Concordância verbal\n\n## 1. Regra geral\nO verbo concorda em número e pessoa com o núcleo do sujeito:\n- o documento **chegou**;\n- os documentos **chegaram**.\n\n## 2. Sujeito composto\nCom núcleos ligados por ideia de soma, o verbo vai normalmente ao plural:\n- a planilha e o relatório **foram** atualizados;\n- nem o chefe nem os auxiliares **compareceram**.\n\n## 3. Núcleo do sujeito e termos próximos\nNão deixe o termo mais próximo “puxar” o verbo:\n- a relação de documentos **foi** atualizada;\n- a equipe de apoio **revisou** o cadastro.\n\n## 4. Haver com sentido de existir\nÉ impessoal e fica na 3ª pessoa do singular:\n- **havia** pendências;\n- **deve haver** documentos.\nNão se usa “haviam pendências” nem “devem haver pendências” nesse sentido.\n\n## 5. Fazer indicando tempo\nTambém é impessoal:\n- **faz** dois meses;\n- **deve fazer** dez dias.\n\n## 6. Existir\n“Existir” não é impessoal. Concorda com o sujeito:\n- **existem** pendências;\n- **existia** uma pendência.\n\n## 7. Pronome relativo “que”\nO verbo concorda com o antecedente:\n- fui eu que **registrei**;\n- fomos nós que **registramos**.\n\n## 8. Pronome relativo “quem”\nÉ plenamente regular usar a 3ª pessoa do singular:\n- fui eu quem **autorizou**.\n\n## 9. Voz passiva sintética\nCom verbo transitivo direto e “se” apassivador, o verbo concorda com o sujeito paciente:\n- **arquivaram-se os processos**.\n\n## 10. Índice de indeterminação do sujeito\nCom verbo transitivo indireto, o verbo fica no singular:\n- **precisa-se de servidores**.\n\n## 11. Expressões partitivas e distributivas\nCom núcleo singular:\n- a maioria dos requerimentos **foi** analisada;\n- cada um dos setores **apresentou** sua demanda;\n- nenhum dos arquivos **foi** localizado.\n\n## 12. “Mais de um” e “um ou outro”\nA concordância regular é no singular:\n- mais de um servidor **entregou**;\n- um ou outro servidor **apresentou**.\n\n## 13. “Um dos que”\nO relativo retoma o plural:\n- uma das servidoras que mais **contribuem**.\n\n## 14. Horas\n- o relógio **bateu uma hora**;\n- **bateram dez horas**;\n- **são duas horas**.\n\n## 15. Nomes próprios plurais\nCom artigo plural, o verbo vai ao plural:\n- Os Estados Unidos **mantêm** relações diplomáticas.\n\n## 16. Expressões aproximativas\n- cerca de vinte processos **foram** concluídos.\n\n## 17. Estratégia IGEDUC\n1. encontre o núcleo real do sujeito;\n2. verifique se o verbo é impessoal;\n3. identifique a função do “se”;\n4. não concorde o verbo automaticamente com o termo mais próximo;\n5. em relativas, identifique o antecedente de “que/quem”;\n6. confira locuções verbais: a impessoalidade pode alcançar o auxiliar.",
+    "question_pool_policy": {
+      "target": 28,
+      "current_batch": 28,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-POR-CV-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a frase em que a concordância verbal está correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Os documentos chegaram ao setor no prazo previsto.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Os documentos chegou ao setor no prazo previsto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O documentos chegaram ao setor no prazo previsto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Os documento chegou ao setor no prazo previsto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os documentos chegara ao setor no prazo previsto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O sujeito “os documentos” está no plural; por isso, o verbo deve ficar no plural: “chegaram”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Qual alternativa apresenta concordância verbal adequada?",
+        "options": [
+          {
+            "position": 1,
+            "body": "A equipe de apoio revisaram os cadastros.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A equipe de apoio revisou os cadastros.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "A equipe de apoio revisarão os cadastros.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equipe de apoio revisastes os cadastros.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe de apoio revisarem os cadastros.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O núcleo do sujeito é “equipe”, singular. Logo, na construção dada, o verbo fica no singular: “revisou”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Os servidores do protocolo encaminhou os processos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Os servidores do protocolo encaminhara os processos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os servidores do protocolo encaminharam os processos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Os servidores do protocolo encaminhaste os processos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os servidores do protocolo encaminha os processos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O núcleo do sujeito é “servidores”, plural, exigindo “encaminharam”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Em qual frase o verbo concorda corretamente com o sujeito?",
+        "options": [
+          {
+            "position": 1,
+            "body": "A planilha e o relatório foi atualizados.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A planilha e o relatório fora atualizados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A planilha e o relatório será atualizados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A planilha e o relatório foram atualizados.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "A planilha e o relatório é atualizados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O sujeito composto “a planilha e o relatório” exige verbo no plural: “foram”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a frase correta quanto ao verbo “haver” com sentido de existir.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Houveram três solicitações urgentes.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Haviam três solicitações urgentes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Hão três solicitações urgentes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Houveram de existir três solicitações urgentes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Havia três solicitações urgentes.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Com sentido de “existir”, “haver” é impessoal e permanece na 3ª pessoa do singular: “havia”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Qual alternativa está correta quanto ao verbo “fazer” indicando tempo decorrido?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Faz dois meses que o sistema foi atualizado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Fazem dois meses que o sistema foi atualizado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Fizeram dois meses que o sistema foi atualizado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Faziam dois meses que o sistema foi atualizado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Farão dois meses que o sistema foi atualizado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Quando indica tempo decorrido, “fazer” é impessoal e fica no singular: “faz dois meses”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Existe pendências no cadastro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Existem pendências no cadastro.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Existia pendências no cadastro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Existirá pendências no cadastro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Existiu pendências no cadastro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Diferentemente de “haver” impessoal, o verbo “existir” concorda com o sujeito: “pendências” → “existem”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Em qual frase a concordância está plenamente correta?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O gerente e os auxiliares participou da reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O gerente e os auxiliares participa da reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O gerente e os auxiliares participaram da reunião.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O gerente e os auxiliares participastes da reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O gerente e os auxiliares participara da reunião.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O sujeito composto está no plural, exigindo “participaram”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta quanto à concordância com pronome relativo “que”.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Fui eu que registrou a ocorrência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Fomos nós que registrou a ocorrência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Foi eles que registraram a ocorrência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Fui eu que registrei a ocorrência.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Foste tu que registrou a ocorrência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com o relativo “que”, o verbo concorda normalmente com o antecedente: “eu que registrei”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a construção adequada segundo a norma-padrão.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Mais de um servidor entregaram o relatório.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Mais de um servidor entregariam o relatório.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Mais de um servidor entregarem o relatório.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Mais de um servidor entregues o relatório.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Mais de um servidor entregou o relatório.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Com a expressão “mais de um”, a concordância regular é no singular: “mais de um servidor entregou”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Qual alternativa apresenta concordância correta com o verbo impessoal “haver”?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Deve haver documentos pendentes no arquivo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Devem haver documentos pendentes no arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Devem haverem documentos pendentes no arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Deve haverem documentos pendentes no arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Devem existirem documentos pendentes no arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na locução com “haver” impessoal, a impessoalidade alcança o auxiliar: “deve haver”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a frase correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Fazem dez dias que o atendimento mudou de sala.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Deve fazer dez dias que o atendimento mudou de sala.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Devem fazer dez dias que o atendimento mudou de sala.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Fizeram dez dias que o atendimento mudou de sala.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Faziam dez dias que o atendimento mudou de sala.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Fazer” indicando tempo é impessoal; em locução verbal, o auxiliar também fica no singular: “deve fazer”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que o verbo concorda adequadamente com o núcleo do sujeito.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A relação de documentos foram atualizada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A relação de documentos foram atualizadas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A relação de documentos foi atualizada.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "A relação de documentos foram atualizado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A relação de documentos foi atualizados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O núcleo é “relação”, singular: “a relação ... foi atualizada”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Qual frase está correta quanto à concordância na voz passiva sintética?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Arquivou-se os processos concluídos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Arquivaram-se o processo concluído.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Arquivou-se as pastas concluídas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Arquivaram-se os processos concluídos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Arquivaram-se processo concluído.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Em “arquivaram-se os processos”, o “se” é pronome apassivador; “os processos” é sujeito paciente plural, e o verbo concorda com ele.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Precisam-se de servidores para o atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Precisam-se servidores para o atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Precisa-se servidores para o atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Precisam de-se servidores para o atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Precisa-se de servidores para o atendimento.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Com verbo transitivo indireto (“precisar de”) e “se” indeterminador do sujeito, o verbo fica na 3ª pessoa do singular: “precisa-se de”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Em qual alternativa a concordância com expressão partitiva está adequada e sem ambiguidade?",
+        "options": [
+          {
+            "position": 1,
+            "body": "A maioria dos requerimentos foi analisada dentro do prazo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A maioria dos requerimentos foram analisado dentro do prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A maioria dos requerimentos foram analisadas dentro do prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A maioria dos requerimentos foste analisada dentro do prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A maioria dos requerimentos serão analisada dentro do prazo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com núcleo singular “maioria”, o singular é plenamente regular: “a maioria ... foi analisada”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a frase correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Cada um dos setores apresentaram sua demanda.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Cada um dos setores apresentou sua demanda.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Cada um dos setores apresentastes sua demanda.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Cada um dos setores apresentaram suas demanda.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Cada um dos setores apresentarão sua demanda.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O núcleo da expressão é “cada um”, singular: “apresentou”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Qual alternativa está correta?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Nenhum dos arquivos foram localizado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Nenhum dos arquivos foram localizados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Nenhum dos arquivos foi localizado.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Nenhum dos arquivos foram localizada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Nenhum dos arquivos foi localizados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O pronome “nenhum” é núcleo singular do sujeito: “nenhum ... foi localizado”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta quanto à concordância do verbo “bater” indicando horas.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Bateu dez horas no relógio da recepção.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Batia dez horas no relógio da recepção.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Baterá dez horas no relógio da recepção.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Bateram dez horas no relógio da recepção.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Bate dez horas no relógio da recepção ontem.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Quando “bater” indica as horas, concorda com o número de horas: “bateram dez horas”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Em qual alternativa a concordância está correta?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Nem o chefe nem os auxiliares compareceu à reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Nem o chefe nem os auxiliares comparecera à reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Nem o chefe nem os auxiliares comparece à reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Nem o chefe nem os auxiliares comparecestes à reunião.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Nem o chefe nem os auxiliares compareceram à reunião.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Com dois núcleos ligados por “nem... nem...” e ideia de soma, o verbo vai ao plural: “compareceram”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa correta quanto à expressão “um dos que”.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Ela é uma das servidoras que mais contribuem para a organização do arquivo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Ela é uma das servidoras que mais contribui para a organização do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Ela é uma das servidoras que mais contribuis para a organização do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Ela é uma das servidoras que mais contribuí para a organização do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Ela é uma das servidoras que mais contribuirá ontem para a organização do arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na construção “uma das servidoras que...”, o relativo “que” retoma “servidoras”; por isso, o verbo vai ao plural: “contribuem”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Qual alternativa apresenta concordância adequada?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Fui eu quem autorizaram a liberação do documento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Fui eu quem autorizou a liberação do documento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Fui eu quem autorizamos a liberação do documento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Fui eu quem autorizaste a liberação do documento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Fui eu quem autorizastes a liberação do documento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com o pronome relativo “quem”, é plenamente aceita a concordância na 3ª pessoa do singular: “quem autorizou”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a frase correta quanto à concordância com nome próprio plural acompanhado de artigo.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Os Estados Unidos mantém relações diplomáticas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Os Estados Unidos manteve relações diplomáticas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os Estados Unidos mantêm relações diplomáticas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Os Estados Unidos mantinha relações diplomáticas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os Estados Unidos manterá relações diplomáticas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com nome próprio plural precedido de artigo plural, o verbo vai ao plural: “Os Estados Unidos mantêm”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Um ou outro servidor apresentaram a justificativa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Um ou outro servidor apresentaram as justificativas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Um ou outro servidor apresentaria as justificativas ontem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Um ou outro servidor apresentou a justificativa.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Um ou outro servidor apresentastes a justificativa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na expressão “um ou outro”, a concordância regular é no singular: “apresentou”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Qual construção respeita a concordância verbal?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Não só o relatório, mas também as planilhas foi revisado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Não só o relatório, mas também as planilhas foi revisadas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Não só o relatório, mas também as planilhas foi revisados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Não só o relatório, mas também as planilhas fora revisado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não só o relatório, mas também as planilhas foram revisados.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A correlação aditiva forma sujeito composto; o verbo vai ao plural. Como há substantivos de gêneros diferentes, o predicativo fica no masculino plural: “foram revisados”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa correta em relação ao verbo “ser” na indicação de horas.",
+        "options": [
+          {
+            "position": 1,
+            "body": "São duas horas e trinta minutos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "É duas horas e trinta minutos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "São duas hora e trinta minutos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "É duas hora e trinta minuto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "São dois horas e trinta minutos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na indicação de horas, o verbo “ser” concorda com o numeral: “são duas horas”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-027",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Qual frase está correta quanto à concordância?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Quais de nós ficará responsáveis pelo protocolo?",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Quais de nós ficarão responsáveis pelo protocolo?",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Quais de nós ficará responsável pelo protocolo?",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Quais de nós ficastes responsáveis pelo protocolo?",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Quais de nós ficaremos responsável pelo protocolo?",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com “quais de nós”, o verbo pode ir para a 3ª pessoa do plural, concordando com “quais”: “ficarão”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CV-028",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Cerca de vinte processos foi concluído ontem.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Cerca de vinte processos foi concluídos ontem.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Cerca de vinte processos foram concluídos ontem.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Cerca de vinte processos foram concluído ontem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Cerca de vinte processo foram concluídos ontem.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com expressão aproximativa seguida de numeral plural, o verbo concorda com o substantivo plural: “cerca de vinte processos foram concluídos”.",
+        "topic_tags": [
+          "Concordância verbal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância verbal em alternativas contextualizadas"
+        ]
+      }
+    ]
+  }
+}
