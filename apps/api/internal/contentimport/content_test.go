@@ -383,3 +383,123 @@ func TestImportV3RejectsDivergentQuestionSourceWithoutMutation(t *testing.T) {
 		t.Fatalf("existing source mutated: title=%q notes=%q", examTitle, notes)
 	}
 }
+
+
+func TestImportReusesIdenticalQuestionSourceWithoutUpdatingIt(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+
+	payload := validPayload()
+	payload.Course.Slug = "test-source-reuse"
+	source := &Source{
+		SourceType:  "OFICIAL_IGEDUC",
+		Board:       "IGEDUC",
+		ExamTitle:   "Prova teste",
+		Organization:"Orgao teste",
+		Role:        "Auxiliar Administrativo",
+		QuestionRef: "Q-REUSE-001",
+		SourceURL:   "https://example.invalid/q-reuse-001",
+	}
+	payload.Subjects[0].Lessons[0].Questions[0].Source = source
+	second := payload.Subjects[0].Lessons[0].Questions[0]
+	second.Statement = "Outra questão válida"
+	second.Source = &Source{
+		SourceType:  source.SourceType,
+		Board:       source.Board,
+		ExamTitle:   source.ExamTitle,
+		Organization:source.Organization,
+		Role:        source.Role,
+		QuestionRef: source.QuestionRef,
+		SourceURL:   source.SourceURL,
+	}
+	payload.Subjects[0].Lessons[0].Questions = append(payload.Subjects[0].Lessons[0].Questions, second)
+
+	t.Cleanup(func() {
+		pool.Exec(context.Background(), `DELETE FROM courses WHERE slug = $1`, payload.Course.Slug)
+		pool.Exec(context.Background(), `DELETE FROM question_sources WHERE source_type = $1 AND COALESCE(question_ref, '') = $2 AND COALESCE(source_url, '') = $3`,
+			source.SourceType, source.QuestionRef, source.SourceURL)
+	})
+
+	if _, err := Import(ctx, pool, payload, false); err != nil {
+		t.Fatalf("import with identical shared source: %v", err)
+	}
+
+	var count int
+	if err := pool.QueryRow(ctx, `
+		SELECT count(*)
+		FROM question_sources
+		WHERE source_type = $1
+		  AND COALESCE(question_ref, '') = $2
+		  AND COALESCE(source_url, '') = $3
+	`, source.SourceType, source.QuestionRef, source.SourceURL).Scan(&count); err != nil {
+		t.Fatalf("count shared source rows: %v", err)
+	}
+	if count != 1 {
+		t.Fatalf("expected exactly one shared source row, got %d", count)
+	}
+}
+
+func TestImportRejectsDivergentQuestionSourceWithoutOverwritingExistingMetadata(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+
+	const (
+		sourceType  = "OFICIAL_IGEDUC"
+		questionRef = "Q-COLLISION-001"
+		sourceURL   = "https://example.invalid/q-collision-001"
+	)
+	if _, err := pool.Exec(ctx, `
+		INSERT INTO question_sources
+			(source_type, board, exam_title, organization, role, question_ref, source_url, notes)
+		VALUES ($1, 'IGEDUC', 'Prova original', 'Orgao original', 'Auxiliar Administrativo', $2, $3, 'metadado original')
+		ON CONFLICT (source_type, (COALESCE(question_ref, '')), (COALESCE(source_url, '')))
+		DO UPDATE SET board='IGEDUC', exam_title='Prova original', organization='Orgao original',
+			role='Auxiliar Administrativo', notes='metadado original'
+	`, sourceType, questionRef, sourceURL); err != nil {
+		t.Fatalf("seed source: %v", err)
+	}
+	t.Cleanup(func() {
+		pool.Exec(context.Background(), `DELETE FROM courses WHERE slug = 'test-source-collision'`)
+		pool.Exec(context.Background(), `DELETE FROM question_sources WHERE source_type = $1 AND COALESCE(question_ref, '') = $2 AND COALESCE(source_url, '') = $3`,
+			sourceType, questionRef, sourceURL)
+	})
+
+	payload := validPayload()
+	payload.Course.Slug = "test-source-collision"
+	payload.Subjects[0].Lessons[0].Questions[0].Source = &Source{
+		SourceType:   sourceType,
+		Board:        "IGEDUC",
+		ExamTitle:    "Prova divergente",
+		Organization: "Orgao original",
+		Role:         "Auxiliar Administrativo",
+		QuestionRef:  questionRef,
+		SourceURL:    sourceURL,
+		Notes:        "tentativa de sobrescrita",
+	}
+
+	if _, err := Import(ctx, pool, payload, false); err == nil {
+		t.Fatal("expected divergent source metadata collision to abort import")
+	}
+
+	var examTitle, notes string
+	if err := pool.QueryRow(ctx, `
+		SELECT COALESCE(exam_title, ''), COALESCE(notes, '')
+		FROM question_sources
+		WHERE source_type = $1
+		  AND COALESCE(question_ref, '') = $2
+		  AND COALESCE(source_url, '') = $3
+	`, sourceType, questionRef, sourceURL).Scan(&examTitle, &notes); err != nil {
+		t.Fatalf("read source after rejected import: %v", err)
+	}
+	if examTitle != "Prova original" || notes != "metadado original" {
+		t.Fatalf("existing source metadata was altered: exam_title=%q notes=%q", examTitle, notes)
+	}
+
+	var courseCount int
+	if err := pool.QueryRow(ctx, `SELECT count(*) FROM courses WHERE slug = 'test-source-collision'`).Scan(&courseCount); err != nil {
+		t.Fatalf("check rollback: %v", err)
+	}
+	if courseCount != 0 {
+		t.Fatalf("expected transaction rollback to remove new course, found %d row(s)", courseCount)
+	}
+}
