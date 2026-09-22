@@ -12,7 +12,8 @@
       "id": "AUX-CAL-INF-001",
       "topic_keys": [
         "AUX-INF-10",
-        "AUX-INF-12"
+        "AUX-INF-12",
+        "AUX-INF-14"
       ],
       "style": "situação funcional com atalho do Windows",
       "difficulty": "FACIL",
@@ -218,6 +219,7 @@
     {
       "id": "AUX-CAL-INF-005",
       "topic_keys": [
+        "AUX-INF-08",
         "AUX-INF-09"
       ],
       "style": "situação-problema de segurança",
@@ -321,6 +323,7 @@
       "id": "AUX-CAL-INF-007",
       "topic_keys": [
         "AUX-INF-04",
+        "AUX-INF-11",
         "AUX-INF-13"
       ],
       "style": "classificação hardware/software",
@@ -355,7 +358,7 @@
         {
           "position": 4,
           "label": "D",
-          "body": "Teclado — monitor — Windows.",
+          "body": "Teclado — monitor — PowerPoint.",
           "is_correct": true
         },
         {
@@ -365,7 +368,7 @@
           "is_correct": false
         }
       ],
-      "explanation": "Teclado é dispositivo de entrada, monitor é dispositivo de saída e Windows é software."
+      "explanation": "Teclado é dispositivo de entrada, monitor é dispositivo de saída e PowerPoint é software de apresentação."
     },
     {
       "id": "AUX-CAL-INF-008",
