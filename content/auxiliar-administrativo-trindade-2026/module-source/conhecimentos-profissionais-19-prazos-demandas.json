@@ -1,0 +1,1279 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-19",
+    "topic": "Controle de prazos e acompanhamento das demandas administrativas do setor",
+    "position": 19,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 26,
+    "produced_in_this_file": 26
+  },
+  "lesson": {
+    "title": "Aula 19 — Controle de prazos e demandas",
+    "objective": "Acompanhar demandas com prazos, responsáveis, prioridades, dependências, status e riscos explícitos, atuando antes do vencimento.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 19 — Controle de prazos e acompanhamento\n\n## 1. Registro mínimo\n- entrada;\n- prazo;\n- responsável;\n- status;\n- prioridade;\n- dependências;\n- última movimentação.\n\n## 2. Status real\nNunca marque concluído antes da conclusão efetiva.\n\n## 3. Priorização\nConsidere prazo, prioridade legal/institucional, impacto, criticidade e dependências.\n\n## 4. Dependências\nRegistre e acompanhe solicitações a outros setores.\n\n## 5. Lembretes e marcos\nUse lembretes e prazos internos para agir antes do vencimento.\n\n## 6. Backlog\nAcompanhe volume aberto e idade das demandas.\n\n## 7. Reprogramação\nMudanças de prazo precisam de fundamento e rastreabilidade conforme o fluxo.\n\n## 8. Escalonamento\nRisco relevante fora da alçada deve ser levado ao responsável/chefia com antecedência.\n\n## 9. Indicadores\nNão altere status ou datas apenas para melhorar métricas.\n\n## 10. Perfil IGEDUC\nCalumbi/PE 2025 trabalha organização, controle de rotina e fluxo visual de trabalho. O APROVA aplica o padrão a prazo, backlog, dependências e acompanhamento.",
+    "primary_sources": [],
+    "question_pool_policy": {
+      "target": 26,
+      "current_batch": 26,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-PRA-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "registro de prazo",
+        "statement": "Uma demanda recebida com prazo definido deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ser lembrada apenas de memória.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ser controlada apenas por e-mail pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ficar sem responsável.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ser marcada como concluída no recebimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ter a data de entrada e a data-limite registradas no mecanismo de controle do setor.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Prazo só pode ser acompanhado de forma confiável se houver marco de entrada e vencimento.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "responsável",
+        "statement": "Para acompanhar uma demanda, é importante registrar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas a cor do protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "quem é o responsável ou unidade encarregada da próxima ação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente o assunto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "nome do computador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "quantidade de anexos sem contexto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Responsabilidade clara reduz demandas sem dono.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "status",
+        "statement": "O campo de situação deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ser sempre “em andamento”.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ser alterado apenas no fim do mês.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar termos diferentes para cada usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "refletir o estado real da demanda, como pendente, em andamento ou concluída, conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir o prazo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Status confiável é essencial para priorização e acompanhamento.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "vencimento",
+        "statement": "Uma demanda vence hoje e ainda não foi iniciada. A primeira medida é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "sinalizar a urgência ao responsável e adotar o tratamento previsto, sem ocultar o atraso/risco.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "mudar a data de entrada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "marcar como concluída.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar da lista.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "esperar nova cobrança.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Risco de vencimento deve ser visível e tratado.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conclusão",
+        "statement": "Uma demanda só deve ser marcada como concluída quando:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o responsável começar a trabalhar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "for encaminhada a outro setor.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a ação prevista tiver sido efetivamente realizada e registrada conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o prazo estiver próximo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o usuário deixar de cobrar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Encaminhamento ou início não equivalem a conclusão.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "fila",
+        "statement": "Ao organizar fila de demandas, o setor deve considerar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "critérios objetivos como prazo, prioridade e impacto, conforme regras institucionais.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "preferência pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ordem alfabética apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "tamanho do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "quem reclamou mais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Priorização precisa ser justificável.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "lembrete",
+        "statement": "Lembretes de prazo são úteis porque:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substituem o próprio prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "garantem conclusão automática.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "reduzem a chance de esquecimento e permitem ação antes do vencimento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "eliminam necessidade de responsável.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dispensam registro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Lembrete é apoio ao controle, não substituição do processo.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "dependência",
+        "statement": "Uma demanda depende de resposta de outro setor. O controle deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "parar de contar o prazo automaticamente sem regra.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "marcar como concluída.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o responsável original.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar até a resposta chegar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "registrar a dependência e acompanhar a solicitação ao outro setor.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Dependência externa precisa ser visível para evitar esquecimento.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "aging",
+        "statement": "Um relatório mostra várias demandas antigas ainda abertas. Qual análise é adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "encerrar automaticamente as mais antigas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "avaliar tempo em aberto, prazo, responsável e motivo da pendência para priorizar tratamento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar datas para o mês atual.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar demandas sem movimentação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "tratar apenas as mais novas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Tempo em aberto é sinal para investigação, não critério único de encerramento.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "prazo conflitante",
+        "statement": "Duas demandas críticas vencem no mesmo horário e dependem do mesmo servidor. O setor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "manter ambas sem ajuste.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "escolher a mais fácil.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ignorar uma delas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "reavaliar prioridade, capacidade e possibilidade de redistribuição/delegação, comunicando riscos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar os prazos sem autorização.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Conflito de capacidade precisa ser administrado, não escondido.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "dependência atrasada",
+        "statement": "Outro setor não respondeu à informação solicitada e o prazo final se aproxima. A conduta mais adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "esperar passivamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "marcar a demanda como concluída.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar a solicitação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "fazer follow-up pelo canal institucional, registrar a cobrança e escalar o risco quando previsto.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "enviar por conta pessoal sem registro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Acompanhamento ativo reduz risco de atraso.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "indicador",
+        "statement": "Qual indicador ajuda a identificar acúmulo de trabalho?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "quantidade de demandas abertas por faixa de tempo e situação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "cor média das planilhas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "tamanho dos arquivos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "quantidade de e-mails enviados sem contexto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "número de usuários do sistema.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Backlog por idade/status mostra acúmulo e envelhecimento.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "reprogramação",
+        "statement": "Um prazo interno precisa ser alterado por motivo legítimo previsto. O correto é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "mudar silenciosamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a nova data e a justificativa/autorização conforme o procedimento, sem apagar o prazo original quando o histórico for relevante.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o registro anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar data fictícia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "deixar os dois prazos sem identificação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Reprogramação precisa ser rastreável.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "prioridade legal",
+        "statement": "Uma demanda possui prioridade legal e outra chegou antes. A conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "seguir sempre apenas a ordem de chegada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar a prioridade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "marcar ambas como urgentes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "deixar usuários decidirem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "aplicar a prioridade prevista, mantendo registro e tratamento adequado das demais.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Prioridade legal é critério objetivo que pode alterar a ordem.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "prazo sem responsável",
+        "statement": "Uma demanda tem prazo, mas nenhum responsável definido. O principal risco é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ser concluída automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "duplicar o prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ficar sem ação até o vencimento, mesmo estando visível no sistema.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o interessado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "mudar de assunto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Prazo sem dono é controle incompleto.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "bloqueio",
+        "statement": "Uma demanda está bloqueada por decisão externa. O status adequado deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ser concluída.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ser apagada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "indicar o bloqueio/dependência e permitir acompanhamento, sem tratá-la como concluída.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ficar sem status.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ser movida para arquivo definitivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Bloqueio é condição operacional, não encerramento.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "risco de prazo",
+        "statement": "Um setor tem dez demandas e só conseguirá concluir oito hoje. Qual abordagem é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "escolher aleatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "concluir as oito mais fáceis.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar datas das duas restantes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "marcar todas como concluídas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "priorizar por prazo, criticidade e dependências, redistribuir capacidade quando possível e registrar o risco das restantes.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Gestão de capacidade deve tornar riscos explícitos e usar critérios objetivos.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "indicador distorcido",
+        "statement": "Para melhorar indicador, um servidor marca como concluídas demandas ainda pendentes de entrega ao usuário. O efeito é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "melhoria legítima de produtividade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "distorção do controle e perda de confiabilidade dos indicadores.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "redução real do prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aumento de rastreabilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "nenhum efeito.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Indicador só é útil se refletir eventos reais.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "prazo em cadeia",
+        "statement": "Uma demanda depende de duas etapas sequenciais e o prazo final é curto. O melhor planejamento é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "estimar o tempo de cada etapa, iniciar dependências críticas cedo e acompanhar marcos intermediários.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "esperar a primeira etapa vencer.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "controlar apenas a data final.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "executar etapas fora de ordem mesmo quando dependentes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "eliminar o registro das dependências.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Marcos intermediários ajudam a proteger o prazo final.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "escalonamento",
+        "statement": "Quando uma pendência ameaça prazo relevante e não pode ser resolvida pelo auxiliar, é adequado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ocultar o problema.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "prometer conclusão impossível.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar dados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "escalar o risco ao responsável/chefia conforme o fluxo, apresentando fatos e alternativas disponíveis.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "encerrar a demanda.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Escalonamento é apropriado quando a resolução excede a alçada e há risco concreto.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "SLA interno",
+        "statement": "Um setor define prazo interno de 2 dias para primeira análise, menor que o prazo legal final. A finalidade desse marco interno pode ser:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substituir automaticamente o prazo legal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "criar margem de gestão e detectar atrasos antes do vencimento final.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "permitir encerrar sem análise.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "reduzir transparência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "eliminar necessidade de prioridade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Marcos internos podem apoiar gestão, desde que não confundidos com o prazo legal.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "retorno incompleto",
+        "statement": "Uma demanda retorna para complementação e o prazo depende das regras do procedimento. A conduta correta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "reiniciar sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "suspender sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "manter sempre sem qualquer ajuste.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "registrar a devolução/complementação e aplicar a regra de prazo prevista, sem presumir suspensão ou reinício.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar a data original.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Efeito no prazo depende da regra aplicável, não de suposição.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "dados de acompanhamento",
+        "statement": "Qual conjunto é mais útil para gestão de demandas?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "identificador, entrada, prazo, responsável, status, dependências e última movimentação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente assunto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apenas prioridade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "cor e tamanho do documento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "nome do usuário que abriu o sistema.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Conjunto estruturado permite visão operacional completa.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Demanda bloqueada não deve ser tratada como concluída.\nII. Dependências precisam ser acompanhadas quando afetam prazo.\nIII. Para melhorar indicadores, é aceitável alterar status antes da entrega real.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Uma demanda crítica vence amanhã, depende de outro setor e está sem responsável interno. Qual ação é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "marcar como concluída.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar o prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "aguardar o outro setor espontaneamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "criar nova demanda.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "definir responsável, acionar a dependência, registrar o risco e escalar conforme o fluxo se necessário.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O caso exige responsabilidade, follow-up e gestão explícita do risco.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-PRA-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "controle de rotina",
+        "statement": "Qual afirmação resume melhor o acompanhamento profissional?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "controle de prazo exige registro confiável, responsável definido, status real, tratamento de dependências e ação antes do vencimento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "basta ter uma lista de demandas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente a chefia precisa acompanhar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "prazo só importa depois que vence.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "demandas antigas devem ser apagadas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Acompanhamento é processo contínuo, não simples listagem.",
+        "topic_tags": [
+          "Controle de prazos e acompanhamento das demandas administrativas do setor"
+        ],
+        "inspiration_refs": [
+          "Calumbi/PE 2025 Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho"
+        ],
+        "source_basis": []
+      }
+    ]
+  }
+}
