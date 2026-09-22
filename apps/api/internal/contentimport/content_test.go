@@ -245,3 +245,141 @@ func TestImportReplacePreservesPublishedState(t *testing.T) {
 		t.Fatal("replace unpublished an already-published course")
 	}
 }
+
+
+func TestImportV3ReusesEquivalentQuestionSource(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+
+	const (
+		firstSlug  = "test-source-reuse-a"
+		secondSlug = "test-source-reuse-b"
+		sourceRef  = "TEST-SOURCE-REUSE-Q01"
+		sourceURL  = "https://example.invalid/test-source-reuse-q01"
+	)
+	for _, slug := range []string{firstSlug, secondSlug} {
+		pool.Exec(ctx, `DELETE FROM courses WHERE slug = $1`, slug)
+	}
+	pool.Exec(ctx, `DELETE FROM question_sources WHERE source_type = 'OFICIAL_IGEDUC' AND COALESCE(question_ref, '') = $1 AND COALESCE(source_url, '') = $2`, sourceRef, sourceURL)
+	t.Cleanup(func() {
+		for _, slug := range []string{firstSlug, secondSlug} {
+			pool.Exec(context.Background(), `DELETE FROM courses WHERE slug = $1`, slug)
+		}
+		pool.Exec(context.Background(), `DELETE FROM question_sources WHERE source_type = 'OFICIAL_IGEDUC' AND COALESCE(question_ref, '') = $1 AND COALESCE(source_url, '') = $2`, sourceRef, sourceURL)
+	})
+
+	year := int32(2025)
+	source := &Source{
+		SourceType:       "OFICIAL_IGEDUC",
+		Board:            "IGEDUC",
+		ExamTitle:        "Prova de teste",
+		Organization:     "Órgão de teste",
+		Role:             "Auxiliar Administrativo",
+		ExamYear:         &year,
+		QuestionRef:      sourceRef,
+		SourceURL:        sourceURL,
+		DefinitiveAnswer: "B",
+		Notes:            "metadados estáveis",
+	}
+
+	first := validPayload()
+	first.Course.Slug = firstSlug
+	first.Subjects[0].Lessons[0].Questions[0].Source = source
+	if _, err := Import(ctx, pool, first, false); err != nil {
+		t.Fatalf("first import: %v", err)
+	}
+
+	second := validPayload()
+	second.Course.Slug = secondSlug
+	second.Subjects[0].Lessons[0].Questions[0].Source = source
+	if _, err := Import(ctx, pool, second, false); err != nil {
+		t.Fatalf("second import with equivalent source: %v", err)
+	}
+
+	var sourceCount int
+	if err := pool.QueryRow(ctx, `
+		SELECT COUNT(*)
+		FROM question_sources
+		WHERE source_type = 'OFICIAL_IGEDUC'
+		  AND COALESCE(question_ref, '') = $1
+		  AND COALESCE(source_url, '') = $2
+	`, sourceRef, sourceURL).Scan(&sourceCount); err != nil {
+		t.Fatalf("count source rows: %v", err)
+	}
+	if sourceCount != 1 {
+		t.Fatalf("expected one shared source row, got %d", sourceCount)
+	}
+}
+
+func TestImportV3RejectsDivergentQuestionSourceWithoutMutation(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+
+	const (
+		firstSlug  = "test-source-divergence-a"
+		secondSlug = "test-source-divergence-b"
+		sourceRef  = "TEST-SOURCE-DIVERGENCE-Q01"
+		sourceURL  = "https://example.invalid/test-source-divergence-q01"
+	)
+	for _, slug := range []string{firstSlug, secondSlug} {
+		pool.Exec(ctx, `DELETE FROM courses WHERE slug = $1`, slug)
+	}
+	pool.Exec(ctx, `DELETE FROM question_sources WHERE source_type = 'OFICIAL_IGEDUC' AND COALESCE(question_ref, '') = $1 AND COALESCE(source_url, '') = $2`, sourceRef, sourceURL)
+	t.Cleanup(func() {
+		for _, slug := range []string{firstSlug, secondSlug} {
+			pool.Exec(context.Background(), `DELETE FROM courses WHERE slug = $1`, slug)
+		}
+		pool.Exec(context.Background(), `DELETE FROM question_sources WHERE source_type = 'OFICIAL_IGEDUC' AND COALESCE(question_ref, '') = $1 AND COALESCE(source_url, '') = $2`, sourceRef, sourceURL)
+	})
+
+	original := &Source{
+		SourceType:       "OFICIAL_IGEDUC",
+		Board:            "IGEDUC",
+		ExamTitle:        "Título original",
+		Organization:     "Órgão original",
+		Role:             "Auxiliar Administrativo",
+		QuestionRef:      sourceRef,
+		SourceURL:        sourceURL,
+		DefinitiveAnswer: "B",
+		Notes:            "não alterar",
+	}
+	first := validPayload()
+	first.Course.Slug = firstSlug
+	first.Subjects[0].Lessons[0].Questions[0].Source = original
+	if _, err := Import(ctx, pool, first, false); err != nil {
+		t.Fatalf("seed source: %v", err)
+	}
+
+	divergent := *original
+	divergent.ExamTitle = "Título divergente"
+	divergent.Notes = "tentativa de sobrescrita"
+	second := validPayload()
+	second.Course.Slug = secondSlug
+	second.Subjects[0].Lessons[0].Questions[0].Source = &divergent
+
+	if _, err := Import(ctx, pool, second, false); err == nil {
+		t.Fatal("expected divergent source metadata to abort import")
+	}
+
+	var secondCourseCount int
+	if err := pool.QueryRow(ctx, `SELECT COUNT(*) FROM courses WHERE slug = $1`, secondSlug).Scan(&secondCourseCount); err != nil {
+		t.Fatalf("check rolled-back course: %v", err)
+	}
+	if secondCourseCount != 0 {
+		t.Fatalf("divergent import left %d course row(s); expected rollback", secondCourseCount)
+	}
+
+	var examTitle, notes string
+	if err := pool.QueryRow(ctx, `
+		SELECT COALESCE(exam_title, ''), COALESCE(notes, '')
+		FROM question_sources
+		WHERE source_type = 'OFICIAL_IGEDUC'
+		  AND COALESCE(question_ref, '') = $1
+		  AND COALESCE(source_url, '') = $2
+	`, sourceRef, sourceURL).Scan(&examTitle, &notes); err != nil {
+		t.Fatalf("read preserved source: %v", err)
+	}
+	if examTitle != original.ExamTitle || notes != original.Notes {
+		t.Fatalf("existing source mutated: title=%q notes=%q", examTitle, notes)
+	}
+}
