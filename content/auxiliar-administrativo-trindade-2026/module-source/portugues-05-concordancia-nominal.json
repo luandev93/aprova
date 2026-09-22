@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic_key": "AUX-POR-05",
+    "topic": "Concordância nominal",
+    "position": 5,
+    "source_section": "Edital Trindade/PE 2026 — Língua Portuguesa",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 26,
+    "produced_in_this_file": 26
+  },
+  "lesson": {
+    "title": "Aula 05 — Concordância nominal",
+    "objective": "Aplicar as regras de concordância entre substantivos e seus determinantes, adjetivos e expressões especiais, com foco no padrão de cobrança da IGEDUC.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 05 — Concordância nominal\n\n## 1. Regra geral\nNa concordância nominal, artigos, pronomes, numerais e adjetivos ajustam gênero e número ao substantivo a que se referem.\n\nExemplos:\n- **as certidões corretas**;\n- **dois formulários incompletos**;\n- **aquelas planilhas atualizadas**.\n\n## 2. Adjetivo relacionado a mais de um substantivo\nQuando um adjetivo posposto se refere a dois ou mais substantivos de gêneros diferentes, a forma regular é o **masculino plural**:\n- o ofício e a certidão **arquivados**;\n- a ata e o relatório **válidos**.\n\nEm prova, verifique se o adjetivo realmente se refere a todos os substantivos ou apenas ao mais próximo.\n\n## 3. “Anexo”, “incluso” e “junto”\nComo adjetivos, concordam com o substantivo:\n- seguem **anexas** as certidões;\n- estão **inclusas** as declarações.\n\nA locução **em anexo** é invariável:\n- as planilhas seguem **em anexo**.\n\n## 4. “Meio” e “meia”\n- **meio** = “um pouco” → advérbio, invariável: servidoras **meio** preocupadas;\n- **meio/meia** = numeral/adjetivo → varia: **meia** hora, **meio** expediente.\n\nNa indicação de horário: **meio-dia e meia** (= meia hora).\n\n## 5. “Bastante”\n- diante de substantivo, com valor de “muitos/muitas”, pode variar: **bastantes requerimentos**;\n- intensificando adjetivo ou advérbio, é invariável: servidores **bastante atentos**.\n\n## 6. “Menos”\nÉ invariável:\n- **menos** documentos;\n- **menos** ocorrências.\nA forma “menas” não pertence à norma-padrão.\n\n## 7. “Obrigado”\nNa fórmula de agradecimento, concorda com quem fala:\n- homem: **obrigado**;\n- mulher: **obrigada**;\n- grupo feminino: **obrigadas**;\n- grupo masculino ou misto: **obrigados**.\n\n## 8. “Mesmo” e “próprio”\nQuando significam “o próprio”, variam:\n- elas **mesmas** conferiram;\n- os servidores **próprios** revisaram o registro.\n\n## 9. “Só”\n- “sozinho” → adjetivo variável: eles ficaram **sós**;\n- “apenas” → advérbio invariável: ficaram ali **só** por dez minutos.\n\n## 10. “Quite”\nÉ adjetivo e varia em número:\n- o fornecedor está **quite**;\n- os fornecedores estão **quites**.\n\n## 11. Expressões com “é proibido”, “é necessário”, “é bom”\nSem determinante, essas expressões costumam permanecer no masculino singular:\n- é proibido entrada de pessoas estranhas;\n- é necessário atenção.\n\nQuando o substantivo vem determinado, há concordância:\n- é **proibida a entrada**;\n- é **necessária a apresentação** do documento;\n- é **boa a água** após o tratamento.\n\n## 12. “O mais... possível”\nNa construção **o mais + adjetivo + possível**, “possível” permanece no singular:\n- documentos o mais completos **possível**.\n\nCom artigo no plural, a concordância acompanha a estrutura:\n- os documentos mais completos **possíveis**.\n\n## 13. “Tal... qual”\nCada termo concorda com seu próprio referente:\n- os relatórios ficaram **tais quais** os modelos.\n\n## 14. Estratégia de prova\n1. localize o substantivo núcleo;\n2. identifique quais palavras realmente se referem a ele;\n3. determine gênero e número;\n4. verifique se a palavra é adjetivo variável ou advérbio invariável;\n5. em sujeito composto, confira se o predicativo se refere ao conjunto;\n6. trate palavras como “meio”, “bastante” e “só” pelo **sentido na frase**, não pela aparência.\n\n## 15. Perfil IGEDUC observado\nAs provas de Auxiliar Administrativo de Garanhuns/PE e Parnamirim/PE fornecidas para calibração cobram a concordância por meio de alternativas curtas, com erros localizados em gênero, número ou comportamento de palavras especiais. O banco APROVA mantém essa proximidade de operação cognitiva, mas usa enunciados e contextos originais.",
+    "question_pool_policy": {
+      "target": 26,
+      "current_batch": 26,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-POR-CN-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Em um processo administrativo, qual redação apresenta concordância nominal adequada?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Foram juntado ao processo as certidões solicitadas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Foram juntadas ao processo os certidões solicitados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Foram juntadas ao processo as certidões solicitadas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Foi juntadas ao processo as certidões solicitada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Foram juntados ao processo as certidões solicitadas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Certidões” é substantivo feminino plural; por isso, as formas que a qualificam ou integram a construção passiva devem concordar: “juntadas” e “solicitadas”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a frase em que a palavra “meio” foi empregada corretamente.",
+        "options": [
+          {
+            "position": 1,
+            "body": "As servidoras ficaram meio preocupadas com o prazo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "As servidoras ficaram meias preocupadas com o prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os servidores ficaram meios preocupados com o prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A servidora ficou meia preocupada com o prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "As servidoras ficaram meios preocupadas com o prazo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Quando “meio” equivale a “um pouco”, funciona como advérbio e permanece invariável: “meio preocupadas”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Qual alternativa está correta quanto à concordância da palavra “menos”?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Foram registradas menas solicitações nesta semana.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O setor recebeu menas correspondências ontem.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A equipe encontrou menas falhas no cadastro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Foram encaminhados menosas cópias ao arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Foram registradas menos ocorrências nesta semana.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "“Menos” é invariável; não existe a forma “menas”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância nominal em contexto de alternativa"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Ao encerrar o atendimento, uma servidora agradece ao cidadão. Qual forma está de acordo com a norma-padrão?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Muito obrigado, disse a servidora.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Muito obrigada, disse a servidora.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Muitos obrigada, disse a servidora.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Muito obrigadas, disse a servidora.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Muita obrigado, disse a servidora.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na fórmula de agradecimento, “obrigado/obrigada” concorda com quem fala. Como o falante é uma servidora, usa-se “obrigada”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "As servidoras mesmo revisaram os formulários.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "As servidora mesmas revisaram os formulários.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "As servidoras mesmos revisaram os formulários.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "As servidoras mesmas revisaram os formulários.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "As servidoras mesma revisaram os formulários.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com sentido de “próprias”, “mesmo” é variável e concorda com o termo a que se refere: “as servidoras mesmas”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância nominal em contexto de alternativa"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Em qual frase “só” está corretamente flexionado com o sentido de “sozinho”?",
+        "options": [
+          {
+            "position": 1,
+            "body": "As técnicas ficaram só na sala após o expediente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Os técnicos ficou sós na sala após o expediente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os técnicos ficaram sós na sala após o expediente.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "As técnicas ficaram sóses na sala após o expediente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os técnicos ficaram sóses na sala após o expediente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com sentido de “sozinho”, “só” é adjetivo e varia: singular “só”, plural “sós”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a frase correta quanto ao emprego da locução “em anexo”.",
+        "options": [
+          {
+            "position": 1,
+            "body": "As planilhas seguem em anexo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "As planilhas seguem em anexas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os relatórios seguem em anexos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A planilha segue em anexa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "As planilhas seguem em anexa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A locução “em anexo” é invariável. Diferentemente do adjetivo “anexo”, não concorda com o substantivo.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa em que as duas ocorrências de “bastante” estão corretamente empregadas.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Havia bastante requerimentos e servidores bastantes atentos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Havia bastantes requerimento e servidores bastante atentos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Havia bastante requerimentos e servidores bastante atentos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Havia bastantes requerimentos e servidores bastantes atentos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Havia bastantes requerimentos e servidores bastante atentos.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Antes de substantivo, “bastante” pode equivaler a “muitos” e varia: “bastantes requerimentos”. Como advérbio intensificando “atentos”, permanece invariável: “bastante atentos”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a construção plenamente correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "É proibido a entrada de pessoas não autorizadas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "É proibida a entrada de pessoas não autorizadas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "É proibidas a entrada de pessoas não autorizadas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "É proibida entrada de pessoas não autorizadas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "São proibido a entrada de pessoas não autorizadas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com o substantivo determinado pelo artigo “a”, o predicativo concorda com ele: “É proibida a entrada”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Qual alternativa está correta segundo a concordância nominal?",
+        "options": [
+          {
+            "position": 1,
+            "body": "É necessário a apresentação do documento original.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "São necessária a apresentação do documento original.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "É necessários a apresentação do documento original.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "É necessária a apresentação do documento original.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "É necessárias a apresentação do documento original.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Como “apresentação” vem determinada pelo artigo “a”, o adjetivo deve concordar no feminino singular: “necessária”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Após a conferência financeira, qual registro está correto?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Os fornecedores estão quite com suas obrigações.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Os fornecedor estão quites com suas obrigações.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os fornecedores estão quites com suas obrigações.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Os fornecedores estão quita com suas obrigações.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os fornecedores estão quites com sua obrigaçãos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Quite” é adjetivo e concorda em número com o termo a que se refere: “os fornecedores estão quites”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância nominal em contexto de alternativa"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a frase correta quanto à concordância do adjetivo destacado.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O parecer e a certidão permaneceram arquivados em pasta própria.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O parecer e a certidão permaneceram arquivadas em pasta própria.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O parecer e a certidão permaneceu arquivado em pasta própria.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O parecer e a certidão permaneceram arquivado em pasta própria.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O parecer e a certidão permaneceram arquivada em pasta própria.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Quando o adjetivo posposto se refere a substantivos de gêneros diferentes, a concordância regular vai ao masculino plural: “arquivados”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Em qual alternativa o adjetivo posposto concorda corretamente com dois substantivos de gêneros diferentes?",
+        "options": [
+          {
+            "position": 1,
+            "body": "A equipe revisou o ofício e a certidão completa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A equipe revisou o ofício e a certidão completas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A equipe revisou o ofício e a certidão completo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equipe revisou o ofício e a certidão completaos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A equipe revisou o ofício e a certidão completos.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O adjetivo refere-se simultaneamente a “ofício” e “certidão”; por haver gêneros diferentes, usa-se o masculino plural: “completos”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Está incluso no processo as declarações solicitadas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Estão inclusas no processo as declarações solicitadas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Estão incluso no processo as declarações solicitadas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Está inclusas no processo as declarações solicitadas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Estão inclusos no processo as declarações solicitadas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Inclusas” concorda com “as declarações”, feminino plural; a forma verbal também vai ao plural: “estão inclusas”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Qual redação está correta?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Dado as inconsistências, o setor refez a conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Dadas os inconsistências, o setor refez a conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Dado os inconsistências, o setor refez a conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Dadas as inconsistências, o setor refez a conferência.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Dados as inconsistências, o setor refez a conferência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na construção reduzida “dadas as inconsistências”, o particípio/adjetivo concorda com o substantivo feminino plural.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta quanto ao uso de “possível”.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Foram enviados documentos o mais completos possíveis.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Foram enviados documentos os mais completo possível.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Foram enviados documentos o mais completos possível.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Foram enviados documentos o mais completo possíveis.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Foram enviados documentos os mais completos possível.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na estrutura “o mais ... possível”, “possível” permanece no singular: “documentos o mais completos possível”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Qual frase apresenta concordância nominal adequada?",
+        "options": [
+          {
+            "position": 1,
+            "body": "As cópias e os originais permaneceram intactos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "As cópias e os originais permaneceram intactas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "As cópias e os originais permaneceu intactos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "As cópias e os originais permaneceram intacto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "As cópias e os originais permaneceram intactas e intacto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O predicativo refere-se a dois substantivos de gêneros diferentes; a concordância regular é no masculino plural: “intactos”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância nominal em contexto de alternativa"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a frase correta quanto à correlação “tal... qual”.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Os relatórios ficaram tal quais os modelos aprovados.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Os relatórios ficaram tais qual os modelos aprovados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Os relatórios ficaram tal qual os modelos aprovados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Os relatórios ficaram tais qualis os modelos aprovados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Os relatórios ficaram tais quais os modelos aprovados.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Em “tal... qual”, cada termo concorda com seu referente: “tais” com “relatórios” e “quais” com “modelos”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A reunião começou ao meio-dia e meio.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A reunião começou ao meio-dia e meia.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "A reunião começou à meio-dia e meia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A reunião começou ao meio-dia e meias.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A reunião começou ao meio dia e meio.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na expressão de horário, “meia” corresponde a “meia hora”; por isso, a forma correta é “meio-dia e meia”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Qual alternativa emprega corretamente “só” em dois valores diferentes?",
+        "options": [
+          {
+            "position": 1,
+            "body": "As servidoras ficaram só, mas sós por alguns minutos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "As servidoras ficaram sós, mas sós por alguns minutos apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "As servidoras ficaram só, mas só durante a conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "As servidoras ficaram sós, mas só durante a conferência.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "As servidoras ficaram sóses, mas só durante a conferência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "No primeiro caso, “sós” significa “sozinhas” e varia; no segundo, “só” significa “apenas” e funciona como advérbio, permanecendo invariável.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a redação correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "As empresas e o órgão declararam-se quite com o Município.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "As empresas e o órgão declarou-se quites com o Município.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "As empresas e o órgão declararam-se quites com o Município.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "As empresas e o órgão declararam-se quita com o Município.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "As empresas e o órgão declararam-se quiteses com o Município.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O adjetivo “quite” vai ao plural porque se refere ao sujeito composto: “as empresas e o órgão ... quites”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância nominal em contexto de alternativa"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Duas servidoras encerram conjuntamente uma apresentação. Qual forma de agradecimento está correta?",
+        "options": [
+          {
+            "position": 1,
+            "body": "“Muito obrigadas”, disseram as servidoras.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "“Muito obrigado”, disseram as servidoras.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "“Muita obrigadas”, disseram as servidoras.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "“Muitos obrigada”, disseram as servidoras.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "“Muito obrigados”, disseram as servidoras.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Como quem agradece são duas mulheres, o adjetivo deve ir ao feminino plural: “obrigadas”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa em que a concordância está correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Segue anexo ao processo o ofício e a certidão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Seguem anexas ao processo o ofício e a certidão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Segue anexos ao processo o ofício e a certidão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Seguem anexa ao processo o ofício e a certidão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Seguem anexos ao processo o ofício e a certidão.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O sujeito composto “o ofício e a certidão” exige “seguem”; o predicativo/adjetivo referente aos dois substantivos de gêneros diferentes fica no masculino plural: “anexos”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Qual alternativa está de acordo com a norma-padrão?",
+        "options": [
+          {
+            "position": 1,
+            "body": "É bom a água do bebedouro após a manutenção.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "É boa a água do bebedouro após a manutenção.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "São boa a água do bebedouro após a manutenção.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "É boas a água do bebedouro após a manutenção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "É bom as água do bebedouro após a manutenção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com o substantivo determinado pelo artigo “a”, o adjetivo concorda com ele: “É boa a água...”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a frase correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A ata e o relatório foram consideradas válidas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A ata e o relatório foram considerado válido.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A ata e o relatório foi considerados válidos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A ata e o relatório foram considerados válidos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "A ata e o relatório foram consideradas válidos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O predicativo refere-se ao conjunto “a ata e o relatório”; com gêneros diferentes, emprega-se o masculino plural: “considerados válidos”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q6/Q8 — concordância nominal em contexto de alternativa"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-POR-CN-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "statement": "Em qual alternativa todas as formas destacadas respeitam a concordância nominal?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Havia bastante pendências, mas as servidoras estavam meias cansadas e permaneceram só até o fim.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Havia bastantes pendências, mas as servidoras estavam meias cansadas e permaneceram sós até o fim.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Havia bastantes pendências, mas as servidoras estavam meio cansadas e permaneceram sós até o fim.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Havia bastante pendências, mas as servidoras estavam meio cansadas e permaneceram sós até o fim.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Havia bastantes pendências, mas as servidoras estavam meios cansadas e permaneceram só até o fim.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Bastantes” varia porque determina “pendências”; “meio”, com sentido de “um pouco”, é advérbio e não varia; “sós”, com sentido de “sozinhas”, concorda com “servidoras”.",
+        "topic_tags": [
+          "Concordância nominal"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q5 — concordância nominal em frase"
+        ]
+      }
+    ]
+  }
+}
