@@ -1,0 +1,1183 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-17",
+    "topic": "Apoio na elaboração de relatórios e levantamentos administrativos",
+    "position": 17,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 24,
+    "produced_in_this_file": 24
+  },
+  "lesson": {
+    "title": "Aula 17 — Relatórios e levantamentos administrativos",
+    "objective": "Apoiar relatórios e levantamentos com dados confiáveis, período, fonte, critérios, cálculos, versões e apresentação adequados à finalidade.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 17 — Relatórios e levantamentos administrativos\n\n## 1. Escopo\nDefina o que será medido, para qual período, unidade e finalidade.\n\n## 2. Fonte\nRegistre a origem dos dados e preserve referência ao conjunto consultado.\n\n## 3. Qualidade dos dados\nVerifique ausências, duplicidades, divergências e filtros.\n\n## 4. Cálculos\nConfira totais, percentuais, denominadores e fórmulas.\n\n## 5. Comparabilidade\nCompare períodos e unidades apenas quando critérios forem compatíveis.\n\n## 6. Fato x análise\nDiferencie números observados, estimativas e interpretações.\n\n## 7. Tabelas e gráficos\nDevem representar fielmente a base de dados.\n\n## 8. Metodologia\nQuando necessário, registre filtros, critérios e regra de cálculo.\n\n## 9. Versão\nRelatórios retificados precisam ser identificados e vinculados à versão anterior.\n\n## 10. Perfil IGEDUC\nCraíbas/AL 2025 apresenta evidência direta de relatório no bloco profissional. O APROVA amplia para qualidade, comparabilidade e rastreabilidade.",
+    "primary_sources": [],
+    "question_pool_policy": {
+      "target": 24,
+      "current_batch": 24,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-REL-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "finalidade",
+        "statement": "Um relatório administrativo deve apresentar informações de forma:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "aleatória.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "baseada em opinião pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "organizada, verificável e adequada à finalidade do levantamento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "sem identificação de período.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "sem fonte de dados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Relatório precisa permitir compreensão e verificação.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "período",
+        "statement": "Ao informar quantidade mensal de atendimentos, o relatório deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "indicar claramente o período a que os dados se referem.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar período implícito.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "misturar meses sem aviso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "omitir datas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar sempre o ano inteiro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sem período, o número perde contexto.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "fonte",
+        "statement": "Quando dados vêm de sistema administrativo, é adequado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ocultar a origem.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar valores para ajustar expectativa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar memória do servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "copiar números sem conferir.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "registrar a fonte ou origem dos dados utilizados no levantamento.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Origem documentada aumenta rastreabilidade.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "totalização",
+        "statement": "Antes de apresentar total de registros, o auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar o maior valor encontrado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "conferir se o cálculo e o conjunto de dados correspondem ao escopo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somar linhas ocultas sem saber o motivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o total manualmente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar filtros ativos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Total correto depende tanto do cálculo quanto do escopo.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "tabela",
+        "statement": "Uma tabela em relatório é útil quando:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substitui qualquer explicação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "não possui títulos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "mistura unidades sem indicação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "organiza dados comparáveis em linhas e colunas com cabeçalhos claros.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usa colunas sem significado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Tabelas facilitam comparação quando estruturadas.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "gráfico",
+        "statement": "Um gráfico deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "corrigir automaticamente dados errados.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ocultar valores inconvenientes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ser escolhido apenas pela aparência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "representar fielmente os dados de origem e usar tipo adequado à informação.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dispensar legenda quando necessária.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Visualização não compensa dados ruins.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "revisão",
+        "statement": "Antes de enviar relatório, é adequado revisar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente a capa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "números, período, fontes, títulos e conclusões apresentadas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apenas a fonte tipográfica.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "nada, se foi gerado por sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "somente o nome do arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Revisão reduz erro de conteúdo e apresentação.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "comparação temporal",
+        "statement": "Um relatório compara 2025 com 2026, mas 2026 possui dados apenas até junho. Qual cuidado é necessário?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "deixar claro que os períodos não são equivalentes ou comparar recortes equivalentes.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "comparar totais anuais diretamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "duplicar os meses faltantes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "projetar valores sem informar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "omitir a diferença de período.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Comparações exigem bases temporais compatíveis.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "percentual",
+        "statement": "Um relatório afirma aumento de 20%, mas não informa os valores de base. A melhoria mais adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substituir o percentual por adjetivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "arredondar para 50%.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "retirar qualquer número.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar apenas gráfico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apresentar os valores de referência e o método de cálculo quando relevante.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Base e método ajudam a interpretar percentuais.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "fato x análise",
+        "statement": "Qual prática melhora a qualidade do relatório?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apresentar opinião como fato.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "omitir dados que contrariem a hipótese.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "distinguir dados observados de interpretações ou conclusões.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "misturar estimativa e realizado sem marcação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar linguagem emocional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Separar evidência de interpretação melhora transparência.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "amostra",
+        "statement": "Um levantamento usa apenas parte dos registros. O relatório deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "tratar a amostra como universo total.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ocultar a quantidade analisada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar os registros selecionados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "afirmar precisão absoluta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "informar o critério de seleção/amostragem quando isso afetar a interpretação.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Amostra precisa de contexto para evitar generalização indevida.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "dados ausentes",
+        "statement": "Há 15 registros sem informação de setor. O relatório deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "distribuir aleatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "excluir sem informar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "identificar a ausência e tratá-la de modo explícito, sem atribuir setor por suposição.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "atribuir todos ao maior setor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "inventar valores.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Dados ausentes são parte da qualidade do levantamento.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "versão",
+        "statement": "Dois relatórios têm o mesmo título, mas números diferentes. Antes de enviar, deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "enviar ambos sem explicação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "escolher o maior arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "mesclar os totais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "identificar a versão válida e conferir a origem das diferenças.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar o mais antigo sempre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle de versão evita divulgação divergente.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "indicador",
+        "statement": "Um indicador de prazo médio depende de datas de entrada e conclusão. Se parte das datas está errada, o indicador:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "pode ficar distorcido e deve ser revisto após correção dos dados.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "permanece exato.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "melhora com mais linhas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "dispensa revisão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pode ser ajustado manualmente sem critério.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Indicadores herdam a qualidade dos dados de origem.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "levantamento solicitado",
+        "statement": "A chefia pede “quantos pedidos pendentes existem por setor”. O levantamento deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "contar todos os pedidos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "definir o critério de pendência, filtrar o status correto e agrupar por setor.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "considerar apenas o setor maior.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar ordem de chegada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "contar documentos anexos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Pergunta administrativa deve ser traduzida em critérios de dados.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "anexo metodológico",
+        "statement": "Em levantamento complexo, uma nota metodológica curta pode ser útil para:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "aumentar o número de páginas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "explicar origem, período, filtros e regras usadas no cálculo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "substituir todos os dados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "evitar revisão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dispensar identificação do relatório.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Metodologia facilita reprodução e entendimento.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "denominador",
+        "statement": "Um relatório apresenta taxa de 90% de conclusão, mas exclui 40 demandas sem explicar. O principal problema é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a taxa é necessariamente correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "excluir dados sempre melhora o indicador.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "percentuais não precisam de base.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a única falha é estética.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o denominador pode estar inadequado ou incompleto, comprometendo a interpretação da taxa.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Taxa depende da população usada no cálculo.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "duplicidade",
+        "statement": "O levantamento contém registros duplicados do mesmo protocolo. Antes de totalizar, deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "contar tudo porque está no sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar registros aleatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "identificar e tratar a duplicidade conforme o critério do levantamento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "dividir o total por dois sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar apenas as duplicatas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Duplicidades podem inflar resultados.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "comparabilidade",
+        "statement": "Dois setores registram “concluído” com critérios diferentes. Comparar suas taxas diretamente pode ser inadequado porque:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "taxas sempre são comparáveis.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o tamanho do setor corrige o problema.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "basta usar cores iguais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "as definições operacionais não são equivalentes e precisam ser harmonizadas ou explicitadas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "diferenças de definição não afetam indicadores.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Indicadores exigem conceitos consistentes.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "erro encontrado após envio",
+        "statement": "Após enviar relatório, o setor identifica erro material que altera o total. A conduta adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "comunicar a correção e emitir versão retificada conforme o procedimento, preservando rastreabilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "editar silenciosamente a cópia local.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ignorar se ninguém percebeu.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o e-mail enviado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar outro relatório sem referência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Erro relevante precisa de correção transparente.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um relatório usa período errado, contém duplicatas e gráfico coerente com os dados incorretos. Qual avaliação é correta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o gráfico pode estar tecnicamente correto, mas o relatório continua inválido para a finalidade porque a base está errada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o gráfico valida todo o relatório.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "duplicatas não afetam total.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "basta mudar o título.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "período não importa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Visualização correta de dados incorretos continua produzindo resultado inadequado.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Relatório deve identificar período e fonte quando relevantes.\nII. Estimativas podem ser apresentadas como dados realizados sem distinção.\nIII. Duplicidades podem distorcer levantamentos.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretas. II é falsa.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "reprodutibilidade",
+        "statement": "Qual característica torna um levantamento mais auditável?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar apenas conhecimento tácito.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar filtros, critérios e fonte de modo que outra pessoa autorizada possa reproduzir o resultado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar filtros sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "manter fórmulas ocultas sem documentação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir números por impressões.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Reprodutibilidade facilita validação.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-CP-REL-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "síntese executiva",
+        "statement": "Uma síntese executiva é útil quando:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "omite limitações.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "substitui qualquer evidência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apresenta apenas opinião.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usa linguagem vaga para evitar números.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "resume resultados e pontos críticos sem substituir os dados e critérios que sustentam o relatório.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Síntese deve ser fiel ao relatório completo.",
+        "topic_tags": [
+          "Apoio na elaboração de relatórios e levantamentos administrativos"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q27 — relatório administrativo"
+        ],
+        "source_basis": []
+      }
+    ]
+  }
+}
