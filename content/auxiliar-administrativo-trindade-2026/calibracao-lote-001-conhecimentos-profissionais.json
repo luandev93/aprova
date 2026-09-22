@@ -330,31 +330,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "informar que o pedido foi aprovado, para evitar nova cobrança.",
+          "body": "informar que o pedido foi aprovado para encerrar a cobrança, ainda que a chefia não tenha decidido.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "ignorar a mensagem até existir decisão definitiva.",
+          "body": "aguardar a decisão definitiva sem responder, mesmo que o fluxo institucional preveja retorno intermediário.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "informar objetivamente o estágio da demanda, sem antecipar decisão que não foi tomada, e indicar o canal ou prazo disponível quando houver.",
+          "body": "informar objetivamente que a solicitação aguarda decisão e indicar o canal ou prazo de acompanhamento, quando houver.",
           "is_correct": true
         },
         {
           "position": 4,
           "label": "D",
-          "body": "encaminhar documentos internos sigilosos para demonstrar que o setor está trabalhando.",
+          "body": "encaminhar documentos internos restritos para demonstrar ao solicitante que o setor já iniciou a análise.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "usar linguagem informal e abreviações pessoais, pois o e-mail não integra a comunicação institucional.",
+          "body": "responder com abreviações pessoais e linguagem informal, pois o e-mail não integra a comunicação institucional.",
           "is_correct": false
         }
       ],
@@ -482,31 +482,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "atender apenas por ordem de chegada, ignorando prazos e dependências.",
+          "body": "seguir apenas a ordem de chegada, sem considerar prazo, impacto ou dependências entre as demandas.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "mapear prazo, prioridade e dependências, solicitar imediatamente a informação externa necessária e organizar a execução das demais demandas sem perder o acompanhamento.",
+          "body": "mapear prazos e dependências, solicitar a informação externa necessária e avançar nas demais demandas acompanhando a pendência.",
           "is_correct": true
         },
         {
           "position": 3,
           "label": "C",
-          "body": "deixar a demanda dependente sem qualquer ação até o outro setor se manifestar espontaneamente.",
+          "body": "deixar a demanda dependente sem qualquer ação até que o outro setor se manifeste espontaneamente.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "considerar concluída a demanda dependente para que não apareça como pendente.",
+          "body": "marcar a demanda dependente como concluída e retomar o assunto somente se houver nova cobrança do interessado.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "interromper todas as atividades até receber a informação externa.",
+          "body": "interromper todas as demais atividades do setor até que a informação externa necessária seja recebida.",
           "is_correct": false
         }
       ],
