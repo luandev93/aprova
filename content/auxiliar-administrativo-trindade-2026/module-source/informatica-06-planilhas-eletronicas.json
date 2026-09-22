@@ -395,8 +395,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "=SE(D2>=E2;\"OK\";\"Pendente\")",
-            "is_correct": true
+            "body": "=D2+E2=\"OK\"",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -407,8 +407,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "=D2+E2=\"OK\"",
-            "is_correct": false
+            "body": "=SE(D2>=E2;\"OK\";\"Pendente\")",
+            "is_correct": true
           }
         ],
         "explanation": "A função SE testa uma condição lógica e retorna um valor quando verdadeira e outro quando falsa.",
@@ -445,8 +445,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "=SOMASE(A:A;\"Farmácia\";B:B)",
-            "is_correct": true
+            "body": "=SOMA(A:A;\"Farmácia\";B:B)",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -457,8 +457,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "=SOMA(A:A;\"Farmácia\";B:B)",
-            "is_correct": false
+            "body": "=SOMASE(A:A;\"Farmácia\";B:B)",
+            "is_correct": true
           }
         ],
         "explanation": "SOMASE soma valores de um intervalo quando o critério é atendido em outro intervalo correspondente.",
