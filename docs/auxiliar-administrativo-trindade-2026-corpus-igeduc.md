@@ -344,7 +344,28 @@ Evidências que fecham lacunas da matriz:
 - AUX-DA-01: Q14 — deveres do agente/servidor, cumprimento de ordem legal e limite diante de ordem manifestamente ilegal;
 - AUX-DA-03: Q16 — controle, registro, conservação e uso correto do patrimônio público.
 
-### 2.13 Corpus suplementar para lacunas temáticas
+### 2.13 Policlínica Regional de Saúde em Paulo Afonso/BA — Assistente Administrativo — Edital 001/2026
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/137/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/137/anexos/51ec47ea-5d46-42f3-958b-472298072e77.pdf
+
+Gabarito definitivo:
+- publicado na página oficial do certame em 08/05/2026.
+
+Estrutura observada:
+- 60 questões de cinco alternativas, já no mesmo número de opções exigido pelo APROVA;
+- enunciados contextualizados e uso frequente de assertivas, associação de colunas e aplicação em rotina institucional;
+- regra expressa no próprio caderno para considerar softwares e legislação em suas versões vigentes na data da prova.
+
+Evidências que reforçam lacunas anteriormente fechadas apenas por corpus suplementar:
+- AUX-POR-03: Q7 — mecanismos de coesão e coerência, progressão textual, continuidade e unidade de sentido;
+- AUX-INF-11: Q15 — Microsoft PowerPoint, Slide Mestre, Layout, Animação e Transição em associação de colunas;
+- AUX-DA-01: Q31 — cargo, emprego e função pública, diretamente aderente à classificação de agentes/vínculos públicos.
+
+### 2.14 Corpus suplementar para lacunas temáticas
 
 O corpus principal de calibração continua priorizando cargos administrativos de nível médio. Para tópicos em que os 12 cadernos principais não forneceram incidência direta suficiente, foram consultados cadernos IGEDUC especializados. Eles servem para comprovar forma de cobrança do tópico, **não** para elevar artificialmente a dificuldade do curso.
 
@@ -434,11 +455,11 @@ Regra editorial: explicitar o ambiente quando o comportamento variar por versão
 
 ## 6. Estado do corpus
 
-- provas/cadernos administrativos IGEDUC analisados no corpus principal: **12** (Auxiliar, Assistente e Agente Administrativo de nível médio);
-- questões históricas do corpus principal lidas: **740**;
-- gabaritos definitivos/publicados correspondentes conferidos: **12**;
+- provas/cadernos administrativos IGEDUC analisados no corpus principal: **13** (Auxiliar, Assistente e Agente Administrativo de nível médio);
+- questões históricas do corpus principal lidas: **800**;
+- gabaritos definitivos/publicados correspondentes conferidos: **13**;
 - matriz vigente de Trindade reconferida: 59/59 tópicos;
-- composição do corpus principal: **380 itens V/F + 300 questões de quatro alternativas + 60 questões de cinco alternativas**;
+- composição do corpus principal: **380 itens V/F + 300 questões de quatro alternativas + 120 questões de cinco alternativas**;
 - corpus suficiente para iniciar e ampliar a calibração: **SIM**;
 - corpus suficiente para afirmar frequência estatística completa da IGEDUC em todos os 59 tópicos: **NÃO**; presença documental por tópico não será convertida em frequência sem amostra adequada;
 - próximas ampliações serão dirigidas por necessidade editorial, não para forçar uma frequência estatística inexistente.
@@ -453,6 +474,6 @@ Estado em 22/09/2026:
 - tópicos com pelo menos uma referência IGEDUC documental registrada: **59**;
 - tópicos ainda sem referência documental registrada: **0**.
 
-As últimas oito lacunas foram fechadas por Tuparetama/PE, São José do Campestre/RN, Serraria/PB e pelo corpus suplementar jurídico/Português acima. Nos tópicos apoiados por cargo especializado, a evidência serve apenas para forma de cobrança; dificuldade e contexto continuam calibrados pelo corpus administrativo de nível médio.
+As últimas oito lacunas foram fechadas por Tuparetama/PE, São José do Campestre/RN, Serraria/PB e pelo corpus suplementar jurídico/Português; o caderno de Assistente Administrativo da Policlínica de Paulo Afonso/BA reforçou diretamente Coerência textual, PowerPoint e Agentes públicos em cargo administrativo de nível médio. Nos tópicos apoiados por cargo especializado, a evidência serve apenas para forma de cobrança; dificuldade e contexto continuam calibrados pelo corpus administrativo de nível médio.
 
 Ter 59/59 tópicos com ao menos uma referência documental **não** significa que a banca cobre todos com a mesma frequência. O fechamento é de cobertura documental, não de incidência estatística.
