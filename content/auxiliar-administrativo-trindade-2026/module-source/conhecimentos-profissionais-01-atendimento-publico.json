@@ -1,0 +1,1539 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-01",
+    "topic": "Atendimento ao público e orientação aos usuários dos serviços administrativos",
+    "position": 1,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 30,
+    "produced_in_this_file": 30
+  },
+  "lesson": {
+    "title": "Aula 01 — Atendimento ao público e orientação aos usuários",
+    "objective": "Atender, compreender e orientar usuários com clareza, respeito, igualdade, linguagem simples e observância dos fluxos e direitos aplicáveis aos serviços públicos.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 01 — Atendimento ao público e orientação aos usuários\n\n## 1. Finalidade\nAtendimento administrativo não é apenas “responder perguntas”. Envolve compreender a demanda, confirmar informações, orientar o fluxo e reduzir retrabalho.\n\n## 2. Princípios do atendimento\nA Lei nº 13.460/2017 determina atendimento adequado, com regularidade, continuidade, efetividade, segurança, atualidade, generalidade, transparência e cortesia.\n\n## 3. Conduta do agente\nEntre as diretrizes legais:\n- urbanidade, respeito, acessibilidade e cortesia;\n- presunção de boa-fé;\n- igualdade, sem discriminação;\n- cumprimento de prazos e normas;\n- linguagem simples e compreensível;\n- vedação de exigências sem previsão aplicável.\n\n## 4. Escuta e confirmação\nAntes de orientar:\n1. identifique o serviço;\n2. confirme o pedido;\n3. consulte a referência institucional;\n4. explique o próximo passo;\n5. registre/encaminhe conforme o fluxo.\n\n## 5. Informação precisa\nSe não houver certeza, confirme antes de responder. Não transforme hipótese em orientação oficial.\n\n## 6. Encaminhamento\nNão poder resolver pessoalmente não autoriza abandonar o usuário. Quando possível, informe o setor, canal ou procedimento competente.\n\n## 7. Prioridades\nA ordem de chegada admite ressalvas legais, urgências e situações de agendamento previstas. Não se criam prioridades pessoais.\n\n## 8. Carta de Serviços\nDeve informar serviços, requisitos, etapas, prazos, formas de prestação, canais e padrões de atendimento.\n\n## 9. Manifestações\nA legislação protege o direito de apresentar reclamações, denúncias, sugestões, elogios e demais manifestações, com procedimentos próprios.\n\n## 10. Proteção de informações\nAtendimento presencial ou digital não elimina a obrigação de proteger dados pessoais e informações restritas.\n\n## 11. Perfil IGEDUC\nParnamirim/PE 2025 cobra a escolha da conduta mais adequada ao cidadão. Garanhuns/PE 2025 acrescenta análise de clareza, confirmação da informação e efeitos do retrabalho. O banco APROVA mantém esse perfil funcional e eleva a plausibilidade dos distratores.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+        "scope": "Lei 13.460/2017 — direitos e diretrizes de atendimento ao usuário"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 30,
+      "current_batch": 30,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-ATD-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conduta básica",
+        "statement": "Um cidadão chega ao setor sem saber exatamente qual unidade deve procurar. Qual conduta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Ouvir a demanda, identificar o serviço procurado e orientar de forma clara o setor ou procedimento adequado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Informar que apenas solicitações perfeitamente formuladas podem ser atendidas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Encaminhar o cidadão ao primeiro setor disponível, sem verificar a demanda.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Pedir que volte outro dia para evitar dúvidas no atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Recusar orientação porque o servidor não executa pessoalmente o serviço solicitado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Atendimento adequado começa pela compreensão da demanda e orientação clara. A Lei 13.460/2017 exige urbanidade, respeito, cortesia e informações precisas e acessíveis.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — escuta e encaminhamento"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "linguagem simples",
+        "statement": "Ao explicar um procedimento a um usuário sem familiaridade com a linguagem administrativa, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar siglas internas para demonstrar domínio técnico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "adaptar a explicação para linguagem simples e compreensível, preservando a precisão.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "repetir o texto normativo sem qualquer contextualização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar jargões para reduzir o tempo de atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "evitar esclarecer etapas para não criar expectativa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 13.460/2017 orienta a utilização de linguagem simples e compreensível, evitando siglas, jargões e estrangeirismos desnecessários.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — comunicação adaptada ao público"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "igualdade de tratamento",
+        "statement": "Dois usuários solicitam o mesmo serviço e se encontram em condições equivalentes. A conduta adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "priorizar aquele que possui relação pessoal com o servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "atender primeiro quem insistir mais.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "aplicar critérios objetivos e tratamento igual, observadas as prioridades legais.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "oferecer procedimento mais simples apenas a usuários conhecidos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar requisitos conforme a impressão subjetiva do atendente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A legislação assegura igualdade no tratamento e veda discriminação, sem afastar prioridades legais.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — princípios de atendimento"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "informação correta",
+        "statement": "O servidor não tem certeza sobre um requisito específico do serviço. O procedimento mais adequado é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "improvisar uma resposta para evitar espera.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "confirmar a informação em fonte institucional ou com a unidade competente antes de orientar.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "informar que qualquer documento serve.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "encerrar o atendimento sem explicação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pedir ao usuário que escolha a regra que deseja seguir.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Quando houver dúvida, a informação deve ser confirmada antes da orientação. Isso reduz retrabalho e evita exigências indevidas.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — confirmação das informações"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "cortesia",
+        "statement": "Um usuário demonstra irritação com a demora. Qual resposta é compatível com atendimento profissional?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Responder no mesmo tom para impor autoridade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar a reclamação e continuar outro atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "manter postura respeitosa, explicar o que pode ser verificado e orientar os próximos passos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "interromper o serviço automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "exigir pedido de desculpas antes de prestar informação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cortesia e respeito devem ser preservados mesmo diante de insatisfação. O servidor deve focar a demanda e os encaminhamentos possíveis.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — atendimento adequado"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "prioridades",
+        "statement": "Sobre ordem de atendimento, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "A ordem de chegada é absoluta e nunca admite exceções.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Prioridades legais podem justificar atendimento preferencial, além de situações de urgência e agendamento previstas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Somente servidores públicos têm direito a prioridade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "A chefia pode criar prioridade pessoal sem critério.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Quem reclamar recebe automaticamente prioridade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 13.460/2017 prevê ordem de chegada, ressalvadas urgências, agendamento e prioridades legais.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — princípios de atendimento"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "orientação incompleta",
+        "statement": "Um usuário pergunta quais documentos são necessários para solicitar determinado serviço. A melhor resposta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "indicar requisitos e documentos conforme orientação institucional vigente, esclarecendo onde confirmar informações adicionais.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "pedir todos os documentos que o servidor considerar úteis, mesmo sem previsão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "informar somente metade dos requisitos para agilizar a fila.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "mandar o usuário pesquisar por conta própria, sem qualquer indicação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "exigir documento novo mesmo quando fato já foi comprovado por documentação válida.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A orientação deve refletir requisitos efetivos do serviço. A Lei 13.460/2017 também veda exigências indevidas e nova prova sobre fato já comprovado em documentação válida.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — orientação adequada"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "escuta ativa",
+        "statement": "Qual comportamento demonstra escuta adequada no atendimento?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "interromper o usuário assim que reconhecer uma palavra-chave.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ouvir a solicitação, confirmar o entendimento e esclarecer pontos necessários antes do encaminhamento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "responder com informação padronizada sem relação com a pergunta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "evitar perguntas para encerrar rapidamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "presumir o pedido com base na aparência do usuário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Confirmar o entendimento reduz ruído e ajuda a orientar corretamente.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — clareza e confirmação"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "canal adequado",
+        "statement": "Uma manifestação de usuário deve ser encaminhada para tratamento conforme o canal institucional adequado. O servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ocultar a manifestação para preservar indicadores.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "orientar o canal competente e, quando fizer parte do fluxo, registrar ou encaminhar a demanda.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "exigir que toda manifestação seja presencial.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "recusar manifestação verbal em qualquer hipótese.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "decidir pessoalmente toda reclamação, mesmo sem competência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 13.460/2017 prevê manifestações por diferentes meios e procedimentos de recepção, análise e ciência ao usuário.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — encaminhamento"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "informações conflitantes",
+        "statement": "Um usuário relata ter recebido duas orientações diferentes sobre a mesma solicitação. Qual resposta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "pedir que escolha a orientação que considerar melhor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "desconsiderar os atendimentos anteriores e fornecer uma terceira orientação informal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "identificar o serviço/protocolo, consultar a referência institucional vigente e explicar objetivamente o procedimento correto.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "encaminhá-lo diretamente à chefia sem triagem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "afirmar que divergências são normais e não precisam ser corrigidas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Diante de conflito, deve-se recuperar a referência institucional aplicável e oferecer orientação verificável. Isso reduz retrabalho e insegurança.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — retrabalho por comunicação vaga"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "exigência indevida",
+        "statement": "Durante o atendimento, um servidor pensa em pedir documento adicional não previsto apenas “por segurança”. Qual conduta é correta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "exigir o documento, porque o atendente pode criar requisitos preventivos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "verificar a base normativa/procedimental e não impor exigência sem previsão aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "pedir o documento somente a usuários desconhecidos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substituir o requisito por taxa informal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "registrar a exigência como regra pessoal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 13.460/2017 veda imposição de exigências, obrigações ou restrições não previstas na legislação aplicável.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — orientação e resolução"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "transparência de etapa",
+        "statement": "O pedido ainda está em análise e não há decisão final. O usuário pergunta o andamento. A resposta adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "informar aprovação para evitar nova consulta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "dizer que não existe qualquer informação enquanto não houver decisão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "explicar o status efetivamente disponível, o setor responsável e eventual prazo/canal de acompanhamento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "fornecer documento interno restrito para provar que houve movimentação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar a data de entrada para reduzir percepção de atraso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A informação deve refletir o estado real da demanda. A Lei 13.460/2017 assegura informações sobre tramitação quando o usuário figure como interessado, observadas restrições legais.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — informação sobre processo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "acessibilidade comunicacional",
+        "statement": "Um usuário tem dificuldade para compreender um formulário extenso. Sem alterar requisitos legais, o atendente deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "recusar auxílio porque o formulário é responsabilidade exclusiva do usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "oferecer orientação acessível sobre campos e etapas, respeitando autonomia e regras do serviço.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "preencher informações por suposição para acelerar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "mandar outro usuário preencher.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "omitir campos obrigatórios.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Acessibilidade e orientação fazem parte do atendimento adequado; o auxílio não autoriza inventar dados ou dispensar requisitos.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — atendimento adequado"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "urbanidade e limites",
+        "statement": "Um cidadão exige que o servidor pratique ato que não pertence às atribuições do setor. A conduta mais adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "praticar o ato para evitar reclamação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "recusar de forma hostil.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "explicar com respeito o limite do setor e indicar, quando possível, o canal ou unidade competente.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar o cidadão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "informar que nenhum órgão poderá tratar do assunto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Urbanidade não significa ultrapassar competência. O correto é orientar sem criar falsa expectativa.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — encaminhamento correto"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "sigilo no balcão",
+        "statement": "Durante atendimento presencial, o servidor percebe que terceiros próximos conseguem ouvir dados pessoais do usuário. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "continuar em voz alta porque o atendimento é público.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "reduzir exposição e adotar meio mais reservado quando a natureza da informação exigir.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "anunciar os dados para confirmar identidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "pedir ao usuário que publique os dados por escrito.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dispensar qualquer verificação de identidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Atendimento público não elimina dever de proteger informações pessoais e restritas. A exposição deve ser minimizada.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — comunicação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "registro de orientação",
+        "statement": "Em serviço complexo, o órgão possui roteiro institucional e comprovante de protocolo. Qual prática reduz retrabalho?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "orientar oralmente sem registrar nada, mesmo quando o sistema prevê protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a demanda e fornecer ao usuário referência para acompanhamento quando prevista.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar anotações pessoais como único controle.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o roteiro a cada atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "evitar confirmar o número do protocolo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Registro e referência de acompanhamento aumentam rastreabilidade e reduzem retornos desnecessários.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — repetição de retornos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "linguagem técnica",
+        "statement": "Um procedimento possui nomenclatura técnica inevitável. Como comunicá-la ao usuário?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar apenas a sigla, sem explicação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "substituir o nome oficial por apelido informal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "informar o termo necessário e explicar seu significado em linguagem simples.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "evitar qualquer explicação para não alongar o atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar nova sigla mais curta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Linguagem simples não impede uso de termos técnicos necessários; exige que sejam explicados de forma compreensível.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — adaptação ao público"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "atendimento multicanal",
+        "statement": "O órgão oferece presencial, telefone e canal eletrônico. Um servidor afirma que somente pedidos por e-mail merecem resposta. Essa postura é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "adequada, porque e-mail sempre substitui os demais canais.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "inadequada; o atendimento deve observar os meios oficialmente oferecidos e as regras de cada serviço.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "adequada apenas para pessoas idosas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "obrigatória para qualquer município.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "irrelevante, pois canais não integram a prestação do serviço.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Se o órgão disponibiliza diferentes meios, o atendimento deve respeitar os canais e procedimentos oficiais, sem discriminação arbitrária.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — alternativa que restringia atendimento ao e-mail"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "carta de serviços",
+        "statement": "A Carta de Serviços ao Usuário serve, entre outras finalidades, para:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substituir toda legislação do órgão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "informar serviços, formas de acesso, requisitos, etapas, prazos e padrões de atendimento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "registrar apenas nomes de servidores.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "eliminar necessidade de atualização de procedimentos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar taxas sem base legal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 13.460/2017 prevê Carta de Serviços com informações claras sobre serviços, requisitos, etapas, prazo, formas de prestação e manifestações.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — orientação ao usuário"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "presunção de boa-fé",
+        "statement": "No atendimento, a presunção de boa-fé do usuário significa que o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "dispensar toda documentação prevista.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "aceitar qualquer informação contraditória sem conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "partir da boa-fé sem deixar de aplicar controles e requisitos legais do serviço.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar indícios objetivos de fraude.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir documentos obrigatórios por declaração verbal em qualquer hipótese.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Boa-fé não elimina requisitos legais ou verificações necessárias; impede tratar o usuário como presumidamente desonesto sem fundamento.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — princípios do atendimento"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "retrabalho",
+        "statement": "Qual situação mais provavelmente gera retrabalho institucional?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "orientação clara e confirmada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registro correto do protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "encaminhamento ao setor competente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "informação vaga, contraditória e sem confirmação do procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "uso de linguagem simples.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Informações vagas ou conflitantes favorecem retornos, erros e atrasos — exatamente o problema explorado na prova de Garanhuns.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — retrabalho"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso de prioridade",
+        "statement": "Há quatro usuários aguardando: dois por ordem de chegada, uma gestante e um usuário com atendimento agendado para aquele horário. Qual conduta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ignorar prioridades porque a fila começou antes.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "atender sempre o agendado antes de qualquer prioridade legal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "aplicar as regras institucionais compatíveis com prioridades legais, urgência e agendamento, sem criar favorecimento pessoal.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "deixar que os usuários decidam entre si.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "atender conhecido do servidor primeiro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A ordem de chegada admite exceções previstas, inclusive prioridades legais, urgências e situações de agendamento. O servidor deve seguir regras objetivas do serviço.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — princípios de atendimento"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "informação parcial",
+        "statement": "O sistema mostra que um processo saiu do protocolo, mas o servidor não consegue confirmar qual analista o recebeu. O usuário pergunta “quem está com meu processo?”. A melhor resposta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "indicar um nome provável para tranquilizá-lo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "informar apenas o que está confirmado, explicar a limitação e consultar/encaminhar a verificação pelo fluxo competente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dizer que o processo foi perdido.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o registro para incluir um analista qualquer.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "recusar qualquer informação sobre o andamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Informação institucional deve ser precisa. Quando algo não está confirmado, o servidor deve distinguir fato de hipótese e buscar verificação.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — confirmação de dados"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "manifestação do usuário",
+        "statement": "Um cidadão quer registrar reclamação sobre serviço público e o setor possui formulário próprio. O atendente pode:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "recusar a reclamação se o usuário não souber citar a norma violada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "condicionar o recebimento ao pagamento de taxa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "orientar o uso do formulário simplificado, sem criar exigências que inviabilizem a manifestação.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "exigir justificativa sobre os motivos pessoais do cidadão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "receber apenas se houver autorização prévia da chefia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 13.460/2017 prevê formulários simplificados e veda exigências que inviabilizem a manifestação ou obriguem o usuário a justificar seus motivos.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — canais de atendimento"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "orientação com competência",
+        "statement": "Um usuário pede interpretação jurídica complexa ao auxiliar administrativo, que não tem atribuição para emitir parecer. Qual resposta é adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "emitir opinião pessoal como se fosse orientação oficial.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "explicar o limite da atuação, fornecer a informação administrativa disponível e encaminhar a questão técnica ao setor competente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "recusar qualquer atendimento relacionado ao processo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "inventar resposta provável.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pedir ao usuário para decidir a interpretação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O atendimento deve ser útil sem ultrapassar competência. O auxiliar pode orientar o fluxo e encaminhar questão especializada.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — orientação adequada"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "tratamento discriminatório",
+        "statement": "Um atendente decide prestar explicações mais detalhadas apenas a usuários que considera “mais instruídos”. Essa prática:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "é adequada porque economiza tempo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "é permitida se não houver reclamação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "viola a igualdade de tratamento e pode prejudicar justamente quem mais necessita de orientação acessível.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "é obrigatória em serviços digitais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "é recomendada pela Carta de Serviços.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 13.460/2017 exige igualdade e acessibilidade. A comunicação pode ser adaptada para compreensão, mas não para restringir atendimento por julgamento pessoal.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — comunicação adaptada"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-027",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "exigência repetida",
+        "statement": "O usuário já apresentou documento válido que comprova determinado fato. Sem alteração da situação e sem regra especial, o atendente pede nova prova do mesmo fato. Segundo a Lei 13.460/2017, a conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "sempre obrigatória.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "adequada por cautela.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "vedada como regra, pois a lei prevê não exigir nova prova sobre fato já comprovado por documentação válida.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "permitida apenas se a fila estiver pequena.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "obrigatória em atendimento presencial.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 13.460/2017 prevê vedação à exigência de nova prova sobre fato já comprovado em documentação válida apresentada.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30 — requisitos e orientação"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-028",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso de comunicação",
+        "statement": "O servidor conhece a norma, mas responde vagamente, não confirma dados e não informa próximos passos. Qual efeito administrativo é mais provável?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "redução automática do tempo de atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "maior segurança do usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "eliminação de retornos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "retrabalho, insegurança e repetição de atendimentos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dispensa de qualquer registro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A prova de Garanhuns explora exatamente a relação entre comunicação vaga, retornos e retrabalho. Clareza e confirmação são componentes do atendimento eficiente.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q41 — efeito da comunicação falha"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-029",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Uma usuária chega com documento válido, mas o atendente cria exigência extra não prevista, usa siglas sem explicar e não informa prazo nem canal de acompanhamento. Quais dimensões do atendimento foram comprometidas?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas a velocidade de digitação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Somente a aparência do balcão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Adequação das exigências, linguagem compreensível e transparência/orientação do serviço.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas a ordem de chegada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Nenhuma, pois o servidor pode definir o fluxo individualmente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O caso combina três falhas: requisito sem base, comunicação inacessível e ausência de informação sobre etapas/acompanhamento.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30",
+          "AESGA Garanhuns/PE 2025 Q41"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ATD-030",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Atendimento eficiente exige informação clara e confirmada.\nII. Se o servidor não puder resolver a demanda, deve orientar o encaminhamento competente em vez de simplesmente recusá-la.\nIII. Para evitar retrabalho, é legítimo criar requisitos adicionais não previstos.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas III está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa porque requisitos e restrições não podem ser criados livremente pelo atendente; exigências devem ter fundamento aplicável.",
+        "topic_tags": [
+          "Atendimento ao público e orientação aos usuários dos serviços administrativos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q30",
+          "AESGA Garanhuns/PE 2025 Q41"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+        ]
+      }
+    ]
+  }
+}
