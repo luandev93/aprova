@@ -74,7 +74,8 @@ O schema v3 acrescenta taxonomia, proveniência editorial, dificuldade e revisã
 - Hierarquia de tópicos rejeita pais inexistentes, autorreferência e ciclos.
 - O import é atômico: qualquer falha desfaz a carga inteira.
 - Sem `--replace`, slug existente é recusado.
-- Com `--replace`, a árvore anterior é substituída em uma transação. Trate isso como ação destrutiva e faça backup.
+- `question_sources`: uma identidade já existente (`source_type` + `question_ref` + `source_url`, com vazios normalizados pelo índice) só é reutilizada quando todos os demais metadados são equivalentes. Divergência aborta a transação; o importador não sobrescreve silenciosamente metadados de fonte compartilhada.
+- Com `--replace`, a árvore anterior é substituída em uma transação. Trate isso como ação destrutiva e faça backup. Para curso novo/aditivo, não use `--replace` como mecanismo de recuperação de colisão.
 - `module_slug` é opcional, mas, quando informado, o módulo precisa existir antes da importação.
 
 ## Uso
