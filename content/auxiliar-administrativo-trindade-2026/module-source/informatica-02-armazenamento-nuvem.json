@@ -1,0 +1,462 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-02",
+    "topic": "Armazenamento em nuvem",
+    "position": 2,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 8,
+    "produced_in_this_file": 8
+  },
+  "lesson": {
+    "title": "Aula 02 — Armazenamento em nuvem",
+    "objective": "Compreender sincronização, disponibilidade local, compartilhamento e recuperação de versões em serviços de armazenamento em nuvem, com referência prática ao OneDrive.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 02 — Armazenamento em nuvem\n\n## 1. Conceito\nArmazenamento em nuvem mantém arquivos em infraestrutura remota acessível por rede. Serviços como OneDrive permitem sincronizar, compartilhar e acessar arquivos em diferentes dispositivos.\n\n## 2. Sincronização\nSincronização mantém correspondência entre a pasta do dispositivo e a nuvem. Alterar, adicionar ou excluir um item em uma pasta sincronizada pode refletir no outro lado.\n\n**Armadilha de prova:** sincronização não significa, por si só, uma cópia independente e imutável.\n\n## 3. Arquivos Sob Demanda\nNo OneDrive, arquivos podem estar:\n- somente online;\n- disponíveis localmente;\n- sempre disponíveis no dispositivo.\n\nSomente online economiza espaço, mas depende de conexão para abertura. “Sempre manter neste dispositivo” baixa o conteúdo para acesso offline.\n\n## 4. Compartilhamento\nArquivos podem ser compartilhados por link ou com pessoas específicas, conforme permissões disponíveis. Em ambiente administrativo, o nível de acesso deve corresponder à necessidade.\n\n## 5. Histórico de versões\nPermite consultar e restaurar versões anteriores de arquivos compatíveis/armazenados no serviço.\n\n## 6. Nuvem x backup\nNuvem e backup não são sinônimos automáticos. Sincronização pode propagar alterações e exclusões. Uma política de backup deve ser desenhada para recuperação.\n\n## 7. Estratégia IGEDUC\nA banca tende a apresentar uma situação funcional e perguntar qual recurso resolve o problema. Diferencie sempre:\n- disponibilidade local;\n- sincronização;\n- compartilhamento;\n- permissão;\n- recuperação de versão.",
+    "primary_sources": [
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/onedrive/sync-your-computer-s-files-and-folders-with-onedrive",
+        "scope": "Sincronização"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows",
+        "scope": "Arquivos Sob Demanda"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-BR/onedrive/share-files-and-folders-in-microsoft-onedrive",
+        "scope": "Compartilhamento"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/onedrive/restore-a-previous-version-of-a-file-stored-in-onedrive",
+        "scope": "Histórico de versões"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/onedrive/back-up-your-folders-with-onedrive",
+        "scope": "Backup de pastas"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 8,
+      "current_batch": 8,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-CLOUD-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito funcional",
+        "statement": "Um servidor salva arquivos de trabalho em uma pasta do OneDrive sincronizada com seu computador. Qual afirmação descreve corretamente a função de sincronização?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Ela compacta automaticamente todos os arquivos antes de qualquer uso local.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Ela mantém correspondência entre arquivos do dispositivo e da nuvem, propagando alterações conforme a sincronização.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Ela converte qualquer arquivo para PDF antes do envio à nuvem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Ela impede que arquivos sejam acessados por outros dispositivos do mesmo usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Ela cria obrigatoriamente uma cópia offline imutável de cada arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A sincronização mantém os arquivos locais e os armazenados no OneDrive alinhados. Alterações, inclusões e exclusões podem ser propagadas entre os lados; isso não equivale a compactação, conversão para PDF ou cópia offline imutável.",
+        "topic_tags": [
+          "Armazenamento em nuvem"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 — armazenamento em nuvem"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/onedrive/sync-your-computer-s-files-and-folders-with-onedrive"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-CLOUD-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "situação de uso",
+        "statement": "No recurso Arquivos Sob Demanda do OneDrive, um arquivo marcado como “somente online” possui qual característica?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Fica permanentemente bloqueado para edição.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Ocupa o mesmo espaço local que um arquivo sempre disponível.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Só pode ser visualizado pelo administrador do sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Pode aparecer no Explorador de Arquivos sem ocupar espaço local até ser aberto ou baixado.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "É automaticamente excluído da nuvem após o primeiro acesso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Arquivos somente online aparecem no Explorador de Arquivos, mas não ocupam espaço local até serem baixados/abertos. A característica central é economizar armazenamento no dispositivo.",
+        "topic_tags": [
+          "Armazenamento em nuvem"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 — armazenamento em nuvem"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-CLOUD-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "controle de acesso",
+        "statement": "Um documento no OneDrive deve ser disponibilizado a dois colegas específicos, que precisam editar o conteúdo. O setor quer evitar um link aberto a qualquer pessoa. Qual procedimento é mais adequado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Compartilhar com pessoas específicas e conceder permissão de edição apenas a elas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Gerar um link público e confiar que somente os colegas o utilizarão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Marcar o arquivo como somente online, pois isso restringe automaticamente os destinatários.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Mover o arquivo para a Lixeira e compartilhar o endereço da Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Desativar a sincronização, porque arquivos não sincronizados só podem ser abertos pelos colegas autorizados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O OneDrive permite compartilhar com pessoas específicas e definir permissão. Tornar o arquivo somente online afeta armazenamento local, não autorização; um link público amplia o alcance em vez de restringi-lo.",
+        "topic_tags": [
+          "Armazenamento em nuvem"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 — armazenamento em nuvem"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-BR/onedrive/share-files-and-folders-in-microsoft-onedrive"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-CLOUD-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "diferenciação conceitual",
+        "statement": "Um usuário acredita que “sincronização” e “backup” são sempre exatamente a mesma coisa. Qual análise é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Está correto, porque todo arquivo sincronizado é necessariamente uma cópia imutável e independente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Está correto, porque qualquer exclusão local jamais pode alcançar a nuvem.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Está incorreto: sincronização pode propagar alterações e exclusões, enquanto backup é orientado à recuperação e deve ser planejado com essa finalidade.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Está incorreto apenas porque backup exige obrigatoriamente mídia física.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Está correto desde que o arquivo esteja em formato `.docx`.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sincronização e backup podem coexistir, mas não são conceitos equivalentes. A própria sincronização pode propagar alterações/exclusões; uma estratégia de backup deve considerar recuperação e independência das cópias.",
+        "topic_tags": [
+          "Armazenamento em nuvem"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 — armazenamento em nuvem"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/onedrive/sync-your-computer-s-files-and-folders-with-onedrive",
+          "https://support.microsoft.com/pt-br/onedrive/back-up-your-folders-with-onedrive"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-CLOUD-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "recuperação de versão",
+        "statement": "Um arquivo armazenado no OneDrive foi alterado incorretamente e salvo. Antes de restaurar todo o computador, qual recurso pode permitir recuperar um estado anterior desse arquivo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Arquivos Sob Demanda.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Compartilhamento por link.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Sincronização seletiva.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Modo somente online.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Histórico de versões.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O Histórico de versões permite visualizar e restaurar versões anteriores de arquivos armazenados no OneDrive/SharePoint. Os demais recursos tratam de disponibilidade, sincronização ou compartilhamento.",
+        "topic_tags": [
+          "Armazenamento em nuvem"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 — armazenamento em nuvem"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/onedrive/restore-a-previous-version-of-a-file-stored-in-onedrive"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-CLOUD-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "situação offline",
+        "statement": "Um notebook ficará sem internet durante uma atividade externa. O servidor precisa garantir previamente que determinado conjunto de arquivos do OneDrive permaneça acessível no dispositivo. Qual ação é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Marcar os arquivos como somente online e depois desligar a rede.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Marcar os arquivos/pastas como sempre disponíveis neste dispositivo antes de ficar offline.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Excluir a pasta local para forçar o OneDrive a conservar uma cópia offline.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Desativar a conta do OneDrive e confiar no cache do navegador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Compartilhar consigo mesmo por link, pois links garantem abertura offline.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Arquivos marcados como “Sempre manter neste dispositivo” são baixados e permanecem disponíveis offline. Arquivos somente online dependem de conexão para abertura.",
+        "topic_tags": [
+          "Armazenamento em nuvem"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 — armazenamento em nuvem"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-CLOUD-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Sobre OneDrive, analise:\nI. Alterações ou exclusões feitas em uma pasta sincronizada podem ser refletidas na nuvem.\nII. Arquivos Sob Demanda permitem visualizar itens no Explorador sem que todos ocupem espaço local.\nIII. Histórico de versões pode auxiliar na recuperação de um estado anterior de determinado arquivo.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "As três assertivas estão corretas. A questão combina sincronização, economia de espaço e recuperação de versão. A armadilha principal é tratar a nuvem como cópia independente de qualquer alteração local.",
+        "topic_tags": [
+          "Armazenamento em nuvem"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 — armazenamento em nuvem"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/onedrive/sync-your-computer-s-files-and-folders-with-onedrive",
+          "https://support.microsoft.com/pt-br/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows",
+          "https://support.microsoft.com/pt-br/onedrive/restore-a-previous-version-of-a-file-stored-in-onedrive"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-CLOUD-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um setor usa OneDrive para documentos compartilhados. Um arquivo crítico precisa ficar acessível offline no notebook do responsável, ser editável apenas por dois colegas e manter possibilidade de recuperação de versões anteriores. Qual combinação de recursos atende melhor ao cenário?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Somente online + link público + exclusão do histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Sincronização desativada + compartilhamento anônimo + Lixeira vazia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Documentos sempre disponíveis no dispositivo + compartilhamento com pessoas específicas e edição + Histórico de versões.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Arquivo local fora do OneDrive + link público + compactação ZIP.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Marcar como somente online + remover permissões + salvar apenas em PDF.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa C combina as três necessidades: disponibilidade offline, controle de acesso e recuperação de versões. As demais misturam recursos de armazenamento com permissões ou removem justamente as proteções necessárias.",
+        "topic_tags": [
+          "Armazenamento em nuvem"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 — armazenamento em nuvem"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows",
+          "https://support.microsoft.com/pt-BR/onedrive/share-files-and-folders-in-microsoft-onedrive",
+          "https://support.microsoft.com/pt-br/onedrive/restore-a-previous-version-of-a-file-stored-in-onedrive"
+        ]
+      }
+    ]
+  }
+}
