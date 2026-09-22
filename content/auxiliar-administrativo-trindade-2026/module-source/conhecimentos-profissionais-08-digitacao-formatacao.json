@@ -48,8 +48,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "reproduzir o conteúdo fielmente e conferir antes do envio.",
-            "is_correct": true
+            "body": "substituir nomes por abreviações próprias.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -60,8 +60,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "substituir nomes por abreviações próprias.",
-            "is_correct": false
+            "body": "reproduzir o conteúdo fielmente e conferir antes do envio.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -150,8 +150,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ortografia, dados, destinatário, datas e formatação.",
-            "is_correct": true
+            "body": "somente o nome do arquivo.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -174,8 +174,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "somente o nome do arquivo.",
-            "is_correct": false
+            "body": "ortografia, dados, destinatário, datas e formatação.",
+            "is_correct": true
           }
         ],
         "explanation": "Revisão deve abranger conteúdo e apresentação, especialmente dados críticos.",
@@ -201,14 +201,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alinhamento centralizado.",
-            "is_correct": true
+            "body": "margem superior.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "margem superior.",
-            "is_correct": false
+            "body": "alinhamento centralizado.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -252,8 +252,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "margens.",
-            "is_correct": true
+            "body": "área de transferência.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -270,8 +270,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "área de transferência.",
-            "is_correct": false
+            "body": "margens.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -303,8 +303,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "espaçamento entre linhas.",
-            "is_correct": true
+            "body": "zoom.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -321,8 +321,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "zoom.",
-            "is_correct": false
+            "body": "espaçamento entre linhas.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -354,14 +354,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar estilos ou modelo padronizado.",
-            "is_correct": true
+            "body": "formatar cada título de modo diferente.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "formatar cada título de modo diferente.",
-            "is_correct": false
+            "body": "usar estilos ou modelo padronizado.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -456,8 +456,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Localizar e Substituir, com revisão das ocorrências.",
-            "is_correct": true
+            "body": "usar cabeçalho.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -480,8 +480,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "usar cabeçalho.",
-            "is_correct": false
+            "body": "Localizar e Substituir, com revisão das ocorrências.",
+            "is_correct": true
           }
         ],
         "explanation": "Localizar/Substituir permite tratar ocorrências repetidas, mas deve ser revisado para evitar trocas indevidas.",
@@ -507,8 +507,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Comentários.",
-            "is_correct": true
+            "body": "Imprimir.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -519,8 +519,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Imprimir.",
-            "is_correct": false
+            "body": "Comentários.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -558,8 +558,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Controlar Alterações.",
-            "is_correct": true
+            "body": "Compactação ZIP.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -582,8 +582,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Compactação ZIP.",
-            "is_correct": false
+            "body": "Controlar Alterações.",
+            "is_correct": true
           }
         ],
         "explanation": "Controle de Alterações rastreia edições para revisão.",
@@ -609,8 +609,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "exportar/salvar uma cópia em PDF e manter o original editável.",
-            "is_correct": true
+            "body": "apagar o `.docx`.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -621,8 +621,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "apagar o `.docx`.",
-            "is_correct": false
+            "body": "exportar/salvar uma cópia em PDF e manter o original editável.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -660,8 +660,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "sequências de espaços manuais.",
-            "is_correct": true
+            "body": "cabeçalhos.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -678,8 +678,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "cabeçalhos.",
-            "is_correct": false
+            "body": "sequências de espaços manuais.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -762,14 +762,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "clareza, precisão, objetividade, concisão, impessoalidade e padronização.",
-            "is_correct": true
+            "body": "subjetividade, ornamentação e ambiguidade.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "subjetividade, ornamentação e ambiguidade.",
-            "is_correct": false
+            "body": "clareza, precisão, objetividade, concisão, impessoalidade e padronização.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -813,14 +813,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "confirmar a referência correta e corrigir antes da emissão.",
-            "is_correct": true
+            "body": "escolher qualquer um.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escolher qualquer um.",
-            "is_correct": false
+            "body": "confirmar a referência correta e corrigir antes da emissão.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -864,8 +864,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "reescrever argumento e alterar sentido do texto sem autorização.",
-            "is_correct": true
+            "body": "corrigir alinhamento.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -888,8 +888,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "corrigir alinhamento.",
-            "is_correct": false
+            "body": "reescrever argumento e alterar sentido do texto sem autorização.",
+            "is_correct": true
           }
         ],
         "explanation": "Alterar sentido é mudança de conteúdo, não mera formatação.",
@@ -915,8 +915,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Controlar Alterações para edições, Comentários para observações, revisão/aceite e exportação final em PDF.",
-            "is_correct": true
+            "body": "editar cópias isoladas sem comparação.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -927,8 +927,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "editar cópias isoladas sem comparação.",
-            "is_correct": false
+            "body": "Controlar Alterações para edições, Comentários para observações, revisão/aceite e exportação final em PDF.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -966,8 +966,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar recursos estruturados como estilos/cabeçalho e revisar o padrão global.",
-            "is_correct": true
+            "body": "converter tudo em imagem.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -984,8 +984,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "converter tudo em imagem.",
-            "is_correct": false
+            "body": "usar recursos estruturados como estilos/cabeçalho e revisar o padrão global.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -1017,8 +1017,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
-            "is_correct": false
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -1029,8 +1029,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas I e II estão corretas.",
-            "is_correct": true
+            "body": "Apenas I está correta.",
+            "is_correct": false
           },
           {
             "position": 4,
