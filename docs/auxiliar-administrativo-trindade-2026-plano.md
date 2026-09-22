@@ -17,7 +17,7 @@ O usuário autorizou planejamento, execução editorial, desenvolvimento e escri
 - Edital vigente reconferido na página oficial do IGEDUC e na versão atualizada em 17/09/2026: 4 disciplinas e 59 tópicos oficiais (9 + 15 + 20 + 15), sem alteração da matriz. A primeira retificação alterou a distribuição de vagas de Auxiliar Administrativo para 19 AC + 2 PCD (21 no total).
 - Código do CLI e implementação do importador v3 inspecionados. Existem riscos específicos descritos abaixo.
 - Inventário integral do banco de produção: PENDENTE. O GitHub/staging já foi inventariado, mas não prova que o acervo em produção é idêntico.
-- Questões produzidas nesta frente: 0. Questões validadas: 0. Aulas concluídas: 0.
+- Questões produzidas nesta frente: 40, todas no lote de calibração e ainda PENDENTE. Questões validadas: 0. Aulas concluídas: 0.
 - Migration, importação, publicação e deploy: NÃO EXECUTADOS.
 
 ## Progresso verificável
@@ -34,7 +34,7 @@ Etapas de acompanhamento, com peso igual apenas como checklist (não como estima
 9. [ ] Aprovar ensaio transacional e pacote de implantação.
 10. [ ] Implantar após autorização e confirmar funcionamento.
 
-Checklist inicial: 3/10 etapas. Banco validado: 0/1.000 mínimo. Cobertura didática: 0/59 tópicos.
+Checklist estrutural: 3 etapas concluídas e Fases 1–3 em execução parcial. Banco validado: 0/1.000 mínimo. Produzidas em calibração: 40 PENDENTE. Cobertura didática: 0/59 tópicos.
 Atualizar este arquivo e os relatórios a cada lote/commit; registrar produzido, revisado, bloqueado e aprovado separadamente. Não apresentar 30% do checklist como 30% do curso pronto.
 
 ## Matriz e metas
@@ -174,3 +174,20 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - os testes estão versionados, mas ainda não foram executados contra PostgreSQL isolado;
 - script somente-leitura `content/tools/export-production-content-baseline.sh` criado para gerar baseline sem dados pessoais, com SHA-256 dos arquivos exportados;
 - migration/importação/publicação/deploy: não executados.
+
+
+### Lote F3.1 — calibração editorial 001
+- 40 questões originais produzidas, 10 por disciplina;
+- arquivos deliberadamente não importáveis e status `PENDENTE`;
+- 48/59 chaves oficiais tocadas na amostra, sem transformar isso em cobertura concluída do curso;
+- estrutura: 40/40 com cinco alternativas e uma correta;
+- dificuldade: 12 fácil, 16 média, 12 difícil;
+- gabaritos: A=8, B=8, C=8, D=8, E=8; maior sequência da mesma letra=2;
+- média de comprimento da correta/distratores após retificação: razão 1,17, sem itens na faixa de alerta <0,60 ou >1,65;
+- zero duplicatas exatas contra 7.063 questões dos manifests principais e 1.116 de `desafio-simulado`;
+- nenhuma questão atingiu Jaccard lexical >=0,55 contra esses bancos versionados;
+- questões de coesão, Word, Excel, backup incremental e atendimento foram reestruturadas porque a primeira versão estava próxima demais da operação cognitiva de questões históricas;
+- fontes jurídicas primárias e documentação oficial Microsoft foram registradas nos itens dependentes de versão/norma;
+- relatório: `docs/auxiliar-administrativo-trindade-2026-calibracao-001.md`;
+- **validadas: 0** — produção em escala continua bloqueada até revisão deste lote;
+- banco de produção: não acessado nem alterado; migration/importação/publicação/deploy: não executados.
