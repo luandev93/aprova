@@ -4,7 +4,7 @@
 **Repositório privado:** `luandev93/aprova`  
 **Branch exclusiva:** `content/auxiliar-administrativo-trindade-2026`  
 **Commit-base:** `07ca69f35f9b96d18e8ac95d7d1c772b37a6ae57`  
-**Estado:** planejamento e matriz concluídos; Fase 1 em andamento com edital retificado reconferido e corpus inicial de 3 provas/190 questões IGEDUC documentado; produção editorial ainda não iniciada.
+**Estado:** planejamento e matriz concluídos; Fase 1 avançada com edital retificado reconferido e corpus de 7 cadernos/450 questões IGEDUC documentado; Fase 2 em andamento com inventário GitHub/staging, baseline de duplicidade e correção preventiva do importador; produção editorial ainda não iniciada.
 
 ---
 
@@ -133,7 +133,7 @@ Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/20
 - questões produzidas: **0**;
 - questões validadas: **0/1.000**;
 - aulas concluídas: **0/59 unidades planejadas**;
-- corpus IGEDUC documentado: **inicial — 3 provas de Auxiliar Administrativo, 190 questões e 3 gabaritos; expansão ainda pendente**;
+- corpus IGEDUC documentado: **7 cadernos administrativos, 450 questões e 7 gabaritos; expansão adicional ainda possível**;
 - inventário do acervo versionado: **inicial concluído — 8 manifestos schema v3, 7.753 questões e hashes registrados; exportação do banco de produção e inventário global ainda pendentes**;
 - manifesto v3 final: **pendente**;
 - migration: **não executada**;
@@ -332,6 +332,16 @@ Antes da carga real, implementar ou comprovar uma solução segura:
 
 Mudança compartilhada no importador deve ficar em commit separado do conteúdo.
 
+### Correção preventiva já versionada nesta branch
+
+O risco de sobrescrita em `question_sources` foi corrigido sem executar migration nem tocar produção:
+- fontes identificadas são inseridas com `DO NOTHING`; conflito equivalente reutiliza a fonte;
+- conflito com metadados divergentes aborta a transação;
+- a identidade compartilhada de `INEDITA_APROVA_VALIDADA` sem referência/URL é reutilizada sem atualizar metadados antigos, preservando compatibilidade com manifests históricos que carregam notas por questão;
+- testes de integração foram adicionados, mas ainda precisam ser executados em PostgreSQL isolado.
+
+O inventário GitHub também detectou forte reuso legado: entre 7.063 questões dos manifests principais, 896 grupos de enunciados normalizados repetem-se entre cursos. O novo Auxiliar Administrativo não deverá repetir esse padrão.
+
 ### Outros cuidados
 
 - O módulo referenciado precisa existir;
@@ -424,7 +434,7 @@ Atualize este quadro somente com evidência:
 | Escopo e proteção | Concluído |
 | Branch isolada | Concluído |
 | Matriz do edital | Concluído |
-| Retificações e corpus IGEDUC | Em andamento — edital atualizado de 17/09/2026 conferido; matriz 59/59 preservada; 3 provas/190 questões e 3 gabaritos documentados |
+| Retificações e corpus IGEDUC | Em andamento avançado — edital atualizado de 17/09/2026 conferido; matriz 59/59 preservada; 7 cadernos/450 questões e 7 gabaritos documentados |
 | Inventário global | Em andamento — baseline GitHub: 8 manifestos / 7.753 questões; produção sem PII ainda não exportada |
 | Dossiê e alocação final | Pendente |
 | Aulas | 0/59 |
