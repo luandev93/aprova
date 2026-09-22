@@ -1,0 +1,1537 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-05",
+    "topic": "Organização e arquivamento de documentos físicos e digitais",
+    "position": 5,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 30,
+    "produced_in_this_file": 30
+  },
+  "lesson": {
+    "title": "Aula 05 — Organização e arquivamento de documentos físicos e digitais",
+    "objective": "Classificar, organizar, preservar, localizar e controlar documentos físicos e digitais segundo critérios padronizados, acesso adequado, temporalidade e rastreabilidade.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 05 — Organização e arquivamento\n\n## 1. Arquivar não é apenas guardar\nArquivamento profissional deve permitir:\n- identificar;\n- classificar;\n- preservar;\n- localizar;\n- controlar acesso;\n- acompanhar temporalidade e destinação.\n\n## 2. Classificação\nUse critérios institucionais estáveis, como função, assunto, processo, série ou código aplicável.\n\n## 3. Identificação\nDocumentos e pastas devem possuir identificadores consistentes. Em ambiente digital, padronização de nomes e metadados ajuda a busca.\n\n## 4. Arquivos físicos\nControle empréstimos/retiradas e proteja contra umidade, poeira, luz excessiva e outros agentes de deterioração.\n\n## 5. Arquivos digitais\nOrganize:\n- estrutura de pastas;\n- nomes;\n- metadados;\n- permissões;\n- versões.\n\n## 6. Versão\n“final”, “final2” e “final_agora” não são controle de versão profissional. É necessário saber qual versão está vigente.\n\n## 7. Controle de acesso\nAcesso deve considerar necessidade funcional e restrições aplicáveis.\n\n## 8. Digitalização\nDigitalização facilita acesso, mas não autoriza, por si só, eliminação do original.\n\n## 9. Temporalidade\nEliminação ou recolhimento depende de avaliação e instrumentos/procedimentos de gestão documental.\n\n## 10. Recuperação\nUm arquivo bem organizado permite localizar documento pelo identificador, assunto, processo, data ou outros metadados relevantes.\n\n## 11. Perfil IGEDUC\nA evidência de Craíbas/AL 2025 trabalha padronização, tramitação, rastreabilidade e arquivamento. O APROVA converte esse padrão em situações concretas de arquivo físico, digital e híbrido.",
+    "primary_sources": [
+      {
+        "provider": "CONARQ",
+        "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "scope": "e-ARQ Brasil v2 — organização, classificação, metadados, acesso, preservação e gestão documental"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 30,
+      "current_batch": 30,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-ARQ-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito de arquivamento",
+        "statement": "A finalidade principal de um sistema de arquivamento administrativo é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "guardar documentos sem qualquer critério.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "permitir organização, preservação e recuperação dos documentos quando necessários.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "eliminar todos os documentos após o uso imediato.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substituir qualquer registro de protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "impedir acesso inclusive a usuários autorizados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Arquivamento deve permitir organização, preservação e recuperação. Guardar sem critério aumenta risco de extravio e retrabalho.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "classificação",
+        "statement": "Ao arquivar documentos de processos diferentes, qual prática é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "adotar critérios padronizados de classificação e identificação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar apenas a cor do papel.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "misturar documentos por ordem de tamanho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "renomear tudo como “documento”.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "retirar identificadores para simplificar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Classificação padronizada reduz ambiguidades e facilita localização.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "arquivo físico",
+        "statement": "Um documento físico retirado temporariamente do arquivo para consulta deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "sair sem qualquer registro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ter sua retirada controlada conforme o procedimento do setor.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ser considerado eliminado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "receber novo número de processo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ser substituído por folha em branco sem referência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle de retirada evita perda de localização e permite saber quem está com o documento.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "arquivo digital",
+        "statement": "Em pasta digital institucional, o nome de arquivo deve preferencialmente:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "seguir padrão que facilite identificação e busca.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ser alterado livremente por cada usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "conter apenas caracteres aleatórios.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "omitir assunto e identificador sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ser igual para todos os documentos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Padronização de nomes ajuda a recuperar arquivos e evitar confusão entre versões.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "acesso",
+        "statement": "Documentos com acesso restrito devem ser armazenados:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "em pasta aberta a todos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "em local físico ou digital com controle compatível com a restrição.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "em área pública para agilizar consultas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "sem identificação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "fora de qualquer sistema de gestão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Arquivamento deve respeitar regras de acesso e proteção da informação.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "localização",
+        "statement": "Qual recurso aumenta a chance de localizar rapidamente um documento digital?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "nome padronizado, metadados e estrutura de pastas coerente.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "duplicar o arquivo em dezenas de pastas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "remover datas e identificadores.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "salvar todos na área de trabalho.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar o nome a cada consulta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Nomeação, metadados e organização coerente favorecem recuperação.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "ordem",
+        "statement": "Um arquivo por número de processo deve manter:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ordem aleatória.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ordem coerente com o critério definido, como sequência numérica.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apenas documentos mais recentes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ordem por cor da capa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ordem segundo preferência de cada servidor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O critério de arquivamento precisa ser estável e previsível.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "digitalização",
+        "statement": "A digitalização de um documento físico significa necessariamente que o original pode ser eliminado imediatamente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Sim, sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Não; a destinação do original depende de regras de gestão documental e temporalidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Sim, se o PDF abrir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Sim, se houver cópia em e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Não, porque nenhum documento pode ser eliminado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Digitalizar não substitui automaticamente as regras de avaliação e destinação.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "versionamento",
+        "statement": "Dois arquivos se chamam `relatorio_final.docx` e `relatorio_final2.docx`. Antes de arquivar como definitivo, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "escolher o maior arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "confirmar qual é a versão válida e identificá-la segundo o padrão.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar ambos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "mesclar automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar a data mais antiga como regra absoluta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Versão precisa ser validada por referência confiável; nome informal não basta.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "classificação por assunto",
+        "statement": "Um setor arquiva contratos, ofícios e relatórios de diferentes processos. Qual método reduz mais o risco de associação errada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar identificador do processo e classificação padronizada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "guardar por tamanho do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar apenas o primeiro nome do interessado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "misturar por mês sem qualquer referência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar capas para economizar espaço.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Identificador estável e classificação reduzem risco de mistura entre conjuntos documentais.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "controle de empréstimo",
+        "statement": "Um servidor retira uma pasta física para análise por três dias. Qual registro é mais útil?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "nome do documento apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "data da retirada, responsável e previsão/local de devolução.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cor da pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "marca do armário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "quantidade de clipes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle de empréstimo deve permitir localizar o documento e responsabilizar sua devolução.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "metadados",
+        "statement": "Em arquivo digital, metadados como assunto, data, autor/unidade e identificador:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substituem o conteúdo do documento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ajudam na identificação, contexto e recuperação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "autorizam alteração livre do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "dispensam política de acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "eliminam necessidade de backup.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Metadados descrevem e contextualizam; não substituem o documento nem outros controles.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "temporalidade",
+        "statement": "Um servidor decide eliminar documentos antigos apenas porque não são consultados há meses. Essa conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "adequada se houver pouco espaço.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "inadequada; eliminação depende de avaliação e regras de temporalidade/destinação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "adequada para qualquer cópia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "obrigatória todo semestre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "suficiente se os documentos estiverem digitalizados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Destinação documental deve seguir critérios e instrumentos arquivísticos, não mera percepção de uso.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "cópias redundantes",
+        "statement": "Uma pasta digital contém cinco cópias idênticas do mesmo arquivo sem controle de versão. O principal risco é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "aumentar clareza.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "gerar confusão sobre qual cópia é válida e elevar redundância desnecessária.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "melhorar autenticidade automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "garantir backup externo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "eliminar necessidade de metadados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Redundância descontrolada pode gerar versões conflitantes e uso do arquivo errado.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "arquivo corrente",
+        "statement": "Documentos usados frequentemente nas atividades do setor tendem a permanecer em arquivo corrente porque:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "possuem uso administrativo frequente.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "devem ser eliminados rapidamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "não possuem valor administrativo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "precisam ficar inacessíveis.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "não podem ser digitalizados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Arquivo corrente reúne documentos em uso frequente ou ligados às atividades em curso.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "preservação física",
+        "statement": "Para documentos físicos, qual prática favorece preservação?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "armazenar em local sujeito a umidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar acondicionamento adequado e ambiente protegido de agentes de deterioração.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dobrar documentos grandes aleatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar clipes enferrujados como padrão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "deixar expostos à luz e poeira.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Acondicionamento e ambiente adequados reduzem deterioração.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "permissão digital",
+        "statement": "Uma pasta digital de processos contém dados sensíveis. Qual configuração é mais apropriada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "acesso amplo para facilitar busca.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "permissões por necessidade funcional e registro conforme política.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "senha compartilhada publicamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "cópias em dispositivos pessoais sem controle.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "link público permanente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Princípio de necessidade e controle de acesso reduzem exposição indevida.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "estrutura de pastas",
+        "statement": "Uma estrutura `Ano > Setor > Tipo documental > Processo` pode ser útil quando:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "corresponde ao padrão institucional e facilita recuperação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "cada usuário cria variações sem regra.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "os identificadores são removidos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substitui todo sistema de protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "é alterada diariamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Estrutura é útil quando está padronizada e alinhada ao método de recuperação.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "registro de retirada digital",
+        "statement": "Um documento digital foi baixado para edição temporária e depois devolvido ao repositório. Qual cuidado reduz conflito de versão?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "editar cópias paralelas sem comunicação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar controle de versão/check-in ou procedimento institucional equivalente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "renomear cada cópia aleatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "compartilhar por contas pessoais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle de versão e procedimentos de edição colaborativa reduzem sobrescritas e divergências.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "documento encerrado",
+        "statement": "Um processo encerrado continua sendo consultado para fins de prova e referência. Isso demonstra que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "documentos podem manter valor administrativo/probatório mesmo após encerramento da tramitação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "todo processo encerrado deve ser destruído.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "consulta posterior invalida o encerramento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "arquivo só existe enquanto o processo tramita.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "documento encerrado não precisa de identificação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Encerramento do fluxo não significa ausência de valor ou necessidade de preservação.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "busca",
+        "statement": "Ao procurar um documento digital, o servidor sabe o número do processo, mas não o nome do arquivo. O melhor recurso é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar pesquisa/indexação pelos metadados e identificadores disponíveis.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "abrir todos os arquivos manualmente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "renomear a pasta inteira.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar filtros de busca.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar novo processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Metadados e indexação permitem localizar por atributos além do nome do arquivo.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "autenticidade e cópias",
+        "statement": "Um servidor encontra três versões de uma mesma instrução, sem marcação de vigência. Qual procedimento é mais seguro?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar a primeira encontrada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "confirmar em fonte institucional qual versão está vigente e arquivar/identificar as demais conforme o procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar todas as anteriores sem autorização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "misturar trechos das três.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "escolher a mais longa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle documental exige identificar versão vigente com base confiável.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso híbrido",
+        "statement": "Um processo físico possui cópia digital para consulta. A cópia digital foi alterada sem registro, mas o físico permanece íntegro. Qual problema surgiu?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "nenhum, pois existe original físico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "quebra de confiabilidade da representação digital, que precisa ser corrigida e vinculada ao original confiável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o físico deve ser alterado para coincidir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o processo precisa receber novo interessado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "toda digitalização deve ser eliminada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A representação digital precisa manter integridade e relação com o documento de referência.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "eliminação",
+        "statement": "Um lote de documentos alcançou o prazo previsto em tabela de temporalidade para possível eliminação. O servidor pode destruí-lo imediatamente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Sim, sem qualquer procedimento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Não; deve seguir o procedimento formal de avaliação, autorização e registro aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Sim, se houver espaço reduzido.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Sim, se houver scanner.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Não, porque eliminação documental é sempre proibida.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Prazo de temporalidade não substitui as etapas formais de destinação.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "classificação equivocada",
+        "statement": "Um documento foi arquivado em classe errada e não aparece nas buscas habituais. Qual ação é mais apropriada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "duplicá-lo em todas as classes.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "corrigir a classificação conforme o procedimento, preservando rastreabilidade quando aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar o conteúdo para combinar com a classe.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o documento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar novo identificador sem vínculo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Classificação deve refletir contexto e função; correção precisa preservar controle.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "relação orgânica",
+        "statement": "Por que a gestão arquivística procura preservar relações entre documentos de um mesmo processo/atividade?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "para dificultar acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "porque contexto e vínculos ajudam a compreender autenticidade, função e sequência dos atos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "porque documentos isolados são sempre inválidos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "para aumentar o número de páginas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "porque toda pasta deve ter o mesmo tamanho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Vínculos documentais preservam contexto e valor probatório/informacional.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-027",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Padronização de nomes e classificação favorece recuperação.\nII. Digitalização autoriza sempre eliminação imediata do original.\nIII. Controle de acesso pode ser necessário em arquivos físicos e digitais.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretas. II é falsa: destinação depende das regras de gestão documental.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-028",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "incidente de perda",
+        "statement": "Uma pasta física não está no arquivo e não há registro de empréstimo. Qual falha de controle fica evidente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "excesso de indexação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ausência de rastreabilidade da retirada/localização.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "uso excessivo de metadados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "classificação por assunto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "temporalidade curta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sem registro de retirada, perde-se a capacidade de localizar o documento e identificar responsável.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-029",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso de recuperação",
+        "statement": "Dois setores precisam consultar o mesmo conjunto digital, mas apenas um pode editar. Qual solução é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "conceder a todos permissão total.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "configurar permissões diferenciadas de leitura e edição conforme a necessidade funcional.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "manter uma senha única compartilhada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "enviar cópias pessoais por e-mail sem controle.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "desativar qualquer histórico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Permissões diferenciadas preservam acesso necessário e reduzem risco de alteração indevida.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-ARQ-030",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "arquivamento como processo",
+        "statement": "Qual afirmação sintetiza melhor uma gestão de arquivo profissional?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "arquivar é apenas colocar documentos em caixas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "arquivar envolve classificação, identificação, preservação, acesso, recuperação, temporalidade e destinação segundo regras.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "documentos digitais dispensam organização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "documentos físicos dispensam controle de acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "todo documento deve ser mantido para sempre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Gestão arquivística é um conjunto de controles durante o ciclo de vida documental, não mera guarda física.",
+        "topic_tags": [
+          "Organização e arquivamento de documentos físicos e digitais"
+        ],
+        "inspiration_refs": [
+          "Craíbas/AL 2025 Q39 — padronização, rastreabilidade e arquivamento"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      }
+    ]
+  }
+}
