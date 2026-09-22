@@ -1,0 +1,769 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-09",
+    "topic": "Noções de segurança da informação",
+    "position": 9,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 14,
+    "produced_in_this_file": 14
+  },
+  "lesson": {
+    "title": "Aula 09 — Noções de segurança da informação",
+    "objective": "Aplicar os princípios de confidencialidade, integridade e disponibilidade e reconhecer controles básicos como firewall, MFA, senhas seguras, atualizações, menor privilégio e prevenção de phishing.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 09 — Noções de segurança da informação\n\n## 1. Tríade CIA\n### Confidencialidade\nRestringe acesso e divulgação aos autorizados.\n\n### Integridade\nProtege contra alteração ou destruição indevida.\n\n### Disponibilidade\nGarante acesso oportuno e confiável aos usuários autorizados.\n\n## 2. Firewall\nControla fluxo de tráfego de rede conforme regras/políticas de segurança.\n\n## 3. Senhas\nBoas práticas:\n- longas;\n- únicas por serviço;\n- não reutilizadas;\n- protegidas por gerenciador de senhas quando apropriado.\n\n## 4. MFA\nAutenticação multifator combina mais de um fator, por exemplo:\n- algo que você sabe;\n- algo que você possui;\n- algo que você é.\n\nAjuda a proteger contas mesmo quando uma senha é comprometida.\n\n## 5. Phishing\nAtaques tentam induzir o usuário a:\n- clicar em link malicioso;\n- abrir anexo;\n- informar senha ou dado sensível.\n\nDesconfie de urgência artificial e valide a solicitação por canal oficial.\n\n## 6. Atualizações\nCorreções de segurança reduzem exposição a vulnerabilidades conhecidas. Sistemas devem permanecer suportados e atualizados conforme política institucional.\n\n## 7. Menor privilégio\nUsuário deve possuir apenas permissões necessárias para suas tarefas.\n\n## 8. Defesa em profundidade\nSegurança não depende de um único controle. Combina:\n- autenticação;\n- firewall;\n- atualização;\n- conscientização;\n- backup;\n- monitoramento;\n- controle de acesso.\n\n## 9. Estratégia IGEDUC\nA banca costuma associar conceitos a situações simples de trabalho. Evite alternativas absolutas como “impede qualquer ataque”, “elimina todos os riscos” ou “substitui todos os controles”.",
+    "primary_sources": [
+      {
+        "provider": "NIST CSRC",
+        "url": "https://csrc.nist.gov/glossary/term/information_security",
+        "scope": "Confidencialidade, integridade e disponibilidade"
+      },
+      {
+        "provider": "NIST SP 800-41 Rev.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+        "scope": "Firewall"
+      },
+      {
+        "provider": "NIST",
+        "url": "https://www.nist.gov/cybersecurity-and-privacy/how-do-i-create-good-password",
+        "scope": "Senhas"
+      },
+      {
+        "provider": "CISA",
+        "url": "https://www.cisa.gov/ncas/tips/st05-012",
+        "scope": "MFA"
+      },
+      {
+        "provider": "CISA",
+        "url": "https://www.cisa.gov/be-cyber-smart/report-incident",
+        "scope": "Phishing"
+      },
+      {
+        "provider": "CISA",
+        "url": "https://www.cisa.gov/stopransomware/ransomware-guide",
+        "scope": "Atualizações, menor privilégio e defesa contra ransomware"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 14,
+      "current_batch": 14,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-SEC-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "tríade CIA",
+        "statement": "O princípio de confidencialidade busca principalmente:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "impedir divulgação ou acesso não autorizado à informação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "garantir que qualquer pessoa possa alterar os dados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "assegurar apenas a velocidade da internet.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "eliminar a necessidade de autenticação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "tornar todos os arquivos públicos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Confidencialidade preserva restrições autorizadas de acesso e divulgação. Não significa tornar a informação indisponível nem pública.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11/Q14 — firewall e boas práticas de senha"
+        ],
+        "source_basis": [
+          "https://csrc.nist.gov/glossary/term/information_security"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "tríade CIA",
+        "statement": "O princípio de integridade está relacionado a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "garantir que o sistema permaneça sempre ligado, independentemente de falhas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "proteger a informação contra alteração ou destruição indevida.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ocultar necessariamente todos os dados, mesmo de usuários autorizados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aumentar a capacidade de armazenamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir controles de acesso por backups.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Integridade protege a exatidão e a completude da informação contra modificação ou destruição indevida.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11/Q14 — firewall e boas práticas de senha"
+        ],
+        "source_basis": [
+          "https://csrc.nist.gov/glossary/term/information_security"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "firewall",
+        "statement": "Qual função corresponde melhor a um firewall?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Fazer cópia de segurança de todos os arquivos automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Compactar documentos antes do envio por e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Controlar o fluxo de tráfego de rede conforme regras de segurança.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Aumentar a memória RAM do computador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Converter arquivos em PDF.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Firewalls controlam tráfego de rede entre redes ou hosts com diferentes posturas de segurança. Eles não substituem backup ou recursos de produtividade.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11 — finalidade de firewall"
+        ],
+        "source_basis": [
+          "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "senha",
+        "statement": "Qual prática melhora a segurança de senhas?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Reutilizar a mesma senha forte em todos os serviços.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Compartilhar a senha com colegas de confiança para evitar bloqueio.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Usar nome e data de nascimento porque são fáceis de lembrar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Usar senhas longas e únicas para cada conta, preferencialmente com apoio de gerenciador de senhas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Manter a senha anotada em arquivo público na rede.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "NIST recomenda senhas longas e únicas; gerenciadores podem facilitar a criação e o armazenamento seguro. Reutilização aumenta o impacto de um vazamento.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q14 — criação de senha segura"
+        ],
+        "source_basis": [
+          "https://www.nist.gov/cybersecurity-and-privacy/how-do-i-create-good-password"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "phishing",
+        "statement": "Uma mensagem imita o portal institucional, cria urgência e pede senha em um link externo. A conduta mais segura é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "clicar no link e conferir se o logotipo parece autêntico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "encaminhar a mensagem a todos para testar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "digitar uma senha antiga para verificar a página.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "desativar temporariamente o antivírus.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "não fornecer credenciais, verificar o endereço por canal oficial e reportar a tentativa.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Urgência, link externo e pedido de credenciais são sinais clássicos de phishing. A recomendação é não fornecer dados, verificar por canal confiável e reportar a tentativa.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11/Q14 — firewall e boas práticas de senha"
+        ],
+        "source_basis": [
+          "https://www.cisa.gov/be-cyber-smart/report-incident",
+          "https://www.nist.gov/cybersecurity-and-privacy/how-do-i-create-good-password"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "MFA",
+        "statement": "Por que a autenticação multifator (MFA) aumenta a segurança de uma conta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Porque exige fatores adicionais além da senha, dificultando acesso mesmo quando a senha é comprometida.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Porque elimina a necessidade de qualquer senha ou fator de autenticação em todos os sistemas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Porque transforma automaticamente qualquer conexão em rede privada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Porque impede qualquer ataque de phishing em todos os cenários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Porque substitui atualizações de software e controle de acesso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "MFA combina dois ou mais fatores de autenticação e reduz o risco de tomada de conta quando uma senha é roubada. Não é proteção absoluta nem substitui outros controles.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11/Q14 — firewall e boas práticas de senha"
+        ],
+        "source_basis": [
+          "https://www.cisa.gov/ncas/tips/st05-012"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "atualizações",
+        "statement": "Uma atualização de segurança corrige vulnerabilidade conhecida de um aplicativo. Qual prática é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Adiar indefinidamente, porque atualizar sempre reduz a segurança.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Aplicar atualizações conforme política da organização e prioridade do risco, mantendo sistemas suportados.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Desinstalar o antivírus antes de toda atualização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Compartilhar credenciais administrativas entre usuários para acelerar o processo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Bloquear backups até a atualização terminar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Correções de segurança reduzem exposição a vulnerabilidades conhecidas. O processo deve seguir política e testes apropriados, não ser adiado sem motivo.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11/Q14 — firewall e boas práticas de senha"
+        ],
+        "source_basis": [
+          "https://www.cisa.gov/stopransomware/ransomware-guide"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "menor privilégio",
+        "statement": "Um servidor precisa apenas consultar relatórios, mas recebeu acesso para excluir usuários e alterar configurações críticas. Qual princípio foi violado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Disponibilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Redundância.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Menor privilégio.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Compactação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Sincronização.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Menor privilégio significa conceder apenas as permissões necessárias para a função. Permissões administrativas excessivas ampliam o impacto de erro ou comprometimento.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11/Q14 — firewall e boas práticas de senha"
+        ],
+        "source_basis": [
+          "https://www.cisa.gov/stopransomware/ransomware-guide"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "disponibilidade",
+        "statement": "Um sistema fica inacessível durante o expediente por falha de infraestrutura. Qual propriedade da segurança da informação foi diretamente afetada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Confidencialidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Integridade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Autenticidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Disponibilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Não repúdio.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Disponibilidade busca assegurar acesso e uso oportunos e confiáveis da informação por usuários autorizados.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11/Q14 — firewall e boas práticas de senha"
+        ],
+        "source_basis": [
+          "https://csrc.nist.gov/glossary/term/information_security"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "caso integrado",
+        "statement": "Um arquivo foi alterado por pessoa não autorizada, mas continuou acessível aos usuários legítimos e não houve vazamento conhecido. Qual propriedade foi principalmente comprometida?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Disponibilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Confidencialidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Integridade.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Usabilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Redundância.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O problema central foi modificação não autorizada, portanto integridade. A disponibilidade permaneceu e o cenário não informa divulgação indevida.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11/Q14 — firewall e boas práticas de senha"
+        ],
+        "source_basis": [
+          "https://csrc.nist.gov/glossary/term/information_security"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Um firewall pode controlar tráfego de rede conforme política de segurança.\nII. MFA reduz o risco de acesso indevido quando uma senha é comprometida.\nIII. Navegação privada substitui firewall, antivírus e autenticação multifator.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas III está correta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa: modo privado trata principalmente de persistência de dados de navegação local e não substitui controles de segurança de rede, endpoint ou identidade.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11/Q14 — firewall e boas práticas de senha"
+        ],
+        "source_basis": [
+          "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+          "https://www.cisa.gov/ncas/tips/st05-012"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "defesa em profundidade",
+        "statement": "Um órgão quer reduzir risco de comprometimento de contas por phishing. Qual conjunto de medidas oferece defesa mais consistente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Senha compartilhada + desativação de MFA + links públicos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Somente troca mensal de senha, sem treinamento ou segundo fator.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Bloqueio de backups e permissão administrativa para todos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Treinamento para reconhecer phishing + MFA + senhas únicas + atualização de sistemas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Uso exclusivo de navegação privada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Defesa em profundidade combina controles de identidade, conscientização e manutenção. Nenhuma medida isolada torna o ambiente invulnerável.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11/Q14 — firewall e boas práticas de senha"
+        ],
+        "source_basis": [
+          "https://www.cisa.gov/be-cyber-smart/report-incident",
+          "https://www.cisa.gov/ncas/tips/st05-012",
+          "https://www.nist.gov/cybersecurity-and-privacy/how-do-i-create-good-password",
+          "https://www.cisa.gov/stopransomware/ransomware-guide"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "análise de incidente",
+        "statement": "Um usuário informa que digitou a senha em um site falso. Qual resposta inicial é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Ignorar o fato se o site tinha cadeado no navegador.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Trocar a senha comprometida por senha única, acionar procedimentos institucionais de resposta e revisar/fortalecer MFA conforme aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Compartilhar a senha antiga com a equipe para verificar se ainda funciona.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Desativar registros de acesso para evitar exposição.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Continuar usando a mesma senha em outros serviços até surgir evidência de abuso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Após comprometimento, é adequado substituir a credencial, evitar reutilização e seguir o processo institucional de resposta. MFA fortalece a conta, mas não elimina a necessidade de tratar a senha exposta.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11/Q14 — firewall e boas práticas de senha"
+        ],
+        "source_basis": [
+          "https://www.nist.gov/cybersecurity-and-privacy/how-do-i-create-good-password",
+          "https://www.cisa.gov/ncas/tips/st05-012",
+          "https://www.cisa.gov/be-cyber-smart/report-incident"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-SEC-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "CIA em cenário",
+        "statement": "Um sistema mantém os arquivos disponíveis e impede acesso a não autorizados, mas permite que usuários comuns alterem registros que deveriam ser imutáveis. Qual análise é correta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "A confidencialidade foi necessariamente perdida, mas a integridade está preservada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "A disponibilidade foi necessariamente perdida.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Não existe problema de segurança, pois os arquivos continuam acessíveis.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "O único problema é desempenho.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "A principal falha é de integridade, pois há modificação indevida de informação.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O cenário preserva disponibilidade e não relata vazamento, mas permite alteração não autorizada. Isso viola integridade.",
+        "topic_tags": [
+          "Noções de segurança da informação"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q11/Q14 — firewall e boas práticas de senha"
+        ],
+        "source_basis": [
+          "https://csrc.nist.gov/glossary/term/information_security"
+        ]
+      }
+    ]
+  }
+}
