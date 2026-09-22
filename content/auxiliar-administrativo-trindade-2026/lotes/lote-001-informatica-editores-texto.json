@@ -192,8 +192,8 @@
           },
           {
             "position": 2,
-            "body": "uma quebra de página.",
-            "is_correct": true
+            "body": "a contagem de palavras.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -207,8 +207,8 @@
           },
           {
             "position": 5,
-            "body": "a contagem de palavras.",
-            "is_correct": false
+            "body": "uma quebra de página.",
+            "is_correct": true
           }
         ],
         "explanation": "A quebra de página inicia o conteúdo seguinte em nova página sem depender de linhas vazias, que podem se deslocar durante a edição.",
