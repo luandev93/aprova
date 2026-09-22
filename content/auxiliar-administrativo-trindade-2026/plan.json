@@ -11,7 +11,7 @@
     ],
     "scope": "Edital oficial reconferido na versão atualizada de 17/09/2026; matriz de 59 tópicos preservada. Corpus IGEDUC de calibração: 13 cadernos administrativos, 800 questões e 13 gabaritos."
   },
-  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_PRODUZIDA_FASE_4_106_QUESTOES_TOPICAS",
+  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PORTUGUES_240_PRODUZIDAS",
   "minimum_validated_questions": 1000,
   "production_target": 1200,
   "subjects": [
@@ -78,61 +78,71 @@
         {
           "key": "AUX-POR-05",
           "official_title": "Concordância nominal",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "26_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 26,
           "official_evidence_refs": [
             "Parnamirim/PE 2025 Q6/Q8",
             "AESGA Garanhuns/PE 2025 Q5"
-          ]
+          ],
+          "produced_questions": 26,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-POR-06",
           "official_title": "Concordância verbal",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "28_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 28,
           "official_evidence_refs": [
             "Parnamirim/PE 2025 Q6/Q8"
-          ]
+          ],
+          "produced_questions": 28,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-POR-07",
           "official_title": "Emprego da crase",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "28_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 28,
           "official_evidence_refs": [
             "Belo Jardim/PE 2023 Q91",
             "AESGA Garanhuns/PE 2025 Q7"
-          ]
+          ],
+          "produced_questions": 28,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-POR-08",
           "official_title": "Ortografia oficial",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "28_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 28,
           "official_evidence_refs": [
             "Belo Jardim/PE 2023 Q95/Q97",
             "AESGA Garanhuns/PE 2025 Q8"
-          ]
+          ],
+          "produced_questions": 28,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-POR-09",
           "official_title": "Pontuação",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "24_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 24,
           "official_evidence_refs": [
             "Belo Jardim/PE 2023 Q96",
             "AESGA Garanhuns/PE 2025 Q1"
-          ]
+          ],
+          "produced_questions": 24,
+          "globally_validated_questions": 0
         }
       ]
     },
@@ -766,9 +776,13 @@
     "documentary_phase_status": "CONCLUIDA",
     "direct_igeduc_topic_evidence": 58,
     "adjacent_igeduc_topic_evidence": 1,
-    "total_questions_produced": 156,
-    "course_staging_questions_produced": 106,
-    "locally_audited_topic_lessons": 3
+    "total_questions_produced": 290,
+    "course_staging_questions_produced": 240,
+    "locally_audited_topic_lessons": 3,
+    "portuguese_planned_questions": 240,
+    "portuguese_questions_produced": 240,
+    "portuguese_topics_with_lesson": 9,
+    "portuguese_topics_structurally_complete": 9
   },
   "allocation_basis": {
     "version": "v1",
