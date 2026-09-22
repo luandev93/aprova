@@ -904,14 +904,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Windows+E → F2 → Windows+L.",
-            "is_correct": true
+            "body": "Windows+L → F2 → Windows+E.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Windows+L → F2 → Windows+E.",
-            "is_correct": false
+            "body": "Windows+E → F2 → Windows+L.",
+            "is_correct": true
           }
         ],
         "explanation": "Windows+E abre o Explorador; F2 renomeia o item selecionado; Windows+L bloqueia o computador.",
