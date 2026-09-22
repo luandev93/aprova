@@ -37,14 +37,16 @@
         {
           "key": "AUX-POR-02",
           "official_title": "Análise e interpretação de textos",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_AUDITADO",
+          "question_status": "42_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 42,
           "official_evidence_refs": [
             "Pão de Açúcar/AL 2026 Q9",
             "CRMV-BA 2025 Q3"
-          ]
+          ],
+          "produced_questions": 42,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-POR-03",
@@ -760,9 +762,9 @@
     "documentary_phase_status": "CONCLUIDA",
     "direct_igeduc_topic_evidence": 58,
     "adjacent_igeduc_topic_evidence": 1,
-    "total_questions_produced": 68,
-    "course_staging_questions_produced": 18,
-    "locally_audited_topic_lessons": 1
+    "total_questions_produced": 110,
+    "course_staging_questions_produced": 60,
+    "locally_audited_topic_lessons": 2
   },
   "allocation_basis": {
     "version": "v1",
