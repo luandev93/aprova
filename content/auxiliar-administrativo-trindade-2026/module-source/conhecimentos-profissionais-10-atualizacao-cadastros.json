@@ -1,0 +1,1057 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-10",
+    "topic": "Atualização de cadastros e registros em sistemas informatizados",
+    "position": 10,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 20,
+    "produced_in_this_file": 20
+  },
+  "lesson": {
+    "title": "Aula 10 — Atualização de cadastros e registros",
+    "objective": "Manter cadastros íntegros, atualizados, não duplicados e rastreáveis, respeitando finalidade, permissões, validação e efeitos das alterações.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 10 — Atualização de cadastros e registros\n\n## 1. Qualidade cadastral\nDados devem ser exatos, claros, relevantes e atualizados conforme a finalidade.\n\n## 2. Conferência antes de salvar\nValide:\n- campos obrigatórios;\n- formatos;\n- identificadores;\n- consistência;\n- fonte da informação.\n\n## 3. Duplicidade\nPesquise antes de criar novo registro. Possível duplicidade deve ser analisada, não eliminada automaticamente.\n\n## 4. Permissões\nCada perfil deve alterar apenas o que estiver autorizado. Não contorne controles com senha de terceiros.\n\n## 5. Histórico\nQuando o sistema permitir, trilha de auditoria informa quem alterou, o quê e quando.\n\n## 6. Inativação\nEm muitos sistemas, inativar preserva histórico melhor que excluir, desde que compatível com as regras de retenção.\n\n## 7. Atualização em massa\nValide filtros, amostra, escopo e possibilidade de reversão antes de alterações em lote.\n\n## 8. LGPD\nOs princípios de finalidade, adequação, necessidade e qualidade dos dados orientam o tratamento de dados pessoais.\n\n## 9. Perfil IGEDUC\nPão de Açúcar/AL 2026 e CRMV-BA 2025 fornecem evidências de manutenção organizada e atualização periódica de registros/cadastros.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+        "scope": "Lei 13.709/2018 — princípios de finalidade, necessidade e qualidade dos dados"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 20,
+      "current_batch": 20,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-CAD-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "cadastro atualizado",
+        "statement": "Um fornecedor informa mudança de telefone e e-mail. O servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ignorar a alteração até o fim do ano.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "criar novo cadastro duplicado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "atualizar os campos autorizados no sistema a partir de informação verificada e registrar conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o histórico do fornecedor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar também dados não informados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Atualização deve refletir informação verificada, sem gerar duplicidade ou mudanças indevidas.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "qualidade dos dados",
+        "statement": "Qual prática melhora a qualidade de um cadastro?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "conferir dados obrigatórios, formatos e consistência antes de salvar.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "preencher campos desconhecidos com valores fictícios.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar abreviações pessoais em identificadores.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "duplicar o registro quando houver dúvida.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar alertas de inconsistência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Validação prévia reduz erros que depois se propagam em relatórios e processos.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "duplicidade",
+        "statement": "Antes de criar novo cadastro para pessoa que aparentemente já existe no sistema, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "criar outro registro e comparar depois.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar o nome do cadastro existente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o registro anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar CPF de terceiro temporariamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pesquisar identificadores relevantes para evitar duplicidade.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Pesquisa prévia evita registros duplicados e divergentes.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "campo obrigatório",
+        "statement": "Um sistema marca determinado campo como obrigatório. Se a informação não estiver disponível, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "preencher com qualquer sequência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "seguir o procedimento de regularização ou pendência, sem inventar dado apenas para salvar.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "copiar o valor de outro usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "digitar “000” mesmo quando isso tiver significado válido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar a regra do sistema sem autorização.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Campo obrigatório não autoriza dado fictício.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "permissão",
+        "statement": "Um auxiliar possui perfil somente para consulta e percebe erro cadastral. A conduta adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar senha de colega.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "criar conta paralela.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar diretamente o banco.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "acionar o fluxo ou usuário autorizado para correção, em vez de tentar contornar a permissão.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar o erro para sempre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Permissões existem para controlar responsabilidade; correção deve seguir o fluxo autorizado.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "data de atualização",
+        "statement": "Registrar a data da última atualização ajuda a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substituir o próprio dado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "garantir que o dado nunca ficará desatualizado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dispensar identificação do usuário responsável.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "identificar a atualidade do dado e apoiar conferências futuras.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "eliminar necessidade de validação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Data de atualização fornece contexto temporal, mas não prova sozinha que o conteúdo continua válido.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "mudança de endereço",
+        "statement": "Um cidadão informa novo endereço, mas o sistema possui processo em andamento que usa o endereço anterior. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "sobrescrever tudo sem verificar impactos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "atualizar conforme o procedimento e verificar se o processo em andamento também precisa ser notificado/ajustado, preservando histórico quando aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "manter dois endereços ativos sem identificação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o cadastro e criar outro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar documentos já emitidos silenciosamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mudança cadastral pode ter efeitos em processos relacionados; o tratamento deve preservar contexto.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "dado divergente",
+        "statement": "O cadastro mostra data de nascimento diferente do documento apresentado. O servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar a divergência e corrigir somente após verificação conforme o procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "escolher a data mais recente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "manter qualquer uma.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o documento apresentado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar média entre as datas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Divergência exige verificação; não se escolhe valor por conveniência.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "histórico",
+        "statement": "Por que manter histórico de alterações cadastrais pode ser importante?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "para permitir apagar qualquer erro sem vestígio.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "para dispensar controle de acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "para tornar dados públicos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "para substituir documentos comprobatórios.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "para permitir rastreabilidade de quem alterou o quê e quando, quando o sistema/política prevê esse registro.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Trilha de auditoria ajuda a investigar alterações e responsabilizar ações.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "dados excessivos",
+        "statement": "Um setor pretende incluir no cadastro campo pessoal sem utilidade para o serviço. A melhor análise é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "quanto mais dados, melhor em qualquer situação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "todo dado disponível deve ser coletado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o campo deve ser justificado pela finalidade e necessidade do tratamento, evitando coleta excessiva.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "campos extras não possuem impacto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dados pessoais podem ser coletados sem finalidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A LGPD estabelece princípios de finalidade, adequação e necessidade.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "registro inativo",
+        "statement": "Um fornecedor encerrou atividades. Em vez de apagar todo o histórico, o sistema permite marcar como inativo. Essa solução pode ser melhor porque:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "mantém o fornecedor apto a qualquer nova compra.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "elimina necessidade de registro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "torna o cadastro público.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substitui toda documentação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "preserva referências históricas e evita uso indevido em novas operações, conforme as regras de retenção.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Inativação pode preservar vínculos históricos sem manter o cadastro operacionalmente ativo.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "padronização",
+        "statement": "Um campo de telefone aparece em formatos diferentes e prejudica busca/integração. A medida adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "permitir qualquer formato indefinidamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "converter telefones em campo de observação livre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "adotar padrão de preenchimento e validação consistente.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "remover o telefone de todos os cadastros.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar um telefone genérico para todos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Padronização facilita validação, busca e interoperabilidade.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "atualização em massa",
+        "statement": "Antes de executar atualização em massa de centenas de registros, é prudente:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "rodar diretamente em produção sem conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar filtro amplo sem testar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "remover logs.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "validar critérios, escopo e mecanismo de reversão/controle aplicável, evitando alteração indevida em lote.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar campos além do necessário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Erros em lote escalam rapidamente; validação e controle são essenciais.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "registro da fonte",
+        "statement": "Ao atualizar dado relevante, registrar a origem da informação pode:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ajudar a verificar a confiabilidade e explicar a alteração posteriormente.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "dispensar validação do dado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "tornar a informação automaticamente verdadeira.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substituir o usuário responsável.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "eliminar controles de acesso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Proveniência aumenta rastreabilidade, mas não substitui validação.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "cadastro duplicado",
+        "statement": "Dois registros possuem mesmo CPF, nomes com pequena diferença e históricos distintos. Qual conduta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "excluir o mais antigo automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "tratar como possível duplicidade, comparar dados e vínculos e seguir procedimento de consolidação/correção sem apagar histórico arbitrariamente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "manter ambos para sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar um CPF para evitar conflito.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "mesclar apenas pelo nome.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Identificador forte sugere duplicidade, mas consolidação deve considerar vínculos e histórico.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "correção retroativa",
+        "statement": "Um dado errado esteve no cadastro por meses e foi usado em relatórios. Ao corrigir, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar todo o histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "seguir o procedimento de correção e avaliar impactos nos registros derivados, preservando trilha quando aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "corrigir apenas a tela atual e ignorar efeitos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar relatórios anteriores silenciosamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar dado fictício compensatório.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Correção pode exigir análise dos efeitos já produzidos.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "princípio de exatidão",
+        "statement": "À luz da LGPD, o princípio da qualidade dos dados relaciona-se a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "manter qualquer dado indefinidamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "coletar o máximo possível.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dispensar correções solicitadas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar dados desatualizados por conveniência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "garantir, quando necessário, exatidão, clareza, relevância e atualização dos dados de acordo com a finalidade.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A qualidade dos dados é princípio expresso da LGPD.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "bloqueio de edição",
+        "statement": "Um registro possui valor validado por integração e o sistema bloqueia edição manual. O servidor percebe possível erro. A conduta correta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "editar diretamente o banco sem autorização.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar conta privilegiada de colega.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar o fluxo de correção apropriado para a origem integrada, sem burlar o bloqueio.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "criar valor falso em campo auxiliar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar qualquer erro por ser integrado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Bloqueios refletem regras de governança; correção deve atingir a fonte ou fluxo autorizado.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Atualização cadastral deve evitar dados fictícios.\nII. Controle de acesso pode limitar quem altera determinados campos.\nIII. Registro duplicado é sempre resolvido apagando o mais antigo.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa: duplicidades exigem análise e procedimento de consolidação/correção.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-CAD-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um cadastro tem e-mail desatualizado, endereço divergente e registro duplicado. O usuário pede correção imediata. Qual sequência é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "validar os dados, identificar o registro correto/duplicidade, aplicar as alterações autorizadas e registrar o tratamento conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "sobrescrever todos os registros com os dados informados verbalmente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o cadastro antigo antes da conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "criar terceiro cadastro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar somente o e-mail e ignorar as demais inconsistências.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O caso exige validação, resolução da duplicidade e registro controlado das mudanças.",
+        "topic_tags": [
+          "Atualização de cadastros e registros em sistemas informatizados"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q23 — manutenção organizada e atualizada de registros",
+          "CRMV-BA 2025 Q24 — atualização periódica de cadastro"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      }
+    ]
+  }
+}
