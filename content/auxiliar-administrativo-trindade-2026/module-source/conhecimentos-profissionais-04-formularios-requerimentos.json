@@ -1,0 +1,1164 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-04",
+    "topic": "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos",
+    "position": 4,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 22,
+    "produced_in_this_file": 22
+  },
+  "lesson": {
+    "title": "Aula 04 — Formulários, requerimentos e documentos administrativos",
+    "objective": "Preencher e elaborar documentos administrativos com fidelidade, clareza, padronização, controle de versão, acessibilidade e observância dos requisitos do serviço.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 04 — Formulários, requerimentos e documentos administrativos\n\n## 1. Fidelidade\nPreencha com dados verificáveis. Não invente, estime ou “corrija” informação sem base.\n\n## 2. Campos obrigatórios\nO fato de o sistema permitir salvar não significa que o campo possa ficar vazio.\n\n## 3. Requerimento\nDeve permitir identificar:\n- interessado;\n- pedido;\n- referência/processo, quando houver;\n- documentos necessários;\n- data e assinatura, quando exigidas.\n\n## 4. Clareza\nUse linguagem clara, objetiva e compreensível. Evite jargões, ambiguidades e fórmulas excessivamente rebuscadas.\n\n## 5. Padronização e versão\nModelos precisam ser controlados. Use a versão vigente e observe regras de transição.\n\n## 6. Inconsistências\nDados divergentes, datas impossíveis, ausência de assinatura ou anexo devem ser tratados como pendência, não preenchidos por suposição.\n\n## 7. Dados pessoais\nSolicite apenas dados pertinentes à finalidade e às regras do serviço.\n\n## 8. Assinatura\nAssinatura/autenticação deve usar mecanismo autorizado. Não se “simula” assinatura de terceiro.\n\n## 9. Acessibilidade\nFormulários físicos e digitais devem ser compreensíveis e, quando aplicável, acessíveis a tecnologias assistivas.\n\n## 10. Referências oficiais\nA Lei 13.460/2017 prevê simplificação e formulários de fácil compreensão. O Manual de Redação da Presidência da República é referência oficial para padrões de comunicações oficiais, com ênfase em clareza, precisão, objetividade, concisão, formalidade, impessoalidade e uniformidade.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+        "scope": "Lei 13.460/2017 — simplificação, linguagem e formulários"
+      },
+      {
+        "provider": "Gov.br/Casa Civil",
+        "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+        "scope": "Manual de Redação da Presidência da República"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 22,
+      "current_batch": 22,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-FORM-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "preenchimento fiel",
+        "statement": "Ao preencher um formulário a partir de documento apresentado pelo interessado, o auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "transcrever fielmente os dados e conferir os campos obrigatórios.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "completar por estimativa campos não comprovados.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "abreviar o nome civil por iniciativa própria.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar datas para evitar pendência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar dados de cadastro de outra pessoa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O registro deve refletir informação verificável; divergências ou ausências precisam ser tratadas pelo fluxo, não por suposição.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "campo obrigatório",
+        "statement": "Um formulário eletrônico permite salvar mesmo com campo obrigatório não preenchido. Qual conduta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "enviar assim mesmo porque o sistema aceitou.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "verificar a informação necessária e completar/regularizar o campo conforme o procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "preencher com qualquer valor temporário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "copiar o valor do campo anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ocultar o erro na observação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A permissividade do sistema não elimina requisito procedimental.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "rasura",
+        "statement": "Em formulário físico, houve erro de preenchimento em campo essencial. O procedimento mais seguro é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar com corretivo sem qualquer registro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "rasurar e deixar ilegível.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "seguir a orientação institucional para correção, evitando adulteração informal do conteúdo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substituir o dado por estimativa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pedir a terceiro que assine a correção sem relação com o documento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Correções devem seguir o padrão institucional; improvisações podem comprometer legibilidade e confiabilidade.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "requerimento",
+        "statement": "Um requerimento administrativo deve apresentar, em regra, conteúdo suficiente para que o órgão identifique:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas a cor do papel.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o interessado, o pedido e elementos necessários à análise conforme o serviço.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente o nome do servidor que receberá.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apenas a assinatura, sem pedido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "qualquer informação irrelevante para aumentar o texto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O documento deve permitir identificar quem requer, o que requer e os elementos necessários ao processamento.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "linguagem",
+        "statement": "Ao redigir instruções de preenchimento para usuários, a melhor prática é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar frases claras e linguagem compreensível.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "empregar o máximo de jargões.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar siglas internas sem explicação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "omitir exemplos quando forem necessários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "escrever instruções contraditórias.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 13.460/2017 privilegia linguagem simples e compreensível.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "assinatura",
+        "statement": "Um formulário exige assinatura do interessado e foi entregue sem assinatura. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "assinar pelo usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "copiar assinatura de outro documento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "registrar/orientar a pendência conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar o requisito.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar o formulário para retirar o campo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Assinatura ausente deve ser tratada como pendência quando exigida; o servidor não pode suprir assinatura alheia.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "formulário simplificado",
+        "statement": "A Lei 13.460/2017 prevê, para manifestações de usuários, formulários:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "complexos e de uso obrigatório em qualquer caso.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "simplificados e de fácil compreensão, facultada sua utilização.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente manuscritos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "sem identificação do serviço.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "restritos a linguagem técnica.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A lei prevê formulários simplificados e de fácil compreensão para apresentação de manifestações.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "consistência interna",
+        "statement": "Um requerimento informa endereço X no campo principal e endereço Y no anexo comprobatório. A conduta adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "escolher o endereço mais curto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a inconsistência e buscar confirmação/correção antes de consolidar a informação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar os dois no mesmo campo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o anexo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar o comprovante.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Informações conflitantes precisam ser reconciliadas antes da consolidação.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "clareza do pedido",
+        "statement": "Um requerimento diz apenas “solicito providências”, sem indicar sobre o quê. O melhor procedimento é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "deferir qualquer pedido possível.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "completar o objeto por conta própria.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "solicitar esclarecimento/complementação para identificar precisamente o pedido.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "arquivar como resolvido.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "trocar o requerente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O objeto precisa ser suficientemente claro para análise; o servidor não deve inventá-lo.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "padronização",
+        "statement": "Dois setores usam modelos diferentes para o mesmo formulário, e isso gera campos incompatíveis. Qual medida melhora o processo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "manter ambos indefinidamente sem revisão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "adotar versão padronizada e controlada, com identificação da versão vigente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "permitir alterações individuais em cada cópia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "remover todos os campos obrigatórios.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir o formulário por mensagem verbal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle de versão e padronização reduzem inconsistência e retrabalho.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "documento administrativo",
+        "statement": "Ao elaborar documento administrativo, qual combinação é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "clareza, precisão, objetividade, impessoalidade e padronização conforme o modelo aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "subjetividade, opiniões pessoais e linguagem rebuscada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "abreviações particulares e informalidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "frases ambíguas para permitir múltiplas interpretações.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ausência de identificação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Manual de Redação da Presidência da República trata comunicações oficiais com padrões de clareza, precisão, objetividade, impessoalidade e uniformidade.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "campos condicionais",
+        "statement": "Um formulário contém campo “Se aplicável”. O usuário não se enquadra na condição. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "preencher com informação inventada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "verificar a instrução e usar a forma prevista para indicar não aplicabilidade, quando necessário.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "copiar conteúdo de outro campo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar a pergunta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "excluir o formulário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Campos condicionais devem seguir instrução de preenchimento, sem criar dados fictícios.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "anexo referenciado",
+        "statement": "Um requerimento cita “Anexo I — comprovante de residência”, mas o anexo não foi juntado. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "remover a referência do requerimento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "criar um anexo vazio.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "registrar a pendência e orientar a juntada quando o documento for efetivamente exigido.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substituir por documento de terceiro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "considerar completo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A integridade do conjunto exige tratar a ausência, não alterar o requerimento.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "data",
+        "statement": "O usuário preenche data impossível, como 31/02/2026. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "corrigir para a data que imaginar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "aceitar sem conferir.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apontar a inconsistência e solicitar correção/confirmar o dado conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o mês sem informar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "excluir todo o pedido.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Data inconsistente precisa ser corrigida pelo procedimento, não por adivinhação.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "dados pessoais",
+        "statement": "Ao elaborar formulário, o setor pretende exigir informação pessoal sem relação clara com o serviço. A melhor análise é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "todo dado pessoal deve ser exigido por padrão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "campos devem ser pertinentes à finalidade do serviço e às regras aplicáveis, evitando coleta desnecessária.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "quanto mais dados, melhor, independentemente da finalidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "informação pessoal nunca pode ser solicitada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "todos os campos devem ser públicos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A coleta deve ser pertinente à finalidade e ao procedimento, evitando exigências desnecessárias.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso de versão",
+        "statement": "Um servidor recebe formulário antigo, cujo campo obrigatório foi eliminado na versão vigente. O usuário preencheu corretamente o modelo antigo. Qual conduta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "rejeitar automaticamente sem verificar se há procedimento de transição.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "aceitar sempre qualquer versão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "verificar a versão vigente e a regra de transição, orientando regularização quando necessária sem inventar requisitos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o formulário antigo como se fosse o novo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar o protocolo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle de versão exige verificar vigência e regras de transição; a resposta não deve ser automática ou improvisada.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "requisição duplicada",
+        "statement": "O usuário entrega dois requerimentos aparentemente iguais no mesmo atendimento. Antes de protocolar ambos, o auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "protocolar duplicado obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "confirmar se são pedidos distintos, vias para finalidades diferentes ou duplicidade, evitando registro redundante indevido.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "rasgar um deles.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o pedido em uma via.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "atribuir o mesmo número sem registro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É preciso compreender a finalidade das vias antes de gerar duplicidade no fluxo.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "texto objetivo",
+        "statement": "Qual redação é mais adequada para um requerimento administrativo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "“Venho mui respeitosamente, com toda a humildade possível, suplicar talvez uma análise...”",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "“Requeiro a emissão da certidão X, referente ao processo nº Y, pelos fundamentos/documentos anexos.”",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "“Quero isso logo porque todo mundo já sabe do meu caso.”",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "“Peço qualquer coisa que resolva o problema.”",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "“Talvez seja possível fazer alguma providência, se acharem bom.”",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A alternativa B apresenta objeto definido, referência e linguagem objetiva, sem excesso de fórmulas rebuscadas ou informalidade.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assinatura digital",
+        "statement": "Um sistema possui campo de assinatura eletrônica institucional. Um servidor sugere colar imagem de assinatura de terceiro para “agilizar”. A conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "adequada se a imagem tiver boa resolução.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "inadequada; autenticação/assinatura deve seguir o mecanismo autorizado e não pode ser simulada por terceiro.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "adequada em documentos internos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "obrigatória quando houver atraso.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "equivalente a qualquer assinatura eletrônica.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A imagem colada por terceiro não substitui mecanismo autorizado de assinatura/autenticação e compromete confiabilidade.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "formulário e acessibilidade",
+        "statement": "Um formulário digital exige navegação apenas com mouse e não identifica campos para leitor de tela. Qual problema existe?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "nenhum, pois acessibilidade não se aplica a formulários.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "pode haver barreira de acessibilidade; o desenho deve permitir uso por tecnologias assistivas conforme padrões aplicáveis.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o formulário fica automaticamente mais seguro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o problema é apenas estético.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "basta aumentar o tamanho do arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Formulários de serviço devem considerar acessibilidade; depender exclusivamente de interação visual pode criar barreiras.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "exigência desnecessária",
+        "statement": "Um formulário solicita novamente fato já comprovado em documento válido anexado ao mesmo processo, sem motivo específico. À luz da Lei 13.460/2017, isso deve ser:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "incentivado para gerar redundância.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "revisto, pois a lei veda exigir nova prova sobre fato já comprovado por documentação válida, salvo hipótese aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "obrigatório em qualquer atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "decidido apenas pelo atendente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituído por taxa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A lei busca simplificação e veda repetição injustificada de prova já válida.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-FORM-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Formulário deve ser preenchido com dados verificáveis, sem estimativas apresentadas como fatos.\nII. Padronização e controle de versão ajudam a reduzir inconsistências.\nIII. Linguagem administrativa de qualidade deve privilegiar ambiguidade para ampliar possibilidades de interpretação.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas III está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa: clareza e precisão são atributos centrais da comunicação administrativa.",
+        "topic_tags": [
+          "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — preenchimento e documentação administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+        ]
+      }
+    ]
+  }
+}
