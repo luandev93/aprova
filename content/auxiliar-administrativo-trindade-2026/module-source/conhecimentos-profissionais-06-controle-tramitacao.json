@@ -1,0 +1,1337 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-06",
+    "topic": "Controle de entrada, saída e tramitação de processos administrativos",
+    "position": 6,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 26,
+    "produced_in_this_file": 26
+  },
+  "lesson": {
+    "title": "Aula 06 — Controle de entrada, saída e tramitação de processos",
+    "objective": "Controlar o percurso dos processos com registro de entrada, saída, unidade, status, prazo, prioridade e dependências, preservando rastreabilidade e confiabilidade dos indicadores.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 06 — Controle de entrada, saída e tramitação\n\n## 1. Controle de entrada\nRegistre identificador, data e unidade de origem conforme o sistema.\n\n## 2. Controle de saída\nMovimentação deve indicar destino, data e situação.\n\n## 3. Status\nStatus precisa refletir a etapa real:\n- recebido;\n- em análise;\n- pendente;\n- encaminhado;\n- concluído;\n- arquivado, conforme o fluxo adotado.\n\n## 4. Prazo\nDatas confiáveis permitem acompanhar:\n- tempo de permanência;\n- vencimentos;\n- atrasos;\n- prioridades.\n\n## 5. Dependências\nQuando o processo depende de informação externa:\n- registre a pendência;\n- acione a unidade;\n- acompanhe o prazo;\n- continue tarefas independentes.\n\n## 6. Divergências\nSe localização física e sistema divergem, investigue e corrija o controle sem apagar arbitrariamente o histórico.\n\n## 7. Retorno e reabertura\nRetorno, complementação e reabertura devem permanecer vinculados ao histórico original.\n\n## 8. Indicadores\nControle ruim produz indicador ruim. Datas e status incorretos distorcem o desempenho do setor.\n\n## 9. Perfil IGEDUC\nPão de Açúcar/AL 2026 apresenta fluxo e tramitação de processos e registro em protocolo. A produção APROVA trabalha o mesmo raciocínio em casos de prazo, destino, dependência e correção de fluxo.",
+    "primary_sources": [
+      {
+        "provider": "CONARQ",
+        "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "scope": "e-ARQ Brasil v2 — tramitação, registro, movimentação e rastreabilidade"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 26,
+      "current_batch": 26,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-TRAM-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "entrada",
+        "statement": "Ao ingressar no setor, um processo deve ter sua entrada registrada para:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "permitir controle de data, origem e situação.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "substituir o conteúdo do processo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "eliminar necessidade de destino.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "garantir deferimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dispensar número de protocolo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Registro de entrada é base para rastrear quando e de onde o processo chegou.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "saída",
+        "statement": "Quando um processo sai de um setor para outro, o registro de saída deve indicar, conforme o sistema:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente a cor da capa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "destino e data da movimentação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apenas o nome do interessado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "somente o número de páginas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o resultado final do processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Destino e data são elementos essenciais para acompanhar a tramitação.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "status",
+        "statement": "O campo de status de um processo deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "refletir a etapa efetivamente registrada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ser preenchido com previsão informal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ficar sempre como “em análise”.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ser alterado apenas pelo usuário externo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir toda movimentação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Status deve corresponder à realidade conhecida no sistema.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "responsável",
+        "statement": "Quando o fluxo identifica a unidade responsável pela próxima etapa, o processo deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ser enviado a qualquer unidade disponível.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ser encaminhado à unidade competente e ter a movimentação registrada.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "permanecer no setor de origem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ser encerrado automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "receber novo número.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Competência e registro mantêm o processo localizável e evitam desvios.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "prazo",
+        "statement": "Registrar a data de entrada de uma demanda ajuda a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "controlar prazos e tempo de permanência.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "definir o mérito.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "substituir a assinatura.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "eliminar anexos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "impedir qualquer atraso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sem marco temporal confiável, o controle de prazo fica prejudicado.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "fila",
+        "statement": "Uma fila interna de processos deve ser organizada:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "sem critério para preservar neutralidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "segundo regras de prioridade, prazo e ordem definidas institucionalmente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "pela preferência pessoal do servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "somente pelo tamanho do processo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "sempre do mais novo para o mais antigo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A fila deve seguir critérios objetivos e previsíveis.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "pendência",
+        "statement": "Se um processo não pode avançar porque falta documento essencial, o status deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ser marcado como concluído.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a pendência de forma coerente com o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ser apagado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ser movido sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ser duplicado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A pendência deve aparecer no controle para que o processo não seja tratado como concluído.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "localização",
+        "statement": "Qual informação é mais útil para localizar um processo em trânsito?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "última movimentação registrada e unidade de destino.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "cor do papel.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "fonte usada no requerimento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "nome do computador do usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "quantidade de grampos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A última movimentação e destino indicam onde o processo deveria estar.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "divergência",
+        "statement": "O sistema indica que o processo está no setor A, mas fisicamente ele foi encontrado no setor B. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ignorar o sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar o processo físico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "verificar a movimentação real e corrigir o controle conforme o procedimento, preservando histórico.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "criar novo processo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apagar registros anteriores.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Divergências precisam ser reconciliadas de forma rastreável.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "tempo de permanência",
+        "statement": "Um processo está há 12 dias na mesma unidade, acima do prazo interno previsto. O controle deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ocultar a data para não gerar indicador.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "sinalizar o atraso e permitir ação de acompanhamento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "marcar automaticamente como concluído.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o processo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "atribuir novo número.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O controle deve tornar atrasos visíveis para permitir gestão.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "transferência",
+        "statement": "Ao transferir um processo entre unidades, qual prática reduz extravio?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registro de saída na origem e de recebimento/destino conforme o sistema.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "entrega informal sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "troca do número do processo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "retirada dos anexos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "uso de mensagem pessoal como único controle.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A movimentação precisa deixar evidência suficiente de origem e destino.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "prioridade",
+        "statement": "Um processo possui prioridade legal. O setor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ignorar a prioridade se a fila já começou.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "aplicar o tratamento previsto sem eliminar a rastreabilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar prioridade para todos os processos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "retirar o processo do sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "mudar a data de entrada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Prioridade altera o tratamento, não a necessidade de registro.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "recebimento parcial",
+        "statement": "O setor recebe apenas parte dos volumes de um processo composto por três volumes. Qual procedimento é mais adequado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "considerar recebimento integral.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar o que foi recebido e tratar a ausência dos demais volumes conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar cópias fictícias.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o número total de volumes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "encerrar o processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O controle deve refletir exatamente o que foi recebido.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "retorno",
+        "statement": "Após análise, o processo retorna ao setor de origem para complementação. O sistema deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar as movimentações anteriores.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a nova movimentação e o motivo/status correspondente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar processo desvinculado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o interessado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "marcar como arquivado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O retorno é nova etapa da tramitação e deve compor o histórico.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "encaminhamento externo",
+        "statement": "Um processo será encaminhado a órgão externo. O controle interno deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar a saída e o destinatário conforme o procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar o processo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "deixar o status anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "trocar o assunto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dispensar comprovante quando previsto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Saída externa também precisa de rastreabilidade.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "reabertura",
+        "statement": "Um processo encerrado precisa ser reaberto por motivo previsto. A melhor prática é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "criar outro sem vínculo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "reabrir conforme o procedimento, preservando histórico e motivo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o encerramento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar a data inicial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "duplicar todos os documentos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Reabertura deve manter continuidade histórica.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "controle manual",
+        "statement": "Um setor ainda usa planilha para controlar processos. Qual campo é indispensável?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apelido do servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "identificador do processo, data, situação e unidade/responsável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cor da pasta apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "tamanho do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "fonte do documento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Campos de identificação, tempo e responsabilidade são essenciais.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "perda de rastreabilidade",
+        "statement": "Qual situação caracteriza falha grave de tramitação?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "processo com histórico completo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "processo entregue ao setor seguinte sem qualquer registro da movimentação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "status atualizado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "registro de pendência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "prazo monitorado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Movimentação sem registro rompe a rastreabilidade.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "retirada temporária",
+        "statement": "Um processo sai temporariamente para consulta técnica. O controle deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "considerar o processo perdido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a retirada e a devolução conforme o procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar o número.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o destino anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "encerrar o processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mesmo saída temporária precisa de controle quando há risco de perda de localização.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "cadeia de custódia administrativa",
+        "statement": "Um processo passa por três setores e há discussão sobre quem o recebeu por último. Qual evidência é mais útil?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "memória dos servidores.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "histórico de movimentações com datas, unidades e eventos/responsáveis registrados.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cor das capas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "quantidade de páginas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "nome do arquivo digital.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Histórico estruturado permite reconstruir o percurso.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "processo duplicado",
+        "statement": "Dois processos com o mesmo interessado e assunto aparecem no sistema. Antes de fundir ou cancelar um deles, deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "assumir duplicidade pelo título.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "comparar identificadores, documentos, datas e objeto, seguindo o procedimento para eventual apensação/cancelamento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o mais recente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o interessado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "arquivar ambos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sem análise, processos semelhantes podem representar demandas distintas.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "controle de prazo externo",
+        "statement": "O processo depende de resposta de outro setor. Para não perder o prazo, a melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ficar aguardando sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a dependência, acompanhar a solicitação e manter o prazo sob monitoramento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "marcar como concluído.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar a data-limite.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "interromper todas as demais atividades.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Dependências precisam ser visíveis e acompanhadas.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "retrocesso de etapa",
+        "statement": "O sistema foi atualizado incorretamente para “concluído”, mas a análise ainda não terminou. O correto é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "manter o erro para preservar estatística.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "corrigir o status conforme permissões e procedimento, registrando o ajuste quando aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar novo processo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "informar conclusão ao usuário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle deve refletir o estado real; erro precisa ser corrigido de forma rastreável.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "indicadores",
+        "statement": "Um setor mede tempo médio de tramitação. Se datas de entrada e saída forem registradas de forma inconsistente, o principal efeito é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "melhora do indicador.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "distorção dos dados de desempenho e dificuldade de gestão.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "eliminação do prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "maior segurança.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "nenhum efeito.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Indicadores dependem de dados de movimentação confiáveis.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Registrar entrada e saída favorece controle de prazo.\nII. Movimentações internas podem ser omitidas sempre que o processo permaneça no mesmo prédio.\nIII. Status deve representar a etapa efetiva.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretas; II é falsa porque a exigência de registro depende do fluxo, não da distância física.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-TRAM-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um processo chega ao setor errado, possui prazo curto e depende de documento de outra unidade. Qual resposta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "esperar até o prazo vencer.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar o redirecionamento ao setor competente e acionar/documentar a dependência necessária, acompanhando o prazo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "encerrar por erro de destino.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o assunto para manter no setor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar novo número e apagar o anterior.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A resposta adequada corrige o fluxo sem perder prazo, dependência nem histórico.",
+        "topic_tags": [
+          "Controle de entrada, saída e tramitação de processos administrativos"
+        ],
+        "inspiration_refs": [
+          "Pão de Açúcar/AL 2026 Q29/Q40 — fluxo, tramitação e protocolo"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      }
+    ]
+  }
+}
