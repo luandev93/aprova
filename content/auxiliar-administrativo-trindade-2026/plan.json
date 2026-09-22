@@ -11,7 +11,7 @@
     ],
     "scope": "Edital oficial reconferido na versão atualizada de 17/09/2026; matriz de 59 tópicos preservada. Corpus IGEDUC de calibração: 13 cadernos administrativos, 800 questões e 13 gabaritos."
   },
-  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PORTUGUES_240_INFORMATICA_180_CP_110_DE_480",
+  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PORTUGUES_240_INFORMATICA_180_CP_210_DE_480",
   "minimum_validated_questions": 1000,
   "production_target": 1200,
   "subjects": [
@@ -427,46 +427,54 @@
         {
           "key": "AUX-CP-05",
           "official_title": "Organização e arquivamento de documentos físicos e digitais",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "30_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 30,
           "official_evidence_refs": [
             "Craíbas/AL 2025 Q39"
-          ]
+          ],
+          "produced_questions": 30,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-CP-06",
           "official_title": "Controle de entrada, saída e tramitação de processos administrativos",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "26_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 26,
           "official_evidence_refs": [
             "Pão de Açúcar/AL 2026 Q29/Q40"
-          ]
+          ],
+          "produced_questions": 26,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-CP-07",
           "official_title": "Atendimento telefônico e comunicação por e-mail e outros canais institucionais",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "24_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 24,
           "official_evidence_refs": [
             "Pão de Açúcar/AL 2026 Q16/Q25"
-          ]
+          ],
+          "produced_questions": 24,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-CP-08",
           "official_title": "Digitação, edição e formatação de documentos administrativos",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "20_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 20,
           "official_evidence_refs": [
             "CRMV-BA 2025 Q7"
-          ]
+          ],
+          "produced_questions": 20,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-CP-09",
@@ -814,8 +822,8 @@
     "documentary_phase_status": "CONCLUIDA",
     "direct_igeduc_topic_evidence": 58,
     "adjacent_igeduc_topic_evidence": 1,
-    "total_questions_produced": 580,
-    "course_staging_questions_produced": 530,
+    "total_questions_produced": 680,
+    "course_staging_questions_produced": 630,
     "locally_audited_topic_lessons": 3,
     "portuguese_planned_questions": 240,
     "portuguese_questions_produced": 240,
@@ -824,7 +832,7 @@
     "informatics_planned_questions": 180,
     "informatics_questions_produced": 180,
     "informatics_topics_with_lesson": 15,
-    "total_topics_with_lesson_draft": 28,
+    "total_topics_with_lesson_draft": 32,
     "senior_editorial_gate_status": "ATIVO",
     "senior_gate_new_informatics_topics_structurally_audited": 3,
     "informatics_topics_structurally_complete": 15,
@@ -842,21 +850,22 @@
       "DIFICIL": 58
     },
     "professional_planned_questions": 480,
-    "professional_questions_produced": 110,
-    "professional_topics_with_lesson": 4,
-    "senior_gate_professional_questions_structurally_audited": 110,
+    "professional_questions_produced": 210,
+    "professional_topics_with_lesson": 8,
+    "senior_gate_professional_questions_structurally_audited": 210,
     "professional_answer_distribution": {
-      "A": 23,
-      "B": 23,
-      "C": 22,
-      "D": 21,
-      "E": 21
+      "A": 44,
+      "B": 43,
+      "C": 42,
+      "D": 41,
+      "E": 40
     },
     "professional_difficulty_distribution": {
-      "FACIL": 33,
-      "MEDIO": 43,
-      "DIFICIL": 34
-    }
+      "FACIL": 64,
+      "MEDIO": 83,
+      "DIFICIL": 63
+    },
+    "professional_exact_duplicate_statements_across_completed_topics": 0
   },
   "allocation_basis": {
     "version": "v1",
