@@ -1,0 +1,930 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-10",
+    "topic": "Sistema operacional Windows",
+    "position": 10,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 18,
+    "produced_in_this_file": 18
+  },
+  "lesson": {
+    "title": "Aula 10 — Sistema operacional Windows",
+    "objective": "Compreender funções do Windows, organização de arquivos e pastas, Lixeira, Configurações, associações de arquivo, multitarefa e comandos operacionais essenciais.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 10 — Sistema operacional Windows\n\n## 1. Sistema operacional\nO Windows gerencia recursos do computador e fornece ambiente para aplicativos e usuário.\n\n## 2. Explorador de Arquivos\nUsado para navegar por:\n- unidades;\n- pastas;\n- arquivos;\n- locais de rede e atalhos.\n\nAtalho: **Windows+E**.\n\n## 3. Arquivos e extensões\nExtensão ajuda a identificar o tipo do arquivo e sua associação com aplicativos. Renomear a extensão não converte o conteúdo interno.\n\n## 4. Pastas e caminhos\nUm caminho indica a localização hierárquica:\n`C:\\Setor\\Relatorios\\2026\\agosto.xlsx`.\n\n## 5. Lixeira\nItens excluídos em condições normais podem permanecer na Lixeira e ser restaurados antes da exclusão definitiva.\n\n## 6. Configurações\nAtalho **Windows+I** abre o aplicativo Configurações.\n\n## 7. Multitarefa\n- **Alt+Tab:** alternar aplicativos;\n- **Windows+D:** mostrar/ocultar área de trabalho;\n- **Windows+L:** bloquear computador.\n\n## 8. Explorador\n- **F2:** renomear item;\n- **F5:** atualizar janela;\n- **F3:** pesquisar arquivo/pasta no Explorador.\n\n## 9. Gerenciador de Tarefas\nPermite observar processos e aplicativos em execução. Encerrar um processo pode causar perda de dados não salvos.\n\n## 10. Aplicativos padrão\nTipos de arquivo podem ser associados a aplicativos padrão.\n\n## 11. Estratégia de prova\nEvite confundir:\n- renomear extensão x converter formato;\n- minimizar x bloquear sessão;\n- copiar x mover;\n- arquivo x pasta;\n- atalho do Windows x atalho específico de aplicativo.",
+    "primary_sources": [
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+        "scope": "Atalhos padrão do Windows"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/windows/experience/compatibility/windows-11-system-requirements",
+        "scope": "Windows 11 e requisitos de hardware"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 18,
+      "current_batch": 18,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-WIN-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito",
+        "statement": "Qual função corresponde ao sistema operacional Windows?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Gerenciar recursos do computador e fornecer ambiente para execução de aplicativos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Funcionar apenas como editor de textos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Substituir fisicamente memória RAM e SSD.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Converter todo arquivo em PDF automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Atuar exclusivamente como navegador da Web.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O sistema operacional gerencia hardware, arquivos, processos e serviços usados por aplicativos e pelo usuário.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/windows-11-system-requirements"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "explorador de arquivos",
+        "statement": "Qual ferramenta do Windows é usada principalmente para navegar por pastas, arquivos e unidades?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Calculadora.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Explorador de Arquivos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Paint.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Bloco de Notas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Windows Media Player.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Explorador de Arquivos é a interface padrão para navegar, organizar e manipular arquivos e pastas.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "lixeira",
+        "statement": "Ao excluir normalmente um arquivo local e enviá-lo para a Lixeira, qual possibilidade existe antes de esvaziá-la?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "O arquivo é convertido automaticamente em atalho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "O arquivo fica obrigatoriamente criptografado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "O arquivo pode ser restaurado para seu local anterior.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "O arquivo é enviado ao OneDrive independentemente de configuração.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "O arquivo se torna somente leitura.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lixeira permite recuperar itens excluídos em situações normais antes de remoção definitiva. Isso não equivale a backup.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "configurações",
+        "statement": "No Windows 11, qual aplicativo centraliza grande parte das opções de sistema, dispositivos, rede, personalização e contas?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Prompt de Comando exclusivamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Bloco de Notas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Calculadora.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Configurações.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Lixeira.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O aplicativo Configurações reúne grande parte das opções administrativas do usuário. O atalho Windows+I o abre diretamente.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "atalho funcional",
+        "statement": "Qual atalho padrão abre o Explorador de Arquivos no Windows?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Windows + R.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Windows + L.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Windows + I.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Windows + D.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Windows + E.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Windows+E abre o Explorador de Arquivos.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "arquivos e extensões",
+        "statement": "Um arquivo chamado `relatorio.pdf` é renomeado manualmente para `relatorio.docx`, sem conversão. Qual afirmação é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "A alteração do nome não garante conversão real do formato interno do arquivo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "O arquivo passa automaticamente a ser um documento Word válido.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "O Windows converte qualquer formato apenas pela extensão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "O conteúdo é apagado obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "O arquivo vira uma pasta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A extensão ajuda a identificar formato/associação, mas renomeá-la não converte os dados internos. É necessário processo de conversão apropriado.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "multitarefa",
+        "statement": "Um usuário quer alternar rapidamente entre aplicativos abertos sem fechá-los. Qual atalho padrão é apropriado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Ctrl+P.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Alt+Tab.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Windows+L.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "F2.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Windows+E.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Alt+Tab alterna entre aplicativos/janelas abertas. Windows+L bloqueia o computador; F2 renomeia item selecionado.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "bloqueio de sessão",
+        "statement": "Um servidor se afasta temporariamente do computador e quer impedir uso imediato por terceiros sem encerrar a sessão. Qual ação é adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Renomear a pasta do usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apagar o histórico do navegador.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Bloquear o computador, por exemplo com Windows+L.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Esvaziar a Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Desinstalar o navegador.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Bloquear a sessão preserva o trabalho e exige autenticação para retomada. Windows+L é o atalho padrão.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "renomear arquivo",
+        "statement": "No Explorador de Arquivos, qual tecla padrão permite renomear rapidamente o item selecionado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "F1.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "F3.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "F5.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "F2.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "F10.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "F2 renomeia o item selecionado no Windows/Explorador.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "atualização de janela",
+        "statement": "No Windows, F5 é comumente usado para:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "bloquear o computador.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "abrir Configurações.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "renomear item.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "abrir o Explorador.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "atualizar a janela ativa.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "F5 atualiza a janela ativa em muitos contextos do Windows, inclusive no Explorador de Arquivos.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "área de trabalho",
+        "statement": "O atalho Windows+D tem qual finalidade padrão?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Mostrar ou ocultar a área de trabalho.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Abrir Downloads.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Desligar imediatamente o computador.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Abrir o Gerenciador de Dispositivos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Duplicar o arquivo selecionado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Windows+D alterna a exibição da área de trabalho, minimizando/restaurando visualmente as janelas.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "copiar x mover",
+        "statement": "Ao arrastar arquivos entre locais, o resultado pode depender da origem/destino e das teclas modificadoras. Para evitar suposição, qual prática é mais segura em uma questão ou operação administrativa?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Assumir que arrastar sempre copia.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Assumir que arrastar sempre move.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Verificar a indicação da interface ou usar comandos explícitos Copiar/Recortar e Colar conforme a intenção.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Renomear todos os arquivos antes de arrastar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Esvaziar a Lixeira antes de qualquer movimentação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O comportamento de arrastar pode variar conforme o contexto. Usar comandos explícitos reduz ambiguidade quando é importante controlar se a ação copia ou move.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "processos e travamento",
+        "statement": "Um aplicativo parou de responder, mas o restante do Windows continua operacional. Qual ferramenta pode ajudar a inspecionar processos em execução e, se necessário, encerrar o aplicativo travado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Gerenciador de Tarefas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Paint.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Mapa de Caracteres.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Desfragmentador como única opção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Gerenciador de Tarefas exibe processos e pode permitir encerrar um aplicativo que não responde. Encerrar processo pode causar perda de trabalho não salvo.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "atalhos combinados",
+        "statement": "Qual associação entre atalho e função está correta no Windows?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Windows+E — abrir Configurações; Windows+I — Explorador.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Windows+L — mostrar área de trabalho; Windows+D — bloquear.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Alt+Tab — renomear arquivo; F2 — alternar aplicativos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Windows+E — Explorador de Arquivos; Windows+I — Configurações.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "F5 — bloquear computador; Windows+L — atualizar janela.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Windows+E abre o Explorador; Windows+I abre Configurações. As demais alternativas trocam funções de atalhos.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caminhos e pastas",
+        "statement": "Considere `C:\\Setor\\Relatorios\\2026\\agosto.xlsx`. Qual elemento representa o arquivo e qual representa a pasta imediatamente anterior?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Arquivo: `agosto.xlsx`; pasta: `2026`.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Arquivo: `2026`; pasta: `agosto.xlsx`.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Arquivo: `Relatorios`; pasta: `Setor`.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Arquivo: `C:`; pasta: `agosto.xlsx`.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Arquivo: `Setor`; pasta: `C:`.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O último componente com extensão é o arquivo `agosto.xlsx`; a pasta imediatamente anterior é `2026`.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "extensão e associação",
+        "statement": "Um usuário dá duplo clique em um arquivo `.pdf`, mas o Windows o abre em um aplicativo diferente do desejado. Qual conceito explica diretamente esse comportamento?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "O arquivo perdeu sua extensão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "A associação padrão de aplicativo para o tipo de arquivo pode estar configurada para outro programa.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "O arquivo virou pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "A RAM foi convertida em armazenamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "O sistema desligou o Explorador.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Windows usa associações de tipos/extensões para escolher o aplicativo padrão. Alterar o aplicativo padrão pode mudar o programa usado para abrir o arquivo.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "segurança operacional",
+        "statement": "Um servidor precisa deixar a estação por cinco minutos, mantendo documentos abertos. Qual procedimento protege melhor o acesso sem encerrar tudo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Deixar a tela ligada e apenas minimizar as janelas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Fechar o Explorador de Arquivos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Bloquear a sessão e exigir autenticação para retorno.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apagar os atalhos da área de trabalho.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Desconectar o teclado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Bloquear a sessão preserva o estado dos aplicativos e reduz o risco de acesso por terceiros.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-WIN-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um usuário precisa abrir o Explorador, localizar um arquivo, renomeá-lo e depois bloquear o computador. Qual sequência de atalhos é compatível com essas ações?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Windows+I → F5 → Windows+D.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Alt+Tab → F3 → Windows+E.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Windows+D → F10 → Alt+Tab.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Windows+E → F2 → Windows+L.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Windows+L → F2 → Windows+E.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Windows+E abre o Explorador; F2 renomeia o item selecionado; Windows+L bloqueia o computador.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q84 — Windows"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows"
+        ]
+      }
+    ]
+  }
+}
