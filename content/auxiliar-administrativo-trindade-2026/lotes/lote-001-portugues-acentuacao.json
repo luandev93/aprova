@@ -1,0 +1,410 @@
+{
+  "artifact_type": "APROVA_EDITORIAL_TOPIC_BATCH",
+  "schema_version": 1,
+  "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+  "status": "PENDENTE_REVISAO_EDITORIAL",
+  "importable": false,
+  "created_at": "2026-09-22",
+  "topic": {
+    "key": "AUX-POR-01",
+    "title": "Acentuação gráfica",
+    "position": 1
+  },
+  "lesson": {
+    "title": "Aula 01 — Acentuação gráfica",
+    "objective": "Reconhecer a sílaba tônica e aplicar as regras de acentuação de monossílabos tônicos, oxítonas, paroxítonas, proparoxítonas e hiatos.",
+    "content_markdown": "# Acentuação gráfica\n\n## 1. Antes da regra: localize a sílaba tônica\nA classificação depende da posição da sílaba de maior intensidade: **oxítona** (última), **paroxítona** (penúltima) e **proparoxítona** (antepenúltima). Em prova, identificar a tonicidade antes de olhar a terminação evita aplicar a regra errada.\n\n## 2. Monossílabos tônicos e oxítonas\nMonossílabos tônicos terminados em **a(s), e(s), o(s)** recebem acento, como *pá, pés, nós*. Oxítonas são acentuadas, entre outros casos usuais, quando terminam em **a(s), e(s), o(s), em, ens**, como *sofá, café, avô, também, parabéns*.\n\n## 3. Paroxítonas\nA regra das paroxítonas é complementar às terminações mais frequentes não acentuadas. São exemplos de terminações que normalmente exigem acento: **l, n, r, x, ps, i(s), us, um/uns, ã(s), ão(s)** e ditongos orais em muitos vocábulos. Exemplos: *fácil, hífen, caráter, tórax, bíceps, júri, vírus, álbum, órfã*.\n\n## 4. Proparoxítonas\nTodas as proparoxítonas são acentuadas: *médico, público, lâmpada, trânsito*. A banca costuma tentar deslocar a justificativa para uma terminação da palavra; o fundamento principal é a tonicidade antepenúltima.\n\n## 5. Hiatos com i e u tônicos\nEm condições próprias, **i** e **u** tônicos que formam hiato recebem acento: *saída, saúde, baú*. A regra possui restrições; por isso, não se deve concluir que todo i ou u em hiato será acentuado.\n\n## 6. Estratégia de prova\n1. separe mentalmente as sílabas;\n2. identifique a sílaba tônica;\n3. classifique a palavra;\n4. só então confronte a terminação e as regras especiais;\n5. em alternativas com várias palavras, valide cada uma separadamente.\n\n### Erros recorrentes\n- confundir regra de tonicidade com regra de hiato;\n- considerar toda palavra terminada em vogal como oxítona;\n- esquecer que todas as proparoxítonas são acentuadas;\n- justificar corretamente o acento de uma palavra, mas classificar sua tonicidade de forma errada.",
+    "questions": [
+      {
+        "id": "AUX-POR-01-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "review_status": "PENDENTE",
+        "statement": "Assinale a alternativa em que a palavra destacada é proparoxítona e está corretamente acentuada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O setor registrou um novo **item** no sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "A equipe atualizou o **cadastro** dos usuários.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O servidor conferiu o **histórico** do processo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "O documento chegou **tambem** ao arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A chefia solicitou um **relatorio** adicional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Histórico” tem a sílaba tônica na antepenúltima posição e, como toda proparoxítona, recebe acento.",
+        "inspiration_refs": [
+          "IGEDUC — cobrança direta de classificação e regra de acentuação"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-POR-01-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "review_status": "PENDENTE",
+        "statement": "Em qual alternativa a justificativa do acento gráfico está correta?",
+        "options": [
+          {
+            "position": 1,
+            "body": "“Saúde” é acentuada por ser proparoxítona.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "“Parabéns” é acentuada por ser oxítona terminada em “ens”.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "“Fácil” é acentuada por ser oxítona terminada em “l”.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "“Médico” é acentuada por formar hiato.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "“Baú” é acentuada por ser paroxítona terminada em “u”.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Parabéns” é oxítona terminada em “ens”. As outras alternativas atribuem o acento a uma classificação ou regra incorreta.",
+        "inspiration_refs": [
+          "IGEDUC — justificativa normativa em alternativa curta"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-POR-01-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "review_status": "PENDENTE",
+        "statement": "Considere as palavras: **público**, **saída** e **também**. Elas são acentuadas, respectivamente, por regras relacionadas a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "proparoxítona; hiato com vogal tônica; oxítona terminada em “em”.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "paroxítona; proparoxítona; monossílabo tônico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "hiato; paroxítona; proparoxítona.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "oxítona; hiato; paroxítona terminada em “m”.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "proparoxítona; oxítona; paroxítona.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Público” é proparoxítona; “saída” apresenta i tônico em hiato nas condições da regra; “também” é oxítona terminada em “em”.",
+        "inspiration_refs": [
+          "IGEDUC — combinação de regras em uma mesma questão"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-POR-01-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "review_status": "PENDENTE",
+        "statement": "Analise as afirmativas.\nI. Toda proparoxítona é acentuada.\nII. Toda palavra paroxítona recebe acento gráfico.\nIII. A identificação da sílaba tônica deve preceder a escolha da regra de acentuação aplicável.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "Apenas III está correta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III são corretas. Paroxítonas não são todas acentuadas; a acentuação depende da terminação e de regras específicas.",
+        "inspiration_refs": [
+          "IGEDUC — assertivas I–III"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-POR-01-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "review_status": "PENDENTE",
+        "statement": "Assinale a alternativa em que todas as palavras estão corretamente acentuadas.",
+        "options": [
+          {
+            "position": 1,
+            "body": "relatório — público — saúde",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "relatorio — público — saúde",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "relatório — publico — saúde",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "relatório — público — saude",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "relátorio — público — saúde",
+            "is_correct": false
+          }
+        ],
+        "explanation": "As três palavras da alternativa A estão de acordo com a norma-padrão: “relatório”, “público” e “saúde”.",
+        "inspiration_refs": [
+          "IGEDUC — lista lexical e identificação de grafia correta"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-POR-01-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "review_status": "PENDENTE",
+        "statement": "Uma questão afirma: “A palavra ‘caráter’ recebe acento pela mesma razão que ‘também’.” A afirmação é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "verdadeira, pois ambas são oxítonas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "verdadeira, pois ambas terminam em consoante.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "falsa, pois “caráter” é paroxítona e “também” é oxítona.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "falsa, pois “também” não recebe acento na norma atual.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "verdadeira, pois a posição da sílaba tônica não interfere na acentuação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Caráter” é paroxítona, enquanto “também” é oxítona. Logo, não compartilham a mesma regra principal.",
+        "inspiration_refs": [
+          "IGEDUC — julgamento de proposição com troca de classificação"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-POR-01-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "review_status": "PENDENTE",
+        "statement": "Assinale a alternativa em que a palavra é acentuada por apresentar hiato nas condições da regra.",
+        "options": [
+          {
+            "position": 1,
+            "body": "trânsito",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "órgão",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "saída",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "lâmpada",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "você",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Em “saída”, o i é tônico e forma hiato com a vogal anterior. As demais palavras são acentuadas por outras regras.",
+        "inspiration_refs": [
+          "IGEDUC — reconhecimento da regra do hiato"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-POR-01-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "review_status": "PENDENTE",
+        "statement": "Qual palavra é oxítona acentuada por terminar em “e”?",
+        "options": [
+          {
+            "position": 1,
+            "body": "fácil",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "médico",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "tórax",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "álbum",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "café",
+            "is_correct": true
+          }
+        ],
+        "explanation": "“Café” é oxítona e termina em “e”, razão pela qual recebe acento.",
+        "inspiration_refs": [
+          "IGEDUC — pergunta direta de baixa complexidade"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-POR-01-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "review_status": "PENDENTE",
+        "statement": "Assinale a alternativa em que as duas palavras pertencem à mesma classificação quanto à posição da sílaba tônica.",
+        "options": [
+          {
+            "position": 1,
+            "body": "saúde — médico",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "caráter — fácil",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "também — público",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "café — lâmpada",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "saída — parabéns",
+            "is_correct": false
+          }
+        ],
+        "explanation": "“Caráter” e “fácil” são paroxítonas. Nas demais duplas, as palavras pertencem a classificações distintas.",
+        "inspiration_refs": [
+          "IGEDUC — comparação entre palavras e classificação tônica"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-POR-01-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "review_status": "PENDENTE",
+        "statement": "Em uma revisão de documento, foram encontradas as formas “publico”, “saude”, “tambem” e “facil”. Qual alternativa apresenta a correção integral?",
+        "options": [
+          {
+            "position": 1,
+            "body": "público, saude, também, fácil",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "publico, saúde, também, fácil",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "público, saúde, tambem, fácil",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "público, saúde, também, fácil",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "público, saúde, também, facil",
+            "is_correct": false
+          }
+        ],
+        "explanation": "As formas corretas são “público”, “saúde”, “também” e “fácil”, cada qual por sua regra específica.",
+        "inspiration_refs": [
+          "IGEDUC — contexto administrativo com correção ortográfica"
+        ],
+        "source_basis": []
+      }
+    ]
+  }
+}
