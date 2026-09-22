@@ -1,0 +1,421 @@
+{
+  "artifact_type": "APROVA_EDITORIAL_TOPIC_BATCH",
+  "schema_version": 1,
+  "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+  "status": "PENDENTE_REVISAO_EDITORIAL",
+  "importable": false,
+  "created_at": "2026-09-22",
+  "topic": {
+    "key": "AUX-INF-01",
+    "title": "Aplicativos de edição de texto",
+    "position": 1
+  },
+  "lesson": {
+    "title": "Aula 01 — Aplicativos de edição de texto",
+    "objective": "Aplicar recursos essenciais de editores de texto à produção, revisão e compartilhamento de documentos administrativos.",
+    "content_markdown": "# Aplicativos de edição de texto\n\n## 1. Finalidade\nEditores de texto permitem criar, revisar, formatar e compartilhar documentos. Em rotina administrativa, o foco não é memorizar telas isoladas, mas reconhecer qual recurso resolve cada necessidade: padronizar títulos, revisar alterações, comentar trechos, localizar termos, organizar páginas e preparar a versão final.\n\n## 2. Estrutura e formatação\nFonte, parágrafo, alinhamento, espaçamento, listas, cabeçalho, rodapé, margens e quebra de página afetam a apresentação do documento. **Estilos** ajudam a manter títulos e subtítulos consistentes e facilitam a navegação em documentos longos.\n\n## 3. Revisão colaborativa no Microsoft Word\nNo Word atual, **Controlar Alterações** registra inserções, exclusões e outras revisões para posterior aceitação ou rejeição. **Comentários** servem para registrar observações e discussões associadas a trechos sem substituir diretamente o texto.\n\n## 4. Localizar e substituir\nLocalizar encontra ocorrências de um termo; Substituir permite trocar ocorrências de forma controlada. Antes de uma substituição em massa, é prudente verificar se o termo tem o mesmo significado em todos os pontos.\n\n## 5. Quebras e organização\nUma quebra de página força o conteúdo seguinte a começar em nova página sem depender de várias linhas vazias. Essa prática é mais estável quando o texto sofre edição posterior.\n\n## 6. Compartilhamento\nO formato editável preserva a possibilidade de revisão. PDF costuma ser usado para distribuição de uma versão com aparência mais estável, mas a escolha do formato depende da finalidade e do fluxo do órgão.\n\n## 7. Estratégia de prova\nA IGEDUC costuma contextualizar a pergunta: “o servidor precisa fazer X; qual recurso usa?”. Identifique primeiro a necessidade operacional e só depois escolha o comando.",
+    "questions": [
+      {
+        "id": "AUX-INF-01-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "review_status": "PENDENTE",
+        "statement": "Um servidor quer registrar uma observação sobre um parágrafo do ofício sem alterar o texto principal. No Microsoft Word, o recurso mais apropriado é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Rodapé.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Quebra de seção.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Comentário.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Mala direta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Hifenização.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Comentários permitem associar observações a um trecho sem substituir o texto do documento.",
+        "inspiration_refs": [
+          "IGEDUC — Word aplicado a situação de escritório"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/give-and-receive-feedback-in-word"
+        ]
+      },
+      {
+        "id": "AUX-INF-01-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "review_status": "PENDENTE",
+        "statement": "Durante a revisão de uma minuta, a chefia deseja identificar inserções e exclusões feitas pelos revisores e decidir posteriormente se serão aceitas. Qual recurso atende melhor a essa necessidade?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Controlar Alterações.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Contagem de Palavras.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Zoom.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Localizar.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Orientação da Página.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controlar Alterações registra revisões para que possam ser examinadas e aceitas ou rejeitadas posteriormente.",
+        "inspiration_refs": [
+          "IGEDUC — recurso de revisão em contexto funcional"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/track-changes-in-word"
+        ]
+      },
+      {
+        "id": "AUX-INF-01-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "review_status": "PENDENTE",
+        "statement": "Um relatório possui vinte ocorrências do nome antigo de um setor, mas duas delas aparecem em citações históricas e devem permanecer. A conduta mais segura é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apagar todas as ocorrências manualmente sem leitura.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "usar Substituir Tudo imediatamente, sem conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "converter o arquivo para imagem antes de corrigir.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "localizar as ocorrências e substituir de modo controlado, verificando os casos que devem permanecer.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "alterar apenas o nome do arquivo, pois isso atualiza o conteúdo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Quando nem todas as ocorrências devem mudar, a substituição controlada reduz o risco de modificar trechos que precisam permanecer.",
+        "inspiration_refs": [
+          "IGEDUC — ferramenta aplicada a caso concreto"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-INF-01-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "review_status": "PENDENTE",
+        "statement": "Analise as afirmativas sobre revisão no Word.\nI. Ocultar a marcação de alterações não equivale necessariamente a aceitar ou rejeitar as alterações registradas.\nII. Comentários podem ser usados para sugestões sem substituir diretamente o texto comentado.\nIII. Aceitar uma alteração controlada torna aquela revisão parte do documento.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "I, II e III estão corretas.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "As três afirmativas estão corretas. A Microsoft distingue exibição da marcação de aceitação/rejeição; comentários apoiam feedback; aceitar uma revisão incorpora a mudança.",
+        "inspiration_refs": [
+          "IGEDUC — assertivas sobre recurso de software"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/accept-or-reject-tracked-changes-in-word",
+          "https://support.microsoft.com/pt-br/word/give-and-receive-feedback-in-word"
+        ]
+      },
+      {
+        "id": "AUX-INF-01-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "review_status": "PENDENTE",
+        "statement": "Para iniciar o conteúdo seguinte em uma nova página de forma estável, sem inserir várias linhas vazias, deve-se usar preferencialmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "uma sequência de espaços.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "uma quebra de página.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "a alteração do nome do arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "um comentário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a contagem de palavras.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A quebra de página inicia o conteúdo seguinte em nova página sem depender de linhas vazias, que podem se deslocar durante a edição.",
+        "inspiration_refs": [
+          "IGEDUC — escolha do recurso adequado"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-INF-01-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "review_status": "PENDENTE",
+        "statement": "Em um documento longo, títulos foram formatados manualmente, cada um de um jeito. Qual recurso contribui mais para padronizar níveis de títulos e facilitar a manutenção da estrutura?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Estilos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Zoom.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Área de Transferência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Impressão Rápida.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Dicionário de sinônimos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Estilos aplicam conjuntos consistentes de formatação e ajudam a manter uma hierarquia de títulos.",
+        "inspiration_refs": [
+          "IGEDUC — formatação aplicada a documento administrativo"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-INF-01-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "review_status": "PENDENTE",
+        "statement": "Uma equipe precisa revisar um regulamento sem perder a possibilidade de comparar o texto original com as alterações propostas. Qual fluxo é mais adequado?",
+        "options": [
+          {
+            "position": 1,
+            "body": "editar definitivamente o original e apagar o histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "exportar para PDF antes de qualquer revisão e trabalhar apenas no PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "usar recursos de revisão, mantendo alterações controladas até a decisão de aceitar ou rejeitar cada modificação.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "substituir todas as páginas por capturas de tela.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "usar apenas comentários e nunca registrar alterações textuais propostas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Alterações controladas preservam a rastreabilidade das modificações propostas até a decisão editorial. Comentários podem complementar o processo, mas não substituem necessariamente a proposta de alteração textual.",
+        "inspiration_refs": [
+          "IGEDUC — combinação de recursos em caso funcional"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/track-changes-in-word"
+        ]
+      },
+      {
+        "id": "AUX-INF-01-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "review_status": "PENDENTE",
+        "statement": "Qual ação está diretamente relacionada à formatação de parágrafo?",
+        "options": [
+          {
+            "position": 1,
+            "body": "alterar o endereço de e-mail do remetente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "escolher alinhamento justificado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "reiniciar o sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "compactar a pasta do documento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "instalar um driver de impressora.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Alinhamento é uma propriedade de parágrafo; as demais opções pertencem a outras tarefas.",
+        "inspiration_refs": [
+          "IGEDUC — identificação de função básica"
+        ],
+        "source_basis": []
+      },
+      {
+        "id": "AUX-INF-01-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "review_status": "PENDENTE",
+        "statement": "Ao preparar a versão final de um documento revisado, o usuário seleciona “Sem Marcação” e conclui que todas as alterações controladas foram removidas. Essa conclusão é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "correta, porque mudar a exibição equivale a aceitar tudo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "correta somente se existirem comentários.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "incorreta, porque a exibição pode apenas ocultar a marcação; para resolver as revisões é necessário aceitá-las ou rejeitá-las.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "incorreta apenas no Word para celular.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "correta sempre que o arquivo for salvo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Segundo a documentação da Microsoft, ocultar a marcação não remove as alterações controladas. Elas precisam ser aceitas ou rejeitadas.",
+        "inspiration_refs": [
+          "IGEDUC — erro conceitual por confundir visualização e estado"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/accept-or-reject-tracked-changes-in-word"
+        ]
+      },
+      {
+        "id": "AUX-INF-01-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "review_status": "PENDENTE",
+        "statement": "Um setor precisa enviar uma versão para leitura externa, preservando a aparência e sem exigir que o destinatário faça a revisão no editor de texto. Qual decisão é mais coerente com essa finalidade?",
+        "options": [
+          {
+            "position": 1,
+            "body": "usar somente um arquivo temporário sem nome.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "remover todos os títulos do documento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "salvar exclusivamente como texto sem formatação, em qualquer situação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "manter a versão editável para trabalho interno e gerar uma versão de distribuição em PDF, conforme o fluxo do setor.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "converter cada página em uma planilha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Manter o arquivo editável preserva o fluxo interno, enquanto uma versão em PDF costuma ser adequada para distribuição com aparência estável. A escolha final deve seguir a necessidade do órgão.",
+        "inspiration_refs": [
+          "IGEDUC — escolha de formato pela finalidade"
+        ],
+        "source_basis": []
+      }
+    ]
+  }
+}
