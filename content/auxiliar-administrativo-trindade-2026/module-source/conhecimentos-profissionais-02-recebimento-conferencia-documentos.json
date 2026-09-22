@@ -1,0 +1,1470 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-02",
+    "topic": "Recebimento, conferência e organização de documentos",
+    "position": 2,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 28,
+    "produced_in_this_file": 28
+  },
+  "lesson": {
+    "title": "Aula 02 — Recebimento, conferência e organização de documentos",
+    "objective": "Receber e conferir documentos físicos e digitais com fidelidade, integridade, organização, proteção e rastreabilidade, sem alterar conteúdo ou criar requisitos indevidos.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 02 — Recebimento, conferência e organização de documentos\n\n## 1. Conferência\nVerifique:\n- identificação;\n- integridade aparente;\n- legibilidade;\n- assinatura quando exigida;\n- campos obrigatórios;\n- anexos;\n- consistência dos dados.\n\n## 2. Não invente informações\nCampo ausente ou divergência deve ser tratado como pendência. O auxiliar não deve estimar, “corrigir” ou completar dados sem base.\n\n## 3. Originais e cópias\nQuando o fluxo admitir, o agente pode autenticar cópia à vista do original conforme a legislação aplicável. Divergência entre original e cópia impede atestar conformidade.\n\n## 4. Organização\nUse critérios padronizados:\n- identificador;\n- assunto;\n- processo;\n- data;\n- unidade;\n- versão.\n\n## 5. Metadados\nMetadados ajudam a identificar, localizar e contextualizar o documento.\n\n## 6. Versão\nDois arquivos semelhantes não devem ser tratados como equivalentes sem confirmar qual é a versão válida.\n\n## 7. Documentos digitais\nNomes de arquivo e pastas devem seguir padrão institucional sem romper vínculo, integridade ou contexto.\n\n## 8. Documentos sensíveis\nProteja informações pessoais e restritas. Atendimento público não significa acesso irrestrito.\n\n## 9. Digitalização e eliminação\nDigitalizar não autoriza automaticamente destruir o original. Avaliação e destinação seguem regras de gestão documental e temporalidade.\n\n## 10. Perfil de prova\nA cobrança tende a testar a melhor conduta: conferir, registrar pendência, preservar integridade, manter rastreabilidade e não agir por suposição.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+        "scope": "Lei 13.460/2017 — autenticação, simplificação e direitos do usuário"
+      },
+      {
+        "provider": "CONARQ",
+        "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "scope": "e-ARQ Brasil v2 — gestão, confiabilidade, autenticidade e acesso"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 28,
+      "current_batch": 28,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-REC-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conferência inicial",
+        "statement": "Ao receber um requerimento com anexos, qual procedimento inicial é mais adequado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Conferir identificação, integridade aparente, anexos exigidos e campos essenciais antes do encaminhamento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Alterar dados do interessado para adequá-los ao padrão do setor.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Separar anexos do requerimento e encaminhá-los sem referência entre si.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Descartar cópias que pareçam repetidas sem verificar o fluxo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Registrar somente no fim da semana.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A conferência inicial deve verificar elementos essenciais e integridade sem alterar o conteúdo apresentado pelo interessado.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "integridade física",
+        "statement": "Um documento físico chega com páginas soltas e numeração aparentemente incompleta. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "reorganizar por suposição e completar a numeração manualmente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a ocorrência/pendência conforme o fluxo e evitar alterar o documento sem autorização.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "eliminar as páginas soltas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "carimbar como completo sem conferir.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "encaminhar sem qualquer observação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Inconsistências devem ser registradas e tratadas pelo fluxo competente; o auxiliar não deve “corrigir” o documento por suposição.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "fidelidade dos dados",
+        "statement": "Ao transcrever dados de documento apresentado para um registro interno, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "abreviar nomes livremente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "corrigir datas com base na memória.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "reproduzir fielmente os dados e sinalizar divergências em vez de inventar informação.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substituir números ilegíveis por zeros.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "preencher campos ausentes com estimativa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Registros administrativos devem refletir dados verificáveis; divergências exigem tratamento, não suposição.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "organização",
+        "statement": "Qual prática favorece a organização de documentos recebidos?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "misturar processos de assuntos diferentes para economizar espaço.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "identificar e classificar os documentos segundo critérios padronizados do setor.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "renomear arquivos a cada consulta conforme preferência pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "remover capas e referências para reduzir volume.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "guardar sem qualquer índice para preservar a ordem de chegada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Padronização de identificação e classificação facilita localização, controle e preservação.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "documento original",
+        "statement": "O usuário apresenta documento original para conferência, e o fluxo admite autenticação pelo próprio agente público à vista do original. A conduta adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "reter obrigatoriamente o original.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "exigir reconhecimento de firma em qualquer situação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "conferir o original e aplicar o procedimento de autenticação previsto, sem criar exigência adicional.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o documento para padronizar a assinatura.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "recusar a cópia em todos os casos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 13.460/2017 prevê autenticação pelo agente público à vista do original e restringe exigência de reconhecimento de firma, salvo dúvida de autenticidade.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "anexos",
+        "statement": "Um formulário menciona três anexos obrigatórios, mas o interessado apresentou apenas dois. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar a pendência conforme o procedimento e orientar o usuário sobre o item faltante.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "criar um terceiro anexo fictício.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar a referência ao anexo ausente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aceitar como completo e ocultar a falta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir o anexo por documento de outro usuário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A falta deve ser identificada e tratada conforme o fluxo; não se altera o conteúdo nem se mascara a pendência.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "data de recebimento",
+        "statement": "Quando o procedimento prevê registro da data de recebimento, essa informação serve principalmente para:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "decorar a capa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "permitir rastreabilidade temporal e apoiar controle de prazos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "substituir o número de protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "dispensar identificação do interessado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "eliminar necessidade de encaminhamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A data de entrada é elemento básico de rastreabilidade e controle de prazo.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "sigilo",
+        "statement": "Um envelope está identificado como contendo informação restrita e deve seguir fluxo específico. O atendente deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "abri-lo para satisfazer curiosidade antes do registro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "fotografá-lo para grupo informal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "observar o procedimento de recebimento e encaminhamento compatível com a restrição de acesso.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "deixá-lo em balcão aberto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "divulgar o conteúdo para acelerar a análise.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A organização documental deve respeitar restrições de acesso e o procedimento definido para documentos sensíveis.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "duplicidade",
+        "statement": "Chegam duas vias aparentemente idênticas do mesmo documento. Antes de descartar uma delas, o auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "eliminar a segunda automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "verificar se ambas têm função no processo, assinaturas, autenticações, anexos ou destinação distintas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "guardar apenas a de papel mais novo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar as duas e pedir nova emissão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "misturar as páginas das duas vias.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Duplicidade aparente não autoriza descarte automático; diferenças formais ou funcionais podem ser relevantes.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "versão de arquivo",
+        "statement": "O setor recebe `relatorio_final.docx` e `relatorio_final_v2.docx` sem indicação clara de qual é a versão válida. Qual conduta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "escolher o arquivo maior.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar a versão mais antiga por data.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "confirmar a versão válida com a origem/responsável e registrar a referência correta antes do uso.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "mesclar os dois automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar ambos como se fossem equivalentes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Versão documental precisa ser confirmada; decisões por tamanho, data isolada ou nome podem induzir erro.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "conferência de assinatura",
+        "statement": "Um documento exige assinatura, mas o campo está vazio. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "assinar pelo interessado para agilizar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "registrar a ausência e orientar correção conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "copiar assinatura de outro documento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "considerar assinatura dispensada sem base.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ocultar a página.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ausência de requisito deve ser sinalizada; o auxiliar não pode suprir assinatura alheia.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "legibilidade",
+        "statement": "Uma cópia digitalizada está tão desfocada que impede leitura de dados essenciais. Qual conduta é correta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "considerar legível porque existe arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "tentar adivinhar o conteúdo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "solicitar ou providenciar nova digitalização/cópia legível conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar contraste e preencher manualmente dados que continuam ilegíveis.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "arquivar como definitivo sem observação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A informação precisa ser utilizável; documento ilegível deve ser corrigido por nova captura/cópia adequada, não por adivinhação.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "metadados",
+        "statement": "Em gestão documental, registrar origem, data, assunto e identificadores ajuda principalmente a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substituir o conteúdo do documento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "facilitar identificação, recuperação e rastreabilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "eliminar necessidade de guarda.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "permitir alteração livre do documento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dispensar controle de acesso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Metadados apoiam gestão, recuperação e contexto documental; não substituem o documento nem anulam regras de guarda.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "documento errado",
+        "statement": "Um setor recebeu por engano documento destinado a outra unidade. A conduta mais adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "descartar para evitar retrabalho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "reter indefinidamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "registrar/encaminhar corretamente segundo o fluxo, preservando a rastreabilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "devolver sem qualquer registro quando o sistema exige controle.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar o destinatário no documento original.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O erro de destino deve ser corrigido no fluxo, mantendo registro quando exigido.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "ordem documental",
+        "statement": "Um processo possui documentos com sequência lógica e referências cruzadas. Ao organizar o conjunto, o auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "embaralhar a ordem para evitar viés.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "manter/estabelecer a ordenação prevista pelo método de arquivamento ou processo, sem romper vínculos documentais.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "separar anexos de suas referências.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "retirar páginas com pouca informação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ordenar apenas por cor do papel.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A organização deve preservar relações e sequência definida pelo procedimento, facilitando compreensão e recuperação.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "documento incompleto",
+        "statement": "Um requerimento contém todos os anexos, mas falta informação obrigatória no próprio formulário. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "preencher por estimativa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "marcar como completo porque os anexos existem.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "registrar a pendência e orientar o complemento conforme o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o formulário para remover o campo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "encaminhar como definitivo e ocultar a falta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Anexos completos não suprem automaticamente campo obrigatório do requerimento.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "cópia e original",
+        "statement": "Ao conferir uma cópia com o original apresentado pelo usuário, o servidor identifica divergência de uma informação relevante. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "autenticar mesmo assim porque a maioria dos dados coincide.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "corrigir a cópia à mão e autenticar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "não atestar conformidade e orientar a regularização conforme o procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o original.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "desconsiderar a divergência se o usuário estiver com pressa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Autenticação de cópia pressupõe correspondência com o original; divergência impede atestar conformidade.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "recebimento digital",
+        "statement": "Um documento eletrônico chega por canal oficial com nome genérico `scan001.pdf`. Para organização interna, é adequado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "renomeá-lo segundo padrão institucional preservando vínculo e metadados relevantes, quando o procedimento permitir.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar seu conteúdo para incluir informações faltantes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar a mensagem de origem antes do registro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "salvar várias cópias com nomes aleatórios.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "remover a identificação do remetente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Padronizar nomes pode melhorar organização quando previsto, desde que não se perca contexto, integridade ou rastreabilidade.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "controle de acesso",
+        "statement": "Documentos com dados pessoais são recebidos no setor. A organização deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "deixá-los disponíveis a qualquer servidor independentemente da função.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "aplicar acesso conforme necessidade e regras institucionais, evitando exposição desnecessária.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "publicar lista de dados para facilitar busca.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar conta compartilhada sem controle.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dispensar registro de acesso em qualquer situação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Organização documental inclui proteção do acesso conforme necessidade e regras aplicáveis.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "conferência cruzada",
+        "statement": "Um formulário informa CPF X, mas o documento de identificação apresentado mostra CPF Y. Qual procedimento é mais adequado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "escolher o número que aparece primeiro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar o documento de identidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "registrar a inconsistência e solicitar esclarecimento/correção antes de consolidar o cadastro.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar ambos os números no mesmo campo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar porque o nome coincide.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Inconsistência em identificador relevante precisa ser resolvida antes de consolidar o registro.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "documento com rasura",
+        "statement": "Um documento recebido apresenta rasura em dado essencial, sem ressalva ou validação. Qual resposta é mais defensável?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "aceitar automaticamente porque toda rasura é irrelevante.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "corrigir a rasura com caneta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "avaliar a validade segundo o tipo documental e o procedimento, registrando a ocorrência e buscando regularização quando necessária.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar digitalmente a rasura.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir pelo dado de outro documento sem registro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A relevância da rasura depende do documento e da regra aplicável; o servidor não deve corrigir materialmente por conta própria.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "documento recebido fora do canal",
+        "statement": "Um arquivo é enviado ao servidor por aplicativo pessoal, embora o órgão possua canal oficial obrigatório para protocolo. O conteúdo parece correto. Qual conduta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "considerar automaticamente protocolado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "orientar o envio/registro pelo canal oficial e não confundir recebimento informal com protocolo válido.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o arquivo e não responder.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "registrar data fictícia anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar a mensagem pessoal como único registro institucional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Receber informalmente um arquivo não substitui o procedimento oficial de ingresso e rastreabilidade quando o órgão exige canal próprio.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "cadeia documental",
+        "statement": "Um documento físico foi digitalizado e o setor pretende eliminar imediatamente o original. Qual análise é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a digitalização sempre autoriza eliminação imediata.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "todo original deve ser guardado para sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a destinação do original depende de regras de gestão documental e temporalidade; digitalizar, por si só, não autoriza descarte.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "basta o arquivo estar em PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o servidor que digitalizou decide sozinho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Gestão arquivística inclui avaliação e destinação; eliminação exige observância das normas e procedimentos aplicáveis.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "organização por assunto",
+        "statement": "Um setor recebe documentos de vários processos com nomes de interessados semelhantes. Qual estratégia reduz risco de associação errada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "arquivar apenas pelo primeiro nome.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar identificadores estáveis do processo/documento e critérios padronizados de classificação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "misturar os documentos e localizar visualmente depois.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "renomear todos como `documento.pdf`.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ordenar apenas por tamanho do arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Identificadores estáveis e classificação padronizada reduzem ambiguidades e facilitam recuperação.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "controle de anexos",
+        "statement": "Um processo contém ofício principal que cita Anexos I, II e III. O Anexo II não está presente. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "renumerar o III como II sem autorização.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "retirar a referência ao Anexo II do ofício.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "registrar a ausência e providenciar regularização/solicitação do anexo segundo o fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "criar folha em branco como Anexo II.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "considerar o conjunto completo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A falta deve ser registrada e regularizada; renumerar ou alterar o documento principal rompe a integridade do conjunto.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-026",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "autenticação e dúvida",
+        "statement": "O agente compara cópia e original, mas há indício objetivo de possível adulteração do original. Segundo a Lei 13.460/2017, a exigência de reconhecimento de firma/autenticidade adicional:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "é sempre proibida, mesmo com dúvida.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "pode ser cabível quando houver dúvida de autenticidade, conforme a regra aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "é obrigatória para todo documento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "depende apenas da preferência do usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pode ser substituída por assinatura do próprio agente no original.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A lei veda exigência indiscriminada, mas ressalva situação de dúvida de autenticidade.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-027",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um protocolo recebe documento legível, assinado e com todos os anexos, mas o arquivo digital foi salvo em pasta errada e sem número de referência. Qual risco principal permanece?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "nenhum, pois o conteúdo está correto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "perda de rastreabilidade/localização, exigindo correção da organização sem alterar o conteúdo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "invalidade automática da assinatura.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "necessidade de refazer todos os anexos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "obrigação de excluir o documento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Integridade do conteúdo não elimina necessidade de organização e rastreabilidade para localização posterior.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-REC-028",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Conferência documental deve identificar pendências sem inventar dados.\nII. Digitalização, por si só, autoriza sempre a eliminação imediata do original.\nIII. Organização padronizada e metadados favorecem recuperação e rastreabilidade.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretas. II é falsa porque a destinação do original depende de regras de gestão documental e temporalidade.",
+        "topic_tags": [
+          "Recebimento, conferência e organização de documentos"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — rotina documental administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
+      }
+    ]
+  }
+}
