@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-11",
+    "topic": "Softwares de apresentação",
+    "position": 11,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 8,
+    "produced_in_this_file": 8
+  },
+  "lesson": {
+    "title": "Aula 11 — Softwares de apresentação",
+    "objective": "Compreender a estrutura de apresentações e aplicar layouts, temas, transições, animações e Modo do Apresentador no PowerPoint.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 11 — Softwares de apresentação\n\n## 1. Slides\nApresentações são organizadas em slides, que podem conter texto, imagens, tabelas, gráficos, áudio e vídeo.\n\n## 2. Layout\nLayout define a disposição dos espaços reservados e da estrutura de conteúdo.\n\n## 3. Tema\nTema reúne elementos visuais, como:\n- cores;\n- fontes;\n- efeitos;\n- plano de fundo.\n\n## 4. Transições\nSão efeitos visuais entre slides.\n\n## 5. Animações\nAplicam efeitos a objetos dentro do slide:\n- entrada;\n- ênfase;\n- saída;\n- trajetórias.\n\nPodem iniciar:\n- ao clicar;\n- com o anterior;\n- após o anterior.\n\n## 6. Modo do Apresentador\nPode mostrar ao palestrante:\n- slide atual;\n- próximo slide;\n- anotações;\n- temporizador e ferramentas.\n\n## 7. Estratégia de prova\nNão confunda:\n- transição x animação;\n- tema x layout;\n- slide exibido ao público x recursos privados do apresentador.",
+    "primary_sources": [
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/powerpoint/training/animate-text-or-objects",
+        "scope": "Animações"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/powerpoint/training/add-change-or-remove-transitions-between-slides",
+        "scope": "Transições"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/powerpoint/training/use-presenter-view-in-powerpoint",
+        "scope": "Modo do Apresentador"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/powerpoint/what-is-a-slide-layout",
+        "scope": "Layouts"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/powerpoint/use-multiple-themes-in-one-presentation",
+        "scope": "Temas"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 8,
+      "current_batch": 8,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-PPT-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito",
+        "statement": "No PowerPoint, uma apresentação é organizada principalmente em:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "slides.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "planilhas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "pastas compactadas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "mensagens de e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "bancos de dados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O PowerPoint organiza o conteúdo em slides, que podem conter texto, imagens, gráficos, vídeos e outros objetos.",
+        "topic_tags": [
+          "Softwares de apresentação"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — PowerPoint e softwares de apresentação"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/powerpoint/what-is-a-slide-layout"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-PPT-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "layout",
+        "statement": "Qual recurso fornece disposições predefinidas de espaços reservados para título, texto, imagens e outros conteúdos em um slide?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Histórico de versões.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Layout de slide.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Filtro automático.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Área de Transferência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Firewall.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Layouts definem posicionamento e espaços reservados para conteúdo. Eles ajudam a manter estrutura consistente sem formatar tudo manualmente.",
+        "topic_tags": [
+          "Softwares de apresentação"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — PowerPoint e softwares de apresentação"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/powerpoint/what-is-a-slide-layout"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-PPT-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "transição x animação",
+        "statement": "Qual alternativa diferencia corretamente transição e animação?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Transição atua entre slides; animação atua em objetos dentro de um slide.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Transição atua apenas em texto; animação apenas entre slides.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Transição e animação são nomes para o mesmo recurso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Animação só altera o tema e transição só salva o arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Transição serve para comentários; animação para notas do apresentador.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Transição é o efeito visual ao passar de um slide para outro. Animação aplica efeitos a texto ou objetos dentro do slide.",
+        "topic_tags": [
+          "Softwares de apresentação"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — PowerPoint e softwares de apresentação"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/powerpoint/training/add-change-or-remove-transitions-between-slides",
+          "https://support.microsoft.com/pt-br/powerpoint/training/animate-text-or-objects"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-PPT-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "modo apresentador",
+        "statement": "Durante uma apresentação em dois monitores, o palestrante quer ver o slide atual, o próximo e suas anotações, enquanto o público vê a apresentação. Qual recurso atende melhor?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Slide Mestre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Modo de Exibição do Apresentador.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Painel de Animação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Classificação de Slides.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Comentários.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Modo de Exibição do Apresentador pode exibir slide atual, próximo slide e anotações ao apresentador.",
+        "topic_tags": [
+          "Softwares de apresentação"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — PowerPoint e softwares de apresentação"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/powerpoint/training/use-presenter-view-in-powerpoint"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-PPT-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "controle de animação",
+        "statement": "Um objeto deve aparecer somente quando o apresentador clicar. Qual configuração de início de animação é adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Com o Anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Após o Anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Ao Clicar.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Sem transição.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Aplicar a Todos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "No PowerPoint, animações podem iniciar Ao Clicar, Com o Anterior ou Após o Anterior. Para depender da ação do apresentador, usa-se Ao Clicar.",
+        "topic_tags": [
+          "Softwares de apresentação"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — PowerPoint e softwares de apresentação"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/powerpoint/training/animate-text-or-objects"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-PPT-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso de consistência",
+        "statement": "Uma apresentação possui dezenas de slides que devem manter cores e fontes coerentes. Qual recurso ajuda mais diretamente a estabelecer uma aparência visual consistente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Histórico de downloads.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Tema da apresentação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Filtro de dados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Modo InPrivate.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Firewall.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Temas agrupam elementos visuais como cores, fontes, efeitos e plano de fundo, ajudando a manter consistência.",
+        "topic_tags": [
+          "Softwares de apresentação"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — PowerPoint e softwares de apresentação"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/powerpoint/use-multiple-themes-in-one-presentation",
+          "https://support.microsoft.com/pt-br/powerpoint/what-is-a-slide-layout"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-PPT-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Uma transição ocorre na passagem de um slide para outro.\nII. Um mesmo objeto pode receber mais de um efeito de animação.\nIII. O Modo do Apresentador pode mostrar anotações ao apresentador.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "As três afirmações estão corretas segundo os recursos do PowerPoint.",
+        "topic_tags": [
+          "Softwares de apresentação"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — PowerPoint e softwares de apresentação"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/powerpoint/training/add-change-or-remove-transitions-between-slides",
+          "https://support.microsoft.com/pt-br/powerpoint/training/animate-text-or-objects",
+          "https://support.microsoft.com/pt-br/powerpoint/training/use-presenter-view-in-powerpoint"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-PPT-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "fluxo de criação",
+        "statement": "Um servidor precisa montar apresentação institucional com títulos padronizados, efeito entre slides e entrada progressiva de elementos em alguns slides. Qual combinação é adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Layout/tema para padronização, transições entre slides e animações nos objetos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Filtro para padronização, comentários para transições e backup para animações.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Modo InPrivate para padronização, firewall para transições e Cco para animações.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Histórico para padronização, Área de Transferência para transições e planilha para animações.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Somente Salvar Como, pois ele aplica automaticamente todos esses efeitos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Layout/tema organiza e padroniza o visual; transições atuam entre slides; animações controlam efeitos em objetos.",
+        "topic_tags": [
+          "Softwares de apresentação"
+        ],
+        "inspiration_refs": [
+          "IGEDUC — PowerPoint e softwares de apresentação"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/powerpoint/what-is-a-slide-layout",
+          "https://support.microsoft.com/pt-br/powerpoint/use-multiple-themes-in-one-presentation",
+          "https://support.microsoft.com/pt-br/powerpoint/training/add-change-or-remove-transitions-between-slides",
+          "https://support.microsoft.com/pt-br/powerpoint/training/animate-text-or-objects"
+        ]
+      }
+    ]
+  }
+}
