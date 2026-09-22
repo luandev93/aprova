@@ -201,14 +201,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apenas a cor do papel.",
-            "is_correct": false
+            "body": "o interessado, o pedido e elementos necessários à análise conforme o serviço.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o interessado, o pedido e elementos necessários à análise conforme o serviço.",
-            "is_correct": true
+            "body": "apenas a cor do papel.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -360,8 +360,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "simplificados e de fácil compreensão, facultada sua utilização.",
-            "is_correct": true
+            "body": "sem identificação do serviço.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -372,8 +372,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "sem identificação do serviço.",
-            "is_correct": false
+            "body": "simplificados e de fácil compreensão, facultada sua utilização.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -411,8 +411,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "registrar a inconsistência e buscar confirmação/correção antes de consolidar a informação.",
-            "is_correct": true
+            "body": "alterar o comprovante.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -429,8 +429,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o comprovante.",
-            "is_correct": false
+            "body": "registrar a inconsistência e buscar confirmação/correção antes de consolidar a informação.",
+            "is_correct": true
           }
         ],
         "explanation": "Informações conflitantes precisam ser reconciliadas antes da consolidação.",
@@ -507,14 +507,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "manter ambos indefinidamente sem revisão.",
-            "is_correct": false
+            "body": "adotar versão padronizada e controlada, com identificação da versão vigente.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "adotar versão padronizada e controlada, com identificação da versão vigente.",
-            "is_correct": true
+            "body": "manter ambos indefinidamente sem revisão.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -672,14 +672,14 @@
           {
             "position": 3,
             "label": "C",
-            "body": "registrar a pendência e orientar a juntada quando o documento for efetivamente exigido.",
-            "is_correct": true
+            "body": "substituir por documento de terceiro.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "substituir por documento de terceiro.",
-            "is_correct": false
+            "body": "registrar a pendência e orientar a juntada quando o documento for efetivamente exigido.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -723,8 +723,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "apontar a inconsistência e solicitar correção/confirmar o dado conforme o fluxo.",
-            "is_correct": true
+            "body": "excluir todo o pedido.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -735,8 +735,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "excluir todo o pedido.",
-            "is_correct": false
+            "body": "apontar a inconsistência e solicitar correção/confirmar o dado conforme o fluxo.",
+            "is_correct": true
           }
         ],
         "explanation": "Data inconsistente precisa ser corrigida pelo procedimento, não por adivinhação.",
@@ -870,8 +870,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "confirmar se são pedidos distintos, vias para finalidades diferentes ou duplicidade, evitando registro redundante indevido.",
-            "is_correct": true
+            "body": "alterar o pedido em uma via.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -882,8 +882,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o pedido em uma via.",
-            "is_correct": false
+            "body": "confirmar se são pedidos distintos, vias para finalidades diferentes ou duplicidade, evitando registro redundante indevido.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -921,8 +921,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "“Requeiro a emissão da certidão X, referente ao processo nº Y, pelos fundamentos/documentos anexos.”",
-            "is_correct": true
+            "body": "“Talvez seja possível fazer alguma providência, se acharem bom.”",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -939,8 +939,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "“Talvez seja possível fazer alguma providência, se acharem bom.”",
-            "is_correct": false
+            "body": "“Requeiro a emissão da certidão X, referente ao processo nº Y, pelos fundamentos/documentos anexos.”",
+            "is_correct": true
           }
         ],
         "explanation": "A alternativa B apresenta objeto definido, referência e linguagem objetiva, sem excesso de fórmulas rebuscadas ou informalidade.",
@@ -972,8 +972,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "inadequada; autenticação/assinatura deve seguir o mecanismo autorizado e não pode ser simulada por terceiro.",
-            "is_correct": true
+            "body": "obrigatória quando houver atraso.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -984,8 +984,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "obrigatória quando houver atraso.",
-            "is_correct": false
+            "body": "inadequada; autenticação/assinatura deve seguir o mecanismo autorizado e não pode ser simulada por terceiro.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -1131,8 +1131,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas I e II estão corretas.",
-            "is_correct": true
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -1143,8 +1143,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "I, II e III estão corretas.",
-            "is_correct": false
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
           }
         ],
         "explanation": "I e II estão corretas. III é falsa: clareza e precisão são atributos centrais da comunicação administrativa.",
