@@ -1,0 +1,979 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-06",
+    "topic": "Ferramentas de planilhas eletrônicas",
+    "position": 6,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 18,
+    "produced_in_this_file": 18
+  },
+  "lesson": {
+    "title": "Aula 06 — Ferramentas de planilhas eletrônicas",
+    "objective": "Aplicar fórmulas, referências, funções, filtros, classificação e gráficos em situações administrativas usando Microsoft Excel.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 06 — Ferramentas de planilhas eletrônicas\n\n## 1. Fórmulas\nFórmulas começam com `=` e podem combinar:\n- números;\n- operadores;\n- referências de células;\n- funções.\n\n## 2. SOMA e MÉDIA\n- `=SOMA(B2:B10)` soma valores.\n- `=MÉDIA(B2:B10)` calcula a média aritmética.\n\n## 3. Função SE\nEstrutura:\n`=SE(teste_lógico; valor_se_verdadeiro; valor_se_falso)`.\n\nExemplo:\n`=SE(B2>=7;\"Aprovado\";\"Revisão\")`.\n\n## 4. SOMASE\nSoma valores que atendem a um critério:\n`=SOMASE(A2:A100;\"Compras\";B2:B100)`.\n\n## 5. CONT.SES\nConta registros que atendem simultaneamente a múltiplos critérios.\n\n## 6. Referências\n- relativa: `A1`;\n- absoluta: `$A$1`;\n- coluna fixa: `$A1`;\n- linha fixa: `A$1`.\n\nAo copiar fórmulas, referências relativas mudam; partes absolutas permanecem fixas.\n\n## 7. Classificação\nPode ordenar:\n- texto A–Z/Z–A;\n- números menor–maior/maior–menor;\n- datas antiga–recente/recente–antiga;\n- múltiplos níveis.\n\n## 8. Filtro\nFiltro exibe somente registros que atendem aos critérios e oculta temporariamente os demais, sem apagá-los.\n\n## 9. Gráficos\nGráficos representam visualmente dados. O tipo de gráfico deve ser compatível com a informação apresentada; qualidade e organização dos dados de origem também importam.\n\n## 10. Estratégia IGEDUC\nA banca usa situações concretas e assertivas. Armadilhas frequentes:\n- filtro x classificação;\n- referência relativa x absoluta;\n- incrementalidade de níveis de classificação;\n- função certa para a finalidade;\n- acreditar que gráfico corrige dados ruins;\n- trocar SOMA por MÉDIA ou CONT.SE.",
+    "primary_sources": [
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+        "scope": "Fórmulas e referências"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/excel/functions/sum-function",
+        "scope": "SOMA"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-BR/Excel/functions/average-function",
+        "scope": "MÉDIA"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/excel/functions/if-function",
+        "scope": "SE"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/excel/functions/sumif-function",
+        "scope": "SOMASE"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/excel/functions/countifs-function",
+        "scope": "CONT.SES"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel",
+        "scope": "Classificação"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+        "scope": "Filtro"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish",
+        "scope": "Gráficos"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 18,
+      "current_batch": 18,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-XLS-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "função básica",
+        "statement": "Em uma planilha, os valores de despesas estão em B2:B10. Qual fórmula soma esse intervalo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "=SOMA(B2:B10)",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "=MÉDIA(B2:B10)",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "=SE(B2:B10)",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "=CONT.SE(B2:B10)",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "=ORDENAR(B2:B10)",
+            "is_correct": false
+          }
+        ],
+        "explanation": "SOMA adiciona os valores de um intervalo. MÉDIA calcula média; SE testa condição; CONT.SE conta células que atendem a critério.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/functions/sum-function"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "média aritmética",
+        "statement": "Os tempos de atendimento estão em C2:C6. Qual fórmula calcula a média aritmética desses valores?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "=SOMA(C2:C6)",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "=MÉDIA(C2:C6)",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "=MÁXIMO(C2:C6)",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "=CONT.SE(C2:C6)",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "=SE(C2:C6)",
+            "is_correct": false
+          }
+        ],
+        "explanation": "MÉDIA retorna a média aritmética dos argumentos/intervalo informado.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-BR/Excel/functions/average-function"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "referência absoluta",
+        "statement": "Ao copiar uma fórmula para outras células, o usuário quer manter fixa a referência à célula A1. Qual forma é absoluta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "A1",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "A$1",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "$A1",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "$A$1",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "A:A1",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Uma referência absoluta fixa coluna e linha com cifrões: $A$1. Referências mistas fixam apenas uma das dimensões.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "filtro",
+        "statement": "Um servidor quer visualizar apenas as linhas em que a coluna “Situação” contém “Pendente”, sem apagar os demais registros. Qual recurso é mais apropriado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Filtro.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Congelar Painéis.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Mesclar Células.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Quebra de Página.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Validação de impressão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O filtro exibe somente as linhas que atendem ao critério e oculta temporariamente as demais; não exclui os dados.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "gráfico",
+        "statement": "Para criar um gráfico a partir de uma tabela já organizada, o procedimento básico é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar os cabeçalhos e salvar como PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "selecionar os dados e inserir um tipo de gráfico apropriado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "converter cada célula em comentário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ordenar obrigatoriamente do maior para o menor antes de qualquer gráfico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir todas as fórmulas por texto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Excel permite selecionar os dados e inserir um gráfico. Ordenação pode ser útil em alguns casos, mas não é requisito universal para criar gráfico.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16 — criação de gráficos"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "classificação multinível",
+        "statement": "Uma tabela possui as colunas Setor, Data e Protocolo. O objetivo é agrupar por Setor e, dentro de cada setor, ordenar da data mais antiga para a mais recente. Qual recurso atende melhor?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Filtro somente na coluna Protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Congelar a primeira linha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Classificação personalizada com Setor como primeiro nível e Data como segundo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Mesclar as células de cada setor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Converter a tabela em gráfico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A classificação personalizada permite adicionar níveis sucessivos; o primeiro nível tem prioridade e o segundo organiza os registros dentro do primeiro.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q18 — classificação de dados"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "função lógica",
+        "statement": "Na célula D2 há a quantidade entregue e em E2 a quantidade esperada. O setor quer mostrar “OK” quando D2 for igual ou maior que E2 e “Pendente” caso contrário. Qual fórmula expressa essa lógica?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "=SOMA(D2:E2)",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "=MÉDIA(D2:E2)",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "=SE(D2>=E2;\"OK\";\"Pendente\")",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "=CONT.SE(D2:E2)",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "=D2+E2=\"OK\"",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A função SE testa uma condição lógica e retorna um valor quando verdadeira e outro quando falsa.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/functions/if-function"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "soma condicional",
+        "statement": "A coluna A contém o setor e a coluna B contém o valor gasto. Para somar apenas os valores do setor “Farmácia”, qual função é adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "=MÉDIA(A:A;\"Farmácia\";B:B)",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "=SE(A:A=\"Farmácia\";B:B)",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "=SOMASE(A:A;\"Farmácia\";B:B)",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "=CONT.SE(B:B;\"Farmácia\")",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "=SOMA(A:A;\"Farmácia\";B:B)",
+            "is_correct": false
+          }
+        ],
+        "explanation": "SOMASE soma valores de um intervalo quando o critério é atendido em outro intervalo correspondente.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/functions/sumif-function"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "contagem por múltiplos critérios",
+        "statement": "Uma planilha precisa contar registros em que Setor = “Compras” e Situação = “Pendente”. Qual função foi projetada para contar linhas que atendam a múltiplos critérios?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "SOMA",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "MÉDIA",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "SE",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "CONT.SES",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "MÁXIMO",
+            "is_correct": false
+          }
+        ],
+        "explanation": "CONT.SES aplica múltiplos critérios a intervalos e conta quantas linhas/células atendem a todos eles.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/functions/countifs-function"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "referência relativa",
+        "statement": "A fórmula `=B2*C2` está em D2. Ao copiá-la para D3, sem usar cifrões, qual comportamento é esperado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Permanece exatamente =B2*C2.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Transforma-se em =B3*C3.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Transforma-se em =$B$2*$C$2.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Transforma-se em =B2+C2.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apaga as referências.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Referências relativas se ajustam quando a fórmula é copiada. Uma linha abaixo desloca B2 e C2 para B3 e C3.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "filtro x classificação",
+        "statement": "Assinale a alternativa que diferencia corretamente filtro e classificação.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Filtro altera permanentemente a ordem; classificação apaga linhas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Filtro e classificação são exatamente o mesmo recurso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Filtro oculta temporariamente linhas que não atendem ao critério; classificação reorganiza a ordem dos registros.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Classificação só funciona com números, e filtro só com texto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Filtro converte os dados em gráfico; classificação converte em tabela.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Filtrar controla quais registros ficam visíveis; classificar reorganiza a sequência dos dados. Ambos podem trabalhar com diferentes tipos de conteúdo.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "qualidade do gráfico",
+        "statement": "Sobre gráficos no Excel, analise:\nI. A qualidade do gráfico depende também da qualidade e organização dos dados de origem.\nII. Selecionar um tipo de gráfico inadequado pode dificultar a interpretação.\nIII. O tipo de gráfico é o único fator que determina a qualidade da visualização.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas III está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas; III é falsa porque dados de origem, seleção, rótulos e contexto também influenciam a qualidade da visualização.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16 — gráficos e qualidade dos dados"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/create-a-chart-from-start-to-finish"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "referência mista",
+        "statement": "Em uma fórmula copiada horizontal e verticalmente, o usuário precisa manter fixa a linha 1, mas permitir que a coluna se ajuste. Qual referência mista atende ao objetivo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "$A$1",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "$A1",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "A$1",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "A1",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "$1A",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A$1 fixa a linha 1 e mantém a coluna relativa. $A1 faria o contrário: fixaria a coluna A e permitiria mudança da linha.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Uma planilha de protocolos deve: (1) mostrar apenas registros “Pendentes”; (2) dentro do conjunto visível, organizar por data da mais antiga para a mais recente; (3) não apagar registros concluídos. Qual sequência é adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Excluir os concluídos e usar Mesclar Células.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Aplicar filtro para “Pendente” e depois classificar a coluna Data em ordem crescente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Classificar por Data e apagar manualmente os concluídos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Converter a tabela em imagem e ordenar a imagem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Usar SOMA na coluna Situação e ocultar a coluna Data.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Filtro mantém apenas os pendentes visíveis sem excluir os demais; a classificação reorganiza os registros pela data. A combinação atende às três exigências.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "cópia de fórmula",
+        "statement": "A célula C2 contém `=$A2*B$1`. A fórmula é copiada uma coluna à direita e uma linha abaixo, para D3. Qual será a referência resultante?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "=$A3*C$1",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "=$B3*C$2",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "=A$3*$C1",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "=$A2*B$1",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "=$B2*C$1",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Em `$A2`, a coluna A é fixa e a linha é relativa, então vira `$A3`. Em `B$1`, a coluna é relativa e avança para C, enquanto a linha 1 permanece fixa: `C$1`.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "função condicional aplicada",
+        "statement": "A coluna B contém notas. O setor quer mostrar “Aprovado” para nota >= 7 e “Revisão” para nota inferior a 7. Qual fórmula em C2 é correta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "=SE(B2<7;\"Aprovado\";\"Revisão\")",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "=SOMA(B2>=7;\"Aprovado\";\"Revisão\")",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "=MÉDIA(B2;7;\"Aprovado\")",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "=SE(B2>=7;\"Aprovado\";\"Revisão\")",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "=CONT.SE(B2>=7;\"Aprovado\")",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A função SE precisa receber teste lógico, valor se verdadeiro e valor se falso. A comparação B2>=7 retorna “Aprovado”; caso contrário, “Revisão”.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/functions/if-function"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "soma por critério",
+        "statement": "Na coluna A estão setores e na B valores. A fórmula `=SOMASE(A2:A100;\"Compras\";B2:B100)` retorna:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a quantidade de células vazias em A2:A100.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a média dos valores de B quando o setor for Compras.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a soma de todos os valores de B, sem considerar A.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a contagem de ocorrências da palavra Compras.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a soma dos valores de B nas linhas em que A corresponde a Compras.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "SOMASE aplica o critério ao primeiro intervalo e soma os valores correspondentes do intervalo de soma.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q16/Q18 — gráficos e classificação no Excel"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/functions/sumif-function"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-XLS-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas sobre classificação",
+        "statement": "Sobre classificação no Excel, analise:\nI. É possível classificar por mais de uma coluna usando níveis.\nII. Datas podem ser ordenadas do mais antigo para o mais recente.\nIII. Classificar uma tabela significa que os dados não podem ser reordenados novamente nem a ação desfeita.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas III está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa: a classificação não torna a ordem irreversível; a tabela pode ser reclassificada e, conforme o contexto, ações recentes podem ser desfeitas.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 Q18 — classificação"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel"
+        ]
+      }
+    ]
+  }
+}
