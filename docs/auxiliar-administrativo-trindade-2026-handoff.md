@@ -4,7 +4,7 @@
 **Repositório privado:** `luandev93/aprova`  
 **Branch exclusiva:** `content/auxiliar-administrativo-trindade-2026`  
 **Commit-base:** `07ca69f35f9b96d18e8ac95d7d1c772b37a6ae57`  
-**Estado:** Fase 1 concluída para produção editorial. Fase 2 segue aberta pelo baseline real de produção e testes PostgreSQL isolados. Fase 3 possui 50 questões de calibração. Fase 4 concluiu Português (240/240) e Informática (180/180) e avançou Conhecimentos Profissionais para **110/480 em 4/20 tópicos**. Total da frente: **580 questões PENDENTE**, **28/59 aulas em rascunho** e **0/1.000 globalmente validadas**. Gate editorial sênior ativo.
+**Estado:** Fase 1 concluída para produção editorial. Fase 2 segue aberta pelo baseline real de produção e testes PostgreSQL isolados. Fase 3 possui 50 questões de calibração. Fase 4 concluiu Português (240/240) e Informática (180/180) e avançou Conhecimentos Profissionais para **210/480 em 8/20 tópicos**. Total da frente: **680 questões PENDENTE**, **32/59 aulas em rascunho** e **0/1.000 globalmente validadas**. Gate editorial sênior ativo.
 
 ---
 
@@ -130,9 +130,9 @@ Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/20
 ### Estado editorial
 
 - tópicos extraídos: **59/59**;
-- questões produzidas: **580 no total (50 calibração + 240 Português + 180 Informática + 110 Conhecimentos Profissionais), todas PENDENTE e fora do banco**;
+- questões produzidas: **680 no total (50 calibração + 240 Português + 180 Informática + 210 Conhecimentos Profissionais), todas PENDENTE e fora do banco**;
 - questões validadas: **0/1.000**;
-- aulas produzidas em rascunho: **28/59 tópicos (Português 9/9; Informática 15/15; Conhecimentos Profissionais 4/20)**; aulas globalmente concluídas após auditoria: **0/59**;
+- aulas produzidas em rascunho: **32/59 tópicos (Português 9/9; Informática 15/15; Conhecimentos Profissionais 8/20)**; aulas globalmente concluídas após auditoria: **0/59**;
 - corpus IGEDUC documentado: **13 cadernos administrativos, 800 questões e 13 gabaritos; 59/59 tópicos com evidência documental mapeada**;
 - inventário do acervo versionado: **8 manifestos schema v3, 7.753 questões e 38.765 alternativas; 1.116 questões adicionais de desafio-simulado; exportação do banco de produção sem PII e inventário global ainda pendentes**;
 - manifesto v3 final: **pendente**;
@@ -452,8 +452,8 @@ Atualize este quadro somente com evidência:
 | Retificações e corpus IGEDUC | Concluído para produção editorial — edital atualizado de 17/09/2026; 13 cadernos administrativos/800 questões/13 gabaritos; evidência documental 59/59 tópicos |
 | Inventário global | Em andamento — baseline GitHub: 8 manifestos / 7.753 questões; produção sem PII ainda não exportada |
 | Dossiê e alocação final | Dossiê documental concluído 59/59; alocação quantitativa final ainda aberta, sem inventar frequência estatística |
-| Aulas | 28/59 produzidas em rascunho; 0/59 globalmente concluídas |
-| Questões validadas | 0/1.000 — 580 produzidas no total, todas PENDENTE |
+| Aulas | 32/59 produzidas em rascunho; 0/59 globalmente concluídas |
+| Questões validadas | 0/1.000 — 680 produzidas no total, todas PENDENTE |
 | Auditorias globais | Pendente |
 | Manifesto final | Pendente |
 | Ensaio transacional | Pendente — correção de colisão de `question_sources` e testes de integração já versionados, ainda não executados contra PostgreSQL |
@@ -571,4 +571,19 @@ Sincronize a branch sem sobrescrever os commits existentes, leia os arquivos obr
 - total da frente: **580 questões PENDENTE**;
 - cobertura com aula em rascunho: **28/59 tópicos**;
 - próximo: **AUX-CP-05 Organização e arquivamento de documentos físicos e digitais — 30 questões**;
+- PostgreSQL de produção, migration, importação, publicação e deploy: **não executados**.
+
+
+### Continuidade — Conhecimentos Profissionais 210/480
+- AUX-CP-05: **30/30**;
+- AUX-CP-06: **26/26**;
+- AUX-CP-07: **24/24**;
+- AUX-CP-08: **20/20**;
+- Conhecimentos Profissionais acumulado: **210/480 em 8/20 tópicos**;
+- dificuldade agregada: **64 fácil / 83 média / 63 difícil**;
+- gabarito agregado: **A44/B43/C42/D41/E40**;
+- 0 duplicatas exatas de enunciado entre os oito tópicos concluídos;
+- total da frente: **680 questões PENDENTE**;
+- cobertura com aula em rascunho: **32/59 tópicos**;
+- próximo: **AUX-CP-09 Ofícios, memorandos, declarações e comunicações internas — 26 questões**;
 - PostgreSQL de produção, migration, importação, publicação e deploy: **não executados**.
