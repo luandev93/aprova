@@ -93,8 +93,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "adotar critérios padronizados de classificação e identificação.",
-            "is_correct": true
+            "body": "retirar identificadores para simplificar.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -117,8 +117,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "retirar identificadores para simplificar.",
-            "is_correct": false
+            "body": "adotar critérios padronizados de classificação e identificação.",
+            "is_correct": true
           }
         ],
         "explanation": "Classificação padronizada reduz ambiguidades e facilita localização.",
@@ -143,14 +143,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "sair sem qualquer registro.",
-            "is_correct": false
+            "body": "ter sua retirada controlada conforme o procedimento do setor.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ter sua retirada controlada conforme o procedimento do setor.",
-            "is_correct": true
+            "body": "sair sem qualquer registro.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -193,8 +193,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "seguir padrão que facilite identificação e busca.",
-            "is_correct": true
+            "body": "omitir assunto e identificador sempre.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -211,8 +211,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "omitir assunto e identificador sempre.",
-            "is_correct": false
+            "body": "seguir padrão que facilite identificação e busca.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -249,14 +249,14 @@
           {
             "position": 2,
             "label": "B",
-            "body": "em local físico ou digital com controle compatível com a restrição.",
-            "is_correct": true
+            "body": "em área pública para agilizar consultas.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "em área pública para agilizar consultas.",
-            "is_correct": false
+            "body": "em local físico ou digital com controle compatível com a restrição.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -293,8 +293,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "nome padronizado, metadados e estrutura de pastas coerente.",
-            "is_correct": true
+            "body": "salvar todos na área de trabalho.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -311,8 +311,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "salvar todos na área de trabalho.",
-            "is_correct": false
+            "body": "nome padronizado, metadados e estrutura de pastas coerente.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -343,14 +343,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ordem aleatória.",
-            "is_correct": false
+            "body": "ordem coerente com o critério definido, como sequência numérica.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ordem coerente com o critério definido, como sequência numérica.",
-            "is_correct": true
+            "body": "ordem aleatória.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -399,8 +399,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Não; a destinação do original depende de regras de gestão documental e temporalidade.",
-            "is_correct": true
+            "body": "Não, porque nenhum documento pode ser eliminado.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -417,8 +417,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Não, porque nenhum documento pode ser eliminado.",
-            "is_correct": false
+            "body": "Não; a destinação do original depende de regras de gestão documental e temporalidade.",
+            "is_correct": true
           }
         ],
         "explanation": "Digitalizar não substitui automaticamente as regras de avaliação e destinação.",
@@ -449,14 +449,14 @@
           {
             "position": 2,
             "label": "B",
-            "body": "confirmar qual é a versão válida e identificá-la segundo o padrão.",
-            "is_correct": true
+            "body": "apagar ambos.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar ambos.",
-            "is_correct": false
+            "body": "confirmar qual é a versão válida e identificá-la segundo o padrão.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -493,14 +493,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar identificador do processo e classificação padronizada.",
-            "is_correct": true
+            "body": "guardar por tamanho do arquivo.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "guardar por tamanho do arquivo.",
-            "is_correct": false
+            "body": "usar identificador do processo e classificação padronizada.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -549,14 +549,14 @@
           {
             "position": 2,
             "label": "B",
-            "body": "data da retirada, responsável e previsão/local de devolução.",
-            "is_correct": true
+            "body": "cor da pasta.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "cor da pasta.",
-            "is_correct": false
+            "body": "data da retirada, responsável e previsão/local de devolução.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -649,8 +649,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "inadequada; eliminação depende de avaliação e regras de temporalidade/destinação.",
-            "is_correct": true
+            "body": "obrigatória todo semestre.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -661,8 +661,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "obrigatória todo semestre.",
-            "is_correct": false
+            "body": "inadequada; eliminação depende de avaliação e regras de temporalidade/destinação.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -693,14 +693,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aumentar clareza.",
-            "is_correct": false
+            "body": "gerar confusão sobre qual cópia é válida e elevar redundância desnecessária.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "gerar confusão sobre qual cópia é válida e elevar redundância desnecessária.",
-            "is_correct": true
+            "body": "aumentar clareza.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -743,8 +743,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "possuem uso administrativo frequente.",
-            "is_correct": true
+            "body": "não podem ser digitalizados.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -767,8 +767,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "não podem ser digitalizados.",
-            "is_correct": false
+            "body": "possuem uso administrativo frequente.",
+            "is_correct": true
           }
         ],
         "explanation": "Arquivo corrente reúne documentos em uso frequente ou ligados às atividades em curso.",
@@ -799,8 +799,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "usar acondicionamento adequado e ambiente protegido de agentes de deterioração.",
-            "is_correct": true
+            "body": "deixar expostos à luz e poeira.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -817,8 +817,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "deixar expostos à luz e poeira.",
-            "is_correct": false
+            "body": "usar acondicionamento adequado e ambiente protegido de agentes de deterioração.",
+            "is_correct": true
           }
         ],
         "explanation": "Acondicionamento e ambiente adequados reduzem deterioração.",
@@ -849,14 +849,14 @@
           {
             "position": 2,
             "label": "B",
-            "body": "permissões por necessidade funcional e registro conforme política.",
-            "is_correct": true
+            "body": "senha compartilhada publicamente.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "senha compartilhada publicamente.",
-            "is_correct": false
+            "body": "permissões por necessidade funcional e registro conforme política.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -893,14 +893,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "corresponde ao padrão institucional e facilita recuperação.",
-            "is_correct": true
+            "body": "cada usuário cria variações sem regra.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "cada usuário cria variações sem regra.",
-            "is_correct": false
+            "body": "corresponde ao padrão institucional e facilita recuperação.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -949,8 +949,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "usar controle de versão/check-in ou procedimento institucional equivalente.",
-            "is_correct": true
+            "body": "apagar histórico.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -961,8 +961,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "apagar histórico.",
-            "is_correct": false
+            "body": "usar controle de versão/check-in ou procedimento institucional equivalente.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -1099,8 +1099,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "confirmar em fonte institucional qual versão está vigente e arquivar/identificar as demais conforme o procedimento.",
-            "is_correct": true
+            "body": "misturar trechos das três.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -1111,8 +1111,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "misturar trechos das três.",
-            "is_correct": false
+            "body": "confirmar em fonte institucional qual versão está vigente e arquivar/identificar as demais conforme o procedimento.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -1149,14 +1149,14 @@
           {
             "position": 2,
             "label": "B",
-            "body": "quebra de confiabilidade da representação digital, que precisa ser corrigida e vinculada ao original confiável.",
-            "is_correct": true
+            "body": "o físico deve ser alterado para coincidir.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o físico deve ser alterado para coincidir.",
-            "is_correct": false
+            "body": "quebra de confiabilidade da representação digital, que precisa ser corrigida e vinculada ao original confiável.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -1199,8 +1199,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Não; deve seguir o procedimento formal de avaliação, autorização e registro aplicável.",
-            "is_correct": true
+            "body": "Não, porque eliminação documental é sempre proibida.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -1217,8 +1217,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Não, porque eliminação documental é sempre proibida.",
-            "is_correct": false
+            "body": "Não; deve seguir o procedimento formal de avaliação, autorização e registro aplicável.",
+            "is_correct": true
           }
         ],
         "explanation": "Prazo de temporalidade não substitui as etapas formais de destinação.",
@@ -1355,8 +1355,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas I e III estão corretas.",
-            "is_correct": true
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -1367,8 +1367,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "I, II e III estão corretas.",
-            "is_correct": false
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
           }
         ],
         "explanation": "I e III estão corretas. II é falsa: destinação depende das regras de gestão documental.",
@@ -1399,8 +1399,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "ausência de rastreabilidade da retirada/localização.",
-            "is_correct": true
+            "body": "classificação por assunto.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -1411,8 +1411,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "classificação por assunto.",
-            "is_correct": false
+            "body": "ausência de rastreabilidade da retirada/localização.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -1443,14 +1443,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "conceder a todos permissão total.",
-            "is_correct": false
+            "body": "configurar permissões diferenciadas de leitura e edição conforme a necessidade funcional.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "configurar permissões diferenciadas de leitura e edição conforme a necessidade funcional.",
-            "is_correct": true
+            "body": "conceder a todos permissão total.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -1499,14 +1499,14 @@
           {
             "position": 2,
             "label": "B",
-            "body": "arquivar envolve classificação, identificação, preservação, acesso, recuperação, temporalidade e destinação segundo regras.",
-            "is_correct": true
+            "body": "documentos digitais dispensam organização.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "documentos digitais dispensam organização.",
-            "is_correct": false
+            "body": "arquivar envolve classificação, identificação, preservação, acesso, recuperação, temporalidade e destinação segundo regras.",
+            "is_correct": true
           },
           {
             "position": 4,
