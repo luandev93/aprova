@@ -43,8 +43,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar o recebimento e permitir identificação e acompanhamento de documentos/processos.",
-            "is_correct": true
+            "body": "eliminar qualquer necessidade de arquivo.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -61,8 +61,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "eliminar qualquer necessidade de arquivo.",
-            "is_correct": false
+            "body": "registrar o recebimento e permitir identificação e acompanhamento de documentos/processos.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -196,8 +196,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ao setor competente identificado pelo fluxo.",
-            "is_correct": true
+            "body": "ao próprio interessado.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -220,8 +220,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "ao próprio interessado.",
-            "is_correct": false
+            "body": "ao setor competente identificado pelo fluxo.",
+            "is_correct": true
           }
         ],
         "explanation": "Encaminhamento adequado exige identificar o destino competente, evitando circulação aleatória.",
@@ -349,8 +349,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar a movimentação e o destino conforme o sistema adotado.",
-            "is_correct": true
+            "body": "encaminhar sem registro por estar no mesmo prédio.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -373,8 +373,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "encaminhar sem registro por estar no mesmo prédio.",
-            "is_correct": false
+            "body": "registrar a movimentação e o destino conforme o sistema adotado.",
+            "is_correct": true
           }
         ],
         "explanation": "Cada movimentação relevante precisa manter rastreabilidade de origem/destino quando o fluxo assim exige.",
@@ -508,8 +508,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "explicar o último registro confirmado e orientar/verificar o andamento pelo fluxo competente.",
-            "is_correct": true
+            "body": "alterar o sistema para indicar análise.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -520,8 +520,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o sistema para indicar análise.",
-            "is_correct": false
+            "body": "explicar o último registro confirmado e orientar/verificar o andamento pelo fluxo competente.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -655,8 +655,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "confirmar se são realmente duplicados, verificar anexos, datas e movimentações e seguir o procedimento de tratamento da duplicidade.",
-            "is_correct": true
+            "body": "mesclar números informalmente.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -673,8 +673,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "mesclar números informalmente.",
-            "is_correct": false
+            "body": "confirmar se são realmente duplicados, verificar anexos, datas e movimentações e seguir o procedimento de tratamento da duplicidade.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -712,8 +712,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "identificar o fluxo/competência e encaminhar à unidade responsável, preservando o registro.",
-            "is_correct": true
+            "body": "enviar a todos os setores ao mesmo tempo.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -730,8 +730,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "enviar a todos os setores ao mesmo tempo.",
-            "is_correct": false
+            "body": "identificar o fluxo/competência e encaminhar à unidade responsável, preservando o registro.",
+            "is_correct": true
           }
         ],
         "explanation": "O protocolo faz triagem/encaminhamento conforme competência, sem substituir a análise material do setor responsável.",
@@ -865,8 +865,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "registrar a ocorrência, verificar o histórico e providenciar a regularização conforme fluxo.",
-            "is_correct": true
+            "body": "apagar a referência ao anexo.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -877,8 +877,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "apagar a referência ao anexo.",
-            "is_correct": false
+            "body": "registrar a ocorrência, verificar o histórico e providenciar a regularização conforme fluxo.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -967,8 +967,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "registrar a prioridade e a movimentação segundo o fluxo, usando o tratamento previsto.",
-            "is_correct": true
+            "body": "alterar a data de recebimento.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -985,8 +985,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "alterar a data de recebimento.",
-            "is_correct": false
+            "body": "registrar a prioridade e a movimentação segundo o fluxo, usando o tratamento previsto.",
+            "is_correct": true
           }
         ],
         "explanation": "Urgência não elimina rastreabilidade; deve seguir o procedimento aplicável.",
@@ -1120,8 +1120,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "registrar a divergência, verificar a movimentação real e corrigir o controle conforme o procedimento, preservando rastreabilidade.",
-            "is_correct": true
+            "body": "criar novo processo.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -1138,8 +1138,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "criar novo processo.",
-            "is_correct": false
+            "body": "registrar a divergência, verificar a movimentação real e corrigir o controle conforme o procedimento, preservando rastreabilidade.",
+            "is_correct": true
           }
         ],
         "explanation": "Divergência entre realidade e registro precisa ser conciliada com evidência, sem apagar histórico de forma arbitrária.",
@@ -1171,8 +1171,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "o protocolo identifica/registre o recebimento e tramitação, mas não substitui a decisão de mérito.",
-            "is_correct": true
+            "body": "o número só existe após decisão final.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -1183,8 +1183,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "o número só existe após decisão final.",
-            "is_correct": false
+            "body": "o protocolo identifica/registre o recebimento e tramitação, mas não substitui a decisão de mérito.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -1375,8 +1375,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "informação incorreta ao usuário e indicadores/prazos distorcidos, exigindo atualização conforme o fluxo.",
-            "is_correct": true
+            "body": "o arquivo é apagado.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -1393,8 +1393,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "o arquivo é apagado.",
-            "is_correct": false
+            "body": "informação incorreta ao usuário e indicadores/prazos distorcidos, exigindo atualização conforme o fluxo.",
+            "is_correct": true
           }
         ],
         "explanation": "Status desatualizado compromete informação, gestão e acompanhamento.",
@@ -1477,8 +1477,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "corrigir o destino pelo procedimento, registrar o redirecionamento e preservar o número/histórico aplicável.",
-            "is_correct": true
+            "body": "alterar o assunto do documento para combinar com o setor errado.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -1489,8 +1489,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o assunto do documento para combinar com o setor errado.",
-            "is_correct": false
+            "body": "corrigir o destino pelo procedimento, registrar o redirecionamento e preservar o número/histórico aplicável.",
+            "is_correct": true
           },
           {
             "position": 5,
