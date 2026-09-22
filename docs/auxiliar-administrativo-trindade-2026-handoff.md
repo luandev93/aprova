@@ -4,7 +4,7 @@
 **Repositório privado:** `luandev93/aprova`  
 **Branch exclusiva:** `content/auxiliar-administrativo-trindade-2026`  
 **Commit-base:** `07ca69f35f9b96d18e8ac95d7d1c772b37a6ae57`  
-**Estado:** planejamento e matriz concluídos; Fase 1 avançada com corpus de 7 cadernos/450 questões IGEDUC; Fase 2 em andamento com inventário GitHub/staging e importador protegido; Fase 3 iniciada com 40 questões originais de calibração, todas ainda PENDENTE e fora do banco.
+**Estado:** Fase 1 concluída para produção editorial: 13 cadernos administrativos/800 questões/13 gabaritos e evidência IGEDUC em 59/59 tópicos. Fase 2 segue aberta por depender do baseline real de produção; importador está protegido. Fase 3 possui 40 questões originais de calibração, todas PENDENTE e fora do banco.
 
 ---
 
@@ -449,9 +449,9 @@ Atualize este quadro somente com evidência:
 | Escopo e proteção | Concluído |
 | Branch isolada | Concluído |
 | Matriz do edital | Concluído |
-| Retificações e corpus IGEDUC | Em andamento avançado — edital atualizado de 17/09/2026 conferido; matriz 59/59 preservada; 7 cadernos/450 questões e 7 gabaritos documentados |
+| Retificações e corpus IGEDUC | Concluído para produção editorial — edital atualizado de 17/09/2026; 13 cadernos administrativos/800 questões/13 gabaritos; evidência documental 59/59 tópicos |
 | Inventário global | Em andamento — baseline GitHub: 8 manifestos / 7.753 questões; produção sem PII ainda não exportada |
-| Dossiê e alocação final | Em andamento — corpus e perfil editorial documentados; alocação final ainda não fechada |
+| Dossiê e alocação final | Dossiê documental concluído 59/59; alocação quantitativa final ainda aberta, sem inventar frequência estatística |
 | Aulas | 0/59 |
 | Questões validadas | 0/1.000 — 40 produzidas em calibração e ainda PENDENTE |
 | Auditorias globais | Pendente |
