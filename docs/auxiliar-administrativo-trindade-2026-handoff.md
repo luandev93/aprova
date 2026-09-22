@@ -463,6 +463,11 @@ Atualize este quadro somente com evidência:
 
 ---
 
+
+### Lote de calibração 001
+
+Produzidas 40 questões originais (10 por disciplina), todas ainda `PENDENTE` e marcadas como não importáveis. Auditoria estrutural: 5 alternativas e 1 correta em 40/40; dificuldade 12 fácil / 16 média / 12 difícil; gabarito A–E com 8 itens por letra; 0 duplicatas exatas internas; 0 sobreposições exatas contra 7.063 questões dos manifests principais e 1.116 de desafio; triagem lexical Jaccard >=0,55 sem candidatos. Isso não substitui auditoria semântica contra a exportação real de produção.
+
 ## 13. CRITÉRIO DE PRONTO
 
 O pacote editorial só estará pronto quando houver:
