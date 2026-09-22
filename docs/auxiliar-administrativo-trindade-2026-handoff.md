@@ -340,7 +340,7 @@ O risco de sobrescrita em `question_sources` foi corrigido sem executar migratio
 - a identidade compartilhada de `INEDITA_APROVA_VALIDADA` sem referência/URL é reutilizada sem atualizar metadados antigos, preservando compatibilidade com manifests históricos que carregam notas por questão;
 - testes de integração foram adicionados, mas ainda precisam ser executados em PostgreSQL isolado.
 
-O inventário GitHub também detectou forte reuso legado: entre 7.063 questões dos manifests principais, 896 grupos de enunciados normalizados repetem-se entre cursos. O novo Auxiliar Administrativo não deverá repetir esse padrão.
+O inventário GitHub também detectou forte reuso legado: entre 7.753 questões dos manifests principais, 896 grupos de enunciados normalizados repetem-se entre cursos. O novo Auxiliar Administrativo não deverá repetir esse padrão.
 
 ### Outros cuidados
 
