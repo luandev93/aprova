@@ -1,0 +1,1062 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais",
+    "topic_key": "AUX-CP-11",
+    "topic": "Consulta e lançamento de informações em sistemas administrativos",
+    "position": 11,
+    "source_section": "Edital Trindade/PE 2026 — Conhecimentos Profissionais",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 20,
+    "produced_in_this_file": 20
+  },
+  "lesson": {
+    "title": "Aula 11 — Consulta e lançamento em sistemas administrativos",
+    "objective": "Consultar e lançar dados em sistemas administrativos com precisão, permissão, validação, confirmação e rastreabilidade, tratando erros e inconsistências pelo fluxo autorizado.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 11 — Consulta e lançamento em sistemas administrativos\n\n## 1. Consulta\nConfirme o registro certo antes de responder ou lançar:\n- identificador;\n- interessado;\n- período;\n- unidade;\n- situação.\n\n## 2. Lançamento\nRegistre o fato efetivamente ocorrido, com dados conferidos e documentados.\n\n## 3. Validações\nNão contorne campos obrigatórios ou mensagens de erro com dados fictícios.\n\n## 4. Confirmação\nDepois de salvar, verifique se o registro foi persistido corretamente e não foi duplicado.\n\n## 5. Permissões\nConsulta e edição devem respeitar o perfil do usuário e a finalidade funcional.\n\n## 6. Correções\nErro após salvamento deve usar mecanismo autorizado, preferencialmente preservando trilha de auditoria.\n\n## 7. Importação em massa\nValide formato, amostra, campos e duplicidade antes da carga.\n\n## 8. Logs\nLogs podem ajudar a reconstruir eventos e alterações, quando protegidos e corretamente configurados.\n\n## 9. Concorrência\nConflitos de edição devem ser resolvidos pelo mecanismo do sistema, sem sobrescrita cega.\n\n## 10. Perfil IGEDUC\nCRMV-BA 2025 fornece evidência de registro de materiais em sistema de controle. O APROVA amplia para consulta, lançamento, validação, duplicidade, logs e correção.",
+    "primary_sources": [
+      {
+        "provider": "CONARQ",
+        "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "scope": "e-ARQ Brasil v2 — registros, rastreabilidade e sistemas de gestão"
+      },
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+        "scope": "Lei 13.709/2018 — finalidade, necessidade, segurança e qualidade dos dados"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 20,
+      "current_batch": 20,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-CP-SIS-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "consulta",
+        "statement": "Antes de responder sobre determinado processo, o auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar apenas a memória.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "informar uma etapa provável.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar o cadastro antes de consultar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "consultar o registro correspondente e confirmar as informações disponíveis no sistema.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "consultar registro de outro interessado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Consulta deve preceder a comunicação quando a resposta depende do sistema.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "lançamento fiel",
+        "statement": "Ao lançar quantidade recebida em sistema de materiais, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "registrar a quantidade efetivamente conferida e documentada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar quantidade estimada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "arredondar sem regra.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "copiar valor de entrada anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "lançar quantidade contratada mesmo que a entrega seja menor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O lançamento precisa refletir o evento real e conferido.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "campo obrigatório",
+        "statement": "Se um campo obrigatório não possui informação válida, o auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "preencher com “0” sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "copiar dado de outro registro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar qualquer data.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar a regra do sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "tratar a pendência segundo o fluxo, sem inventar dado para concluir o lançamento.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Validações não devem ser contornadas com informação fictícia.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "pesquisa por identificador",
+        "statement": "Para localizar cadastro com menor risco de homônimo, é preferível usar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas o primeiro nome.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "identificador único ou combinação confiável de dados prevista pelo sistema.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cor do formulário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "data de acesso ao sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "nome do computador.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Identificadores únicos reduzem ambiguidade.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "confirmação de gravação",
+        "statement": "Após salvar lançamento relevante, o servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "fechar a tela sem conferir.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "repetir o lançamento várias vezes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "confirmar se o sistema registrou a operação e se os dados ficaram corretos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apagar o protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar outro registro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Verificação posterior evita duplicidade e detecta falhas de gravação.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "perfil de acesso",
+        "statement": "Um usuário sem permissão para determinado módulo deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "usar credencial compartilhada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "tentar contornar o controle.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "solicitar acesso pelo procedimento institucional ou encaminhar a tarefa a perfil autorizado.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "pedir senha de colega.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "manter sessão de outro usuário aberta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle de acesso deve ser respeitado.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "erro de digitação",
+        "statement": "Após salvar um lançamento, o servidor percebe que digitou 150 em vez de 15. A conduta correta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar o registro diretamente no banco.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "corrigir pelo mecanismo autorizado, preservando histórico quando o sistema exigir.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar outro lançamento contrário sem referência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar porque já foi salvo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar o documento físico para combinar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Erro de lançamento deve ser corrigido de forma rastreável.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "consulta filtrada",
+        "statement": "O sistema possui milhares de registros e permite filtros por período, unidade e situação. Para localizar demandas vencidas de um setor, é adequado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "consultar aleatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar apenas ordenação pelo nome.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar os registros para ficarem visíveis.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "combinar os filtros correspondentes e validar o resultado antes de agir.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "exportar tudo sem critério.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Filtros reduzem o universo de consulta, mas o resultado ainda deve ser conferido.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "lançamento duplicado",
+        "statement": "O usuário clica duas vezes e o sistema aparenta ter criado dois registros. Antes de excluir um deles, deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "verificar identificadores, data/hora e conteúdo para confirmar duplicidade e seguir o procedimento de correção.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar o primeiro automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o segundo automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "manter ambos sem análise.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar um valor para diferenciá-los.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Duplicidade precisa ser confirmada antes de exclusão/cancelamento.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "mensagem de erro",
+        "statement": "O sistema rejeita lançamento por inconsistência de campo. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "repetir o mesmo lançamento indefinidamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "usar outro usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "desativar validações.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "preencher dados fictícios.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ler a mensagem, revisar os dados e corrigir a causa legítima em vez de tentar burlar a validação.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Mensagens de validação devem ser tratadas como indicação de inconsistência a resolver.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "consulta e sigilo",
+        "statement": "Um usuário pede ao auxiliar para consultar dado de terceiro sem relação com sua função. O correto é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "consultar por curiosidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "consultar se o terceiro for conhecido.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "tirar captura da tela.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar conta de colega.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "não realizar consulta sem finalidade e autorização compatíveis com as regras de acesso.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Consulta também é operação sobre dados e deve obedecer finalidade e controle de acesso.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "importação de dados",
+        "statement": "Antes de importar planilha com centenas de registros para sistema administrativo, é adequado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "importar sem teste.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "remover cabeçalhos aleatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "duplicar todas as linhas para segurança.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "validar formato, campos, amostra e regras de duplicidade antes da carga.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "desativar logs.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Erros em massa têm grande impacto; validação prévia reduz risco.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "relatório do sistema",
+        "statement": "Um relatório mostra total diferente da soma manual de uma amostra. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "alterar o relatório para coincidir.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar a diferença.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "investigar filtros, período, critérios e fonte dos dados antes de concluir que o relatório está errado.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "mudar os registros manualmente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar apenas o maior valor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Diferenças podem decorrer de escopo ou filtro; é preciso reconciliar critérios.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "data e horário",
+        "statement": "Ao registrar ocorrência, o sistema preenche data/hora automaticamente. O servidor percebe fuso ou relógio incorreto. Deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "aceitar sempre, mesmo causando erro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "reportar a inconsistência e seguir o procedimento para correção, sem manipular datas para compensar informalmente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "digitar data fictícia em observação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar registros antigos em massa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar porque horário não importa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Marcação temporal é parte importante da rastreabilidade.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "transação parcial",
+        "statement": "Um lançamento envolve baixa de estoque e registro financeiro. O sistema conclui a baixa, mas falha na segunda etapa. O auxiliar deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "tratar a falha conforme o procedimento de inconsistência, evitando repetir a operação inteira sem verificar o que já foi gravado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "repetir tudo imediatamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar qualquer evidência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "criar novos registros até os totais coincidirem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar manualmente o banco.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Falha parcial exige identificar o que foi persistido para não duplicar efeitos.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "log",
+        "statement": "Por que logs de sistema podem ser relevantes em rotina administrativa?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "porque ajudam a reconstruir eventos, acessos e alterações quando corretamente configurados e protegidos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "porque substituem todos os documentos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "porque permitem acesso irrestrito.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "porque dispensam autenticação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "porque devem ser apagados diariamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Logs podem apoiar auditoria e investigação, mas não substituem outros registros.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "consulta com resultado vazio",
+        "statement": "Uma busca retorna “nenhum registro”. Qual conclusão é mais prudente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o registro certamente nunca existiu.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o sistema está necessariamente corrompido.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "verificar filtros, grafia, identificador e escopo antes de afirmar que o cadastro não existe.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "deve-se criar novo registro imediatamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o usuário forneceu informação falsa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Resultado vazio pode decorrer de filtro ou pesquisa inadequada.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "alteração concorrente",
+        "statement": "Dois usuários editam o mesmo registro e o sistema alerta conflito de versão. O correto é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "forçar gravação sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apagar o registro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "desativar o aviso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar a versão mais longa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "revisar as alterações e usar o mecanismo de resolução previsto, evitando sobrescrever dados sem análise.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Conflitos concorrentes exigem conciliação para evitar perda de dados.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Consulta deve respeitar finalidade e permissão.\nII. Erros de lançamento devem ser corrigidos por mecanismo rastreável quando disponível.\nIII. Mensagem de validação deve ser contornada com dado fictício se houver prazo.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa: prazo não autoriza inserir informação fictícia.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-CP-SIS-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um servidor consulta registro errado, lança dado em cadastro de homônimo e percebe o erro depois. Qual resposta é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar todos os homônimos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "interromper novos lançamentos, identificar os registros corretos e corrigir o erro pelo fluxo autorizado, registrando a ocorrência quando exigido.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "alterar os nomes para ficarem diferentes.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ignorar porque o valor era pequeno.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "criar novo usuário para refazer.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O erro exige identificação precisa e correção rastreável.",
+        "topic_tags": [
+          "Consulta e lançamento de informações em sistemas administrativos"
+        ],
+        "inspiration_refs": [
+          "CRMV-BA 2025 Q22 — registro de materiais em sistema de controle"
+        ],
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
+      }
+    ]
+  }
+}
