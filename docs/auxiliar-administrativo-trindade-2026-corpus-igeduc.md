@@ -121,6 +121,111 @@ Evidências de maior aderência à matriz de Trindade:
 - AUX-CP-01/AUX-CP-03: Q41 — atendimento/protocolo em ambiente público.
 Os itens baseados no estatuto estadual de Pernambuco e na legislação própria da AESGA não devem ser transferidos ao conteúdo de Trindade quando não coincidirem com o edital.
 
+### 2.4 Câmara de Calumbi/PE — Agente Administrativo — Edital 001/2024
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/84/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/84/anexos/02256b77-03c6-4f55-8f13-f5129139f79f.pdf
+
+Gabarito definitivo:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/84/anexos/44b568d3-cb75-46c2-a24c-ab3cea30e5c4.pdf
+
+Estrutura observada:
+- 40 questões de quatro alternativas;
+- uma anulação no gabarito definitivo do cargo;
+- combinação de texto-base, questão direta e situação de rotina pública;
+- recorrência de perguntas contextuais com servidor/unidade pública e alternativa que descreve a prática correta.
+
+Evidências aderentes à matriz de Trindade:
+- Português: pontuação, coerência/coesão, concordância, acentuação e ortografia nos primeiros itens;
+- AUX-INF-06: Q17 — função SOMA no Excel;
+- AUX-CP-01: Q36 — atendimento prioritário e humanizado;
+- AUX-CP-19/AUX-CP-20: Q37/Q38 — organização, controle de rotina e fluxo visual de trabalho;
+- AUX-DA-10: Q40 — moralidade/impessoalidade em caso de favorecimento.
+
+### 2.5 Câmara de Araripina/PE — Agente Administrativo (nível médio) — Edital 001/2024
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/76/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/76/anexos/RpevbQLxAGkrdZRKu3DN4uTqzvJUUhYVqTTqX9Ur.pdf
+
+Gabarito definitivo do turno:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/76/anexos/zzv4o9VcyemiI4N0LZQ3fVzJzIw7CpXENu0c9ktd.pdf
+
+Estrutura observada:
+- 100 itens em formato V/F;
+- 70 itens específicos e 30 gerais;
+- proposições curtas, muitas vezes contextualizadas em secretaria/prefeitura;
+- forte uso de afirmações absolutas para produzir item falso e de descrição técnica quase literal para item verdadeiro.
+
+Evidências aderentes à matriz de Trindade:
+- AUX-INF-10: Q1, Q16, Q21 e Q22 — Windows;
+- AUX-INF-09: Q10 e Q68 — segurança da informação;
+- AUX-DA-09: Q13, Q19 e Q24 — poderes administrativos;
+- AUX-DA-10: Q20 — princípios da Administração Pública;
+- AUX-INF-06: Q29 e Q62 — Excel;
+- AUX-INF-01/AUX-INF-07: Q38/Q39 — Word e integração de documentos;
+- AUX-INF-04: Q67 e outros itens de hardware;
+- AUX-CP-09: Q7 — redação oficial;
+- itens de gestão de rotinas/qualidade e atendimento servem para calibrar Conhecimentos Profissionais, somente quando coincidirem com os 20 tópicos oficiais de Trindade.
+
+### 2.6 Câmara Municipal de Craíbas/AL — Agente Administrativo — Edital 002/2025
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/123/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/123/anexos/8a4dfb8b-2341-4db1-9bc7-06b5f294510d.pdf
+
+Gabarito definitivo:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/123/anexos/d9008c2d-c7d0-43a3-8622-ebcc60e15639.pdf
+
+Estrutura observada:
+- 40 questões de quatro alternativas;
+- nenhuma anulação no gabarito definitivo do Agente Administrativo;
+- prova recente e de alta utilidade para calibração: enunciados funcionais, assertivas V/F transformadas em alternativa, perguntas diretas e situações de setor público;
+- informática explicita Windows 10/11 e ferramentas do Office;
+- bloco profissional usa rotinas, relatório, padronização e tramitação documental.
+
+Evidências aderentes à matriz de Trindade:
+- AUX-INF-01/AUX-INF-07: Q11 — Word/formatação;
+- AUX-INF-10/AUX-INF-12/AUX-INF-14: Q12 — Windows, área de transferência e gerenciamento;
+- AUX-INF-04: Q13 — hardware/software;
+- AUX-INF-06: Q14 e bloco subsequente — Excel;
+- AUX-CP-20: Q23/Q24 — planejamento, organização e controle de rotinas;
+- AUX-CP-17: Q27 — relatório;
+- AUX-CP-09: Q38 — redação administrativa;
+- AUX-CP-03/AUX-CP-05/AUX-CP-18: Q39 — padronização, tramitação, rastreabilidade e arquivamento;
+- AUX-CP-01 e fundamentos administrativos: Q40 — atendimento e finalidade da Administração Pública.
+
+### 2.7 Câmara de Tuparetama/PE — Agente Administrativo / Auxiliar Legislativo — Edital 001/2024
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/83/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/83/anexos/CTaIU1sMxSaSG9BMtHx9NWtkhuOUoKaUEcsxN7X7.pdf
+
+Gabarito definitivo:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/83/anexos/5eHdV2CcuF1CfnwKedWnX6nx79AieL94BLoztLbv.pdf
+
+Estrutura observada:
+- 80 itens em formato V/F;
+- uma anulação no gabarito definitivo do cargo;
+- itens frequentemente organizados em blocos de quatro assertivas vinculadas a um pequeno texto explicativo;
+- linguagem direta, com erro construído por generalização, exclusividade indevida, inversão de conceito ou negação de requisito.
+
+Evidências aderentes à matriz de Trindade:
+- AUX-INF-08: Q17–Q20 — internet/navegação e protocolo HTTP;
+- AUX-CP-20: Q21–Q24 — planejamento e integração das atividades;
+- AUX-DA-10: Q25–Q28 — Administração Pública e princípios;
+- AUX-DA-09: Q66–Q69 — poder discricionário e vinculado;
+- demais blocos são aproveitáveis somente quando coincidentes com o edital; conteúdo legislativo específico da Câmara e contabilidade não deve contaminar a matriz de Trindade.
+
 ## 3. Perfil editorial consolidado para questões originais APROVA
 
 A amostra de três cadernos revela variação real de formato ao longo do tempo. Para aproximar a experiência da IGEDUC sem copiar:
@@ -162,10 +267,10 @@ Regra editorial: explicitar o ambiente quando o comportamento variar por versão
 
 ## 6. Estado do corpus
 
-- provas de Auxiliar Administrativo analisadas: 3;
-- questões históricas lidas: 190;
-- gabaritos definitivos/publicados conferidos: 3;
+- provas/cadernos administrativos IGEDUC analisados: 7 (3 de Auxiliar Administrativo + 4 de Agente/Auxiliar Administrativo de nível médio);
+- questões históricas lidas: 450;
+- gabaritos definitivos/publicados conferidos: 7;
 - matriz vigente de Trindade reconferida: 59/59 tópicos;
-- corpus suficiente para iniciar amostra de calibração: SIM;
+- corpus suficiente para iniciar amostra de calibração: SIM — 280 itens V/F e 170 questões de quatro alternativas, permitindo modelar tanto a lógica assertiva histórica quanto o formato objetivo mais recente;
 - corpus suficiente para afirmar frequência estatística completa da IGEDUC em todos os 59 tópicos: NÃO;
 - próximas ampliações: localizar mais provas IGEDUC de Assistente/Agente/Auxiliar de Administração de nível médio para preencher lacunas de Conhecimentos Profissionais e tópicos jurídicos ainda sem incidência direta nas três provas.
