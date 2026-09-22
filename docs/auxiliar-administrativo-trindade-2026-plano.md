@@ -261,3 +261,15 @@ Publicação é marco separado. Relatório final deve listar branch/base/commits
 - status: **RASCUNHO_AUDITADO, 42 PENDENTES**;
 - total produzido da frente: **110**; globalmente validado: 0;
 - produção PostgreSQL permanece intocada.
+
+
+### Lote F4.3 — AUX-POR-03 Coerência textual
+- aula criada e meta bruta atingida: **22/22 questões**;
+- dificuldade: 6 fácil / 10 média / 6 difícil;
+- gabarito: A5/B4/C4/D4/E5;
+- 22/22 com cinco alternativas, uma correta e posições válidas;
+- 0 duplicatas internas;
+- comparação contra 8.289 questões externas ao tópico: 0 exatas e 0 candidatos lexicais >=0,55;
+- status: **RASCUNHO_AUDITADO, 22 PENDENTES**;
+- total produzido da frente: **132**; globalmente validado: 0;
+- produção PostgreSQL permanece intocada.
