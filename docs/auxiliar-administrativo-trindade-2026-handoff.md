@@ -4,7 +4,7 @@
 **Repositório privado:** `luandev93/aprova`  
 **Branch exclusiva:** `content/auxiliar-administrativo-trindade-2026`  
 **Commit-base:** `07ca69f35f9b96d18e8ac95d7d1c772b37a6ae57`  
-**Estado:** planejamento e matriz inicial concluídos; produção editorial ainda não iniciada.
+**Estado:** planejamento e matriz concluídos; Fase 1 em andamento com edital retificado reconferido e corpus inicial de 3 provas/190 questões IGEDUC documentado; produção editorial ainda não iniciada.
 
 ---
 
@@ -101,11 +101,15 @@ Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/20
 3. `ce2184127908ab5459d8075ae2dffde2c45bfe47`  
    `docs: add readable curriculum progress for auxiliar administrativo`
 
+4. `6431b5cb85dac6928fdf65599c7c4cc1e5b905ad`  
+   `docs: document IGEDUC corpus for auxiliar administrativo`
+
 ### Arquivos criados
 
 - `docs/auxiliar-administrativo-trindade-2026-plano.md`;
 - `docs/auxiliar-administrativo-trindade-2026-matriz.md`;
-- `content/auxiliar-administrativo-trindade-2026/plan.json`.
+- `content/auxiliar-administrativo-trindade-2026/plan.json`;
+- `docs/auxiliar-administrativo-trindade-2026-corpus-igeduc.md`.
 
 ### Estado editorial
 
@@ -113,7 +117,7 @@ Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/20
 - questões produzidas: **0**;
 - questões validadas: **0/1.000**;
 - aulas concluídas: **0/59 unidades planejadas**;
-- corpus IGEDUC documentado: **pendente**;
+- corpus IGEDUC documentado: **inicial — 3 provas de Auxiliar Administrativo, 190 questões e 3 gabaritos; expansão ainda pendente**;
 - inventário global do acervo: **pendente**;
 - manifesto v3 final: **pendente**;
 - migration: **não executada**;
@@ -219,7 +223,7 @@ No documento fornecido:
 - requisito: Ensino Médio completo no momento da posse;
 - jornada: 30 horas semanais;
 - remuneração indicada: R$ 1.621,00;
-- vagas: 20 ampla concorrência + 1 PCD = 21;
+- vagas, após a primeira retificação incorporada ao edital atualizado em 17/09/2026: 19 ampla concorrência + 2 PCD = 21;
 - eliminação: pontuação total inferior a 50 pontos ou nota zero em qualquer disciplina;
 - a prova pode usar textos, gráficos, imagens e situações-problema.
 
@@ -404,7 +408,7 @@ Atualize este quadro somente com evidência:
 | Escopo e proteção | Concluído |
 | Branch isolada | Concluído |
 | Matriz do edital | Concluído |
-| Retificações e corpus IGEDUC | Pendente |
+| Retificações e corpus IGEDUC | Em andamento — edital atualizado de 17/09/2026 conferido; matriz 59/59 preservada; 3 provas/190 questões e 3 gabaritos documentados |
 | Inventário global | Pendente |
 | Dossiê e alocação final | Pendente |
 | Aulas | 0/59 |
