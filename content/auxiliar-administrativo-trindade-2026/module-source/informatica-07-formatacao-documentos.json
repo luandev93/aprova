@@ -1,0 +1,671 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic_key": "AUX-INF-07",
+    "topic": "Formatação de documentos",
+    "position": 7,
+    "source_section": "Edital Trindade/PE 2026 — Informática",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 12,
+    "produced_in_this_file": 12
+  },
+  "lesson": {
+    "title": "Aula 07 — Formatação de documentos",
+    "objective": "Aplicar formatação de caracteres, parágrafos e páginas no Word com consistência, utilizando alinhamento, recuos, espaçamento, margens, cabeçalhos, listas e estilos.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 07 — Formatação de documentos\n\n## 1. Formatação de caractere\nAltera a aparência do texto selecionado:\n- fonte;\n- tamanho;\n- negrito;\n- itálico;\n- sublinhado;\n- cor.\n\n## 2. Alinhamento\nPrincipais opções:\n- esquerda;\n- centro;\n- direita;\n- justificado.\n\n## 3. Recuos\nRecuos deslocam o parágrafo em relação às margens. O recuo de primeira linha afeta apenas o início do parágrafo.\n\n## 4. Espaçamento\nHá diferença entre:\n- espaçamento entre linhas;\n- espaçamento antes/depois de parágrafos.\n\nEvite simular espaçamento com vários Enters.\n\n## 5. Margens\nMargens controlam o espaço entre conteúdo e bordas da página.\n\n## 6. Cabeçalho e rodapé\nÁreas que podem repetir conteúdo nas páginas. O Word permite configurações como **Primeira Página Diferente**.\n\n## 7. Listas\n- marcadores: itens sem ordem obrigatória;\n- numeração: etapas ou sequência.\n\n## 8. Estilos\nEstilos aplicam conjuntos reutilizáveis de formatação. São úteis para títulos e documentos longos porque melhoram consistência e manutenção.\n\n## 9. Zoom não é formatação\nZoom altera apenas a visualização; não muda o tamanho real da fonte no documento.\n\n## 10. Estratégia de prova\nAssocie cada necessidade ao nível correto:\n- caractere;\n- parágrafo;\n- página;\n- estrutura repetitiva.",
+    "primary_sources": [
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/format-your-word-document",
+        "scope": "Formatação geral"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/training/change-margins",
+        "scope": "Margens"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/change-the-line-spacing-in-word",
+        "scope": "Espaçamento"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/edit-your-existing-headers-and-footers-in-word",
+        "scope": "Cabeçalho e rodapé"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/word/customize-or-create-new-styles",
+        "scope": "Estilos"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 12,
+      "current_batch": 12,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-INF-FMT-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "alinhamento",
+        "statement": "Um título deve ficar centralizado na página, mantendo-se na mesma linha. Qual formatação atende diretamente ao objetivo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Alinhamento à esquerda.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Alinhamento centralizado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Recuo de primeira linha.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Justificação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Quebra de página.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Centralizar altera o alinhamento horizontal do parágrafo. Recuo, justificação e quebra de página atendem a finalidades diferentes.",
+        "topic_tags": [
+          "Formatação de documentos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — Word em situação funcional",
+          "Belo Jardim/PE 2023 Q85 — Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FMT-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "margens",
+        "statement": "Um servidor precisa aumentar o espaço em branco entre o texto e as bordas da página. Qual configuração deve ajustar?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Margens.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Comentários.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Contagem de Palavras.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Área de Transferência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Localizar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Margens definem a distância entre o conteúdo e as bordas da página. As demais opções não alteram a área útil da página.",
+        "topic_tags": [
+          "Formatação de documentos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — Word em situação funcional",
+          "Belo Jardim/PE 2023 Q85 — Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/change-margins"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FMT-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "cabeçalho",
+        "statement": "O setor quer repetir automaticamente o nome do órgão no topo das páginas de um documento. O recurso apropriado é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Nota de rodapé.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Comentário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Cabeçalho.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Legenda.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Quebra de seção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cabeçalho é a área destinada a conteúdo repetido na parte superior das páginas. Rodapé cumpre função equivalente na parte inferior.",
+        "topic_tags": [
+          "Formatação de documentos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — Word em situação funcional",
+          "Belo Jardim/PE 2023 Q85 — Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/edit-your-existing-headers-and-footers-in-word"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FMT-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "espaçamento",
+        "statement": "Um texto está com linhas muito próximas, mas o setor não quer inserir linhas em branco manualmente. Qual ajuste é apropriado?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Alterar o espaçamento entre linhas do parágrafo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Inserir uma quebra de página após cada linha.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Aumentar o zoom de exibição.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Converter o texto em imagem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Adicionar comentários entre as linhas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O espaçamento entre linhas controla o espaço vertical entre linhas do parágrafo. Zoom altera apenas visualização, não a formatação do documento.",
+        "topic_tags": [
+          "Formatação de documentos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — Word em situação funcional",
+          "Belo Jardim/PE 2023 Q85 — Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/change-the-line-spacing-in-word"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FMT-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "espaçamento entre parágrafos",
+        "statement": "Para aumentar a distância entre parágrafos sem pressionar Enter várias vezes, deve-se preferir:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "duplicar as linhas vazias manualmente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar o espaçamento Antes/Depois do parágrafo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "inserir comentários vazios.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aumentar o zoom.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "usar Localizar e Substituir para inserir espaços em todas as palavras.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "As opções Antes e Depois do parágrafo controlam o espaçamento entre blocos de texto sem recorrer a parágrafos vazios.",
+        "topic_tags": [
+          "Formatação de documentos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — Word em situação funcional",
+          "Belo Jardim/PE 2023 Q85 — Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/change-the-line-spacing-in-word"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FMT-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "estilos",
+        "statement": "Um documento de 40 páginas tem diversos títulos com o mesmo padrão. A chefia quer alterar fonte e espaçamento de todos esses títulos de modo consistente. Qual abordagem é mais eficiente?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Editar manualmente cada título e confiar em inspeção visual.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Aplicar um Estilo aos títulos e modificar a definição desse Estilo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Transformar os títulos em comentários.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Salvar cada título em um arquivo separado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Usar somente zoom.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Estilos permitem aplicar um conjunto consistente de formatação e depois ajustar sua definição de forma centralizada.",
+        "topic_tags": [
+          "Formatação de documentos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — Word em situação funcional",
+          "Belo Jardim/PE 2023 Q85 — Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/customize-or-create-new-styles"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FMT-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "listas",
+        "statement": "Uma instrução contém etapas que devem ser executadas em sequência. Qual recurso de formatação comunica melhor a ordem?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Lista numerada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Lista com marcadores sem ordem.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Marca d’água.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Cabeçalho.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Tabela de conteúdo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Numeração é apropriada quando a ordem dos itens é relevante. Marcadores atendem melhor a listas sem sequência obrigatória.",
+        "topic_tags": [
+          "Formatação de documentos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — Word em situação funcional",
+          "Belo Jardim/PE 2023 Q85 — Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FMT-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Sobre formatação de parágrafos, analise:\nI. Alinhamento justificado distribui o texto entre as margens esquerda e direita do parágrafo.\nII. Recuo de primeira linha pode deslocar apenas o início da primeira linha em relação às demais.\nIII. Alterar o zoom modifica permanentemente o tamanho da fonte no arquivo.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas III está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II descrevem recursos de parágrafo. III é falsa: zoom afeta a visualização, não o tamanho efetivo da fonte gravada no documento.",
+        "topic_tags": [
+          "Formatação de documentos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — Word em situação funcional",
+          "Belo Jardim/PE 2023 Q85 — Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FMT-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "primeira página diferente",
+        "statement": "Um documento deve ter cabeçalho nas páginas internas, mas não na capa. Qual recurso do Word atende diretamente a essa necessidade?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Primeira Página Diferente nas opções de cabeçalho/rodapé.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Transformar a capa em comentário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apagar manualmente o cabeçalho da capa após cada edição.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Ocultar o texto com cor branca.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Salvar a capa como planilha.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A opção Primeira Página Diferente permite tratar o cabeçalho/rodapé da primeira página separadamente, evitando soluções manuais frágeis.",
+        "topic_tags": [
+          "Formatação de documentos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — Word em situação funcional",
+          "Belo Jardim/PE 2023 Q85 — Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/edit-your-existing-headers-and-footers-in-word"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FMT-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um relatório precisa de margens específicas, títulos padronizados e espaçamento de 1,5 entre linhas. Qual combinação de recursos é a mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Comentários + Localizar + Zoom.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Margens de página + Estilos + Espaçamento entre linhas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Área de Transferência + Quebra de Página + Histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Marca d’água + Anexo + Cco.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Filtro + Classificação + Cabeçalho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cada requisito corresponde a um recurso próprio: margens controlam a área útil da página, estilos padronizam títulos e espaçamento controla a distância vertical entre linhas.",
+        "topic_tags": [
+          "Formatação de documentos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — Word em situação funcional",
+          "Belo Jardim/PE 2023 Q85 — Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/training/change-margins",
+          "https://support.microsoft.com/pt-br/word/customize-or-create-new-styles",
+          "https://support.microsoft.com/pt-br/word/change-the-line-spacing-in-word"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FMT-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "distinção de recursos",
+        "statement": "Um servidor deseja destacar visualmente uma frase em negrito sem alterar sua posição, margens ou estrutura de parágrafo. Qual ação é mais direta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Aplicar negrito ao texto selecionado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Aumentar a margem esquerda do documento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Inserir quebra de seção.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Alterar o espaçamento antes do parágrafo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Converter a frase em cabeçalho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Negrito é uma formatação de caractere. Margens, quebras e espaçamentos atuam sobre a página ou o parágrafo e não são a solução direta.",
+        "topic_tags": [
+          "Formatação de documentos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — Word em situação funcional",
+          "Belo Jardim/PE 2023 Q85 — Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/format-your-word-document"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-INF-FMT-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "coerência de formatação",
+        "statement": "Em um documento longo, títulos visualmente idênticos foram formatados manualmente, um a um. O problema é que pequenas diferenças surgiram entre eles. Qual medida melhora a consistência e a manutenção futura?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Manter a edição manual e aumentar o zoom para comparar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Aplicar comentários nos títulos divergentes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Substituir os títulos por imagens.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Associar os títulos a um mesmo Estilo e ajustar o estilo quando necessário.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Usar apenas espaços e tabulações para igualar a aparência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Estilos reduzem variações acidentais e permitem manutenção centralizada. Espaços/tabulações e formatação manual tendem a aumentar inconsistências.",
+        "topic_tags": [
+          "Formatação de documentos"
+        ],
+        "inspiration_refs": [
+          "Parnamirim/PE 2025 — Word em situação funcional",
+          "Belo Jardim/PE 2023 Q85 — Word"
+        ],
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/word/customize-or-create-new-styles"
+        ]
+      }
+    ]
+  }
+}
