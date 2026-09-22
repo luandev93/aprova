@@ -1,0 +1,171 @@
+# Auxiliar Administrativo — corpus IGEDUC e calibração editorial
+
+Atualizado: 2026-09-22.
+Escopo: evidência documental para o curso Auxiliar Administrativo — Trindade/PE 2026.
+Regra: este arquivo registra padrões e referências. Não autoriza cópia literal de questões anteriores. As questões APROVA devem ser originais, mantendo proximidade de estrutura, demanda cognitiva, extensão, tipo de distrator e linguagem da banca, sem reproduzir enunciados, alternativas ou combinações distintivas.
+
+## 1. Edital vigente de Trindade/PE
+
+Fonte oficial do concurso:
+- https://www.igeduc.org.br/informacoes/188/
+- edital consolidado/atualizado em 17/09/2026:
+  https://anexos-r2.selecao.net.br/uploads/797/concursos/188/anexos/0aa1efe6-8b4e-495d-90fb-2d1c84cac03f.pdf
+
+Constatações verificadas em 22/09/2026:
+- a primeira retificação, incorporada ao edital atualizado em 17/09/2026, alterou entre outros pontos o quantitativo por modalidade de Auxiliar Administrativo;
+- Auxiliar Administrativo permanece com 21 vagas no total, agora 19 AC + 2 PCD, 30 horas semanais e remuneração indicada de R$ 1.621,00;
+- requisito: Ensino Médio completo no momento da posse;
+- a matriz do conteúdo programático permanece com 59 tópicos: 9 de Língua Portuguesa, 15 de Informática, 20 de Conhecimentos Profissionais e 15 de Direito Administrativo;
+- portanto, a matriz versionada do curso continua válida quanto aos tópicos. O dado antigo de 20 AC + 1 PCD deve ser tratado como superado.
+
+## 2. Provas de referência fornecidas pelo usuário e confirmadas no IGEDUC
+
+### 2.1 Autarquia Educacional do Belo Jardim/PE — Auxiliar Administrativo — Edital 001/2023
+
+Página oficial:
+- https://igeduc.org.br/informacoes/33/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/33/anexos/331f503aaba3fd2ace1eae902a1d4f5f863562.pdf
+
+Gabarito publicado:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/33/anexos/33f9c3913ec6dd8212b13d9b0fa42a33984842.pdf
+
+Estrutura observada:
+- 100 itens;
+- formato V/F;
+- 80 itens de conhecimentos específicos e 20 de conhecimentos gerais;
+- gabarito: 52 V e 48 F;
+- estilo muito compacto, com uma proposição por item e grande uso de inversão conceitual, absolutizações e troca de finalidade/atributo para formar itens falsos;
+- informática e administração aparecem frequentemente em situação de escritório, mas também há conteúdo fora do edital de Trindade e que não deve ser importado por analogia.
+
+Evidências diretamente aproveitáveis para a matriz de Trindade, por referência de questão:
+- AUX-DA-09: Q2, Q45, Q49 e Q67 — poderes disciplinar/hierárquico e poderes administrativos;
+- AUX-DA-08: Q18 — poder de polícia;
+- AUX-DA-10: Q7 e Q29 — legalidade e impessoalidade;
+- AUX-CP-09: Q4 e bloco de redação oficial Q30/Q31/Q35/Q37;
+- AUX-CP-12: Q15, Q33, Q36, Q40, Q63 e Q76 — reuniões e tomada de decisão;
+- AUX-INF-13: Q17, Q34 e Q60 — impressoras/periféricos;
+- AUX-INF-04: Q27, Q87, Q89 e Q100 — armazenamento, software e hardware;
+- AUX-INF-10: Q84 — Windows;
+- AUX-INF-01/AUX-INF-07: Q85 — operação em editor de texto;
+- AUX-INF-05: Q94 — correio eletrônico;
+- AUX-POR-01: Q83 — acentuação;
+- AUX-POR-07: Q91 — crase;
+- AUX-POR-08: Q95 e Q97 — ortografia/hífen;
+- AUX-POR-09: Q96 — pontuação.
+
+Nota de adaptação: o curso de Trindade exige exatamente cinco alternativas A–E. Assim, a lógica curta de julgamento do Belo Jardim pode inspirar alternativas e assertivas, mas não será reproduzida como V/F no manifesto final.
+
+### 2.2 Câmara de Vereadores de Parnamirim/PE — Auxiliar Administrativo — Edital 001/2025
+
+Página oficial:
+- https://www.igeduc.org.br/informacoes/54/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/54/anexos/600967f2-a4c8-47b4-87ac-56f16a01848d.pdf
+
+Gabarito definitivo:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/54/anexos/4017a0ca-9f2c-4fe0-a944-818f0a9dc4f3.pdf
+
+Estrutura observada:
+- 40 questões, quatro alternativas no caderno original;
+- gabarito definitivo sem anulações para Auxiliar Administrativo;
+- distribuição do gabarito: A=9, B=8, C=11, D=12;
+- uso recorrente de contexto funcional de servidor, pergunta direta, pequenas situações-problema, assertivas I/II/III e sequências V/F convertidas em alternativa;
+- bloco textual servindo a várias questões também aparece.
+
+Evidências de maior aderência à matriz de Trindade:
+- AUX-POR-05/AUX-POR-06: Q6 e Q8 — concordância;
+- AUX-POR-04: Q9 — coesão por retomada pronominal;
+- AUX-INF-09: Q11 e Q14 — firewall e senha/segurança;
+- AUX-INF-01/AUX-INF-07: Q12 e Q17 — Word em situação administrativa;
+- AUX-INF-15: Q13 — indício de malware;
+- AUX-INF-12: Q15 e Q19 — atalhos;
+- AUX-INF-06: Q16 e Q18 — gráficos e classificação no Excel;
+- AUX-INF-03: Q20 — backup incremental;
+- AUX-DA-10: Q21 a Q23 — princípios da Administração;
+- AUX-CP-01: Q30 — atendimento ao público.
+Questões de legislação municipal específica de Parnamirim não são transportáveis para Trindade.
+
+### 2.3 Autarquia do Ensino Superior de Garanhuns — AESGA — Auxiliar Administrativo — Edital 001/2025
+
+Página oficial:
+- https://igeduc.org.br/informacoes/106/
+
+Caderno oficial:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/106/anexos/5e321541-4e90-4387-9cef-0551f341f818.pdf
+
+Gabarito definitivo, atualizado em 15/12/2025:
+- https://anexos.cdn.selecao.net.br/uploads/797/concursos/106/anexos/2af56178-07e4-4897-a4ea-13f63e3ee3c6.pdf
+
+Estrutura observada:
+- 50 questões, quatro alternativas no caderno original;
+- Q17, Q19 e Q31 foram anuladas no gabarito definitivo;
+- entre as 47 respostas válidas: A=12, B=10, C=19, D=6;
+- forte presença de enunciado contextualizado, assertivas numeradas, associação de colunas, sequência V/F em alternativas e cobrança literal/aplicada de dispositivos legais;
+- nos blocos jurídicos, a banca alterna definição, caso concreto e seleção de combinação de assertivas.
+
+Evidências de maior aderência à matriz de Trindade:
+- AUX-POR-09: Q1 — pontuação;
+- AUX-POR-05: Q5 — concordância nominal;
+- AUX-POR-07: Q7 — crase;
+- AUX-POR-08: Q8 — ortografia/hífen;
+- AUX-DA-09: Q21 — poderes administrativos;
+- AUX-DA-02: Q22 — atributos dos atos administrativos;
+- AUX-DA-04: Q24 e Q25 — controle interno e legislativo;
+- AUX-DA-07: Q27, Q28, Q30, Q31 e Q32 — Lei 14.133/2021/licitações;
+- AUX-DA-05: Q29 e parte do bloco de contratos — contratos administrativos;
+- AUX-DA-10: Q33, Q35 e Q40 — princípios/atuação administrativa;
+- AUX-DA-13: Q36 — sanção com garantia procedimental;
+- AUX-CP-01/AUX-CP-03: Q41 — atendimento/protocolo em ambiente público.
+Os itens baseados no estatuto estadual de Pernambuco e na legislação própria da AESGA não devem ser transferidos ao conteúdo de Trindade quando não coincidirem com o edital.
+
+## 3. Perfil editorial consolidado para questões originais APROVA
+
+A amostra de três cadernos revela variação real de formato ao longo do tempo. Para aproximar a experiência da IGEDUC sem copiar:
+1. privilegiar enunciado claro e relativamente curto, mas usar casos de trabalho quando o tópico permitir;
+2. alternar pergunta direta, caso concreto, assertivas I–IV, associação e sequência V/F apresentada como alternativa;
+3. construir distratores por troca de competência, finalidade, etapa, exceção, atributo, prazo ou comando semelhante;
+4. usar linguagem institucional e situações de protocolo, arquivo, atendimento, documentos, sistemas, planilhas e tramitação nos tópicos profissionais;
+5. em Direito Administrativo, combinar literalidade legal com aplicação em caso concreto;
+6. evitar transformar dificuldade em texto confuso;
+7. não copiar nomes, números, frases, sequência de distratores ou mesma pegadinha de questão oficial;
+8. manter cinco alternativas A–E e uma única correta, por contrato do APROVA/edital de Trindade;
+9. não reproduzir o viés de gabarito das provas históricas. O banco final continua com alvo editorial de aproximadamente 18%–22% por letra;
+10. questão inspirada continua classificada como INEDITA_APROVA_VALIDADA após aprovação editorial; a prova inspiradora fica registrada neste dossiê/controle de evidência, não como falsa transcrição oficial.
+
+## 4. Fontes primárias para Direito Administrativo
+
+Fontes normativas de referência:
+- Constituição Federal compilada — especialmente arts. 37 e 70–75:
+  https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm
+- Lei nº 8.429/1992, texto compilado:
+  https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm
+- Lei nº 14.133/2021:
+  https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm
+- Lei nº 9.784/1999:
+  https://www.planalto.gov.br/ccivil_03/leis/l9784.htm
+
+Regra editorial: quando a resposta depender do texto legal, conferir a redação vigente na fonte oficial na data de fechamento do lote. Tópicos doutrinários que não se esgotam em uma única lei devem usar legislação como base primária e doutrina apenas como apoio, sem inventar regra legal.
+
+## 5. Fontes primárias/autorais para Informática
+
+Referências de produto e operação devem privilegiar documentação oficial do fabricante, em especial:
+- Microsoft Support para Windows, Explorador de Arquivos, atalhos, Word, Excel, PowerPoint e OneDrive;
+- Microsoft Support — atalhos do Windows:
+  https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows
+- Microsoft Support — salvar/backup/recuperar arquivos no Office:
+  https://support.microsoft.com/pt-br/office/collab-files/save-back-up-and-recover-a-file-in-microsoft-office
+
+Regra editorial: explicitar o ambiente quando o comportamento variar por versão/aplicativo. Não cobrar atalhos ou menus como universais quando a própria documentação indicar variação por aplicativo/versão.
+
+## 6. Estado do corpus
+
+- provas de Auxiliar Administrativo analisadas: 3;
+- questões históricas lidas: 190;
+- gabaritos definitivos/publicados conferidos: 3;
+- matriz vigente de Trindade reconferida: 59/59 tópicos;
+- corpus suficiente para iniciar amostra de calibração: SIM;
+- corpus suficiente para afirmar frequência estatística completa da IGEDUC em todos os 59 tópicos: NÃO;
+- próximas ampliações: localizar mais provas IGEDUC de Assistente/Agente/Auxiliar de Administração de nível médio para preencher lacunas de Conhecimentos Profissionais e tópicos jurídicos ainda sem incidência direta nas três provas.
