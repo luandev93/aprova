@@ -43,8 +43,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Processador, memória RAM e SSD.",
-            "is_correct": true
+            "body": "Linux, mouse e impressora.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -67,8 +67,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Linux, mouse e impressora.",
-            "is_correct": false
+            "body": "Processador, memória RAM e SSD.",
+            "is_correct": true
           }
         ],
         "explanation": "Hardware corresponde aos componentes físicos do sistema. Processador, RAM e SSD são componentes físicos; Windows, Linux, Word, Excel e navegadores são softwares.",
@@ -151,8 +151,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "A RAM é memória de trabalho volátil; SSD e HDD armazenam dados de forma não volátil.",
-            "is_correct": true
+            "body": "SSD e HDD existem apenas para aumentar a velocidade da internet.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -163,8 +163,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "SSD e HDD existem apenas para aumentar a velocidade da internet.",
-            "is_correct": false
+            "body": "A RAM é memória de trabalho volátil; SSD e HDD armazenam dados de forma não volátil.",
+            "is_correct": true
           }
         ],
         "explanation": "A RAM é usada como memória de trabalho e é volátil; SSD e HDD mantêm dados mesmo sem alimentação. A principal armadilha é confundir memória de trabalho com armazenamento.",
