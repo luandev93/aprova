@@ -1,0 +1,1268 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Direito Administrativo",
+    "topic_key": "AUX-DA-10",
+    "topic": "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)",
+    "position": 10,
+    "source_section": "Edital Trindade/PE 2026 — Direito Administrativo",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 24,
+    "produced_in_this_file": 24
+  },
+  "lesson": {
+    "title": "Aula 10 — Princípios da Administração Pública",
+    "objective": "Aplicar os princípios constitucionais do art. 37 e princípios processuais administrativos a situações concretas, reconhecendo harmonização e limites.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 10 — Princípios da Administração Pública\n\n## 1. LIMPE\nLegalidade, impessoalidade, moralidade, publicidade e eficiência.\n\n## 2. Legalidade\nA Administração atua conforme competência e fundamento jurídico.\n\n## 3. Impessoalidade\nCritérios objetivos, finalidade pública e vedação à promoção pessoal.\n\n## 4. Moralidade\nProbidade, lealdade e padrões éticos juridicamente exigíveis.\n\n## 5. Publicidade\nTransparência e controle, respeitados sigilos legítimos.\n\n## 6. Eficiência\nQualidade, resultado e uso adequado de recursos, sempre dentro da lei.\n\n## 7. Lei 9.784/1999\nNo âmbito federal, também aparecem finalidade, motivação, razoabilidade, proporcionalidade, segurança jurídica e interesse público.\n\n## 8. Harmonização\nNenhum princípio autoriza ignorar automaticamente os demais.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+        "scope": "Constituição Federal — art. 37"
+      },
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+        "scope": "Lei 9.784/1999 — art. 2º"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 24,
+      "current_batch": 24,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "answer_order_randomized": true,
+      "anti_pattern_gate": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-DA-PRIN-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "LIMPE",
+        "statement": "O caput do art. 37 da Constituição menciona expressamente os princípios de:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "legalidade, pessoalidade, conveniência, sigilo e lucro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "publicidade, livre iniciativa, propriedade, eficiência e autonomia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "hierarquia, disciplina, autotutela, segurança e eficiência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "legalidade, oralidade, gratuidade, especialidade e eficiência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "São os cinco princípios expressos do art. 37 caput.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "legalidade",
+        "statement": "Para a Administração, o princípio da legalidade significa que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a atuação deve encontrar fundamento e limites no ordenamento jurídico.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a conveniência pessoal substitui a lei.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ato ilegal torna-se válido se for eficiente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "normas internas podem contrariar lei.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o agente pode fazer tudo que a lei não proíba, como regra absoluta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A atuação administrativa é vinculada à ordem jurídica.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "impessoalidade",
+        "statement": "É compatível com impessoalidade:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "favorecer conhecido sem critério.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "identificar serviço público pelo nome do gestor como propaganda.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "usar campanha pública para exaltar autoridade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "selecionar usuários por afinidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "adotar critérios objetivos e evitar promoção pessoal de agentes em atos e publicidade oficial.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Impessoalidade dirige a atuação ao interesse público e veda promoção pessoal.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "moralidade",
+        "statement": "Moralidade administrativa exige:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "preferência política na prestação do serviço.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "vantagem pessoal se não houver proibição expressa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "conduta ética, leal e proba, além da mera aparência de legalidade.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "sigilo de todos os atos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "somente cumprimento literal de qualquer ordem.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Moralidade integra o controle jurídico da atuação administrativa.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "publicidade",
+        "statement": "Publicidade administrativa busca:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "eliminar proteção de informações restritas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "divulgar todo dado pessoal sem limite.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "substituir a validade de ato ilegal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "promover autoridades.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dar transparência aos atos e permitir conhecimento e controle, ressalvadas hipóteses legítimas de sigilo.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Publicidade não é absoluta e convive com sigilos constitucionalmente legítimos.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "eficiência",
+        "statement": "Eficiência relaciona-se a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "eliminar controles.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "agir rapidamente mesmo contra a lei.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "privilegiar quantidade sem qualidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "buscar bons resultados com adequada utilização de recursos e qualidade na prestação administrativa.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "reduzir custo a qualquer preço.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Eficiência deve ser conciliada com legalidade e demais princípios.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "promoção pessoal",
+        "statement": "Campanha institucional informa obra pública e destaca em tamanho predominante nome e imagem do prefeito. O principal risco é violação da:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "livre concorrência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "impessoalidade, pela promoção pessoal em publicidade oficial.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "autonomia municipal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "legalidade penal necessariamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "hierarquia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Publicidade oficial não deve converter-se em propaganda pessoal.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "sigilo",
+        "statement": "Processo contém dado protegido por lei. Aplicar publicidade corretamente significa:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar o dado protegido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "permitir acesso apenas por preferência do servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "divulgar o que for público e preservar o conteúdo legitimamente protegido.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "manter todo processo secreto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "publicar tudo sem exceção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Transparência deve respeitar hipóteses legais de restrição.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "eficiência x legalidade",
+        "statement": "Procedimento legal parece mais lento que alternativa informal. O servidor deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "descumprir a regra se economizar tempo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "substituir o processo por acordo verbal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "criar atalho secreto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "buscar eficiência dentro do procedimento e propor melhoria regular, sem ignorar exigência legal.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "deixar de registrar etapas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Eficiência não autoriza ilegalidade.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "moralidade e conflito",
+        "statement": "Servidor participa de decisão que favorece empresa de familiar próximo, sem declarar conflito. Mesmo que tente cumprir formalidades, a situação exige análise de:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "impessoalidade, moralidade e regras específicas de impedimento ou conflito.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "exclusivamente hierarquia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente publicidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "nenhum princípio, porque houve formalidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apenas eficiência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Formalidade não elimina conflito com deveres éticos e impessoais.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "motivação",
+        "statement": "Embora não esteja no LIMPE, a Lei 9.784/1999 também menciona expressamente:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "motivação, razoabilidade, proporcionalidade, segurança jurídica e interesse público, entre outros.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apenas lucro e competitividade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "sigilo e pessoalidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "soberania e cidadania como critérios processuais exclusivos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "autonomia privada absoluta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 2º da Lei 9.784 enumera princípios adicionais do processo administrativo federal.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "proporcionalidade",
+        "statement": "Impor restrição muito superior ao necessário para atingir a finalidade pública pode violar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "exclusivamente especialidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "razoabilidade e proporcionalidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente publicidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "princípio da livre iniciativa administrativa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apenas hierarquia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 9.784 veda obrigações, restrições e sanções superiores ao necessário.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "segurança jurídica",
+        "statement": "Segurança jurídica busca, entre outros objetivos:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "garantir direito adquirido a qualquer expectativa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "estabilidade, previsibilidade e proteção da confiança legítima dentro do ordenamento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "convalidar todo ato ilegal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "afastar controle judicial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "impedir qualquer mudança administrativa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Segurança jurídica não congela a Administração, mas limita mudanças arbitrárias.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "finalidade",
+        "statement": "A autoridade usa competência legal para finalidade pessoal. O ato pode violar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "exclusivamente economicidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "finalidade, impessoalidade e moralidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "nenhum princípio se a forma estiver correta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "somente eficiência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apenas publicidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Competência deve ser exercida para o fim público previsto.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "publicidade x eficácia",
+        "statement": "A falta de publicação exigida por lei pode:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "tornar todo ato inexistente em qualquer situação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ser irrelevante sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "comprometer a eficácia ou regularidade do ato, conforme o regime jurídico aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "converter ato ilegal em legal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ser suprida por conversa privada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Os efeitos dependem do tipo de ato e da exigência normativa.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "objetividade",
+        "statement": "Critério de atendimento criado para favorecer grupos por amizade pessoal viola principalmente:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "moralidade privada sem efeito jurídico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "autotutela exclusivamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "eficiência apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "impessoalidade e igualdade no tratamento administrativo.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "publicidade apenas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Critério pessoal é incompatível com tratamento objetivo.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "princípios em tensão",
+        "statement": "Uma medida muito eficiente operacionalmente expõe dados pessoais protegidos sem necessidade. A avaliação correta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "princípios nunca precisam ser harmonizados.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "eficiência sempre vence.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "publicidade elimina proteção de dados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "resultado positivo torna a medida legal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "eficiência não prevalece automaticamente; a medida deve ser compatibilizada com legalidade, finalidade, necessidade e proteção de direitos.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Princípios atuam conjuntamente, não em hierarquia automática.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "formalidade excessiva",
+        "statement": "Setor exige documento sem previsão e sem utilidade, atrasando direito do administrado. A Lei 9.784 orienta:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "adoção de formas simples suficientes para segurança e respeito aos direitos, evitando exigências desnecessárias.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "recusa automática.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "máximo formalismo em qualquer caso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "proibição de formulários padronizados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "exigência de qualquer documento desejado pelo servidor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 2º valoriza adequação entre meios e fins e formas simples.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "nova interpretação",
+        "statement": "No processo administrativo federal, nova interpretação administrativa:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "dispensa motivação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "nunca pode ser adotada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "não deve ser aplicada retroativamente para prejudicar situações passadas, conforme o critério legal.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substitui a lei.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "sempre retroage.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 9.784 veda aplicação retroativa de nova interpretação.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "publicidade institucional",
+        "statement": "Publicidade de programa público contém informação correta, mas usa símbolos e slogans associados à promoção pessoal da autoridade. Isso pode violar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente eficiência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "nenhum princípio.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "princípio da supremacia militar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "impessoalidade, ainda que o conteúdo informativo seja verdadeiro.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apenas legalidade tributária.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A vedação à promoção pessoal é autônoma em relação à veracidade da informação.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "moralidade e legalidade",
+        "statement": "É possível que determinada conduta seja formalmente compatível com regra específica, mas ainda demande controle por moralidade?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Sim, mas apenas no setor privado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Não, moralidade é apenas conselho sem valor jurídico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Sim, porque moralidade é princípio constitucional autônomo e juridicamente relevante.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Não, legalidade elimina todos os demais princípios.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Somente se houver crime.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Moralidade integra o regime constitucional da Administração.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "eficiência sistêmica",
+        "statement": "Reduzir tempo médio de atendimento à custa de aumento expressivo de erros e retrabalho:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "sempre prova eficiência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "elimina necessidade de controle.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "é irrelevante se o tempo caiu.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "pode contrariar eficiência, porque o princípio envolve qualidade e resultado, não apenas velocidade.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "cumpre o princípio automaticamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Indicador isolado não resume eficiência administrativa.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Publicidade admite restrições legais de sigilo.\nII. Eficiência autoriza afastar exigência legal inconveniente.\nIII. Impessoalidade veda promoção pessoal em publicidade oficial.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretas. II é falsa.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRIN-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Órgão adota procedimento mais rápido, sem base legal, favorece grupo específico e omite o ato do público. Há potencial violação conjunta de:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente moralidade privada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "legalidade, impessoalidade e publicidade, sem que a alegação de eficiência sane os vícios.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apenas publicidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "nenhum princípio se houver economia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apenas eficiência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Eficiência não convalida violações aos demais princípios.",
+        "topic_tags": [
+          "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)"
+        ],
+        "inspiration_refs": [
+          "Belo Jardim/PE 2023 Q7/Q29; Parnamirim/PE 2025 Q21-Q23; AESGA Garanhuns/PE 2025 Q33/Q35/Q40 — princípios administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      }
+    ]
+  }
+}
