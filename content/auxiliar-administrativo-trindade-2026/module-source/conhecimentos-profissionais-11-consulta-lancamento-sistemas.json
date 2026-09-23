@@ -54,26 +54,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "informar uma etapa provável.",
+            "body": "alterar o cadastro antes de consultar.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar o cadastro antes de consultar.",
+            "body": "informar uma etapa provável.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "consultar o registro correspondente e confirmar as informações disponíveis no sistema.",
-            "is_correct": true
+            "body": "consultar registro de outro interessado.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "consultar registro de outro interessado.",
-            "is_correct": false
+            "body": "consultar o registro correspondente e confirmar as informações disponíveis no sistema.",
+            "is_correct": true
           }
         ],
         "explanation": "Consulta deve preceder a comunicação quando a resposta depende do sistema.",
@@ -105,25 +105,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "usar quantidade estimada.",
+            "body": "lançar quantidade contratada mesmo que a entrega seja menor.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "arredondar sem regra.",
+            "body": "copiar valor de entrada anterior.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "copiar valor de entrada anterior.",
+            "body": "usar quantidade estimada.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "lançar quantidade contratada mesmo que a entrega seja menor.",
+            "body": "arredondar sem regra.",
             "is_correct": false
           }
         ],
@@ -150,32 +150,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "preencher com “0” sempre.",
+            "body": "alterar a regra do sistema.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "copiar dado de outro registro.",
-            "is_correct": false
+            "body": "tratar a pendência segundo o fluxo, sem inventar dado para concluir o lançamento.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar qualquer data.",
+            "body": "copiar dado de outro registro.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar a regra do sistema.",
+            "body": "preencher com “0” sempre.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "tratar a pendência segundo o fluxo, sem inventar dado para concluir o lançamento.",
-            "is_correct": true
+            "body": "usar qualquer data.",
+            "is_correct": false
           }
         ],
         "explanation": "Validações não devem ser contornadas com informação fictícia.",
@@ -207,8 +207,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "identificador único ou combinação confiável de dados prevista pelo sistema.",
-            "is_correct": true
+            "body": "data de acesso ao sistema.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -219,14 +219,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "data de acesso ao sistema.",
+            "body": "nome do computador.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "nome do computador.",
-            "is_correct": false
+            "body": "identificador único ou combinação confiável de dados prevista pelo sistema.",
+            "is_correct": true
           }
         ],
         "explanation": "Identificadores únicos reduzem ambiguidade.",
@@ -252,13 +252,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "fechar a tela sem conferir.",
+            "body": "alterar outro registro.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "repetir o lançamento várias vezes.",
+            "body": "fechar a tela sem conferir.",
             "is_correct": false
           },
           {
@@ -276,7 +276,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "alterar outro registro.",
+            "body": "repetir o lançamento várias vezes.",
             "is_correct": false
           }
         ],
@@ -360,8 +360,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "corrigir pelo mecanismo autorizado, preservando histórico quando o sistema exigir.",
-            "is_correct": true
+            "body": "ignorar porque já foi salvo.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -372,14 +372,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar porque já foi salvo.",
+            "body": "alterar o documento físico para combinar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o documento físico para combinar.",
-            "is_correct": false
+            "body": "corrigir pelo mecanismo autorizado, preservando histórico quando o sistema exigir.",
+            "is_correct": true
           }
         ],
         "explanation": "Erro de lançamento deve ser corrigido de forma rastreável.",
@@ -405,8 +405,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "consultar aleatoriamente.",
-            "is_correct": false
+            "body": "combinar os filtros correspondentes e validar o resultado antes de agir.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -423,8 +423,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "combinar os filtros correspondentes e validar o resultado antes de agir.",
-            "is_correct": true
+            "body": "consultar aleatoriamente.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -456,14 +456,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "verificar identificadores, data/hora e conteúdo para confirmar duplicidade e seguir o procedimento de correção.",
-            "is_correct": true
+            "body": "alterar um valor para diferenciá-los.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar o primeiro automaticamente.",
-            "is_correct": false
+            "body": "verificar identificadores, data/hora e conteúdo para confirmar duplicidade e seguir o procedimento de correção.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -480,7 +480,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "alterar um valor para diferenciá-los.",
+            "body": "apagar o primeiro automaticamente.",
             "is_correct": false
           }
         ],
@@ -513,8 +513,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "usar outro usuário.",
-            "is_correct": false
+            "body": "ler a mensagem, revisar os dados e corrigir a causa legítima em vez de tentar burlar a validação.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -525,14 +525,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "preencher dados fictícios.",
+            "body": "usar outro usuário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ler a mensagem, revisar os dados e corrigir a causa legítima em vez de tentar burlar a validação.",
-            "is_correct": true
+            "body": "preencher dados fictícios.",
+            "is_correct": false
           }
         ],
         "explanation": "Mensagens de validação devem ser tratadas como indicação de inconsistência a resolver.",
@@ -558,13 +558,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "consultar por curiosidade.",
+            "body": "usar conta de colega.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "consultar se o terceiro for conhecido.",
+            "body": "consultar por curiosidade.",
             "is_correct": false
           },
           {
@@ -576,14 +576,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "usar conta de colega.",
-            "is_correct": false
+            "body": "não realizar consulta sem finalidade e autorização compatíveis com as regras de acesso.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "não realizar consulta sem finalidade e autorização compatíveis com as regras de acesso.",
-            "is_correct": true
+            "body": "consultar se o terceiro for conhecido.",
+            "is_correct": false
           }
         ],
         "explanation": "Consulta também é operação sobre dados e deve obedecer finalidade e controle de acesso.",
@@ -615,20 +615,20 @@
           {
             "position": 2,
             "label": "B",
-            "body": "remover cabeçalhos aleatoriamente.",
+            "body": "duplicar todas as linhas para segurança.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "duplicar todas as linhas para segurança.",
-            "is_correct": false
+            "body": "validar formato, campos, amostra e regras de duplicidade antes da carga.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "validar formato, campos, amostra e regras de duplicidade antes da carga.",
-            "is_correct": true
+            "body": "remover cabeçalhos aleatoriamente.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -666,25 +666,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar a diferença.",
+            "body": "usar apenas o maior valor.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "investigar filtros, período, critérios e fonte dos dados antes de concluir que o relatório está errado.",
-            "is_correct": true
+            "body": "ignorar a diferença.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "mudar os registros manualmente.",
-            "is_correct": false
+            "body": "investigar filtros, período, critérios e fonte dos dados antes de concluir que o relatório está errado.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar apenas o maior valor.",
+            "body": "mudar os registros manualmente.",
             "is_correct": false
           }
         ],
@@ -711,14 +711,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aceitar sempre, mesmo causando erro.",
+            "body": "ignorar porque horário não importa.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "reportar a inconsistência e seguir o procedimento para correção, sem manipular datas para compensar informalmente.",
-            "is_correct": true
+            "body": "alterar registros antigos em massa.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -729,13 +729,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "alterar registros antigos em massa.",
-            "is_correct": false
+            "body": "reportar a inconsistência e seguir o procedimento para correção, sem manipular datas para compensar informalmente.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar porque horário não importa.",
+            "body": "aceitar sempre, mesmo causando erro.",
             "is_correct": false
           }
         ],
@@ -762,31 +762,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "tratar a falha conforme o procedimento de inconsistência, evitando repetir a operação inteira sem verificar o que já foi gravado.",
-            "is_correct": true
+            "body": "repetir tudo imediatamente.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "repetir tudo imediatamente.",
+            "body": "alterar manualmente o banco.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar qualquer evidência.",
-            "is_correct": false
+            "body": "tratar a falha conforme o procedimento de inconsistência, evitando repetir a operação inteira sem verificar o que já foi gravado.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar novos registros até os totais coincidirem.",
+            "body": "apagar qualquer evidência.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar manualmente o banco.",
+            "body": "criar novos registros até os totais coincidirem.",
             "is_correct": false
           }
         ],
@@ -813,13 +813,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "porque ajudam a reconstruir eventos, acessos e alterações quando corretamente configurados e protegidos.",
-            "is_correct": true
+            "body": "porque substituem todos os documentos.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "porque substituem todos os documentos.",
+            "body": "porque devem ser apagados diariamente.",
             "is_correct": false
           },
           {
@@ -831,13 +831,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "porque dispensam autenticação.",
-            "is_correct": false
+            "body": "porque ajudam a reconstruir eventos, acessos e alterações quando corretamente configurados e protegidos.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "porque devem ser apagados diariamente.",
+            "body": "porque dispensam autenticação.",
             "is_correct": false
           }
         ],
@@ -864,7 +864,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o registro certamente nunca existiu.",
+            "body": "deve-se criar novo registro imediatamente.",
             "is_correct": false
           },
           {
@@ -876,20 +876,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "verificar filtros, grafia, identificador e escopo antes de afirmar que o cadastro não existe.",
-            "is_correct": true
+            "body": "o usuário forneceu informação falsa.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "deve-se criar novo registro imediatamente.",
+            "body": "o registro certamente nunca existiu.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o usuário forneceu informação falsa.",
-            "is_correct": false
+            "body": "verificar filtros, grafia, identificador e escopo antes de afirmar que o cadastro não existe.",
+            "is_correct": true
           }
         ],
         "explanation": "Resultado vazio pode decorrer de filtro ou pesquisa inadequada.",
@@ -915,32 +915,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "forçar gravação sempre.",
-            "is_correct": false
+            "body": "revisar as alterações e usar o mecanismo de resolução previsto, evitando sobrescrever dados sem análise.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar o registro.",
+            "body": "usar a versão mais longa.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "desativar o aviso.",
+            "body": "apagar o registro.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar a versão mais longa.",
+            "body": "forçar gravação sempre.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "revisar as alterações e usar o mecanismo de resolução previsto, evitando sobrescrever dados sem análise.",
-            "is_correct": true
+            "body": "desativar o aviso.",
+            "is_correct": false
           }
         ],
         "explanation": "Conflitos concorrentes exigem conciliação para evitar perda de dados.",
@@ -966,26 +966,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
-            "is_correct": false
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas II está correta.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas II e III estão corretas.",
+            "body": "Apenas II está correta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Apenas I e II estão corretas.",
-            "is_correct": true
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -1035,13 +1035,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar porque o valor era pequeno.",
+            "body": "criar novo usuário para refazer.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar novo usuário para refazer.",
+            "body": "ignorar porque o valor era pequeno.",
             "is_correct": false
           }
         ],
