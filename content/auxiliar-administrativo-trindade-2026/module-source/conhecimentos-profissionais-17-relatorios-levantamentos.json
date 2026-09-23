@@ -49,8 +49,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "organizada, verificável e adequada à finalidade do levantamento.",
-            "is_correct": true
+            "body": "sem fonte de dados.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -61,8 +61,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "sem fonte de dados.",
-            "is_correct": false
+            "body": "organizada, verificável e adequada à finalidade do levantamento.",
+            "is_correct": true
           }
         ],
         "explanation": "Relatório precisa permitir compreensão e verificação.",
@@ -85,32 +85,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar sempre o ano inteiro.",
+            "body": "misturar meses sem aviso.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar período implícito.",
+            "body": "usar sempre o ano inteiro.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "misturar meses sem aviso.",
+            "body": "usar período implícito.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "omitir datas.",
-            "is_correct": false
+            "body": "indicar claramente o período a que os dados se referem.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "indicar claramente o período a que os dados se referem.",
-            "is_correct": true
+            "body": "omitir datas.",
+            "is_correct": false
           }
         ],
         "explanation": "Sem período, o número perde contexto.",
@@ -133,32 +133,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ocultar a origem.",
+            "body": "usar memória do servidor.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar valores para ajustar expectativa.",
+            "body": "copiar números sem conferir.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar memória do servidor.",
+            "body": "ocultar a origem.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "copiar números sem conferir.",
-            "is_correct": false
+            "body": "registrar a fonte ou origem dos dados utilizados no levantamento.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar a fonte ou origem dos dados utilizados no levantamento.",
-            "is_correct": true
+            "body": "alterar valores para ajustar expectativa.",
+            "is_correct": false
           }
         ],
         "explanation": "Origem documentada aumenta rastreabilidade.",
@@ -181,20 +181,20 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar o maior valor encontrado.",
-            "is_correct": false
+            "body": "conferir se o cálculo e o conjunto de dados correspondem ao escopo.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "somar linhas ocultas sem saber o motivo.",
+            "body": "usar o maior valor encontrado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "conferir se o cálculo e o conjunto de dados correspondem ao escopo.",
-            "is_correct": true
+            "body": "ignorar filtros ativos.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -205,7 +205,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar filtros ativos.",
+            "body": "somar linhas ocultas sem saber o motivo.",
             "is_correct": false
           }
         ],
@@ -229,32 +229,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substitui qualquer explicação.",
+            "body": "não possui títulos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "não possui títulos.",
+            "body": "mistura unidades sem indicação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "mistura unidades sem indicação.",
+            "body": "usa colunas sem significado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "organiza dados comparáveis em linhas e colunas com cabeçalhos claros.",
-            "is_correct": true
+            "body": "substitui qualquer explicação.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usa colunas sem significado.",
-            "is_correct": false
+            "body": "organiza dados comparáveis em linhas e colunas com cabeçalhos claros.",
+            "is_correct": true
           }
         ],
         "explanation": "Tabelas facilitam comparação quando estruturadas.",
@@ -277,13 +277,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "corrigir automaticamente dados errados.",
-            "is_correct": false
+            "body": "representar fielmente os dados de origem e usar tipo adequado à informação.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ocultar valores inconvenientes.",
+            "body": "dispensar legenda quando necessária.",
             "is_correct": false
           },
           {
@@ -295,13 +295,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "representar fielmente os dados de origem e usar tipo adequado à informação.",
-            "is_correct": true
+            "body": "ocultar valores inconvenientes.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "dispensar legenda quando necessária.",
+            "body": "corrigir automaticamente dados errados.",
             "is_correct": false
           }
         ],
@@ -325,31 +325,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "somente a capa.",
+            "body": "nada, se foi gerado por sistema.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "números, período, fontes, títulos e conclusões apresentadas.",
-            "is_correct": true
+            "body": "somente o nome do arquivo.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apenas a fonte tipográfica.",
-            "is_correct": false
+            "body": "números, período, fontes, títulos e conclusões apresentadas.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "nada, se foi gerado por sistema.",
+            "body": "somente a capa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "somente o nome do arquivo.",
+            "body": "apenas a fonte tipográfica.",
             "is_correct": false
           }
         ],
@@ -385,7 +385,7 @@
           {
             "position": 3,
             "label": "C",
-            "body": "duplicar os meses faltantes.",
+            "body": "omitir a diferença de período.",
             "is_correct": false
           },
           {
@@ -397,7 +397,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "omitir a diferença de período.",
+            "body": "duplicar os meses faltantes.",
             "is_correct": false
           }
         ],
@@ -421,13 +421,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir o percentual por adjetivo.",
+            "body": "arredondar para 50%.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "arredondar para 50%.",
+            "body": "usar apenas gráfico.",
             "is_correct": false
           },
           {
@@ -439,7 +439,7 @@
           {
             "position": 4,
             "label": "D",
-            "body": "usar apenas gráfico.",
+            "body": "substituir o percentual por adjetivo.",
             "is_correct": false
           },
           {
@@ -469,8 +469,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apresentar opinião como fato.",
-            "is_correct": false
+            "body": "distinguir dados observados de interpretações ou conclusões.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -481,13 +481,13 @@
           {
             "position": 3,
             "label": "C",
-            "body": "distinguir dados observados de interpretações ou conclusões.",
-            "is_correct": true
+            "body": "misturar estimativa e realizado sem marcação.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "misturar estimativa e realizado sem marcação.",
+            "body": "apresentar opinião como fato.",
             "is_correct": false
           },
           {
@@ -517,32 +517,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "tratar a amostra como universo total.",
+            "body": "ocultar a quantidade analisada.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ocultar a quantidade analisada.",
-            "is_correct": false
+            "body": "informar o critério de seleção/amostragem quando isso afetar a interpretação.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar os registros selecionados.",
+            "body": "afirmar precisão absoluta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "afirmar precisão absoluta.",
+            "body": "tratar a amostra como universo total.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "informar o critério de seleção/amostragem quando isso afetar a interpretação.",
-            "is_correct": true
+            "body": "alterar os registros selecionados.",
+            "is_correct": false
           }
         ],
         "explanation": "Amostra precisa de contexto para evitar generalização indevida.",
@@ -565,31 +565,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "distribuir aleatoriamente.",
+            "body": "excluir sem informar.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "excluir sem informar.",
+            "body": "atribuir todos ao maior setor.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "identificar a ausência e tratá-la de modo explícito, sem atribuir setor por suposição.",
-            "is_correct": true
+            "body": "inventar valores.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "atribuir todos ao maior setor.",
-            "is_correct": false
+            "body": "identificar a ausência e tratá-la de modo explícito, sem atribuir setor por suposição.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "inventar valores.",
+            "body": "distribuir aleatoriamente.",
             "is_correct": false
           }
         ],
@@ -613,19 +613,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "enviar ambos sem explicação.",
+            "body": "mesclar os totais.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escolher o maior arquivo.",
+            "body": "enviar ambos sem explicação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "mesclar os totais.",
+            "body": "escolher o maior arquivo.",
             "is_correct": false
           },
           {
@@ -661,8 +661,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "pode ficar distorcido e deve ser revisto após correção dos dados.",
-            "is_correct": true
+            "body": "pode ser ajustado manualmente sem critério.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -685,8 +685,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "pode ser ajustado manualmente sem critério.",
-            "is_correct": false
+            "body": "pode ficar distorcido e deve ser revisto após correção dos dados.",
+            "is_correct": true
           }
         ],
         "explanation": "Indicadores herdam a qualidade dos dados de origem.",
@@ -715,19 +715,19 @@
           {
             "position": 2,
             "label": "B",
-            "body": "definir o critério de pendência, filtrar o status correto e agrupar por setor.",
-            "is_correct": true
+            "body": "usar ordem de chegada.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "considerar apenas o setor maior.",
-            "is_correct": false
+            "body": "definir o critério de pendência, filtrar o status correto e agrupar por setor.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar ordem de chegada.",
+            "body": "considerar apenas o setor maior.",
             "is_correct": false
           },
           {
@@ -763,8 +763,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "explicar origem, período, filtros e regras usadas no cálculo.",
-            "is_correct": true
+            "body": "dispensar identificação do relatório.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -781,8 +781,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "dispensar identificação do relatório.",
-            "is_correct": false
+            "body": "explicar origem, período, filtros e regras usadas no cálculo.",
+            "is_correct": true
           }
         ],
         "explanation": "Metodologia facilita reprodução e entendimento.",
@@ -805,32 +805,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "a taxa é necessariamente correta.",
+            "body": "a única falha é estética.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "excluir dados sempre melhora o indicador.",
+            "body": "a taxa é necessariamente correta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "percentuais não precisam de base.",
-            "is_correct": false
+            "body": "o denominador pode estar inadequado ou incompleto, comprometendo a interpretação da taxa.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "a única falha é estética.",
+            "body": "percentuais não precisam de base.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o denominador pode estar inadequado ou incompleto, comprometendo a interpretação da taxa.",
-            "is_correct": true
+            "body": "excluir dados sempre melhora o indicador.",
+            "is_correct": false
           }
         ],
         "explanation": "Taxa depende da população usada no cálculo.",
@@ -853,31 +853,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "contar tudo porque está no sistema.",
+            "body": "dividir o total por dois sempre.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar registros aleatoriamente.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "identificar e tratar a duplicidade conforme o critério do levantamento.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "usar apenas as duplicatas.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "dividir o total por dois sempre.",
+            "body": "apagar registros aleatoriamente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar apenas as duplicatas.",
+            "body": "contar tudo porque está no sistema.",
             "is_correct": false
           }
         ],
@@ -907,20 +907,20 @@
           {
             "position": 2,
             "label": "B",
-            "body": "o tamanho do setor corrige o problema.",
-            "is_correct": false
+            "body": "as definições operacionais não são equivalentes e precisam ser harmonizadas ou explicitadas.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "basta usar cores iguais.",
+            "body": "o tamanho do setor corrige o problema.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "as definições operacionais não são equivalentes e precisam ser harmonizadas ou explicitadas.",
-            "is_correct": true
+            "body": "basta usar cores iguais.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -949,13 +949,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "comunicar a correção e emitir versão retificada conforme o procedimento, preservando rastreabilidade.",
-            "is_correct": true
+            "body": "editar silenciosamente a cópia local.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "editar silenciosamente a cópia local.",
+            "body": "apagar o e-mail enviado.",
             "is_correct": false
           },
           {
@@ -967,14 +967,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "apagar o e-mail enviado.",
+            "body": "criar outro relatório sem referência.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar outro relatório sem referência.",
-            "is_correct": false
+            "body": "comunicar a correção e emitir versão retificada conforme o procedimento, preservando rastreabilidade.",
+            "is_correct": true
           }
         ],
         "explanation": "Erro relevante precisa de correção transparente.",
@@ -997,14 +997,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o gráfico pode estar tecnicamente correto, mas o relatório continua inválido para a finalidade porque a base está errada.",
-            "is_correct": true
+            "body": "basta mudar o título.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o gráfico valida todo o relatório.",
-            "is_correct": false
+            "body": "o gráfico pode estar tecnicamente correto, mas o relatório continua inválido para a finalidade porque a base está errada.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -1015,13 +1015,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "basta mudar o título.",
+            "body": "período não importa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "período não importa.",
+            "body": "o gráfico valida todo o relatório.",
             "is_correct": false
           }
         ],
@@ -1045,7 +1045,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
+            "body": "Apenas II e III estão corretas.",
             "is_correct": false
           },
           {
@@ -1057,19 +1057,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas II e III estão corretas.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "label": "D",
             "body": "Apenas I e III estão corretas.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
             "position": 5,
             "label": "E",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           }
         ],
@@ -1099,25 +1099,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "registrar filtros, critérios e fonte de modo que outra pessoa autorizada possa reproduzir o resultado.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "alterar filtros sem registro.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "registrar filtros, critérios e fonte de modo que outra pessoa autorizada possa reproduzir o resultado.",
+            "is_correct": true
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "manter fórmulas ocultas sem documentação.",
+            "body": "substituir números por impressões.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "substituir números por impressões.",
+            "body": "manter fórmulas ocultas sem documentação.",
             "is_correct": false
           }
         ],
@@ -1141,32 +1141,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "omite limitações.",
+            "body": "substitui qualquer evidência.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "substitui qualquer evidência.",
+            "body": "omite limitações.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apresenta apenas opinião.",
+            "body": "usa linguagem vaga para evitar números.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usa linguagem vaga para evitar números.",
-            "is_correct": false
+            "body": "resume resultados e pontos críticos sem substituir os dados e critérios que sustentam o relatório.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "resume resultados e pontos críticos sem substituir os dados e critérios que sustentam o relatório.",
-            "is_correct": true
+            "body": "apresenta apenas opinião.",
+            "is_correct": false
           }
         ],
         "explanation": "Síntese deve ser fiel ao relatório completo.",
