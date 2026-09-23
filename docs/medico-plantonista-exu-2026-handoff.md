@@ -20,7 +20,7 @@
 | F1 — Currículo e calibração | Não iniciada (depende de F0) | 0 tópicos |
 | F2 — Aulas | Não iniciada | 0 / 1 por tópico |
 | F2 — Questões | Não iniciada | 0 / 1.200 (mínimo 1.000) |
-| F3 — Plataforma (módulo, pontuação) | Não iniciada | 0 / 2 migrations |
+| F3 — Plataforma (módulo, pontuação) | Não iniciada; numeração de migration depende da integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Auditorias antipadrão | Não iniciada | 0 / 14 travas novas |
 | F5 — Import e publicação | Não iniciada | — |
 
@@ -70,7 +70,20 @@ matéria que não cai.
 
 | # | Data | Commit | O que mudou | Próximo passo |
 |---|---|---|---|---|
-| 1 | 2026-09-23 | *este commit* | Branch alinhada à produção; handoff criado com fatos do edital confirmados e pendências | Publicar o plano editorial e de implantação |
+| 1 | 2026-09-23 | `a61153b` | Branch alinhada à produção; handoff criado com fatos do edital confirmados e pendências | Publicar o plano editorial e de implantação |
+| 2 | 2026-09-23 | *este commit* | Plano publicado: dimensionamento (780 CE + 420 CG), calibração IGEDUC para Medicina, 18 travas antivício/antipadrão + testes cegos, implantação multiconcurso (slug com concurso, pontuação 1,25/2,5 com corte 70 e grupo zerado, import sem `-replace`), cronograma até 05/10 | **F0**: obter o Anexo do edital e transcrever o currículo |
+
+## Pontos de atenção para quem continuar
+
+- Esta branch parte de `cf961c2`. Há 330 commits em
+  `content/auxiliar-administrativo-trindade-2026` ainda fora da linha de
+  produção, incluindo `000024_mock_exam_feedback_mode`, que mexe no simulado.
+  Documentos e conteúdo desta frente não conflitam com isso; o código de
+  pontuação (F3) deve ser escrito sobre a linha canônica depois dessa
+  integração.
+- Colisão já existente: `000022_student_payment_status` (auxiliar/audit) e
+  `000022_legal_acceptances` (programa-parceiros). Não é desta frente, mas
+  bloqueia qualquer migration nova até ser resolvida.
 
 ## Fontes
 
