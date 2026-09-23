@@ -29,11 +29,12 @@ type Course struct {
 }
 
 type Subject struct {
-	Title     string     `json:"title"`
-	Position  int32      `json:"position"`
-	Topics    []Topic    `json:"topics,omitempty"`
-	Questions []Question `json:"questions,omitempty"`
-	Lessons   []Lesson   `json:"lessons,omitempty"`
+	Title             string     `json:"title"`
+	Position          int32      `json:"position"`
+	ExamWeightPercent *float64   `json:"exam_weight_percent,omitempty"`
+	Topics            []Topic    `json:"topics,omitempty"`
+	Questions         []Question `json:"questions,omitempty"`
+	Lessons           []Lesson   `json:"lessons,omitempty"`
 }
 
 type Lesson struct {
@@ -125,6 +126,8 @@ func Validate(payload Payload) error {
 	}
 
 	positions := make(map[int32]struct{}, len(payload.Subjects))
+	weightCount := 0
+	weightTotal := 0.0
 	for si, subject := range payload.Subjects {
 		prefix := fmt.Sprintf("subjects[%d]", si)
 		if err := validateRequired(prefix+".title", subject.Title); err != nil {
@@ -132,6 +135,13 @@ func Validate(payload Payload) error {
 		}
 		if subject.Position < 1 {
 			return fmt.Errorf("%s.position must be >= 1", prefix)
+		}
+		if subject.ExamWeightPercent != nil {
+			if *subject.ExamWeightPercent <= 0 || *subject.ExamWeightPercent > 100 {
+				return fmt.Errorf("%s.exam_weight_percent must be > 0 and <= 100", prefix)
+			}
+			weightCount++
+			weightTotal += *subject.ExamWeightPercent
 		}
 		if _, exists := positions[subject.Position]; exists {
 			return fmt.Errorf("duplicate subject position %d", subject.Position)
@@ -218,6 +228,14 @@ func Validate(payload Payload) error {
 			if len(subject.Lessons) > 0 {
 				return fmt.Errorf("%s.lessons is not supported by schema_version 1", prefix)
 			}
+		}
+	}
+	if weightCount > 0 {
+		if weightCount != len(payload.Subjects) {
+			return errors.New("exam_weight_percent must be provided for every subject or for none")
+		}
+		if weightTotal < 99.99 || weightTotal > 100.01 {
+			return fmt.Errorf("exam_weight_percent must sum to 100; got %.2f", weightTotal)
 		}
 	}
 	return nil
@@ -353,10 +371,10 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 	for _, subject := range payload.Subjects {
 		var subjectID uuid.UUID
 		err := tx.QueryRow(ctx, `
-			INSERT INTO subjects (course_id, title, position)
-			VALUES ($1, $2, $3)
+			INSERT INTO subjects (course_id, title, position, exam_weight_percent)
+			VALUES ($1, $2, $3, $4)
 			RETURNING id
-		`, courseID, subject.Title, subject.Position).Scan(&subjectID)
+		`, courseID, subject.Title, subject.Position, subject.ExamWeightPercent).Scan(&subjectID)
 		if err != nil {
 			return Stats{}, fmt.Errorf("create subject %q: %w", subject.Title, err)
 		}
