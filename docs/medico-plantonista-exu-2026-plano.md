@@ -400,6 +400,36 @@ avançarem sem conflito:
   comum `content/exu-pe-2026-comum/` em vez de duas equipes escrevendo o mesmo
   tópico; até a combinação, cada frente escreve só no seu namespace.
 
+### 9.7 Isolamento entre Trindade e Exu no app do aluno
+
+Verificado no código de produção (`cf961c2`) e na branch paralela.
+
+**Aluno com um só módulo (só Trindade ou só Exu): não há contaminação.**
+
+- Toda rota do aluno filtra pelo acesso (`user_modules`) e por curso
+  publicado: lista de cursos, módulos, disciplinas, aulas, questões,
+  simulados, painel e progresso.
+- O frontend não tem nada fixo de Trindade nem de Exu: nomes, datas e
+  disciplinas vêm do módulo e do curso.
+- O conteúdo de Exu fica em arquivos próprios; os manifestos de Trindade não
+  mudam, e as ferramentas de gabarito de Trindade não leem o arquivo de Exu.
+- As mudanças de plataforma previstas (pontuação por disciplina, simulado
+  oficial) usam colunas nulas por padrão: curso sem configuração se comporta
+  como hoje. Testes de regressão com e sem pontuação são obrigatórios (9.3).
+
+**Aluno com os dois módulos: três pontos a tratar.**
+
+| Ponto | Hoje | Situação |
+|---|---|---|
+| Painel e Matérias | enviam o módulo selecionado; o painel sem `module_id` somaria os módulos e usaria a maior data de prova | ok: o frontend sempre envia o módulo |
+| Desempenho por tópico (Perfil) | agrupa por **título** de disciplina e tópico em todos os módulos: "Saúde Pública / SUS" de Trindade e de Exu viram uma linha só | a frente paralela acrescenta filtro por módulo nessa rota; resolvido após a integração, se o Perfil enviar o módulo |
+| Zerar respostas e zerar simulados (Perfil) | apagam o histórico da conta inteira | pendente: zerar no módulo de Exu apagaria também o de Trindade. Corrigir com escopo por módulo, depois da integração (a frente paralela mexe no mesmo arquivo) |
+| Tempo de estudo | por conta | aceitável: é o tempo da pessoa, não do cargo |
+
+**Risco operacional:** o acesso é concedido pelo admin por módulo. Liberar o
+módulo errado mostra o curso errado. Na liberação de Exu, conferir o slug
+`medico-plantonista-exu-pe-2026`.
+
 ## 10. Cronograma
 
 | Data | Marco |

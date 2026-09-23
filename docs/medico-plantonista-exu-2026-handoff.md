@@ -76,7 +76,8 @@ Administrativo — não Matemática, Informática ou Raciocínio Lógico.
 | 5 | 2026-09-23 | `3feae55` | `content/tools/build-medico-plantonista-exu-manifest.mjs` + 6 testes: valida o arquivo de autoria (4 distratores com `error_type`, referência, cenário no caso clínico, sem citar letra, aula ≥ 4.000 caracteres), atribui gabarito por disciplina com cotas equilibradas e sem padrão, semente fixa. Manifesto de exemplo com os 82 tópicos passou no `content-import -dry-run`. Formato de autoria e ciclo por lote documentados no plano §8 | F1: lote-piloto de 16 questões em um tópico de Conhecimentos Profissionais e calibração |
 | 6 | 2026-09-23 | `ce882ca` | **Piloto cp-02 Anafilaxia**: aula de 8,7 mil caracteres + 16 questões (3 fáceis, 7 médias, 6 difíceis; 4 multi-item, 6 casos clínicos; enunciado médio de 507 caracteres). Ciclo completo rodado: builder → `audit_antipadrao.py` (0 bloqueios, 3 avisos estatísticos de lote pequeno) → `content-import -dry-run` (válido). Auditoria ajustada para não tratar combinações "I e III, apenas" como distrator reciclado | Testes cegos e revisão médica do piloto; calibração em provas IGEDUC de Médico; seguir para os demais tópicos de Conhecimentos Profissionais |
 | 7 | 2026-09-23 | `72cbc99` | **"O simulado é 100% do cargo?"** verificado no código: conteúdo sim (só disciplinas do curso e só tópicos `OFICIAL`), proporção sim se os pesos estiverem gravados (teste Go novo prova 10/5/5/15/15; sem pesos vira 10 por disciplina), fidelidade à prova ainda não (quantidade, tempo, nota, ordem). Achado: o app não filtra `review_status`; o builder passa a excluir `BLOQUEADA` e o build final exige `VALIDADA` (+1 teste). Especificação do "simulado oficial do cargo" no plano §9.3 | Seguir a autoria de Conhecimentos Profissionais |
-| 8 | 2026-09-23 | *este commit* | **cp-26 Trauma Cranioencefálico**: aula de 7 mil caracteres + 16 questões (ATLS, Brain Trauma Foundation 4ª ed., Canadian CT Head Rule, NICE NG232, GCS-P, CRASH). Disciplina com 32 questões: `audit_antipadrao.py` com 0 bloqueios e 0 avisos; gabarito 6/7/6/7/6; dry-run válido | Próximos tópicos de Conhecimentos Profissionais por incidência: PCR/RCP, ACLS, BLS, SCA, sepse, choque |
+| 8 | 2026-09-23 | `a88989d` | **cp-26 Trauma Cranioencefálico**: aula de 7 mil caracteres + 16 questões (ATLS, Brain Trauma Foundation 4ª ed., Canadian CT Head Rule, NICE NG232, GCS-P, CRASH). Disciplina com 32 questões: `audit_antipadrao.py` com 0 bloqueios e 0 avisos; gabarito 6/7/6/7/6; dry-run válido | Próximos tópicos de Conhecimentos Profissionais por incidência: PCR/RCP, ACLS, BLS, SCA, sepse, choque |
+| 9 | 2026-09-23 | *este commit* | **"Exu contamina Trindade?"** verificado no código: não para quem tem um só módulo (toda rota do aluno filtra por acesso e curso; nada fixo no frontend; conteúdo em arquivos próprios). Para quem tem os dois módulos: o desempenho por tópico mistura por título (a frente paralela já corrige) e "zerar progresso" apaga a conta inteira (pendente para a F3). Análise no plano §9.7 | Seguir a autoria de Conhecimentos Profissionais |
 
 ## O simulado é 100% do cargo?
 
@@ -94,6 +95,14 @@ e plano em [`medico-plantonista-exu-2026-plano.md`](medico-plantonista-exu-2026-
   `review_status`. Uma questão importada como `BLOQUEADA` apareceria para o
   aluno. Neste curso isso está coberto no builder; para Trindade, fica
   registrado para o responsável.
+
+## Exu contamina Trindade (e vice-versa)?
+
+**Para o aluno com um só módulo, não.** Detalhe no plano §9.7. Para quem
+comprar os dois: o desempenho por tópico do Perfil mistura as duas provas
+(a frente paralela já traz o filtro por módulo), e "zerar respostas" ou
+"zerar simulados" apaga o histórico dos dois cursos (a corrigir na F3,
+depois da integração, porque a frente paralela altera o mesmo arquivo).
 
 ## Lições do lote-piloto
 
