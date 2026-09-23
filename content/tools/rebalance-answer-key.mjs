@@ -24,11 +24,10 @@ const contentDir = path.join(root, "content");
 const dryRun = process.argv.includes("--dry-run");
 const LETTERS = ["A", "B", "C", "D", "E"];
 
-// Nenhuma letra pode aparecer mais de MAX_STREAK vezes seguidas no gabarito de uma
-// disciplina, na ordem em que o aluno encontra as questões (aula a aula). Cota
-// balanceada por si só não garante isso: um embaralhamento puro de um vetor
-// balanceado ainda produz sequências como "A,A,A,A,A" com frequência não desprezível.
-const MAX_STREAK = 3;
+// Salvaguarda contra uma sequência extrema. Não proibimos repetições curtas:
+// aleatoriedade real contém AA/BBB ocasionalmente. Proibir toda repetição cria
+// justamente outro padrão detectável.
+const MAX_STREAK = 5;
 
 function fnv1a(str) {
   let h = 0x811c9dc5;
@@ -65,42 +64,94 @@ function shuffle(array, rng) {
 // completou a sequência máxima) aquela com maior cota restante — isso garante que a
 // solução sempre existe dado que as cotas ficam próximas de n/5 — com empates
 // desfeitos pelo rng para não produzir um padrão previsível tipo "A,B,C,D,E,A,B,C...".
+function sequenceStats(targets) {
+  let longest = 0;
+  let current = 0;
+  let last = -1;
+  let adjacentRepeats = 0;
+  for (let i = 0; i < targets.length; i++) {
+    const value = targets[i];
+    if (value === last) {
+      current += 1;
+      if (i > 0) adjacentRepeats += 1;
+    } else {
+      last = value;
+      current = 1;
+    }
+    longest = Math.max(longest, current);
+  }
+
+  const lagMatchRates = {};
+  for (let lag = 2; lag <= Math.min(8, targets.length - 1); lag++) {
+    let same = 0;
+    let n = 0;
+    for (let i = lag; i < targets.length; i++) {
+      n += 1;
+      if (targets[i] === targets[i - lag]) same += 1;
+    }
+    lagMatchRates[lag] = n ? same / n : 0;
+  }
+
+  let fiveBlocks = 0;
+  let perfectFiveBlocks = 0;
+  for (let i = 0; i + 5 <= targets.length; i += 5) {
+    fiveBlocks += 1;
+    const counts = [0, 0, 0, 0, 0];
+    for (let j = i; j < i + 5; j++) counts[targets[j]] += 1;
+    if (counts.every((count) => count === 1)) perfectFiveBlocks += 1;
+  }
+
+  return {
+    longest,
+    adjacentRepeatRate: targets.length > 1 ? adjacentRepeats / (targets.length - 1) : 0,
+    lagMatchRates,
+    perfectFiveRate: fiveBlocks ? perfectFiveBlocks / fiveBlocks : 0,
+  };
+}
+
+function looksRandomEnough(targets) {
+  const stats = sequenceStats(targets);
+  if (stats.longest > MAX_STREAK) return false;
+
+  // Em uma sequência i.i.d. com 5 letras equiprováveis, a repetição adjacente
+  // esperada é ~20%. Faixas amplas rejeitam alternância artificial ou blocos
+  // repetitivos sem "embelezar" demais o acaso.
+  if (targets.length >= 30) {
+    if (stats.adjacentRepeatRate < 0.08 || stats.adjacentRepeatRate > 0.35) return false;
+    if (stats.perfectFiveRate > 0.25) return false;
+    for (const rate of Object.values(stats.lagMatchRates)) {
+      if (rate > 0.42) return false;
+    }
+  }
+  return true;
+}
+
+// Monta cotas equilibradas (+-1), mas a ordem é obtida por Fisher-Yates e aceita
+// apenas quando passa salvaguardas anti-padrão amplas. Diferente do algoritmo guloso
+// anterior, a próxima letra NÃO é escolhida em função da letra anterior nem da maior
+// cota remanescente; por isso não induz A-B-C-D-E, alternância forçada ou ciclos de
+// "compensação". A mesma entrada continua reproduzível para auditoria.
 function buildTargets(n, seed) {
-  const rng = mulberry32(seed);
+  const quotaRng = mulberry32(seed ^ 0x9e3779b9);
   const base = Math.floor(n / 5);
   const remainder = n % 5;
-  const letterOrder = shuffle([0, 1, 2, 3, 4], rng);
+  const letterOrder = shuffle([0, 1, 2, 3, 4], quotaRng);
   const counts = [base, base, base, base, base];
   for (let i = 0; i < remainder; i++) counts[letterOrder[i]] += 1;
 
-  const targets = [];
-  let lastLetter = -1;
-  let streak = 0;
-  for (let pos = 0; pos < n; pos++) {
-    let candidates = [0, 1, 2, 3, 4].filter((letter) => {
-      if (counts[letter] <= 0) return false;
-      if (letter === lastLetter && streak >= MAX_STREAK) return false;
-      return true;
-    });
-    if (candidates.length === 0) {
-      // Defensivo: só ocorre se uma letra sozinha tivesse mais da metade das
-      // questões restantes, o que não acontece com cotas de ~n/5. Preferimos
-      // continuar (permitindo a sequência) a travar a geração do manifesto.
-      candidates = [0, 1, 2, 3, 4].filter((letter) => counts[letter] > 0);
-    }
-    const maxCount = Math.max(...candidates.map((letter) => counts[letter]));
-    const top = candidates.filter((letter) => counts[letter] === maxCount);
-    const choice = top[Math.floor(rng() * top.length)];
-    targets.push(choice);
-    counts[choice] -= 1;
-    if (choice === lastLetter) {
-      streak += 1;
-    } else {
-      lastLetter = choice;
-      streak = 1;
-    }
+  const pool = [];
+  counts.forEach((count, letter) => {
+    for (let i = 0; i < count; i++) pool.push(letter);
+  });
+
+  let fallback = pool.slice();
+  for (let attempt = 0; attempt < 2000; attempt++) {
+    const rng = mulberry32((seed + Math.imul(attempt + 1, 0x6d2b79f5)) >>> 0);
+    const candidate = shuffle(pool, rng);
+    fallback = candidate;
+    if (looksRandomEnough(candidate)) return candidate;
   }
-  return targets;
+  return fallback;
 }
 
 function letterDistribution(questions) {
