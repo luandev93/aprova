@@ -11,7 +11,7 @@
     ],
     "scope": "Edital oficial reconferido na versão atualizada de 17/09/2026; matriz de 59 tópicos preservada. Corpus IGEDUC de calibração: 13 cadernos administrativos, 800 questões e 13 gabaritos."
   },
-  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PORTUGUES_240_INFORMATICA_180_CP_480_COMPLETOS_BRUTOS",
+  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_POR_240_INF_180_CP_480_DA_75_DE_300",
   "minimum_validated_questions": 1000,
   "production_target": 1200,
   "subjects": [
@@ -650,48 +650,56 @@
         {
           "key": "AUX-DA-01",
           "official_title": "Agentes públicos: classificação, deveres e responsabilidades",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "18_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 18,
           "official_evidence_refs": [
             "Serraria/PB 2025 Q14",
             "CISRP Paulo Afonso/BA 2026 Q31"
-          ]
+          ],
+          "produced_questions": 18,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-02",
           "official_title": "Atos administrativos: conceito, requisitos, atributos e invalidação",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "25_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 25,
           "official_evidence_refs": [
             "AESGA Garanhuns/PE 2025 Q22"
-          ]
+          ],
+          "produced_questions": 25,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-03",
           "official_title": "Bens públicos: classificação, uso e proteção",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "12_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 12,
           "official_evidence_refs": [
             "Serraria/PB 2025 Q16",
             "Palmeira dos Índios/AL 2026 Q4020702"
-          ]
+          ],
+          "produced_questions": 12,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-04",
           "official_title": "Controle da Administração Pública (interno e externo)",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "20_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 20,
           "official_evidence_refs": [
             "AESGA Garanhuns/PE 2025 Q24/Q25"
-          ]
+          ],
+          "produced_questions": 20,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-05",
@@ -846,8 +854,8 @@
     "documentary_phase_status": "CONCLUIDA",
     "direct_igeduc_topic_evidence": 58,
     "adjacent_igeduc_topic_evidence": 1,
-    "total_questions_produced": 950,
-    "course_staging_questions_produced": 900,
+    "total_questions_produced": 1025,
+    "course_staging_questions_produced": 975,
     "locally_audited_topic_lessons": 3,
     "portuguese_planned_questions": 240,
     "portuguese_questions_produced": 240,
@@ -856,7 +864,7 @@
     "informatics_planned_questions": 180,
     "informatics_questions_produced": 180,
     "informatics_topics_with_lesson": 15,
-    "total_topics_with_lesson_draft": 44,
+    "total_topics_with_lesson_draft": 48,
     "senior_editorial_gate_status": "ATIVO",
     "senior_gate_new_informatics_topics_structurally_audited": 3,
     "informatics_topics_structurally_complete": 15,
@@ -939,7 +947,25 @@
         "perfect_five_rate": 0.042,
         "transition_kinds": 25
       }
-    }
+    },
+    "administrative_law_planned_questions": 300,
+    "administrative_law_questions_produced": 75,
+    "administrative_law_topics_with_lesson": 4,
+    "administrative_law_topics_structurally_complete": 4,
+    "senior_gate_administrative_law_questions_structurally_audited": 75,
+    "administrative_law_answer_distribution": {
+      "A": 16,
+      "B": 16,
+      "C": 15,
+      "D": 14,
+      "E": 14
+    },
+    "administrative_law_difficulty_distribution": {
+      "FACIL": 22,
+      "MEDIO": 27,
+      "DIFICIL": 26
+    },
+    "administrative_law_exact_duplicate_statements_across_completed_topics": 0
   },
   "allocation_basis": {
     "version": "v1",
