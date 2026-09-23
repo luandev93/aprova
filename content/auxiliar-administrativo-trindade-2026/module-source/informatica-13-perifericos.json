@@ -42,7 +42,7 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Monitor e mouse.",
+            "body": "Caixa de som e teclado.",
             "is_correct": false
           },
           {
@@ -54,13 +54,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Caixa de som e teclado.",
+            "body": "Projetor e mouse.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Projetor e mouse.",
+            "body": "Monitor e mouse.",
             "is_correct": false
           }
         ],
@@ -84,31 +84,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "imprimir páginas em papel.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "digitalizar conteúdo físico, convertendo-o em imagem/dado digital.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "armazenar permanentemente o sistema operacional.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "armazenar permanentemente o sistema operacional.",
+            "body": "substituir o teclado em qualquer tarefa.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "substituir o teclado em qualquer tarefa.",
+            "body": "gerenciar o firewall.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "gerenciar o firewall.",
+            "body": "imprimir páginas em papel.",
             "is_correct": false
           }
         ],
@@ -132,31 +132,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Dispensar qualquer configuração de rede ou permissão.",
+            "body": "Impedir qualquer fila de impressão.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Transformar automaticamente todo documento em imagem.",
+            "body": "Dispensar qualquer configuração de rede ou permissão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Permitir que vários usuários autorizados enviem trabalhos ao mesmo equipamento pela rede.",
-            "is_correct": true
-          },
-          {
-            "position": 4,
-            "label": "D",
             "body": "Eliminar a necessidade de drivers ou compatibilidade.",
             "is_correct": false
           },
           {
+            "position": 4,
+            "label": "D",
+            "body": "Permitir que vários usuários autorizados enviem trabalhos ao mesmo equipamento pela rede.",
+            "is_correct": true
+          },
+          {
             "position": 5,
             "label": "E",
-            "body": "Impedir qualquer fila de impressão.",
+            "body": "Transformar automaticamente todo documento em imagem.",
             "is_correct": false
           }
         ],
@@ -180,31 +180,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Excluir o arquivo original do computador.",
+            "body": "Trocar o teclado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Apagar o driver.",
+            "body": "Excluir o arquivo original do computador.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Desligar permanentemente a impressora.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "label": "D",
             "body": "Abrir a fila de impressão e cancelar o trabalho duplicado.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "label": "D",
+            "body": "Apagar o driver.",
+            "is_correct": false
+          },
+          {
             "position": 5,
             "label": "E",
-            "body": "Trocar o teclado.",
+            "body": "Desligar permanentemente a impressora.",
             "is_correct": false
           }
         ],
@@ -228,25 +228,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Mouse para apontar/selecionar e teclado para entrada de caracteres/comandos.",
-            "is_correct": true
+            "body": "Mouse para armazenar arquivos e teclado para projetar imagens.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Teclado para imprimir e mouse para digitalizar.",
-            "is_correct": false
+            "body": "Mouse para apontar/selecionar e teclado para entrada de caracteres/comandos.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Mouse para armazenar arquivos e teclado para projetar imagens.",
+            "body": "Teclado para controlar toner e mouse para configurar a rede.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Teclado para controlar toner e mouse para configurar a rede.",
+            "body": "Teclado para imprimir e mouse para digitalizar.",
             "is_correct": false
           },
           {
@@ -276,25 +276,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Digitalizar uma página sempre produz automaticamente texto editável, independentemente do software.",
+            "body": "Uma impressora laser substitui o OCR.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Uma impressora laser substitui o OCR.",
+            "body": "Digitalizar uma página sempre produz automaticamente texto editável, independentemente do software.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "O OCR é um tipo de toner.",
+            "body": "Scanner e OCR são exatamente o mesmo hardware.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Scanner e OCR são exatamente o mesmo hardware.",
+            "body": "O OCR é um tipo de toner.",
             "is_correct": false
           },
           {
@@ -324,25 +324,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Laser sempre possui menor custo total em qualquer cenário, sem exceção.",
+            "body": "Jato de tinta nunca imprime cores.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Jato de tinta nunca imprime cores.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "Impressoras laser usam toner e são frequentemente escolhidas para alto volume de documentos; jato de tinta usa tinta líquida e pode ser adequada a outros perfis de uso.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "Jato de tinta dispensa manutenção e insumos.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "Jato de tinta dispensa manutenção e insumos.",
+            "body": "Laser sempre possui menor custo total em qualquer cenário, sem exceção.",
             "is_correct": false
           },
           {
@@ -372,31 +372,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Impressora → mouse → monitor.",
+            "body": "Monitor → impressora → teclado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Scanner → teclado → impressora.",
-            "is_correct": true
+            "body": "Mouse → projetor → scanner.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Teclado → scanner → mouse.",
-            "is_correct": false
+            "body": "Scanner → teclado → impressora.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Monitor → impressora → teclado.",
+            "body": "Impressora → mouse → monitor.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Mouse → projetor → scanner.",
+            "body": "Teclado → scanner → mouse.",
             "is_correct": false
           }
         ],
