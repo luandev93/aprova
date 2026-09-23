@@ -94,7 +94,7 @@
       "format": "caso_clinico",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Homem de 74 anos procura atendimento por tontura intensa e quase síncope. Está pálido, com pressão arterial de 82/48 mmHg e frequência ventricular de 36 bpm. O ECG confirma bradicardia; a equipe inicia monitorização e procura hipóxia, isquemia, distúrbios metabólicos e efeito de medicamentos. À luz do algoritmo de bradicardia com pulso, qual conduta farmacológica inicial é defensável nesse contexto?",
+      "statement": "Homem de 74 anos procura atendimento por tontura intensa e quase síncope. Está pálido, com pressão arterial de 82/48 mmHg e frequência ventricular de 36 bpm. O ECG confirma bradicardia; a equipe inicia monitorização e procura hipóxia, isquemia, distúrbios metabólicos e efeito de medicamentos. À luz do algoritmo de bradicardia com pulso, qual conduta farmacológica inicial é defensável para esse paciente?",
       "correct": "A atropina é opção razoável quando a bradicardia aguda está associada a comprometimento hemodinâmico.",
       "distractors": [
         {
@@ -325,7 +325,7 @@
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
       "statement": "Mulher com asma conhecida chega por taquicardia regular de QRS estreito e permanece hemodinamicamente estável. O ritmo seria, em outras circunstâncias, candidato a adenosina após manobras vagais. Entretanto, a equipe revisa as contraindicações antes da aplicação. Qual particularidade clínica exige modificar essa escolha farmacológica?",
-      "correct": "A adenosina pode provocar broncoespasmo grave em pacientes com asma e é contraindicada nesse contexto.",
+      "correct": "A adenosina nunca deve ser administrada a paciente com asma, pelo risco de broncoespasmo grave.",
       "distractors": [
         {
           "body": "A asma torna a cardioversão sincronizada absolutamente proibida, mesmo que a paciente evolua com instabilidade pela arritmia.",
@@ -344,7 +344,7 @@
           "error_type": "indica choque inadequado"
         }
       ],
-      "explanation": "A AHA registra que adenosina pode causar broncoespasmo grave em pacientes com asma e a considera contraindicada nesse contexto. Isso não torna cardioversão sincronizada proibida se surgir instabilidade. Também não cria uma substituição automática por procainamida nem justifica desfibrilação não sincronizada em uma taquicardia estreita estável.",
+      "explanation": "A AHA registra risco de broncoespasmo grave com adenosina em pacientes com asma e a considera contraindicada em pacientes asmáticos. Isso não torna cardioversão sincronizada proibida se surgir instabilidade. Também não cria uma substituição automática por procainamida nem justifica desfibrilação não sincronizada em uma taquicardia estreita estável.",
       "reference": "Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376."
     },
     {
@@ -428,7 +428,7 @@
           "error_type": "atrasa cardioversão indicada"
         }
       ],
-      "explanation": "FA com pré-excitação é uma armadilha clássica: bloquear o nó AV pode favorecer condução rápida pela via acessória. AHA alerta para digoxina, bloqueadores beta, diltiazem, verapamil e amiodarona IV nesse contexto. Adenosina também não deve ser usada em taquicardia larga irregularmente irregular ou instável. Com deterioração atribuível ao ritmo e pulso presente, cardioversão elétrica é a opção apropriada.",
+      "explanation": "FA com pré-excitação é uma armadilha clássica: bloquear o nó AV pode favorecer condução rápida pela via acessória. AHA alerta para digoxina, bloqueadores beta, diltiazem, verapamil e amiodarona IV na fibrilação atrial com pré-excitação. Adenosina também não deve ser usada em taquicardia larga irregularmente irregular ou instável. Com deterioração atribuível ao ritmo e pulso presente, cardioversão elétrica é a opção apropriada.",
       "reference": "Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
       "scenario": {
         "age": 52,

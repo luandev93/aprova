@@ -101,15 +101,17 @@ Administrativo — não Matemática, Informática ou Raciocínio Lógico.
 
 ## ⚠️ Achado bloqueante para quem assumir o próximo commit (ChatGPT)
 
-Rodando `python3 scripts/audit_antipadrao.py content/medico-plantonista-exu-pe-2026-v3.json --content-dir content --authoring-dir content/medico-plantonista-exu` no banco combinado (130 questões em Conhecimentos Profissionais, após ACLS/BLS/SCA/cp-08), **7 BLOQUEIOs reais**, não falsos positivos de recalibração:
+Rodando `python3 scripts/audit_antipadrao.py content/medico-plantonista-exu-pe-2026-v3.json --content-dir content --authoring-dir content/medico-plantonista-exu` no banco combinado (130 questões em Conhecimentos Profissionais, após ACLS/BLS/SCA/cp-08), **7 BLOQUEIOs detectados na auditoria daquele estado**; P2/V4/V5 foram resolvidos no lote de QA abaixo, restando a calibração documental do piso médio:
 
 - **P2 (frase-muleta), 4 ocorrências:** "nesse contexto" usado como transição em `cp-08` (questão 11) e `cp-21` ACLS (questões 4, 12, 15) — está na lista de frases banidas do plano (§6.2) por ser marca típica de texto gerado por IA. Ocorre também na aula de `cp-26` (não bloqueia, é lição, mas vale limpar).
 - **V4 (termos absolutos desbalanceados):** nas corretas de Conhecimentos Profissionais, 2,4% usam termos absolutos ("sempre/nunca/somente/exclusivamente") contra 12,4% nas erradas — abaixo da proporção mínima exigida (corretas devem ter pelo menos 60% da taxa das erradas). Padrão que o aluno pode explorar: "se tem certeza absoluta, é distrator".
 - **V5 (ressalvas desbalanceadas):** o oposto — corretas usam "pode/geralmente/em regra" em 10,6% contra 4,4% nas erradas, acima do limite de 1,6×. Mesmo problema, sentido inverso.
 - **CALIBRACAO (enunciado curto):** média do banco caiu para 428 caracteres, abaixo do piso de 450 que o script ainda usa. Isso pode ser o **script desatualizado**, não o conteúdo errado: a calibração de 450 veio de uma extrapolação anterior; a medição de 3 provas reais de Médico da IGEDUC (registrada no plano §5.2) achou um perfil **bimodal**, com um caderno (Salgueiro) de média 110 caracteres. Antes de encurtar ou alongar questões para bater 450, vale reavaliar se o limiar do script (`CALIBRATION["mean_min"]` em `scripts/audit_antipadrao.py`) ainda faz sentido à luz desse dado melhor.
 
-**Recomendação:** rodar essa auditoria antes de cada commit (como o runbook pede) e resolver os 7 pontos antes de seguir para novos tópicos — senão o banco cresce carregando o mesmo vício em escala.
+**Status atual:** P2/V4/V5 já foram resolvidos. Falta somente alinhar a constante de calibração do auditor ao piso médico de 400 caracteres documentado no plano §5.2; depois a autoria pode prosseguir.
 
+
+| 22 | 2026-09-23 | *este commit* | **QA P2/V4/V5 resolvido**: 4 frases-muleta bloqueantes removidas de cp-08/cp-21; 12 distratores absolutistas reescritos com erro técnico mais plausível; corretas reequilibradas apenas onde a regra clínica é categórica/condicional. V4: 6.3% corretas × 8.3% erradas; V5: 7.3% × 4.7%. Posições A–E preservadas. Resta apenas alinhar o piso de calibração 450→400 já definido no plano §5.2 | Commit seguinte: alinhar auditor/teste/plano; depois retomar cp-09 |
 
 ## O simulado é 100% do cargo?
 

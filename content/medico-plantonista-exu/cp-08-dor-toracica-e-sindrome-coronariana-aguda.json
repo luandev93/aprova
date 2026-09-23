@@ -70,11 +70,11 @@
       "correct": "Não administrar oxigênio de rotina enquanto a saturação permanecer em 90% ou mais, salvo outra indicação clínica.",
       "distractors": [
         {
-          "body": "Iniciar oxigênio a alto fluxo para manter SpO2 obrigatoriamente em 100%, independentemente da saturação basal.",
+          "body": "Iniciar oxigênio a alto fluxo para buscar SpO2 de 100%, mesmo quando a saturação basal já está preservada.",
           "error_type": "impõe hiperóxia rotineira"
         },
         {
-          "body": "Administrar oxigênio somente após a troponina ultrapassar o percentil 99, pois antes disso existe risco de mascarar isquemia.",
+          "body": "Condicionar o oxigênio ao resultado da troponina, sob a premissa de que a suplementação antes da biomarcagem mascara isquemia.",
           "error_type": "condiciona oxigênio a biomarcador"
         },
         {
@@ -123,7 +123,7 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Homem com SCA chega ao serviço já em uso diário de baixa dose de aspirina por doença arterial coronariana prévia. Não apresenta sangramento ativo, alergia ou outra contraindicação absoluta. A equipe discute se o uso crônico elimina a necessidade da dose inicial recomendada na fase aguda. Qual conduta é compatível com a diretriz de 2025?",
-      "correct": "Administrar dose de ataque de AAS de 162–325 mg, preferencialmente mastigada quando possível, apesar do uso crônico prévio.",
+      "correct": "Administrar dose de ataque de AAS de 162–325 mg, mastigada quando possível, apesar do uso crônico prévio.",
       "distractors": [
         {
           "body": "Manter apenas a dose domiciliar, pois qualquer dose adicional de AAS em quem já usa aspirina aumenta mortalidade por sangramento.",
@@ -134,11 +134,11 @@
           "error_type": "posterga antiagregação de rotina"
         },
         {
-          "body": "Substituir obrigatoriamente o AAS por prasugrel isolado na chegada, independentemente da estratégia de reperfusão.",
+          "body": "Substituir o AAS por prasugrel isolado já na chegada como estratégia padrão, sem vincular a escolha ao método de reperfusão.",
           "error_type": "remove aspirina e impõe P2Y12 isolado"
         },
         {
-          "body": "Administrar AAS somente se a troponina estiver elevada, já que pacientes com angina instável não se beneficiam de antiagregação inicial.",
+          "body": "Adiar o AAS até haver troponina elevada, sob a premissa de que angina instável não se beneficia de antiagregação inicial.",
           "error_type": "condiciona AAS ao biomarcador"
         }
       ],
@@ -213,14 +213,14 @@
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
       "statement": "Mulher de 68 anos apresenta STEMI com 90 minutos de sintomas em hospital sem hemodinâmica. O tempo estimado até dispositivo em centro com PCI é de 150 minutos, mas há antecedente documentado de hemorragia intracraniana espontânea. A equipe reconhece que o tempo isoladamente favoreceria fibrinólise. Qual decisão integra corretamente o risco hemorrágico à estratégia de reperfusão?",
-      "correct": "Não administrar fibrinolítico e providenciar transferência urgente para centro com PCI, porque hemorragia intracraniana prévia é contraindicação absoluta à fibrinólise.",
+      "correct": "Nunca administrar fibrinolítico nesse cenário; providenciar transferência urgente para centro com PCI, pois hemorragia intracraniana prévia é contraindicação absoluta.",
       "distractors": [
         {
           "body": "Administrar metade da dose de fibrinolítico, pois reduzir a dose neutraliza a contraindicação de hemorragia intracraniana prévia.",
           "error_type": "inventa estratégia para contraindicação absoluta"
         },
         {
-          "body": "Realizar fibrinólise em dose plena, já que o atraso maior que 120 minutos sempre prevalece sobre qualquer antecedente hemorrágico.",
+          "body": "Realizar fibrinólise em dose plena, considerando que o atraso maior que 120 minutos prevalece sobre o antecedente de hemorragia intracraniana.",
           "error_type": "ignora contraindicação absoluta"
         },
         {
@@ -322,7 +322,7 @@
           "error_type": "troca terapia padrão por fibrato"
         }
       ],
-      "explanation": "A diretriz recomenda estatina de alta intensidade para todos os pacientes com SCA, salvo impedimento clínico. A necessidade de terapia adicional depende do LDL-C obtido sob tratamento máximo tolerado e do risco residual. Não se exige LDL inicial de 190 mg/dL para indicar estatina nesse contexto.",
+      "explanation": "A diretriz recomenda estatina de alta intensidade para todos os pacientes com SCA, salvo impedimento clínico. A necessidade de terapia adicional depende do LDL-C obtido sob tratamento máximo tolerado e do risco residual. Não se exige LDL inicial de 190 mg/dL para indicar estatina após uma SCA.",
       "reference": "Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. J Am Coll Cardiol. 2025;85(22):2135-2237. DOI 10.1016/j.jacc.2024.11.009."
     },
     {
@@ -338,7 +338,7 @@
           "error_type": "inverte evidência de desfecho"
         },
         {
-          "body": "Escolher obrigatoriamente acesso braquial, pois radial e femoral são considerados equivalentes e obsoletos nas diretrizes atuais.",
+          "body": "Escolher preferencialmente acesso braquial, por considerar radial e femoral equivalentes e obsoletos nas diretrizes atuais.",
           "error_type": "inventa preferência"
         },
         {
@@ -346,7 +346,7 @@
           "error_type": "usa critério isolado"
         },
         {
-          "body": "Evitar qualquer acesso arterial nas primeiras 24 horas da SCA, realizando PCI somente após estabilização bioquímica da troponina.",
+          "body": "Postergar o acesso arterial por 24 horas e realizar PCI após estabilização bioquímica da troponina.",
           "error_type": "posterga intervenção invasiva"
         }
       ],
@@ -390,15 +390,15 @@
       "correct": "Registrar derivações posteriores V7–V9 para investigar infarto posterior quando a suspeita clínica é intermediária ou alta.",
       "distractors": [
         {
-          "body": "Registrar somente derivações direitas V3R–V4R, pois depressão anterior exclui qualquer utilidade de derivações posteriores.",
+          "body": "Priorizar derivações direitas V3R–V4R e dispensar V7–V9, interpretando a depressão anterior como evidência contra infarto posterior.",
           "error_type": "usa derivações inadequadas como exclusivas"
         },
         {
-          "body": "Repetir apenas DII, DIII e aVF em ganho dobrado, porque o infarto posterior sempre se manifesta como supra inferior.",
+          "body": "Concentrar a repetição em DII, DIII e aVF com ganho dobrado, sob a premissa de que o infarto posterior se manifesta como supradesnivelamento inferior.",
           "error_type": "generaliza padrão inferior"
         },
         {
-          "body": "Dispensar novos traçados e aguardar exclusivamente a troponina, já que alterações posteriores nunca modificam estratégia de reperfusão.",
+          "body": "Dispensar novos traçados e aguardar a troponina, assumindo que derivações posteriores não modificariam a estratégia de reperfusão.",
           "error_type": "posterga diagnóstico eletrocardiográfico"
         },
         {

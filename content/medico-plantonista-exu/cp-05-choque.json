@@ -11,7 +11,7 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Um médico atende paciente com sinais de hipoperfusão e precisa organizar rapidamente o diagnóstico diferencial do choque. Para escolher a intervenção inicial, ele separa os mecanismos em perda de volume, falência de bomba, vasodilatação inadequada e obstrução mecânica ao fluxo. Qual associação entre mecanismo e tipo de choque está correta?",
-      "correct": "Choque obstrutivo decorre de barreira mecânica ao enchimento cardíaco ou à ejeção, como pode ocorrer no tamponamento ou na embolia pulmonar grave.",
+      "correct": "Choque obstrutivo decorre de barreira mecânica ao enchimento cardíaco ou à ejeção, como ocorre no tamponamento ou na embolia pulmonar grave.",
       "distractors": [
         {
           "body": "Choque hipovolêmico decorre primariamente de falência contrátil do ventrículo esquerdo, mesmo quando o volume circulante está preservado.",
@@ -191,7 +191,7 @@
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
       "statement": "Um paciente com choque cardiogênico pós-infarto tem estertores difusos, turgência jugular e sinais de hipoperfusão. Um profissional propõe repetidos bolus volumosos de cristalóide apenas porque a pressão está baixa. Qual princípio fisiopatológico deve orientar a decisão antes de expandir volume de forma indiscriminada?",
-      "correct": "Falência de bomba pode coexistir com pressões de enchimento elevadas; grandes volumes podem agravar congestão e devem ser individualizados.",
+      "correct": "Na falência de bomba, pressões de enchimento elevadas tornam grandes volumes capazes de agravar congestão e exigem individualização da expansão volêmica.",
       "distractors": [
         {
           "body": "Todo choque cardiogênico representa hipovolemia absoluta e, portanto, requer expansão agressiva independentemente de congestão.",
@@ -219,10 +219,10 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Paciente traumatizado deteriora rapidamente com hipotensão, dispneia intensa e murmúrio vesicular praticamente ausente de um lado. O quadro clínico é fortemente compatível com pneumotórax hipertensivo, e a equipe considera aguardar radiografia portátil para confirmar o diagnóstico. Qual prioridade melhor trata o mecanismo do choque?",
-      "correct": "Descomprimir imediatamente o tórax e providenciar tratamento definitivo, sem aguardar imagem que atrase intervenção.",
+      "correct": "Nunca aguardar imagem se isso atrasar a descompressão de pneumotórax hipertensivo clinicamente evidente; depois, providenciar tratamento definitivo.",
       "distractors": [
         {
-          "body": "Aguardar radiografia obrigatoriamente, pois pneumotórax hipertensivo nunca deve ser tratado por diagnóstico clínico.",
+          "body": "Aguardar radiografia portátil antes da descompressão, mesmo quando a instabilidade e os achados clínicos já sustentam pneumotórax hipertensivo.",
           "error_type": "condiciona tratamento emergente à imagem"
         },
         {
@@ -458,7 +458,7 @@
           "error_type": "posterga medidas tempo-dependentes"
         },
         {
-          "body": "Classificar o choque exclusivamente pela pressão arterial e manter a mesma hipótese mesmo que o paciente não responda ao tratamento inicial.",
+          "body": "Usar a pressão arterial como critério principal e manter a mesma hipótese mesmo quando o paciente não responde ao tratamento inicial.",
           "error_type": "ignora perfusão e reavaliação"
         }
       ],
