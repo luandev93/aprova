@@ -33,28 +33,33 @@
         "options": [
           {
             "position": 1,
-            "body": "o setor.",
-            "is_correct": false
+            "body": "a análise.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "a comissão.",
-            "is_correct": true
+            "body": "o requerimento.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "a próxima reunião.",
-            "is_correct": false
+            "body": "o setor.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "a análise.",
-            "is_correct": false
+            "body": "a próxima reunião.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "o requerimento.",
-            "is_correct": false
+            "body": "a comissão.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "“Ela” retoma “a comissão”, termo feminino singular mencionado na frase anterior.",
@@ -74,28 +79,33 @@
         "options": [
           {
             "position": 1,
-            "body": "portanto",
-            "is_correct": false
+            "body": "assim",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "por isso",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "assim",
-            "is_correct": false
+            "body": "portanto",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "contudo",
-            "is_correct": true
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "logo",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Contudo” é conectivo adversativo e introduz contraste entre o cadastro estar completo e a devolução por outro problema.",
@@ -116,27 +126,32 @@
           {
             "position": 1,
             "body": "aos erros de preenchimento.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "à equipe.",
-            "is_correct": false
+            "body": "ao resultado estatístico.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "ao preenchimento anterior.",
-            "is_correct": false
+            "body": "à equipe.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "ao resultado estatístico.",
-            "is_correct": false
+            "body": "à revisão do formulário.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "à revisão do formulário.",
-            "is_correct": true
+            "body": "ao preenchimento anterior.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A expressão retoma a ação anterior, “revisou o formulário”, evitando repetição e mantendo a ligação entre as frases.",
@@ -156,28 +171,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O prazo terminou; embora o processo foi arquivado.",
-            "is_correct": false
+            "body": "Os campos obrigatórios foram preenchidos; portanto, o formulário pôde seguir para a etapa seguinte.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O usuário anexou o documento; porque, a pendência foi resolvida.",
-            "is_correct": false
+            "body": "O sistema falhou; entretanto, por causa disso necessariamente foi atualizado.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O sistema falhou; entretanto, por causa disso necessariamente foi atualizado.",
-            "is_correct": false
+            "body": "A equipe conferiu os dados; porém, portanto a solicitação foi recebida.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A equipe conferiu os dados; porém, portanto a solicitação foi recebida.",
-            "is_correct": false
+            "body": "O prazo terminou; embora o processo foi arquivado.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Os campos obrigatórios foram preenchidos; portanto, o formulário pôde seguir para a etapa seguinte.",
-            "is_correct": true
+            "body": "O usuário anexou o documento; porque, a pendência foi resolvida.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Portanto” introduz conclusão decorrente da condição apresentada na primeira oração.",
@@ -198,27 +218,32 @@
           {
             "position": 1,
             "body": "o auxiliar.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "o arquivo.",
-            "is_correct": false
+            "body": "o envio.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "os anexos.",
-            "is_correct": true
+            "body": "o arquivo.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "a conferência.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "o envio.",
-            "is_correct": false
+            "body": "os anexos.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "O pronome oblíquo “-los” retoma “os anexos”, evitando repetição lexical.",
@@ -239,27 +264,32 @@
           {
             "position": 1,
             "body": "apenas “diretor”, obrigatoriamente.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "apenas “protocolo”, obrigatoriamente.",
-            "is_correct": false
+            "body": "o diretor ou o chefe do protocolo, conforme o contexto.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "somente “correção”.",
-            "is_correct": false
+            "body": "nenhum termo anterior.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "o diretor ou o chefe do protocolo, conforme o contexto.",
-            "is_correct": true
+            "body": "somente “correção”.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "nenhum termo anterior.",
-            "is_correct": false
+            "body": "apenas “protocolo”, obrigatoriamente.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O possessivo “seu” pode referir-se a mais de um participante masculino, causando ambiguidade referencial. Uma reescrita deve explicitar de quem é o relatório.",
@@ -279,28 +309,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O documento estava sem assinatura; por isso, foi devolvido para regularização.",
-            "is_correct": true
+            "body": "O documento estava sem assinatura; por isso, antes de não existir.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O documento estava sem assinatura; por isso, embora estivesse assinado.",
-            "is_correct": false
+            "body": "O documento estava sem assinatura; por isso, a ausência de assinatura deixou de ser ausência.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O documento estava sem assinatura; por isso, antes de não existir.",
-            "is_correct": false
+            "body": "O documento estava sem assinatura; por isso, mas foi porque entretanto.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O documento estava sem assinatura; por isso, mas foi porque entretanto.",
-            "is_correct": false
+            "body": "O documento estava sem assinatura; por isso, foi devolvido para regularização.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O documento estava sem assinatura; por isso, a ausência de assinatura deixou de ser ausência.",
-            "is_correct": false
+            "body": "O documento estava sem assinatura; por isso, embora estivesse assinado.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A falta de assinatura pode motivar devolução para regularização; “por isso” expressa consequência.",
@@ -320,28 +355,33 @@
         "options": [
           {
             "position": 1,
-            "body": "introduzir tema sem relação com a frase anterior.",
-            "is_correct": false
+            "body": "negar a existência do sistema.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "negar a existência do sistema.",
-            "is_correct": false
+            "body": "marcar oposição entre duas ideias.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "retomar “um novo sistema” por substituição lexical relacionada.",
-            "is_correct": true
+            "body": "introduzir tema sem relação com a frase anterior.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "marcar oposição entre duas ideias.",
-            "is_correct": false
+            "body": "retomar “um novo sistema” por substituição lexical relacionada.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "eliminar qualquer referente anterior.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“O software” retoma semanticamente o “novo sistema”, produzindo continuidade sem repetir a mesma expressão.",
@@ -361,28 +401,33 @@
         "options": [
           {
             "position": 1,
-            "body": "A servidora avisou à coordenadora sobre o bloqueio do acesso da coordenadora.",
-            "is_correct": true
+            "body": "A servidora avisou que seu acesso da coordenadora seria bloqueado.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A servidora avisou que seu acesso da coordenadora seria bloqueado.",
-            "is_correct": false
+            "body": "A servidora avisou à coordenadora sobre o bloqueio do acesso da coordenadora.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "A servidora avisou à coordenadora que seu acesso dela seria bloqueado.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A servidora avisou à coordenadora, seu acesso seria bloqueado.",
-            "is_correct": false
+            "body": "A servidora avisou à coordenadora que o acesso seria bloqueado, sem indicar de quem.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "A servidora avisou à coordenadora que o acesso seria bloqueado, sem indicar de quem.",
-            "is_correct": false
+            "body": "A servidora avisou à coordenadora, seu acesso seria bloqueado.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A repetição controlada de “da coordenadora” remove a ambiguidade. Em textos administrativos, clareza referencial é preferível a um pronome ambíguo.",
@@ -402,28 +447,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Apesar disso",
-            "is_correct": false
+            "body": "Embora",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "Em seguida",
-            "is_correct": true
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Porque",
-            "is_correct": false
+            "body": "Caso contrário",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Embora",
-            "is_correct": false
+            "body": "Apesar disso",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Caso contrário",
-            "is_correct": false
+            "body": "Porque",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Em seguida” marca progressão temporal entre o protocolo e o encaminhamento.",
@@ -443,28 +493,33 @@
         "options": [
           {
             "position": 1,
-            "body": "os incompletos e os completos.",
-            "is_correct": false
+            "body": "a análise e a complementação.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "a equipe e os formulários.",
-            "is_correct": false
+            "body": "os formulários e a equipe.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "os completos e os incompletos.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "a análise e a complementação.",
-            "is_correct": false
+            "body": "a equipe e os formulários.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "os formulários e a equipe.",
-            "is_correct": false
+            "body": "os incompletos e os completos.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "No contraste apresentado, “Estes” retoma o referente mais próximo, “os completos”; “aqueles” retoma “os incompletos”.",
@@ -484,28 +539,33 @@
         "options": [
           {
             "position": 1,
-            "body": "portanto",
-            "is_correct": false
+            "body": "porque",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "porque",
-            "is_correct": false
+            "body": "caso",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "embora",
-            "is_correct": false
+            "body": "mas",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "mas",
-            "is_correct": true
+            "body": "portanto",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "caso",
-            "is_correct": false
+            "body": "embora",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A construção correlativa padrão é “não apenas... mas também...”.",
@@ -525,28 +585,33 @@
         "options": [
           {
             "position": 1,
-            "body": "causa.",
-            "is_correct": true
+            "body": "condição.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "conclusão.",
-            "is_correct": false
+            "body": "comparação.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "oposição.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "condição.",
-            "is_correct": false
+            "body": "causa.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "comparação.",
-            "is_correct": false
+            "body": "conclusão.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Porque” introduz a causa da prorrogação: a indisponibilidade do sistema.",
@@ -607,28 +672,33 @@
         "options": [
           {
             "position": 1,
-            "body": "prazos.",
-            "is_correct": false
+            "body": "o levantamento sobre custos.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "a chefia.",
-            "is_correct": false
+            "body": "a solicitação inteira.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "o levantamento sobre custos.",
-            "is_correct": true
+            "body": "hoje.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "hoje.",
-            "is_correct": false
+            "body": "a chefia.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "a solicitação inteira.",
-            "is_correct": false
+            "body": "prazos.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A sequência “um... outro” é retomada por “o primeiro” e “o segundo”; o segundo corresponde ao levantamento sobre custos.",
@@ -649,27 +719,32 @@
           {
             "position": 1,
             "body": "Logo",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "Por conseguinte",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Assim",
-            "is_correct": false
+            "body": "Entretanto",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Entretanto",
-            "is_correct": true
+            "body": "Portanto",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Portanto",
-            "is_correct": false
+            "body": "Assim",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Entretanto” marca contraste entre a correção dos documentos e a pendência de assinatura.",
@@ -689,28 +764,33 @@
         "options": [
           {
             "position": 1,
-            "body": "os ofícios.",
-            "is_correct": true
+            "body": "o ato de digitalizar.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "o servidor.",
-            "is_correct": false
+            "body": "o setor.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "a pasta.",
-            "is_correct": false
+            "body": "os ofícios.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "o setor.",
-            "is_correct": false
+            "body": "a pasta.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "o ato de digitalizar.",
-            "is_correct": false
+            "body": "o servidor.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O pronome “os” retoma “os ofícios”, objeto já mencionado.",
@@ -771,28 +851,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Maria e João.",
-            "is_correct": false
+            "body": "João e telefone.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "João e Maria.",
-            "is_correct": true
+            "body": "cadastros e telefone.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "João e telefone.",
-            "is_correct": false
+            "body": "Maria e João.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "endereço e Maria.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "cadastros e telefone.",
-            "is_correct": false
+            "body": "João e Maria.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "Na oposição tradicional, “aquele” retoma o termo mais distante (João) e “esta” o mais próximo (Maria).",
@@ -812,28 +897,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O prazo terminou; por isso, o sistema bloqueou novos envios.",
-            "is_correct": false
+            "body": "Embora o atendimento tivesse terminado, a equipe permaneceu no setor para concluir tarefas internas.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Embora o atendimento tivesse terminado, a equipe permaneceu no setor para concluir tarefas internas.",
-            "is_correct": false
+            "body": "O formulário estava incompleto; portanto, foi solicitada complementação.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O formulário estava incompleto; portanto, foi solicitada complementação.",
-            "is_correct": false
+            "body": "O sistema foi atualizado; contudo, a versão antiga foi substituída pela nova, exatamente como planejado.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O sistema foi atualizado; contudo, a versão antiga foi substituída pela nova, exatamente como planejado.",
-            "is_correct": true
+            "body": "Se houver pendência, o usuário será orientado sobre a regularização.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Se houver pendência, o usuário será orientado sobre a regularização.",
-            "is_correct": false
+            "body": "O prazo terminou; por isso, o sistema bloqueou novos envios.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Contudo” sugere oposição, mas a substituição da versão antiga pela nova é apresentada como resultado esperado da atualização, sem contraste. Outro conectivo ou simples justaposição seria mais adequado.",
@@ -894,28 +984,33 @@
         "options": [
           {
             "position": 1,
-            "body": "somente a publicação.",
-            "is_correct": false
+            "body": "apenas a revisão dos modelos, excluindo as demais ações.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "o conjunto de ações anteriores.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "apenas a revisão dos modelos, excluindo as demais ações.",
-            "is_correct": false
+            "body": "somente a publicação.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "um fato futuro não mencionado.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "a equipe como pessoa.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Depois disso” resume a sequência anterior de revisão, atualização e teste, marcando avanço temporal.",
@@ -935,28 +1030,33 @@
         "options": [
           {
             "position": 1,
-            "body": "ainda que",
-            "is_correct": false
+            "body": "porque",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "portanto",
-            "is_correct": false
+            "body": "contudo",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "porque",
-            "is_correct": true
+            "body": "se",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "se",
-            "is_correct": false
+            "body": "ainda que",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "contudo",
-            "is_correct": false
+            "body": "portanto",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Visto que” tem valor causal no contexto e pode ser substituído por “porque”.",
@@ -976,28 +1076,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Carlos informou a Paulo que seu acesso expirou.",
-            "is_correct": false
+            "body": "O protocolo encaminhou o pedido à comissão; ela registrou a decisão no sistema.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A analista falou com a gerente sobre sua senha, sem indicar de quem era a senha.",
-            "is_correct": false
+            "body": "Carlos informou a Paulo que seu acesso expirou.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "João entregou a Pedro seu documento e saiu.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A diretora avisou à coordenadora que seu relatório seria revisto.",
-            "is_correct": false
+            "body": "A analista falou com a gerente sobre sua senha, sem indicar de quem era a senha.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O protocolo encaminhou o pedido à comissão; ela registrou a decisão no sistema.",
-            "is_correct": true
+            "body": "A diretora avisou à coordenadora que seu relatório seria revisto.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Em C, “ela” retoma de forma clara “a comissão”, único referente feminino singular compatível. Nas demais, o possessivo pode referir-se a mais de uma pessoa.",
