@@ -672,3 +672,13 @@ Sincronize a branch sem sobrescrever os commits existentes, leia os arquivos obr
 - próximo trabalho: **Fase 5 — auditoria global/deduplicação/reposição**;
 - Fase 2 continua aberta no baseline real do PostgreSQL e testes isolados;
 - produção, migration, importação, publicação e deploy continuam **não executados**.
+
+
+### Fase 5 — gate global local preparado
+- criado `content/tools/audit-auxiliar-administrativo-global.mjs`;
+- o gate valida **59 arquivos tópicos / 1.200 questões / 50 calibração**;
+- audita IDs, estrutura 5 alternativas, uma correta, PENDENTE, duplicata exata e referência explícita à letra correta;
+- audita streak, repetição adjacente, blocos A-E, periodicidade e diversidade das transições por disciplina;
+- compara as 1.200 tópicas contra os manifestos v3 versionados e `desafio-simulado`, com colisão exata e Jaccard >= 0,55;
+- o script **não substitui** o baseline real read-only do PostgreSQL de produção;
+- o próximo bloqueio real continua sendo executar `export-production-content-baseline.sh` no ambiente com acesso ao banco, sem escrita.
