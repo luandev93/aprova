@@ -33,28 +33,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Foram juntado ao processo as certidões solicitadas.",
-            "is_correct": false
+            "body": "Foram juntadas ao processo os certidões solicitados.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Foram juntadas ao processo os certidões solicitados.",
-            "is_correct": false
+            "body": "Foram juntados ao processo as certidões solicitadas.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "Foram juntadas ao processo as certidões solicitadas.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Foi juntadas ao processo as certidões solicitada.",
-            "is_correct": false
+            "body": "Foram juntado ao processo as certidões solicitadas.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Foram juntados ao processo as certidões solicitadas.",
-            "is_correct": false
+            "body": "Foi juntadas ao processo as certidões solicitada.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Certidões” é substantivo feminino plural; por isso, as formas que a qualificam ou integram a construção passiva devem concordar: “juntadas” e “solicitadas”.",
@@ -74,28 +79,33 @@
         "options": [
           {
             "position": 1,
-            "body": "As servidoras ficaram meio preocupadas com o prazo.",
-            "is_correct": true
+            "body": "A servidora ficou meia preocupada com o prazo.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "As servidoras ficaram meias preocupadas com o prazo.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "Os servidores ficaram meios preocupados com o prazo.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A servidora ficou meia preocupada com o prazo.",
-            "is_correct": false
+            "body": "As servidoras ficaram meios preocupadas com o prazo.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "As servidoras ficaram meios preocupadas com o prazo.",
-            "is_correct": false
+            "body": "As servidoras ficaram meio preocupadas com o prazo.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "Quando “meio” equivale a “um pouco”, funciona como advérbio e permanece invariável: “meio preocupadas”.",
@@ -156,28 +166,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Muito obrigado, disse a servidora.",
-            "is_correct": false
+            "body": "Muita obrigado, disse a servidora.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Muito obrigada, disse a servidora.",
-            "is_correct": true
+            "body": "Muitos obrigada, disse a servidora.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Muitos obrigada, disse a servidora.",
-            "is_correct": false
+            "body": "Muito obrigado, disse a servidora.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Muito obrigadas, disse a servidora.",
-            "is_correct": false
+            "body": "Muito obrigada, disse a servidora.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Muita obrigado, disse a servidora.",
-            "is_correct": false
+            "body": "Muito obrigadas, disse a servidora.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Na fórmula de agradecimento, “obrigado/obrigada” concorda com quem fala. Como o falante é uma servidora, usa-se “obrigada”.",
@@ -198,27 +213,32 @@
           {
             "position": 1,
             "body": "As servidoras mesmo revisaram os formulários.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "As servidora mesmas revisaram os formulários.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "As servidoras mesmos revisaram os formulários.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "As servidoras mesmas revisaram os formulários.",
-            "is_correct": true
+            "body": "As servidoras mesma revisaram os formulários.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "As servidoras mesma revisaram os formulários.",
-            "is_correct": false
+            "body": "As servidoras mesmas revisaram os formulários.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "Com sentido de “próprias”, “mesmo” é variável e concorda com o termo a que se refere: “as servidoras mesmas”.",
@@ -239,27 +259,32 @@
           {
             "position": 1,
             "body": "As técnicas ficaram só na sala após o expediente.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Os técnicos ficou sós na sala após o expediente.",
-            "is_correct": false
+            "body": "As técnicas ficaram sóses na sala após o expediente.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Os técnicos ficaram sós na sala após o expediente.",
-            "is_correct": true
+            "body": "Os técnicos ficaram sóses na sala após o expediente.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "As técnicas ficaram sóses na sala após o expediente.",
-            "is_correct": false
+            "body": "Os técnicos ficaram sós na sala após o expediente.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Os técnicos ficaram sóses na sala após o expediente.",
-            "is_correct": false
+            "body": "Os técnicos ficou sós na sala após o expediente.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Com sentido de “sozinho”, “só” é adjetivo e varia: singular “só”, plural “sós”.",
@@ -279,28 +304,33 @@
         "options": [
           {
             "position": 1,
-            "body": "As planilhas seguem em anexo.",
-            "is_correct": true
+            "body": "As planilhas seguem em anexa.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "As planilhas seguem em anexas.",
-            "is_correct": false
+            "body": "A planilha segue em anexa.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Os relatórios seguem em anexos.",
-            "is_correct": false
+            "body": "As planilhas seguem em anexas.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A planilha segue em anexa.",
-            "is_correct": false
+            "body": "As planilhas seguem em anexo.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "As planilhas seguem em anexa.",
-            "is_correct": false
+            "body": "Os relatórios seguem em anexos.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A locução “em anexo” é invariável. Diferentemente do adjetivo “anexo”, não concorda com o substantivo.",
@@ -320,28 +350,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Havia bastante requerimentos e servidores bastantes atentos.",
-            "is_correct": false
+            "body": "Havia bastantes requerimentos e servidores bastante atentos.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Havia bastantes requerimento e servidores bastante atentos.",
-            "is_correct": false
+            "body": "Havia bastante requerimentos e servidores bastante atentos.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Havia bastante requerimentos e servidores bastante atentos.",
-            "is_correct": false
+            "body": "Havia bastantes requerimento e servidores bastante atentos.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "Havia bastantes requerimentos e servidores bastantes atentos.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Havia bastantes requerimentos e servidores bastante atentos.",
-            "is_correct": true
+            "body": "Havia bastante requerimentos e servidores bastantes atentos.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Antes de substantivo, “bastante” pode equivaler a “muitos” e varia: “bastantes requerimentos”. Como advérbio intensificando “atentos”, permanece invariável: “bastante atentos”.",
@@ -362,27 +397,32 @@
           {
             "position": 1,
             "body": "É proibido a entrada de pessoas não autorizadas.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "É proibida a entrada de pessoas não autorizadas.",
-            "is_correct": true
+            "body": "São proibido a entrada de pessoas não autorizadas.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "É proibidas a entrada de pessoas não autorizadas.",
-            "is_correct": false
+            "body": "É proibida a entrada de pessoas não autorizadas.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "É proibida entrada de pessoas não autorizadas.",
-            "is_correct": false
+            "body": "É proibidas a entrada de pessoas não autorizadas.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "São proibido a entrada de pessoas não autorizadas.",
-            "is_correct": false
+            "body": "É proibida entrada de pessoas não autorizadas.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Com o substantivo determinado pelo artigo “a”, o predicativo concorda com ele: “É proibida a entrada”.",
@@ -403,27 +443,32 @@
           {
             "position": 1,
             "body": "É necessário a apresentação do documento original.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "São necessária a apresentação do documento original.",
-            "is_correct": false
+            "body": "É necessária a apresentação do documento original.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "É necessários a apresentação do documento original.",
-            "is_correct": false
+            "body": "É necessárias a apresentação do documento original.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "É necessária a apresentação do documento original.",
-            "is_correct": true
+            "body": "É necessários a apresentação do documento original.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "É necessárias a apresentação do documento original.",
-            "is_correct": false
+            "body": "São necessária a apresentação do documento original.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Como “apresentação” vem determinada pelo artigo “a”, o adjetivo deve concordar no feminino singular: “necessária”.",
@@ -443,28 +488,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Os fornecedores estão quite com suas obrigações.",
-            "is_correct": false
+            "body": "Os fornecedor estão quites com suas obrigações.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Os fornecedor estão quites com suas obrigações.",
-            "is_correct": false
+            "body": "Os fornecedores estão quite com suas obrigações.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "Os fornecedores estão quites com suas obrigações.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Os fornecedores estão quita com suas obrigações.",
-            "is_correct": false
+            "body": "Os fornecedores estão quites com sua obrigaçãos.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Os fornecedores estão quites com sua obrigaçãos.",
-            "is_correct": false
+            "body": "Os fornecedores estão quita com suas obrigações.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Quite” é adjetivo e concorda em número com o termo a que se refere: “os fornecedores estão quites”.",
@@ -484,28 +534,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O parecer e a certidão permaneceram arquivados em pasta própria.",
-            "is_correct": true
+            "body": "O parecer e a certidão permaneceram arquivadas em pasta própria.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O parecer e a certidão permaneceram arquivadas em pasta própria.",
-            "is_correct": false
+            "body": "O parecer e a certidão permaneceram arquivado em pasta própria.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O parecer e a certidão permaneceu arquivado em pasta própria.",
-            "is_correct": false
+            "body": "O parecer e a certidão permaneceram arquivada em pasta própria.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O parecer e a certidão permaneceram arquivado em pasta própria.",
-            "is_correct": false
+            "body": "O parecer e a certidão permaneceu arquivado em pasta própria.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O parecer e a certidão permaneceram arquivada em pasta própria.",
-            "is_correct": false
+            "body": "O parecer e a certidão permaneceram arquivados em pasta própria.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "Quando o adjetivo posposto se refere a substantivos de gêneros diferentes, a concordância regular vai ao masculino plural: “arquivados”.",
@@ -526,27 +581,32 @@
           {
             "position": 1,
             "body": "A equipe revisou o ofício e a certidão completa.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A equipe revisou o ofício e a certidão completas.",
-            "is_correct": false
+            "body": "A equipe revisou o ofício e a certidão completos.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "A equipe revisou o ofício e a certidão completo.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A equipe revisou o ofício e a certidão completaos.",
-            "is_correct": false
+            "body": "A equipe revisou o ofício e a certidão completas.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "A equipe revisou o ofício e a certidão completos.",
-            "is_correct": true
+            "body": "A equipe revisou o ofício e a certidão completaos.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O adjetivo refere-se simultaneamente a “ofício” e “certidão”; por haver gêneros diferentes, usa-se o masculino plural: “completos”.",
@@ -566,28 +626,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Está incluso no processo as declarações solicitadas.",
-            "is_correct": false
+            "body": "Estão inclusas no processo as declarações solicitadas.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Estão inclusas no processo as declarações solicitadas.",
-            "is_correct": true
+            "body": "Estão inclusos no processo as declarações solicitadas.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "Estão incluso no processo as declarações solicitadas.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Está inclusas no processo as declarações solicitadas.",
-            "is_correct": false
+            "body": "Está incluso no processo as declarações solicitadas.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Estão inclusos no processo as declarações solicitadas.",
-            "is_correct": false
+            "body": "Está inclusas no processo as declarações solicitadas.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Inclusas” concorda com “as declarações”, feminino plural; a forma verbal também vai ao plural: “estão inclusas”.",
@@ -607,28 +672,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Dado as inconsistências, o setor refez a conferência.",
-            "is_correct": false
+            "body": "Dadas as inconsistências, o setor refez a conferência.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Dadas os inconsistências, o setor refez a conferência.",
-            "is_correct": false
+            "body": "Dado os inconsistências, o setor refez a conferência.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Dado os inconsistências, o setor refez a conferência.",
-            "is_correct": false
+            "body": "Dados as inconsistências, o setor refez a conferência.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Dadas as inconsistências, o setor refez a conferência.",
-            "is_correct": true
+            "body": "Dadas os inconsistências, o setor refez a conferência.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Dados as inconsistências, o setor refez a conferência.",
-            "is_correct": false
+            "body": "Dado as inconsistências, o setor refez a conferência.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Na construção reduzida “dadas as inconsistências”, o particípio/adjetivo concorda com o substantivo feminino plural.",
@@ -649,27 +719,32 @@
           {
             "position": 1,
             "body": "Foram enviados documentos o mais completos possíveis.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "Foram enviados documentos os mais completo possível.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Foram enviados documentos o mais completos possível.",
-            "is_correct": true
+            "body": "Foram enviados documentos o mais completo possíveis.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Foram enviados documentos o mais completo possíveis.",
-            "is_correct": false
+            "body": "Foram enviados documentos os mais completos possível.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Foram enviados documentos os mais completos possível.",
-            "is_correct": false
+            "body": "Foram enviados documentos o mais completos possível.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "Na estrutura “o mais ... possível”, “possível” permanece no singular: “documentos o mais completos possível”.",
@@ -689,28 +764,33 @@
         "options": [
           {
             "position": 1,
-            "body": "As cópias e os originais permaneceram intactos.",
-            "is_correct": true
+            "body": "As cópias e os originais permaneceu intactos.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "As cópias e os originais permaneceram intactas.",
-            "is_correct": false
+            "body": "As cópias e os originais permaneceram intacto.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "As cópias e os originais permaneceu intactos.",
-            "is_correct": false
+            "body": "As cópias e os originais permaneceram intactos.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "As cópias e os originais permaneceram intacto.",
-            "is_correct": false
+            "body": "As cópias e os originais permaneceram intactas.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "As cópias e os originais permaneceram intactas e intacto.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O predicativo refere-se a dois substantivos de gêneros diferentes; a concordância regular é no masculino plural: “intactos”.",
@@ -730,28 +810,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Os relatórios ficaram tal quais os modelos aprovados.",
-            "is_correct": false
+            "body": "Os relatórios ficaram tais qual os modelos aprovados.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Os relatórios ficaram tais qual os modelos aprovados.",
-            "is_correct": false
+            "body": "Os relatórios ficaram tais quais os modelos aprovados.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Os relatórios ficaram tal qual os modelos aprovados.",
-            "is_correct": false
+            "body": "Os relatórios ficaram tais qualis os modelos aprovados.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Os relatórios ficaram tais qualis os modelos aprovados.",
-            "is_correct": false
+            "body": "Os relatórios ficaram tal qual os modelos aprovados.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Os relatórios ficaram tais quais os modelos aprovados.",
-            "is_correct": true
+            "body": "Os relatórios ficaram tal quais os modelos aprovados.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Em “tal... qual”, cada termo concorda com seu referente: “tais” com “relatórios” e “quais” com “modelos”.",
@@ -772,27 +857,32 @@
           {
             "position": 1,
             "body": "A reunião começou ao meio-dia e meio.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "A reunião começou ao meio-dia e meia.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "A reunião começou à meio-dia e meia.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "A reunião começou ao meio-dia e meias.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "A reunião começou ao meio dia e meio.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Na expressão de horário, “meia” corresponde a “meia hora”; por isso, a forma correta é “meio-dia e meia”.",
@@ -812,28 +902,33 @@
         "options": [
           {
             "position": 1,
-            "body": "As servidoras ficaram só, mas sós por alguns minutos.",
-            "is_correct": false
+            "body": "As servidoras ficaram sós, mas sós por alguns minutos apenas.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "As servidoras ficaram sós, mas sós por alguns minutos apenas.",
-            "is_correct": false
+            "body": "As servidoras ficaram só, mas só durante a conferência.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "As servidoras ficaram só, mas só durante a conferência.",
-            "is_correct": false
+            "body": "As servidoras ficaram só, mas sós por alguns minutos.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "As servidoras ficaram sós, mas só durante a conferência.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "As servidoras ficaram sóses, mas só durante a conferência.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "No primeiro caso, “sós” significa “sozinhas” e varia; no segundo, “só” significa “apenas” e funciona como advérbio, permanecendo invariável.",
@@ -853,28 +948,33 @@
         "options": [
           {
             "position": 1,
-            "body": "As empresas e o órgão declararam-se quite com o Município.",
-            "is_correct": false
+            "body": "As empresas e o órgão declararam-se quiteses com o Município.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "As empresas e o órgão declarou-se quites com o Município.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "As empresas e o órgão declararam-se quites com o Município.",
-            "is_correct": true
+            "body": "As empresas e o órgão declararam-se quite com o Município.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "As empresas e o órgão declararam-se quita com o Município.",
-            "is_correct": false
+            "body": "As empresas e o órgão declararam-se quites com o Município.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "As empresas e o órgão declararam-se quiteses com o Município.",
-            "is_correct": false
+            "body": "As empresas e o órgão declararam-se quita com o Município.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O adjetivo “quite” vai ao plural porque se refere ao sujeito composto: “as empresas e o órgão ... quites”.",
@@ -894,28 +994,33 @@
         "options": [
           {
             "position": 1,
-            "body": "“Muito obrigadas”, disseram as servidoras.",
-            "is_correct": true
+            "body": "“Muitos obrigada”, disseram as servidoras.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "“Muito obrigado”, disseram as servidoras.",
-            "is_correct": false
+            "body": "“Muito obrigadas”, disseram as servidoras.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "“Muita obrigadas”, disseram as servidoras.",
-            "is_correct": false
+            "body": "“Muito obrigado”, disseram as servidoras.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "“Muitos obrigada”, disseram as servidoras.",
-            "is_correct": false
+            "body": "“Muita obrigadas”, disseram as servidoras.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "“Muito obrigados”, disseram as servidoras.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Como quem agradece são duas mulheres, o adjetivo deve ir ao feminino plural: “obrigadas”.",
@@ -935,28 +1040,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Segue anexo ao processo o ofício e a certidão.",
-            "is_correct": false
+            "body": "Seguem anexos ao processo o ofício e a certidão.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "Seguem anexas ao processo o ofício e a certidão.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Segue anexos ao processo o ofício e a certidão.",
-            "is_correct": false
+            "body": "Seguem anexa ao processo o ofício e a certidão.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Seguem anexa ao processo o ofício e a certidão.",
-            "is_correct": false
+            "body": "Segue anexo ao processo o ofício e a certidão.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Seguem anexos ao processo o ofício e a certidão.",
-            "is_correct": true
+            "body": "Segue anexos ao processo o ofício e a certidão.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O sujeito composto “o ofício e a certidão” exige “seguem”; o predicativo/adjetivo referente aos dois substantivos de gêneros diferentes fica no masculino plural: “anexos”.",
@@ -976,28 +1086,33 @@
         "options": [
           {
             "position": 1,
-            "body": "É bom a água do bebedouro após a manutenção.",
-            "is_correct": false
+            "body": "É boa a água do bebedouro após a manutenção.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "É boa a água do bebedouro após a manutenção.",
-            "is_correct": true
+            "body": "É bom as água do bebedouro após a manutenção.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "São boa a água do bebedouro após a manutenção.",
-            "is_correct": false
+            "body": "É boas a água do bebedouro após a manutenção.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "É boas a água do bebedouro após a manutenção.",
-            "is_correct": false
+            "body": "É bom a água do bebedouro após a manutenção.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "É bom as água do bebedouro após a manutenção.",
-            "is_correct": false
+            "body": "São boa a água do bebedouro após a manutenção.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Com o substantivo determinado pelo artigo “a”, o adjetivo concorda com ele: “É boa a água...”.",
@@ -1017,28 +1132,33 @@
         "options": [
           {
             "position": 1,
-            "body": "A ata e o relatório foram consideradas válidas.",
-            "is_correct": false
+            "body": "A ata e o relatório foram considerado válido.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A ata e o relatório foram considerado válido.",
-            "is_correct": false
+            "body": "A ata e o relatório foram consideradas válidos.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "A ata e o relatório foi considerados válidos.",
-            "is_correct": false
+            "body": "A ata e o relatório foram considerados válidos.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A ata e o relatório foram considerados válidos.",
-            "is_correct": true
+            "body": "A ata e o relatório foram consideradas válidas.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "A ata e o relatório foram consideradas válidos.",
-            "is_correct": false
+            "body": "A ata e o relatório foi considerados válidos.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O predicativo refere-se ao conjunto “a ata e o relatório”; com gêneros diferentes, emprega-se o masculino plural: “considerados válidos”.",
@@ -1058,28 +1178,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Havia bastante pendências, mas as servidoras estavam meias cansadas e permaneceram só até o fim.",
-            "is_correct": false
+            "body": "Havia bastantes pendências, mas as servidoras estavam meias cansadas e permaneceram sós até o fim.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Havia bastantes pendências, mas as servidoras estavam meias cansadas e permaneceram sós até o fim.",
-            "is_correct": false
+            "body": "Havia bastante pendências, mas as servidoras estavam meio cansadas e permaneceram sós até o fim.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "Havia bastantes pendências, mas as servidoras estavam meio cansadas e permaneceram sós até o fim.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Havia bastante pendências, mas as servidoras estavam meio cansadas e permaneceram sós até o fim.",
-            "is_correct": false
+            "body": "Havia bastantes pendências, mas as servidoras estavam meios cansadas e permaneceram só até o fim.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Havia bastantes pendências, mas as servidoras estavam meios cansadas e permaneceram só até o fim.",
-            "is_correct": false
+            "body": "Havia bastante pendências, mas as servidoras estavam meias cansadas e permaneceram só até o fim.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Bastantes” varia porque determina “pendências”; “meio”, com sentido de “um pouco”, é advérbio e não varia; “sós”, com sentido de “sozinhas”, concorda com “servidoras”.",
