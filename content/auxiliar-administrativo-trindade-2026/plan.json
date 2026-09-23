@@ -11,7 +11,7 @@
     ],
     "scope": "Edital oficial reconferido na versão atualizada de 17/09/2026; matriz de 59 tópicos preservada. Corpus IGEDUC de calibração: 13 cadernos administrativos, 800 questões e 13 gabaritos."
   },
-  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_POR_240_INF_180_CP_480_DA_75_DE_300",
+  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_POR_240_INF_180_CP_480_DA_168_DE_300",
   "minimum_validated_questions": 1000,
   "production_target": 1200,
   "subjects": [
@@ -704,46 +704,54 @@
         {
           "key": "AUX-DA-05",
           "official_title": "Fiscalização e gestão de contratos administrativos",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "20_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 20,
           "official_evidence_refs": [
             "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos"
-          ]
+          ],
+          "produced_questions": 20,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-06",
           "official_title": "Improbidade administrativa (Lei nº 8.429/1992, com alterações)",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "20_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 20,
           "official_evidence_refs": [
             "Pão de Açúcar/AL 2026 Q51/Q54"
-          ]
+          ],
+          "produced_questions": 20,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-07",
           "official_title": "Licitações e contratos administrativos (Lei nº 14.133/2021)",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "35_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 35,
           "official_evidence_refs": [
             "AESGA Garanhuns/PE 2025 Q27/Q28/Q30/Q31/Q32"
-          ]
+          ],
+          "produced_questions": 35,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-08",
           "official_title": "Poder de polícia administrativa e sua aplicação na fiscalização",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "18_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 18,
           "official_evidence_refs": [
             "Belo Jardim/PE 2023 Q18"
-          ]
+          ],
+          "produced_questions": 18,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-09",
@@ -854,8 +862,8 @@
     "documentary_phase_status": "CONCLUIDA",
     "direct_igeduc_topic_evidence": 58,
     "adjacent_igeduc_topic_evidence": 1,
-    "total_questions_produced": 1025,
-    "course_staging_questions_produced": 975,
+    "total_questions_produced": 1118,
+    "course_staging_questions_produced": 1068,
     "locally_audited_topic_lessons": 3,
     "portuguese_planned_questions": 240,
     "portuguese_questions_produced": 240,
@@ -864,7 +872,7 @@
     "informatics_planned_questions": 180,
     "informatics_questions_produced": 180,
     "informatics_topics_with_lesson": 15,
-    "total_topics_with_lesson_draft": 48,
+    "total_topics_with_lesson_draft": 52,
     "senior_editorial_gate_status": "ATIVO",
     "senior_gate_new_informatics_topics_structurally_audited": 3,
     "informatics_topics_structurally_complete": 15,
@@ -899,8 +907,8 @@
     },
     "professional_exact_duplicate_statements_across_completed_topics": 0,
     "professional_topics_structurally_complete": 20,
-    "answer_order_randomized_questions": 950,
-    "answer_order_randomized_topical_questions": 900,
+    "answer_order_randomized_questions": 1118,
+    "answer_order_randomized_topical_questions": 1068,
     "answer_order_randomized_calibration_questions": 50,
     "answer_position_explicit_references_remaining": 0,
     "answer_sequence_policy": "BALANCED_MARGINAL_RANDOM_ORDER_WITH_ANTI_PATTERN_AUDIT",
@@ -949,21 +957,21 @@
       }
     },
     "administrative_law_planned_questions": 300,
-    "administrative_law_questions_produced": 75,
-    "administrative_law_topics_with_lesson": 4,
-    "administrative_law_topics_structurally_complete": 4,
-    "senior_gate_administrative_law_questions_structurally_audited": 75,
+    "administrative_law_questions_produced": 168,
+    "administrative_law_topics_with_lesson": 8,
+    "administrative_law_topics_structurally_complete": 8,
+    "senior_gate_administrative_law_questions_structurally_audited": 168,
     "administrative_law_answer_distribution": {
-      "A": 16,
-      "B": 16,
-      "C": 15,
-      "D": 14,
-      "E": 14
+      "A": 35,
+      "B": 35,
+      "C": 34,
+      "D": 32,
+      "E": 32
     },
     "administrative_law_difficulty_distribution": {
-      "FACIL": 22,
-      "MEDIO": 27,
-      "DIFICIL": 26
+      "FACIL": 50,
+      "MEDIO": 64,
+      "DIFICIL": 54
     },
     "administrative_law_exact_duplicate_statements_across_completed_topics": 0
   },
