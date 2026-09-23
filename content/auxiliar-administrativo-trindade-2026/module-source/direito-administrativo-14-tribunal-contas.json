@@ -1,0 +1,739 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Direito Administrativo",
+    "topic_key": "AUX-DA-14",
+    "topic": "Tribunal de Contas: competências e natureza jurídica",
+    "position": 14,
+    "source_section": "Edital Trindade/PE 2026 — Direito Administrativo",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 14,
+    "produced_in_this_file": 14
+  },
+  "lesson": {
+    "title": "Aula 14 — Tribunal de Contas",
+    "objective": "Identificar a natureza constitucional dos Tribunais de Contas e as principais competências de fiscalização, parecer, julgamento administrativo de contas, auditoria, sanção e correção.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 14 — Tribunal de Contas\n\n## 1. Natureza\nO TCU é órgão constitucional de controle externo. Auxilia o Congresso Nacional, mas possui competências próprias e não integra o Poder Judiciário.\n\n## 2. Contas do Presidente\nAprecia e emite parecer prévio; o julgamento político compete ao Congresso.\n\n## 3. Contas de gestores\nJulga administrativamente contas de administradores e responsáveis nas hipóteses constitucionais.\n\n## 4. Pessoal\nAprecia legalidade de admissões para registro, com ressalvas constitucionais.\n\n## 5. Auditoria\nRealiza inspeções e auditorias contábeis, financeiras, orçamentárias, operacionais e patrimoniais.\n\n## 6. Sanções e correção\nPode aplicar sanções previstas em lei, assinar prazo e adotar medidas de sustação nas hipóteses constitucionais.\n\n## 7. Município\nA Câmara Municipal exerce controle externo com auxílio do Tribunal de Contas competente.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+        "scope": "Constituição Federal — arts. 31 e 70 a 75"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 14,
+      "current_batch": 14,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "answer_order_randomized": true,
+      "anti_pattern_gate": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-DA-TC-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "natureza",
+        "statement": "O Tribunal de Contas da União:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "integra o Poder Judiciário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "é departamento subordinado ao Executivo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "é empresa pública.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "é órgão constitucional de controle externo que auxilia o Congresso Nacional e possui competências próprias.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "exerce apenas controle interno.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição insere o TCU no sistema de controle externo e lhe atribui competências próprias.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "contas presidente",
+        "statement": "Compete ao TCU apreciar as contas anuais prestadas pelo Presidente da República e:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "julgá-las definitivamente como órgão político.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "encaminhá-las ao Supremo para julgamento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "aprová-las por decreto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "emitir parecer prévio, no prazo constitucional.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "arquivá-las sem manifestação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 71, I, prevê apreciação e parecer prévio; o julgamento político cabe ao Congresso.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "contas gestores",
+        "statement": "Compete ao TCU:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos federais nas hipóteses constitucionais.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "julgar criminalmente gestores.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "editar leis orçamentárias.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "exercer função jurisdicional penal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "nomear ministros de Estado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 71, II, prevê julgamento administrativo de contas.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "admissão pessoal",
+        "statement": "O TCU aprecia, para fins de registro, a legalidade:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "de sentenças judiciais.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "de qualquer promoção funcional sem exceção.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dos atos de admissão de pessoal, ressalvadas as nomeações para cargo em comissão, nos termos constitucionais.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apenas de cargos eletivos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "de toda contratação privada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição prevê controle de legalidade dos atos de admissão com ressalva dos cargos em comissão.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "fiscalização",
+        "statement": "O Tribunal de Contas pode realizar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente investigação criminal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "nenhuma fiscalização por iniciativa própria.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "exclusivamente auditoria tributária privada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apenas perícia judicial.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 71 contempla inspeções e auditorias nas dimensões do art. 70.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "sanções",
+        "statement": "Ao constatar ilegalidade de despesa ou irregularidade de contas, o TCU:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "cria sanções sem lei.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "perde competência se houver dano.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "pode aplicar aos responsáveis as sanções previstas em lei, inclusive multa proporcional ao dano, quando cabível.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "só pode emitir recomendação sem consequência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pode decretar prisão penal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição autoriza sanções previstas em lei.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "prazo correção",
+        "statement": "Se verificar ilegalidade, o TCU pode:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "dispensar processo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "assinar prazo para que o órgão ou entidade adote providências necessárias ao exato cumprimento da lei.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "substituir definitivamente o gestor.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "editar sentença judicial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "revogar lei federal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 71, IX, prevê fixação de prazo para correção.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "sustação",
+        "statement": "Se o ato impugnado não for corrigido, o TCU poderá:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "anular a Constituição.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "dissolver o órgão.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "legislar sobre a matéria.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aplicar pena criminal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "sustar a execução do ato e comunicar a decisão à Câmara dos Deputados e ao Senado Federal, conforme o modelo constitucional.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O art. 71, X, prevê sustação do ato nas condições constitucionais.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "contrato",
+        "statement": "No caso de contrato, a sustação segue regime constitucional específico em que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o Congresso Nacional pratica diretamente o ato de sustação e solicita de imediato as medidas cabíveis ao Executivo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "não existe controle sobre contratos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o Judiciário deve sustar automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o TCU sempre rescinde sozinho o contrato.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o contratado escolhe se cumpre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição distingue sustação de atos e de contratos.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "auxílio",
+        "statement": "A expressão “com auxílio do Tribunal de Contas” não significa:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "competências constitucionais próprias.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "subordinação hierárquica simples do Tribunal ao Legislativo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "emissão de pareceres e julgamentos de contas nas hipóteses previstas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "cooperação institucional no controle.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "participação do Tribunal no controle externo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O TCU auxilia o Legislativo, mas não é mero departamento hierarquicamente subordinado.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "jurisdição",
+        "statement": "Quando o TCU 'julga contas', isso significa:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "arbitragem privada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "exercício de competência administrativa de controle, não jurisdição judicial penal ou civil.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "sentença judicial com coisa julgada material idêntica à do Judiciário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "atividade legislativa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "condenação criminal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Tribunais de Contas não integram o Poder Judiciário.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "controle municipal",
+        "statement": "No Município, a fiscalização externa é exercida:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente pelo prefeito.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "diretamente pelo TCU em qualquer caso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "pela Câmara Municipal, com auxílio do Tribunal de Contas competente, conforme o art. 31.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "exclusivamente pelo controle interno.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apenas pelo Judiciário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição estabelece esse modelo municipal.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. TCU auxilia o Congresso no controle externo.\nII. TCU integra o Poder Judiciário.\nIII. TCU pode realizar auditorias e inspeções.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretas; II é falsa.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-TC-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Auditoria identifica despesa irregular e responsável determinado. Dentro de suas competências, o Tribunal de Contas pode:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "assumir a gestão do órgão auditado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar dano porque não é Judiciário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "editar lei para o caso concreto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "condenar criminalmente o responsável.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "examinar os fatos, imputar débito ou aplicar sanção legal quando cabível e determinar providências de correção, observando o processo aplicável.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O controle de contas produz decisões administrativas próprias sem transformar o Tribunal em gestor ou juiz penal.",
+        "topic_tags": [
+          "Tribunal de Contas: competências e natureza jurídica"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9 — Tribunal de Contas"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      }
+    ]
+  }
+}
