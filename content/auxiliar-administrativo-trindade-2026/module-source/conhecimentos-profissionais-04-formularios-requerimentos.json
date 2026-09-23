@@ -48,19 +48,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "transcrever fielmente os dados e conferir os campos obrigatórios.",
-            "is_correct": true
+            "body": "usar dados de cadastro de outra pessoa.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "completar por estimativa campos não comprovados.",
+            "body": "abreviar o nome civil por iniciativa própria.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "abreviar o nome civil por iniciativa própria.",
+            "body": "completar por estimativa campos não comprovados.",
             "is_correct": false
           },
           {
@@ -72,8 +72,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "usar dados de cadastro de outra pessoa.",
-            "is_correct": false
+            "body": "transcrever fielmente os dados e conferir os campos obrigatórios.",
+            "is_correct": true
           }
         ],
         "explanation": "O registro deve refletir informação verificável; divergências ou ausências precisam ser tratadas pelo fluxo, não por suposição.",
@@ -117,13 +117,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "copiar o valor do campo anterior.",
+            "body": "ocultar o erro na observação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ocultar o erro na observação.",
+            "body": "copiar o valor do campo anterior.",
             "is_correct": false
           }
         ],
@@ -150,26 +150,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar com corretivo sem qualquer registro.",
+            "body": "rasurar e deixar ilegível.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "rasurar e deixar ilegível.",
+            "body": "apagar com corretivo sem qualquer registro.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "seguir a orientação institucional para correção, evitando adulteração informal do conteúdo.",
-            "is_correct": true
+            "body": "substituir o dado por estimativa.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "substituir o dado por estimativa.",
-            "is_correct": false
+            "body": "seguir a orientação institucional para correção, evitando adulteração informal do conteúdo.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -201,8 +201,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o interessado, o pedido e elementos necessários à análise conforme o serviço.",
-            "is_correct": true
+            "body": "qualquer informação irrelevante para aumentar o texto.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -213,19 +213,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "somente o nome do servidor que receberá.",
-            "is_correct": false
+            "body": "o interessado, o pedido e elementos necessários à análise conforme o serviço.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apenas a assinatura, sem pedido.",
+            "body": "somente o nome do servidor que receberá.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "qualquer informação irrelevante para aumentar o texto.",
+            "body": "apenas a assinatura, sem pedido.",
             "is_correct": false
           }
         ],
@@ -252,14 +252,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar frases claras e linguagem compreensível.",
-            "is_correct": true
+            "body": "empregar o máximo de jargões.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "empregar o máximo de jargões.",
-            "is_correct": false
+            "body": "usar frases claras e linguagem compreensível.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -270,13 +270,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "omitir exemplos quando forem necessários.",
+            "body": "escrever instruções contraditórias.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "escrever instruções contraditórias.",
+            "body": "omitir exemplos quando forem necessários.",
             "is_correct": false
           }
         ],
@@ -303,13 +303,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "assinar pelo usuário.",
+            "body": "ignorar o requisito.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "copiar assinatura de outro documento.",
+            "body": "alterar o formulário para retirar o campo.",
             "is_correct": false
           },
           {
@@ -321,13 +321,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar o requisito.",
+            "body": "copiar assinatura de outro documento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o formulário para retirar o campo.",
+            "body": "assinar pelo usuário.",
             "is_correct": false
           }
         ],
@@ -354,31 +354,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "complexos e de uso obrigatório em qualquer caso.",
+            "body": "restritos a linguagem técnica.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "sem identificação do serviço.",
-            "is_correct": false
+            "body": "simplificados e de fácil compreensão, facultada sua utilização.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "somente manuscritos.",
+            "body": "sem identificação do serviço.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "simplificados e de fácil compreensão, facultada sua utilização.",
-            "is_correct": true
+            "body": "somente manuscritos.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "restritos a linguagem técnica.",
+            "body": "complexos e de uso obrigatório em qualquer caso.",
             "is_correct": false
           }
         ],
@@ -405,8 +405,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "escolher o endereço mais curto.",
-            "is_correct": false
+            "body": "registrar a inconsistência e buscar confirmação/correção antes de consolidar a informação.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -417,20 +417,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "usar os dois no mesmo campo.",
+            "body": "apagar o anexo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar o anexo.",
+            "body": "usar os dois no mesmo campo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar a inconsistência e buscar confirmação/correção antes de consolidar a informação.",
-            "is_correct": true
+            "body": "escolher o endereço mais curto.",
+            "is_correct": false
           }
         ],
         "explanation": "Informações conflitantes precisam ser reconciliadas antes da consolidação.",
@@ -456,8 +456,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "deferir qualquer pedido possível.",
-            "is_correct": false
+            "body": "solicitar esclarecimento/complementação para identificar precisamente o pedido.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -468,19 +468,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "solicitar esclarecimento/complementação para identificar precisamente o pedido.",
-            "is_correct": true
+            "body": "trocar o requerente.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "arquivar como resolvido.",
+            "body": "deferir qualquer pedido possível.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "trocar o requerente.",
+            "body": "arquivar como resolvido.",
             "is_correct": false
           }
         ],
@@ -507,19 +507,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "adotar versão padronizada e controlada, com identificação da versão vigente.",
-            "is_correct": true
+            "body": "substituir o formulário por mensagem verbal.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "manter ambos indefinidamente sem revisão.",
+            "body": "permitir alterações individuais em cada cópia.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "permitir alterações individuais em cada cópia.",
+            "body": "manter ambos indefinidamente sem revisão.",
             "is_correct": false
           },
           {
@@ -531,8 +531,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "substituir o formulário por mensagem verbal.",
-            "is_correct": false
+            "body": "adotar versão padronizada e controlada, com identificação da versão vigente.",
+            "is_correct": true
           }
         ],
         "explanation": "Controle de versão e padronização reduzem inconsistência e retrabalho.",
@@ -558,8 +558,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "clareza, precisão, objetividade, impessoalidade e padronização conforme o modelo aplicável.",
-            "is_correct": true
+            "body": "ausência de identificação.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -570,8 +570,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "abreviações particulares e informalidade.",
-            "is_correct": false
+            "body": "clareza, precisão, objetividade, impessoalidade e padronização conforme o modelo aplicável.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -582,7 +582,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "ausência de identificação.",
+            "body": "abreviações particulares e informalidade.",
             "is_correct": false
           }
         ],
@@ -609,25 +609,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "preencher com informação inventada.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "verificar a instrução e usar a forma prevista para indicar não aplicabilidade, quando necessário.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "preencher com informação inventada.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "copiar conteúdo de outro campo.",
+            "body": "alterar a pergunta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar a pergunta.",
+            "body": "copiar conteúdo de outro campo.",
             "is_correct": false
           },
           {
@@ -660,13 +660,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "remover a referência do requerimento.",
-            "is_correct": false
+            "body": "registrar a pendência e orientar a juntada quando o documento for efetivamente exigido.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar um anexo vazio.",
+            "body": "remover a referência do requerimento.",
             "is_correct": false
           },
           {
@@ -678,13 +678,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "registrar a pendência e orientar a juntada quando o documento for efetivamente exigido.",
-            "is_correct": true
+            "body": "considerar completo.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "considerar completo.",
+            "body": "criar um anexo vazio.",
             "is_correct": false
           }
         ],
@@ -711,13 +711,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "corrigir para a data que imaginar.",
+            "body": "aceitar sem conferir.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "aceitar sem conferir.",
+            "body": "corrigir para a data que imaginar.",
             "is_correct": false
           },
           {
@@ -729,14 +729,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o mês sem informar.",
-            "is_correct": false
+            "body": "apontar a inconsistência e solicitar correção/confirmar o dado conforme o fluxo.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apontar a inconsistência e solicitar correção/confirmar o dado conforme o fluxo.",
-            "is_correct": true
+            "body": "alterar o mês sem informar.",
+            "is_correct": false
           }
         ],
         "explanation": "Data inconsistente precisa ser corrigida pelo procedimento, não por adivinhação.",
@@ -762,7 +762,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "todo dado pessoal deve ser exigido por padrão.",
+            "body": "quanto mais dados, melhor, independentemente da finalidade.",
             "is_correct": false
           },
           {
@@ -774,19 +774,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "quanto mais dados, melhor, independentemente da finalidade.",
+            "body": "todos os campos devem ser públicos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "informação pessoal nunca pode ser solicitada.",
+            "body": "todo dado pessoal deve ser exigido por padrão.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "todos os campos devem ser públicos.",
+            "body": "informação pessoal nunca pode ser solicitada.",
             "is_correct": false
           }
         ],
@@ -813,13 +813,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "rejeitar automaticamente sem verificar se há procedimento de transição.",
+            "body": "apagar o protocolo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "aceitar sempre qualquer versão.",
+            "body": "alterar o formulário antigo como se fosse o novo.",
             "is_correct": false
           },
           {
@@ -831,13 +831,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o formulário antigo como se fosse o novo.",
+            "body": "aceitar sempre qualquer versão.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar o protocolo.",
+            "body": "rejeitar automaticamente sem verificar se há procedimento de transição.",
             "is_correct": false
           }
         ],
@@ -864,31 +864,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "protocolar duplicado obrigatoriamente.",
-            "is_correct": false
+            "body": "confirmar se são pedidos distintos, vias para finalidades diferentes ou duplicidade, evitando registro redundante indevido.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o pedido em uma via.",
+            "body": "atribuir o mesmo número sem registro.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "rasgar um deles.",
+            "body": "protocolar duplicado obrigatoriamente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "confirmar se são pedidos distintos, vias para finalidades diferentes ou duplicidade, evitando registro redundante indevido.",
-            "is_correct": true
+            "body": "alterar o pedido em uma via.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "atribuir o mesmo número sem registro.",
+            "body": "rasgar um deles.",
             "is_correct": false
           }
         ],
@@ -966,7 +966,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "adequada se a imagem tiver boa resolução.",
+            "body": "equivalente a qualquer assinatura eletrônica.",
             "is_correct": false
           },
           {
@@ -990,7 +990,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "equivalente a qualquer assinatura eletrônica.",
+            "body": "adequada se a imagem tiver boa resolução.",
             "is_correct": false
           }
         ],
@@ -1017,7 +1017,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "nenhum, pois acessibilidade não se aplica a formulários.",
+            "body": "o problema é apenas estético.",
             "is_correct": false
           },
           {
@@ -1035,7 +1035,7 @@
           {
             "position": 4,
             "label": "D",
-            "body": "o problema é apenas estético.",
+            "body": "nenhum, pois acessibilidade não se aplica a formulários.",
             "is_correct": false
           },
           {
@@ -1068,14 +1068,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "incentivado para gerar redundância.",
+            "body": "substituído por taxa.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "revisto, pois a lei veda exigir nova prova sobre fato já comprovado por documentação válida, salvo hipótese aplicável.",
-            "is_correct": true
+            "body": "incentivado para gerar redundância.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -1092,8 +1092,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "substituído por taxa.",
-            "is_correct": false
+            "body": "revisto, pois a lei veda exigir nova prova sobre fato já comprovado por documentação válida, salvo hipótese aplicável.",
+            "is_correct": true
           }
         ],
         "explanation": "A lei busca simplificação e veda repetição injustificada de prova já válida.",
@@ -1119,7 +1119,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
+            "body": "I, II e III estão corretas.",
             "is_correct": false
           },
           {
@@ -1131,20 +1131,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Apenas II e III estão corretas.",
-            "is_correct": false
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Apenas I e II estão corretas.",
-            "is_correct": true
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
           }
         ],
         "explanation": "I e II estão corretas. III é falsa: clareza e precisão são atributos centrais da comunicação administrativa.",
