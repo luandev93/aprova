@@ -11,95 +11,77 @@
   na produção e continua preservado em `claude/aprova-gcp-infrastructure-5wia6r`.
 - **Produção:** não alterada. Nenhuma migration aplicada, nenhum import, nenhuma
   publicação.
+- **Frente paralela:** outra sessão desenvolve outro cargo ao mesmo tempo.
+  Regras de convivência no plano, §9.6 — em resumo: esta frente só toca
+  arquivos com `medico-plantonista-exu` no caminho (mais
+  `scripts/audit_antipadrao.py` e seu teste) e não reserva número de migration.
 
 ## Estado atual
 
 | Frente | Status | Contador |
 |---|---|---|
-| F0 — Edital confirmado | **Parcial**: banca e estrutura OK; conteúdo programático pendente | 10 fatos confirmados, 4 pendentes |
-| F1 — Currículo e calibração | Não iniciada (depende de F0) | 0 tópicos |
-| F2 — Aulas | Não iniciada | 0 / 1 por tópico |
+| F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
+| F1 — Calibração e matriz de slots | Não iniciada | 0 lotes-piloto |
+| F2 — Aulas | Não iniciada | 0 / 82 |
 | F2 — Questões | Não iniciada | 0 / 1.200 (mínimo 1.000) |
-| F3 — Plataforma (módulo, pontuação) | Não iniciada; numeração de migration depende da integração das branches abertas (plano §9.2) | 0 / 2 migrations |
-| F4 — Auditorias antipadrão | Não iniciada | 0 / 14 travas novas |
+| F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
+| F4 — Ferramentas antipadrão | Não iniciada | 0 / 2 (auditoria, builder) |
 | F5 — Import e publicação | Não iniciada | — |
 
-## Edital — o que está confirmado
+### Cota por disciplina (fonte: `content/medico-plantonista-exu-pe-2026-curriculum.json`)
 
-Fontes cruzadas (ver "Fontes" no fim). O PDF oficial não pôde ser aberto nesta
-sessão: a política de rede do ambiente bloqueia `anexos-r2.selecao.net.br`,
-`igeduc.org.br` e os portais que o espelham. Nada abaixo foi inferido; o que
-não foi confirmado está na tabela seguinte.
+| Disciplina | Prova | Tópicos | Aulas | Questões |
+|---|---:|---:|---:|---:|
+| Língua Portuguesa | 10 × 1,25 | 15 | 0 / 15 | 0 / 200 |
+| História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 0 / 10 | 0 / 110 |
+| Direito Administrativo | 5 × 1,25 | 9 | 0 / 9 | 0 / 110 |
+| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 0 / 30 | 0 / 480 |
+| Saúde Pública | 15 × 2,5 | 18 | 0 / 18 | 0 / 300 |
+| **Total** | **50 / 100 pts** | **82** | **0 / 82** | **0 / 1.200** |
 
-| Fato | Valor | Confiança |
-|---|---|---|
-| Banca | **Instituto IGEDUC** (mesma banca de Trindade/PE) | Alta — todas as fontes |
-| Edital | nº 001/2026 — Município de Exu (PE) | Alta |
-| Retificação | Após decisão do TCE-PE: 305 → 321 vagas, 49 cargos; há ao menos duas versões do PDF (49 e 51 páginas) | Alta |
-| Inscrições | 15/07/2026 a **02/10/2026** (prorrogadas); boleto até 05/10/2026 | Alta |
-| Prova objetiva | **18/10/2026**, no município de Exu | Alta (reconfirmar após a retificação) |
-| Formato | 50 questões, 5 alternativas (A–E), 1 correta | Alta |
-| Pontuação | 20 de Conhecimentos Gerais × 1,25 = **25 pts**; 30 de Conhecimentos Específicos × 2,5 = **75 pts** | Alta |
-| Aprovação | Mínimo de **70 pontos** e **não zerar nenhum grupo** | Alta |
-| Títulos | Avaliação de títulos classificatória para nível superior | Alta |
-| Remuneração do cargo | R$ 2.200,00 **por plantão** | Média — jornada citada por uma fonte como 24h semanais |
+## Edital — fonte e fatos
 
-## Edital — o que NÃO está confirmado (bloqueia autoria)
+Fonte: PDF consolidado do Edital nº 001/2026 enviado pelo responsável pelo
+produto em 23/09/2026 — 52 páginas, versão com as atualizações de 03/08 a
+15/09/2026, SHA-256 `e729961324c6903f49329bb0762d84cc4f5f9123d0e9b94be941e5a7d894bf0e`.
+O PDF não é versionado no repositório; o currículo registra hash e páginas.
 
-1. **Conteúdo programático literal de Conhecimentos Específicos — Médico
-   Plantonista** (Anexo de conteúdos). Nenhuma fonte acessível o reproduz.
-2. **Composição dos 20 itens de Conhecimentos Gerais** para nível superior. As
-   fontes divergem: uma cita Português, Matemática, Informática e Direito;
-   outra, Português, Raciocínio Lógico e História/Geografia de Exu.
-3. Vagas do cargo (ampla concorrência / PcD), requisitos exatos e jornada.
-4. Se a data de 18/10/2026 foi mantida na versão retificada vigente.
+| Fato | Valor | Página |
+|---|---|---:|
+| Banca | Instituto IGEDUC | 1 |
+| Vagas | 321 em 49 cargos (após retificações) | 1 |
+| Médico Plantonista | 2 vagas (1 AC + 1 PcD); R$ 2.200,00 por plantão; 24 h semanais | 3 |
+| Requisito | Graduação em Medicina + CRM ativo na posse | 25 |
+| Prova | 50 questões, 5 alternativas; Gerais 20 × 1,25; Específicos 30 × 2,5 | 8 |
+| Eliminação | < 70 pontos **ou** 0,0 em qualquer disciplina (item 3.1.5) | 8 |
+| Horário | Domingo à tarde, 14h–18h (nível superior) | 9 |
+| Títulos | Classificatória, até 5 pontos, nível superior | 10 |
+| Data da prova | 18/10/2026; CCI até 09/10; inscrições até 02/10; boleto até 05/10 | 49–50 |
+| Gerais (II.A) | Português (10), História e Geografia de Exu (5), Direito Administrativo (5) | 31 |
+| Específicos | Conhecimentos Profissionais (15), Saúde Pública (15) | 41 |
 
-**Ação necessária do responsável pelo produto** (uma das duas):
-
-- liberar `anexos-r2.selecao.net.br` na política de rede do ambiente do Claude
-  Code (Configurações do ambiente → acesso de rede), ou
-- anexar o PDF vigente do edital (ou colar o texto do Anexo do Médico
-  Plantonista e do quadro de provas de nível superior) nesta conversa.
-
-Sem isso, a F1 não começa: o fluxo editorial do projeto exige que o currículo
-seja transcrito do edital (`docs/content-authoring-handoff.md`, 9.3), e a
-produção de questões sobre tópicos presumidos gera retrabalho e risco de cobrir
-matéria que não cai.
+Correção sobre o que as notícias diziam (e que o commit 1 registrou): a
+eliminação é por **disciplina** zerada, não por grupo; e os Conhecimentos
+Gerais de nível superior são Português, História e Geografia de Exu e Direito
+Administrativo — não Matemática, Informática ou Raciocínio Lógico.
 
 ## Registro de progresso
 
 | # | Data | Commit | O que mudou | Próximo passo |
 |---|---|---|---|---|
-| 1 | 2026-09-23 | `a61153b` | Branch alinhada à produção; handoff criado com fatos do edital confirmados e pendências | Publicar o plano editorial e de implantação |
-| 2 | 2026-09-23 | *este commit* | Plano publicado: dimensionamento (780 CE + 420 CG), calibração IGEDUC para Medicina, 18 travas antivício/antipadrão + testes cegos, implantação multiconcurso (slug com concurso, pontuação 1,25/2,5 com corte 70 e grupo zerado, import sem `-replace`), cronograma até 05/10 | **F0**: obter o Anexo do edital e transcrever o currículo |
+| 1 | 2026-09-23 | `a61153b` | Branch alinhada à produção; handoff criado com fatos do edital confirmados por notícias e pendências | Publicar o plano editorial e de implantação |
+| 2 | 2026-09-23 | `cd35340` | Plano publicado: dimensionamento, calibração IGEDUC para Medicina, travas antivício/antipadrão + testes cegos, implantação multiconcurso, cronograma até 05/10 | F0: obter o Anexo do edital |
+| 3 | 2026-09-23 | *este commit* | **F0 concluída** com o PDF enviado: currículo com 82 tópicos literais, cotas por tópico (1.200), pontuação e regras de eliminação. Plano corrigido (5 disciplinas, disciplina zerada, riscos de História e Geografia de Exu), regras de convivência com a frente paralela e critérios de gabarito alinhados aos dela | F4: `scripts/audit_antipadrao.py` e builder do manifesto, com testes |
 
 ## Pontos de atenção para quem continuar
 
 - Esta branch parte de `cf961c2`. Há 330 commits em
   `content/auxiliar-administrativo-trindade-2026` ainda fora da linha de
   produção, incluindo `000024_mock_exam_feedback_mode`, que mexe no simulado.
-  Documentos e conteúdo desta frente não conflitam com isso; o código de
-  pontuação (F3) deve ser escrito sobre a linha canônica depois dessa
-  integração.
+  O conteúdo desta frente não conflita com isso; o código de pontuação (F3)
+  deve ser escrito sobre a linha canônica depois dessa integração.
 - Colisão já existente: `000022_student_payment_status` (auxiliar/audit) e
   `000022_legal_acceptances` (programa-parceiros). Não é desta frente, mas
   bloqueia qualquer migration nova até ser resolvida.
-
-## Fontes
-
-- Portal de Prefeitura — retificação 321 vagas e prazos:
-  https://portaldeprefeitura.com.br/oportunidades/concurso-prefeitura-exu-pernambuco-passa-a-oferecer-321-vagas/628856/
-- Portal de Prefeitura — reabertura de inscrições até 02/10:
-  https://portaldeprefeitura.com.br/oportunidades/concurso-prefeitura-exu-pernambuco-300-vagas-reabre-inscricoes/632149/
-- Estratégia MED — concurso médico de Exu:
-  https://med.estrategia.com/portal/concursos/concurso-medico-exu-pe-2026-edital/
-- Estratégia Concursos — edital publicado:
-  https://www.estrategiaconcursos.com.br/blog/concurso-prefeitura-exu/
-- Gran Cursos — resumo do edital:
-  https://blog.grancursosonline.com.br/concurso-exu-pe/
-- PCI Concursos — retificação:
-  https://www.pciconcursos.com.br/noticias/prefeitura-de-exu-pe-retifica-edital-de-concurso-publico
-- Página oficial do concurso (IGEDUC): https://www.igeduc.org.br/informacoes/158/
-- PDF do edital (versões indexadas, acesso bloqueado nesta sessão):
-  https://anexos-r2.selecao.net.br/uploads/797/concursos/158/anexos/ed69ccba-c81d-46d6-937c-f6e47b03fa8d.pdf
-  e https://anexos-r2.selecao.net.br/uploads/797/concursos/158/anexos/64107552-a400-4ae5-b8ac-98a78dd207b2.pdf
+- História e Geografia de Exu é a disciplina de maior risco factual: exige
+  fonte primária citada em cada questão (plano §4).

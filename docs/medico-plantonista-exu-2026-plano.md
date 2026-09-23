@@ -24,49 +24,74 @@
 |---|---|---|
 | Banca | IGEDUC | IGEDUC |
 | Questões | 50, 5 alternativas | 50, 5 alternativas |
-| Pontuação | 1 ponto por questão | **CG 1,25 · CE 2,5** (25 + 75 = 100) |
-| Corte | — | **≥ 70 pontos e nenhum grupo zerado** |
-| Simulado APROVA | conta acertos | **precisa contar pontos, corte e grupo zerado** |
+| Disciplinas | 4 | **5**: Português, História e Geografia de Exu, Direito Administrativo (Gerais); Conhecimentos Profissionais, Saúde Pública (Específicos) |
+| Pontuação | 1 ponto por questão | **Gerais 1,25 · Específicos 2,5** (25 + 75 = 100) |
+| Corte | — | **≥ 70 pontos e nenhuma disciplina zerada** (item 3.1.5) |
+| Horário | — | domingo à tarde, 14h–18h (4 horas) |
+| Simulado APROVA | conta acertos | **precisa contar pontos, corte e disciplina zerada** |
 
 Consequência pedagógica que o produto deve mostrar ao aluno: Conhecimentos
-Específicos valem 75% da nota. Exemplo: 25/30 em CE (62,5) + 6/20 em CG (7,5)
-= 70 — aprovado. Já 20/30 em CE (50) exige 16/20 em CG. O banco e o simulado
-são desenhados em cima disso.
+Específicos valem 75% da nota. Exemplo: 25/30 em Específicos (62,5) + 6/20 em
+Gerais (7,5) = 70 — aprovado. Já 20/30 em Específicos (50) exige 16/20 em
+Gerais. E o risco escondido: História e Geografia de Exu e Direito
+Administrativo têm **só 5 questões cada** — errar as cinco elimina o candidato
+mesmo com 90 pontos. O banco e o simulado são desenhados em cima disso.
 
-## 3. Gate F0 — edital literal (bloqueante)
+## 3. Gate F0 — edital literal ✅ concluído em 23/09/2026
 
-Nada de autoria antes de:
+Transcrito em [`content/medico-plantonista-exu-pe-2026-curriculum.json`](../content/medico-plantonista-exu-pe-2026-curriculum.json)
+a partir do PDF consolidado (52 páginas, última atualização 15/09/2026,
+SHA-256 registrado no arquivo). Os 82 títulos de tópico foram conferidos
+automaticamente contra o texto do edital — todos literais.
 
-1. transcrever para `content/medico-plantonista-exu-pe-2026-curriculum.json`
-   (formato `version: 2`, igual ao do Farmacêutico) o **conteúdo programático
-   literal** de Conhecimentos Específicos do Médico Plantonista e dos
-   Conhecimentos Gerais de nível superior, com página do PDF por tópico;
-2. registrar a versão retificada vigente (URL + data), vagas, requisitos,
-   jornada, e reconfirmar a data da prova;
-3. registrar o `exam_blueprint`: quantas das 20 questões de CG vão para cada
-   disciplina (define `exam_weight_percent`).
+| Disciplina | Grupo | Questões | Pontos | Tópicos | Página |
+|---|---|---:|---:|---:|---:|
+| Língua Portuguesa | Gerais | 10 | 12,5 | 15 | 31 |
+| História e Geografia de Exu (PE) | Gerais | 5 | 6,25 | 10 | 31 |
+| Direito Administrativo | Gerais | 5 | 6,25 | 9 | 31 |
+| Conhecimentos Profissionais — Médico Plantonista | Específicos | 15 | 37,5 | 30 | 41 |
+| Saúde Pública | Específicos | 15 | 37,5 | 18 | 41 |
+| **Total** | | **50** | **100** | **82** | |
 
-Estado: bloqueado por acesso de rede — ver handoff, "Ação necessária".
+Cargo: 2 vagas (1 ampla concorrência + 1 PcD), R$ 2.200,00 por plantão,
+24 horas semanais; requisito: graduação em Medicina e CRM ativo na posse.
+Prova confirmada para **18/10/2026**; CCI até 09/10.
 
 ## 4. Dimensionamento do banco (1.200)
 
-Distribuição por grupo, ponderando **pontos** (75/25) e **quantidade de itens
-na prova** (60/40):
+Distribuição por disciplina, ponderando **pontos**, **quantidade de itens na
+prova** e **número de tópicos** (cada tópico precisa de cobertura mínima):
 
-| Grupo | Itens na prova | Pontos | Questões no banco | Participação |
-|---|---:|---:|---:|---:|
-| Conhecimentos Específicos — Médico Plantonista | 30 | 75 | **780** | 65% |
-| Conhecimentos Gerais (nível superior) | 20 | 25 | **420** | 35% |
-| **Total** | 50 | 100 | **1.200** | |
+| Disciplina | Itens na prova | Tópicos | Questões no banco | Por tópico |
+|---|---:|---:|---:|---|
+| Língua Portuguesa | 10 | 15 | **200** | 12–20 (interpretação 20, concordância 16) |
+| História e Geografia de Exu (PE) | 5 | 10 | **110** | 11 |
+| Direito Administrativo | 5 | 9 | **110** | 12–13 |
+| Conhecimentos Profissionais — Médico Plantonista | 15 | 30 | **480** | 16 |
+| Saúde Pública | 15 | 18 | **300** | 16–17 |
+| **Total** | 50 | 82 | **1.200** | |
 
-- CG é repartido entre as disciplinas pela proporção de itens do Anexo (F0).
-  420 questões garantem 21 simulados completos sem repetir item de CG.
-- Dentro de cada disciplina: **piso de 16 questões por tópico** (um lote de
-  calibração); o excedente vai por incidência IGEDUC × peso do tópico.
+- Específicos somam 780 (65%) e Gerais 420 (35%), mais peso onde está a nota.
+- A menor disciplina (110) garante 22 simulados completos sem repetir item.
+- A cota por tópico está no campo `target_questions` do currículo.
 - Dificuldade alvo: **20% fácil · 45% médio · 35% difícil**. Mais difícil que a
   média de Trindade porque o público é médico e o corte é 70.
-- Critério de aceite: nenhum tópico abaixo de 16; nenhuma disciplina fora de
-  ±3 p.p. da cota; 1.000 é o piso para publicar, 1.200 é a meta.
+- Critério de aceite: nenhum tópico abaixo da cota menos 2; nenhuma disciplina
+  fora de ±3 p.p. da cota; 1.000 é o piso para publicar, 1.200 é a meta.
+
+### Riscos específicos de disciplina
+
+- **História e Geografia de Exu:** o maior risco de erro factual do banco.
+  Não existe literatura consolidada como em Medicina ou Direito, e é
+  exatamente onde a IA inventa. Regra: **toda questão cita a fonte primária**
+  (IBGE Cidades, site e leis municipais de Exu, Assembleia/Governo de PE,
+  Fundaj, IPHAN, Condepe/Fidem) e nenhum dado numérico entra sem fonte com
+  data. Tópico sem fonte suficiente fica com cota menor, sem enchimento.
+- **Saúde Pública:** mesmos temas da Saúde Pública de Trindade. A regra de 0%
+  de reuso literal vale; a trava P4 compara contra todos os manifestos.
+- **Direito Administrativo:** base na Constituição, nas Leis 8.429/1992
+  (redação da Lei 14.230/2021), 9.784/1999, 8.987/1995 e na doutrina
+  majoritária. A Lei 14.133/2021 só entra quando o tópico pedir.
 
 ## 5. Padrão das questões (calibração IGEDUC aplicada à Medicina)
 
@@ -103,13 +128,17 @@ o ponto ou declara a referência no enunciado.
 
 Um item com vício é aquele que o aluno acerta **sem saber a matéria**, ou que o
 aluno reconhece como "fabricado" pela repetição de molde. As travas abaixo são
-bloqueantes (o build falha), salvo quando marcado "aviso".
+bloqueantes (o build falha), salvo quando marcado "aviso". Travas estatísticas
+(distribuições e proporções) só bloqueiam a partir de 50 questões na
+disciplina; abaixo disso, com lotes ainda pequenos, geram aviso. Travas por
+questão bloqueiam sempre.
 
 ### 6.1 Pistas na alternativa correta
 
 | # | Vício | Trava |
 |---|---|---|
-| V1 | Gabarito concentrado | 18–22% por letra em cada disciplina; repetição da letra anterior 14–26%; sequência máxima 3; sem periodicidade (já existe em `scripts/audit_question_bank.py`) |
+| V1 | Gabarito concentrado ou em sequência previsível | 18–22% por letra em cada disciplina; repetição da letra anterior 14–26%; sequência máxima 3; sem periodicidade; blocos de 5 com exatamente A–E ≤ 15%; coincidência por defasagem de 2 a 8 ≤ 30%; ≥ 20 dos 25 tipos de transição entre letras |
+| V11 | Explicação ou enunciado cita a letra | "alternativa C", "letra B", "opção D": proibido — a posição é atribuída depois da redação |
 | V2 | Correta é a mais longa | correta é a alternativa mais longa em **≤ 28%** das questões (acaso = 20%); razão correta/média das erradas ≤ 1,5 por questão |
 | V3 | Correta é a mais curta | idem, ≤ 28% |
 | V4 | Absolutos só nos distratores | "sempre", "nunca", "exclusivamente", "apenas", "em qualquer caso": taxa na correta ≥ 60% da taxa nos distratores (a correta também precisa ser absoluta quando o fato é absoluto) |
@@ -125,7 +154,7 @@ bloqueantes (o build falha), salvo quando marcado "aviso".
 | # | Padrão | Trava |
 |---|---|---|
 | P1 | Abertura repetida | nenhum 6-grama inicial em mais de 2% do banco; "Considerando" liberado, mas a continuação varia |
-| P2 | Frases-muleta | lista de bloqueio: "é fundamental", "vale ressaltar", "nesse contexto", "desempenha papel crucial", "de forma holística", "abordagem multifacetada", "é importante destacar", excesso de travessão (> 1 por enunciado) |
+| P2 | Frases-muleta | lista de bloqueio: "é fundamental", "vale ressaltar", "nesse contexto", "desempenha papel crucial", "de forma holística", "abordagem multifacetada", "é importante destacar"; mais de um travessão por enunciado gera aviso |
 | P3 | Paciente-molde | nenhum par (idade, sexo, queixa) repetido mais de 2 vezes; sem nomes próprios recorrentes; matriz de cenários (idade × sexo × comorbidade × local × sinais vitais) sorteada antes da redação |
 | P4 | Quase-duplicata | similaridade de shingles (MinHash, k = 5) ≥ 0,80 bloqueia — dentro do curso **e contra todos os `content/*-v3.json`** |
 | P5 | Distrator reciclado | o mesmo corpo de alternativa errada aparece no máximo 2 vezes no banco |
@@ -228,19 +257,21 @@ a mudança de pontuação é construída em cima dela.
   `exam_date` e `exam_weight_percent` (modelo: `000016`).
 - `N+1_exam_scoring` — colunas **nulas por padrão**:
   `subjects.points_per_question NUMERIC(5,2)`, `subjects.exam_group TEXT`,
-  `modules.pass_min_points NUMERIC(6,2)`, `modules.fail_on_zero_group BOOLEAN
+  `modules.pass_min_points NUMERIC(6,2)`, `modules.fail_on_zero_subject BOOLEAN
   DEFAULT false`. Com NULL, o simulado se comporta exatamente como hoje —
-  Trindade não muda.
+  Trindade não muda. Valores de Exu: 1,25 (três disciplinas Gerais), 2,5 (duas
+  Específicas), corte 70, eliminação por disciplina zerada.
 
 ### 9.3 API e web
 
 - `internal/httpserver/mock_exams.go`: quando o curso tiver pontuação
   configurada, `mockExamResult` passa a trazer `points`, `max_points`,
-  `by_group[]` (acertos e pontos por grupo), `passed` e
-  `eliminated_by_zero_group`. Campos opcionais no JSON — o front atual ignora.
+  pontos em cada item de `by_subject[]`, `by_group[]`, `passed` e
+  `zeroed_subjects[]`. Campos opcionais no JSON — o front atual ignora.
 - Web: tela de resultado do simulado mostra "72,5 / 100 — aprovado
-  (corte 70)" e alerta de grupo zerado; painel mostra contagem regressiva a
-  partir de `exam_date`.
+  (corte 70)" e alerta de disciplina zerada ("0/5 em Direito Administrativo:
+  eliminado mesmo com nota acima de 70"); painel mostra contagem regressiva a
+  partir de `exam_date`; duração padrão do simulado completo 240 minutos.
 - Testes: `admin_test.go`/testes de simulado cobrindo curso com e sem
   pontuação (regressão de Trindade).
 
@@ -254,9 +285,12 @@ a mudança de pontuação é construída em cima dela.
 - Português de CG: **não** reaproveitar questões de Trindade (política de 0%
   de reuso literal — o mesmo aluno pode ter os dois módulos). Aulas podem
   reaproveitar estrutura conceitual, com texto próprio.
-- `scripts/audit_question_bank.py` ganha as travas V2–V10 e P1–P6/P8 como
-  modo `--strict` (aplicado ao curso novo; cursos de Trindade continuam no
-  modo atual até decisão editorial).
+- As travas V1–V10 e P1–P6/P8 ficam em um script **novo**,
+  `scripts/audit_antipadrao.py`, que importa as funções do
+  `audit_question_bank.py` sem modificá-lo (a frente paralela do Auxiliar
+  Administrativo também mexe nas ferramentas de gabarito; ver 9.6). Aplica-se
+  ao curso novo; cursos de Trindade continuam no modo atual até decisão
+  editorial.
 - Depois do primeiro import, o curso entra em
   `content/question-expansion-baseline.json` para herdar a trava de
   "contagem nunca diminui".
@@ -279,30 +313,58 @@ Sequência: snapshot do disco → confirmar `schema_migrations` (versão e
 contagens → smoke test com entitlement de admin → **autorização** →
 `is_published = true` → liberar `user_modules` para compradores.
 
+### 9.6 Convivência com a frente paralela
+
+Outra sessão desenvolve outro cargo ao mesmo tempo (hoje a branch ativa é
+`content/auxiliar-administrativo-trindade-2026`). Regras para as duas
+avançarem sem conflito:
+
+- **Namespace próprio.** Esta frente só cria ou altera arquivos com
+  `medico-plantonista-exu` no caminho, mais os dois scripts novos
+  (`scripts/audit_antipadrao.py` e seu teste). Não altera
+  `mock_exams.go`, `rebalance-answer-key.mjs`, `audit-answer-key-balance.mjs`,
+  `audit_question_bank.py`, `content-import.md` nem os handoffs gerais — a
+  frente paralela mexe nos quatro primeiros.
+- **Migrations só na integração.** Nenhuma das frentes deve reservar número
+  de migration antes de integrar na linha canônica; quem integra por último
+  renumera. A colisão `000022` já existente é o exemplo do que evitar.
+- **Critério de gabarito compatível.** As travas de sequência de gabarito
+  deste plano incorporam as da frente paralela (blocos A–E perfeitos,
+  coincidência por defasagem de 2 a 8, diversidade de transições, proibição
+  de citar a letra na explicação), para que um único critério valha para
+  todos os cursos quando as frentes se encontrarem.
+- **Se a outra frente for um cargo de Exu de nível superior**, Português,
+  História e Geografia de Exu, Direito Administrativo e (nos cargos de saúde)
+  Saúde Pública são idênticos no edital. Nesse caso, combinar uma camada
+  comum `content/exu-pe-2026-comum/` em vez de duas equipes escrevendo o mesmo
+  tópico; até a combinação, cada frente escreve só no seu namespace.
+
 ## 10. Cronograma
 
 | Data | Marco |
 |---|---|
-| 23/09 | Plano e handoff (este commit) |
-| até 25/09 | **F0**: Anexo transcrito, currículo JSON, blueprint de CG |
-| 24–27/09 | F1: calibração em provas IGEDUC de Médico; matriz de slots; migrations de módulo e pontuação + API + testes |
-| 26/09–03/10 | F2: aulas e questões, CE primeiro (75% da nota), ~150 questões/dia com gates |
-| 27/09–04/10 | F4: travas antipadrão no script; testes cegos por lote; revisão médica amostral |
+| 23/09 | Plano e handoff; **F0 concluída** (edital enviado pelo responsável) |
+| 23–24/09 | F4 (ferramentas): `audit_antipadrao.py` e builder com embaralhamento restrito, com testes |
+| 24–26/09 | F1: calibração em provas IGEDUC de Médico; matriz de slots; lote piloto de 16 questões |
+| 25/09–03/10 | F2: aulas e questões, Específicos primeiro (75% da nota), ~150 questões/dia com gates |
+| 26/09–04/10 | Testes cegos por lote; revisão médica amostral; F3 (plataforma) após integração das branches |
 | 04/10 | Congelamento do banco: ≥ 1.000 aprovadas (meta 1.200), manifesto e dry-run |
 | 05/10 | Produção: migrations, release, import, smoke test, publicação autorizada |
 | 05–18/10 | Suporte: correções só por desativação reversível; simulados completos |
 
-Caminho crítico: F0. Cada dia de atraso na transcrição do Anexo sai da janela
-de uso do aluno antes da prova.
+Caminho crítico agora: revisão (testes cegos + revisão médica) de ~1.200
+itens em 10 dias, e a F3 depender da integração das branches paralelas.
 
 ## 11. Riscos
 
 | Risco | Mitigação |
 |---|---|
-| Anexo indisponível | ação do responsável (liberar domínio ou anexar PDF); sem isso não há autoria |
+| Erro factual em História e Geografia de Exu | fonte primária citada em toda questão; cota menor em vez de enchimento |
+| Aluno eliminado por disciplina zerada (5 questões) | simulado mostra o risco por disciplina; treino dirigido nas duas disciplinas de 5 questões |
+| Conflito com a frente paralela | namespace próprio e migrations só na integração (9.6) |
 | Erro clínico (dose, conduta, diretriz desatualizada) | referência com versão obrigatória; resolução cega; revisão médica humana |
 | Vício detectável pelo aluno | travas V/P bloqueantes + teste sem enunciado |
 | Reuso com Trindade | P4 contra todos os manifestos; banco próprio |
 | Regressão em Trindade | migrations com NULL = comportamento atual; testes com e sem pontuação; import sem `-replace` |
-| Prazo | CE primeiro; 1.000 como piso de publicação; publicação única em 05/10 |
-| Data da prova alterada | reconfirmar na F0 e na semana da prova; `exam_date` é só um UPDATE |
+| Prazo | Específicos primeiro; 1.000 como piso de publicação; publicação única em 05/10 |
+| Data da prova alterada | reconfirmar com o CCI (até 09/10) e na semana da prova; `exam_date` é só um UPDATE |

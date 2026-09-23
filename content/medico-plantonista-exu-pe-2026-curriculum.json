@@ -1,0 +1,928 @@
+{
+  "version": 2,
+  "course_slug": "medico-plantonista-exu-pe-2026",
+  "module_slug": "medico-plantonista-exu-pe-2026",
+  "title": "Médico Plantonista — Exu/PE 2026",
+  "status": "CURRICULO_TRANSCRITO_AUTORIA_NAO_INICIADA",
+  "source": {
+    "type": "official_edital",
+    "title": "Edital nº 001/2026 do Concurso Público do Município de Exu (PE)",
+    "publisher": "Instituto IGEDUC",
+    "version": "consolidada com as atualizações de 03/08, 14/08, 27/08, 31/08, 01/09, 14/09 e 15/09/2026 (52 páginas)",
+    "file_sha256": "e729961324c6903f49329bb0762d84cc4f5f9123d0e9b94be941e5a7d894bf0e",
+    "official_page": "https://igeduc.selecao.net.br/informacoes/158/",
+    "role_page": 3,
+    "requirements_page": 25,
+    "exam_structure_page": 8,
+    "general_content_page": 31,
+    "professional_content_page": 41,
+    "schedule_pages": [
+      48,
+      50
+    ],
+    "exam_questions": 50,
+    "exam_options": 5
+  },
+  "role": {
+    "title": "Médico Plantonista",
+    "vacancies": {
+      "broad_competition": 1,
+      "pcd": 1,
+      "total": 2
+    },
+    "workload": "24 horas semanais (plantão)",
+    "remuneration": "R$ 2.200,00 por plantão",
+    "requirements": "Ensino superior completo em Medicina e registro profissional ativo e regular no Conselho Regional de Medicina no momento da posse.",
+    "titles_assessment": true
+  },
+  "exam": {
+    "date": "2026-10-18",
+    "shift": "domingo à tarde (nível superior): portões 13h–13h45, prova 14h–18h, duração de 4 horas",
+    "cci_available_until": "2026-10-09",
+    "registration_until": "2026-10-02",
+    "fee_payment_until": "2026-10-05",
+    "scoring": {
+      "groups": [
+        {
+          "key": "CONHECIMENTOS_GERAIS",
+          "questions": 20,
+          "points_per_question": 1.25,
+          "max_points": 25
+        },
+        {
+          "key": "CONHECIMENTOS_ESPECIFICOS",
+          "questions": 30,
+          "points_per_question": 2.5,
+          "max_points": 75
+        }
+      ],
+      "max_points": 100,
+      "elimination": "Pontuação total inferior a 70 pontos, ou pontuação 0,0 em qualquer disciplina do grupo de Conhecimentos Gerais ou de Conhecimentos Específicos (item 3.1.5).",
+      "pass_min_points": 70,
+      "fail_on_zero_subject": true
+    },
+    "question_format_note": "As questões poderão envolver textos, gráficos, imagens ou situações-problema relacionadas às atribuições do cargo (item 3.1.6)."
+  },
+  "exam_blueprint": [
+    {
+      "subject": "Língua Portuguesa",
+      "group": "CONHECIMENTOS_GERAIS",
+      "questions": 10,
+      "points": 12.5,
+      "weight_percent": 20
+    },
+    {
+      "subject": "História e Geografia de Exu (PE)",
+      "group": "CONHECIMENTOS_GERAIS",
+      "questions": 5,
+      "points": 6.25,
+      "weight_percent": 10
+    },
+    {
+      "subject": "Direito Administrativo",
+      "group": "CONHECIMENTOS_GERAIS",
+      "questions": 5,
+      "points": 6.25,
+      "weight_percent": 10
+    },
+    {
+      "subject": "Conhecimentos Profissionais — Médico Plantonista",
+      "group": "CONHECIMENTOS_ESPECIFICOS",
+      "questions": 15,
+      "points": 37.5,
+      "weight_percent": 30
+    },
+    {
+      "subject": "Saúde Pública",
+      "group": "CONHECIMENTOS_ESPECIFICOS",
+      "questions": 15,
+      "points": 37.5,
+      "weight_percent": 30
+    }
+  ],
+  "subjects": [
+    {
+      "position": 1,
+      "key": "lp",
+      "title": "Língua Portuguesa",
+      "exam_group": "CONHECIMENTOS_GERAIS",
+      "exam_question_count": 10,
+      "points_per_question": 1.25,
+      "exam_weight_percent": 20,
+      "source_section": "Anexo II, II.A",
+      "source_page": 31,
+      "topics": [
+        {
+          "position": 1,
+          "key": "lp-01",
+          "title": "Acentuação gráfica",
+          "priority": "OFICIAL",
+          "target_questions": 13,
+          "authoring_file": "content/medico-plantonista-exu/lp-01-acentuacao-grafica.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 2,
+          "key": "lp-02",
+          "title": "Adjetivo",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/lp-02-adjetivo.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 3,
+          "key": "lp-03",
+          "title": "Alfabeto e ordem alfabética",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/lp-03-alfabeto-e-ordem-alfabetica.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 4,
+          "key": "lp-04",
+          "title": "Antônimos e sinônimos",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/lp-04-antonimos-e-sinonimos.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 5,
+          "key": "lp-05",
+          "title": "Compreensão e interpretação de texto",
+          "priority": "OFICIAL",
+          "target_questions": 20,
+          "authoring_file": "content/medico-plantonista-exu/lp-05-compreensao-e-interpretacao-de-texto.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 6,
+          "key": "lp-06",
+          "title": "Concordância nominal e verbal",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/lp-06-concordancia-nominal-e-verbal.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 7,
+          "key": "lp-07",
+          "title": "Pontuação",
+          "priority": "OFICIAL",
+          "target_questions": 14,
+          "authoring_file": "content/medico-plantonista-exu/lp-07-pontuacao.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 8,
+          "key": "lp-08",
+          "title": "Pronomes",
+          "priority": "OFICIAL",
+          "target_questions": 13,
+          "authoring_file": "content/medico-plantonista-exu/lp-08-pronomes.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 9,
+          "key": "lp-09",
+          "title": "Separação silábica",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/lp-09-separacao-silabica.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 10,
+          "key": "lp-10",
+          "title": "Sílaba tônica",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/lp-10-silaba-tonica.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 11,
+          "key": "lp-11",
+          "title": "Substantivo",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/lp-11-substantivo.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 12,
+          "key": "lp-12",
+          "title": "Uso da crase",
+          "priority": "OFICIAL",
+          "target_questions": 14,
+          "authoring_file": "content/medico-plantonista-exu/lp-12-uso-da-crase.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 13,
+          "key": "lp-13",
+          "title": "Uso de letras (s, ss, c, ç, z, x)",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/lp-13-uso-de-letras-s-ss-c-c.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 14,
+          "key": "lp-14",
+          "title": "Uso do hífen",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/lp-14-uso-do-hifen.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 15,
+          "key": "lp-15",
+          "title": "Verbos",
+          "priority": "OFICIAL",
+          "target_questions": 14,
+          "authoring_file": "content/medico-plantonista-exu/lp-15-verbos.json",
+          "status": "PENDENTE"
+        }
+      ],
+      "target_questions": 200
+    },
+    {
+      "position": 2,
+      "key": "hg",
+      "title": "História e Geografia de Exu (PE)",
+      "exam_group": "CONHECIMENTOS_GERAIS",
+      "exam_question_count": 5,
+      "points_per_question": 1.25,
+      "exam_weight_percent": 10,
+      "source_section": "Anexo II, II.A",
+      "source_page": 31,
+      "topics": [
+        {
+          "position": 1,
+          "key": "hg-01",
+          "title": "História de Exu",
+          "priority": "OFICIAL",
+          "target_questions": 11,
+          "authoring_file": "content/medico-plantonista-exu/hg-01-historia-de-exu.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 2,
+          "key": "hg-02",
+          "title": "Formação e ocupação do município",
+          "priority": "OFICIAL",
+          "target_questions": 11,
+          "authoring_file": "content/medico-plantonista-exu/hg-02-formacao-e-ocupacao-do-municipio.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 3,
+          "key": "hg-03",
+          "title": "Emancipação político-administrativa",
+          "priority": "OFICIAL",
+          "target_questions": 11,
+          "authoring_file": "content/medico-plantonista-exu/hg-03-emancipacao-politico-administrativa.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 4,
+          "key": "hg-04",
+          "title": "Geografia de Exu",
+          "priority": "OFICIAL",
+          "target_questions": 11,
+          "authoring_file": "content/medico-plantonista-exu/hg-04-geografia-de-exu.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 5,
+          "key": "hg-05",
+          "title": "Localização e limites territoriais",
+          "priority": "OFICIAL",
+          "target_questions": 11,
+          "authoring_file": "content/medico-plantonista-exu/hg-05-localizacao-e-limites-territoriais.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 6,
+          "key": "hg-06",
+          "title": "Aspectos físicos",
+          "priority": "OFICIAL",
+          "target_questions": 11,
+          "authoring_file": "content/medico-plantonista-exu/hg-06-aspectos-fisicos.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 7,
+          "key": "hg-07",
+          "title": "Aspectos econômicos",
+          "priority": "OFICIAL",
+          "target_questions": 11,
+          "authoring_file": "content/medico-plantonista-exu/hg-07-aspectos-economicos.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 8,
+          "key": "hg-08",
+          "title": "Aspectos demográficos e sociais",
+          "priority": "OFICIAL",
+          "target_questions": 11,
+          "authoring_file": "content/medico-plantonista-exu/hg-08-aspectos-demograficos-e-sociais.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 9,
+          "key": "hg-09",
+          "title": "Patrimônio histórico, cultural e turístico",
+          "priority": "OFICIAL",
+          "target_questions": 11,
+          "authoring_file": "content/medico-plantonista-exu/hg-09-patrimonio-historico-cultural-e-turistico.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 10,
+          "key": "hg-10",
+          "title": "Cultura, tradições e identidade local",
+          "priority": "OFICIAL",
+          "target_questions": 11,
+          "authoring_file": "content/medico-plantonista-exu/hg-10-cultura-tradicoes-e-identidade-local.json",
+          "status": "PENDENTE"
+        }
+      ],
+      "target_questions": 110
+    },
+    {
+      "position": 3,
+      "key": "da",
+      "title": "Direito Administrativo",
+      "exam_group": "CONHECIMENTOS_GERAIS",
+      "exam_question_count": 5,
+      "points_per_question": 1.25,
+      "exam_weight_percent": 10,
+      "source_section": "Anexo II, II.A",
+      "source_page": 31,
+      "topics": [
+        {
+          "position": 1,
+          "key": "da-01",
+          "title": "Administração Pública",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/da-01-administracao-publica.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 2,
+          "key": "da-02",
+          "title": "Agentes Públicos",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/da-02-agentes-publicos.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 3,
+          "key": "da-03",
+          "title": "Ato Administrativo",
+          "priority": "OFICIAL",
+          "target_questions": 13,
+          "authoring_file": "content/medico-plantonista-exu/da-03-ato-administrativo.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 4,
+          "key": "da-04",
+          "title": "Controle da Administração Pública",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/da-04-controle-da-administracao-publica.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 5,
+          "key": "da-05",
+          "title": "Improbidade Administrativa",
+          "priority": "OFICIAL",
+          "target_questions": 13,
+          "authoring_file": "content/medico-plantonista-exu/da-05-improbidade-administrativa.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 6,
+          "key": "da-06",
+          "title": "Poderes Administrativos",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/da-06-poderes-administrativos.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 7,
+          "key": "da-07",
+          "title": "Processo Administrativo",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/da-07-processo-administrativo.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 8,
+          "key": "da-08",
+          "title": "Responsabilidade Civil do Estado",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/da-08-responsabilidade-civil-do-estado.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 9,
+          "key": "da-09",
+          "title": "Serviços Públicos",
+          "priority": "OFICIAL",
+          "target_questions": 12,
+          "authoring_file": "content/medico-plantonista-exu/da-09-servicos-publicos.json",
+          "status": "PENDENTE"
+        }
+      ],
+      "target_questions": 110
+    },
+    {
+      "position": 4,
+      "key": "cp",
+      "title": "Conhecimentos Profissionais — Médico Plantonista",
+      "exam_group": "CONHECIMENTOS_ESPECIFICOS",
+      "exam_question_count": 15,
+      "points_per_question": 2.5,
+      "exam_weight_percent": 30,
+      "source_section": "Anexo II, cargo Médico Plantonista",
+      "source_page": 41,
+      "topics": [
+        {
+          "position": 1,
+          "key": "cp-01",
+          "title": "Acidente Vascular Cerebral (AVC)",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-01-acidente-vascular-cerebral-avc.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 2,
+          "key": "cp-02",
+          "title": "Anafilaxia",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-02-anafilaxia.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 3,
+          "key": "cp-03",
+          "title": "Atendimento ao Paciente Politraumatizado",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-03-atendimento-ao-paciente-politraumatizado.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 4,
+          "key": "cp-04",
+          "title": "Atendimento Pré-Hospitalar (APH)",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-04-atendimento-pre-hospitalar-aph.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 5,
+          "key": "cp-05",
+          "title": "Choque (Hipovolêmico, Cardiogênico, Distributivo e Obstrutivo)",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-05-choque.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 6,
+          "key": "cp-06",
+          "title": "Distúrbios Hidroeletrolíticos e Ácido-Base",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-06-disturbios-hidroeletroliticos-e-acido-base.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 7,
+          "key": "cp-07",
+          "title": "Dor Abdominal Aguda",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-07-dor-abdominal-aguda.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 8,
+          "key": "cp-08",
+          "title": "Dor Torácica e Síndrome Coronariana Aguda",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-08-dor-toracica-e-sindrome-coronariana-aguda.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 9,
+          "key": "cp-09",
+          "title": "Emergências Cardiovasculares",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-09-emergencias-cardiovasculares.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 10,
+          "key": "cp-10",
+          "title": "Emergências Endócrinas",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-10-emergencias-endocrinas.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 11,
+          "key": "cp-11",
+          "title": "Emergências Neurológicas",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-11-emergencias-neurologicas.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 12,
+          "key": "cp-12",
+          "title": "Emergências Obstétricas",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-12-emergencias-obstetricas.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 13,
+          "key": "cp-13",
+          "title": "Emergências Pediátricas",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-13-emergencias-pediatricas.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 14,
+          "key": "cp-14",
+          "title": "Emergências Psiquiátricas",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-14-emergencias-psiquiatricas.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 15,
+          "key": "cp-15",
+          "title": "Emergências Respiratórias",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-15-emergencias-respiratorias.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 16,
+          "key": "cp-16",
+          "title": "Insuficiência Respiratória Aguda",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-16-insuficiencia-respiratoria-aguda.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 17,
+          "key": "cp-17",
+          "title": "Intoxicações Exógenas",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-17-intoxicacoes-exogenas.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 18,
+          "key": "cp-18",
+          "title": "Interpretação de Eletrocardiograma (ECG)",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-18-interpretacao-de-eletrocardiograma-ecg.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 19,
+          "key": "cp-19",
+          "title": "Parada Cardiorrespiratória e Reanimação Cardiopulmonar (RCP)",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-19-parada-cardiorrespiratoria-e-reanimacao-cardiopulmonar-rcp.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 20,
+          "key": "cp-20",
+          "title": "Sepse e Choque Séptico",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-20-sepse-e-choque-septico.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 21,
+          "key": "cp-21",
+          "title": "Suporte Avançado de Vida (ACLS)",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-21-suporte-avancado-de-vida-acls.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 22,
+          "key": "cp-22",
+          "title": "Suporte Básico de Vida (BLS)",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-22-suporte-basico-de-vida-bls.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 23,
+          "key": "cp-23",
+          "title": "Suturas e Pequenos Procedimentos",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-23-suturas-e-pequenos-procedimentos.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 24,
+          "key": "cp-24",
+          "title": "Terapia Intensiva – Noções Gerais",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-24-terapia-intensiva-nocoes-gerais.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 25,
+          "key": "cp-25",
+          "title": "Trauma Abdominal",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-25-trauma-abdominal.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 26,
+          "key": "cp-26",
+          "title": "Trauma Cranioencefálico",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-26-trauma-cranioencefalico.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 27,
+          "key": "cp-27",
+          "title": "Trauma Raquimedular",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-27-trauma-raquimedular.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 28,
+          "key": "cp-28",
+          "title": "Trauma Torácico",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-28-trauma-toracico.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 29,
+          "key": "cp-29",
+          "title": "Urgências e Emergências Clínicas",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-29-urgencias-e-emergencias-clinicas.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 30,
+          "key": "cp-30",
+          "title": "Ventilação Mecânica",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/cp-30-ventilacao-mecanica.json",
+          "status": "PENDENTE"
+        }
+      ],
+      "target_questions": 480
+    },
+    {
+      "position": 5,
+      "key": "sp",
+      "title": "Saúde Pública",
+      "exam_group": "CONHECIMENTOS_ESPECIFICOS",
+      "exam_question_count": 15,
+      "points_per_question": 2.5,
+      "exam_weight_percent": 30,
+      "source_section": "Anexo II, cargo Médico Plantonista",
+      "source_page": 41,
+      "topics": [
+        {
+          "position": 1,
+          "key": "sp-01",
+          "title": "Atenção Primária à Saúde",
+          "priority": "OFICIAL",
+          "target_questions": 17,
+          "authoring_file": "content/medico-plantonista-exu/sp-01-atencao-primaria-a-saude.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 2,
+          "key": "sp-02",
+          "title": "Controle Social no SUS",
+          "priority": "OFICIAL",
+          "target_questions": 17,
+          "authoring_file": "content/medico-plantonista-exu/sp-02-controle-social-no-sus.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 3,
+          "key": "sp-03",
+          "title": "Determinantes Sociais da Saúde",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/sp-03-determinantes-sociais-da-saude.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 4,
+          "key": "sp-04",
+          "title": "Estratégia Saúde da Família (ESF)",
+          "priority": "OFICIAL",
+          "target_questions": 17,
+          "authoring_file": "content/medico-plantonista-exu/sp-04-estrategia-saude-da-familia-esf.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 5,
+          "key": "sp-05",
+          "title": "Humanização da Assistência em Saúde",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/sp-05-humanizacao-da-assistencia-em-saude.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 6,
+          "key": "sp-06",
+          "title": "Lei nº 8.080/1990 (Lei Orgânica da Saúde)",
+          "priority": "OFICIAL",
+          "target_questions": 17,
+          "authoring_file": "content/medico-plantonista-exu/sp-06-lei-no-8-080-1990-lei-organica.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 7,
+          "key": "sp-07",
+          "title": "Lei nº 8.142/1990 (Participação da Comunidade e Transferências Intergovernamentais)",
+          "priority": "OFICIAL",
+          "target_questions": 17,
+          "authoring_file": "content/medico-plantonista-exu/sp-07-lei-no-8-142-1990.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 8,
+          "key": "sp-08",
+          "title": "Lei nº 13.146/2015 (Lei Brasileira de Inclusão – LBI)",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/sp-08-lei-no-13-146-2015-lei-brasileira.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 9,
+          "key": "sp-09",
+          "title": "Pactos e Redes de Atenção à Saúde",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/sp-09-pactos-e-redes-de-atencao-a-saude.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 10,
+          "key": "sp-10",
+          "title": "Política Nacional de Atenção Básica (PNAB)",
+          "priority": "OFICIAL",
+          "target_questions": 17,
+          "authoring_file": "content/medico-plantonista-exu/sp-10-politica-nacional-de-atencao-basica-pnab.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 11,
+          "key": "sp-11",
+          "title": "Política Nacional de Humanização (PNH)",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/sp-11-politica-nacional-de-humanizacao-pnh.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 12,
+          "key": "sp-12",
+          "title": "Prevenção e Promoção da Saúde",
+          "priority": "OFICIAL",
+          "target_questions": 17,
+          "authoring_file": "content/medico-plantonista-exu/sp-12-prevencao-e-promocao-da-saude.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 13,
+          "key": "sp-13",
+          "title": "Programa Nacional de Imunizações (PNI)",
+          "priority": "OFICIAL",
+          "target_questions": 17,
+          "authoring_file": "content/medico-plantonista-exu/sp-13-programa-nacional-de-imunizacoes-pni.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 14,
+          "key": "sp-14",
+          "title": "Saúde Coletiva",
+          "priority": "OFICIAL",
+          "target_questions": 16,
+          "authoring_file": "content/medico-plantonista-exu/sp-14-saude-coletiva.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 15,
+          "key": "sp-15",
+          "title": "Sistema Único de Saúde (SUS)",
+          "priority": "OFICIAL",
+          "target_questions": 17,
+          "authoring_file": "content/medico-plantonista-exu/sp-15-sistema-unico-de-saude-sus.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 16,
+          "key": "sp-16",
+          "title": "Vigilância Ambiental em Saúde",
+          "priority": "OFICIAL",
+          "target_questions": 17,
+          "authoring_file": "content/medico-plantonista-exu/sp-16-vigilancia-ambiental-em-saude.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 17,
+          "key": "sp-17",
+          "title": "Vigilância Epidemiológica",
+          "priority": "OFICIAL",
+          "target_questions": 17,
+          "authoring_file": "content/medico-plantonista-exu/sp-17-vigilancia-epidemiologica.json",
+          "status": "PENDENTE"
+        },
+        {
+          "position": 18,
+          "key": "sp-18",
+          "title": "Vigilância Sanitária",
+          "priority": "OFICIAL",
+          "target_questions": 17,
+          "authoring_file": "content/medico-plantonista-exu/sp-18-vigilancia-sanitaria.json",
+          "status": "PENDENTE"
+        }
+      ],
+      "target_questions": 300
+    }
+  ],
+  "editorial_policy": {
+    "plan": "docs/medico-plantonista-exu-2026-plano.md",
+    "target_questions": 1200,
+    "minimum_questions_to_publish": 1000,
+    "difficulty_target_percent": {
+      "FACIL": 20,
+      "MEDIO": 45,
+      "DIFICIL": 35
+    },
+    "cross_course_question_reuse": {
+      "exact_reuse_limit_percent": 0,
+      "near_duplicate_jaccard_block": 0.8
+    },
+    "publication_rule": "Não importar nem publicar sem dry-run, auditorias do plano §6 aprovadas e autorização expressa."
+  }
+}
