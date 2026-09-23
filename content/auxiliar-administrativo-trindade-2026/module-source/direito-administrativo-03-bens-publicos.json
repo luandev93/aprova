@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Direito Administrativo",
+    "topic_key": "AUX-DA-03",
+    "topic": "Bens públicos: classificação, uso e proteção",
+    "position": 3,
+    "source_section": "Edital Trindade/PE 2026 — Direito Administrativo",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 12,
+    "produced_in_this_file": 12
+  },
+  "lesson": {
+    "title": "Aula 03 — Bens públicos",
+    "objective": "Classificar bens públicos e aplicar regras de uso, alienação, usucapião, afetação e proteção patrimonial.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 03 — Bens públicos\n\n## 1. Classificação legal\nO Código Civil divide os bens públicos em:\n- uso comum do povo;\n- uso especial;\n- dominicais.\n\n## 2. Uso comum\nRuas, praças, estradas, rios e mares são exemplos legais.\n\n## 3. Uso especial\nBens destinados a serviço ou estabelecimento da Administração, como prédios públicos.\n\n## 4. Dominicais\nIntegram o patrimônio público sem destinação a uso comum ou especial.\n\n## 5. Alienação\nUso comum e uso especial: inalienáveis enquanto conservarem essa qualificação.\nDominicais: podem ser alienados, observadas as exigências legais.\n\n## 6. Usucapião\nNenhum bem público está sujeito a usucapião.\n\n## 7. Uso comum gratuito ou retribuído\nA lei admite ambas as formas, conforme disciplina da entidade administradora.\n\n## 8. Afetação e desafetação\nSão conceitos doutrinários que descrevem, respectivamente, vinculação e retirada de destinação pública específica.\n\n## 9. Proteção\nControle patrimonial exige identificação, conservação, registro e uso conforme a finalidade pública.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+        "scope": "Código Civil — arts. 98 a 103"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 12,
+      "current_batch": 12,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "answer_order_randomized": true,
+      "anti_pattern_gate": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-DA-BEM-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito",
+        "statement": "Segundo o Código Civil, são públicos:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente imóveis registrados em cartório público.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "todos os bens de empresas privadas contratadas pelo Estado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "todos os bens usados pela coletividade, ainda que privados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apenas os bens da União.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "os bens do domínio nacional pertencentes às pessoas jurídicas de direito público interno.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O art. 98 define bens públicos pelo pertencimento às pessoas jurídicas de direito público interno.",
+        "topic_tags": [
+          "Bens públicos: classificação, uso e proteção"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q16 — controle, conservação e uso do patrimônio público",
+          "Palmeira dos Índios/AL 2026 Q4020702 — bens públicos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-BEM-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "uso comum",
+        "statement": "É exemplo de bem público de uso comum do povo:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "um veículo oficial de uso interno.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "uma sala administrativa de autarquia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "um terreno dominical sem destinação específica.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "uma praça pública.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "um prédio onde funciona secretaria municipal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Praças, ruas, estradas, rios e mares aparecem como exemplos legais de bens de uso comum.",
+        "topic_tags": [
+          "Bens públicos: classificação, uso e proteção"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q16 — controle, conservação e uso do patrimônio público",
+          "Palmeira dos Índios/AL 2026 Q4020702 — bens públicos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-BEM-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "uso especial",
+        "statement": "É exemplo típico de bem de uso especial:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "mercadoria de empresa privada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "praça aberta à coletividade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "bem particular alugado por pessoa física.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "edifício destinado ao funcionamento de uma repartição pública.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "terreno dominical sem afetação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Bens de uso especial são destinados a serviço ou estabelecimento da Administração.",
+        "topic_tags": [
+          "Bens públicos: classificação, uso e proteção"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q16 — controle, conservação e uso do patrimônio público",
+          "Palmeira dos Índios/AL 2026 Q4020702 — bens públicos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-BEM-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "dominical",
+        "statement": "Bem dominical é aquele que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "integra o patrimônio da pessoa jurídica de direito público sem estar destinado a uso comum ou uso especial nos termos da classificação legal.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "é sempre inalienável.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "só existe na União.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "é necessariamente uma praça.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "não pode integrar patrimônio público.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Dominicais formam o patrimônio disponível da pessoa jurídica de direito público, observadas as regras legais.",
+        "topic_tags": [
+          "Bens públicos: classificação, uso e proteção"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q16 — controle, conservação e uso do patrimônio público",
+          "Palmeira dos Índios/AL 2026 Q4020702 — bens públicos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-BEM-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "alienação",
+        "statement": "Sobre alienação de bens públicos, o Código Civil estabelece que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "qualquer bem público pode ser vendido sem lei ou procedimento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "bens dominicais podem ser alienados observadas as exigências legais; os de uso comum e especial são inalienáveis enquanto conservarem essa qualificação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "todo bem público é absolutamente inalienável.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "somente bens de uso comum podem ser alienados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "bem de uso especial é livremente alienável enquanto afetado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Os arts. 100 e 101 distinguem a inalienabilidade dos bens afetados da alienabilidade condicionada dos dominicais.",
+        "topic_tags": [
+          "Bens públicos: classificação, uso e proteção"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q16 — controle, conservação e uso do patrimônio público",
+          "Palmeira dos Índios/AL 2026 Q4020702 — bens públicos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-BEM-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "usucapião",
+        "statement": "Os bens públicos:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "podem ser usucapidos apenas se dominicais.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "só não podem ser usucapidos se forem imóveis.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "não estão sujeitos a usucapião.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "podem ser usucapidos quando o possuidor estiver de boa-fé.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "podem ser usucapidos após cinco anos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 102 é categórico: bens públicos não estão sujeitos a usucapião.",
+        "topic_tags": [
+          "Bens públicos: classificação, uso e proteção"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q16 — controle, conservação e uso do patrimônio público",
+          "Palmeira dos Índios/AL 2026 Q4020702 — bens públicos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-BEM-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "uso comum",
+        "statement": "O uso comum dos bens públicos:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "pode ser gratuito ou retribuído, conforme estabelecido legalmente pela entidade administradora.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "é sempre gratuito.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "não pode sofrer disciplina administrativa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "é sempre pago.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "depende exclusivamente de contrato privado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 103 admite uso comum gratuito ou retribuído conforme previsão da entidade competente.",
+        "topic_tags": [
+          "Bens públicos: classificação, uso e proteção"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q16 — controle, conservação e uso do patrimônio público",
+          "Palmeira dos Índios/AL 2026 Q4020702 — bens públicos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-BEM-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "afetação",
+        "statement": "Em linguagem doutrinária, um prédio destinado ao funcionamento de escola pública encontra-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "afetado a uma finalidade pública e classificado como bem de uso especial.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "necessariamente disponível para venda imediata.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "desafetado e dominical por definição.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "fora do domínio público.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "sujeito a usucapião se não houver aula em determinado dia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A destinação concreta ao serviço público caracteriza afetação e uso especial.",
+        "topic_tags": [
+          "Bens públicos: classificação, uso e proteção"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q16 — controle, conservação e uso do patrimônio público",
+          "Palmeira dos Índios/AL 2026 Q4020702 — bens públicos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-BEM-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "desafetação",
+        "statement": "Se um imóvel público de uso especial perde validamente sua destinação e passa à categoria dominical, isso significa que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "fica sujeito a usucapião.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "deixa de ser bem público de imediato.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "sua alienação poderá ser juridicamente possível desde que atendidas as exigências legais.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "pode ser vendido verbalmente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ele se torna automaticamente propriedade do ocupante.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A mudança de classificação não elimina a natureza pública; apenas pode alterar o regime de disponibilidade, observada a lei.",
+        "topic_tags": [
+          "Bens públicos: classificação, uso e proteção"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q16 — controle, conservação e uso do patrimônio público",
+          "Palmeira dos Índios/AL 2026 Q4020702 — bens públicos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-BEM-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso de praça",
+        "statement": "O município pretende vender uma praça ainda utilizada como espaço público, sem alterar sua destinação. À luz do Código Civil:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a alienação dispensa qualquer exigência legal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "enquanto conservar a qualificação de uso comum do povo, o bem é inalienável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o bem é dominical porque pertence ao município.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a venda é livre por ser patrimônio municipal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a praça pode ser usucapida pelo comprador.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 100 torna inalienáveis os bens de uso comum e especial enquanto conservarem essa qualificação.",
+        "topic_tags": [
+          "Bens públicos: classificação, uso e proteção"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q16 — controle, conservação e uso do patrimônio público",
+          "Palmeira dos Índios/AL 2026 Q4020702 — bens públicos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-BEM-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "proteção patrimonial",
+        "statement": "Qual conduta é compatível com a proteção de patrimônio público?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "eliminar registros patrimoniais após a aquisição.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "manter inventário, identificação, conservação e controle de uso dos bens segundo as responsabilidades do setor.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "considerar desnecessária a conservação de bens de uso comum.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "usar patrimônio público para finalidade pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "permitir retirada sem registro.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Proteção patrimonial envolve controle, conservação e uso conforme finalidade pública.",
+        "topic_tags": [
+          "Bens públicos: classificação, uso e proteção"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q16 — controle, conservação e uso do patrimônio público",
+          "Palmeira dos Índios/AL 2026 Q4020702 — bens públicos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-BEM-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Bens de uso comum incluem ruas e praças.\nII. Bens públicos podem ser adquiridos por usucapião quando dominicais.\nIII. Bens de uso especial permanecem inalienáveis enquanto mantiverem essa qualificação.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "I e III estão corretas. II é falsa porque nenhum bem público se sujeita a usucapião.",
+        "topic_tags": [
+          "Bens públicos: classificação, uso e proteção"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q16 — controle, conservação e uso do patrimônio público",
+          "Palmeira dos Índios/AL 2026 Q4020702 — bens públicos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+        ]
+      }
+    ]
+  }
+}
