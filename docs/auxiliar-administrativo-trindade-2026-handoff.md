@@ -614,3 +614,18 @@ Sincronize a branch sem sobrescrever os commits existentes, leia os arquivos obr
 - cobertura com aula em rascunho: **44/59 tópicos**;
 - próximo bloco: **Direito Administrativo, 15 tópicos, meta bruta 300 questões**;
 - PostgreSQL de produção, migration, importação, publicação e deploy continuam **não executados**.
+
+
+### Regra nova — gabarito sem sequência detectável
+- aplicada em **2026-09-23** aos **950 itens já produzidos**;
+- não usar sequência A-B-C-D-E, rotação fixa, alternância forçada ou compensação previsível;
+- preservar distribuição global próxima de 20% por letra, mas embaralhar a ordem por Fisher-Yates/pseudoaleatoriedade auditável;
+- permitir repetições naturais como AA ou BBB; proibir repetição curta criaria outro padrão;
+- auditar streak, repetição adjacente, blocos perfeitos A-E, periodicidade por lag e diversidade das 25 transições possíveis;
+- Português 240: max streak 3, repetição adjacente 19,7%, 25/25 transições;
+- Informática 180: max streak 3, repetição adjacente 15,1%, 25/25 transições;
+- Conhecimentos Profissionais 480: max streak 4, repetição adjacente 15,9%, 25/25 transições;
+- calibração 50: padrão de 100% dos blocos de 5 com A/B/C/D/E foi removido para 0%;
+- explicações não podem citar letra fixa da resposta; auditoria atual: **0 referências explícitas restantes**;
+- ferramentas: `rebalance-answer-key.mjs`, `audit-answer-key-balance.mjs`, `randomize-auxiliar-module-source-answer-order.mjs`;
+- produção continua **não tocada**.
