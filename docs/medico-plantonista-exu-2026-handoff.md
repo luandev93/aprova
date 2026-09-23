@@ -22,8 +22,8 @@
 |---|---|---|
 | F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
 | F1 — Calibração e matriz de slots | Lote-piloto autorado (Anafilaxia); calibração em provas IGEDUC de Médico pendente | 1 lote-piloto |
-| F2 — Aulas | Em andamento | 2 / 82 |
-| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 32 / 1.200 (mínimo 1.000) |
+| F2 — Aulas | Em andamento | 3 / 82 |
+| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 47 / 1.200 (mínimo 1.000) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run) | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
@@ -33,11 +33,11 @@
 | Disciplina | Prova | Tópicos | Aulas | Questões |
 |---|---:|---:|---:|---:|
 | Língua Portuguesa | 10 × 1,25 | 15 | 0 / 15 | 0 / 200 |
-| História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 0 / 10 | 0 / 110 |
+| História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 1 / 10 | 15 / 110 |
 | Direito Administrativo | 5 × 1,25 | 9 | 0 / 9 | 0 / 110 |
 | Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 2 / 30 | 32 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 0 / 18 | 0 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **2 / 82** | **32 / 1.200** |
+| **Total** | **50 / 100 pts** | **82** | **3 / 82** | **47 / 1.200** |
 
 ## Edital — fonte e fatos
 
@@ -79,7 +79,8 @@ Administrativo — não Matemática, Informática ou Raciocínio Lógico.
 | 8 | 2026-09-23 | `a88989d` | **cp-26 Trauma Cranioencefálico**: aula de 7 mil caracteres + 16 questões (ATLS, Brain Trauma Foundation 4ª ed., Canadian CT Head Rule, NICE NG232, GCS-P, CRASH). Disciplina com 32 questões: `audit_antipadrao.py` com 0 bloqueios e 0 avisos; gabarito 6/7/6/7/6; dry-run válido | Próximos tópicos de Conhecimentos Profissionais por incidência: PCR/RCP, ACLS, BLS, SCA, sepse, choque |
 | 9 | 2026-09-23 | `b1c6b78` | **"Exu contamina Trindade?"** verificado no código: não para quem tem um só módulo (toda rota do aluno filtra por acesso e curso; nada fixo no frontend; conteúdo em arquivos próprios). Para quem tem os dois módulos: o desempenho por tópico mistura por título (a frente paralela já corrige) e "zerar progresso" apaga a conta inteira (pendente para a F3). Análise no plano §9.7 | Seguir a autoria de Conhecimentos Profissionais |
 | 10 | 2026-09-23 | `3582750` | **Pesquisa de História de Exu conferida**: matriz com 33 fatos (20 confirmados em página oficial via busca, 6 em fonte secundária, 2 divergentes, 4 não confirmados, 1 corrigido). Erros na pesquisa recebida: data do título do Barão de Exu (era a data da morte), número de distritos (IBGE indica seis, com Posto da Serra), "Fazenda da Torre" (é Casa da Torre). Filtro por módulo do Perfil registrado como já em produção | Obter as páginas oficiais bloqueadas (IBGE, prefeitura, Câmara, SGB) para fechar as lacunas de geografia e economia |
-| 11 | 2026-09-23 | *este commit* | **Matriz de fatos v2** com o texto oficial colado pelo responsável (IBGE Histórico e Panorama, Prefeitura, Câmara, SGB 2005): 42 fatos, 35 oficiais. Corrigidos dois ajustes indevidos da v1 — o texto oficial diz "Fazenda da Torre" e o IBGE registra **cinco** distritos até 2023 (a pesquisa recebida estava certa). Divergência nova entre oficiais: instalação em 1875 (IBGE) × 1885 (Prefeitura), fora das questões. Calibração IGEDUC (Pombos 2023, Itapissuma 2024) registrada. Cotas da disciplina redistribuídas sem mudar o total de 110 | Autorar História e Geografia de Exu a partir da matriz |
+| 11 | 2026-09-23 | `7b6fa76` | **Matriz de fatos v2** com o texto oficial colado pelo responsável (IBGE Histórico e Panorama, Prefeitura, Câmara, SGB 2005): 42 fatos, 35 oficiais. Corrigidos dois ajustes indevidos da v1 — o texto oficial diz "Fazenda da Torre" e o IBGE registra **cinco** distritos até 2023 (a pesquisa recebida estava certa). Divergência nova entre oficiais: instalação em 1875 (IBGE) × 1885 (Prefeitura), fora das questões. Calibração IGEDUC (Pombos 2023, Itapissuma 2024) registrada. Cotas da disciplina redistribuídas sem mudar o total de 110 | Autorar História e Geografia de Exu a partir da matriz |
+| 12 | 2026-09-23 | *este commit* | **hg-03 Emancipação político-administrativa**: aula (linha do tempo oficial 1734–2023, vocabulário freguesia/termo/vila/comarca/cidade/distrito, divergências entre fontes explicadas ao aluno) + 15 questões só com fatos `CONFIRMADO_OFICIAL`; excluídos a data de instalação (1875 × 1885), dia e mês das leis de 1958 e a passagem de Canabrava a Taboca. Banco com 47 questões: 0 bloqueios; avisos estatísticos de lote pequeno; dry-run válido | Demais tópicos de História e Geografia de Exu (formação e ocupação, limites, aspectos físicos, demografia) e de Conhecimentos Profissionais; nos próximos lotes, enunciados mais longos (média do banco em 433, meta 450) e termos absolutos também em corretas quando o fato for absoluto |
 
 ## O simulado é 100% do cargo?
 
