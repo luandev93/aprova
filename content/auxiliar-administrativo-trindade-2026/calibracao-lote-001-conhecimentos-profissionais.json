@@ -28,32 +28,32 @@
         {
           "position": 1,
           "label": "A",
-          "body": "informar que orientações anteriores não são responsabilidade do atendimento atual e encerrar a conversa.",
+          "body": "encaminhar o usuário diretamente à chefia sem identificar o serviço, o protocolo ou a dúvida apresentada.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "indicar um documento qualquer como obrigatório para que o usuário tente novamente em outra ocasião.",
+          "body": "informar que orientações anteriores não são responsabilidade do atendimento atual e encerrar a conversa.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "encaminhar o usuário diretamente à chefia sem identificar o serviço, o protocolo ou a dúvida apresentada.",
+          "body": "indicar um documento qualquer como obrigatório para que o usuário tente novamente em outra ocasião.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "pedir que o usuário escolha qual das orientações anteriores prefere seguir e registrar essa escolha como regra.",
-          "is_correct": false
+          "body": "confirmar a demanda e o protocolo, consultar a orientação institucional aplicável e explicar de forma clara o próximo passo ou o encaminhamento necessário.",
+          "is_correct": true
         },
         {
           "position": 5,
           "label": "E",
-          "body": "confirmar a demanda e o protocolo, consultar a orientação institucional aplicável e explicar de forma clara o próximo passo ou o encaminhamento necessário.",
-          "is_correct": true
+          "body": "pedir que o usuário escolha qual das orientações anteriores prefere seguir e registrar essa escolha como regra.",
+          "is_correct": false
         }
       ],
       "explanation": "Diante de informações conflitantes, o atendimento deve primeiro identificar a demanda e consultar a referência institucional aplicável. A resposta precisa ser clara e rastreável, sem improvisar exigências ou transferir a dúvida sem triagem."
@@ -79,31 +79,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "alterar dados do interessado para padronizar o requerimento antes de qualquer conferência.",
+          "body": "descartar cópias consideradas repetitivas sempre que o servidor entender que não serão necessárias.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "conferir identificação, integridade e documentos exigidos, registrando eventual pendência conforme o fluxo.",
-          "is_correct": true
-        },
-        {
-          "position": 3,
-          "label": "C",
           "body": "separar requerimento e anexos e enviá-los a destinos diferentes sem registrar a movimentação.",
           "is_correct": false
         },
         {
+          "position": 3,
+          "label": "C",
+          "body": "conferir identificação, integridade e documentos exigidos, registrando eventual pendência conforme o fluxo.",
+          "is_correct": true
+        },
+        {
           "position": 4,
           "label": "D",
-          "body": "descartar cópias consideradas repetitivas sempre que o servidor entender que não serão necessárias.",
+          "body": "adiar todo registro do recebimento até o fim do expediente, ainda que o documento já tenha sido entregue.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "adiar todo registro do recebimento até o fim do expediente, ainda que o documento já tenha sido entregue.",
+          "body": "alterar dados do interessado para padronizar o requerimento antes de qualquer conferência.",
           "is_correct": false
         }
       ],
@@ -130,13 +130,13 @@
         {
           "position": 1,
           "label": "A",
-          "body": "entregar o processo diretamente a qualquer servidor do setor, sem registro, desde que no mesmo prédio.",
+          "body": "anotar somente o nome do destinatário na capa, sem data ou identificação do remetente.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "anotar somente o nome do destinatário na capa, sem data ou identificação do remetente.",
+          "body": "retirar documentos internos para reduzir o volume antes da remessa.",
           "is_correct": false
         },
         {
@@ -154,7 +154,7 @@
         {
           "position": 5,
           "label": "E",
-          "body": "retirar documentos internos para reduzir o volume antes da remessa.",
+          "body": "entregar o processo diretamente a qualquer servidor do setor, sem registro, desde que no mesmo prédio.",
           "is_correct": false
         }
       ],
@@ -185,25 +185,25 @@
         {
           "position": 2,
           "label": "B",
-          "body": "completar por estimativa qualquer campo não comprovado para evitar pendências.",
+          "body": "alterar datas incompatíveis sem consultar o interessado ou a unidade responsável.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "substituir o nome civil por abreviação própria sempre que o campo for estreito.",
+          "body": "deixar campos obrigatórios em branco sempre que o sistema permitir salvar.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "alterar datas incompatíveis sem consultar o interessado ou a unidade responsável.",
+          "body": "substituir o nome civil por abreviação própria sempre que o campo for estreito.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "deixar campos obrigatórios em branco sempre que o sistema permitir salvar.",
+          "body": "completar por estimativa qualquer campo não comprovado para evitar pendências.",
           "is_correct": false
         }
       ],
@@ -230,20 +230,20 @@
         {
           "position": 1,
           "label": "A",
-          "body": "guardar os documentos sem classificação para evitar alterar a ordem de chegada.",
+          "body": "permitir retirada sem registro quando o solicitante pertencer ao mesmo órgão.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "permitir retirada sem registro quando o solicitante pertencer ao mesmo órgão.",
-          "is_correct": false
+          "body": "adotar critérios padronizados de classificação, identificação e controle de acesso ou retirada.",
+          "is_correct": true
         },
         {
           "position": 3,
           "label": "C",
-          "body": "adotar critérios padronizados de classificação, identificação e controle de acesso ou retirada.",
-          "is_correct": true
+          "body": "guardar os documentos sem classificação para evitar alterar a ordem de chegada.",
+          "is_correct": false
         },
         {
           "position": 4,
@@ -281,32 +281,32 @@
         {
           "position": 1,
           "label": "A",
-          "body": "Apenas II está correta.",
+          "body": "I, II e III estão corretas.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Apenas I e II estão corretas.",
+          "body": "Apenas II e III estão corretas.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Apenas II e III estão corretas.",
+          "body": "Apenas I e II estão corretas.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Apenas I e III estão corretas.",
-          "is_correct": true
+          "body": "Apenas II está correta.",
+          "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "I, II e III estão corretas.",
-          "is_correct": false
+          "body": "Apenas I e III estão corretas.",
+          "is_correct": true
         }
       ],
       "explanation": "I e III são práticas compatíveis com rastreabilidade. O vencimento não deve ser ocultado; deve ser tratado e registrado segundo o fluxo do órgão."
@@ -330,8 +330,8 @@
         {
           "position": 1,
           "label": "A",
-          "body": "informar que o pedido foi aprovado para encerrar a cobrança, ainda que a chefia não tenha decidido.",
-          "is_correct": false
+          "body": "informar objetivamente que a solicitação aguarda decisão e indicar o canal ou prazo de acompanhamento, quando houver.",
+          "is_correct": true
         },
         {
           "position": 2,
@@ -342,19 +342,19 @@
         {
           "position": 3,
           "label": "C",
-          "body": "informar objetivamente que a solicitação aguarda decisão e indicar o canal ou prazo de acompanhamento, quando houver.",
-          "is_correct": true
+          "body": "responder com abreviações pessoais e linguagem informal, pois o e-mail não integra a comunicação institucional.",
+          "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "encaminhar documentos internos restritos para demonstrar ao solicitante que o setor já iniciou a análise.",
+          "body": "informar que o pedido foi aprovado para encerrar a cobrança, ainda que a chefia não tenha decidido.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "responder com abreviações pessoais e linguagem informal, pois o e-mail não integra a comunicação institucional.",
+          "body": "encaminhar documentos internos restritos para demonstrar ao solicitante que o setor já iniciou a análise.",
           "is_correct": false
         }
       ],
@@ -386,25 +386,25 @@
         {
           "position": 2,
           "label": "B",
-          "body": "iniciar a reunião sem pauta para que os assuntos surjam espontaneamente.",
+          "body": "omitir a duração prevista para evitar que os participantes se preparem.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "marcar dois compromissos para o mesmo responsável no mesmo horário e decidir depois qual manter.",
+          "body": "alterar o local minutos antes sem comunicar os convidados.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "omitir a duração prevista para evitar que os participantes se preparem.",
+          "body": "iniciar a reunião sem pauta para que os assuntos surjam espontaneamente.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "alterar o local minutos antes sem comunicar os convidados.",
+          "body": "marcar dois compromissos para o mesmo responsável no mesmo horário e decidir depois qual manter.",
           "is_correct": false
         }
       ],
@@ -431,32 +431,32 @@
         {
           "position": 1,
           "label": "A",
-          "body": "apagar os registros antigos sempre que o saldo mudar.",
+          "body": "registrar somente as entradas, pois as saídas podem ser deduzidas no fim do mês.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "registrar somente as entradas, pois as saídas podem ser deduzidas no fim do mês.",
+          "body": "usar valores estimados quando não houver comprovante, sem sinalizar a estimativa.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "permitir que qualquer pessoa altere fórmulas e cabeçalhos sem regra de acesso.",
-          "is_correct": false
+          "body": "registrar as movimentações de forma tempestiva e conferir periodicamente o saldo registrado com a situação observada.",
+          "is_correct": true
         },
         {
           "position": 4,
           "label": "D",
-          "body": "usar valores estimados quando não houver comprovante, sem sinalizar a estimativa.",
+          "body": "apagar os registros antigos sempre que o saldo mudar.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "registrar as movimentações de forma tempestiva e conferir periodicamente o saldo registrado com a situação observada.",
-          "is_correct": true
+          "body": "permitir que qualquer pessoa altere fórmulas e cabeçalhos sem regra de acesso.",
+          "is_correct": false
         }
       ],
       "explanation": "Registros tempestivos e conferência periódica ajudam a detectar divergências entre controle e realidade. Apagar histórico ou omitir saídas reduz a auditabilidade."
@@ -482,31 +482,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "seguir apenas a ordem de chegada, sem considerar prazo, impacto ou dependências entre as demandas.",
+          "body": "interromper todas as demais atividades do setor até que a informação externa necessária seja recebida.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "mapear prazos e dependências, solicitar a informação externa necessária e avançar nas demais demandas acompanhando a pendência.",
-          "is_correct": true
+          "body": "deixar a demanda dependente sem qualquer ação até que o outro setor se manifeste espontaneamente.",
+          "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "deixar a demanda dependente sem qualquer ação até que o outro setor se manifeste espontaneamente.",
+          "body": "seguir apenas a ordem de chegada, sem considerar prazo, impacto ou dependências entre as demandas.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "marcar a demanda dependente como concluída e retomar o assunto somente se houver nova cobrança do interessado.",
-          "is_correct": false
+          "body": "mapear prazos e dependências, solicitar a informação externa necessária e avançar nas demais demandas acompanhando a pendência.",
+          "is_correct": true
         },
         {
           "position": 5,
           "label": "E",
-          "body": "interromper todas as demais atividades do setor até que a informação externa necessária seja recebida.",
+          "body": "marcar a demanda dependente como concluída e retomar o assunto somente se houver nova cobrança do interessado.",
           "is_correct": false
         }
       ],
@@ -531,31 +531,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "padronizar títulos, margens e espaçamentos segundo o modelo institucional, preservando o conteúdo.",
-          "is_correct": true
+          "body": "converter o documento em imagem antes de conferir a legibilidade.",
+          "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "substituir trechos do texto por abreviações pessoais para reduzir o número de páginas.",
-          "is_correct": false
+          "body": "padronizar títulos, margens e espaçamentos segundo o modelo institucional, preservando o conteúdo.",
+          "is_correct": true
         },
         {
           "position": 3,
           "label": "C",
-          "body": "aplicar fontes aleatórias para destacar cada parágrafo.",
+          "body": "remover cabeçalhos e identificação do órgão para simplificar o arquivo.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "remover cabeçalhos e identificação do órgão para simplificar o arquivo.",
+          "body": "aplicar fontes aleatórias para destacar cada parágrafo.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "converter o documento em imagem antes de conferir a legibilidade.",
+          "body": "substituir trechos do texto por abreviações pessoais para reduzir o número de páginas.",
           "is_correct": false
         }
       ],
@@ -581,7 +581,7 @@
         {
           "position": 1,
           "label": "A",
-          "body": "enviar mensagem por conta pessoal sem identificação do processo.",
+          "body": "aguardar contato informal do outro setor para evitar registro.",
           "is_correct": false
         },
         {
@@ -593,19 +593,19 @@
         {
           "position": 3,
           "label": "C",
-          "body": "emitir uma declaração em nome do destinatário.",
+          "body": "preencher um requerimento como se a solicitação fosse feita por usuário externo.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "preencher um requerimento como se a solicitação fosse feita por usuário externo.",
+          "body": "enviar mensagem por conta pessoal sem identificação do processo.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "aguardar contato informal do outro setor para evitar registro.",
+          "body": "emitir uma declaração em nome do destinatário.",
           "is_correct": false
         }
       ],
@@ -637,7 +637,7 @@
         {
           "position": 2,
           "label": "B",
-          "body": "alterar o registro para qualquer valor que permita concluir o atendimento.",
+          "body": "apagar todo o histórico do cadastro antes de inserir o novo dado.",
           "is_correct": false
         },
         {
@@ -649,13 +649,13 @@
         {
           "position": 4,
           "label": "D",
-          "body": "criar um segundo cadastro para o mesmo usuário sem verificar duplicidade.",
+          "body": "alterar o registro para qualquer valor que permita concluir o atendimento.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "apagar todo o histórico do cadastro antes de inserir o novo dado.",
+          "body": "criar um segundo cadastro para o mesmo usuário sem verificar duplicidade.",
           "is_correct": false
         }
       ],
@@ -682,32 +682,32 @@
         {
           "position": 1,
           "label": "A",
-          "body": "contar apenas as solicitações concluídas e ignorar as pendentes.",
+          "body": "preencher o relatório por estimativa quando o setor estiver com grande volume de trabalho.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "registrar somente pedidos recebidos por e-mail, pois os demais canais não precisam de controle.",
+          "body": "somar todas as mensagens recebidas, ainda que sejam duplicadas, para demonstrar maior volume.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "somar todas as mensagens recebidas, ainda que sejam duplicadas, para demonstrar maior volume.",
+          "body": "registrar somente pedidos recebidos por e-mail, pois os demais canais não precisam de controle.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "registrar identificador, origem, data, situação e encaminhamento; tratar duplicidades por regra definida e consolidar os dados.",
-          "is_correct": true
+          "body": "contar apenas as solicitações concluídas e ignorar as pendentes.",
+          "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "preencher o relatório por estimativa quando o setor estiver com grande volume de trabalho.",
-          "is_correct": false
+          "body": "registrar identificador, origem, data, situação e encaminhamento; tratar duplicidades por regra definida e consolidar os dados.",
+          "is_correct": true
         }
       ],
       "explanation": "Um levantamento confiável depende de registros estruturados e critérios consistentes. Duplicidades, pendências e canais distintos precisam ser tratados de modo rastreável."
@@ -732,25 +732,25 @@
         {
           "position": 1,
           "label": "A",
-          "body": "informar apenas as 100 concluídas e declarar que o setor recebeu 100 solicitações.",
+          "body": "omitir o total recebido e apresentar somente o percentual de conclusão, sem base de cálculo.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "classificar as 20 em andamento como concluídas para fechar o relatório sem pendências.",
+          "body": "informar apenas as 100 concluídas e declarar que o setor recebeu 100 solicitações.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "omitir o total recebido e apresentar somente o percentual de conclusão, sem base de cálculo.",
+          "body": "informar 140 solicitações para somar recebidas e pendentes como grupos independentes.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "informar 140 solicitações para somar recebidas e pendentes como grupos independentes.",
+          "body": "classificar as 20 em andamento como concluídas para fechar o relatório sem pendências.",
           "is_correct": false
         },
         {
