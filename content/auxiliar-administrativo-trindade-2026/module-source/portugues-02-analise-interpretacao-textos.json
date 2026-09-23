@@ -34,27 +34,32 @@
           {
             "position": 1,
             "body": "o atendimento presencial foi encerrado.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "o meio digital aumentou as filas.",
-            "is_correct": false
+            "body": "a digitalização ampliou o canal de recebimento sem eliminar o apoio presencial.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "todos os usuários passaram a usar exclusivamente o meio digital.",
-            "is_correct": false
+            "body": "o balcão passou a atender apenas servidores.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "o balcão passou a atender apenas servidores.",
-            "is_correct": false
+            "body": "todos os usuários passaram a usar exclusivamente o meio digital.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "a digitalização ampliou o canal de recebimento sem eliminar o apoio presencial.",
-            "is_correct": true
+            "body": "o meio digital aumentou as filas.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O trecho destaca a ampliação dos canais: houve redução de filas com o meio digital, mas o atendimento presencial foi preservado.",
@@ -74,28 +79,33 @@
         "options": [
           {
             "position": 1,
-            "body": "o aviso eliminou todos os erros de preenchimento.",
-            "is_correct": false
+            "body": "o relatório não permite qualquer relação entre o aviso e o resultado observado.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "o aviso pode ter contribuído para reduzir devoluções relacionadas à falta de assinatura.",
-            "is_correct": true
+            "body": "o aviso eliminou todos os erros de preenchimento.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "o formulário deixou de exigir assinatura.",
-            "is_correct": false
+            "body": "as devoluções aumentaram depois da mudança.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "as devoluções aumentaram depois da mudança.",
-            "is_correct": false
+            "body": "o formulário deixou de exigir assinatura.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "o relatório não permite qualquer relação entre o aviso e o resultado observado.",
-            "is_correct": false
+            "body": "o aviso pode ter contribuído para reduzir devoluções relacionadas à falta de assinatura.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "A redução ocorreu após a inclusão do aviso, o que permite inferir contribuição provável, sem afirmar causalidade absoluta ou eliminação total dos erros.",
@@ -115,28 +125,33 @@
         "options": [
           {
             "position": 1,
-            "body": "causa.",
-            "is_correct": false
+            "body": "explicação.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "conclusão.",
-            "is_correct": false
+            "body": "concessão.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "explicação.",
-            "is_correct": false
+            "body": "conclusão.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "concessão.",
-            "is_correct": true
+            "body": "finalidade.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "finalidade.",
-            "is_correct": false
+            "body": "causa.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Embora” introduz uma ideia concessiva: reconhece um fato que poderia dificultar o resultado, mas que não impediu a conclusão dos atendimentos.",
@@ -156,28 +171,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Na quarta-feira, o setor recebeu entre 61 e 79 solicitações, se os números forem inteiros.",
-            "is_correct": true
+            "body": "Quarta-feira teve o maior volume dos três dias.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "Na quarta-feira, foram recebidas exatamente 70 solicitações.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "A soma de terça e quarta foi menor que 100.",
-            "is_correct": false
+            "body": "Não é possível afirmar que quarta-feira superou terça-feira.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Quarta-feira teve o maior volume dos três dias.",
-            "is_correct": false
+            "body": "A soma de terça e quarta foi menor que 100.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Não é possível afirmar que quarta-feira superou terça-feira.",
-            "is_correct": false
+            "body": "Na quarta-feira, o setor recebeu entre 61 e 79 solicitações, se os números forem inteiros.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "Se a quantidade é inteira e ficou acima de 60 e abaixo de 80, ela necessariamente está entre 61 e 79. O valor exato não é informado.",
@@ -197,28 +217,33 @@
         "options": [
           {
             "position": 1,
-            "body": "o manual.",
-            "is_correct": false
+            "body": "a recomendação de arquivar o processo.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "o processo.",
-            "is_correct": false
+            "body": "o manual.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "a conferência dos anexos antes do protocolo.",
-            "is_correct": true
+            "body": "o envio do processo incompleto.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "a recomendação de arquivar o processo.",
-            "is_correct": false
+            "body": "a conferência dos anexos antes do protocolo.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "o envio do processo incompleto.",
-            "is_correct": false
+            "body": "o processo.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O demonstrativo “Essa” retoma a ação mencionada imediatamente antes: conferir os anexos antes do protocolo.",
@@ -238,28 +263,33 @@
         "options": [
           {
             "position": 1,
-            "body": "convencer o público a não utilizar o serviço.",
-            "is_correct": false
+            "body": "informar mudança temporária no horário de atendimento.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "avaliar a qualidade da manutenção elétrica.",
-            "is_correct": false
+            "body": "convencer o público a não utilizar o serviço.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "criticar a empresa responsável pela energia.",
-            "is_correct": false
+            "body": "avaliar a qualidade da manutenção elétrica.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "descrever a rotina semanal completa do setor.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "informar mudança temporária no horário de atendimento.",
-            "is_correct": true
+            "body": "criticar a empresa responsável pela energia.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O trecho tem finalidade informativa: comunica uma alteração temporária no horário e apresenta seu motivo.",
@@ -279,28 +309,33 @@
         "options": [
           {
             "position": 1,
-            "body": "40 processos não foram concluídos sem pendência.",
-            "is_correct": false
+            "body": "80% dos processos foram concluídos sem pendência.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "havia processos dependentes de documento do interessado.",
-            "is_correct": false
+            "body": "havia processos dependentes de manifestação de outro setor.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "havia processos dependentes de manifestação de outro setor.",
-            "is_correct": false
+            "body": "todos os 40 processos pendentes aguardavam exclusivamente documento do interessado.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "80% dos processos foram concluídos sem pendência.",
-            "is_correct": false
+            "body": "havia processos dependentes de documento do interessado.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "todos os 40 processos pendentes aguardavam exclusivamente documento do interessado.",
-            "is_correct": true
+            "body": "40 processos não foram concluídos sem pendência.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O texto divide os 40 restantes em pelo menos dois grupos. Não permite afirmar que todos aguardavam exclusivamente documento do interessado.",
@@ -320,28 +355,33 @@
         "options": [
           {
             "position": 1,
-            "body": "o arquivo físico foi descartado antes da conferência.",
-            "is_correct": false
+            "body": "a consulta aos documentos digitais só ocorrerá após a eliminação de todos os físicos.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "a consulta aos documentos digitais só ocorrerá após a eliminação de todos os físicos.",
-            "is_correct": false
+            "body": "a digitalização impede qualquer consulta durante o processo.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "a digitalização impede qualquer consulta durante o processo.",
-            "is_correct": false
+            "body": "há uma transição em etapas, com conferência antes de priorizar a busca digital.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "há uma transição em etapas, com conferência antes de priorizar a busca digital.",
-            "is_correct": true
+            "body": "o texto determina que documentos físicos e digitais nunca coexistam.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "o texto determina que documentos físicos e digitais nunca coexistam.",
-            "is_correct": false
+            "body": "o arquivo físico foi descartado antes da conferência.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O trecho descreve coexistência temporária e mudança gradual: consulta física durante a digitalização e prioridade digital após conferência de cada lote.",
@@ -361,28 +401,33 @@
         "options": [
           {
             "position": 1,
-            "body": "a redução do número de servidores.",
-            "is_correct": false
+            "body": "o sigilo de todos os procedimentos administrativos.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "a clareza e a verificação da compreensão na comunicação.",
-            "is_correct": true
+            "body": "a eliminação de etapas do procedimento.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "o sigilo de todos os procedimentos administrativos.",
-            "is_correct": false
+            "body": "a redução do número de servidores.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "a substituição do atendimento presencial por mensagens automáticas.",
-            "is_correct": false
+            "body": "a clareza e a verificação da compreensão na comunicação.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "a eliminação de etapas do procedimento.",
-            "is_correct": false
+            "body": "a substituição do atendimento presencial por mensagens automáticas.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O foco está em explicar com clareza e confirmar a compreensão do usuário; o texto não trata de redução de pessoal ou eliminação de etapas.",
@@ -402,28 +447,33 @@
         "options": [
           {
             "position": 1,
-            "body": "eliminar a conferência para acelerar o fluxo.",
-            "is_correct": false
+            "body": "ganhar agilidade preservando uma etapa de controle.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "reduzir o número de solicitações recebidas.",
-            "is_correct": false
+            "body": "substituir todos os documentos por declarações verbais.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "ganhar agilidade preservando uma etapa de controle.",
-            "is_correct": true
+            "body": "eliminar a conferência para acelerar o fluxo.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "substituir todos os documentos por declarações verbais.",
-            "is_correct": false
+            "body": "reduzir o número de solicitações recebidas.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "aumentar o tempo gasto em cada resposta.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O texto apresenta dois objetivos simultâneos: diminuir o tempo de resposta e preservar a conferência documental.",
@@ -443,28 +493,33 @@
         "options": [
           {
             "position": 1,
-            "body": "a ausência de espaço físico.",
-            "is_correct": false
+            "body": "o excesso de participantes.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "o excesso de participantes.",
-            "is_correct": false
+            "body": "a ausência de espaço físico.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "uma falha no sistema de e-mail.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "a mudança definitiva do calendário.",
-            "is_correct": false
+            "body": "a falta de conclusão de dois relatórios.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "a falta de conclusão de dois relatórios.",
-            "is_correct": true
+            "body": "a mudança definitiva do calendário.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A causa aparece expressamente após “porque”: dois relatórios ainda não estavam concluídos.",
@@ -484,28 +539,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Toda solicitação deve ser resolvida por telefone.",
-            "is_correct": false
+            "body": "O portal não recebe anexos.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "O telefone atende orientações gerais, mas algumas demandas exigem outro canal.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O portal não recebe anexos.",
-            "is_correct": false
+            "body": "Assinaturas são proibidas nos procedimentos do órgão.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Assinaturas são proibidas nos procedimentos do órgão.",
-            "is_correct": false
+            "body": "Toda solicitação deve ser resolvida por telefone.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "O atendimento telefônico foi substituído integralmente pelo portal.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O texto diferencia finalidades dos canais: telefone para orientações gerais e canal específico para solicitações que exigem assinatura ou anexos.",
@@ -525,28 +585,33 @@
         "options": [
           {
             "position": 1,
-            "body": "A lista pode estar associada à redução, mas o texto não prova que foi a única causa.",
-            "is_correct": true
+            "body": "A lista foi certamente a única causa da redução.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A lista foi certamente a única causa da redução.",
-            "is_correct": false
+            "body": "A lista pode estar associada à redução, mas o texto não prova que foi a única causa.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O relatório comprova que fatores externos não tiveram influência.",
-            "is_correct": false
+            "body": "Não houve redução de pendências.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A redução ocorreu antes da adoção da lista.",
-            "is_correct": false
+            "body": "O relatório comprova que fatores externos não tiveram influência.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Não houve redução de pendências.",
-            "is_correct": false
+            "body": "A redução ocorreu antes da adoção da lista.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O texto registra coincidência temporal e admite fatores não avaliados. A inferência prudente é de associação possível, não causalidade exclusiva.",
@@ -566,28 +631,33 @@
         "options": [
           {
             "position": 1,
-            "body": "oposição.",
-            "is_correct": false
+            "body": "finalidade/resultado pretendido.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "causa anterior.",
-            "is_correct": false
+            "body": "oposição.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "comparação.",
-            "is_correct": false
+            "body": "condição impossível.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "finalidade/resultado pretendido.",
-            "is_correct": true
+            "body": "causa anterior.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "condição impossível.",
-            "is_correct": false
+            "body": "comparação.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "No contexto, a publicação em dois canais foi feita com a finalidade de alcançar usuários presenciais e remotos.",
@@ -607,28 +677,33 @@
         "options": [
           {
             "position": 1,
-            "body": "a conferência ocorre depois do encaminhamento.",
-            "is_correct": false
+            "body": "a conferência dos campos obrigatórios deve ocorrer antes do encaminhamento.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "todos os documentos são encaminhados sem conferência.",
-            "is_correct": false
+            "body": "apenas documentos incompletos são conferidos.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "a conferência dos campos obrigatórios deve ocorrer antes do encaminhamento.",
-            "is_correct": true
+            "body": "todos os documentos são encaminhados sem conferência.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "apenas documentos incompletos são conferidos.",
-            "is_correct": false
+            "body": "a conferência ocorre depois do encaminhamento.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "a conferência é opcional.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A ordem é explícita: primeiro conferem-se os campos obrigatórios; depois o documento pode ser encaminhado.",
@@ -648,28 +723,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Houve crescimento no canal digital e ausência de variação informada no presencial.",
-            "is_correct": true
+            "body": "O texto informa que o total geral necessariamente cresceu 25%.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O atendimento presencial caiu 25%.",
-            "is_correct": false
+            "body": "Houve crescimento no canal digital e ausência de variação informada no presencial.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Os dois canais cresceram exatamente 25%.",
-            "is_correct": false
+            "body": "O atendimento presencial caiu 25%.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O canal digital permaneceu estável.",
-            "is_correct": false
+            "body": "Os dois canais cresceram exatamente 25%.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O texto informa que o total geral necessariamente cresceu 25%.",
-            "is_correct": false
+            "body": "O canal digital permaneceu estável.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O único crescimento quantificado é no canal digital. O presencial permaneceu estável; o texto não permite concluir a variação exata do total geral.",
@@ -689,28 +769,33 @@
         "options": [
           {
             "position": 1,
-            "body": "será necessariamente descartado.",
-            "is_correct": false
+            "body": "será analisado antes de todos os demais.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "será analisado antes de todos os demais.",
-            "is_correct": false
+            "body": "em regra, seguirá para o ciclo seguinte, mas o texto admite exceção justificada.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "em regra, seguirá para o ciclo seguinte, mas o texto admite exceção justificada.",
-            "is_correct": true
+            "body": "não poderá ser recebido pelo setor.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "será considerado automaticamente entregue no prazo.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "não poderá ser recebido pelo setor.",
-            "is_correct": false
+            "body": "será necessariamente descartado.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A regra é encaminhar ao ciclo seguinte; há, contudo, exceção expressa para situação excepcional devidamente justificada.",
@@ -730,28 +815,33 @@
         "options": [
           {
             "position": 1,
-            "body": "a conferência do número do processo.",
-            "is_correct": true
+            "body": "o registro da movimentação.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "o registro da movimentação.",
-            "is_correct": false
+            "body": "a conferência do número do processo.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "o arquivamento definitivo.",
-            "is_correct": false
+            "body": "a assinatura da chefia.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "a assinatura da chefia.",
-            "is_correct": false
+            "body": "o arquivamento definitivo.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "a digitalização dos anexos.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A locução “antes de” estabelece explicitamente a ordem: conferência primeiro, registro depois.",
@@ -771,28 +861,33 @@
         "options": [
           {
             "position": 1,
-            "body": "a simplificação tornou o formulário mais complexo para todos.",
-            "is_correct": false
+            "body": "a ajuda foi proibida após a simplificação.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "a simplificação não eliminou totalmente a necessidade de orientação.",
-            "is_correct": true
+            "body": "nenhum usuário precisou de ajuda.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "nenhum usuário precisou de ajuda.",
-            "is_correct": false
+            "body": "o formulário deixou de ser utilizado.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "o formulário deixou de ser utilizado.",
-            "is_correct": false
+            "body": "a simplificação não eliminou totalmente a necessidade de orientação.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "a ajuda foi proibida após a simplificação.",
-            "is_correct": false
+            "body": "a simplificação tornou o formulário mais complexo para todos.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Apesar de” introduz contraste: houve simplificação, mas a necessidade de ajuda permaneceu para alguns usuários.",
@@ -812,28 +907,33 @@
         "options": [
           {
             "position": 1,
-            "body": "A meta mensal foi superada em 10 solicitações.",
-            "is_correct": false
+            "body": "O total concluído ficou 20 abaixo da meta, e parte desse total veio do estoque anterior.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Foram concluídas 500 solicitações do mês corrente.",
-            "is_correct": false
+            "body": "As 480 conclusões referem-se exclusivamente a solicitações recebidas no próprio mês.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "As 480 conclusões referem-se exclusivamente a solicitações recebidas no próprio mês.",
-            "is_correct": false
+            "body": "A meta mensal foi superada em 10 solicitações.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O total concluído ficou 20 abaixo da meta, e parte desse total veio do estoque anterior.",
-            "is_correct": true
+            "body": "Foram concluídas 500 solicitações do mês corrente.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "O texto informa que apenas 450 solicitações foram concluídas no total.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O total concluído foi 480, portanto 20 abaixo da meta de 500. Dessas 480, 30 eram do estoque anterior.",
@@ -853,28 +953,33 @@
         "options": [
           {
             "position": 1,
-            "body": "aumentar o número de pendências.",
-            "is_correct": false
+            "body": "eliminar a necessidade de registrar demandas.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "eliminar a necessidade de registrar demandas.",
-            "is_correct": false
+            "body": "aumentar o número de pendências.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "substituir a definição de prioridades.",
-            "is_correct": false
+            "body": "reduzir o risco de perda de prazo.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "impedir qualquer nova solicitação.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "reduzir o risco de perda de prazo.",
-            "is_correct": true
+            "body": "substituir a definição de prioridades.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A finalidade está expressa no início do período: evitar perda de prazo.",
@@ -894,28 +999,33 @@
         "options": [
           {
             "position": 1,
-            "body": "A correção dos campos obrigatórios.",
-            "is_correct": true
+            "body": "A exclusão do registro anterior.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A impressão de uma nova via, ainda que os dados permaneçam incompletos.",
-            "is_correct": false
+            "body": "O arquivamento definitivo do cadastro.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O arquivamento definitivo do cadastro.",
-            "is_correct": false
+            "body": "A impressão de uma nova via, ainda que os dados permaneçam incompletos.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A exclusão do registro anterior.",
-            "is_correct": false
+            "body": "A troca do setor responsável.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "A troca do setor responsável.",
-            "is_correct": false
+            "body": "A correção dos campos obrigatórios.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "O texto condiciona o avanço para validação à correção dos campos obrigatórios.",
@@ -935,28 +1045,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Fim do arquivo físico no setor público.",
-            "is_correct": false
+            "body": "Redução do número de documentos produzidos.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Rastreabilidade e agilidade no controle de pastas.",
-            "is_correct": true
+            "body": "Fim do arquivo físico no setor público.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Obrigatoriedade de eliminar documentos emprestados.",
-            "is_correct": false
+            "body": "Rastreabilidade e agilidade no controle de pastas.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Substituição da equipe por leitores de código de barras.",
-            "is_correct": false
+            "body": "Obrigatoriedade de eliminar documentos emprestados.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Redução do número de documentos produzidos.",
-            "is_correct": false
+            "body": "Substituição da equipe por leitores de código de barras.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O núcleo do trecho é a melhoria de rapidez e rastreabilidade no empréstimo/localização de pastas.",
@@ -977,27 +1092,32 @@
           {
             "position": 1,
             "body": "O tempo de espera foi reduzido.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A rotina nova alterou mais de um aspecto do atendimento.",
-            "is_correct": false
+            "body": "O texto apresenta um efeito positivo e outro que aumentou uma etapa de controle.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "A quantidade de conferências diminuiu depois da nova rotina.",
-            "is_correct": true
+            "body": "A rotina nova alterou mais de um aspecto do atendimento.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O texto apresenta um efeito positivo e outro que aumentou uma etapa de controle.",
-            "is_correct": false
+            "body": "A mudança não é descrita como eliminação de conferências.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "A mudança não é descrita como eliminação de conferências.",
-            "is_correct": false
+            "body": "A quantidade de conferências diminuiu depois da nova rotina.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "O texto afirma aumento, não diminuição, do número de conferências.",
@@ -1017,28 +1137,33 @@
         "options": [
           {
             "position": 1,
-            "body": "o comprovante nunca havia sido emitido automaticamente.",
-            "is_correct": false
+            "body": "o comprovante passou a ser emitido apenas manualmente.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "a emissão automática começou pela primeira vez após a atualização.",
-            "is_correct": false
+            "body": "o sistema foi substituído por outro sem emissão de comprovante.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "o sistema foi substituído por outro sem emissão de comprovante.",
-            "is_correct": false
+            "body": "a emissão automática ocorria antes e, em algum momento, deixou de ocorrer.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "a emissão automática ocorria antes e, em algum momento, deixou de ocorrer.",
-            "is_correct": true
+            "body": "o comprovante nunca havia sido emitido automaticamente.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "o comprovante passou a ser emitido apenas manualmente.",
-            "is_correct": false
+            "body": "a emissão automática começou pela primeira vez após a atualização.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A expressão “voltou a” pressupõe uma situação anterior existente, interrompida e posteriormente retomada.",
@@ -1059,27 +1184,32 @@
           {
             "position": 1,
             "body": "nenhum requerimento estava completo.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "todos os requerimentos precisaram de complementação.",
-            "is_correct": false
+            "body": "a maioria obrigatoriamente estava incompleta.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "a maioria obrigatoriamente estava incompleta.",
-            "is_correct": false
+            "body": "todos os requerimentos precisaram de complementação.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "exatamente metade dos requerimentos tinha pendência.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "pelo menos parte dos requerimentos precisou de complementação, sem informação suficiente sobre os demais.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "“Alguns” indica parte do conjunto. O texto não permite transformar essa parte em todos, maioria ou metade.",
@@ -1099,28 +1229,33 @@
         "options": [
           {
             "position": 1,
-            "body": "registrada no próximo dia útil.",
-            "is_correct": true
+            "body": "encaminhada sem registro.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "automaticamente cancelada.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "registrada retroativamente antes das 17h.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "encaminhada sem registro.",
-            "is_correct": false
+            "body": "considerada recebida no dia anterior.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "considerada recebida no dia anterior.",
-            "is_correct": false
+            "body": "registrada no próximo dia útil.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "A condição “se chegar após as 17h” aplica-se ao caso das 18h; o efeito previsto é o registro no próximo dia útil.",
@@ -1140,28 +1275,33 @@
         "options": [
           {
             "position": 1,
-            "body": "uma certeza absoluta de que nunca haverá retrabalho.",
-            "is_correct": false
+            "body": "uma ordem para eliminar a conferência.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "uma proibição de conferir os dados.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "uma previsão impossível de ser avaliada.",
-            "is_correct": false
+            "body": "uma certeza absoluta de que nunca haverá retrabalho.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "uma ordem para eliminar a conferência.",
-            "is_correct": false
+            "body": "uma previsão impossível de ser avaliada.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "uma possibilidade condicionada, e não garantia absoluta de resultado.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "“Pode” modaliza a afirmação como possibilidade. Além disso, a redução é relacionada à condição de conferência na entrada.",
@@ -1181,28 +1321,33 @@
         "options": [
           {
             "position": 1,
-            "body": "o recebimento da decisão final.",
-            "is_correct": false
+            "body": "o pagamento de taxa.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "a conferência dos anexos.",
-            "is_correct": true
+            "body": "a publicação do resultado.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "o arquivamento permanente.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "o pagamento de taxa.",
-            "is_correct": false
+            "body": "a conferência dos anexos.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "a publicação do resultado.",
-            "is_correct": false
+            "body": "o recebimento da decisão final.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A sequência textual coloca a conferência dos anexos imediatamente antes da distribuição, condicionada à regularidade.",
@@ -1222,28 +1367,33 @@
         "options": [
           {
             "position": 1,
-            "body": "fevereiro teve menos pedidos em números absolutos.",
-            "is_correct": false
+            "body": "janeiro teve exatamente 12 pedidos a menos que fevereiro.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "todos os pedidos de fevereiro foram respondidos em dois dias.",
-            "is_correct": false
+            "body": "o percentual de respostas em até dois dias foi maior em fevereiro.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "o percentual de respostas em até dois dias foi maior em fevereiro.",
-            "is_correct": true
+            "body": "todos os pedidos de fevereiro foram respondidos em dois dias.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "janeiro teve exatamente 12 pedidos a menos que fevereiro.",
-            "is_correct": false
+            "body": "o número absoluto de respostas rápidas cresceu necessariamente 12 unidades.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "o número absoluto de respostas rápidas cresceu necessariamente 12 unidades.",
-            "is_correct": false
+            "body": "fevereiro teve menos pedidos em números absolutos.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O dado seguro é a comparação percentual: 82% é maior que 70%. Sem os totais de pedidos, não se pode concluir sobre quantidades absolutas.",
@@ -1263,28 +1413,33 @@
         "options": [
           {
             "position": 1,
-            "body": "comparação.",
-            "is_correct": false
+            "body": "finalidade.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "oposição.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "condição.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "finalidade.",
-            "is_correct": true
+            "body": "comparação.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "concessão.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A expressão “a fim de” introduz a finalidade da ação de enviar lembretes.",
@@ -1304,28 +1459,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O segundo trimestre teve 12 pedidos a menos que o primeiro.",
-            "is_correct": true
+            "body": "Os dois trimestres tiveram o mesmo volume.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "O segundo trimestre teve o dobro de pedidos.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Os dois trimestres tiveram o mesmo volume.",
-            "is_correct": false
+            "body": "O ano terminou com 48 pedidos.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A queda ocorreu necessariamente por digitalização.",
-            "is_correct": false
+            "body": "O segundo trimestre teve 12 pedidos a menos que o primeiro.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O ano terminou com 48 pedidos.",
-            "is_correct": false
+            "body": "A queda ocorreu necessariamente por digitalização.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A diferença entre 30 e 18 é 12. O texto não informa causa nem permite concluir sobre o restante do ano.",
@@ -1345,28 +1505,33 @@
         "options": [
           {
             "position": 1,
-            "body": "à existência do usuário.",
-            "is_correct": false
+            "body": "à apresentação do comprovante fora do prazo.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "à apresentação do comprovante fora do prazo.",
-            "is_correct": true
+            "body": "ao prazo futuro de atendimento.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "à nova análise já concluída.",
-            "is_correct": false
+            "body": "à existência do usuário.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "ao desaparecimento do comprovante.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "ao prazo futuro de atendimento.",
-            "is_correct": false
+            "body": "à nova análise já concluída.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Isso” retoma o fato imediatamente anterior: a apresentação do comprovante fora do prazo.",
@@ -1386,28 +1551,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O guia comprovadamente causou sozinho a redução das dúvidas.",
-            "is_correct": false
+            "body": "A redução das dúvidas prova que o número de usuários aumentou.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A redução das dúvidas prova que o número de usuários aumentou.",
-            "is_correct": false
+            "body": "O guia comprovadamente causou sozinho a redução das dúvidas.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Não houve qualquer mudança no balcão.",
-            "is_correct": false
+            "body": "O levantamento demonstra que todos os usuários leram o guia.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O guia e a queda das dúvidas ocorreram em sequência, mas falta controlar outro fator relevante antes de afirmar causalidade exclusiva.",
-            "is_correct": true
+            "body": "Não houve qualquer mudança no balcão.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O levantamento demonstra que todos os usuários leram o guia.",
-            "is_correct": false
+            "body": "O guia e a queda das dúvidas ocorreram em sequência, mas falta controlar outro fator relevante antes de afirmar causalidade exclusiva.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "O texto associa temporalmente os eventos, mas reconhece uma variável não examinada. Isso impede afirmar causa exclusiva.",
@@ -1468,28 +1638,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Nenhum pedido pode ser enviado pelo portal.",
-            "is_correct": false
+            "body": "Os pedidos digitais não dependem de autorização normativa.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "Todo atendimento é obrigatoriamente digital.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O regulamento foi revogado.",
-            "is_correct": false
+            "body": "Nenhum pedido pode ser enviado pelo portal.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "Há uma regra de atendimento presencial com exceção prevista para determinados pedidos digitais.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Os pedidos digitais não dependem de autorização normativa.",
-            "is_correct": false
+            "body": "O regulamento foi revogado.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Exceto” introduz a exceção à regra geral de atendimento presencial.",
@@ -1509,28 +1684,33 @@
         "options": [
           {
             "position": 1,
-            "body": "o usuário que pretende buscar atendimento na unidade.",
-            "is_correct": true
+            "body": "exclusivamente o responsável pelo arquivo morto.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "somente a equipe de desenvolvimento do portal.",
-            "is_correct": false
+            "body": "apenas servidores em férias.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "exclusivamente o responsável pelo arquivo morto.",
-            "is_correct": false
+            "body": "somente a equipe de desenvolvimento do portal.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "um fornecedor em processo de licitação, necessariamente.",
-            "is_correct": false
+            "body": "o usuário que pretende buscar atendimento na unidade.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "apenas servidores em férias.",
-            "is_correct": false
+            "body": "um fornecedor em processo de licitação, necessariamente.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O texto orienta quem pretende comparecer à unidade a consultar previamente requisitos e agendamento.",
@@ -1550,28 +1730,33 @@
         "options": [
           {
             "position": 1,
-            "body": "É indiscutível que todo usuário está plenamente satisfeito.",
-            "is_correct": false
+            "body": "A pesquisa prova que não existiu qualquer reclamação.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "O serviço é perfeito e não precisa de melhoria.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O levantamento indica avaliação positiva na maior parte dos atendimentos avaliados, sem autorizar conclusão sobre todos os usuários.",
-            "is_correct": true
+            "body": "É indiscutível que todo usuário está plenamente satisfeito.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Os 8% restantes foram necessariamente classificados como péssimos.",
-            "is_correct": false
+            "body": "O levantamento indica avaliação positiva na maior parte dos atendimentos avaliados, sem autorizar conclusão sobre todos os usuários.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "A pesquisa prova que não existiu qualquer reclamação.",
-            "is_correct": false
+            "body": "Os 8% restantes foram necessariamente classificados como péssimos.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O texto descreve o conjunto avaliado e um percentual alto de avaliações positivas, mas não sustenta generalizações absolutas sobre todos os usuários ou sobre as categorias restantes.",
@@ -1591,28 +1776,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Houve ampliação de horário às quartas-feiras.",
-            "is_correct": false
+            "body": "O atendimento passou a funcionar vinte e quatro horas por dia.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A ampliação foi de duas horas.",
-            "is_correct": false
+            "body": "Houve ampliação de horário às quartas-feiras.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O texto não informa mudança nos demais dias.",
-            "is_correct": false
+            "body": "O horário de quarta-feira ficou maior que antes.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O horário de quarta-feira ficou maior que antes.",
-            "is_correct": false
+            "body": "O texto não informa mudança nos demais dias.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O atendimento passou a funcionar vinte e quatro horas por dia.",
-            "is_correct": true
+            "body": "A ampliação foi de duas horas.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Nada no trecho indica funcionamento por 24 horas. Essa alternativa amplia indevidamente a informação.",
@@ -1633,27 +1823,32 @@
           {
             "position": 1,
             "body": "causa.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "concessão.",
-            "is_correct": true
+            "body": "conclusão.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "conclusão.",
-            "is_correct": false
+            "body": "concessão.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "finalidade.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "explicação.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Mesmo que” introduz uma concessão: a existência prévia de cadastro não elimina a exigência quando o procedimento requer comprovante atualizado.",
@@ -1673,28 +1868,33 @@
         "options": [
           {
             "position": 1,
-            "body": "somente demandas urgentes podem ser analisadas.",
-            "is_correct": false
+            "body": "as demandas não urgentes foram canceladas.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "toda demanda urgente será automaticamente deferida.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "os critérios do regulamento deixam de ser aplicáveis às urgentes.",
-            "is_correct": false
+            "body": "as urgentes devem receber precedência de análise conforme os critérios, sem que isso signifique aprovação automática ou exclusividade.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "as urgentes devem receber precedência de análise conforme os critérios, sem que isso signifique aprovação automática ou exclusividade.",
-            "is_correct": true
+            "body": "os critérios do regulamento deixam de ser aplicáveis às urgentes.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "as demandas não urgentes foram canceladas.",
-            "is_correct": false
+            "body": "somente demandas urgentes podem ser analisadas.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Prioridade diz respeito à precedência no processamento, não ao mérito da decisão nem à exclusão das demais demandas.",
@@ -1715,27 +1915,32 @@
           {
             "position": 1,
             "body": "90%.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "45%.",
-            "is_correct": false
+            "body": "50%.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "50%.",
-            "is_correct": false
+            "body": "80%.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "95%.",
-            "is_correct": false
+            "body": "45%.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "80%.",
-            "is_correct": false
+            "body": "95%.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "45 de 50 corresponde a 45/50 = 0,9 = 90%.",
