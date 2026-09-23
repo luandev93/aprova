@@ -37,8 +37,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "permitir execução diferente a cada servidor.",
-            "is_correct": false
+            "body": "organizar tarefas recorrentes, responsabilidades e sequência de execução.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -55,14 +55,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "eliminar necessidade de registro.",
+            "body": "permitir execução diferente a cada servidor.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "organizar tarefas recorrentes, responsabilidades e sequência de execução.",
-            "is_correct": true
+            "body": "eliminar necessidade de registro.",
+            "is_correct": false
           }
         ],
         "explanation": "Padronização dá previsibilidade sem impedir revisão do processo.",
@@ -93,26 +93,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "executar somente tarefas rápidas.",
+            "body": "escolher pela preferência pessoal.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "organizar a execução considerando prazo, prioridade e dependências.",
-            "is_correct": true
+            "body": "esperar cobrança.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "esperar cobrança.",
+            "body": "executar somente tarefas rápidas.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "escolher pela preferência pessoal.",
-            "is_correct": false
+            "body": "organizar a execução considerando prazo, prioridade e dependências.",
+            "is_correct": true
           }
         ],
         "explanation": "Planejamento diário deve considerar critérios operacionais.",
@@ -143,19 +143,19 @@
           {
             "position": 2,
             "label": "B",
-            "body": "compreender a demanda, combinar prazo/forma de entrega e executar pelo fluxo aplicável.",
-            "is_correct": true
+            "body": "executar sem entender o pedido.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "prometer prazo impossível.",
-            "is_correct": false
+            "body": "compreender a demanda, combinar prazo/forma de entrega e executar pelo fluxo aplicável.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "executar sem entender o pedido.",
+            "body": "prometer prazo impossível.",
             "is_correct": false
           },
           {
@@ -187,32 +187,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substitui qualquer treinamento.",
-            "is_correct": false
+            "body": "ajuda a lembrar etapas essenciais e reduzir omissões.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "garante que nunca haverá erro.",
+            "body": "serve apenas para tarefas complexas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "elimina necessidade de conferência.",
+            "body": "substitui qualquer treinamento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "serve apenas para tarefas complexas.",
+            "body": "garante que nunca haverá erro.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ajuda a lembrar etapas essenciais e reduzir omissões.",
-            "is_correct": true
+            "body": "elimina necessidade de conferência.",
+            "is_correct": false
           }
         ],
         "explanation": "Checklist é ferramenta de apoio à consistência.",
@@ -237,32 +237,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "passar apenas o nome da tarefa.",
+            "body": "alterar o prazo sem avisar.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar registros anteriores.",
+            "body": "omitir problemas encontrados.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "informar contexto, status, prazo e pendências relevantes.",
-            "is_correct": true
+            "body": "apagar registros anteriores.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "omitir problemas encontrados.",
+            "body": "passar apenas o nome da tarefa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o prazo sem avisar.",
-            "is_correct": false
+            "body": "informar contexto, status, prazo e pendências relevantes.",
+            "is_correct": true
           }
         ],
         "explanation": "Handoff precisa preservar contexto para evitar retrabalho.",
@@ -287,13 +287,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "mudar de lugar frequentemente.",
+            "body": "ficar sem identificação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ficar sem identificação.",
+            "body": "mudar de lugar frequentemente.",
             "is_correct": false
           },
           {
@@ -305,13 +305,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "ser mantidos apenas em mesas pessoais.",
+            "body": "ser misturados sem critério.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser misturados sem critério.",
+            "body": "ser mantidos apenas em mesas pessoais.",
             "is_correct": false
           }
         ],
@@ -337,14 +337,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "permanecer pendente.",
+            "body": "ter o prazo removido.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ser apagado.",
-            "is_correct": false
+            "body": "ser atualizado conforme o mecanismo de controle para refletir a conclusão real.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -355,14 +355,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "ter o prazo removido.",
+            "body": "ser apagado.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser atualizado conforme o mecanismo de controle para refletir a conclusão real.",
-            "is_correct": true
+            "body": "permanecer pendente.",
+            "is_correct": false
           }
         ],
         "explanation": "Controle precisa acompanhar a execução efetiva.",
@@ -387,14 +387,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "adivinhar o objetivo.",
+            "body": "ignorar a solicitação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "pedir esclarecimento antes de executar algo que possa estar errado.",
-            "is_correct": true
+            "body": "transferir a terceiros sem contexto.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -405,14 +405,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar a solicitação.",
+            "body": "adivinhar o objetivo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "transferir a terceiros sem contexto.",
-            "is_correct": false
+            "body": "pedir esclarecimento antes de executar algo que possa estar errado.",
+            "is_correct": true
           }
         ],
         "explanation": "Esclarecimento prévio evita retrabalho.",
@@ -437,19 +437,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "executar a etapa final primeiro.",
+            "body": "ignorar a dependência.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar a dependência.",
+            "body": "marcar ambas como concluídas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "marcar ambas como concluídas.",
+            "body": "alterar o processo.",
             "is_correct": false
           },
           {
@@ -461,7 +461,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o processo.",
+            "body": "executar a etapa final primeiro.",
             "is_correct": false
           }
         ],
@@ -487,14 +487,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "visualizar o fluxo de trabalho e o acúmulo de tarefas, desde que os status sejam atualizados de forma confiável.",
-            "is_correct": true
+            "body": "substituir qualquer regra do processo.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "substituir qualquer regra do processo.",
-            "is_correct": false
+            "body": "visualizar o fluxo de trabalho e o acúmulo de tarefas, desde que os status sejam atualizados de forma confiável.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -537,7 +537,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar checklist.",
+            "body": "registrar prazo.",
             "is_correct": false
           },
           {
@@ -549,19 +549,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "registrar prazo.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "label": "D",
             "body": "executar pedido ambíguo sem confirmar requisitos e entregar antes de revisar.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "label": "D",
+            "body": "seguir versão vigente.",
+            "is_correct": false
+          },
+          {
             "position": 5,
             "label": "E",
-            "body": "seguir versão vigente.",
+            "body": "usar checklist.",
             "is_correct": false
           }
         ],
@@ -593,25 +593,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "manter cada método individual.",
+            "body": "escolher o resultado maior.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "escolher o resultado maior.",
+            "body": "manter cada método individual.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "eliminar registros.",
+            "body": "trocar os responsáveis diariamente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "trocar os responsáveis diariamente.",
+            "body": "eliminar registros.",
             "is_correct": false
           }
         ],
@@ -649,8 +649,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "priorizar por critérios objetivos, distribuir capacidade e sinalizar riscos de prazo.",
-            "is_correct": true
+            "body": "ignorar o excedente.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -661,8 +661,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar o excedente.",
-            "is_correct": false
+            "body": "priorizar por critérios objetivos, distribuir capacidade e sinalizar riscos de prazo.",
+            "is_correct": true
           }
         ],
         "explanation": "Sobrecarga exige priorização e gestão transparente.",
@@ -687,8 +687,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aceitar qualquer interrupção como prioridade máxima.",
-            "is_correct": false
+            "body": "centralizar demandas em canal/controlador apropriado e reservar blocos para tarefas prioritárias, conforme a rotina do setor.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -699,20 +699,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "usar apenas memória.",
+            "body": "encerrar todos os canais formais.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "encerrar todos os canais formais.",
+            "body": "usar apenas memória.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "centralizar demandas em canal/controlador apropriado e reservar blocos para tarefas prioritárias, conforme a rotina do setor.",
-            "is_correct": true
+            "body": "aceitar qualquer interrupção como prioridade máxima.",
+            "is_correct": false
           }
         ],
         "explanation": "Canalização e planejamento reduzem dispersão.",
@@ -737,31 +737,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "produzir três bases inconsistentes.",
+            "body": "usar informação desatualizada.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "identificar um formato padronizado ou fonte comum, se compatível com as necessidades, reduzindo trabalho duplicado.",
-            "is_correct": true
+            "body": "produzir três bases inconsistentes.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar os dados para cada setor.",
-            "is_correct": false
+            "body": "identificar um formato padronizado ou fonte comum, se compatível com as necessidades, reduzindo trabalho duplicado.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar um dos pedidos.",
+            "body": "alterar os dados para cada setor.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar informação desatualizada.",
+            "body": "ignorar um dos pedidos.",
             "is_correct": false
           }
         ],
@@ -787,7 +787,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "eliminar dois registros por conta própria.",
+            "body": "compartilhar senhas.",
             "is_correct": false
           },
           {
@@ -799,19 +799,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "compartilhar senhas.",
+            "body": "usar automação não autorizada.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar automação não autorizada.",
+            "body": "parar de lançar dados.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "parar de lançar dados.",
+            "body": "eliminar dois registros por conta própria.",
             "is_correct": false
           }
         ],
@@ -837,31 +837,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apenas o nome da tarefa.",
+            "body": "somente capturas de tela sem contexto.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "opiniões pessoais.",
+            "body": "apenas o nome da tarefa.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "siglas sem explicação.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "label": "D",
             "body": "etapas, responsáveis, entradas, saídas e exceções relevantes em linguagem compreensível.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "label": "D",
+            "body": "opiniões pessoais.",
+            "is_correct": false
+          },
+          {
             "position": 5,
             "label": "E",
-            "body": "somente capturas de tela sem contexto.",
+            "body": "siglas sem explicação.",
             "is_correct": false
           }
         ],
@@ -887,8 +887,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "investigar capacidade, dependências, regras e tempo da etapa para identificar o gargalo antes de mudar o fluxo.",
-            "is_correct": true
+            "body": "mover tarefas para concluído.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -899,8 +899,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "eliminar a etapa sem análise.",
-            "is_correct": false
+            "body": "investigar capacidade, dependências, regras e tempo da etapa para identificar o gargalo antes de mudar o fluxo.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -911,7 +911,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "mover tarefas para concluído.",
+            "body": "eliminar a etapa sem análise.",
             "is_correct": false
           }
         ],
@@ -943,26 +943,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "manter o fluxo apenas por tradição.",
+            "body": "usar assinatura de terceiros.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar assinatura de terceiros.",
+            "body": "ocultar etapas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ocultar etapas.",
-            "is_correct": false
+            "body": "avaliar se todos os controles são necessários e propor simplificação autorizada sem remover salvaguardas essenciais.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "avaliar se todos os controles são necessários e propor simplificação autorizada sem remover salvaguardas essenciais.",
-            "is_correct": true
+            "body": "manter o fluxo apenas por tradição.",
+            "is_correct": false
           }
         ],
         "explanation": "Eficiência pode exigir simplificação, mas controles relevantes não devem ser removidos informalmente.",
@@ -999,14 +999,14 @@
           {
             "position": 3,
             "label": "C",
-            "body": "identificar a origem da omissão e ajustar formulário, validação ou orientação do processo.",
-            "is_correct": true
+            "body": "apagar o campo.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar o campo.",
-            "is_correct": false
+            "body": "identificar a origem da omissão e ajustar formulário, validação ou orientação do processo.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -1043,8 +1043,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "deixar cada setor interpretar.",
-            "is_correct": false
+            "body": "definir objetivo, responsáveis, fluxo, comunicação, treinamento e forma de acompanhamento da mudança.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -1055,14 +1055,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "medir resultado antes da implantação.",
+            "body": "deixar cada setor interpretar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "definir objetivo, responsáveis, fluxo, comunicação, treinamento e forma de acompanhamento da mudança.",
-            "is_correct": true
+            "body": "medir resultado antes da implantação.",
+            "is_correct": false
           }
         ],
         "explanation": "Mudança coordenada reduz falhas de adoção.",
@@ -1087,32 +1087,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "escolher sempre o maior valor.",
+            "body": "manter divergência.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "manter divergência.",
+            "body": "criar terceiro controle.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "definir fonte de referência e regra de sincronização/atualização entre os controles.",
-            "is_correct": true
+            "body": "alterar ambos manualmente sem critério.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar ambos manualmente sem critério.",
+            "body": "escolher sempre o maior valor.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar terceiro controle.",
-            "is_correct": false
+            "body": "definir fonte de referência e regra de sincronização/atualização entre os controles.",
+            "is_correct": true
           }
         ],
         "explanation": "Fonte única ou governança de sincronização reduz conflito.",
@@ -1149,13 +1149,13 @@
           {
             "position": 3,
             "label": "C",
-            "body": "prazo nunca importa.",
+            "body": "atividades bloqueadas devem ser canceladas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "atividades bloqueadas devem ser canceladas.",
+            "body": "prazo nunca importa.",
             "is_correct": false
           },
           {
@@ -1187,7 +1187,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o processo melhorou necessariamente.",
+            "body": "basta reduzir ainda mais o tempo.",
             "is_correct": false
           },
           {
@@ -1205,13 +1205,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "basta reduzir ainda mais o tempo.",
+            "body": "retrabalho deve ser excluído do indicador.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "retrabalho deve ser excluído do indicador.",
+            "body": "o processo melhorou necessariamente.",
             "is_correct": false
           }
         ],
@@ -1237,32 +1237,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
+            "body": "Apenas II está correta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas II está correta.",
+            "body": "Apenas II e III estão corretas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas II e III estão corretas.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Apenas I e II estão corretas.",
-            "is_correct": true
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "I, II e III estão corretas.",
-            "is_correct": false
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
           }
         ],
         "explanation": "I e II estão corretas. III é falsa.",
@@ -1287,26 +1287,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "mapear o processo, centralizar/registrar demandas, definir responsabilidades e status, eliminar duplicidades autorizadas e tornar dependências visíveis.",
-            "is_correct": true
+            "body": "aumentar prazos de tudo.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar mais planilhas.",
+            "body": "marcar todas como concluídas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "aumentar prazos de tudo.",
+            "body": "criar mais planilhas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "marcar todas como concluídas.",
-            "is_correct": false
+            "body": "mapear o processo, centralizar/registrar demandas, definir responsabilidades e status, eliminar duplicidades autorizadas e tornar dependências visíveis.",
+            "is_correct": true
           },
           {
             "position": 5,
