@@ -22,8 +22,8 @@
 |---|---|---|
 | F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
 | F1 — Calibração e matriz de slots | Lote-piloto autorado (Anafilaxia); calibração em provas IGEDUC de Médico pendente | 1 lote-piloto |
-| F2 — Aulas | Em andamento | 1 / 82 |
-| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 16 / 1.200 (mínimo 1.000) |
+| F2 — Aulas | Em andamento | 2 / 82 |
+| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 32 / 1.200 (mínimo 1.000) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run) | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
@@ -35,9 +35,9 @@
 | Língua Portuguesa | 10 × 1,25 | 15 | 0 / 15 | 0 / 200 |
 | História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 0 / 10 | 0 / 110 |
 | Direito Administrativo | 5 × 1,25 | 9 | 0 / 9 | 0 / 110 |
-| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 1 / 30 | 16 / 480 |
+| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 2 / 30 | 32 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 0 / 18 | 0 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **1 / 82** | **16 / 1.200** |
+| **Total** | **50 / 100 pts** | **82** | **2 / 82** | **32 / 1.200** |
 
 ## Edital — fonte e fatos
 
@@ -75,7 +75,8 @@ Administrativo — não Matemática, Informática ou Raciocínio Lógico.
 | 4 | 2026-09-23 | `9f2830e` | `scripts/audit_antipadrao.py` (V1–V11, P1–P6, P8, calibração) + 11 testes; reaproveita `audit_question_bank.py` por import, sem alterá-lo; 4 s contra os 6.553 itens dos outros cursos. Achado P4 no Farmacêutico registrado acima | Builder do manifesto com embaralhamento restrito |
 | 5 | 2026-09-23 | `3feae55` | `content/tools/build-medico-plantonista-exu-manifest.mjs` + 6 testes: valida o arquivo de autoria (4 distratores com `error_type`, referência, cenário no caso clínico, sem citar letra, aula ≥ 4.000 caracteres), atribui gabarito por disciplina com cotas equilibradas e sem padrão, semente fixa. Manifesto de exemplo com os 82 tópicos passou no `content-import -dry-run`. Formato de autoria e ciclo por lote documentados no plano §8 | F1: lote-piloto de 16 questões em um tópico de Conhecimentos Profissionais e calibração |
 | 6 | 2026-09-23 | `ce882ca` | **Piloto cp-02 Anafilaxia**: aula de 8,7 mil caracteres + 16 questões (3 fáceis, 7 médias, 6 difíceis; 4 multi-item, 6 casos clínicos; enunciado médio de 507 caracteres). Ciclo completo rodado: builder → `audit_antipadrao.py` (0 bloqueios, 3 avisos estatísticos de lote pequeno) → `content-import -dry-run` (válido). Auditoria ajustada para não tratar combinações "I e III, apenas" como distrator reciclado | Testes cegos e revisão médica do piloto; calibração em provas IGEDUC de Médico; seguir para os demais tópicos de Conhecimentos Profissionais |
-| 7 | 2026-09-23 | *este commit* | **"O simulado é 100% do cargo?"** verificado no código: conteúdo sim (só disciplinas do curso e só tópicos `OFICIAL`), proporção sim se os pesos estiverem gravados (teste Go novo prova 10/5/5/15/15; sem pesos vira 10 por disciplina), fidelidade à prova ainda não (quantidade, tempo, nota, ordem). Achado: o app não filtra `review_status`; o builder passa a excluir `BLOQUEADA` e o build final exige `VALIDADA` (+1 teste). Especificação do "simulado oficial do cargo" no plano §9.3 | Seguir a autoria de Conhecimentos Profissionais |
+| 7 | 2026-09-23 | `72cbc99` | **"O simulado é 100% do cargo?"** verificado no código: conteúdo sim (só disciplinas do curso e só tópicos `OFICIAL`), proporção sim se os pesos estiverem gravados (teste Go novo prova 10/5/5/15/15; sem pesos vira 10 por disciplina), fidelidade à prova ainda não (quantidade, tempo, nota, ordem). Achado: o app não filtra `review_status`; o builder passa a excluir `BLOQUEADA` e o build final exige `VALIDADA` (+1 teste). Especificação do "simulado oficial do cargo" no plano §9.3 | Seguir a autoria de Conhecimentos Profissionais |
+| 8 | 2026-09-23 | *este commit* | **cp-26 Trauma Cranioencefálico**: aula de 7 mil caracteres + 16 questões (ATLS, Brain Trauma Foundation 4ª ed., Canadian CT Head Rule, NICE NG232, GCS-P, CRASH). Disciplina com 32 questões: `audit_antipadrao.py` com 0 bloqueios e 0 avisos; gabarito 6/7/6/7/6; dry-run válido | Próximos tópicos de Conhecimentos Profissionais por incidência: PCR/RCP, ACLS, BLS, SCA, sepse, choque |
 
 ## O simulado é 100% do cargo?
 
@@ -103,6 +104,10 @@ e plano em [`medico-plantonista-exu-2026-plano.md`](medico-plantonista-exu-2026-
   mesmo grau de detalhe, deixando a correta como a mais longa em 2 de 12 e
   a mais curta em 2 de 12. Regra de redação daqui em diante: escrever os
   distratores com a mesma estrutura e a mesma extensão da correta.
+- **E o vício volta mesmo com a regra.** No segundo lote (TCE), escrito já
+  com essa intenção, a correta saiu como a mais longa em 9 de 12 questões. A
+  intenção de quem escreve não basta: o gate automático é obrigatório em todo
+  lote, e o ajuste final de comprimento é uma etapa própria da autoria.
 - **Cópia da aula.** Uma correta repetia 12+ palavras seguidas da aula (P8);
   reescrita.
 - **Lote pequeno reprova no auditor antigo por construção.** Com 16 questões,
