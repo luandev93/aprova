@@ -83,31 +83,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "=SOMA(B2:B10)",
-            "is_correct": true
+            "body": "=SE(B2:B10)",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "=MÉDIA(B2:B10)",
+            "body": "=ORDENAR(B2:B10)",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "=SE(B2:B10)",
+            "body": "=CONT.SE(B2:B10)",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "=CONT.SE(B2:B10)",
-            "is_correct": false
+            "body": "=SOMA(B2:B10)",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "=ORDENAR(B2:B10)",
+            "body": "=MÉDIA(B2:B10)",
             "is_correct": false
           }
         ],
@@ -139,26 +139,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "=SE(C2:C6)",
+            "body": "=CONT.SE(C2:C6)",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "=MÁXIMO(C2:C6)",
-            "is_correct": false
+            "body": "=MÉDIA(C2:C6)",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "=CONT.SE(C2:C6)",
+            "body": "=SE(C2:C6)",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "=MÉDIA(C2:C6)",
-            "is_correct": true
+            "body": "=MÁXIMO(C2:C6)",
+            "is_correct": false
           }
         ],
         "explanation": "MÉDIA retorna a média aritmética dos argumentos/intervalo informado.",
@@ -183,31 +183,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "A1",
+            "body": "A:A1",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "A$1",
-            "is_correct": false
+            "body": "$A$1",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "$A1",
+            "body": "A1",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "$A$1",
-            "is_correct": true
+            "body": "$A1",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "A:A1",
+            "body": "A$1",
             "is_correct": false
           }
         ],
@@ -233,20 +233,20 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Filtro.",
-            "is_correct": true
+            "body": "Validação de impressão.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Congelar Painéis.",
+            "body": "Mesclar Células.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Mesclar Células.",
-            "is_correct": false
+            "body": "Filtro.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -257,7 +257,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Validação de impressão.",
+            "body": "Congelar Painéis.",
             "is_correct": false
           }
         ],
@@ -283,32 +283,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar os cabeçalhos e salvar como PDF.",
+            "body": "substituir todas as fórmulas por texto.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "selecionar os dados e inserir um tipo de gráfico apropriado.",
-            "is_correct": true
+            "body": "converter cada célula em comentário.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "converter cada célula em comentário.",
+            "body": "ordenar obrigatoriamente do maior para o menor antes de qualquer gráfico.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ordenar obrigatoriamente do maior para o menor antes de qualquer gráfico.",
+            "body": "apagar os cabeçalhos e salvar como PDF.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "substituir todas as fórmulas por texto.",
-            "is_correct": false
+            "body": "selecionar os dados e inserir um tipo de gráfico apropriado.",
+            "is_correct": true
           }
         ],
         "explanation": "O Excel permite selecionar os dados e inserir um gráfico. Ordenação pode ser útil em alguns casos, mas não é requisito universal para criar gráfico.",
@@ -333,31 +333,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Filtro somente na coluna Protocolo.",
+            "body": "Congelar a primeira linha.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Congelar a primeira linha.",
+            "body": "Converter a tabela em gráfico.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Classificação personalizada com Setor como primeiro nível e Data como segundo.",
-            "is_correct": true
+            "body": "Filtro somente na coluna Protocolo.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Mesclar as células de cada setor.",
-            "is_correct": false
+            "body": "Classificação personalizada com Setor como primeiro nível e Data como segundo.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Converter a tabela em gráfico.",
+            "body": "Mesclar as células de cada setor.",
             "is_correct": false
           }
         ],
@@ -383,7 +383,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "=SOMA(D2:E2)",
+            "body": "=D2+E2=\"OK\"",
             "is_correct": false
           },
           {
@@ -395,7 +395,7 @@
           {
             "position": 3,
             "label": "C",
-            "body": "=D2+E2=\"OK\"",
+            "body": "=SOMA(D2:E2)",
             "is_correct": false
           },
           {
@@ -433,25 +433,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "=MÉDIA(A:A;\"Farmácia\";B:B)",
+            "body": "=CONT.SE(B:B;\"Farmácia\")",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "=SE(A:A=\"Farmácia\";B:B)",
+            "body": "=SOMA(A:A;\"Farmácia\";B:B)",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "=SOMA(A:A;\"Farmácia\";B:B)",
+            "body": "=SE(A:A=\"Farmácia\";B:B)",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "=CONT.SE(B:B;\"Farmácia\")",
+            "body": "=MÉDIA(A:A;\"Farmácia\";B:B)",
             "is_correct": false
           },
           {
@@ -483,8 +483,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "SOMA",
-            "is_correct": false
+            "body": "CONT.SES",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -495,19 +495,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "SE",
+            "body": "MÁXIMO",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "CONT.SES",
-            "is_correct": true
+            "body": "SOMA",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "MÁXIMO",
+            "body": "SE",
             "is_correct": false
           }
         ],
@@ -533,32 +533,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Permanece exatamente =B2*C2.",
+            "body": "Transforma-se em =B2+C2.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Transforma-se em =B3*C3.",
-            "is_correct": true
+            "body": "Transforma-se em =$B$2*$C$2.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Transforma-se em =$B$2*$C$2.",
+            "body": "Apaga as referências.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Transforma-se em =B2+C2.",
+            "body": "Permanece exatamente =B2*C2.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Apaga as referências.",
-            "is_correct": false
+            "body": "Transforma-se em =B3*C3.",
+            "is_correct": true
           }
         ],
         "explanation": "Referências relativas se ajustam quando a fórmula é copiada. Uma linha abaixo desloca B2 e C2 para B3 e C3.",
@@ -583,31 +583,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Filtro altera permanentemente a ordem; classificação apaga linhas.",
-            "is_correct": false
+            "body": "Filtro oculta temporariamente linhas que não atendem ao critério; classificação reorganiza a ordem dos registros.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Filtro e classificação são exatamente o mesmo recurso.",
+            "body": "Filtro converte os dados em gráfico; classificação converte em tabela.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Filtro oculta temporariamente linhas que não atendem ao critério; classificação reorganiza a ordem dos registros.",
-            "is_correct": true
+            "body": "Filtro altera permanentemente a ordem; classificação apaga linhas.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Classificação só funciona com números, e filtro só com texto.",
+            "body": "Filtro e classificação são exatamente o mesmo recurso.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Filtro converte os dados em gráfico; classificação converte em tabela.",
+            "body": "Classificação só funciona com números, e filtro só com texto.",
             "is_correct": false
           }
         ],
@@ -634,7 +634,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
+            "body": "Apenas III está correta.",
             "is_correct": false
           },
           {
@@ -646,7 +646,7 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas III está correta.",
+            "body": "I, II e III estão corretas.",
             "is_correct": false
           },
           {
@@ -658,7 +658,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           }
         ],
@@ -684,20 +684,20 @@
           {
             "position": 1,
             "label": "A",
-            "body": "$A$1",
+            "body": "$1A",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "$A1",
-            "is_correct": false
+            "body": "A$1",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "A$1",
-            "is_correct": true
+            "body": "$A$1",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -708,7 +708,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "$1A",
+            "body": "$A1",
             "is_correct": false
           }
         ],
@@ -734,31 +734,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Excluir os concluídos e usar Mesclar Células.",
+            "body": "Converter a tabela em imagem e ordenar a imagem.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Aplicar filtro para “Pendente” e depois classificar a coluna Data em ordem crescente.",
-            "is_correct": true
+            "body": "Classificar por Data e apagar manualmente os concluídos.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Classificar por Data e apagar manualmente os concluídos.",
+            "body": "Usar SOMA na coluna Situação e ocultar a coluna Data.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Converter a tabela em imagem e ordenar a imagem.",
-            "is_correct": false
+            "body": "Aplicar filtro para “Pendente” e depois classificar a coluna Data em ordem crescente.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Usar SOMA na coluna Situação e ocultar a coluna Data.",
+            "body": "Excluir os concluídos e usar Mesclar Células.",
             "is_correct": false
           }
         ],
@@ -785,14 +785,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "=$A3*C$1",
-            "is_correct": true
+            "body": "=$B2*C$1",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "=$B3*C$2",
-            "is_correct": false
+            "body": "=$A3*C$1",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -809,7 +809,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "=$B2*C$1",
+            "body": "=$B3*C$2",
             "is_correct": false
           }
         ],
@@ -835,7 +835,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "=SE(B2<7;\"Aprovado\";\"Revisão\")",
+            "body": "=MÉDIA(B2;7;\"Aprovado\")",
             "is_correct": false
           },
           {
@@ -847,14 +847,14 @@
           {
             "position": 3,
             "label": "C",
-            "body": "=MÉDIA(B2;7;\"Aprovado\")",
-            "is_correct": false
+            "body": "=SE(B2>=7;\"Aprovado\";\"Revisão\")",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "=SE(B2>=7;\"Aprovado\";\"Revisão\")",
-            "is_correct": true
+            "body": "=SE(B2<7;\"Aprovado\";\"Revisão\")",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -885,32 +885,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "a quantidade de células vazias em A2:A100.",
-            "is_correct": false
+            "body": "a soma dos valores de B nas linhas em que A corresponde a Compras.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "a média dos valores de B quando o setor for Compras.",
+            "body": "a quantidade de células vazias em A2:A100.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "a soma de todos os valores de B, sem considerar A.",
+            "body": "a contagem de ocorrências da palavra Compras.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "a contagem de ocorrências da palavra Compras.",
+            "body": "a soma de todos os valores de B, sem considerar A.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "a soma dos valores de B nas linhas em que A corresponde a Compras.",
-            "is_correct": true
+            "body": "a média dos valores de B quando o setor for Compras.",
+            "is_correct": false
           }
         ],
         "explanation": "SOMASE aplica o critério ao primeiro intervalo e soma os valores correspondentes do intervalo de soma.",
@@ -941,25 +941,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas III está correta.",
+            "body": "Apenas II e III estão corretas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas II e III estão corretas.",
+            "body": "Apenas III está correta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Apenas I está correta.",
+            "body": "I, II e III estão corretas.",
             "is_correct": false
           }
         ],
