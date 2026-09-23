@@ -29,26 +29,26 @@
         {
           "position": 1,
           "label": "A",
-          "body": "Windows + R.",
+          "body": "Windows + L.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Windows + I.",
+          "body": "Windows + R.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Windows + L.",
-          "is_correct": false
+          "body": "Windows + E.",
+          "is_correct": true
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Windows + E.",
-          "is_correct": true
+          "body": "Windows + I.",
+          "is_correct": false
         },
         {
           "position": 5,
@@ -82,31 +82,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "Mala Direta para registrar mudanças e Quebra de Página para justificar trechos.",
-          "is_correct": false
+          "body": "Controlar Alterações para rastrear edições e Comentários para registrar justificativas.",
+          "is_correct": true
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Localizar e Substituir para registrar mudanças e Marca d’água para justificar trechos.",
+          "body": "Contagem de Palavras para rastrear edições e Cabeçalho para registrar justificativas.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Controlar Alterações para rastrear edições e Comentários para registrar justificativas.",
-          "is_correct": true
+          "body": "Modo de Leitura para rastrear edições e Rodapé para registrar justificativas.",
+          "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Contagem de Palavras para rastrear edições e Cabeçalho para registrar justificativas.",
+          "body": "Localizar e Substituir para registrar mudanças e Marca d’água para justificar trechos.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "Modo de Leitura para rastrear edições e Rodapé para registrar justificativas.",
+          "body": "Mala Direta para registrar mudanças e Quebra de Página para justificar trechos.",
           "is_correct": false
         }
       ],
@@ -140,20 +140,20 @@
         {
           "position": 2,
           "label": "B",
-          "body": "Usar a classificação personalizada, definindo Setor como primeiro nível e Data de Entrada como segundo nível.",
-          "is_correct": true
+          "body": "Congelar a primeira linha e ordenar somente a coluna Número do Protocolo.",
+          "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Congelar a primeira linha e ordenar somente a coluna Número do Protocolo.",
+          "body": "Converter os dados em gráfico, pois o gráfico reorganiza permanentemente as linhas da tabela.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Converter os dados em gráfico, pois o gráfico reorganiza permanentemente as linhas da tabela.",
-          "is_correct": false
+          "body": "Usar a classificação personalizada, definindo Setor como primeiro nível e Data de Entrada como segundo nível.",
+          "is_correct": true
         },
         {
           "position": 5,
@@ -186,19 +186,19 @@
         {
           "position": 1,
           "label": "A",
-          "body": "Somente o incremental de terça-feira, porque ele contém automaticamente todo o conteúdo anterior.",
+          "body": "Somente o backup completo de domingo, porque incrementais servem apenas para conferência.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Somente o backup completo de domingo, porque incrementais servem apenas para conferência.",
-          "is_correct": false
+          "body": "O backup completo de domingo, o incremental de segunda e o incremental de terça-feira.",
+          "is_correct": true
         },
         {
           "position": 3,
           "label": "C",
-          "body": "O backup completo de domingo e apenas o incremental de terça-feira, dispensando o de segunda.",
+          "body": "Somente o incremental de terça-feira, porque ele contém automaticamente todo o conteúdo anterior.",
           "is_correct": false
         },
         {
@@ -210,8 +210,8 @@
         {
           "position": 5,
           "label": "E",
-          "body": "O backup completo de domingo, o incremental de segunda e o incremental de terça-feira.",
-          "is_correct": true
+          "body": "O backup completo de domingo e apenas o incremental de terça-feira, dispensando o de segunda.",
+          "is_correct": false
         }
       ],
       "explanation": "Em uma cadeia incremental, cada incremental guarda mudanças desde o backup anterior. Para reconstruir o estado de terça-feira, é necessário o backup completo de base e todos os incrementais posteriores da cadeia."
@@ -242,13 +242,13 @@
         {
           "position": 2,
           "label": "B",
-          "body": "acessar o link e alterar a senha apenas se a página exibir o logotipo do órgão.",
+          "body": "desativar temporariamente o antivírus para evitar bloqueio do formulário.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "encaminhar a mensagem a todos os colegas para que testem se o link funciona.",
+          "body": "acessar o link e alterar a senha apenas se a página exibir o logotipo do órgão.",
           "is_correct": false
         },
         {
@@ -260,7 +260,7 @@
         {
           "position": 5,
           "label": "E",
-          "body": "desativar temporariamente o antivírus para evitar bloqueio do formulário.",
+          "body": "encaminhar a mensagem a todos os colegas para que testem se o link funciona.",
           "is_correct": false
         }
       ],
@@ -286,32 +286,32 @@
         {
           "position": 1,
           "label": "A",
-          "body": "Apenas I e II estão corretas.",
-          "is_correct": true
+          "body": "Apenas II está correta.",
+          "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Apenas II está correta.",
+          "body": "Apenas I e III estão corretas.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Apenas I e III estão corretas.",
+          "body": "Apenas III está correta.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Apenas III está correta.",
+          "body": "I, II e III estão corretas.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "I, II e III estão corretas.",
-          "is_correct": false
+          "body": "Apenas I e II estão corretas.",
+          "is_correct": true
         }
       ],
       "explanation": "I e II estão corretas. A Microsoft disponibiliza backup de pastas conhecidas pelo OneDrive. Uma única cópia, mesmo armazenada na nuvem, não substitui por si só uma política de continuidade e recuperação.",
@@ -340,19 +340,19 @@
         {
           "position": 1,
           "label": "A",
-          "body": "Monitor — teclado — scanner.",
+          "body": "Teclado — scanner — monitor.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Impressora — mouse — Windows.",
+          "body": "Monitor — teclado — scanner.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Teclado — scanner — monitor.",
+          "body": "Impressora — mouse — Windows.",
           "is_correct": false
         },
         {
@@ -389,25 +389,25 @@
         {
           "position": 1,
           "label": "A",
-          "body": "Assunto, usado para resumir o tema da mensagem enviada.",
+          "body": "Anexo, usado para adicionar arquivos que acompanham a mensagem.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Anexo, usado para adicionar arquivos que acompanham a mensagem.",
+          "body": "Para, que normalmente deixa visíveis aos demais os destinatários informados.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Para, que normalmente deixa visíveis aos demais os destinatários informados.",
+          "body": "Cc, que envia cópia e normalmente exibe os endereços inseridos nesse campo.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Cc, que envia cópia e normalmente exibe os endereços inseridos nesse campo.",
+          "body": "Assunto, usado para resumir o tema da mensagem enviada.",
           "is_correct": false
         },
         {
@@ -487,13 +487,13 @@
         {
           "position": 1,
           "label": "A",
-          "body": "Ctrl+X, Ctrl+C e Ctrl+P.",
+          "body": "Ctrl+V, Ctrl+X e Ctrl+Y.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Ctrl+V, Ctrl+X e Ctrl+Y.",
+          "body": "Ctrl+X, Ctrl+C e Ctrl+P.",
           "is_correct": false
         },
         {
@@ -505,13 +505,13 @@
         {
           "position": 4,
           "label": "D",
-          "body": "Ctrl+P, Ctrl+S e Ctrl+F.",
+          "body": "Ctrl+A, Ctrl+N e Ctrl+Z.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "Ctrl+A, Ctrl+N e Ctrl+Z.",
+          "body": "Ctrl+P, Ctrl+S e Ctrl+F.",
           "is_correct": false
         }
       ],
