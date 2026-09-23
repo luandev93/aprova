@@ -43,32 +43,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apenas a cor da pasta.",
+            "body": "nome informal do arquivo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "identificador, assunto, data ou metadados padronizados do sistema de arquivo.",
-            "is_correct": true
+            "body": "tamanho do documento.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "memória do servidor.",
+            "body": "apenas a cor da pasta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "nome informal do arquivo.",
+            "body": "memória do servidor.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "tamanho do documento.",
-            "is_correct": false
+            "body": "identificador, assunto, data ou metadados padronizados do sistema de arquivo.",
+            "is_correct": true
           }
         ],
         "explanation": "Critérios padronizados tornam a recuperação mais confiável.",
@@ -93,32 +93,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "enviar qualquer processo com nome parecido.",
+            "body": "ignorar restrições de acesso.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar cópia de outro interessado.",
+            "body": "alterar o conteúdo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar restrições de acesso.",
+            "body": "usar cópia de outro interessado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o conteúdo.",
-            "is_correct": false
+            "body": "confirmar o identificador correto e a autorização/acesso aplicável.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "confirmar o identificador correto e a autorização/acesso aplicável.",
-            "is_correct": true
+            "body": "enviar qualquer processo com nome parecido.",
+            "is_correct": false
           }
         ],
         "explanation": "Identificação e autorização precedem a entrega.",
@@ -143,8 +143,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "a versão válida/emitida identificada pelo controle documental.",
-            "is_correct": true
+            "body": "uma mistura das duas.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -155,20 +155,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "a minuta mais longa.",
+            "body": "qualquer uma.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "qualquer uma.",
+            "body": "a minuta mais longa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "uma mistura das duas.",
-            "is_correct": false
+            "body": "a versão válida/emitida identificada pelo controle documental.",
+            "is_correct": true
           }
         ],
         "explanation": "Versão final precisa ser distinguida da minuta.",
@@ -193,31 +193,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "converter sempre em imagem.",
+            "body": "enviar por conta pessoal.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "renomear extensão sem conversão.",
+            "body": "apagar metadados essenciais.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "enviar por conta pessoal.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "label": "D",
             "body": "usar o formato/canal previsto, preservando legibilidade e integridade.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "label": "D",
+            "body": "converter sempre em imagem.",
+            "is_correct": false
+          },
+          {
             "position": 5,
             "label": "E",
-            "body": "apagar metadados essenciais.",
+            "body": "renomear extensão sem conversão.",
             "is_correct": false
           }
         ],
@@ -243,31 +243,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar a demanda após encaminhar.",
+            "body": "esperar cobrança.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "esperar cobrança.",
+            "body": "alterar a data.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar a solicitação e acompanhar o atendimento até a entrega.",
-            "is_correct": true
+            "body": "considerar concluída antes da entrega.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar a data.",
-            "is_correct": false
+            "body": "registrar a solicitação e acompanhar o atendimento até a entrega.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "considerar concluída antes da entrega.",
+            "body": "apagar a demanda após encaminhar.",
             "is_correct": false
           }
         ],
@@ -293,26 +293,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ser enviado a todo o órgão.",
+            "body": "ser publicado para facilitar busca.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ser publicado para facilitar busca.",
+            "body": "ficar em pasta aberta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ficar em pasta aberta.",
-            "is_correct": false
+            "body": "ser disponibilizado apenas conforme autorização e necessidade funcional.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ser disponibilizado apenas conforme autorização e necessidade funcional.",
-            "is_correct": true
+            "body": "ser enviado a todo o órgão.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -343,25 +343,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "confirmar outros identificadores, como número do processo e documento do interessado.",
-            "is_correct": true
+            "body": "enviar ambos.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escolher o mais recente.",
+            "body": "usar apenas o primeiro nome.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar apenas o primeiro nome.",
-            "is_correct": false
+            "body": "confirmar outros identificadores, como número do processo e documento do interessado.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "enviar ambos.",
+            "body": "escolher o mais recente.",
             "is_correct": false
           },
           {
@@ -393,25 +393,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "enviar qualquer relatório.",
+            "body": "mandar todos os arquivos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "mandar todos os arquivos.",
+            "body": "criar novo relatório.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar o pedido.",
+            "body": "enviar qualquer relatório.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar novo relatório.",
+            "body": "ignorar o pedido.",
             "is_correct": false
           },
           {
@@ -443,26 +443,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apenas o nome do servidor.",
+            "body": "cor do arquivo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "somente a data.",
+            "body": "apenas o nome do servidor.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o que foi entregue, a quem, quando e por qual referência/canal.",
-            "is_correct": true
+            "body": "somente a data.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "cor do arquivo.",
-            "is_correct": false
+            "body": "o que foi entregue, a quem, quando e por qual referência/canal.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -493,31 +493,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "sempre enviar a versão mais antiga.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "verificar qual versão está vigente e evitar disponibilizar versão obsoleta sem contexto.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "renomear ambas como final.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "enviar todas sem identificação.",
+            "body": "sempre enviar a versão mais antiga.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "renomear ambas como final.",
+            "body": "apagar o histórico.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar o histórico.",
+            "body": "enviar todas sem identificação.",
             "is_correct": false
           }
         ],
@@ -543,7 +543,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar outro documento.",
+            "body": "alterar o protocolo.",
             "is_correct": false
           },
           {
@@ -555,20 +555,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "alterar o protocolo.",
+            "body": "criar outro documento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar a solicitação.",
-            "is_correct": false
+            "body": "revisar identificador, classificação, localização, empréstimos e registros de tramitação.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "revisar identificador, classificação, localização, empréstimos e registros de tramitação.",
-            "is_correct": true
+            "body": "apagar a solicitação.",
+            "is_correct": false
           }
         ],
         "explanation": "Busca deve explorar as trilhas disponíveis.",
@@ -593,7 +593,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "entregar tudo.",
+            "body": "usar conta pessoal.",
             "is_correct": false
           },
           {
@@ -605,19 +605,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "negar tudo automaticamente.",
+            "body": "entregar tudo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar a parte restrita.",
+            "body": "negar tudo automaticamente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar conta pessoal.",
+            "body": "apagar a parte restrita.",
             "is_correct": false
           }
         ],
@@ -643,14 +643,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "afirmar que foi perdido.",
+            "body": "criar cópia fictícia.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar cópia fictícia.",
-            "is_correct": false
+            "body": "informar a situação, localizar o responsável pelo empréstimo e coordenar a disponibilização conforme o fluxo.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -661,8 +661,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "informar a situação, localizar o responsável pelo empréstimo e coordenar a disponibilização conforme o fluxo.",
-            "is_correct": true
+            "body": "afirmar que foi perdido.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -699,25 +699,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "abrir todos aleatoriamente.",
+            "body": "apagar resultados antigos.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar resultados antigos.",
+            "body": "usar somente tamanho.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "renomear arquivos.",
+            "body": "abrir todos aleatoriamente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar somente tamanho.",
+            "body": "renomear arquivos.",
             "is_correct": false
           }
         ],
@@ -749,26 +749,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "apagar todos os registros.",
+            "body": "pedir ao destinatário errado para decidir.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "acionar o procedimento de incidente/correção, limitar nova exposição e registrar o ocorrido conforme a política.",
-            "is_correct": true
+            "body": "ignorar porque foi interno.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar porque foi interno.",
+            "body": "apagar todos os registros.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "pedir ao destinatário errado para decidir.",
-            "is_correct": false
+            "body": "acionar o procedimento de incidente/correção, limitar nova exposição e registrar o ocorrido conforme a política.",
+            "is_correct": true
           }
         ],
         "explanation": "Erro de disponibilização restrita exige contenção e correção.",
@@ -793,25 +793,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "porque fornece múltiplas pistas estruturadas para reconstruir onde o documento deveria estar e em qual contexto.",
-            "is_correct": true
+            "body": "porque torna qualquer usuário autorizado.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "porque substitui o documento.",
-            "is_correct": false
+            "body": "porque fornece múltiplas pistas estruturadas para reconstruir onde o documento deveria estar e em qual contexto.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "porque elimina necessidade de identificador.",
+            "body": "porque substitui o documento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "porque torna qualquer usuário autorizado.",
+            "body": "porque elimina necessidade de identificador.",
             "is_correct": false
           },
           {
@@ -843,8 +843,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "enviar tudo sem filtro.",
-            "is_correct": false
+            "body": "definir escopo, período e critérios de busca com o solicitante e recuperar o conjunto de forma documentada.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -861,13 +861,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "definir escopo, período e critérios de busca com o solicitante e recuperar o conjunto de forma documentada.",
-            "is_correct": true
+            "body": "selecionar somente arquivos recentes.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "selecionar somente arquivos recentes.",
+            "body": "enviar tudo sem filtro.",
             "is_correct": false
           }
         ],
@@ -893,31 +893,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "contar apenas arquivos.",
+            "body": "ignorar anexos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "comparar documentos/volumes esperados com o índice, registros e anexos previstos.",
-            "is_correct": true
+            "body": "confiar no nome da pasta.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar tamanho total do diretório.",
-            "is_correct": false
+            "body": "comparar documentos/volumes esperados com o índice, registros e anexos previstos.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "confiar no nome da pasta.",
+            "body": "contar apenas arquivos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar anexos.",
+            "body": "usar tamanho total do diretório.",
             "is_correct": false
           }
         ],
@@ -949,26 +949,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas II está correta.",
-            "is_correct": false
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas II e III estão corretas.",
+            "body": "I, II e III estão corretas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas II está correta.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Apenas I e III estão corretas.",
-            "is_correct": true
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
           }
         ],
         "explanation": "I e III estão corretas. II é falsa.",
@@ -993,8 +993,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "enviar as três.",
-            "is_correct": false
+            "body": "confirmar a versão emitida, verificar autorização de acesso e disponibilizar pelo canal previsto com registro da entrega.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -1005,19 +1005,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "confirmar a versão emitida, verificar autorização de acesso e disponibilizar pelo canal previsto com registro da entrega.",
-            "is_correct": true
+            "body": "usar a minuta mais recente.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "remover a restrição.",
+            "body": "enviar as três.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar a minuta mais recente.",
+            "body": "remover a restrição.",
             "is_correct": false
           }
         ],
