@@ -48,19 +48,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "encaminhar sem ler.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "identificar a demanda e verificar os elementos necessários para registrá-la corretamente.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "atribuir responsável aleatório.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "alterar o pedido.",
+            "body": "encaminhar sem ler.",
             "is_correct": false
           },
           {
@@ -72,7 +72,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "atribuir responsável aleatório.",
+            "body": "alterar o pedido.",
             "is_correct": false
           }
         ],
@@ -99,14 +99,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apenas contar quantas solicitações existem.",
+            "body": "ocultar o setor responsável.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "dispensar qualquer data.",
-            "is_correct": false
+            "body": "identificar interessado/origem, data, assunto e referência de acompanhamento quando prevista.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -117,14 +117,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "ocultar o setor responsável.",
+            "body": "dispensar qualquer data.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "identificar interessado/origem, data, assunto e referência de acompanhamento quando prevista.",
-            "is_correct": true
+            "body": "apenas contar quantas solicitações existem.",
+            "is_correct": false
           }
         ],
         "explanation": "Registro útil precisa conter elementos de identificação e rastreabilidade.",
@@ -150,32 +150,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ao setor ou responsável competente segundo o fluxo.",
-            "is_correct": true
+            "body": "a qualquer servidor disponível.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ao setor com menor fila.",
+            "body": "sempre à chefia máxima.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "a qualquer servidor disponível.",
+            "body": "ao próprio solicitante.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "sempre à chefia máxima.",
+            "body": "ao setor com menor fila.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ao próprio solicitante.",
-            "is_correct": false
+            "body": "ao setor ou responsável competente segundo o fluxo.",
+            "is_correct": true
           }
         ],
         "explanation": "Competência define o destino, não conveniência aleatória.",
@@ -201,31 +201,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "tratar como pedido pessoal.",
+            "body": "ignorar por ser interna.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar por ser interna.",
+            "body": "considerar atendida sem confirmação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar canal particular.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "label": "D",
             "body": "registrar/encaminhar conforme o procedimento interno aplicável.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "label": "D",
+            "body": "tratar como pedido pessoal.",
+            "is_correct": false
+          },
+          {
             "position": 5,
             "label": "E",
-            "body": "considerar atendida sem confirmação.",
+            "body": "usar canal particular.",
             "is_correct": false
           }
         ],
@@ -258,19 +258,19 @@
           {
             "position": 2,
             "label": "B",
-            "body": "encerrar sem resposta.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "redirecionar pelo fluxo adequado e orientar o solicitante quando necessário.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "alterar o conteúdo.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "alterar o conteúdo.",
+            "body": "encerrar sem resposta.",
             "is_correct": false
           },
           {
@@ -303,13 +303,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "definir automaticamente o mérito.",
-            "is_correct": false
+            "body": "controlar prazo e ordem de tratamento.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "substituir o protocolo.",
+            "body": "definir automaticamente o mérito.",
             "is_correct": false
           },
           {
@@ -321,13 +321,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "controlar prazo e ordem de tratamento.",
-            "is_correct": true
+            "body": "dispensar responsável.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "dispensar responsável.",
+            "body": "substituir o protocolo.",
             "is_correct": false
           }
         ],
@@ -354,25 +354,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "identificar a solicitação e permitir acompanhamento.",
-            "is_correct": true
+            "body": "substituir anexos.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "garantir deferimento.",
-            "is_correct": false
+            "body": "identificar a solicitação e permitir acompanhamento.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir anexos.",
+            "body": "eliminar análise.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "eliminar análise.",
+            "body": "garantir deferimento.",
             "is_correct": false
           },
           {
@@ -405,32 +405,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "preencher o documento por conta própria.",
+            "body": "recusar sem explicação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "considerar completa.",
+            "body": "preencher o documento por conta própria.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "recusar sem explicação.",
+            "body": "considerar completa.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar anexo fictício.",
-            "is_correct": false
+            "body": "registrar a pendência e orientar a complementação conforme o fluxo.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar a pendência e orientar a complementação conforme o fluxo.",
-            "is_correct": true
+            "body": "criar anexo fictício.",
+            "is_correct": false
           }
         ],
         "explanation": "Pendência deve ser tratada de forma transparente.",
@@ -456,31 +456,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar sempre duas vezes.",
+            "body": "encaminhar a setores diferentes.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar ambos.",
+            "body": "registrar sempre duas vezes.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "verificar se é a mesma demanda e tratar a duplicidade conforme o procedimento.",
-            "is_correct": true
+            "body": "apagar ambos.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o assunto de um.",
-            "is_correct": false
+            "body": "verificar se é a mesma demanda e tratar a duplicidade conforme o procedimento.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "encaminhar a setores diferentes.",
+            "body": "alterar o assunto de um.",
             "is_correct": false
           }
         ],
@@ -507,32 +507,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar versões divergentes sem vínculo.",
+            "body": "deixar parada.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "identificar o fluxo e, quando previsto, encaminhar ou distribuir responsabilidades mantendo uma referência comum.",
-            "is_correct": true
+            "body": "enviar a todos sem critério.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "enviar a todos sem critério.",
+            "body": "criar versões divergentes sem vínculo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "deixar parada.",
+            "body": "pedir ao usuário que escolha o setor técnico.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "pedir ao usuário que escolha o setor técnico.",
-            "is_correct": false
+            "body": "identificar o fluxo e, quando previsto, encaminhar ou distribuir responsabilidades mantendo uma referência comum.",
+            "is_correct": true
           }
         ],
         "explanation": "Demandas intersetoriais precisam de coordenação e referência única.",
@@ -558,32 +558,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "continuar como “não recebida”.",
+            "body": "ter a data removida.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ser apagado.",
+            "body": "continuar como “não recebida”.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "marcar como concluída automaticamente.",
-            "is_correct": false
+            "body": "refletir a movimentação e o novo status conforme o sistema.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ter a data removida.",
+            "body": "marcar como concluída automaticamente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "refletir a movimentação e o novo status conforme o sistema.",
-            "is_correct": true
+            "body": "ser apagado.",
+            "is_correct": false
           }
         ],
         "explanation": "Status deve acompanhar a tramitação real.",
@@ -609,32 +609,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "prometer resultado.",
+            "body": "divulgar informação restrita.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "informar o status confirmado e o canal/prazo de acompanhamento quando houver.",
-            "is_correct": true
+            "body": "prometer resultado.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "inventar data de conclusão.",
+            "body": "encerrar o protocolo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "divulgar informação restrita.",
+            "body": "inventar data de conclusão.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "encerrar o protocolo.",
-            "is_correct": false
+            "body": "informar o status confirmado e o canal/prazo de acompanhamento quando houver.",
+            "is_correct": true
           }
         ],
         "explanation": "Comunicação deve refletir a situação real.",
@@ -660,8 +660,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar todo o fluxo.",
-            "is_correct": false
+            "body": "aplicar a prioridade prevista, mantendo registro e rastreabilidade.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -678,8 +678,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "aplicar a prioridade prevista, mantendo registro e rastreabilidade.",
-            "is_correct": true
+            "body": "ignorar todo o fluxo.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -717,13 +717,13 @@
           {
             "position": 2,
             "label": "B",
-            "body": "apagar o histórico.",
+            "body": "encerrar sem resposta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "encerrar sem resposta.",
+            "body": "devolver ao usuário sem orientação.",
             "is_correct": false
           },
           {
@@ -735,7 +735,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "devolver ao usuário sem orientação.",
+            "body": "apagar o histórico.",
             "is_correct": false
           }
         ],
@@ -762,7 +762,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "tratar a fala como protocolo definitivo.",
+            "body": "anotar apenas em papel pessoal.",
             "is_correct": false
           },
           {
@@ -780,13 +780,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "anotar apenas em papel pessoal.",
+            "body": "inventar número de protocolo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "inventar número de protocolo.",
+            "body": "tratar a fala como protocolo definitivo.",
             "is_correct": false
           }
         ],
@@ -813,19 +813,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar a inconsistência e confirmar a referência correta.",
-            "is_correct": true
+            "body": "encaminhar ambos como corretos.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escolher o primeiro.",
-            "is_correct": false
+            "body": "registrar a inconsistência e confirmar a referência correta.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "encaminhar ambos como corretos.",
+            "body": "criar terceiro número.",
             "is_correct": false
           },
           {
@@ -837,7 +837,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "criar terceiro número.",
+            "body": "escolher o primeiro.",
             "is_correct": false
           }
         ],
@@ -864,32 +864,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "encaminhar tudo a uma unidade aleatória.",
+            "body": "ignorar dois pedidos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar dois pedidos.",
+            "body": "criar três versões com conteúdos diferentes.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar três versões com conteúdos diferentes.",
+            "body": "encaminhar tudo a uma unidade aleatória.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "aplicar o procedimento institucional para desmembrar/relacionar as demandas ou coordenar os encaminhamentos, preservando a origem comum.",
-            "is_correct": true
+            "body": "apagar a mensagem original.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar a mensagem original.",
-            "is_correct": false
+            "body": "aplicar o procedimento institucional para desmembrar/relacionar as demandas ou coordenar os encaminhamentos, preservando a origem comum.",
+            "is_correct": true
           }
         ],
         "explanation": "Demandas múltiplas precisam de tratamento que preserve contexto e responsabilidades.",
@@ -915,26 +915,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "marcar como concluída.",
+            "body": "esperar sem ação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registrar/acompanhá-la, cobrar a dependência pelo fluxo e sinalizar o risco de prazo ao responsável.",
-            "is_correct": true
+            "body": "alterar a data de entrada.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "esperar sem ação.",
+            "body": "marcar como concluída.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar a data de entrada.",
-            "is_correct": false
+            "body": "registrar/acompanhá-la, cobrar a dependência pelo fluxo e sinalizar o risco de prazo ao responsável.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -966,32 +966,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "reenviar ao mesmo grupo.",
+            "body": "ignorar porque já ocorreu.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "publicar o conteúdo.",
+            "body": "reenviar ao mesmo grupo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar todos os registros sem comunicar.",
-            "is_correct": false
+            "body": "seguir o procedimento de incidente/controle de acesso, limitar nova exposição e corrigir o fluxo.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar porque já ocorreu.",
+            "body": "apagar todos os registros sem comunicar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "seguir o procedimento de incidente/controle de acesso, limitar nova exposição e corrigir o fluxo.",
-            "is_correct": true
+            "body": "publicar o conteúdo.",
+            "is_correct": false
           }
         ],
         "explanation": "Exposição indevida exige contenção e tratamento conforme a política.",
@@ -1023,14 +1023,14 @@
           {
             "position": 2,
             "label": "B",
-            "body": "melhora automaticamente.",
-            "is_correct": false
+            "body": "fica pouco confiável e pode distorcer a avaliação do fluxo.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "fica pouco confiável e pode distorcer a avaliação do fluxo.",
-            "is_correct": true
+            "body": "torna o prazo irrelevante.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -1041,7 +1041,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "torna o prazo irrelevante.",
+            "body": "melhora automaticamente.",
             "is_correct": false
           }
         ],
@@ -1074,25 +1074,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas I e II estão corretas.",
-            "is_correct": true
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas II está correta.",
+            "body": "I, II e III estão corretas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Apenas II e III estão corretas.",
-            "is_correct": false
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas II está correta.",
             "is_correct": false
           }
         ],
@@ -1119,19 +1119,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar terceiro protocolo.",
+            "body": "alterar o conteúdo do pedido.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "encerrar todos os registros.",
+            "body": "apagar o histórico.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar o histórico.",
+            "body": "criar terceiro protocolo.",
             "is_correct": false
           },
           {
@@ -1143,7 +1143,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o conteúdo do pedido.",
+            "body": "encerrar todos os registros.",
             "is_correct": false
           }
         ],
