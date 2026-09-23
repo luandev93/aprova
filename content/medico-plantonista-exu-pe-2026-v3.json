@@ -1078,13 +1078,13 @@
                   "position": 1
                 },
                 {
-                  "body": "Deve ser colhida nas primeiras horas, sem atrasar o tratamento, e ganha valor quando comparada a uma dosagem basal feita após a recuperação.",
-                  "is_correct": true,
+                  "body": "A amostra deve ser colhida antes da adrenalina, já que o fármaco reduz artificialmente a triptase e torna o resultado inválido para o diagnóstico.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "A amostra deve ser colhida antes da adrenalina, já que o fármaco reduz artificialmente a triptase e torna o resultado inválido para o diagnóstico.",
-                  "is_correct": false,
+                  "body": "Deve ser colhida nas primeiras horas, sem atrasar o tratamento, e ganha valor quando comparada a uma dosagem basal feita após a recuperação.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -1200,13 +1200,13 @@
                   "position": 2
                 },
                 {
-                  "body": "O tratamento de primeira escolha é a associação de anti-histamínicos H1 e H2, que costuma reverter o edema de língua em poucos minutos.",
-                  "is_correct": false,
+                  "body": "O angioedema ligado aos inibidores da ECA decorre sobretudo de bradicinina, costuma surgir sem urticária e responde pouco a anti-histamínicos.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "O angioedema ligado aos inibidores da ECA decorre sobretudo de bradicinina, costuma surgir sem urticária e responde pouco a anti-histamínicos.",
-                  "is_correct": true,
+                  "body": "O tratamento de primeira escolha é a associação de anti-histamínicos H1 e H2, que costuma reverter o edema de língua em poucos minutos.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -1234,13 +1234,13 @@
                   "position": 1
                 },
                 {
-                  "body": "Anti-histamínico H1 intramuscular isolado, reservando a adrenalina para o caso de o estridor persistir após trinta minutos de observação.",
-                  "is_correct": false,
+                  "body": "Adrenalina 1 mg/mL, 0,2 mg por via intramuscular na face anterolateral da coxa, repetida após 5 a 15 minutos se não houver melhora.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Adrenalina 1 mg/mL, 0,2 mg por via intramuscular na face anterolateral da coxa, repetida após 5 a 15 minutos se não houver melhora.",
-                  "is_correct": true,
+                  "body": "Anti-histamínico H1 intramuscular isolado, reservando a adrenalina para o caso de o estridor persistir após trinta minutos de observação.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -1492,6 +1492,640 @@
           ]
         },
         {
+          "title": "Aula — Parada Cardiorrespiratória e RCP",
+          "position": 19,
+          "content_markdown": "# Parada Cardiorrespiratória e Reanimação Cardiopulmonar (RCP)\n\n## 1. O que o edital pede\n\n\"Parada Cardiorrespiratória e Reanimação Cardiopulmonar (RCP)\" é tópico expresso de Conhecimentos Profissionais do Médico Plantonista (Edital nº 001/2026 de Exu/PE, Anexo II). É a competência mais cobrada de qualquer prova de urgência, porque é a única situação em que a sequência exata de ações, sem exceção, determina sobrevida.\n\n## 2. Reconhecimento e cadeia de sobrevivência\n\nParada cardiorrespiratória (PCR) é ausência de resposta, ausência de respiração normal (ou apenas gasping) e ausência de pulso central palpável em até 10 segundos. A checagem de pulso e respiração deve ser **simultânea**, não sequencial, para não perder tempo.\n\n**Cadeia de sobrevivência intra-hospitalar (AHA 2020):** reconhecimento e acionamento precoces → RCP de alta qualidade imediata → desfibrilação rápida → suporte avançado de vida → cuidados pós-PCR → recuperação.\n\n## 3. RCP de alta qualidade — os componentes mensuráveis\n\n| Componente | Alvo |\n|---|---|\n| Frequência das compressões | **100 a 120 por minuto** |\n| Profundidade | **ao menos 5 cm**, sem exceder 6 cm, no adulto |\n| Retorno total do tórax | completo entre as compressões, sem apoiar-se sobre ele |\n| Interrupções | **minimizadas**; fração de compressão torácica **acima de 60%**, idealmente próxima de 80% |\n| Relação compressão-ventilação sem via aérea avançada | **30:2** |\n| Ventilação com via aérea avançada | **1 respiração a cada 6 segundos** (10/min), **assíncrona** com as compressões, que não param |\n| Troca do compressor | a cada **2 minutos**, para evitar queda de qualidade pela fadiga |\n| Hiperventilação | **evitar**: piora o retorno venoso e a perfusão coronariana |\n\n## 4. Desfibrilação e ritmos\n\n- **Ritmos chocáveis:** fibrilação ventricular (FV) e taquicardia ventricular sem pulso (TVSP). Choque assim que o desfibrilador estiver pronto, retomando compressões **imediatamente após o choque**, sem checar pulso ou ritmo antes.\n- **Ritmos não chocáveis:** assistolia e atividade elétrica sem pulso (AESP). Não se choca; a prioridade é RCP de alta qualidade, adrenalina e busca das causas reversíveis.\n- **Desfibrilação manual:** bifásica, energia conforme o fabricante (em geral 120–200 J na primeira carga); se desconhecida, usar a energia máxima do aparelho. Choques subsequentes podem ser na mesma carga ou escalonados.\n\n## 5. Fármacos\n\n- **Adrenalina 1 mg IV/IO a cada 3 a 5 minutos**, em qualquer ritmo.\n  - Ritmo **não chocável**: adrenalina **assim que possível**.\n  - Ritmo **chocável**: adrenalina **após o segundo choque** sem sucesso (ou seja, depois de completado um ciclo adicional de RCP após a primeira desfibrilação).\n- **Amiodarona** (300 mg IV/IO em bolus, seguida de 150 mg, se necessário) **ou lidocaína** (1–1,5 mg/kg, doses adicionais de 0,5–0,75 mg/kg): antiarrítmico para **FV/TVSP refratária** ao choque, após o terceiro choque.\n- **Bicarbonato de sódio, cálcio e magnésio** não são de rotina; reservados a causas específicas (hipercalemia, acidose grave preexistente, hipomagnesemia, torsades de pointes).\n- Toda medicação é seguida de bolus de solução salina e elevação do membro, para garantir a chegada à circulação central.\n\n## 6. Vias de acesso e via aérea\n\n- Acesso **intravenoso** é a via preferida; se não for obtido rapidamente, usar via **intraóssea (IO)**.\n- Via aérea avançada (tubo endotraqueal ou dispositivo supraglótico) **não é prioridade sobre compressões de qualidade e desfibrilação precoce**; pode ser inserida sem interromper as compressões relevantemente. Uma vez colocada, ventilação a cada 6 segundos, assíncrona.\n- **Capnografia com forma de onda** contínua, quando disponível: confirma o posicionamento do tubo e é o melhor indicador da qualidade da RCP e de possível retorno da circulação espontânea (RCE) — elevação abrupta do CO2 expirado sugere RCE.\n\n## 7. Causas reversíveis — os \"H's e T's\"\n\n| H's | T's |\n|---|---|\n| Hipovolemia | Tamponamento cardíaco |\n| Hipóxia | pneumoTórax hipertensivo |\n| Hidrogênio (acidose) | Trombose coronariana (IAM) |\n| Hipo/hipercalemia | Tromboembolismo pulmonar |\n| Hipotermia | Toxinas |\n\nBuscar e tratar ativamente essas causas é especialmente crítico na **AESP e na assistolia**, porque são ritmos sem tratamento elétrico: o desfecho depende de corrigir a causa.\n\n## 8. Retorno da circulação espontânea (RCE) e cuidados pós-PCR\n\nSinais de RCE: pulso e pressão arterial mensuráveis, aumento abrupto do CO2 expirado (acima de 40 mmHg de forma súbita), ondas de pressão arterial espontâneas se houver linha arterial.\n\nCuidados imediatos: otimizar oxigenação (evitar hiperóxia e hipóxia) e ventilação, tratar hipotensão, obter ECG de 12 derivações para buscar causa (IAM com supra indica cateterismo de urgência), e considerar **controle direcionado de temperatura** (32–36 °C) em quem permanece sem resposta a comandos, para proteção neurológica.\n\n## 9. Situações especiais\n\n- **Gestante em PCR:** compressões torácicas padrão, com **deslocamento uterino manual para a esquerda** (não a inclinação lateral do corpo) para aliviar a compressão aortocava; desfibrilação sem alterar a técnica; considerar cesárea perimortem se não houver RCE em cerca de 5 minutos, em gestação viável.\n- **Hipotermia grave:** pode justificar prolongar a reanimação; alguns fármacos e choques têm eficácia reduzida em temperatura muito baixa.\n- **Suspeita de intoxicação/overdose com opioide:** naloxona não substitui RCP; a prioridade continua sendo compressões e via aérea.\n\n## 10. Quando não iniciar ou quando interromper\n\nCritérios que podem indicar não iniciar a RCP: sinais inequívocos de morte irreversível (rigidez cadavérica, livores, decapitação) ou ordem de não reanimar válida e conhecida. A decisão de interromper esforços é do médico, considerando tempo de PCR não assistida, ritmo inicial, causas reversíveis tratadas e comorbidades — não existe um tempo fixo universal que obrigue a parar.\n\n## 11. Como a banca cobra\n\nA IGEDUC abre com \"Considerando…\", fecha com \"assinale a alternativa correta\" e usa itens I, II, III em cerca de um quarto das questões; o item 3.1.6 do edital prevê situações-problema. Armadilhas prováveis:\n\n- trocar a frequência (100–120) ou a profundidade (ao menos 5 cm) das compressões;\n- checar pulso ou ritmo logo após o choque, em vez de retomar compressões;\n- dar adrenalina antes da desfibrilação em ritmo chocável, ou atrasá-la em ritmo não chocável;\n- interromper compressões para intubar;\n- ventilar de forma síncrona ou em excesso após via aérea avançada;\n- ignorar H's e T's na AESP/assistolia.\n\n## 12. Referências\n\n- Panchal AR, Bartos JA, Cabañas JG, et al. Part 3: Adult Basic and Advanced Life Support: 2020 American Heart Association Guidelines for CPR and ECC. Circulation. 2020;142(16 suppl 2):S337-S357.\n- International Liaison Committee on Resuscitation. 2020 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations.\n",
+          "topic_keys": [
+            "cp-19"
+          ],
+          "questions": [
+            {
+              "statement": "Considerando as diretrizes atuais de reanimação cardiopulmonar no adulto, que definem parâmetros mensuráveis de qualidade para a compressão torácica externa e cuja aderência está associada a maior taxa de retorno da circulação espontânea, assinale a alternativa correta sobre a frequência e a profundidade recomendadas.",
+              "explanation": "A American Heart Association recomenda frequência de 100 a 120 compressões por minuto e profundidade de ao menos 5 cm, sem exceder 6 cm no adulto, com retorno total do tórax entre as compressões. Frequências ou profundidades fora dessa faixa, para mais ou para menos, reduzem a eficácia ou aumentam o risco de lesão.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "Frequência de 100 a 120 compressões por minuto, sem limite superior de profundidade, priorizando sempre a compressão mais forte possível.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Frequência de 80 a 100 compressões por minuto e profundidade de ao menos 3 cm, para evitar fratura de costelas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Frequência de 100 a 120 compressões por minuto e profundidade de ao menos 5 cm, sem exceder 6 cm no adulto.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Frequência fixa em 100 compressões por minuto, com profundidade ajustada ao peso estimado do paciente.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Frequência de 120 a 150 compressões por minuto e profundidade de ao menos 7 cm, para compensar a perda de tempo com ventilação.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um homem de 61 anos entra em parada cardiorrespiratória na sala de emergência da UPA. O monitor identifica fibrilação ventricular, e a equipe aplica o primeiro choque com o desfibrilador manual. Imediatamente após o choque, um dos membros da equipe se prepara para checar o pulso central antes de retomar as compressões. Considerando a conduta recomendada, assinale a alternativa correta.",
+              "explanation": "Após a desfibrilação, as compressões torácicas devem ser retomadas imediatamente, sem checar pulso ou ritmo, porque mesmo um ritmo organizado no monitor pode não gerar pulso eficaz nos primeiros segundos, e a interrupção reduz a fração de compressão torácica. A checagem de ritmo ocorre no próximo ciclo de 2 minutos.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "As compressões só devem ser retomadas após a administração de adrenalina, que deve preceder qualquer nova compressão.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O pulso deve ser checado por até 10 segundos logo após o choque, e as compressões só recomeçam se ele estiver ausente ao exame.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "A equipe deve aguardar um minuto de observação clínica para verificar sinais de retorno da circulação espontânea.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O ritmo deve ser reavaliado no monitor antes de qualquer nova ação, e as compressões só recomeçam se persistir fibrilação ventricular.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O pulso central deve ser checado por até 10 segundos logo após o choque aplicado, retomando as compressões só se ele estiver claramente ausente ao exame.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Considerando a administração de adrenalina durante a reanimação cardiopulmonar do adulto, fármaco indicado em qualquer ritmo de parada, mas cujo momento de introdução varia conforme o ritmo identificado no monitor, analise as afirmativas a seguir.\n\nI. Em ritmo não chocável (assistolia ou atividade elétrica sem pulso), a adrenalina deve ser administrada assim que possível.\nII. Em ritmo chocável (fibrilação ventricular ou taquicardia ventricular sem pulso), a adrenalina é administrada antes do primeiro choque.\nIII. A dose de adrenalina é de 1 mg por via intravenosa ou intraóssea, repetida a cada 3 a 5 minutos.\n\nAssinale a alternativa correta.",
+              "explanation": "Em ritmo não chocável, a adrenalina é dada assim que possível (I correta). Em ritmo chocável, a prioridade é a desfibrilação, e a adrenalina entra após o segundo choque sem sucesso, não antes do primeiro (II errada). A dose é 1 mg IV/IO a cada 3 a 5 minutos (III correta).\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "III, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I e III, apenas.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "I, II e III.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Considerando o manejo farmacológico da fibrilação ventricular refratária, que persiste apesar de choques sucessivos, compressões de alta qualidade e adrenalina já administrada, e a recomendação de antiarrítmicos específicos para esse cenário, assinale a alternativa correta.",
+              "explanation": "Para FV/TVSP refratária ao choque, a amiodarona (300 mg IV/IO, com dose adicional de 150 mg) ou a lidocaína, como alternativa, são indicadas após o terceiro choque sem sucesso. O magnésio é reservado a torsades de pointes ou hipomagnesemia, não a toda FV refratária. Bicarbonato não é de rotina. Antiarrítmico não precede o primeiro choque, e os dois fármacos não são associados na mesma dose.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "Bicarbonato de sódio deve ser administrado de rotina após o terceiro choque, antes de qualquer antiarrítmico.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Lidocaína e amiodarona devem ser associadas simultaneamente na mesma dose, para potencializar o efeito antiarrítmico.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Sulfato de magnésio em dose fixa de 2 g é o antiarrítmico de primeira escolha para qualquer fibrilação ventricular refratária.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Amiodarona 300 mg IV/IO, com dose adicional de 150 mg, ou lidocaína, entram após o terceiro choque sem sucesso.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "Amiodarona deve ser administrada antes do primeiro choque, para aumentar a chance de sucesso da desfibrilação inicial.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um homem de 45 anos, vítima de acidente motociclístico, entra em parada cardiorrespiratória no hospital municipal. O monitor mostra ritmo organizado, sem pulso palpável, compatível com atividade elétrica sem pulso. A equipe já iniciou compressões de alta qualidade e obteve acesso intravenoso. Considerando a conduta prioritária nesse ritmo, assinale a alternativa correta.",
+              "explanation": "Atividade elétrica sem pulso é ritmo não chocável: não há indicação de desfibrilação. A prioridade é RCP de alta qualidade, adrenalina assim que possível e busca das causas reversíveis — no contexto de trauma, pneumotórax hipertensivo e hipovolemia por sangramento são particularmente prováveis. Via aérea avançada não deve interromper relevantemente as compressões. A adrenalina em ritmo não chocável não segue a regra do segundo choque. Assumir hipercalemia sem dado clínico que a sugira não é justificado.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "Deve-se desfibrilar imediatamente, pois qualquer ritmo organizado no monitor indica fibrilação ventricular fina não reconhecida.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A adrenalina só deve ser administrada após o segundo ciclo de compressões sem sucesso, como nos ritmos chocáveis.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Somente fibrilação ventricular e taquicardia ventricular sem pulso são chocáveis; assistolia e atividade elétrica sem pulso nunca são chocadas.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "A prioridade é a via aérea avançada antes de qualquer outra medida, interrompendo as compressões até a intubação estar concluída.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A causa mais provável é hipercalemia, devendo-se administrar cálcio empiricamente antes de investigar o trauma.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Considerando a ventilação do paciente em parada cardiorrespiratória após a inserção de uma via aérea avançada, como o tubo endotraqueal, situação em que a relação entre compressões e ventilações deixa de ser fixa em ciclos, assinale a alternativa correta.",
+              "explanation": "Com via aérea avançada, a ventilação passa a ser assíncrona: uma respiração a cada 6 segundos (cerca de 10 por minuto), sem interromper as compressões, que seguem contínuas. Manter 30:2 é a relação da via aérea básica, não da avançada. Pausar para ventilar ou hiperventilar reduz a perfusão coronariana e piora o retorno venoso.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "Uma ventilação a cada 3 segundos, ritmo que dobra a frequência recomendada para compensar a apneia da parada.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Uma ventilação a cada 6 segundos, pausando brevemente as compressões torácicas durante cada insuflação para evitar hiperinsuflação gástrica no paciente.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Uma ventilação a cada 6 segundos, de forma assíncrona com as compressões torácicas contínuas, que não devem parar.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Mantém-se a relação de 30 compressões para 2 ventilações, mesmo após a via aérea avançada estar posicionada.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Hiperventilação controlada, com frequência de 20 a 24 por minuto, para corrigir a acidose respiratória da parada.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Considerando os indicadores de qualidade da reanimação cardiopulmonar monitorados durante o atendimento de uma parada cardiorrespiratória em ambiente hospitalar, parâmetros que a equipe deve otimizar ativamente e não apenas registrar, analise as afirmativas a seguir.\n\nI. A fração de compressão torácica deve ficar acima de 60% do tempo total de reanimação.\nII. O compressor deve ser trocado a cada 2 minutos, para evitar queda de qualidade pela fadiga.\nIII. O tórax deve retornar totalmente entre as compressões, sem apoio sobre ele.\nIV. Interrupções de até 30 segundos entre um ciclo e outro são consideradas aceitáveis e não afetam o desfecho.\n\nAssinale a alternativa correta.",
+              "explanation": "Fração de compressão acima de 60% (I), troca do compressor a cada 2 minutos (II) e retorno total do tórax sem apoio (III) são componentes reconhecidos da RCP de alta qualidade. A IV está errada: as interrupções devem ser minimizadas, e pausas prolongadas reduzem a perfusão coronariana e a chance de retorno da circulação espontânea.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "II, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I e IV, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Considerando o atendimento a uma gestante em parada cardiorrespiratória no terceiro trimestre, situação em que a compressão da veia cava inferior pelo útero gravídico compromete o retorno venoso e reduz a eficácia das compressões torácicas, assinale a alternativa correta sobre a técnica recomendada.",
+              "explanation": "Na gestante em PCR, mantêm-se as compressões torácicas padrão, com deslocamento uterino manual para a esquerda para aliviar a compressão aortocava, preferido à inclinação lateral do corpo, que dificulta compressões de qualidade. A desfibrilação não é contraindicada. A profundidade das compressões não deve ser reduzida. A cesárea perimortem é considerada por volta de 5 minutos sem RCE, em gestação viável, não 20 minutos.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "Compressões torácicas com profundidade reduzida para 3 cm, para evitar lesão fetal durante a reanimação materna.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Cesárea perimortem indicada apenas após 20 minutos de reanimação sem retorno da circulação espontânea.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Otimizar oxigenação e ventilação evitando hiperóxia e hipóxia, tratar a hipotensão e considerar controle de temperatura direcionado.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Desfibrilação contraindicada na gestante, devendo-se aguardar o parto para aplicar qualquer choque.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Inclinação lateral do corpo inteiro da paciente a 30 graus, técnica preferida ao deslocamento manual do útero.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Considerando a checagem de responsividade, respiração e pulso no reconhecimento inicial de uma possível parada cardiorrespiratória, etapa que antecede o acionamento da equipe e o início das compressões, assinale a alternativa correta.",
+              "explanation": "A checagem de respiração e pulso central deve ser simultânea e durar até 10 segundos, para não atrasar o início das compressões. Gasping é sinal de parada, não de respiração normal. O pulso avaliado é o central (carotídeo), não o periférico. Na dúvida sobre a presença de pulso, inicia-se a RCP sem esperar o monitor.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "A checagem deve ser sequencial: primeiro a respiração por até 10 segundos e, só depois, o pulso por mais 10 segundos.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Não havendo certeza sobre a presença de pulso, deve-se aguardar a chegada do monitor cardíaco antes de iniciar compressões.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A respiração agônica (gasping) indica respiração normal presente, afastando a hipótese de parada cardiorrespiratória.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Amiodarona 300 mg IV/IO em bolus, com dose adicional de 150 mg, ou lidocaína como alternativa, após o terceiro choque sem sucesso.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "O pulso deve ser checado apenas em artéria radial, por ser de acesso mais rápido do que o pulso central.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Considerando a relação entre compressões torácicas e ventilações no adulto em parada cardiorrespiratória sem via aérea avançada instalada, parâmetro aplicado por um ou dois socorristas durante o atendimento inicial, assinale a alternativa correta.",
+              "explanation": "No adulto sem via aérea avançada, a relação recomendada é de 30 compressões para 2 ventilações. A relação de 15:2 é usada em reanimação pediátrica com dois socorristas. A ventilação assíncrona e contínua só se aplica depois da via aérea avançada estar posicionada.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "Não havendo certeza sobre a presença de pulso central palpável, deve-se aguardar a chegada do monitor cardíaco antes de iniciar qualquer compressão torácica.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A relação recomendada é de 15 compressões para 2 ventilações, igual à usada em crianças com dois socorristas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Não havendo certeza sobre a presença de pulso, deve-se iniciar a RCP sem aguardar a chegada do monitor cardíaco na sala.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "A relação recomendada é de 5 compressões para 1 ventilação, independentemente do número de socorristas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A relação recomendada é de 30 compressões para 1 ventilação, para reduzir o tempo sem compressão torácica.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Durante a reanimação de uma mulher de 55 anos no hospital municipal, a equipe monitoriza a capnografia com forma de onda contínua através do tubo endotraqueal. Após um ciclo de compressões, o valor do CO2 expirado, que estava em torno de 15 mmHg, sobe de forma abrupta para 45 mmHg, mantendo-se elevado nos segundos seguintes. Considerando esse achado, assinale a alternativa correta.",
+              "explanation": "Uma elevação abrupta e sustentada do CO2 expirado durante a RCP é sinal sugestivo de retorno da circulação espontânea, porque reflete a volta do fluxo sanguíneo pulmonar; a equipe deve checar pulso e ritmo. O deslocamento esofágico do tubo cursaria com capnografia ausente ou muito baixa, não com elevação sustentada. O achado é clinicamente relevante e orienta a conduta.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "O achado indica falha na compressão torácica, que deve ser imediatamente intensificada em frequência e profundidade.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O achado não tem relevância clínica durante a reanimação e não deve alterar a conduta da equipe.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O achado indica deslocamento do tubo endotraqueal para o esôfago, exigindo reintubação imediata antes de qualquer outra conduta.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O achado indica hiperventilação inadvertida pela equipe, devendo-se reduzir a frequência ventilatória para zero.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A elevação abrupta e sustentada do CO2 expirado sugere retorno de circulação espontânea, e a equipe deve checar o pulso.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Considerando a investigação das causas reversíveis de parada cardiorrespiratória, sistematizada pelos H's e T's, e sua importância especialmente nos ritmos não chocáveis, em que não há tratamento elétrico disponível, analise as afirmativas a seguir.\n\nI. Hipovolemia e hipóxia estão entre os H's investigados.\nII. Pneumotórax hipertensivo e tamponamento cardíaco estão entre os T's investigados.\nIII. Tromboembolismo pulmonar e trombose coronariana também são causas T a considerar.\nIV. A busca das causas reversíveis é dispensável quando o ritmo é fibrilação ventricular, por já haver tratamento elétrico disponível.\n\nAssinale a alternativa correta.",
+              "explanation": "Hipovolemia e hipóxia são H's (I); pneumotórax hipertensivo e tamponamento são T's (II); tromboembolismo pulmonar e trombose coronariana também são T's (III). A IV está errada: a busca das causas reversíveis deve ocorrer em qualquer ritmo, inclusive na fibrilação ventricular, porque tratar a causa de base é necessário para sustentar qualquer retorno de circulação obtido com o choque.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "I e IV, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "II, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Considerando a escolha da via de acesso vascular durante a reanimação cardiopulmonar de um adulto, quando a punção venosa periférica se mostra difícil pela vasoconstrição da própria parada e o tempo é o fator mais crítico para a administração de fármacos, assinale a alternativa correta.",
+              "explanation": "O acesso intravenoso é a via preferida; quando não é obtido rapidamente, a via intraóssea é a alternativa recomendada, inclusive em adultos, por permitir administração rápida de fármacos. A via intramuscular não é usada na reanimação. A via endotraqueal para fármacos tem absorção imprevisível e não é a preferência atual. Insistir apenas na via periférica atrasa o tratamento.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "Deve-se manter a fração inspirada de oxigênio em cem por cento por pelo menos vinte e quatro horas após o retorno, independentemente da saturação periférica obtida.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A via endotraqueal deve ser usada preferencialmente para todos os fármacos da reanimação, por dispensar punção.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Deve-se insistir exclusivamente na punção venosa periférica até obter sucesso, mesmo que isso leve vários minutos.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Deve-se manter a fração inspirada de oxigênio ajustada para evitar hiperóxia, tratando a hipotensão desde as primeiras horas.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "A via intraóssea é contraindicada em adultos, sendo reservada apenas ao atendimento de crianças em parada.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Considerando os cuidados imediatos recomendados após o retorno da circulação espontânea em um paciente que permanece sem resposta a comandos verbais, etapa que se segue à reanimação bem-sucedida e influencia o desfecho neurológico, assinale a alternativa correta.",
+              "explanation": "Após o retorno da circulação espontânea, otimiza-se oxigenação e ventilação evitando hiperóxia e hipóxia, trata-se a hipotensão, obtém-se ECG de 12 derivações e considera-se controle direcionado de temperatura (32–36 °C) em quem permanece sem resposta a comandos, para proteção neurológica. Hiperóxia prolongada e extubação precoce sem avaliação não são recomendadas, e a hipotensão pós-parada deve ser tratada ativamente.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "O controle direcionado de temperatura é contraindicado em quem permanece sem resposta a comandos após a parada.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A hipotensão pós-parada é esperada e não deve ser tratada nas primeiras horas, para não sobrecarregar o miocárdio.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Deve-se manter a fração inspirada de oxigênio em 100% por pelo menos 24 horas, independentemente da saturação obtida.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A elevação abrupta e sustentada do CO2 expirado sugere retorno de circulação espontânea, e a equipe deve checar o pulso.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "A prioridade imediata é extubar o paciente assim que possível, para permitir avaliação neurológica precoce.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Considerando a decisão sobre iniciar ou não a reanimação cardiopulmonar diante de um paciente encontrado sem sinais vitais, decisão que o médico plantonista pode precisar tomar em segundos, sem informação prévia detalhada sobre o caso, assinale a alternativa correta.",
+              "explanation": "A RCP pode deixar de ser iniciada diante de sinais inequívocos de morte irreversível (rigidez cadavérica, livores, decapitação) ou de ordem de não reanimar válida e conhecida, independentemente de quem a redigiu. Idade isolada não é critério para não iniciar. Não existe um tempo mínimo fixo universal antes de considerar não iniciar ou interromper a reanimação.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "A RCP deve sempre ser iniciada em qualquer circunstância, mesmo diante de rigidez cadavérica ou decapitação evidentes.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A decisão de não iniciar depende exclusivamente da idade do paciente, sendo dispensável em qualquer pessoa acima de 80 anos.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A RCP só pode deixar de ser iniciada se houver documento de não reanimar assinado pelo próprio médico plantonista.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A RCP pode não ser iniciada com sinais inequívocos de morte irreversível ou ordem de não reanimar conhecida.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "A RCP deve ser iniciada e mantida por, no mínimo, trinta minutos antes que qualquer decisão de não iniciar seja considerada.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Considerando a energia utilizada na desfibrilação manual bifásica de um adulto em fibrilação ventricular, quando a equipe desconhece a recomendação específica do fabricante do aparelho disponível na unidade, assinale a alternativa correta.",
+              "explanation": "Para desfibrilação bifásica, a energia recomendada é a especificada pelo fabricante (em geral 120–200 J na primeira carga); quando desconhecida, usa-se a energia máxima do aparelho. Não se atrasa o choque para consultar manual. Os choques subsequentes podem manter a mesma carga ou ser escalonados, não reduzidos.\n\nReferência: American Heart Association — 2020 Guidelines for CPR and Emergency Cardiovascular Care (Panchal A.R. et al., Circulation. 2020;142:S337-S468)",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-19"
+              ],
+              "options": [
+                {
+                  "body": "Deve-se usar sempre 50 J na primeira carga, independentemente do aparelho, por ser a dose mínima segura.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Deve-se reduzir a energia progressivamente a cada choque subsequente, para evitar lesão miocárdica cumulativa nos choques repetidos aplicados.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Deve-se usar a energia máxima disponível no desfibrilador, quando a dose específica do fabricante é desconhecida.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Deve-se usar 360 J apenas em desfibriladores monofásicos, e nunca em aparelhos bifásicos, que não comportam essa carga.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Deve-se aguardar a leitura do manual do fabricante antes de aplicar qualquer choque, mesmo que isso atrase o atendimento.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
           "title": "Aula — Sepse e Choque Séptico",
           "position": 20,
           "content_markdown": "# Sepse e Choque Séptico\n\n## 1. O que o edital pede\n\n\"Sepse e Choque Séptico\" é tópico expresso de Conhecimentos Profissionais do Médico Plantonista (Edital nº 001/2026 de Exu/PE, Anexo II). É o cenário típico da UPA e do hospital de pequeno porte: reconhecer cedo, iniciar antimicrobiano e reanimação, e regular a transferência para terapia intensiva sem atrasar o tratamento.\n\n## 2. Definições (Sepsis-3, 2016)\n\n- **Sepse:** disfunção orgânica ameaçadora à vida causada por resposta desregulada do hospedeiro à infecção. Operacionalmente, aumento de **2 ou mais pontos no escore SOFA** atribuído à infecção.\n- **Choque séptico:** subgrupo da sepse com alterações circulatórias e metabólicas graves: necessidade de **vasopressor para manter pressão arterial média (PAM) de 65 mmHg ou mais** e **lactato acima de 2 mmol/L**, apesar de reposição volêmica adequada.\n- O termo \"sepse grave\" e o uso dos critérios de SIRS como definição foram abandonados. Hemocultura positiva **não** é necessária para o diagnóstico.\n\nO SOFA avalia seis sistemas: respiratório (PaO2/FiO2), coagulação (plaquetas), fígado (bilirrubina), cardiovascular (PAM e vasopressores), sistema nervoso central (Glasgow) e rim (creatinina ou diurese).\n\n**qSOFA** (frequência respiratória de 22 irpm ou mais, alteração do estado mental, pressão sistólica de 100 mmHg ou menos) identifica maior risco de desfecho ruim, mas **a Surviving Sepsis Campaign 2021 recomenda não usá-lo isoladamente como ferramenta de triagem**, por baixa sensibilidade, em comparação com SIRS, NEWS ou MEWS.\n\n## 3. Reconhecimento e primeira hora\n\n1. **Triagem** com ferramenta sensível e reavaliação frequente.\n2. **Lactato**: medir na suspeita de sepse; se elevado, repetir e usar sua redução para guiar a reanimação. Lactato normal não exclui sepse.\n3. **Culturas** (incluindo hemoculturas) antes do antimicrobiano, **desde que isso não atrase** a primeira dose.\n4. **Antimicrobiano:**\n   - choque ou sepse provável: iniciar **idealmente na primeira hora** após o reconhecimento;\n   - sepse possível sem choque: avaliação rápida da causa e, se a suspeita de infecção persistir, iniciar em **até três horas**.\n5. **Controle do foco** (drenagem de abscesso, retirada de cateter infectado, desobstrução de via urinária) assim que for viável clínica e logisticamente.\n\n## 4. Reanimação hemodinâmica\n\n- **Volume:** na hipoperfusão induzida por sepse ou no choque séptico, sugere-se ao menos **30 mL/kg de cristaloide nas primeiras 3 horas**, com reavaliação frequente da resposta e de sinais de congestão. Em um adulto de 70 kg, cerca de 2.100 mL.\n- **Tipo de fluido:** cristaloides **balanceados** são sugeridos em preferência à solução salina; **amidos (hidroxietilamido) não devem ser usados**; gelatinas não são recomendadas; albumina pode ser considerada em quem recebeu grandes volumes de cristaloide.\n- **Guias de perfusão:** medidas dinâmicas de responsividade a volume, lactato e **tempo de enchimento capilar** como complemento.\n- **Vasopressor:** **noradrenalina** é a primeira linha. A meta inicial é **PAM de 65 mmHg**, e não metas mais altas. Pode ser iniciada **por acesso periférico** calibroso e proximal, sem aguardar o cateter central, com vigilância do sítio. Quando a dose de noradrenalina chega a **0,25–0,5 µg/kg/min**, sugere-se **associar vasopressina** em vez de escalonar só a noradrenalina. Dopamina não é a primeira escolha.\n- **Corticoide:** no choque séptico com **necessidade persistente de vasopressor**, sugere-se hidrocortisona intravenosa (em geral 200 mg por dia, fracionada ou em infusão). Não há indicação para sepse sem choque.\n- **Bicarbonato:** não usar para hiperlactatemia com pH igual ou superior a 7,2. Pode ser considerado na acidemia metabólica grave (pH de 7,2 ou menos) associada a lesão renal aguda moderada a grave.\n\n## 5. Na UPA e no hospital de pequeno porte\n\n- Não atrasar antimicrobiano, volume e vasopressor à espera de vaga em UTI ou de acesso central.\n- Registrar horário de reconhecimento, de coleta de culturas, da primeira dose de antimicrobiano e do início do vasopressor — é o que a regulação e a equipe de destino precisam saber.\n- Reavaliar perfusão a cada intervenção: pressão, diurese, estado mental, tempo de enchimento capilar e lactato.\n\n## 6. Como a banca cobra\n\nA IGEDUC abre com \"Considerando…\", fecha com \"assinale a alternativa correta\" e usa itens I, II, III em cerca de um quarto das questões; o item 3.1.6 do edital prevê situações-problema. Armadilhas prováveis:\n\n- definir sepse por SIRS ou exigir hemocultura positiva;\n- usar qSOFA negativo para excluir sepse;\n- atrasar antimicrobiano à espera de culturas;\n- dopamina ou dobutamina como primeira linha;\n- meta de PAM alta demais ou hipotensão permissiva;\n- amido para reposição volêmica;\n- corticoide para toda sepse ou bicarbonato de rotina para lactato alto.\n\n## 7. Referências\n\n- Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med. 2021;49(11):e1063-e1143.\n- Singer M, Deutschman CS, Seymour CW, et al. The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3). JAMA. 2016;315(8):801-810.\n",
@@ -1517,13 +2151,13 @@
                   "position": 1
                 },
                 {
-                  "body": "Iniciar dobutamina como fármaco vasoativo de primeira linha, já que as extremidades frias indicam disfunção miocárdica predominante no quadro.",
-                  "is_correct": false,
+                  "body": "Colher hemoculturas sem atrasar o antimicrobiano, iniciá-lo na primeira hora e infundir cristaloide, com vasopressor se a PAM seguir abaixo de 65 mmHg.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Colher hemoculturas sem atrasar o antimicrobiano, iniciá-lo na primeira hora e infundir cristaloide, com vasopressor se a PAM seguir abaixo de 65 mmHg.",
-                  "is_correct": true,
+                  "body": "Iniciar dobutamina como fármaco vasoativo de primeira linha, já que as extremidades frias indicam disfunção miocárdica predominante no quadro.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -1556,23 +2190,23 @@
                   "position": 1
                 },
                 {
-                  "body": "Sepse é disfunção orgânica ameaçadora à vida causada por resposta desregulada do hospedeiro à infecção.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "Sepse é definida por febre acima de 38,5 °C associada a leucocitose, independentemente de disfunção de órgãos.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Sepse grave é a categoria intermediária entre sepse e choque séptico, com critérios próprios no Sepsis-3.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "Sepse exige hemocultura positiva, sem a qual o quadro deve ser classificado apenas como infecção localizada.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Sepse é disfunção orgânica ameaçadora à vida causada por resposta desregulada do hospedeiro à infecção.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -1595,13 +2229,13 @@
                   "position": 1
                 },
                 {
-                  "body": "I, II e III.",
-                  "is_correct": false,
+                  "body": "I e II, apenas.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "I e II, apenas.",
-                  "is_correct": true,
+                  "body": "I, II e III.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -1629,23 +2263,23 @@
               ],
               "options": [
                 {
-                  "body": "O qSOFA negativo exclui sepse e dispensa a coleta de lactato e o início de antimicrobiano no plantão.",
-                  "is_correct": false,
+                  "body": "O qSOFA não deve ser usado isoladamente na triagem, pois é menos sensível que SIRS, NEWS ou MEWS.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "O qSOFA considera frequência cardíaca acima de 90 bpm e temperatura acima de 38 °C como componentes.",
+                  "body": "O qSOFA negativo exclui sepse e dispensa a coleta de lactato e o início de antimicrobiano no plantão.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "O qSOFA positivo é o critério diagnóstico de sepse no Sepsis-3 e substitui a avaliação do escore SOFA.",
+                  "body": "O qSOFA considera frequência cardíaca acima de 90 bpm e temperatura acima de 38 °C como componentes.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "O qSOFA não deve ser usado isoladamente na triagem, pois é menos sensível que SIRS, NEWS ou MEWS.",
-                  "is_correct": true,
+                  "body": "O qSOFA positivo é o critério diagnóstico de sepse no Sepsis-3 e substitui a avaliação do escore SOFA.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -1673,13 +2307,13 @@
                   "position": 1
                 },
                 {
-                  "body": "Manter apenas infusão de cristaloide até completar 6 litros, reservando qualquer vasopressor para depois desse volume.",
-                  "is_correct": false,
+                  "body": "Iniciar noradrenalina pelo acesso periférico calibroso e proximal, sem esperar o cateter central, vigiando o sítio de infusão.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Iniciar noradrenalina pelo acesso periférico calibroso e proximal, sem esperar o cateter central, vigiando o sítio de infusão.",
-                  "is_correct": true,
+                  "body": "Manter apenas infusão de cristaloide até completar 6 litros, reservando qualquer vasopressor para depois desse volume.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -1717,13 +2351,13 @@
                   "position": 2
                 },
                 {
-                  "body": "A meta inicial é pressão arterial média de 65 mmHg, preferida a metas mais elevadas.",
-                  "is_correct": true,
+                  "body": "A meta é reduzir a frequência cardíaca abaixo de 60 bpm, parâmetro que substitui a pressão na titulação do fármaco.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "A meta é reduzir a frequência cardíaca abaixo de 60 bpm, parâmetro que substitui a pressão na titulação do fármaco.",
-                  "is_correct": false,
+                  "body": "A meta inicial é pressão arterial média de 65 mmHg, preferida a metas mais elevadas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -1746,23 +2380,23 @@
               ],
               "options": [
                 {
-                  "body": "Sugere-se associar vasopressina com noradrenalina entre 0,25 e 0,5 µg/kg/min, em vez de escalonar só a noradrenalina.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "A dopamina é o segundo fármaco recomendado quando a noradrenalina ultrapassa a dose de 0,1 µg/kg/min.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "A noradrenalina deve ser substituída por fenilefrina assim que a dose ultrapassar 0,25 µg/kg/min.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "A vasopressina deve ser o vasopressor inicial e isolado no choque séptico, com a noradrenalina reservada aos casos refratários.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Sugere-se associar vasopressina com noradrenalina entre 0,25 e 0,5 µg/kg/min, em vez de escalonar só a noradrenalina.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -1839,13 +2473,13 @@
                   "position": 3
                 },
                 {
-                  "body": "Com sepse só possível e sem choque, avalia-se rápido e inicia-se o antimicrobiano em até três horas, se a suspeita persistir.",
-                  "is_correct": true,
+                  "body": "A noradrenalina deve ser iniciada de forma preventiva, pois a taquicardia antecede o choque na maioria dos casos.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "A noradrenalina deve ser iniciada de forma preventiva, pois a taquicardia antecede o choque na maioria dos casos.",
-                  "is_correct": false,
+                  "body": "Com sepse só possível e sem choque, avalia-se rápido e inicia-se o antimicrobiano em até três horas, se a suspeita persistir.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -1863,18 +2497,18 @@
               ],
               "options": [
                 {
-                  "body": "Um lactato dentro da normalidade exclui sepse e dispensa a coleta de culturas e o início do antimicrobiano.",
-                  "is_correct": false,
+                  "body": "Deve ser medido na suspeita de sepse e repetido quando elevado, com sua redução usada para guiar a reanimação.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Lactato elevado indica bicarbonato de sódio para corrigir a acidose antes de qualquer reposição volêmica.",
+                  "body": "Um lactato dentro da normalidade exclui sepse e dispensa a coleta de culturas e o início do antimicrobiano.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "Deve ser medido na suspeita de sepse e repetido quando elevado, com sua redução usada para guiar a reanimação.",
-                  "is_correct": true,
+                  "body": "Lactato elevado indica bicarbonato de sódio para corrigir a acidose antes de qualquer reposição volêmica.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -1907,23 +2541,23 @@
                   "position": 1
                 },
                 {
-                  "body": "A diurese não tem valor na avaliação da perfusão do paciente séptico e não deve ser monitorizada no plantão.",
-                  "is_correct": false,
+                  "body": "O tempo de enchimento capilar serve como complemento de outras medidas de perfusão na condução da reanimação.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "O tempo de enchimento capilar prolongado indica suspender o volume, por sugerir sobrecarga hídrica do paciente.",
+                  "body": "A diurese não tem valor na avaliação da perfusão do paciente séptico e não deve ser monitorizada no plantão.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "O tempo de enchimento capilar substitui o lactato e dispensa reavaliar pressão arterial, diurese e estado mental.",
+                  "body": "O tempo de enchimento capilar prolongado indica suspender o volume, por sugerir sobrecarga hídrica do paciente.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "O tempo de enchimento capilar serve como complemento de outras medidas de perfusão na condução da reanimação.",
-                  "is_correct": true,
+                  "body": "O tempo de enchimento capilar substitui o lactato e dispensa reavaliar pressão arterial, diurese e estado mental.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -2073,13 +2707,13 @@
                   "position": 3
                 },
                 {
-                  "body": "Não se usa bicarbonato para hiperlactatemia com pH de 7,2 ou mais; ele é considerado na acidemia grave com lesão renal aguda.",
-                  "is_correct": true,
+                  "body": "O bicarbonato melhora a resposta ao vasopressor e é tratamento de primeira linha do choque séptico com acidose láctica.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "O bicarbonato melhora a resposta ao vasopressor e é tratamento de primeira linha do choque séptico com acidose láctica.",
-                  "is_correct": false,
+                  "body": "Nunca se usa bicarbonato para hiperlactatemia com pH de 7,2 ou mais; ele é considerado somente na acidemia grave com lesão renal aguda.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -2097,13 +2731,13 @@
               ],
               "options": [
                 {
-                  "body": "Evitar cristaloide e usar hidroxietilamido na dose de 30 mL/kg, por ter maior efeito de expansão plasmática.",
-                  "is_correct": false,
+                  "body": "Infundir cerca de 2.100 mL de cristaloide nas primeiras três horas, reavaliando a resposta e os sinais de congestão.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Infundir cerca de 2.100 mL de cristaloide nas primeiras três horas, reavaliando a resposta e os sinais de congestão.",
-                  "is_correct": true,
+                  "body": "Evitar cristaloide e usar hidroxietilamido na dose de 30 mL/kg, por ter maior efeito de expansão plasmática.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
@@ -2200,13 +2834,13 @@
                   "position": 3
                 },
                 {
-                  "body": "A reatividade pupilar é somada à escala clássica na versão GCS-P, que passa a variar de 3 a 18 pontos no paciente com pupilas normais.",
-                  "is_correct": false,
+                  "body": "A escala vai de 3 a 15 pontos e soma abertura ocular, com até 4 pontos, resposta verbal, com até 5, e resposta motora, com até 6.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
-                  "body": "A escala vai de 3 a 15 pontos e soma abertura ocular, com até 4 pontos, resposta verbal, com até 5, e resposta motora, com até 6.",
-                  "is_correct": true,
+                  "body": "A reatividade pupilar é somada à escala clássica na versão GCS-P, que passa a variar de 3 a 18 pontos no paciente com pupilas normais.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -2229,23 +2863,23 @@
                   "position": 1
                 },
                 {
-                  "body": "Trata-se de hematoma extradural, em geral por lesão da artéria meníngea média, com indicação de drenagem neurocirúrgica de urgência.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "Trata-se de contusão cerebral isolada sem efeito de massa, com indicação de analgesia e observação clínica por vinte e quatro horas.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Trata-se de lesão axonal difusa, caracterizada pelo intervalo lúcido e por grande coleção hiperdensa extra-axial na tomografia inicial.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "Trata-se de hemorragia subaracnóidea traumática, que dispensa neurocirurgia e deve ser tratada com nimodipino e controle pressórico.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Trata-se de hematoma extradural, em geral por lesão da artéria meníngea média, com indicação de drenagem neurocirúrgica de urgência.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -2263,18 +2897,18 @@
               ],
               "options": [
                 {
-                  "body": "I, III e IV, apenas.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "I e III, apenas.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "I, II e IV, apenas.",
                   "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -2302,13 +2936,13 @@
               ],
               "options": [
                 {
-                  "body": "É formada por hipotensão, taquicardia e taquipneia, e indica choque hemorrágico de origem intracraniana, comum no adulto com TCE isolado.",
-                  "is_correct": false,
+                  "body": "Reúne hipertensão arterial, bradicardia e alteração do padrão respiratório, e costuma indicar hipertensão intracraniana grave, já tardia.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Reúne hipertensão arterial, bradicardia e alteração do padrão respiratório, e costuma indicar hipertensão intracraniana grave, já tardia.",
-                  "is_correct": true,
+                  "body": "É formada por hipotensão, taquicardia e taquipneia, e indica choque hemorrágico de origem intracraniana, comum no adulto com TCE isolado.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
@@ -2341,23 +2975,23 @@
               ],
               "options": [
                 {
-                  "body": "A tomografia só se justifica se surgir déficit focal nas vinte e quatro horas seguintes, durante observação domiciliar da paciente.",
-                  "is_correct": false,
+                  "body": "O uso de anticoagulante e a idade avançada indicam tomografia de crânio, mesmo com Glasgow 15.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Com Glasgow 15 e sem perda de consciência, a tomografia é dispensável, e a alta pode ser dada com orientação verbal aos familiares.",
+                  "body": "A tomografia só se justifica se surgir déficit focal nas vinte e quatro horas seguintes, durante observação domiciliar da paciente.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "A suspensão do anticoagulante permite a alta sem exame de imagem, pois interrompe o risco de sangramento intracraniano tardio.",
+                  "body": "Com Glasgow 15 e sem perda de consciência, a tomografia é dispensável, e a alta pode ser dada com orientação verbal aos familiares.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "O uso de anticoagulante e a idade avançada indicam tomografia de crânio, mesmo com Glasgow 15.",
-                  "is_correct": true,
+                  "body": "A suspensão do anticoagulante permite a alta sem exame de imagem, pois interrompe o risco de sangramento intracraniano tardio.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -2385,18 +3019,18 @@
                   "position": 1
                 },
                 {
-                  "body": "A infusão de soluções hipotônicas previne o edema cerebral e deve ser priorizada mesmo nos pacientes que chegam hipotensos.",
-                  "is_correct": false,
+                  "body": "Evitar hipóxia e hipotensão é prioridade, pois mesmo episódios isolados se associam a pior desfecho neurológico no TCE grave.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "A hiperventilação profilática contínua, com PaCO2 em torno de 25 mmHg, é recomendada nas primeiras vinte e quatro horas do TCE grave.",
+                  "body": "A infusão de soluções hipotônicas previne o edema cerebral e deve ser priorizada mesmo nos pacientes que chegam hipotensos.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Evitar hipóxia e hipotensão é prioridade, pois mesmo episódios isolados se associam a pior desfecho neurológico no TCE grave.",
-                  "is_correct": true,
+                  "body": "A hiperventilação profilática contínua, com PaCO2 em torno de 25 mmHg, é recomendada nas primeiras vinte e quatro horas do TCE grave.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -2424,13 +3058,13 @@
                   "position": 1
                 },
                 {
-                  "body": "II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -2463,23 +3097,23 @@
                   "position": 1
                 },
                 {
-                  "body": "Os vômitos indicam antiemético e observação domiciliar por vinte e quatro horas, sem necessidade de exame de imagem.",
-                  "is_correct": false,
+                  "body": "Os dois episódios de vômito após trauma com perda de consciência indicam tomografia, mesmo com Glasgow 15.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "A tomografia só está indicada se a perda de consciência tiver durado mais de trinta minutos, o que não ocorreu no caso.",
+                  "body": "Os vômitos indicam antiemético e observação domiciliar por vinte e quatro horas, sem necessidade de exame de imagem.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "A indicação de tomografia depende de radiografia de crânio prévia que mostre fratura, exame que deve ser feito primeiro.",
+                  "body": "A tomografia só está indicada se a perda de consciência tiver durado mais de trinta minutos, o que não ocorreu no caso.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Os dois episódios de vômito após trauma com perda de consciência indicam tomografia, mesmo com Glasgow 15.",
-                  "is_correct": true,
+                  "body": "A indicação de tomografia depende de radiografia de crânio prévia que mostre fratura, exame que deve ser feito primeiro.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -2497,23 +3131,23 @@
               ],
               "options": [
                 {
-                  "body": "Do Glasgow total subtrai-se o número de pupilas não reativas à luz, e a escala resultante varia de 1 a 15 pontos.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "Ao Glasgow total soma-se um ponto para cada pupila reativa à luz, e a escala resultante passa a variar de 3 a 17 pontos.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "A resposta pupilar substitui a resposta verbal nos pacientes intubados, mantendo a escala entre 3 e 15 pontos.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "A versão com pupilas é reservada às crianças menores de 2 anos, nas quais a resposta verbal não pode ser avaliada.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Do Glasgow total subtrai-se o número de pupilas não reativas à luz, e a escala resultante varia de 1 a 15 pontos.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -2624,13 +3258,13 @@
                   "position": 2
                 },
                 {
-                  "body": "II, III e IV, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "II, III e IV, apenas.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -2663,13 +3297,13 @@
                   "position": 2
                 },
                 {
-                  "body": "A hipotensão deve ser atribuída a sangramento extracraniano, e a hipotensão permissiva é inadequada no paciente com TCE.",
-                  "is_correct": true,
+                  "body": "Com Glasgow 9, o FAST positivo é esperado e não altera a conduta, que deve se concentrar na proteção cerebral.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Com Glasgow 9, o FAST positivo é esperado e não altera a conduta, que deve se concentrar na proteção cerebral.",
-                  "is_correct": false,
+                  "body": "A hipotensão deve ser atribuída a sangramento extracraniano, e a hipotensão permissiva é inadequada no paciente com TCE.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -2692,13 +3326,13 @@
               ],
               "options": [
                 {
-                  "body": "O paciente deve ser orientado a acordar de hora em hora durante duas semanas, independentemente da evolução clínica.",
-                  "is_correct": false,
+                  "body": "A alta exige acompanhante responsável e orientação escrita sobre sinais de alarme, como vômitos e sonolência crescente.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "A alta exige acompanhante responsável e orientação escrita sobre sinais de alarme, como vômitos e sonolência crescente.",
-                  "is_correct": true,
+                  "body": "O paciente deve ser orientado a acordar de hora em hora durante duas semanas, independentemente da evolução clínica.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
@@ -2731,18 +3365,18 @@
               ],
               "options": [
                 {
-                  "body": "A profilaxia por cerca de sete dias reduz crises precoces no TCE grave, mas não previne a epilepsia pós-traumática tardia.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "Os anticonvulsivantes são contraindicados no TCE grave, porque rebaixam o nível de consciência e impedem a avaliação neurológica.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "A profilaxia só é indicada depois da terceira crise convulsiva, que caracteriza a epilepsia pós-traumática precoce.",
                   "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A profilaxia por cerca de sete dias reduz crises precoces no TCE grave, mas não previne a epilepsia pós-traumática tardia.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {

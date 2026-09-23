@@ -22,8 +22,8 @@
 |---|---|---|
 | F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
 | F1 — Calibração e matriz de slots | Lote-piloto autorado (Anafilaxia); calibração em provas IGEDUC de Médico pendente | 1 lote-piloto |
-| F2 — Aulas | Em andamento | 4 / 82 |
-| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 63 / 1.200 (mínimo 1.000) |
+| F2 — Aulas | Em andamento | 5 / 82 |
+| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 79 / 1.200 (mínimo 1.000) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run) | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
@@ -35,9 +35,9 @@
 | Língua Portuguesa | 10 × 1,25 | 15 | 0 / 15 | 0 / 200 |
 | História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 1 / 10 | 15 / 110 |
 | Direito Administrativo | 5 × 1,25 | 9 | 0 / 9 | 0 / 110 |
-| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 3 / 30 | 48 / 480 |
+| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 4 / 30 | 64 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 0 / 18 | 0 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **4 / 82** | **63 / 1.200** |
+| **Total** | **50 / 100 pts** | **82** | **5 / 82** | **79 / 1.200** |
 
 ## Edital — fonte e fatos
 
@@ -81,7 +81,8 @@ Administrativo — não Matemática, Informática ou Raciocínio Lógico.
 | 10 | 2026-09-23 | `3582750` | **Pesquisa de História de Exu conferida**: matriz com 33 fatos (20 confirmados em página oficial via busca, 6 em fonte secundária, 2 divergentes, 4 não confirmados, 1 corrigido). Erros na pesquisa recebida: data do título do Barão de Exu (era a data da morte), número de distritos (IBGE indica seis, com Posto da Serra), "Fazenda da Torre" (é Casa da Torre). Filtro por módulo do Perfil registrado como já em produção | Obter as páginas oficiais bloqueadas (IBGE, prefeitura, Câmara, SGB) para fechar as lacunas de geografia e economia |
 | 11 | 2026-09-23 | `7b6fa76` | **Matriz de fatos v2** com o texto oficial colado pelo responsável (IBGE Histórico e Panorama, Prefeitura, Câmara, SGB 2005): 42 fatos, 35 oficiais. Corrigidos dois ajustes indevidos da v1 — o texto oficial diz "Fazenda da Torre" e o IBGE registra **cinco** distritos até 2023 (a pesquisa recebida estava certa). Divergência nova entre oficiais: instalação em 1875 (IBGE) × 1885 (Prefeitura), fora das questões. Calibração IGEDUC (Pombos 2023, Itapissuma 2024) registrada. Cotas da disciplina redistribuídas sem mudar o total de 110 | Autorar História e Geografia de Exu a partir da matriz |
 | 12 | 2026-09-23 | `59cde3f` | **hg-03 Emancipação político-administrativa**: aula (linha do tempo oficial 1734–2023, vocabulário freguesia/termo/vila/comarca/cidade/distrito, divergências entre fontes explicadas ao aluno) + 15 questões só com fatos `CONFIRMADO_OFICIAL`; excluídos a data de instalação (1875 × 1885), dia e mês das leis de 1958 e a passagem de Canabrava a Taboca. Banco com 47 questões: 0 bloqueios; avisos estatísticos de lote pequeno; dry-run válido | Demais tópicos de História e Geografia de Exu (formação e ocupação, limites, aspectos físicos, demografia) e de Conhecimentos Profissionais; nos próximos lotes, enunciados mais longos (média do banco em 433, meta 450) e termos absolutos também em corretas quando o fato for absoluto |
-| 13 | 2026-09-23 | *este commit* | **cp-20 Sepse e Choque Séptico**: aula + 16 questões (Surviving Sepsis Campaign 2021 e Sepsis-3): definições, qSOFA como triagem, tempo do antimicrobiano (1 h × 3 h), 30 mL/kg, fluidos balanceados, noradrenalina periférica, PAM 65, vasopressina, hidrocortisona, bicarbonato, controle do foco. Banco com 63 questões: 0 bloqueios; o aviso de cópia da aula na cp-20-002 é a definição literal do Sepsis-3, mantida de propósito | Próximos tópicos de Conhecimentos Profissionais (PCR/RCP, ACLS, BLS, SCA, choque) e de História e Geografia de Exu |
+| 13 | 2026-09-23 | `2251a7f` | **cp-20 Sepse e Choque Séptico**: aula + 16 questões (Surviving Sepsis Campaign 2021 e Sepsis-3): definições, qSOFA como triagem, tempo do antimicrobiano (1 h × 3 h), 30 mL/kg, fluidos balanceados, noradrenalina periférica, PAM 65, vasopressina, hidrocortisona, bicarbonato, controle do foco. Banco com 63 questões: 0 bloqueios; o aviso de cópia da aula na cp-20-002 é a definição literal do Sepsis-3, mantida de propósito | Próximos tópicos de Conhecimentos Profissionais (PCR/RCP, ACLS, BLS, SCA, choque) e de História e Geografia de Exu |
+| 14 | 2026-09-23 | *este commit* | **cp-19 Parada Cardiorrespiratória e RCP**: aula + 16 questões (AHA/ILCOR 2020): reconhecimento simultâneo, RCP de alta qualidade (100–120/min, ≥5 cm, fração de compressão, troca a cada 2 min), retomada de compressões sem checar pulso pós-choque, adrenalina por ritmo, amiodarona/lidocaína após o 3º choque, capnografia, H's e T's, gestante, critérios de não iniciar. Disciplina chega a 64 questões. **Achado de método:** a auditoria bloqueou o lote por falta de termo absoluto em qualquer correta do bloco (13 distratores usavam "sempre/somente/nunca" contra 0 corretas) — corrigido reescrevendo 2 corretas com o mesmo termo, onde o fato realmente é absoluto (só FV/TVSP são chocáveis; bicarbonato nunca no pH ≥7,2), sem alterar o conteúdo clínico. Banco com 79 questões: 0 bloqueios; dry-run e `audit_question_bank.py` aprovados | Próximos tópicos de Conhecimentos Profissionais (ACLS, BLS, SCA, choque) e de História e Geografia de Exu |
 
 ## O simulado é 100% do cargo?
 
