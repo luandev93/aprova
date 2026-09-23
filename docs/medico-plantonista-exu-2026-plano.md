@@ -92,8 +92,15 @@ prova** e **número de tópicos** (cada tópico precisa de cobertura mínima):
   só fatos `CONFIRMADO_*` podem virar gabarito, e toda questão da disciplina
   exige conferência humana na página oficial antes de `VALIDADA`. Nenhuma
   prova anterior cobrou História de Exu; a IGEDUC cobrou "História e
-  Geografia do município" em Pombos (2023) e Itapissuma (2024), que servem de
-  calibração de formato.
+  Geografia do município" em Pombos (2023) e Itapissuma (2024). Essas provas
+  não trazem conteúdo de Exu: mostram **que tipo de fato e que fonte a banca
+  usa para qualquer município** — limite por direção, dado do IBGE cobrado
+  por faixa ("superior a 25 mil habitantes"), unidades de paisagem no
+  vocabulário dos diagnósticos do SGB/CPRM, arranjo produtivo regional e
+  fato estadual ligado ao município (Revolução de 1817). Para Exu, isso
+  aponta para IBGE (Histórico e Panorama), diagnóstico do SGB e o elo
+  Bárbara de Alencar–1817. O edital de Exu não indica material oficial para
+  a disciplina (ao contrário de Itapissuma, que publicou e-books).
 - **Saúde Pública:** mesmos temas da Saúde Pública de Trindade. A regra de 0%
   de reuso literal vale; a trava P4 compara contra todos os manifestos.
 - **Direito Administrativo:** base na Constituição, nas Leis 8.429/1992

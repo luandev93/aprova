@@ -78,7 +78,8 @@ Administrativo — não Matemática, Informática ou Raciocínio Lógico.
 | 7 | 2026-09-23 | `72cbc99` | **"O simulado é 100% do cargo?"** verificado no código: conteúdo sim (só disciplinas do curso e só tópicos `OFICIAL`), proporção sim se os pesos estiverem gravados (teste Go novo prova 10/5/5/15/15; sem pesos vira 10 por disciplina), fidelidade à prova ainda não (quantidade, tempo, nota, ordem). Achado: o app não filtra `review_status`; o builder passa a excluir `BLOQUEADA` e o build final exige `VALIDADA` (+1 teste). Especificação do "simulado oficial do cargo" no plano §9.3 | Seguir a autoria de Conhecimentos Profissionais |
 | 8 | 2026-09-23 | `a88989d` | **cp-26 Trauma Cranioencefálico**: aula de 7 mil caracteres + 16 questões (ATLS, Brain Trauma Foundation 4ª ed., Canadian CT Head Rule, NICE NG232, GCS-P, CRASH). Disciplina com 32 questões: `audit_antipadrao.py` com 0 bloqueios e 0 avisos; gabarito 6/7/6/7/6; dry-run válido | Próximos tópicos de Conhecimentos Profissionais por incidência: PCR/RCP, ACLS, BLS, SCA, sepse, choque |
 | 9 | 2026-09-23 | `b1c6b78` | **"Exu contamina Trindade?"** verificado no código: não para quem tem um só módulo (toda rota do aluno filtra por acesso e curso; nada fixo no frontend; conteúdo em arquivos próprios). Para quem tem os dois módulos: o desempenho por tópico mistura por título (a frente paralela já corrige) e "zerar progresso" apaga a conta inteira (pendente para a F3). Análise no plano §9.7 | Seguir a autoria de Conhecimentos Profissionais |
-| 10 | 2026-09-23 | *este commit* | **Pesquisa de História de Exu conferida**: matriz com 33 fatos (20 confirmados em página oficial via busca, 6 em fonte secundária, 2 divergentes, 4 não confirmados, 1 corrigido). Erros na pesquisa recebida: data do título do Barão de Exu (era a data da morte), número de distritos (IBGE indica seis, com Posto da Serra), "Fazenda da Torre" (é Casa da Torre). Filtro por módulo do Perfil registrado como já em produção | Obter as páginas oficiais bloqueadas (IBGE, prefeitura, Câmara, SGB) para fechar as lacunas de geografia e economia |
+| 10 | 2026-09-23 | `3582750` | **Pesquisa de História de Exu conferida**: matriz com 33 fatos (20 confirmados em página oficial via busca, 6 em fonte secundária, 2 divergentes, 4 não confirmados, 1 corrigido). Erros na pesquisa recebida: data do título do Barão de Exu (era a data da morte), número de distritos (IBGE indica seis, com Posto da Serra), "Fazenda da Torre" (é Casa da Torre). Filtro por módulo do Perfil registrado como já em produção | Obter as páginas oficiais bloqueadas (IBGE, prefeitura, Câmara, SGB) para fechar as lacunas de geografia e economia |
+| 11 | 2026-09-23 | *este commit* | **Matriz de fatos v2** com o texto oficial colado pelo responsável (IBGE Histórico e Panorama, Prefeitura, Câmara, SGB 2005): 42 fatos, 35 oficiais. Corrigidos dois ajustes indevidos da v1 — o texto oficial diz "Fazenda da Torre" e o IBGE registra **cinco** distritos até 2023 (a pesquisa recebida estava certa). Divergência nova entre oficiais: instalação em 1875 (IBGE) × 1885 (Prefeitura), fora das questões. Calibração IGEDUC (Pombos 2023, Itapissuma 2024) registrada. Cotas da disciplina redistribuídas sem mudar o total de 110 | Autorar História e Geografia de Exu a partir da matriz |
 
 ## O simulado é 100% do cargo?
 
@@ -158,9 +159,10 @@ cursos de Trindade; relatório reproduzível com
   `audit-answer-key-balance.mjs`, que filtram `-trindade-pe-2026-v3.json`; nenhuma
   ferramenta da frente paralela reescreve arquivos desta frente.
 - História e Geografia de Exu: base de fatos em
-  `content/medico-plantonista-exu/fontes/historia-geografia-exu-fatos.json`.
-  Lacunas atuais: aspectos econômicos (nenhum fato), físicos e sociais (um
-  cada). Não há como cumprir a cota de 11 questões nesses tópicos sem fonte;
-  a cota será reduzida se as páginas oficiais não forem obtidas.
+  `content/medico-plantonista-exu/fontes/historia-geografia-exu-fatos.json`
+  (v2, 35 fatos oficiais). Cotas redistribuídas pela disponibilidade de fonte:
+  emancipação 15, aspectos físicos 13, história e cultura 12 cada, aspectos
+  econômicos e patrimônio 7 cada (só indicadores agregados e um bem com fonte
+  oficial), demais 11. Total mantido em 110.
 - História e Geografia de Exu é a disciplina de maior risco factual: exige
   fonte primária citada em cada questão (plano §4).

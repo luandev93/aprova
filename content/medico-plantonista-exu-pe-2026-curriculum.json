@@ -266,7 +266,7 @@
           "key": "hg-01",
           "title": "História de Exu",
           "priority": "OFICIAL",
-          "target_questions": 11,
+          "target_questions": 12,
           "authoring_file": "content/medico-plantonista-exu/hg-01-historia-de-exu.json",
           "status": "PENDENTE"
         },
@@ -284,7 +284,7 @@
           "key": "hg-03",
           "title": "Emancipação político-administrativa",
           "priority": "OFICIAL",
-          "target_questions": 11,
+          "target_questions": 15,
           "authoring_file": "content/medico-plantonista-exu/hg-03-emancipacao-politico-administrativa.json",
           "status": "PENDENTE"
         },
@@ -311,7 +311,7 @@
           "key": "hg-06",
           "title": "Aspectos físicos",
           "priority": "OFICIAL",
-          "target_questions": 11,
+          "target_questions": 13,
           "authoring_file": "content/medico-plantonista-exu/hg-06-aspectos-fisicos.json",
           "status": "PENDENTE"
         },
@@ -320,7 +320,7 @@
           "key": "hg-07",
           "title": "Aspectos econômicos",
           "priority": "OFICIAL",
-          "target_questions": 11,
+          "target_questions": 7,
           "authoring_file": "content/medico-plantonista-exu/hg-07-aspectos-economicos.json",
           "status": "PENDENTE"
         },
@@ -338,7 +338,7 @@
           "key": "hg-09",
           "title": "Patrimônio histórico, cultural e turístico",
           "priority": "OFICIAL",
-          "target_questions": 11,
+          "target_questions": 7,
           "authoring_file": "content/medico-plantonista-exu/hg-09-patrimonio-historico-cultural-e-turistico.json",
           "status": "PENDENTE"
         },
@@ -347,12 +347,13 @@
           "key": "hg-10",
           "title": "Cultura, tradições e identidade local",
           "priority": "OFICIAL",
-          "target_questions": 11,
+          "target_questions": 12,
           "authoring_file": "content/medico-plantonista-exu/hg-10-cultura-tradicoes-e-identidade-local.json",
           "status": "PENDENTE"
         }
       ],
-      "target_questions": 110
+      "target_questions": 110,
+      "source_facts": "content/medico-plantonista-exu/fontes/historia-geografia-exu-fatos.json"
     },
     {
       "position": 3,
