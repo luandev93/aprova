@@ -63,31 +63,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Alinhamento à esquerda.",
+            "body": "Quebra de página.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Alinhamento centralizado.",
-            "is_correct": true
+            "body": "Alinhamento à esquerda.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Recuo de primeira linha.",
-            "is_correct": false
+            "body": "Alinhamento centralizado.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Justificação.",
+            "body": "Recuo de primeira linha.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Quebra de página.",
+            "body": "Justificação.",
             "is_correct": false
           }
         ],
@@ -120,14 +120,14 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Comentários.",
+            "body": "Contagem de Palavras.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Contagem de Palavras.",
-            "is_correct": false
+            "body": "Margens.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -138,8 +138,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Margens.",
-            "is_correct": true
+            "body": "Comentários.",
+            "is_correct": false
           }
         ],
         "explanation": "Margens definem a distância entre o conteúdo e as bordas da página. As demais opções não alteram a área útil da página.",
@@ -177,14 +177,14 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Cabeçalho.",
-            "is_correct": true
+            "body": "Legenda.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Legenda.",
-            "is_correct": false
+            "body": "Cabeçalho.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -222,25 +222,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Inserir uma quebra de página após cada linha.",
+            "body": "Adicionar comentários entre as linhas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Aumentar o zoom de exibição.",
+            "body": "Converter o texto em imagem.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Converter o texto em imagem.",
+            "body": "Inserir uma quebra de página após cada linha.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Adicionar comentários entre as linhas.",
+            "body": "Aumentar o zoom de exibição.",
             "is_correct": false
           }
         ],
@@ -267,14 +267,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "duplicar as linhas vazias manualmente.",
+            "body": "usar Localizar e Substituir para inserir espaços em todas as palavras.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o espaçamento Antes/Depois do parágrafo.",
-            "is_correct": true
+            "body": "aumentar o zoom.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -285,14 +285,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "aumentar o zoom.",
+            "body": "duplicar as linhas vazias manualmente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar Localizar e Substituir para inserir espaços em todas as palavras.",
-            "is_correct": false
+            "body": "alterar o espaçamento Antes/Depois do parágrafo.",
+            "is_correct": true
           }
         ],
         "explanation": "As opções Antes e Depois do parágrafo controlam o espaçamento entre blocos de texto sem recorrer a parágrafos vazios.",
@@ -318,31 +318,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Editar manualmente cada título e confiar em inspeção visual.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "Aplicar um Estilo aos títulos e modificar a definição desse Estilo.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "Transformar os títulos em comentários.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "Transformar os títulos em comentários.",
+            "body": "Usar somente zoom.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Salvar cada título em um arquivo separado.",
+            "body": "Editar manualmente cada título e confiar em inspeção visual.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Usar somente zoom.",
+            "body": "Salvar cada título em um arquivo separado.",
             "is_correct": false
           }
         ],
@@ -369,31 +369,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Lista numerada.",
-            "is_correct": true
+            "body": "Marca d’água.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Lista com marcadores sem ordem.",
+            "body": "Tabela de conteúdo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Marca d’água.",
+            "body": "Lista com marcadores sem ordem.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Cabeçalho.",
-            "is_correct": false
+            "body": "Lista numerada.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Tabela de conteúdo.",
+            "body": "Cabeçalho.",
             "is_correct": false
           }
         ],
@@ -426,25 +426,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas I está correta.",
-            "is_correct": false
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas II e III estão corretas.",
+            "body": "I, II e III estão corretas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Apenas I e II estão corretas.",
-            "is_correct": true
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           }
         ],
@@ -471,32 +471,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Salvar a capa como planilha.",
+            "body": "Ocultar o texto com cor branca.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Transformar a capa em comentário.",
-            "is_correct": false
+            "body": "Primeira Página Diferente nas opções de cabeçalho/rodapé.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Apagar manualmente o cabeçalho da capa após cada edição.",
+            "body": "Transformar a capa em comentário.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Ocultar o texto com cor branca.",
+            "body": "Salvar a capa como planilha.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Primeira Página Diferente nas opções de cabeçalho/rodapé.",
-            "is_correct": true
+            "body": "Apagar manualmente o cabeçalho da capa após cada edição.",
+            "is_correct": false
           }
         ],
         "explanation": "A opção Primeira Página Diferente permite tratar o cabeçalho/rodapé da primeira página separadamente, evitando soluções manuais frágeis.",
@@ -534,13 +534,13 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Área de Transferência + Quebra de Página + Histórico.",
+            "body": "Marca d’água + Anexo + Cco.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Marca d’água + Anexo + Cco.",
+            "body": "Área de Transferência + Quebra de Página + Histórico.",
             "is_correct": false
           },
           {
@@ -575,25 +575,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Inserir quebra de seção.",
+            "body": "Aumentar a margem esquerda do documento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Aumentar a margem esquerda do documento.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "Aplicar negrito ao texto selecionado.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "Alterar o espaçamento antes do parágrafo.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "Alterar o espaçamento antes do parágrafo.",
+            "body": "Inserir quebra de seção.",
             "is_correct": false
           },
           {
@@ -626,7 +626,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Manter a edição manual e aumentar o zoom para comparar.",
+            "body": "Usar apenas espaços e tabulações para igualar a aparência.",
             "is_correct": false
           },
           {
@@ -638,20 +638,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Substituir os títulos por imagens.",
+            "body": "Manter a edição manual e aumentar o zoom para comparar.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Associar os títulos a um mesmo Estilo e ajustar o estilo quando necessário.",
-            "is_correct": true
+            "body": "Substituir os títulos por imagens.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Usar apenas espaços e tabulações para igualar a aparência.",
-            "is_correct": false
+            "body": "Associar os títulos a um mesmo Estilo e ajustar o estilo quando necessário.",
+            "is_correct": true
           }
         ],
         "explanation": "Estilos reduzem variações acidentais e permitem manutenção centralizada. Espaços/tabulações e formatação manual tendem a aumentar inconsistências.",
