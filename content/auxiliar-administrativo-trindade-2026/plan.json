@@ -11,7 +11,7 @@
     ],
     "scope": "Edital oficial reconferido na versão atualizada de 17/09/2026; matriz de 59 tópicos preservada. Corpus IGEDUC de calibração: 13 cadernos administrativos, 800 questões e 13 gabaritos."
   },
-  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_POR_240_INF_180_CP_480_DA_168_DE_300",
+  "status": "FASE_1_CONCLUIDA_FASE_2_EM_ANDAMENTO_FASE_3_CALIBRACAO_50_FASE_4_PRODUCAO_BRUTA_COMPLETA_1200_TOPICAS",
   "minimum_validated_questions": 1000,
   "production_target": 1200,
   "subjects": [
@@ -756,8 +756,8 @@
         {
           "key": "AUX-DA-09",
           "official_title": "Poderes administrativos (hierárquico, disciplinar, regulamentar e de polícia)",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "22_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 22,
           "official_evidence_refs": [
@@ -765,13 +765,15 @@
             "AESGA Garanhuns/PE 2025 Q21",
             "Araripina/PE 2024 Q13/Q19/Q24",
             "Tuparetama/PE 2024 Q66-Q69"
-          ]
+          ],
+          "produced_questions": 22,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-10",
           "official_title": "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência)",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "24_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 24,
           "official_evidence_refs": [
@@ -781,63 +783,75 @@
             "Calumbi/PE 2025 Q40",
             "Araripina/PE 2024 Q20",
             "Tuparetama/PE 2024 Q25-Q28"
-          ]
+          ],
+          "produced_questions": 24,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-11",
           "official_title": "Prescrição e decadência no Direito Administrativo",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "17_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 17,
           "official_evidence_refs": [
             "Câmara de Araripina/PE — Analista Jurídico 2024 Q47"
-          ]
+          ],
+          "produced_questions": 17,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-12",
           "official_title": "Responsabilidade civil do Estado",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "18_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 18,
           "official_evidence_refs": [
             "Câmara de Bezerros/PE — Analista Jurídico 2025 Q24",
             "Câmara de Araripina/PE — Analista Jurídico 2024 Q13"
-          ]
+          ],
+          "produced_questions": 18,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-13",
           "official_title": "Sanções administrativas e processo sancionador",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "17_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 17,
           "official_evidence_refs": [
             "AESGA Garanhuns/PE 2025 Q36"
-          ]
+          ],
+          "produced_questions": 17,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-14",
           "official_title": "Tribunal de Contas: competências e natureza jurídica",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "14_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 14,
           "official_evidence_refs": [
             "Câmara de Bezerros/PE — Técnico de Controle Interno 2025 Q9"
-          ]
+          ],
+          "produced_questions": 14,
+          "globally_validated_questions": 0
         },
         {
           "key": "AUX-DA-15",
           "official_title": "Processo administrativo (Lei nº 9.784/1999)",
-          "lesson_status": "PENDENTE",
-          "question_status": "PENDENTE",
+          "lesson_status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+          "question_status": "20_PENDENTES",
           "official_evidence_status": "DOCUMENTADA_IGEDUC",
           "planned_questions": 20,
           "official_evidence_refs": [
             "Pão de Açúcar/AL 2026 Q43/Q52/Q55/Q58"
-          ]
+          ],
+          "produced_questions": 20,
+          "globally_validated_questions": 0
         }
       ]
     }
@@ -862,8 +876,8 @@
     "documentary_phase_status": "CONCLUIDA",
     "direct_igeduc_topic_evidence": 58,
     "adjacent_igeduc_topic_evidence": 1,
-    "total_questions_produced": 1118,
-    "course_staging_questions_produced": 1068,
+    "total_questions_produced": 1250,
+    "course_staging_questions_produced": 1200,
     "locally_audited_topic_lessons": 3,
     "portuguese_planned_questions": 240,
     "portuguese_questions_produced": 240,
@@ -872,7 +886,7 @@
     "informatics_planned_questions": 180,
     "informatics_questions_produced": 180,
     "informatics_topics_with_lesson": 15,
-    "total_topics_with_lesson_draft": 52,
+    "total_topics_with_lesson_draft": 59,
     "senior_editorial_gate_status": "ATIVO",
     "senior_gate_new_informatics_topics_structurally_audited": 3,
     "informatics_topics_structurally_complete": 15,
@@ -907,8 +921,8 @@
     },
     "professional_exact_duplicate_statements_across_completed_topics": 0,
     "professional_topics_structurally_complete": 20,
-    "answer_order_randomized_questions": 1118,
-    "answer_order_randomized_topical_questions": 1068,
+    "answer_order_randomized_questions": 1250,
+    "answer_order_randomized_topical_questions": 1200,
     "answer_order_randomized_calibration_questions": 50,
     "answer_position_explicit_references_remaining": 0,
     "answer_sequence_policy": "BALANCED_MARGINAL_RANDOM_ORDER_WITH_ANTI_PATTERN_AUDIT",
@@ -954,26 +968,52 @@
         "adjacent_repeat_rate": 0.159,
         "perfect_five_rate": 0.042,
         "transition_kinds": 25
+      },
+      "direito_administrativo": {
+        "n": 300,
+        "distribution": {
+          "A": 64,
+          "B": 64,
+          "C": 60,
+          "D": 57,
+          "E": 55
+        },
+        "max_streak": 3,
+        "adjacent_repeat_rate": 0.157,
+        "perfect_five_rate": 0.067,
+        "transition_kinds": 25
       }
     },
     "administrative_law_planned_questions": 300,
-    "administrative_law_questions_produced": 168,
-    "administrative_law_topics_with_lesson": 8,
-    "administrative_law_topics_structurally_complete": 8,
-    "senior_gate_administrative_law_questions_structurally_audited": 168,
+    "administrative_law_questions_produced": 300,
+    "administrative_law_topics_with_lesson": 15,
+    "administrative_law_topics_structurally_complete": 15,
+    "senior_gate_administrative_law_questions_structurally_audited": 300,
     "administrative_law_answer_distribution": {
-      "A": 35,
-      "B": 35,
-      "C": 34,
-      "D": 32,
-      "E": 32
+      "A": 64,
+      "B": 64,
+      "C": 60,
+      "D": 57,
+      "E": 55
     },
     "administrative_law_difficulty_distribution": {
-      "FACIL": 50,
-      "MEDIO": 64,
-      "DIFICIL": 54
+      "FACIL": 89,
+      "MEDIO": 113,
+      "DIFICIL": 98
     },
-    "administrative_law_exact_duplicate_statements_across_completed_topics": 0
+    "administrative_law_exact_duplicate_statements_across_completed_topics": 0,
+    "total_topics_structurally_complete": 59,
+    "administrative_law_answer_sequence_metrics": {
+      "max_streak": 3,
+      "adjacent_repeat_rate": 0.157,
+      "perfect_five_rate": 0.067,
+      "transition_kinds": 25,
+      "lag_match_min": 0.141,
+      "lag_match_max": 0.199
+    },
+    "raw_topic_question_target": 1200,
+    "raw_topic_question_target_reached": true,
+    "raw_topic_lessons_target_reached": true
   },
   "allocation_basis": {
     "version": "v1",
