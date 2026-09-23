@@ -86,7 +86,7 @@
             "is_correct": false
           }
         ],
-        "explanation": "Backup completo registra todo o conjunto selecionado. A alternativa B descreve incremental; C descreve diferencial. Atalho ou mera sincronização não equivalem a uma cópia completa para recuperação.",
+        "explanation": "Backup completo registra todo o conjunto selecionado. Um distrator descreve backup incremental e outro descreve diferencial; atalho ou mera sincronização não equivalem a uma cópia completa para recuperação.",
         "topic_tags": [
           "Backup de dados"
         ],
@@ -238,7 +238,7 @@
             "is_correct": false
           }
         ],
-        "explanation": "Cada incremental contém mudanças desde o backup imediatamente anterior. Para restaurar até quarta, é necessário o full de base e todos os incrementais subsequentes em ordem. A alternativa B confundiria incremental com diferencial.",
+        "explanation": "Cada incremental contém mudanças desde o backup imediatamente anterior. Para restaurar até quarta-feira, é necessário o backup completo de base e todos os incrementais subsequentes em ordem; um dos distratores confunde incremental com diferencial.",
         "topic_tags": [
           "Backup de dados"
         ],
