@@ -75,27 +75,32 @@
           {
             "position": 1,
             "body": "A equipe de apoio, com três servidores, revisaram os cadastros antes do envio.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A equipe de apoio revisou os cadastros antes do envio.",
-            "is_correct": true
+            "body": "A equipe de apoio e a chefia revisou os cadastros antes do envio.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O grupo responsável pelas conferências revisaram os cadastros antes do envio.",
-            "is_correct": false
+            "body": "A relação de servidores responsáveis revisaram os cadastros antes do envio.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A equipe de apoio e a chefia revisou os cadastros antes do envio.",
-            "is_correct": false
+            "body": "A equipe de apoio revisou os cadastros antes do envio.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "A relação de servidores responsáveis revisaram os cadastros antes do envio.",
-            "is_correct": false
+            "body": "O grupo responsável pelas conferências revisaram os cadastros antes do envio.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Em B, o núcleo singular “equipe” determina “revisou”. Em A, C e E, os termos plurais próximos não mudam o núcleo singular; em D, há sujeito composto (“equipe e chefia”), que pede verbo no plural.",
@@ -157,27 +162,32 @@
           {
             "position": 1,
             "body": "A planilha e o relatório foi atualizados.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A planilha e o relatório fora atualizados.",
-            "is_correct": false
+            "body": "A planilha e o relatório é atualizados.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "A planilha e o relatório será atualizados.",
-            "is_correct": false
+            "body": "A planilha e o relatório foram atualizados.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A planilha e o relatório foram atualizados.",
-            "is_correct": true
+            "body": "A planilha e o relatório fora atualizados.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "A planilha e o relatório é atualizados.",
-            "is_correct": false
+            "body": "A planilha e o relatório será atualizados.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O sujeito composto “a planilha e o relatório” exige verbo no plural: “foram”.",
@@ -197,28 +207,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Houveram três solicitações urgentes.",
-            "is_correct": false
+            "body": "Hão três solicitações urgentes.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Haviam três solicitações urgentes.",
-            "is_correct": false
+            "body": "Havia três solicitações urgentes.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Hão três solicitações urgentes.",
-            "is_correct": false
+            "body": "Houveram de existir três solicitações urgentes.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Houveram de existir três solicitações urgentes.",
-            "is_correct": false
+            "body": "Houveram três solicitações urgentes.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Havia três solicitações urgentes.",
-            "is_correct": true
+            "body": "Haviam três solicitações urgentes.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Com sentido de “existir”, “haver” é impessoal e permanece na 3ª pessoa do singular: “havia”.",
@@ -239,27 +254,32 @@
           {
             "position": 1,
             "body": "Faz dois meses que o sistema foi atualizado.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "Fazem dois meses que o sistema foi atualizado.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Fizeram dois meses que o sistema foi atualizado.",
-            "is_correct": false
+            "body": "Faziam dois meses que o sistema foi atualizado.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Faziam dois meses que o sistema foi atualizado.",
-            "is_correct": false
+            "body": "Farão dois meses que o sistema foi atualizado.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Farão dois meses que o sistema foi atualizado.",
-            "is_correct": false
+            "body": "Fizeram dois meses que o sistema foi atualizado.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Quando indica tempo decorrido, “fazer” é impessoal e fica no singular: “faz dois meses”.",
@@ -279,28 +299,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Existe pendências no cadastro.",
-            "is_correct": false
+            "body": "Existia pendências no cadastro.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Existem pendências no cadastro.",
-            "is_correct": true
+            "body": "Existe pendências no cadastro.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Existia pendências no cadastro.",
-            "is_correct": false
+            "body": "Existiu pendências no cadastro.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "Existirá pendências no cadastro.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Existiu pendências no cadastro.",
-            "is_correct": false
+            "body": "Existem pendências no cadastro.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "Diferentemente de “haver” impessoal, o verbo “existir” concorda com o sujeito: “pendências” → “existem”.",
@@ -320,28 +345,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O gerente, acompanhado dos auxiliares, participaram da reunião.",
-            "is_correct": false
+            "body": "O gerente e os auxiliares participaram da reunião.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O gerente e a equipe de apoio participou da reunião.",
-            "is_correct": false
+            "body": "A presença do gerente e dos auxiliares foram registrada em ata.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O gerente e os auxiliares participaram da reunião.",
-            "is_correct": true
+            "body": "O gerente, acompanhado dos auxiliares, participaram da reunião.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A presença do gerente e dos auxiliares foram registrada em ata.",
-            "is_correct": false
+            "body": "O gerente e a equipe de apoio participou da reunião.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "O comparecimento do gerente e dos auxiliares foram confirmados pela secretaria.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Em C, “o gerente e os auxiliares” formam sujeito composto e exigem “participaram”. Em A, o núcleo é apenas “gerente”; em D e E, os núcleos “presença” e “comparecimento” são singulares apesar dos complementos plurais.",
@@ -361,28 +391,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Fui eu que registrou a ocorrência.",
-            "is_correct": false
+            "body": "Fui eu que registrei a ocorrência.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "Fomos nós que registrou a ocorrência.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Foi eles que registraram a ocorrência.",
-            "is_correct": false
+            "body": "Foste tu que registrou a ocorrência.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Fui eu que registrei a ocorrência.",
-            "is_correct": true
+            "body": "Fui eu que registrou a ocorrência.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Foste tu que registrou a ocorrência.",
-            "is_correct": false
+            "body": "Foi eles que registraram a ocorrência.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Com o relativo “que”, o verbo concorda normalmente com o antecedente: “eu que registrei”.",
@@ -402,28 +437,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Mais de um servidor entregaram o relatório.",
-            "is_correct": false
+            "body": "Mais de um servidor entregariam o relatório.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Mais de um servidor entregariam o relatório.",
-            "is_correct": false
+            "body": "Mais de um servidor entregues o relatório.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Mais de um servidor entregarem o relatório.",
-            "is_correct": false
+            "body": "Mais de um servidor entregou o relatório.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Mais de um servidor entregues o relatório.",
-            "is_correct": false
+            "body": "Mais de um servidor entregaram o relatório.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Mais de um servidor entregou o relatório.",
-            "is_correct": true
+            "body": "Mais de um servidor entregarem o relatório.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Com a expressão “mais de um”, a concordância regular é no singular: “mais de um servidor entregou”.",
@@ -443,28 +483,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Deve haver documentos pendentes no arquivo.",
-            "is_correct": true
+            "body": "Devem haverem documentos pendentes no arquivo.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Devem haver documentos pendentes no arquivo.",
-            "is_correct": false
+            "body": "Deve haver documentos pendentes no arquivo.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Devem haverem documentos pendentes no arquivo.",
-            "is_correct": false
+            "body": "Devem existirem documentos pendentes no arquivo.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Deve haverem documentos pendentes no arquivo.",
-            "is_correct": false
+            "body": "Devem haver documentos pendentes no arquivo.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Devem existirem documentos pendentes no arquivo.",
-            "is_correct": false
+            "body": "Deve haverem documentos pendentes no arquivo.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Na locução com “haver” impessoal, a impessoalidade alcança o auxiliar: “deve haver”.",
@@ -484,28 +529,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Fazem dez dias que o atendimento mudou de sala.",
-            "is_correct": false
+            "body": "Fizeram dez dias que o atendimento mudou de sala.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Deve fazer dez dias que o atendimento mudou de sala.",
-            "is_correct": true
+            "body": "Fazem dez dias que o atendimento mudou de sala.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Devem fazer dez dias que o atendimento mudou de sala.",
-            "is_correct": false
+            "body": "Faziam dez dias que o atendimento mudou de sala.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Fizeram dez dias que o atendimento mudou de sala.",
-            "is_correct": false
+            "body": "Deve fazer dez dias que o atendimento mudou de sala.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Faziam dez dias que o atendimento mudou de sala.",
-            "is_correct": false
+            "body": "Devem fazer dez dias que o atendimento mudou de sala.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Fazer” indicando tempo é impessoal; em locução verbal, o auxiliar também fica no singular: “deve fazer”.",
@@ -526,27 +576,32 @@
           {
             "position": 1,
             "body": "A relação de documentos foram atualizada.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A relação de documentos foram atualizadas.",
-            "is_correct": false
+            "body": "A relação de documentos foi atualizada.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "A relação de documentos foi atualizada.",
-            "is_correct": true
+            "body": "A relação de documentos foram atualizadas.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A relação de documentos foram atualizado.",
-            "is_correct": false
+            "body": "A relação de documentos foi atualizados.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "A relação de documentos foi atualizados.",
-            "is_correct": false
+            "body": "A relação de documentos foram atualizado.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O núcleo é “relação”, singular: “a relação ... foi atualizada”.",
@@ -566,28 +621,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Arquivou-se os processos concluídos.",
-            "is_correct": false
+            "body": "Arquivou-se as pastas concluídas.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Arquivaram-se o processo concluído.",
-            "is_correct": false
+            "body": "Arquivaram-se processo concluído.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Arquivou-se as pastas concluídas.",
-            "is_correct": false
+            "body": "Arquivaram-se os processos concluídos.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Arquivaram-se os processos concluídos.",
-            "is_correct": true
+            "body": "Arquivou-se os processos concluídos.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Arquivaram-se processo concluído.",
-            "is_correct": false
+            "body": "Arquivaram-se o processo concluído.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Em “arquivaram-se os processos”, o “se” é pronome apassivador; “os processos” é sujeito paciente plural, e o verbo concorda com ele.",
@@ -608,27 +668,32 @@
           {
             "position": 1,
             "body": "Precisam-se de servidores para o atendimento.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Precisam-se servidores para o atendimento.",
-            "is_correct": false
+            "body": "Precisa-se de servidores para o atendimento.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Precisa-se servidores para o atendimento.",
-            "is_correct": false
+            "body": "Precisam de-se servidores para o atendimento.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Precisam de-se servidores para o atendimento.",
-            "is_correct": false
+            "body": "Precisam-se servidores para o atendimento.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Precisa-se de servidores para o atendimento.",
-            "is_correct": true
+            "body": "Precisa-se servidores para o atendimento.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Com verbo transitivo indireto (“precisar de”) e “se” indeterminador do sujeito, o verbo fica na 3ª pessoa do singular: “precisa-se de”.",
@@ -690,27 +755,32 @@
           {
             "position": 1,
             "body": "Cada um dos setores apresentaram sua demanda.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Cada um dos setores apresentou sua demanda.",
-            "is_correct": true
+            "body": "Cada um dos setores apresentastes sua demanda.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Cada um dos setores apresentastes sua demanda.",
-            "is_correct": false
+            "body": "Cada um dos setores apresentarão sua demanda.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "Cada um dos setores apresentaram suas demanda.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Cada um dos setores apresentarão sua demanda.",
-            "is_correct": false
+            "body": "Cada um dos setores apresentou sua demanda.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "O núcleo da expressão é “cada um”, singular: “apresentou”.",
@@ -730,28 +800,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Nenhum dos arquivos foram localizado.",
-            "is_correct": false
+            "body": "Nenhum dos arquivos foram localizada.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Nenhum dos arquivos foram localizados.",
-            "is_correct": false
+            "body": "Nenhum dos arquivos foi localizado.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Nenhum dos arquivos foi localizado.",
-            "is_correct": true
+            "body": "Nenhum dos arquivos foi localizados.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Nenhum dos arquivos foram localizada.",
-            "is_correct": false
+            "body": "Nenhum dos arquivos foram localizados.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Nenhum dos arquivos foi localizados.",
-            "is_correct": false
+            "body": "Nenhum dos arquivos foram localizado.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O pronome “nenhum” é núcleo singular do sujeito: “nenhum ... foi localizado”.",
@@ -771,28 +846,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Bateu dez horas no relógio da recepção.",
-            "is_correct": false
+            "body": "Baterá dez horas no relógio da recepção.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Batia dez horas no relógio da recepção.",
-            "is_correct": false
+            "body": "Bate dez horas no relógio da recepção ontem.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Baterá dez horas no relógio da recepção.",
-            "is_correct": false
+            "body": "Batia dez horas no relógio da recepção.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "Bateram dez horas no relógio da recepção.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Bate dez horas no relógio da recepção ontem.",
-            "is_correct": false
+            "body": "Bateu dez horas no relógio da recepção.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Quando “bater” indica as horas, concorda com o número de horas: “bateram dez horas”.",
@@ -853,28 +933,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Ela é uma das servidoras que mais contribuem para a organização do arquivo.",
-            "is_correct": true
+            "body": "Ela é uma das servidoras que mais contribuirá ontem para a organização do arquivo.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Ela é uma das servidoras que mais contribui para a organização do arquivo.",
-            "is_correct": false
+            "body": "Ela é uma das servidoras que mais contribuis para a organização do arquivo.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Ela é uma das servidoras que mais contribuis para a organização do arquivo.",
-            "is_correct": false
+            "body": "Ela é uma das servidoras que mais contribuí para a organização do arquivo.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Ela é uma das servidoras que mais contribuí para a organização do arquivo.",
-            "is_correct": false
+            "body": "Ela é uma das servidoras que mais contribuem para a organização do arquivo.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Ela é uma das servidoras que mais contribuirá ontem para a organização do arquivo.",
-            "is_correct": false
+            "body": "Ela é uma das servidoras que mais contribui para a organização do arquivo.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Na construção “uma das servidoras que...”, o relativo “que” retoma “servidoras”; por isso, o verbo vai ao plural: “contribuem”.",
@@ -895,27 +980,32 @@
           {
             "position": 1,
             "body": "Fui eu quem autorizaram a liberação do documento.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Fui eu quem autorizou a liberação do documento.",
-            "is_correct": true
+            "body": "Fui eu quem autorizamos a liberação do documento.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Fui eu quem autorizamos a liberação do documento.",
-            "is_correct": false
+            "body": "Fui eu quem autorizastes a liberação do documento.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Fui eu quem autorizaste a liberação do documento.",
-            "is_correct": false
+            "body": "Fui eu quem autorizou a liberação do documento.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Fui eu quem autorizastes a liberação do documento.",
-            "is_correct": false
+            "body": "Fui eu quem autorizaste a liberação do documento.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Com o pronome relativo “quem”, é plenamente aceita a concordância na 3ª pessoa do singular: “quem autorizou”.",
@@ -936,27 +1026,32 @@
           {
             "position": 1,
             "body": "Os Estados Unidos mantém relações diplomáticas.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Os Estados Unidos manteve relações diplomáticas.",
-            "is_correct": false
+            "body": "Os Estados Unidos manterá relações diplomáticas.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "Os Estados Unidos mantêm relações diplomáticas.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "Os Estados Unidos mantinha relações diplomáticas.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Os Estados Unidos manterá relações diplomáticas.",
-            "is_correct": false
+            "body": "Os Estados Unidos manteve relações diplomáticas.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Com nome próprio plural precedido de artigo plural, o verbo vai ao plural: “Os Estados Unidos mantêm”.",
@@ -977,27 +1072,32 @@
           {
             "position": 1,
             "body": "Um ou outro servidor apresentaram a justificativa.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Um ou outro servidor apresentaram as justificativas.",
-            "is_correct": false
+            "body": "Um ou outro servidor apresentou a justificativa.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Um ou outro servidor apresentaria as justificativas ontem.",
-            "is_correct": false
+            "body": "Um ou outro servidor apresentastes a justificativa.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Um ou outro servidor apresentou a justificativa.",
-            "is_correct": true
+            "body": "Um ou outro servidor apresentaram as justificativas.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Um ou outro servidor apresentastes a justificativa.",
-            "is_correct": false
+            "body": "Um ou outro servidor apresentaria as justificativas ontem.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Na expressão “um ou outro”, a concordância regular é no singular: “apresentou”.",
@@ -1017,28 +1117,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Não só o relatório, mas também as planilhas foi revisado.",
-            "is_correct": false
+            "body": "Não só o relatório, mas também as planilhas foram revisados.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Não só o relatório, mas também as planilhas foi revisadas.",
-            "is_correct": false
+            "body": "Não só o relatório, mas também as planilhas fora revisado.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "Não só o relatório, mas também as planilhas foi revisados.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Não só o relatório, mas também as planilhas fora revisado.",
-            "is_correct": false
+            "body": "Não só o relatório, mas também as planilhas foi revisado.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Não só o relatório, mas também as planilhas foram revisados.",
-            "is_correct": true
+            "body": "Não só o relatório, mas também as planilhas foi revisadas.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A correlação aditiva forma sujeito composto; o verbo vai ao plural. Como há substantivos de gêneros diferentes, o predicativo fica no masculino plural: “foram revisados”.",
@@ -1058,28 +1163,33 @@
         "options": [
           {
             "position": 1,
-            "body": "São duas horas e trinta minutos.",
-            "is_correct": true
+            "body": "São duas hora e trinta minutos.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "É duas horas e trinta minutos.",
-            "is_correct": false
+            "body": "É duas hora e trinta minuto.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "São duas hora e trinta minutos.",
-            "is_correct": false
+            "body": "É duas horas e trinta minutos.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "É duas hora e trinta minuto.",
-            "is_correct": false
+            "body": "São dois horas e trinta minutos.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "São dois horas e trinta minutos.",
-            "is_correct": false
+            "body": "São duas horas e trinta minutos.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "Na indicação de horas, o verbo “ser” concorda com o numeral: “são duas horas”.",
@@ -1099,28 +1209,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Quais de nós ficará responsáveis pelo protocolo?",
-            "is_correct": false
+            "body": "Quais de nós ficaremos responsável pelo protocolo?",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Quais de nós ficarão responsáveis pelo protocolo?",
-            "is_correct": true
+            "body": "Quais de nós ficará responsáveis pelo protocolo?",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Quais de nós ficará responsável pelo protocolo?",
-            "is_correct": false
+            "body": "Quais de nós ficarão responsáveis pelo protocolo?",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Quais de nós ficastes responsáveis pelo protocolo?",
-            "is_correct": false
+            "body": "Quais de nós ficará responsável pelo protocolo?",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Quais de nós ficaremos responsável pelo protocolo?",
-            "is_correct": false
+            "body": "Quais de nós ficastes responsáveis pelo protocolo?",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Com “quais de nós”, o verbo pode ir para a 3ª pessoa do plural, concordando com “quais”: “ficarão”.",
@@ -1140,28 +1255,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Cerca de vinte processos foi concluído ontem.",
-            "is_correct": false
+            "body": "Cerca de vinte processos foi concluídos ontem.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Cerca de vinte processos foi concluídos ontem.",
-            "is_correct": false
+            "body": "Cerca de vinte processos foram concluído ontem.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Cerca de vinte processos foram concluídos ontem.",
-            "is_correct": true
+            "body": "Cerca de vinte processo foram concluídos ontem.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Cerca de vinte processos foram concluído ontem.",
-            "is_correct": false
+            "body": "Cerca de vinte processos foi concluído ontem.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Cerca de vinte processo foram concluídos ontem.",
-            "is_correct": false
+            "body": "Cerca de vinte processos foram concluídos ontem.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "Com expressão aproximativa seguida de numeral plural, o verbo concorda com o substantivo plural: “cerca de vinte processos foram concluídos”.",
