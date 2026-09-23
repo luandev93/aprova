@@ -15,10 +15,11 @@
 | sp-04 — Estratégia Saúde da Família | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-05 — Humanização da Assistência em Saúde | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-06 — Lei nº 8.080/1990 | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
-| sp-07 — Lei nº 8.142/1990 | 17 | — | — | PRÓXIMO |
-| sp-08 a sp-18 | 183 | — | — | PENDENTE |
+| sp-07 — Lei nº 8.142/1990 | 17 | 5 fácil / 7 média / 5 difícil | 12 padrão / 5 multi-item | CONCLUÍDO — autoria PENDENTE de revisão global |
+| sp-08 — Lei nº 13.146/2015 (LBI) | 16 | — | — | PRÓXIMO |
+| sp-09 a sp-18 | 167 | — | — | PENDENTE |
 
-**Progresso desta frente:** 100 / 300 questões (33,3%); 6 / 18 aulas.
+**Progresso desta frente:** 117 / 300 questões (39,0%); 7 / 18 aulas.
 
 ## Registro de commits
 
@@ -95,6 +96,18 @@
 - Delimitação: `sp-06` cobra literalidade/aplicação da Lei Orgânica; `sp-15` ficará para arquitetura sistêmica do SUS.
 - Nenhum arquivo fora do escopo paralelo foi alterado.
 
+### 2026-09-23 — sp-07 Lei nº 8.142/1990 — este commit
+
+- Criado `content/medico-plantonista-exu/sp-07-lei-no-8-142-1990.json`.
+- Aula sistematiza os arts. 1º a 5º: Conferência/Conselho, CONASS/CONASEMS, paridade, regimento, alocações do FNS, repasse regular e automático, regra literal dos 70%, consórcios e os seis requisitos do art. 4º.
+- 17 questões originais `PENDENTE`: **5 FACIL / 7 MEDIO / 5 DIFICIL**; **12 padrao / 5 multi_item**.
+- Fontes: Lei nº 8.142/1990 (texto oficial Câmara/Planalto), Lei nº 8.080/1990, LC nº 141/2012 e informações atuais do FNS sobre transferências fundo a fundo.
+- Atualidade: a aula separa a literalidade ainda vigente da Lei nº 8.142 da operacionalização contemporânea do financiamento, hoje também organizada por normas posteriores e blocos de manutenção/estruturação.
+- Delimitação interna: `sp-02` ficou com controle social conceitual/aplicado; `sp-07` concentra leitura legal, relações entre artigos e transferências.
+- Anti-reuso: comparação por shingles contra bancos de Lei 8.142, Controle Social e expansões correlatas; **0 duplicatas exatas e 0 quase-duplicatas ≥ 0,80**; maior similaridade 6.9%.
+- Gate local aprovado: 17 IDs, 4 distratores, referências, 5/7/5, multi-itens em linhas próprias, zero vazamento de letra e zero frase-muleta.
+- Nenhum arquivo compartilhado, import, migration ou produção foi alterado.
+
 ## Próximo passo
 
-Autorar `sp-07 — Lei nº 8.142/1990 (Participação da Comunidade e Transferências Intergovernamentais)` com 17 questões.
+Autorar `sp-08 — Lei nº 13.146/2015 (Lei Brasileira de Inclusão – LBI)` com 16 questões.
