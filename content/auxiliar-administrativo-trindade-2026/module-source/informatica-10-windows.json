@@ -48,19 +48,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Atuar exclusivamente como navegador da Web.",
+            "body": "Substituir fisicamente memória RAM e SSD.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Funcionar apenas como editor de textos.",
-            "is_correct": false
+            "body": "Gerenciar recursos do computador e fornecer ambiente para execução de aplicativos.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Substituir fisicamente memória RAM e SSD.",
+            "body": "Atuar exclusivamente como navegador da Web.",
             "is_correct": false
           },
           {
@@ -72,8 +72,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Gerenciar recursos do computador e fornecer ambiente para execução de aplicativos.",
-            "is_correct": true
+            "body": "Funcionar apenas como editor de textos.",
+            "is_correct": false
           }
         ],
         "explanation": "O sistema operacional gerencia hardware, arquivos, processos e serviços usados por aplicativos e pelo usuário.",
@@ -98,31 +98,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Calculadora.",
+            "body": "Windows Media Player.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Explorador de Arquivos.",
-            "is_correct": true
+            "body": "Bloco de Notas.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Paint.",
-            "is_correct": false
+            "body": "Explorador de Arquivos.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Bloco de Notas.",
+            "body": "Calculadora.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Windows Media Player.",
+            "body": "Paint.",
             "is_correct": false
           }
         ],
@@ -148,20 +148,20 @@
           {
             "position": 1,
             "label": "A",
-            "body": "O arquivo é convertido automaticamente em atalho.",
+            "body": "O arquivo fica obrigatoriamente criptografado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "O arquivo fica obrigatoriamente criptografado.",
-            "is_correct": false
+            "body": "O arquivo pode ser restaurado para seu local anterior.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "O arquivo pode ser restaurado para seu local anterior.",
-            "is_correct": true
+            "body": "O arquivo se torna somente leitura.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -172,7 +172,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "O arquivo se torna somente leitura.",
+            "body": "O arquivo é convertido automaticamente em atalho.",
             "is_correct": false
           }
         ],
@@ -196,7 +196,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Prompt de Comando exclusivamente.",
+            "body": "Calculadora.",
             "is_correct": false
           },
           {
@@ -208,7 +208,7 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Calculadora.",
+            "body": "Prompt de Comando exclusivamente.",
             "is_correct": false
           },
           {
@@ -246,32 +246,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Windows + R.",
+            "body": "Windows + D.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Windows + L.",
-            "is_correct": false
+            "body": "Windows + E.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Windows + I.",
+            "body": "Windows + L.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Windows + D.",
+            "body": "Windows + I.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Windows + E.",
-            "is_correct": true
+            "body": "Windows + R.",
+            "is_correct": false
           }
         ],
         "explanation": "Windows+E abre o Explorador de Arquivos.",
@@ -296,31 +296,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "A alteração do nome não garante conversão real do formato interno do arquivo.",
-            "is_correct": true
+            "body": "O arquivo passa automaticamente a ser um documento Word válido.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "O arquivo passa automaticamente a ser um documento Word válido.",
+            "body": "O conteúdo é apagado obrigatoriamente.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "O Windows converte qualquer formato apenas pela extensão.",
-            "is_correct": false
+            "body": "A alteração do nome não garante conversão real do formato interno do arquivo.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "O conteúdo é apagado obrigatoriamente.",
+            "body": "O arquivo vira uma pasta.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "O arquivo vira uma pasta.",
+            "body": "O Windows converte qualquer formato apenas pela extensão.",
             "is_correct": false
           }
         ],
@@ -350,25 +350,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Alt+Tab.",
-            "is_correct": true
+            "body": "F2.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Windows+L.",
+            "body": "Windows+E.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "F2.",
-            "is_correct": false
+            "body": "Alt+Tab.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Windows+E.",
+            "body": "Windows+L.",
             "is_correct": false
           }
         ],
@@ -394,32 +394,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Renomear a pasta do usuário.",
+            "body": "Esvaziar a Lixeira.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Apagar o histórico do navegador.",
+            "body": "Renomear a pasta do usuário.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Bloquear o computador, por exemplo com Windows+L.",
-            "is_correct": true
+            "body": "Desinstalar o navegador.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Esvaziar a Lixeira.",
+            "body": "Apagar o histórico do navegador.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Desinstalar o navegador.",
-            "is_correct": false
+            "body": "Bloquear o computador, por exemplo com Windows+L.",
+            "is_correct": true
           }
         ],
         "explanation": "Bloquear a sessão preserva o trabalho e exige autenticação para retomada. Windows+L é o atalho padrão.",
@@ -444,32 +444,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "F1.",
+            "body": "F10.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "F3.",
+            "body": "F5.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "F5.",
+            "body": "F1.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "F2.",
-            "is_correct": true
+            "body": "F3.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "F10.",
-            "is_correct": false
+            "body": "F2.",
+            "is_correct": true
           }
         ],
         "explanation": "F2 renomeia o item selecionado no Windows/Explorador.",
@@ -506,13 +506,13 @@
           {
             "position": 3,
             "label": "C",
-            "body": "renomear item.",
+            "body": "abrir o Explorador.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "abrir o Explorador.",
+            "body": "renomear item.",
             "is_correct": false
           },
           {
@@ -556,13 +556,13 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Desligar imediatamente o computador.",
+            "body": "Abrir o Gerenciador de Dispositivos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Abrir o Gerenciador de Dispositivos.",
+            "body": "Desligar imediatamente o computador.",
             "is_correct": false
           },
           {
@@ -594,13 +594,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Assumir que arrastar sempre copia.",
+            "body": "Assumir que arrastar sempre move.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Assumir que arrastar sempre move.",
+            "body": "Renomear todos os arquivos antes de arrastar.",
             "is_correct": false
           },
           {
@@ -612,13 +612,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Renomear todos os arquivos antes de arrastar.",
+            "body": "Esvaziar a Lixeira antes de qualquer movimentação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Esvaziar a Lixeira antes de qualquer movimentação.",
+            "body": "Assumir que arrastar sempre copia.",
             "is_correct": false
           }
         ],
@@ -642,26 +642,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Lixeira.",
+            "body": "Mapa de Caracteres.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Gerenciador de Tarefas.",
-            "is_correct": true
+            "body": "Paint.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Paint.",
+            "body": "Lixeira.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Mapa de Caracteres.",
-            "is_correct": false
+            "body": "Gerenciador de Tarefas.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -690,13 +690,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Windows+E — abrir Configurações; Windows+I — Explorador.",
-            "is_correct": false
+            "body": "Windows+E — Explorador de Arquivos; Windows+I — Configurações.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Windows+L — mostrar área de trabalho; Windows+D — bloquear.",
+            "body": "Windows+E — abrir Configurações; Windows+I — Explorador.",
             "is_correct": false
           },
           {
@@ -708,8 +708,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Windows+E — Explorador de Arquivos; Windows+I — Configurações.",
-            "is_correct": true
+            "body": "Windows+L — mostrar área de trabalho; Windows+D — bloquear.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -746,25 +746,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Arquivo: `2026`; pasta: `agosto.xlsx`.",
+            "body": "Arquivo: `Relatorios`; pasta: `Setor`.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Arquivo: `Relatorios`; pasta: `Setor`.",
+            "body": "Arquivo: `Setor`; pasta: `C:`.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Arquivo: `C:`; pasta: `agosto.xlsx`.",
+            "body": "Arquivo: `2026`; pasta: `agosto.xlsx`.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Arquivo: `Setor`; pasta: `C:`.",
+            "body": "Arquivo: `C:`; pasta: `agosto.xlsx`.",
             "is_correct": false
           }
         ],
@@ -788,32 +788,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "O arquivo perdeu sua extensão.",
+            "body": "O sistema desligou o Explorador.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "A associação padrão de aplicativo para o tipo de arquivo pode estar configurada para outro programa.",
-            "is_correct": true
+            "body": "O arquivo virou pasta.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "O arquivo virou pasta.",
+            "body": "A RAM foi convertida em armazenamento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "A RAM foi convertida em armazenamento.",
+            "body": "O arquivo perdeu sua extensão.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "O sistema desligou o Explorador.",
-            "is_correct": false
+            "body": "A associação padrão de aplicativo para o tipo de arquivo pode estar configurada para outro programa.",
+            "is_correct": true
           }
         ],
         "explanation": "O Windows usa associações de tipos/extensões para escolher o aplicativo padrão. Alterar o aplicativo padrão pode mudar o programa usado para abrir o arquivo.",
@@ -836,20 +836,20 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Deixar a tela ligada e apenas minimizar as janelas.",
+            "body": "Desconectar o teclado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Fechar o Explorador de Arquivos.",
-            "is_correct": false
+            "body": "Bloquear a sessão e exigir autenticação para retorno.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Bloquear a sessão e exigir autenticação para retorno.",
-            "is_correct": true
+            "body": "Deixar a tela ligada e apenas minimizar as janelas.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -860,7 +860,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Desconectar o teclado.",
+            "body": "Fechar o Explorador de Arquivos.",
             "is_correct": false
           }
         ],
@@ -886,32 +886,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Windows+I → F5 → Windows+D.",
+            "body": "Windows+L → F2 → Windows+E.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Alt+Tab → F3 → Windows+E.",
+            "body": "Windows+D → F10 → Alt+Tab.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Windows+D → F10 → Alt+Tab.",
-            "is_correct": false
+            "body": "Windows+E → F2 → Windows+L.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Windows+L → F2 → Windows+E.",
+            "body": "Windows+I → F5 → Windows+D.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Windows+E → F2 → Windows+L.",
-            "is_correct": true
+            "body": "Alt+Tab → F3 → Windows+E.",
+            "is_correct": false
           }
         ],
         "explanation": "Windows+E abre o Explorador; F2 renomeia o item selecionado; Windows+L bloqueia o computador.",
