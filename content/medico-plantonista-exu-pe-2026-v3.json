@@ -966,13 +966,13 @@
                   "position": 2
                 },
                 {
-                  "body": "I, III e IV, apenas.",
-                  "is_correct": true,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -1673,13 +1673,13 @@
                   "position": 1
                 },
                 {
-                  "body": "A adrenalina só deve ser administrada após o segundo ciclo de compressões sem sucesso, como nos ritmos chocáveis.",
-                  "is_correct": false,
+                  "body": "Somente fibrilação ventricular e taquicardia ventricular sem pulso são chocáveis; assistolia e atividade elétrica sem pulso nunca são chocadas.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Somente fibrilação ventricular e taquicardia ventricular sem pulso são chocáveis; assistolia e atividade elétrica sem pulso nunca são chocadas.",
-                  "is_correct": true,
+                  "body": "A adrenalina só deve ser administrada após o segundo ciclo de compressões sem sucesso, como nos ritmos chocáveis.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -2629,13 +2629,13 @@
                   "position": 3
                 },
                 {
-                  "body": "Foco passível de controle, como abscesso ou cateter infectado, deve ser abordado assim que viável clínica e logisticamente.",
-                  "is_correct": true,
+                  "body": "O antimicrobiano de amplo espectro dispensa a drenagem de abscessos, que só se indica em caso de falha terapêutica.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "O antimicrobiano de amplo espectro dispensa a drenagem de abscessos, que só se indica em caso de falha terapêutica.",
-                  "is_correct": false,
+                  "body": "Foco passível de controle, como abscesso ou cateter infectado, deve ser abordado assim que viável clínica e logisticamente.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -3394,6 +3394,640 @@
           ]
         },
         {
+          "title": "Aula — Suporte Básico de Vida (BLS)",
+          "position": 22,
+          "content_markdown": "# Suporte Básico de Vida (BLS)\n\n## 1. Escopo\n\nO suporte básico de vida do adulto começa antes de qualquer fármaco: reconhecer rapidamente parada cardíaca ou respiratória, acionar ajuda, iniciar RCP de alta qualidade e utilizar desfibrilador externo automático (DEA) ou desfibrilador assim que disponível. A versão de referência desta aula é a **AHA 2025 — Adult Basic Life Support**, que substitui o conjunto completo de 2020.\n\nBLS não é sinônimo de “compressão torácica”. Inclui reconhecimento de gasping, avaliação de pulso por profissional de saúde, ventilação em parada respiratória, relação compressão-ventilação, qualidade da compressão, DEA, manejo da obstrução por corpo estranho e papel dos antagonistas opioides.\n\n## 2. Reconhecimento da parada\n\nAdulto inconsciente ou não responsivo com respiração ausente ou anormal — inclusive apenas gasping — deve ser considerado em parada pelo socorrista leigo. O profissional de saúde pode checar pulso, mas essa checagem não deve ultrapassar **10 segundos**. Se não houver pulso definitivamente palpável nesse intervalo, deve assumir parada e iniciar compressões.\n\nO gasping é respiração agônica, lenta e irregular; não representa ventilação eficaz. Interpretá-lo como respiração normal é causa clássica de atraso no início da RCP.\n\n## 3. Parada respiratória com pulso\n\nQuando o adulto apresenta pulso, mas não respira normalmente, a conduta muda: fornecer **1 ventilação a cada 6 segundos**, equivalente a 10 por minuto, observando elevação visível do tórax. O pulso é reavaliado aproximadamente a cada 2 minutos. Se o pulso desaparecer, inicia-se RCP.\n\nNa suspeita de overdose por opioide com pulso e respiração anormal, antagonista opioide como naloxona pode ser administrado se disponível. Ele é um adjuvante; ventilação adequada não deve ser atrasada.\n\n## 4. Compressões de alta qualidade\n\nPara adulto em parada, a AHA 2025 mantém:\n- frequência de **100 a 120 compressões por minuto**;\n- profundidade de **pelo menos 5 cm**, evitando profundidade excessiva acima de 6 cm;\n- retorno completo da parede torácica, sem apoiar peso sobre o tórax entre compressões;\n- minimizar interrupções;\n- fração de compressão torácica de pelo menos **60%**, com equipes de alto desempenho frequentemente acima de 80%.\n\nA qualidade cai com a fadiga. Quando há dois ou mais socorristas, é razoável trocar o compressor aproximadamente a cada **2 minutos**, aproveitando momentos de análise do ritmo para limitar a pausa.\n\n## 5. Ventilação durante a RCP\n\nSem via aérea avançada, o padrão convencional é **30 compressões para 2 ventilações**. Cada ventilação deve durar cerca de 1 segundo e produzir elevação visível do tórax. Ventilação excessiva aumenta pressão intratorácica, reduz retorno venoso e pode diminuir débito cardíaco; ventilação insuficiente também é prejudicial.\n\nQuando há dois socorristas treinados usando bolsa-máscara, uma técnica eficaz é um profissional manter via aérea e selar a máscara com **duas mãos**, enquanto o outro comprime a bolsa. O objetivo é ventilação eficaz sem alongar as pausas nas compressões.\n\nA AHA admite que profissionais podem considerar compressões contínuas com ventilações assíncronas mesmo sem via aérea avançada, mas a estratégia 30:2 mantém a vantagem prática de permitir observar elevação do tórax durante as ventilações. Em prova, a formulação precisa respeitar esse caráter de recomendação e não transformar uma opção aceitável em regra exclusiva.\n\n## 6. DEA e desfibrilação precoce\n\nO DEA ou desfibrilador deve ser obtido e utilizado assim que estiver disponível. Enquanto o equipamento chega, a RCP continua. Em parada testemunhada/monitorizada com desfibrilador já aplicado ou imediatamente acessível, a desfibrilação pode ser realizada prontamente.\n\nApós um choque indicado pelo DEA, retomam-se compressões imediatamente e mantém-se RCP por cerca de 2 minutos até nova solicitação de análise. Pausas pré e pós-choque devem ser mínimas.\n\n## 7. Opioides\n\nOs algoritmos BLS de 2025 incorporam antagonistas opioides em parada respiratória e cardíaca suspeitamente relacionada a opioides. Contudo, naloxona ou outro antagonista **não substitui RCP nem desfibrilação**. Em parada cardíaca, a prioridade continua sendo ressuscitação padrão; o antagonista pode ser considerado sem interromper medidas que comprovadamente mantêm perfusão e oxigenação.\n\n## 8. Obstrução por corpo estranho — atualização importante de 2025\n\nA obstrução leve costuma preservar tosse eficaz. Nessa situação, deve-se **estimular a tosse** e observar sinais de progressão.\n\nNa obstrução grave do adulto responsivo — tosse fraca ou ausente, incapacidade de falar, cianose, alteração mental ou apneia — a AHA 2025 recomenda ciclos repetidos de:\n1. **5 golpes dorsais**, seguidos de\n2. **5 compressões abdominais**,\n\nrepetindo até expulsão do objeto ou perda da responsividade. Esse é um ponto novo de 2025: versões anteriores enfatizavam compressões abdominais isoladamente.\n\nSe o adulto em obstrução grave ficar inconsciente, inicia-se **RCP começando por compressões**. Antes de ventilar, abre-se a boca e remove-se somente objeto **visível**. Varredura digital cega é prejudicial porque pode empurrar o corpo estranho para posição mais distal.\n\nNa gestação avançada, ou quando o socorrista não consegue circundar o abdome, usam-se **5 golpes dorsais seguidos de 5 compressões torácicas**, em vez das abdominais.\n\n## 9. RCP mecânica e situações especiais\n\nDispositivos mecânicos de compressão **não são recomendados de rotina**. Podem ser considerados em cenários específicos em que compressões manuais de alta qualidade sejam difíceis ou perigosas para o socorrista, como transporte ou espaço confinado, desde que a colocação e retirada do equipamento causem interrupção mínima.\n\nNo adulto com obesidade, aplicam-se as mesmas técnicas gerais de RCP. Pode ser necessário maior esforço para atingir profundidade adequada. O início das compressões não deve ser atrasado apenas para procurar superfície perfeita ou equipamento especial.\n\n## 10. Armadilhas de prova\n\n- gasping não é respiração normal;\n- profissional não deve prolongar checagem de pulso além de 10 s;\n- com pulso e apneia, a conduta é ventilação, não compressões imediatas;\n- frequência correta não compensa profundidade inadequada nem ausência de retorno torácico;\n- naloxona não substitui RCP;\n- 2025 mudou o algoritmo de obstrução grave responsiva para 5 golpes dorsais + 5 compressões abdominais;\n- objeto só é removido da boca se estiver visível;\n- RCP mecânica não é superior de rotina.\n\n## 11. Referências\n\n- Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(Suppl 2):S448–S478. DOI: 10.1161/CIR.0000000000001369.\n- American Heart Association. Adult Basic Life Support Algorithm for Healthcare Professionals, 2025.\n- American Heart Association. Adult Foreign-Body Airway Obstruction Algorithm, 2025.\n- American Heart Association. Part 10: Adult and Pediatric Special Circumstances of Resuscitation, 2025.\n",
+          "topic_keys": [
+            "cp-22"
+          ],
+          "questions": [
+            {
+              "statement": "Durante a avaliação inicial de um adulto encontrado caído no corredor do hospital, o profissional constata ausência de resposta e movimentos respiratórios lentos, irregulares e em gasping. Ao tentar palpar o pulso central, permanece em dúvida após alguns segundos. Considerando o reconhecimento de parada cardíaca no BLS de 2025, qual conduta evita atraso indevido nas compressões?",
+              "explanation": "Gasping é respiração agônica e deve ser tratado como respiração anormal. Para o profissional de saúde, a checagem de pulso não deve exceder 10 segundos; se não houver pulso definitivamente percebido, a RCP deve começar. Monitor, gasometria ou observação prolongada atrasariam uma intervenção tempo-dependente.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "Interpretar o gasping como respiração espontânea suficiente e observar por dois minutos antes de repetir a avaliação do pulso.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Solicitar gasometria arterial para confirmar hipoxemia antes de classificar a respiração irregular como sinal de parada.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Limitar a checagem de pulso a no máximo 10 segundos e, sem pulso definitivamente palpável, assumir parada e iniciar RCP.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Aguardar a conexão do monitor cardíaco para diferenciar atividade elétrica sem pulso de bradicardia antes de iniciar qualquer compressão.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Prolongar a palpação por pelo menos 30 segundos, porque iniciar compressões com dúvida sobre pulso causa dano maior que atrasar a RCP.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Mulher de 46 anos é encontrada inconsciente após provável uso de opioide. Apresenta pulso carotídeo palpável de 72 bpm, porém não respira normalmente. A equipe dispõe de bolsa-máscara e naloxona intranasal. O cenário ainda não preenche critérios de parada cardíaca. Segundo o BLS de 2025, qual sequência prioriza adequadamente oxigenação e vigilância da circulação?",
+              "explanation": "Com pulso presente e respiração ausente ou anormal, a prioridade é ventilação de resgate: 1 respiração a cada 6 segundos, com reavaliação periódica do pulso. Naloxona pode ser administrada quando há suspeita de opioide, mas não substitui ventilação. Compressões começam se o pulso deixar de ser definitivamente percebido.\n\nReferência: American Heart Association. Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 AHA Guidelines for CPR and ECC.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "Ventilar a cada 2 segundos até recuperação da consciência e checar o pulso apenas quando a paciente voltar a respirar espontaneamente.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Administrar naloxona e aguardar sua resposta antes de ventilar, porque antagonistas opioides revertem a apneia mais rapidamente que bolsa-máscara.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Realizar desfibrilação preventiva, pois depressão respiratória por opioide costuma evoluir diretamente para fibrilação ventricular.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Iniciar compressões 30:2 imediatamente, pois suspeita de opioide torna desnecessária a confirmação de ausência de pulso.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Fornecer 1 ventilação a cada 6 segundos, reavaliar pulso aproximadamente a cada 2 minutos e administrar antagonista opioide sem atrasar a ventilação.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Uma equipe revisa os componentes mensuráveis de RCP manual de alta qualidade no adulto. O objetivo é evitar que o candidato memorize apenas a frequência e ignore profundidade, recoil e interrupções. Analise os itens.\n\nI. Frequência de 100 a 120 compressões por minuto é razoável.\nII. A profundidade deve atingir pelo menos 5 cm no adulto médio, evitando-se compressões excessivas acima de 6 cm.\nIII. Apoiar parte do peso sobre o tórax durante a descompressão melhora o retorno venoso ao reduzir a oscilação da parede torácica.\nIV. Permitir retorno completo da parede torácica entre compressões é componente da RCP de qualidade.\n\nAssinale a combinação correta.",
+              "explanation": "Frequência de 100–120/min, profundidade de pelo menos 5 cm sem exceder aproximadamente 6 cm e retorno completo do tórax são componentes recomendados. Apoiar-se sobre o tórax entre compressões impede recoil adequado e pode reduzir perfusão. A questão exige reconhecer que qualidade resulta da combinação dos componentes, não de um número isolado.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "II e IV, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma parada cardíaca de adulto ainda sem via aérea avançada, dois profissionais executam RCP com bolsa-máscara. Um deles propõe compressões contínuas sem pausa e o outro defende o esquema convencional utilizado para permitir ventilação observável. Considerando a estratégia padrão do BLS para esse cenário, qual relação compressão-ventilação é razoável?",
+              "explanation": "Antes da via aérea avançada, ciclos de 30:2 permanecem estratégia convencional razoável. As ventilações devem gerar elevação visível do tórax sem prolongar a pausa. A relação 15:2 é pediátrica em contexto específico; 30:1 e 5:1 não correspondem ao algoritmo adulto, e bolsa-máscara é método aceitável quando usada adequadamente.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "Realizar 30 compressões e 1 ventilação, reduzindo a pausa para metade sem alterar a eficácia de oxigenação.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Suspender ventilações até a chegada de via aérea avançada, pois bolsa-máscara não deve ser utilizada durante RCP adulta.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Realizar 15 compressões e 2 ventilações, porque a presença de dois profissionais muda a proporção no adulto como ocorre em crianças.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Realizar ciclos de 30 compressões e 2 ventilações, com cada ventilação suficiente para produzir elevação visível do tórax.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "Realizar 5 compressões e 1 ventilação, priorizando frequência ventilatória maior durante os primeiros minutos de parada.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Durante RCP em sala de emergência, as ventilações com bolsa-máscara apresentam vazamento importante e pouca elevação torácica. Há dois profissionais treinados disponíveis para a ventilação. A equipe deseja melhorar o selo sem interromper compressões por tempo desnecessário. Qual organização técnica é considerada razoável pelas diretrizes atuais?",
+              "explanation": "Com dois socorristas experientes, a técnica de duas mãos para abrir a via aérea e selar a máscara, enquanto o segundo socorrista comprime a bolsa, tende a produzir ventilação mais eficaz. O objetivo é obter elevação visível do tórax sem hiperventilar ou prolongar pausas. Vazamento inicial não torna bolsa-máscara contraindicada.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "Um único profissional deve comprimir a bolsa e segurar a máscara com uma mão, mesmo havendo ajuda, porque a técnica a duas mãos aumenta vazamento.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A ventilação deve ser suspensa até intubação, já que vazamento inicial torna qualquer tentativa de bolsa-máscara contraindicada.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Um profissional mantém a via aérea e sela a máscara com duas mãos, enquanto o segundo comprime a bolsa durante as pausas ventilatórias.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Os dois profissionais devem comprimir simultaneamente a bolsa para aumentar o volume corrente, deixando a máscara apoiada sem fixação manual.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A máscara deve ser retirada a cada compressão torácica e recolocada somente depois de cada ciclo de trinta compressões.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "A interrupção de compressões reduz rapidamente a pressão de perfusão coronariana. Por isso, a equipe de alto desempenho monitora não apenas frequência e profundidade, mas também o tempo efetivamente dedicado às compressões. Considere as proposições.\n\nI. Fração de compressão torácica de pelo menos 60% pode ser usada como meta mínima durante RCP adulta.\nII. Com dois ou mais socorristas, trocar o compressor aproximadamente a cada 2 minutos é razoável para limitar queda de qualidade por fadiga.\nIII. Pausas pré e pós-choque devem ser mantidas tão curtas quanto possível.\nIV. Após cada choque, recomenda-se reservar 30 segundos para palpação cuidadosa de pulso antes de reiniciar compressões.\n\nQual conjunto está correto?",
+              "explanation": "Fração de compressão de pelo menos 60%, troca do compressor por volta de 2 minutos e minimização das pausas peri-choque são recomendações compatíveis com RCP de qualidade. Reservar 30 segundos para checar pulso após choque interrompe desnecessariamente a perfusão; em vez disso, as compressões são retomadas prontamente até a próxima análise programada.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I e IV, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "II, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um adulto sofre colapso testemunhado em setor monitorizado. O desfibrilador já está conectado e o traçado mostra fibrilação ventricular poucos segundos após o colapso. Um membro sugere completar dois minutos de RCP antes do primeiro choque em qualquer circunstância. Outro propõe choque imediato, com compressões realizadas apenas enquanto o aparelho está pronto. Qual interpretação melhor representa o princípio de desfibrilação precoce?",
+              "explanation": "Desfibrilação precoce é determinante em FV/TV sem pulso. Se o evento é testemunhado/monitorizado e o desfibrilador já está aplicado ou imediatamente acessível, o choque pode ser entregue prontamente, reduzindo atraso desnecessário. RCP continua enquanto o equipamento é preparado e é retomada logo após o choque.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "Quando a fibrilação ventricular é testemunhada e o desfibrilador já está aplicado ou imediatamente disponível, a desfibrilação pode ser realizada prontamente.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A desfibrilação imediata é proibida em ambiente hospitalar; primeiro devem ser administradas duas doses de adrenalina e só depois se avalia choque.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A presença de monitorização dispensa compressões torácicas depois do choque porque a equipe pode acompanhar eletricamente o retorno de ritmo.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Todo paciente deve receber obrigatoriamente dois minutos completos de RCP antes do primeiro choque, mesmo com fibrilação ventricular monitorizada e pás prontas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O primeiro choque só deve ocorrer depois de intubação traqueal, pois a proteção da via aérea tem prioridade sobre desfibrilação precoce.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Durante atendimento de parada cardíaca após provável intoxicação por opioide, um profissional concentra-se em preparar naloxona e sugere adiar compressões por alguns minutos, argumentando que o antagonista pode reverter rapidamente a causa. À luz dos algoritmos BLS de 2025 e das circunstâncias especiais de ressuscitação, qual conduta preserva a prioridade correta?",
+              "explanation": "Na parada cardíaca suspeitamente relacionada a opioides, RCP e desfibrilação quando indicada continuam sendo prioridade. Antagonistas opioides podem levar minutos e doses repetidas para reverter depressão respiratória e não tratam ritmos como FV. Por isso, podem ser adicionados ao atendimento, mas jamais substituir ou atrasar suporte padrão.\n\nReferência: American Heart Association. Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 AHA Guidelines for CPR and ECC.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "Iniciar e manter RCP padrão sem atraso; antagonista opioide pode ser considerado como adjuvante, mas não substitui compressões, ventilação ou desfibrilação indicada.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "Suspender ventilação após naloxona, pois a reversão farmacológica torna desnecessário suporte respiratório mesmo enquanto o paciente permanece apneico.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Administrar naloxona antes de iniciar qualquer compressão, porque antagonistas opioides revertem fibrilação ventricular quando a causa é overdose.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Evitar antagonista opioide em qualquer parada, porque esses fármacos são reservados exclusivamente a pacientes conscientes.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Realizar somente compressões e omitir ventilação nos casos de opioide, pois toda parada tóxica deve ser tratada como causa exclusivamente cardíaca.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Durante uma refeição, um adulto passa a tossir após aspirar alimento. Continua conseguindo falar frases curtas, apresenta tosse vigorosa e não há cianose ou alteração do estado mental. A equipe identifica obstrução parcial sem sinais de obstrução grave. Segundo o algoritmo de corpo estranho de 2025, qual abordagem inicial é mais adequada?",
+              "explanation": "Tosse eficaz é mecanismo importante de desobstrução em FBAO leve. O paciente deve ser incentivado a tossir e observado porque a obstrução pode progredir. Golpes dorsais e compressões abdominais entram quando há sinais de obstrução grave; varredura cega pode empurrar o objeto e não deve ser feita.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "Realizar varredura digital cega da orofaringe para localizar o alimento antes que a obstrução se torne completa.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Iniciar imediatamente ciclos de cinco golpes dorsais e cinco compressões abdominais apesar de a tosse permanecer forte e eficaz.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Estimular a tosse eficaz e observar continuamente o aparecimento de sinais de obstrução grave.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Oferecer líquidos para auxiliar a passagem do alimento, mantendo observação apenas se a tosse desaparecer por completo.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Deitar o paciente e iniciar compressões torácicas para aumentar a pressão intratorácica mesmo enquanto ele fala e tosse.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Homem de 61 anos engasga em restaurante e subitamente deixa de falar. A tosse torna-se fraca, ele fica cianótico, mas ainda responde a comandos e permanece em pé. O serviço de emergência é acionado. Considerando a atualização AHA 2025 para obstrução grave de via aérea por corpo estranho no adulto responsivo, qual sequência deve ser iniciada?",
+              "explanation": "A atualização de 2025 recomenda, na obstrução grave e responsiva, ciclos de cinco golpes dorsais seguidos de cinco compressões abdominais. A sequência é repetida até expulsão ou perda da responsividade. Compressões torácicas substituem as abdominais em situações específicas, como gestação avançada ou impossibilidade de circundar o abdome.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "Executar 5 golpes dorsais e depois aguardar dois minutos antes de qualquer outra manobra para verificar se o objeto migra espontaneamente.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Aplicar apenas compressões abdominais contínuas, sem golpes dorsais, porque a combinação das técnicas reduz a pressão expiratória gerada.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Alternar ciclos de 5 golpes dorsais com 5 compressões abdominais até expulsão do objeto ou perda da responsividade.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Iniciar RCP 30:2 imediatamente, embora o paciente ainda esteja responsivo e em pé, porque incapacidade de falar equivale a parada cardíaca.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Realizar cinco compressões torácicas externas de rotina no lugar das abdominais em todo adulto, independentemente de gestação ou circunferência corporal.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Gestante em fase avançada apresenta obstrução grave por alimento: não consegue falar, a tosse é ineficaz e começa a ficar cianótica, mas ainda está responsiva. O volume abdominal impede compressões abdominais adequadas. Qual adaptação está prevista no algoritmo AHA 2025 para manter a lógica de ciclos sem utilizar manobra abdominal impraticável?",
+              "explanation": "Quando a gestação avançada impede compressões abdominais, a AHA recomenda manter os cinco golpes dorsais e substituir as compressões abdominais por cinco compressões torácicas. A intervenção ocorre enquanto a paciente está responsiva; não se espera perda da consciência. Se ela se tornar inconsciente, passa-se ao protocolo de RCP.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "Aplicar compressões abdominais mais altas e com maior força sobre o fundo uterino para compensar a dificuldade de circundar o abdome.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Usar apenas golpes dorsais repetidos, pois qualquer compressão torácica é contraindicada na gestação por risco fetal direto.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Deitar imediatamente a gestante e iniciar RCP completa mesmo enquanto ela permanece responsiva e com circulação preservada.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Realizar ciclos de 5 golpes dorsais seguidos de 5 compressões torácicas até desobstrução ou perda da responsividade.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "Aguardar perda de consciência antes de intervir, porque manobras de desobstrução em gestantes responsivas não têm recomendação estabelecida.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um adulto com obstrução grave por corpo estranho torna-se inconsciente antes da chegada do suporte avançado. A equipe precisa adaptar a abordagem porque golpes dorsais e compressões abdominais deixam de ser a estratégia prática principal. Analise as proposições.\n\nI. Deve-se iniciar RCP começando por compressões torácicas.\nII. Antes das ventilações, abre-se a boca e remove-se um corpo estranho se ele estiver visível.\nIII. Varredura digital cega é recomendada sempre que a primeira ventilação não elevar o tórax.\nIV. A RCP deve continuar até desobstrução, retorno de sinais de vida ou chegada de cuidado avançado.\n\nAssinale a combinação correta.",
+              "explanation": "Ao perder responsividade por FBAO grave, inicia-se RCP começando por compressões. Antes de ventilar, verifica-se a boca e remove-se somente objeto visível. Varredura digital cega é classificada como prejudicial porque pode impactar o corpo estranho mais distalmente. A ressuscitação segue enquanto necessário até resolução ou chegada de suporte avançado.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "II, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "I e IV, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "O hospital avalia adquirir dispositivo mecânico de compressão para substituir rotineiramente a RCP manual em todas as paradas, alegando que a máquina elimina variação entre socorristas. A comissão revisa os ensaios e as recomendações AHA 2025. Qual conclusão diferencia uso rotineiro de uso em circunstâncias logísticas específicas?",
+              "explanation": "Grandes ensaios não demonstraram benefício de sobrevida que justifique substituir manual por mecânica de rotina. Ainda assim, cenários de transporte, espaço confinado, risco ao socorrista ou limitação de pessoal podem justificar dispositivo mecânico se sua implantação não provocar interrupções relevantes nas compressões.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "RCP mecânica não é recomendada de rotina, mas pode ser considerada quando compressões manuais de qualidade forem difíceis ou inseguras e a instalação causar pouca interrupção.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "RCP mecânica é proibida em qualquer situação, inclusive transporte ou ambiente em que compressões manuais exponham a equipe a risco.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A decisão depende apenas do peso do paciente; adultos com obesidade devem receber dispositivo mecânico como primeira opção.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Dispositivos mecânicos devem substituir RCP manual em toda parada porque ensaios randomizados demonstram ganho consistente de sobrevida neurológica.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O dispositivo só pode ser usado após trinta minutos de RCP manual, independentemente de segurança, transporte ou disponibilidade de pessoal.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um adulto com obesidade entra em parada no leito hospitalar. A equipe discute se deve atrasar compressões até obter uma prancha rígida especial e se os parâmetros de profundidade precisam ser reduzidos para evitar lesão. Considerando a orientação atual para RCP em obesidade, qual estratégia é mais adequada?",
+              "explanation": "A AHA recomenda aplicar ao adulto com obesidade os mesmos princípios de BLS. O socorrista pode precisar de maior força para atingir profundidade adequada, mas não deve reduzir deliberadamente a meta nem atrasar o início à procura de superfície ideal. Obesidade por si só não obriga uso de dispositivo mecânico nem altera a faixa de frequência.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "Dobrar a frequência para 180 compressões por minuto para compensar a maior resistência da parede torácica.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Aguardar transferência para o chão antes de comprimir, porque RCP iniciada sobre colchão hospitalar não produz qualquer perfusão útil.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Reduzir intencionalmente a profundidade para cerca de 3 cm, pois a espessura da parede torácica aumenta o risco de fraturas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Usar dispositivo mecânico obrigatoriamente desde a primeira compressão, pois obesidade isoladamente contraindica RCP manual.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Iniciar RCP sem atraso usando a mesma técnica geral do adulto, ajustando a força necessária para atingir profundidade adequada.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Durante treinamento de ventilação no BLS, a equipe discute por que “mais ar” não significa necessariamente melhor ressuscitação. A ventilação excessiva pode elevar pressão intratorácica e reduzir retorno venoso, enquanto volumes insuficientes deixam de produzir oxigenação adequada. Analise os itens.\n\nI. Sem via aérea avançada, cada ventilação pode ser administrada ao longo de cerca de 1 segundo.\nII. Elevação visível do tórax é um parâmetro prático para julgar volume ventilatório suficiente.\nIII. Hiperventilação durante RCP pode reduzir débito cardíaco.\nIV. Quanto maior a frequência ventilatória, maior necessariamente a sobrevida, desde que as compressões mantenham 100 a 120/min.\n\nQual combinação está correta?",
+              "explanation": "Ventilar em cerca de 1 segundo e observar elevação do tórax são estratégias práticas para fornecer volume suficiente sem prolongar pausas. Ventilação excessiva aumenta pressão intratorácica e pode reduzir retorno venoso e débito cardíaco. Portanto, a ideia de que aumentar continuamente a frequência ventilatória melhora sobrevida é falsa.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "II, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I e IV, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Dois protocolos locais parecem discordar sobre ventilação antes de via aérea avançada: um usa ciclos 30:2 e outro permite compressões contínuas com ventilações assíncronas por profissionais treinados. Ao revisar a AHA 2025, a equipe percebe que a diretriz não transforma essas estratégias em equivalentes absolutos nem em proibições mútuas. Qual síntese é tecnicamente adequada?",
+              "explanation": "AHA considera 30:2 uma estratégia razoável e amplamente utilizável antes da via aérea avançada. Também admite que profissionais de saúde podem considerar compressões contínuas com respirações assíncronas sem via aérea avançada. A redação importa: possibilidade não significa obrigatoriedade, e nenhuma das abordagens autoriza omitir ventilação indiscriminadamente.\n\nReferência: Kleinman ME, Buick JE, Huber N, et al. Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S448-S478. DOI 10.1161/CIR.0000000000001369.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-22"
+              ],
+              "options": [
+                {
+                  "body": "O esquema 30:2 é razoável antes da via aérea avançada; profissionais também podem considerar compressões contínuas com ventilações assíncronas em contexto apropriado.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A relação 30:2 é a única técnica permitida e qualquer ventilação assíncrona sem via aérea avançada constitui erro de ressuscitação.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Compressões contínuas com ventilações assíncronas são obrigatórias em todo adulto desde o primeiro minuto, tornando 30:2 uma prática obsoleta.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "As duas estratégias devem ser alternadas a cada dois minutos para impedir padrão previsível de ventilação durante a parada.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Ventilações devem ser omitidas completamente enquanto não houver tubo endotraqueal, independentemente da formação dos socorristas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
           "title": "Aula — Trauma Cranioencefálico",
           "position": 26,
           "content_markdown": "# Trauma Cranioencefálico (TCE)\n\n## 1. O que o edital pede\n\n\"Trauma Cranioencefálico\" é tópico expresso de Conhecimentos Profissionais do Médico Plantonista (Edital nº 001/2026 de Exu/PE, Anexo II). As atribuições do cargo incluem estabilizar o paciente até o encaminhamento e decidir sobre observação, internação ou transferência — decisões centrais no TCE, porque o hospital de referência com neurocirurgia costuma estar longe.\n\n## 2. Lesão primária e lesão secundária\n\nA **lesão primária** acontece no impacto e não é revertida pelo atendimento. O que o plantonista controla é a **lesão secundária**: hipóxia, hipotensão, hipercapnia, hipoglicemia, febre e hipertensão intracraniana. Um único episódio de hipotensão ou de hipóxia associa-se a pior desfecho no TCE grave. Por isso:\n\n- oxigenação adequada, evitando saturação abaixo de 90%;\n- pressão arterial sistólica mantida em níveis adequados — a Brain Trauma Foundation recomenda metas de pelo menos 100 mmHg entre 50 e 69 anos e de pelo menos 110 mmHg entre 15 e 49 anos ou acima de 70 anos;\n- hipotensão no TCE **não** é atribuída ao cérebro até que se exclua sangramento em outro sítio; hipotensão permissiva não serve para o paciente com TCE.\n\n## 3. Escala de Coma de Glasgow\n\n| Componente | Pontos |\n|---|---|\n| Abertura ocular | espontânea 4 · ao som 3 · à pressão 2 · nenhuma 1 |\n| Resposta verbal | orientada 5 · confusa 4 · palavras 3 · sons 2 · nenhuma 1 |\n| Resposta motora | obedece 6 · localiza 5 · flexão normal (retirada) 4 · flexão anormal (decorticação) 3 · extensão (descerebração) 2 · nenhuma 1 |\n\nA soma vai de **3 a 15**. Classificação do TCE: **leve 13–15, moderado 9–12, grave 3–8**. Glasgow igual ou inferior a 8 costuma indicar via aérea definitiva.\n\n**GCS-P:** a pontuação de reatividade pupilar (0 = as duas reagem; 1 = uma não reage; 2 = nenhuma reage) é **subtraída** do Glasgow, e a escala resultante vai de 1 a 15. Ela melhora a estimativa de prognóstico sem substituir o exame completo.\n\n## 4. Lesões que mais caem\n\n- **Hematoma extradural (epidural):** em geral por lesão da artéria meníngea média associada a fratura temporal. Imagem **biconvexa (lente)**, limitada pelas suturas. O **intervalo lúcido** é clássico, embora não obrigatório. Tratamento cirúrgico de urgência quando há efeito de massa.\n- **Hematoma subdural agudo:** ruptura de veias-ponte, imagem **em crescente**, que cruza suturas; frequentemente com lesão cerebral subjacente e pior prognóstico.\n- **Hematoma subdural crônico:** predomina em idosos, etilistas e anticoagulados; pode aparecer semanas após trauma leve, com cefaleia, declínio cognitivo ou déficit progressivo.\n- **Lesão axonal difusa:** mecanismo de aceleração e desaceleração; coma desproporcional à tomografia inicial, que pode ser pouco alterada.\n- **Fratura de base de crânio:** equimose periorbitária (olhos de guaxinim), equimose retroauricular (sinal de Battle), hemotímpano, otorreia ou rinorreia de líquor. As equimoses podem demorar horas para aparecer. Na suspeita, a sonda gástrica é passada **por via oral**.\n\n## 5. Hipertensão intracraniana e herniação\n\nSinais de alarme: rebaixamento progressivo do nível de consciência, anisocoria com midríase, postura em decorticação ou descerebração. A **tríade de Cushing** — hipertensão arterial, bradicardia e alteração do padrão respiratório — é sinal **tardio** de hipertensão intracraniana grave; não se trata a hipertensão reflexa com anti-hipertensivo.\n\nDiante de sinais de herniação, enquanto se viabiliza o tratamento definitivo:\n\n- cabeceira elevada a cerca de 30 graus, com coluna protegida;\n- terapia hiperosmolar (manitol ou solução salina hipertônica); o manitol exige paciente sem hipotensão, porque é diurético osmótico;\n- **hiperventilação breve** como ponte, apenas nesse contexto. A hiperventilação profilática prolongada, com PaCO2 igual ou inferior a 25 mmHg, **não** é recomendada;\n- avaliação neurocirúrgica urgente e regulação da transferência.\n\n**Corticoide não é usado no TCE:** o estudo CRASH mostrou aumento de mortalidade com metilprednisolona.\n\n**Profilaxia anticonvulsivante** no TCE grave, por cerca de sete dias, reduz crises precoces; não previne epilepsia pós-traumática tardia.\n\n## 6. Coluna cervical\n\nTodo paciente com TCE e alteração do nível de consciência tem lesão cervical presumida até prova em contrário: restrição de movimento da coluna, abertura de via aérea por elevação da mandíbula e intubação com estabilização manual em linha. Radiografia normal não libera a coluna de paciente inconsciente.\n\n## 7. TCE leve: quem precisa de tomografia\n\nA **Canadian CT Head Rule** vale para adultos com Glasgow 13–15 que tiveram perda de consciência, amnésia ou desorientação testemunhadas. Alto risco: Glasgow abaixo de 15 duas horas após o trauma, suspeita de fratura aberta ou com afundamento, sinais de fratura de base, **dois ou mais episódios de vômito** e **idade de 65 anos ou mais**. Médio risco: amnésia retrógrada de 30 minutos ou mais e mecanismo perigoso (atropelamento, ejeção do veículo, queda de mais de 1 metro ou cinco degraus).\n\n**Anticoagulados** foram excluídos do estudo original e têm indicação de tomografia após trauma craniano mesmo com Glasgow 15 (NICE NG232). Radiografia simples de crânio não exclui lesão intracraniana.\n\n**Alta no TCE leve:** acompanhante responsável e orientação por escrito sobre sinais de alarme — cefaleia progressiva, vômitos repetidos, sonolência crescente, confusão, convulsão, fraqueza ou alteração visual.\n\n## 8. Como a banca cobra\n\nA IGEDUC usa preâmbulo com \"Considerando…\", comando \"assinale a alternativa correta\" e itens I, II, III em cerca de um quarto das questões; o item 3.1.6 do edital prevê situações-problema. Armadilhas prováveis neste tópico:\n\n- somar errado o Glasgow ou trocar a faixa de gravidade;\n- trocar epidural (biconvexo, arterial, intervalo lúcido) por subdural (crescente, venoso);\n- tratar a tríade de Cushing como sinal precoce ou tratá-la com anti-hipertensivo;\n- indicar hiperventilação profilática ou corticoide;\n- dispensar tomografia em idoso ou anticoagulado com Glasgow 15;\n- aceitar hipotensão permissiva no paciente com TCE;\n- passar sonda nasogástrica com suspeita de fratura de base.\n\n## 9. Referências\n\n- American College of Surgeons. ATLS — Advanced Trauma Life Support. 10ª edição, 2018.\n- Carney N, Totten AM, O'Reilly C, et al. Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition. Neurosurgery. 2017;80(1):6-15.\n- Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357:1391-1396.\n- National Institute for Health and Care Excellence. Head injury: assessment and early management (NG232), 2023.\n- Brennan PM, Murray GD, Teasdale GM. Simplifying the use of prognostic information in traumatic brain injury. Part 1: the GCS-Pupils score. J Neurosurg. 2018;128:1612-1620.\n- CRASH trial collaborators. Effect of intravenous corticosteroids on death within 14 days in 10008 adults with clinically significant head injury. Lancet. 2004;364:1321-1328.\n",
@@ -3419,13 +4053,13 @@
                   "position": 1
                 },
                 {
-                  "body": "Pontuação 10 (ocular 2, verbal 3, motora 5), mas classificada como TCE grave pela resposta verbal inadequada, o que obriga a intubação imediata.",
-                  "is_correct": false,
+                  "body": "Pontuação 10 (ocular 2, verbal 3, motora 5), compatível com TCE moderado, com indicação de tomografia de crânio e reavaliação neurológica seriada.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Pontuação 10 (ocular 2, verbal 3, motora 5), compatível com TCE moderado, com indicação de tomografia de crânio e reavaliação neurológica seriada.",
-                  "is_correct": true,
+                  "body": "Pontuação 10 (ocular 2, verbal 3, motora 5), mas classificada como TCE grave pela resposta verbal inadequada, o que obriga a intubação imediata.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -3468,13 +4102,13 @@
                   "position": 3
                 },
                 {
-                  "body": "A reatividade pupilar é somada à escala clássica na versão GCS-P, que passa a variar de 3 a 18 pontos no paciente com pupilas normais.",
-                  "is_correct": false,
+                  "body": "A escala vai de 3 a 15 pontos e soma abertura ocular, com até 4 pontos, resposta verbal, com até 5, e resposta motora, com até 6.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
-                  "body": "A escala vai de 3 a 15 pontos e soma abertura ocular, com até 4 pontos, resposta verbal, com até 5, e resposta motora, com até 6.",
-                  "is_correct": true,
+                  "body": "A reatividade pupilar é somada à escala clássica na versão GCS-P, que passa a variar de 3 a 18 pontos no paciente com pupilas normais.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -3502,18 +4136,18 @@
                   "position": 2
                 },
                 {
-                  "body": "Trata-se de hematoma extradural, em geral por lesão da artéria meníngea média, com indicação de drenagem neurocirúrgica de urgência.",
-                  "is_correct": true,
-                  "position": 3
-                },
-                {
                   "body": "Trata-se de lesão axonal difusa, caracterizada pelo intervalo lúcido e por grande coleção hiperdensa extra-axial na tomografia inicial.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "Trata-se de hemorragia subaracnóidea traumática, que dispensa neurocirurgia e deve ser tratada com nimodipino e controle pressórico.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Trata-se de hematoma extradural, em geral por lesão da artéria meníngea média, com indicação de drenagem neurocirúrgica de urgência.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -3536,18 +4170,18 @@
                   "position": 1
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": false,
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "II e III, apenas.",
+                  "body": "I, II e IV, apenas.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "I, III e IV, apenas.",
-                  "is_correct": true,
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -3575,18 +4209,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Reúne hipertensão arterial, bradicardia e alteração do padrão respiratório, e costuma indicar hipertensão intracraniana grave, já tardia.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "É formada por hipertensão, taquicardia e febre, e caracteriza a lesão axonal difusa leve, sem implicação para a conduta imediata.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "É formada por hipertensão, bradicardia e alteração respiratória, e deve ser tratada com anti-hipertensivo para reduzir o risco de ressangramento.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Reúne hipertensão arterial, bradicardia e alteração do padrão respiratório, e costuma indicar hipertensão intracraniana grave, já tardia.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -3619,13 +4253,13 @@
                   "position": 2
                 },
                 {
-                  "body": "O uso de anticoagulante e a idade avançada indicam tomografia de crânio, mesmo com Glasgow 15.",
-                  "is_correct": true,
+                  "body": "A suspensão do anticoagulante permite a alta sem exame de imagem, pois interrompe o risco de sangramento intracraniano tardio.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "A suspensão do anticoagulante permite a alta sem exame de imagem, pois interrompe o risco de sangramento intracraniano tardio.",
-                  "is_correct": false,
+                  "body": "O uso de anticoagulante e a idade avançada indicam tomografia de crânio, mesmo com Glasgow 15.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -3648,18 +4282,18 @@
               ],
               "options": [
                 {
-                  "body": "Evitar hipóxia e hipotensão é prioridade, pois mesmo episódios isolados se associam a pior desfecho neurológico no TCE grave.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "A hipotensão no TCE isolado é esperada e dispensa a investigação de sangramento abdominal, torácico ou pélvico associado.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "A infusão de soluções hipotônicas previne o edema cerebral e deve ser priorizada mesmo nos pacientes que chegam hipotensos.",
                   "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Evitar hipóxia e hipotensão é prioridade, pois mesmo episódios isolados se associam a pior desfecho neurológico no TCE grave.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -3687,18 +4321,18 @@
               ],
               "options": [
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "IV, apenas.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "II e III, apenas.",
                   "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -3809,18 +4443,18 @@
                   "position": 1
                 },
                 {
-                  "body": "A hiperextensão cervical é a manobra de escolha para abrir a via aérea desse paciente antes da intubação orotraqueal.",
-                  "is_correct": false,
+                  "body": "Deve-se presumir lesão cervical e manter a restrição de movimento da coluna, com estabilização manual em linha durante a intubação.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "O colar cervical deve ser retirado e o pescoço hiperestendido, pois a prioridade da via aérea supera o risco de lesão da coluna.",
+                  "body": "A hiperextensão cervical é a manobra de escolha para abrir a via aérea desse paciente antes da intubação orotraqueal.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Deve-se presumir lesão cervical e manter a restrição de movimento da coluna, com estabilização manual em linha durante a intubação.",
-                  "is_correct": true,
+                  "body": "O colar cervical deve ser retirado e o pescoço hiperestendido, pois a prioridade da via aérea supera o risco de lesão da coluna.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -3882,13 +4516,13 @@
               ],
               "options": [
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "I, II, III e IV.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -3965,18 +4599,18 @@
                   "position": 1
                 },
                 {
-                  "body": "A alta exige acompanhante responsável e orientação escrita sobre sinais de alarme, como vômitos e sonolência crescente.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "A alta pode ser dada sem acompanhante sempre que o Glasgow for 15, pois a normalidade da tomografia afasta complicações.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Recomenda-se repouso absoluto no leito por um mês, com proibição de leitura e de qualquer atividade cognitiva.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A alta exige acompanhante responsável e orientação escrita sobre sinais de alarme, como vômitos e sonolência crescente.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -3999,23 +4633,23 @@
               ],
               "options": [
                 {
-                  "body": "Os anticonvulsivantes são contraindicados no TCE grave, porque rebaixam o nível de consciência e impedem a avaliação neurológica.",
-                  "is_correct": false,
+                  "body": "A profilaxia por cerca de sete dias reduz crises precoces no TCE grave, mas não previne a epilepsia pós-traumática tardia.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "A profilaxia só é indicada depois da terceira crise convulsiva, que caracteriza a epilepsia pós-traumática precoce.",
+                  "body": "Os anticonvulsivantes são contraindicados no TCE grave, porque rebaixam o nível de consciência e impedem a avaliação neurológica.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "A profilaxia deve ser mantida por tempo indefinido, pois previne a epilepsia pós-traumática tardia na maioria dos casos.",
+                  "body": "A profilaxia só é indicada depois da terceira crise convulsiva, que caracteriza a epilepsia pós-traumática precoce.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "A profilaxia por cerca de sete dias reduz crises precoces no TCE grave, mas não previne a epilepsia pós-traumática tardia.",
-                  "is_correct": true,
+                  "body": "A profilaxia deve ser mantida por tempo indefinido, pois previne a epilepsia pós-traumática tardia na maioria dos casos.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
