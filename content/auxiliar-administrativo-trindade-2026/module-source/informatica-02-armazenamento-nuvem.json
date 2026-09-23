@@ -69,8 +69,8 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Ela cria obrigatoriamente uma cópia offline imutável de cada arquivo.",
-            "is_correct": false
+            "body": "Ela mantém correspondência entre arquivos do dispositivo e da nuvem, propagando alterações conforme a sincronização.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -81,14 +81,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Ela impede que arquivos sejam acessados por outros dispositivos do mesmo usuário.",
+            "body": "Ela cria obrigatoriamente uma cópia offline imutável de cada arquivo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Ela mantém correspondência entre arquivos do dispositivo e da nuvem, propagando alterações conforme a sincronização.",
-            "is_correct": true
+            "body": "Ela impede que arquivos sejam acessados por outros dispositivos do mesmo usuário.",
+            "is_correct": false
           }
         ],
         "explanation": "A sincronização mantém os arquivos locais e os armazenados no OneDrive alinhados. Alterações, inclusões e exclusões podem ser propagadas entre os lados; isso não equivale a compactação, conversão para PDF ou cópia offline imutável.",
@@ -113,32 +113,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Fica permanentemente bloqueado para edição.",
+            "body": "Ocupa o mesmo espaço local que um arquivo sempre disponível.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Ocupa o mesmo espaço local que um arquivo sempre disponível.",
+            "body": "Fica permanentemente bloqueado para edição.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Só pode ser visualizado pelo administrador do sistema.",
+            "body": "É automaticamente excluído da nuvem após o primeiro acesso.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Pode aparecer no Explorador de Arquivos sem ocupar espaço local até ser aberto ou baixado.",
-            "is_correct": true
+            "body": "Só pode ser visualizado pelo administrador do sistema.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "É automaticamente excluído da nuvem após o primeiro acesso.",
-            "is_correct": false
+            "body": "Pode aparecer no Explorador de Arquivos sem ocupar espaço local até ser aberto ou baixado.",
+            "is_correct": true
           }
         ],
         "explanation": "Arquivos somente online aparecem no Explorador de Arquivos, mas não ocupam espaço local até serem baixados/abertos. A característica central é economizar armazenamento no dispositivo.",
@@ -163,26 +163,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Compartilhar com pessoas específicas e conceder permissão de edição apenas a elas.",
-            "is_correct": true
+            "body": "Marcar o arquivo como somente online, pois isso restringe automaticamente os destinatários.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Gerar um link público e confiar que somente os colegas o utilizarão.",
+            "body": "Mover o arquivo para a Lixeira e compartilhar o endereço da Lixeira.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Marcar o arquivo como somente online, pois isso restringe automaticamente os destinatários.",
+            "body": "Gerar um link público e confiar que somente os colegas o utilizarão.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Mover o arquivo para a Lixeira e compartilhar o endereço da Lixeira.",
-            "is_correct": false
+            "body": "Compartilhar com pessoas específicas e conceder permissão de edição apenas a elas.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -213,31 +213,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Está correto, porque todo arquivo sincronizado é necessariamente uma cópia imutável e independente.",
-            "is_correct": false
+            "body": "Está incorreto: sincronização pode propagar alterações e exclusões, enquanto backup é orientado à recuperação e deve ser planejado com essa finalidade.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Está correto, porque qualquer exclusão local jamais pode alcançar a nuvem.",
+            "body": "Está correto desde que o arquivo esteja em formato `.docx`.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Está incorreto: sincronização pode propagar alterações e exclusões, enquanto backup é orientado à recuperação e deve ser planejado com essa finalidade.",
-            "is_correct": true
+            "body": "Está correto, porque todo arquivo sincronizado é necessariamente uma cópia imutável e independente.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Está incorreto apenas porque backup exige obrigatoriamente mídia física.",
+            "body": "Está correto, porque qualquer exclusão local jamais pode alcançar a nuvem.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Está correto desde que o arquivo esteja em formato `.docx`.",
+            "body": "Está incorreto apenas porque backup exige obrigatoriamente mídia física.",
             "is_correct": false
           }
         ],
@@ -264,25 +264,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Arquivos Sob Demanda.",
+            "body": "Sincronização seletiva.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Compartilhamento por link.",
+            "body": "Arquivos Sob Demanda.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Sincronização seletiva.",
+            "body": "Modo somente online.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Modo somente online.",
+            "body": "Compartilhamento por link.",
             "is_correct": false
           },
           {
@@ -314,31 +314,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Marcar os arquivos como somente online e depois desligar a rede.",
+            "body": "Compartilhar consigo mesmo por link, pois links garantem abertura offline.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Marcar os arquivos/pastas como sempre disponíveis neste dispositivo antes de ficar offline.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "Excluir a pasta local para forçar o OneDrive a conservar uma cópia offline.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "Marcar os arquivos/pastas como sempre disponíveis neste dispositivo antes de ficar offline.",
+            "is_correct": true
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "Desativar a conta do OneDrive e confiar no cache do navegador.",
+            "body": "Marcar os arquivos como somente online e depois desligar a rede.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Compartilhar consigo mesmo por link, pois links garantem abertura offline.",
+            "body": "Desativar a conta do OneDrive e confiar no cache do navegador.",
             "is_correct": false
           }
         ],
@@ -364,13 +364,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
+            "body": "Apenas II está correta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas II está correta.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           },
           {
