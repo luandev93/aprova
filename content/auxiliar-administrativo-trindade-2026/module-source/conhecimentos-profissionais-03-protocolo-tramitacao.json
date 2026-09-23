@@ -43,26 +43,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "eliminar qualquer necessidade de arquivo.",
+            "body": "substituir todo conteúdo do documento por um número.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "substituir todo conteúdo do documento por um número.",
-            "is_correct": false
+            "body": "registrar o recebimento e permitir identificação e acompanhamento de documentos/processos.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "dispensar encaminhamento ao setor competente.",
+            "body": "eliminar qualquer necessidade de arquivo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "registrar o recebimento e permitir identificação e acompanhamento de documentos/processos.",
-            "is_correct": true
+            "body": "dispensar encaminhamento ao setor competente.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -94,32 +94,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "definir automaticamente o mérito do pedido.",
+            "body": "substituir o nome do interessado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "identificar o documento/processo e apoiar o controle de sua tramitação.",
-            "is_correct": true
+            "body": "dispensar registro de movimentações posteriores.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir o nome do interessado.",
+            "body": "eliminar a data de recebimento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "eliminar a data de recebimento.",
+            "body": "definir automaticamente o mérito do pedido.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "dispensar registro de movimentações posteriores.",
-            "is_correct": false
+            "body": "identificar o documento/processo e apoiar o controle de sua tramitação.",
+            "is_correct": true
           }
         ],
         "explanation": "O e-ARQ Brasil define o número de protocolo como identificador atribuído no registro para permitir identificação e controle da tramitação.",
@@ -145,7 +145,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "deixá-lo sobre a mesa até alguém solicitar.",
+            "body": "alterar o conteúdo para facilitar análise.",
             "is_correct": false
           },
           {
@@ -157,14 +157,14 @@
           {
             "position": 3,
             "label": "C",
-            "body": "registrar a entrada conforme o sistema/procedimento e gerar a identificação aplicável.",
-            "is_correct": true
+            "body": "deixá-lo sobre a mesa até alguém solicitar.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o conteúdo para facilitar análise.",
-            "is_correct": false
+            "body": "registrar a entrada conforme o sistema/procedimento e gerar a identificação aplicável.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -196,7 +196,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ao próprio interessado.",
+            "body": "sempre à chefia máxima.",
             "is_correct": false
           },
           {
@@ -208,20 +208,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "a qualquer servidor conhecido.",
-            "is_correct": false
+            "body": "ao setor competente identificado pelo fluxo.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "sempre à chefia máxima.",
+            "body": "a qualquer servidor conhecido.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ao setor competente identificado pelo fluxo.",
-            "is_correct": true
+            "body": "ao próprio interessado.",
+            "is_correct": false
           }
         ],
         "explanation": "Encaminhamento adequado exige identificar o destino competente, evitando circulação aleatória.",
@@ -265,13 +265,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "elimina necessidade de destino.",
+            "body": "impede qualquer atraso futuro.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "impede qualquer atraso futuro.",
+            "body": "elimina necessidade de destino.",
             "is_correct": false
           }
         ],
@@ -304,7 +304,7 @@
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o teor do pedido depois do registro sem controle.",
+            "body": "substituir todos os anexos.",
             "is_correct": false
           },
           {
@@ -322,7 +322,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "substituir todos os anexos.",
+            "body": "alterar o teor do pedido depois do registro sem controle.",
             "is_correct": false
           }
         ],
@@ -349,7 +349,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "encaminhar sem registro por estar no mesmo prédio.",
+            "body": "trocar o número do processo.",
             "is_correct": false
           },
           {
@@ -361,13 +361,13 @@
           {
             "position": 3,
             "label": "C",
-            "body": "trocar o número do processo.",
+            "body": "retirar documentos para reduzir volume.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "retirar documentos para reduzir volume.",
+            "body": "encaminhar sem registro por estar no mesmo prédio.",
             "is_correct": false
           },
           {
@@ -406,25 +406,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "o servidor imagina que provavelmente esteja lá.",
+            "body": "o usuário prefere esse status.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o usuário prefere esse status.",
+            "body": "o processo já foi concluído.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "o processo já foi concluído.",
+            "body": "não existe informação sobre a localização.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "não existe informação sobre a localização.",
+            "body": "o servidor imagina que provavelmente esteja lá.",
             "is_correct": false
           }
         ],
@@ -451,14 +451,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "deixá-lo parado até o usuário reclamar.",
-            "is_correct": false
+            "body": "corrigir o encaminhamento pelo fluxo competente, registrando a nova movimentação.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "corrigir o encaminhamento pelo fluxo competente, registrando a nova movimentação.",
-            "is_correct": true
+            "body": "criar novo número e abandonar o antigo.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -469,13 +469,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "criar novo número e abandonar o antigo.",
+            "body": "apagar a movimentação equivocada sem deixar histórico.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar a movimentação equivocada sem deixar histórico.",
+            "body": "deixá-lo parado até o usuário reclamar.",
             "is_correct": false
           }
         ],
@@ -502,14 +502,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "informar que está com determinado analista sem confirmação.",
+            "body": "alterar o sistema para indicar análise.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o sistema para indicar análise.",
-            "is_correct": false
+            "body": "explicar o último registro confirmado e orientar/verificar o andamento pelo fluxo competente.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -520,13 +520,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "explicar o último registro confirmado e orientar/verificar o andamento pelo fluxo competente.",
-            "is_correct": true
+            "body": "recusar qualquer informação.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "recusar qualquer informação.",
+            "body": "informar que está com determinado analista sem confirmação.",
             "is_correct": false
           }
         ],
@@ -553,8 +553,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "data, origem, destino e registro de entrega/movimentação conforme procedimento.",
-            "is_correct": true
+            "body": "somente uma marca na capa.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -565,19 +565,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "somente uma marca na capa.",
-            "is_correct": false
+            "body": "data, origem, destino e registro de entrega/movimentação conforme procedimento.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "nenhum registro se os setores forem próximos.",
+            "body": "troca do número do processo a cada setor.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "troca do número do processo a cada setor.",
+            "body": "nenhum registro se os setores forem próximos.",
             "is_correct": false
           }
         ],
@@ -604,13 +604,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar o processo inteiro.",
+            "body": "deixar a unidade errada decidir.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar outro processo idêntico.",
+            "body": "apagar o processo inteiro.",
             "is_correct": false
           },
           {
@@ -622,13 +622,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o conteúdo para justificar o destino.",
+            "body": "criar outro processo idêntico.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "deixar a unidade errada decidir.",
+            "body": "alterar o conteúdo para justificar o destino.",
             "is_correct": false
           }
         ],
@@ -667,20 +667,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "cancelar o mais novo sem conferir.",
+            "body": "apagar ambos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "confirmar se são realmente duplicados, verificar anexos, datas e movimentações e seguir o procedimento de tratamento da duplicidade.",
-            "is_correct": true
+            "body": "cancelar o mais novo sem conferir.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar ambos.",
-            "is_correct": false
+            "body": "confirmar se são realmente duplicados, verificar anexos, datas e movimentações e seguir o procedimento de tratamento da duplicidade.",
+            "is_correct": true
           }
         ],
         "explanation": "Duplicidade aparente precisa ser confirmada; registros podem ter diferenças relevantes.",
@@ -706,32 +706,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "decidir o mérito do pedido.",
+            "body": "enviar a todos os setores ao mesmo tempo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "enviar a todos os setores ao mesmo tempo.",
+            "body": "devolver sem análise do destino.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "arquivar imediatamente.",
+            "body": "decidir o mérito do pedido.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "devolver sem análise do destino.",
-            "is_correct": false
+            "body": "identificar o fluxo/competência e encaminhar à unidade responsável, preservando o registro.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "identificar o fluxo/competência e encaminhar à unidade responsável, preservando o registro.",
-            "is_correct": true
+            "body": "arquivar imediatamente.",
+            "is_correct": false
           }
         ],
         "explanation": "O protocolo faz triagem/encaminhamento conforme competência, sem substituir a análise material do setor responsável.",
@@ -757,25 +757,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "cor do papel e tamanho do arquivo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "número/identificador, data, origem, destino e situação da movimentação.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "cor do papel e tamanho do arquivo.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "nome do computador usado apenas.",
+            "body": "preferência do usuário.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "preferência do usuário.",
+            "body": "nome do computador usado apenas.",
             "is_correct": false
           },
           {
@@ -808,31 +808,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "para permitir cálculo e acompanhamento do prazo.",
-            "is_correct": true
+            "body": "para evitar qualquer necessidade de prioridade.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "para definir automaticamente a decisão.",
+            "body": "para substituir a assinatura.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "para dispensar análise.",
+            "body": "para definir automaticamente a decisão.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "para substituir a assinatura.",
-            "is_correct": false
+            "body": "para permitir cálculo e acompanhamento do prazo.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "para evitar qualquer necessidade de prioridade.",
+            "body": "para dispensar análise.",
             "is_correct": false
           }
         ],
@@ -865,25 +865,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "apagar a referência ao anexo.",
+            "body": "criar anexo substituto.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar anexo substituto.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "label": "D",
             "body": "registrar a ocorrência, verificar o histórico e providenciar a regularização conforme fluxo.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "label": "D",
+            "body": "abrir novo processo sem vínculo.",
+            "is_correct": false
+          },
+          {
             "position": 5,
             "label": "E",
-            "body": "abrir novo processo sem vínculo.",
+            "body": "apagar a referência ao anexo.",
             "is_correct": false
           }
         ],
@@ -910,26 +910,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "manter o mesmo histórico/identificador e registrar a nova movimentação, conforme o procedimento.",
-            "is_correct": true
+            "body": "apagar movimentações anteriores.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar movimentações anteriores.",
+            "body": "atribuir novo número sem necessidade.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "atribuir novo número sem necessidade.",
+            "body": "remover documentos analisados.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "remover documentos analisados.",
-            "is_correct": false
+            "body": "manter o mesmo histórico/identificador e registrar a nova movimentação, conforme o procedimento.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -967,26 +967,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "alterar a data de recebimento.",
+            "body": "criar urgência informal sem base.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar urgência informal sem base.",
-            "is_correct": false
+            "body": "registrar a prioridade e a movimentação segundo o fluxo, usando o tratamento previsto.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar todos os demais procedimentos.",
+            "body": "alterar a data de recebimento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar a prioridade e a movimentação segundo o fluxo, usando o tratamento previsto.",
-            "is_correct": true
+            "body": "ignorar todos os demais procedimentos.",
+            "is_correct": false
           }
         ],
         "explanation": "Urgência não elimina rastreabilidade; deve seguir o procedimento aplicável.",
@@ -1012,32 +1012,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "consultar o registro e informar o status disponível de forma clara, observadas restrições de acesso.",
-            "is_correct": true
+            "body": "divulgar dados restritos de terceiros.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "informar qualquer etapa provável.",
+            "body": "pedir novo requerimento para cada consulta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "divulgar dados restritos de terceiros.",
+            "body": "alterar o status para “concluído”.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o status para “concluído”.",
+            "body": "informar qualquer etapa provável.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "pedir novo requerimento para cada consulta.",
-            "is_correct": false
+            "body": "consultar o registro e informar o status disponível de forma clara, observadas restrições de acesso.",
+            "is_correct": true
           }
         ],
         "explanation": "O número de protocolo permite localizar o registro e comunicar a situação efetiva, respeitando acesso.",
@@ -1063,19 +1063,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o PDF fica maior.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "a tramitação pode perder rastreabilidade oficial e controle de prazo/localização.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "o PDF fica maior.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "o e-mail sempre invalida o conteúdo.",
+            "body": "o número do processo é automaticamente cancelado.",
             "is_correct": false
           },
           {
@@ -1087,7 +1087,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "o número do processo é automaticamente cancelado.",
+            "body": "o e-mail sempre invalida o conteúdo.",
             "is_correct": false
           }
         ],
@@ -1114,19 +1114,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar silenciosamente o histórico.",
+            "body": "criar novo processo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar novo processo.",
-            "is_correct": false
+            "body": "registrar a divergência, verificar a movimentação real e corrigir o controle conforme o procedimento, preservando rastreabilidade.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "considerar correto o local físico e apagar o sistema.",
+            "body": "alterar silenciosamente o histórico.",
             "is_correct": false
           },
           {
@@ -1138,8 +1138,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "registrar a divergência, verificar a movimentação real e corrigir o controle conforme o procedimento, preservando rastreabilidade.",
-            "is_correct": true
+            "body": "considerar correto o local físico e apagar o sistema.",
+            "is_correct": false
           }
         ],
         "explanation": "Divergência entre realidade e registro precisa ser conciliada com evidência, sem apagar histórico de forma arbitrária.",
@@ -1165,32 +1165,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o número comprova deferimento.",
+            "body": "o número só existe após decisão final.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o número só existe após decisão final.",
+            "body": "todo protocolo gera direito automático.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "todo protocolo gera direito automático.",
+            "body": "o protocolo dispensa análise.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "o protocolo identifica/registre o recebimento e tramitação, mas não substitui a decisão de mérito.",
-            "is_correct": true
+            "body": "o número comprova deferimento.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o protocolo dispensa análise.",
-            "is_correct": false
+            "body": "o protocolo identifica/registre o recebimento e tramitação, mas não substitui a decisão de mérito.",
+            "is_correct": true
           }
         ],
         "explanation": "Protocolo comprova ingresso/identificação; deferimento depende de análise do mérito.",
@@ -1216,7 +1216,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "excesso de informação.",
+            "body": "erro de formatação do documento.",
             "is_correct": false
           },
           {
@@ -1228,19 +1228,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "duplicidade de assinatura.",
+            "body": "falha de impressão.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "erro de formatação do documento.",
+            "body": "excesso de informação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "falha de impressão.",
+            "body": "duplicidade de assinatura.",
             "is_correct": false
           }
         ],
@@ -1267,31 +1267,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "tratar qualquer cópia digital como novo processo.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "manter identificação e vínculo claros entre a representação digital e o processo original, conforme o sistema de gestão.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "encaminhar cópias sem referência.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "apagar o número do original.",
+            "body": "usar nomes aleatórios para cada arquivo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar nomes aleatórios para cada arquivo.",
+            "body": "tratar qualquer cópia digital como novo processo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "encaminhar cópias sem referência.",
+            "body": "apagar o número do original.",
             "is_correct": false
           }
         ],
@@ -1324,25 +1324,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "somente a data de abertura.",
+            "body": "o nome do interessado apenas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "sequência de movimentações com datas, unidades de origem/destino e responsáveis/eventos conforme o sistema.",
-            "is_correct": true
+            "body": "somente a data de abertura.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "uma anotação sem data.",
-            "is_correct": false
+            "body": "sequência de movimentações com datas, unidades de origem/destino e responsáveis/eventos conforme o sistema.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o nome do interessado apenas.",
+            "body": "uma anotação sem data.",
             "is_correct": false
           }
         ],
@@ -1369,32 +1369,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "nenhum, porque o documento existe.",
+            "body": "o número de protocolo deixa de existir.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o arquivo é apagado.",
-            "is_correct": false
+            "body": "informação incorreta ao usuário e indicadores/prazos distorcidos, exigindo atualização conforme o fluxo.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o processo se torna inválido automaticamente.",
+            "body": "nenhum, porque o documento existe.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "o número de protocolo deixa de existir.",
+            "body": "o processo se torna inválido automaticamente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "informação incorreta ao usuário e indicadores/prazos distorcidos, exigindo atualização conforme o fluxo.",
-            "is_correct": true
+            "body": "o arquivo é apagado.",
+            "is_correct": false
           }
         ],
         "explanation": "Status desatualizado compromete informação, gestão e acompanhamento.",
@@ -1420,7 +1420,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
+            "body": "Apenas II e III estão corretas.",
             "is_correct": false
           },
           {
@@ -1432,19 +1432,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas I e III estão corretas.",
-            "is_correct": true
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Apenas II e III estão corretas.",
-            "is_correct": false
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           }
         ],
@@ -1471,32 +1471,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar toda a movimentação e fingir que não ocorreu.",
+            "body": "alterar o assunto do documento para combinar com o setor errado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o assunto do documento para combinar com o setor errado.",
+            "body": "criar novo processo e descartar o anterior.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar novo processo e descartar o anterior.",
+            "body": "esperar o setor errado devolver sem registrar nada.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "corrigir o destino pelo procedimento, registrar o redirecionamento e preservar o número/histórico aplicável.",
-            "is_correct": true
+            "body": "apagar toda a movimentação e fingir que não ocorreu.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "esperar o setor errado devolver sem registrar nada.",
-            "is_correct": false
+            "body": "corrigir o destino pelo procedimento, registrar o redirecionamento e preservar o número/histórico aplicável.",
+            "is_correct": true
           }
         ],
         "explanation": "A correção deve preservar a identidade do processo e registrar o redirecionamento.",
@@ -1522,31 +1522,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "prometer resultado antes da análise.",
+            "body": "dispensar qualquer prazo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "dispensar qualquer prazo.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "localizar o processo, informar etapas confirmadas e identificar atrasos ou desvios de tramitação.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "alterar documentos sem registro.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "alterar documentos sem registro.",
+            "body": "ocultar movimentações internas.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ocultar movimentações internas.",
+            "body": "prometer resultado antes da análise.",
             "is_correct": false
           }
         ],
