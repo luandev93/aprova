@@ -77,7 +77,8 @@ Administrativo — não Matemática, Informática ou Raciocínio Lógico.
 | 6 | 2026-09-23 | `ce882ca` | **Piloto cp-02 Anafilaxia**: aula de 8,7 mil caracteres + 16 questões (3 fáceis, 7 médias, 6 difíceis; 4 multi-item, 6 casos clínicos; enunciado médio de 507 caracteres). Ciclo completo rodado: builder → `audit_antipadrao.py` (0 bloqueios, 3 avisos estatísticos de lote pequeno) → `content-import -dry-run` (válido). Auditoria ajustada para não tratar combinações "I e III, apenas" como distrator reciclado | Testes cegos e revisão médica do piloto; calibração em provas IGEDUC de Médico; seguir para os demais tópicos de Conhecimentos Profissionais |
 | 7 | 2026-09-23 | `72cbc99` | **"O simulado é 100% do cargo?"** verificado no código: conteúdo sim (só disciplinas do curso e só tópicos `OFICIAL`), proporção sim se os pesos estiverem gravados (teste Go novo prova 10/5/5/15/15; sem pesos vira 10 por disciplina), fidelidade à prova ainda não (quantidade, tempo, nota, ordem). Achado: o app não filtra `review_status`; o builder passa a excluir `BLOQUEADA` e o build final exige `VALIDADA` (+1 teste). Especificação do "simulado oficial do cargo" no plano §9.3 | Seguir a autoria de Conhecimentos Profissionais |
 | 8 | 2026-09-23 | `a88989d` | **cp-26 Trauma Cranioencefálico**: aula de 7 mil caracteres + 16 questões (ATLS, Brain Trauma Foundation 4ª ed., Canadian CT Head Rule, NICE NG232, GCS-P, CRASH). Disciplina com 32 questões: `audit_antipadrao.py` com 0 bloqueios e 0 avisos; gabarito 6/7/6/7/6; dry-run válido | Próximos tópicos de Conhecimentos Profissionais por incidência: PCR/RCP, ACLS, BLS, SCA, sepse, choque |
-| 9 | 2026-09-23 | *este commit* | **"Exu contamina Trindade?"** verificado no código: não para quem tem um só módulo (toda rota do aluno filtra por acesso e curso; nada fixo no frontend; conteúdo em arquivos próprios). Para quem tem os dois módulos: o desempenho por tópico mistura por título (a frente paralela já corrige) e "zerar progresso" apaga a conta inteira (pendente para a F3). Análise no plano §9.7 | Seguir a autoria de Conhecimentos Profissionais |
+| 9 | 2026-09-23 | `b1c6b78` | **"Exu contamina Trindade?"** verificado no código: não para quem tem um só módulo (toda rota do aluno filtra por acesso e curso; nada fixo no frontend; conteúdo em arquivos próprios). Para quem tem os dois módulos: o desempenho por tópico mistura por título (a frente paralela já corrige) e "zerar progresso" apaga a conta inteira (pendente para a F3). Análise no plano §9.7 | Seguir a autoria de Conhecimentos Profissionais |
+| 10 | 2026-09-23 | *este commit* | **Pesquisa de História de Exu conferida**: matriz com 33 fatos (20 confirmados em página oficial via busca, 6 em fonte secundária, 2 divergentes, 4 não confirmados, 1 corrigido). Erros na pesquisa recebida: data do título do Barão de Exu (era a data da morte), número de distritos (IBGE indica seis, com Posto da Serra), "Fazenda da Torre" (é Casa da Torre). Filtro por módulo do Perfil registrado como já em produção | Obter as páginas oficiais bloqueadas (IBGE, prefeitura, Câmara, SGB) para fechar as lacunas de geografia e economia |
 
 ## O simulado é 100% do cargo?
 
@@ -99,10 +100,10 @@ e plano em [`medico-plantonista-exu-2026-plano.md`](medico-plantonista-exu-2026-
 ## Exu contamina Trindade (e vice-versa)?
 
 **Para o aluno com um só módulo, não.** Detalhe no plano §9.7. Para quem
-comprar os dois: o desempenho por tópico do Perfil mistura as duas provas
-(a frente paralela já traz o filtro por módulo), e "zerar respostas" ou
-"zerar simulados" apaga o histórico dos dois cursos (a corrigir na F3,
-depois da integração, porque a frente paralela altera o mesmo arquivo).
+comprar os dois: o desempenho por tópico já está separado pelo filtro de
+módulo do Perfil, em produção (confirmado pelo responsável em 23/09). Falta
+confirmar se "zerar respostas" e "zerar simulados" também respeitam o
+módulo; no código de `cf961c2`, apagavam a conta inteira.
 
 ## Lições do lote-piloto
 
@@ -156,5 +157,10 @@ cursos de Trindade; relatório reproduzível com
 - O manifesto de Exu fica fora de `rebalance-answer-key.mjs` e
   `audit-answer-key-balance.mjs`, que filtram `-trindade-pe-2026-v3.json`; nenhuma
   ferramenta da frente paralela reescreve arquivos desta frente.
+- História e Geografia de Exu: base de fatos em
+  `content/medico-plantonista-exu/fontes/historia-geografia-exu-fatos.json`.
+  Lacunas atuais: aspectos econômicos (nenhum fato), físicos e sociais (um
+  cada). Não há como cumprir a cota de 11 questões nesses tópicos sem fonte;
+  a cota será reduzida se as páginas oficiais não forem obtidas.
 - História e Geografia de Exu é a disciplina de maior risco factual: exige
   fonte primária citada em cada questão (plano §4).

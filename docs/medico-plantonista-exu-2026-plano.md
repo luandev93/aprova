@@ -87,6 +87,13 @@ prova** e **número de tópicos** (cada tópico precisa de cobertura mínima):
   (IBGE Cidades, site e leis municipais de Exu, Assembleia/Governo de PE,
   Fundaj, IPHAN, Condepe/Fidem) e nenhum dado numérico entra sem fonte com
   data. Tópico sem fonte suficiente fica com cota menor, sem enchimento.
+  A base de fatos conferidos está em
+  [`content/medico-plantonista-exu/fontes/historia-geografia-exu-fatos.json`](../content/medico-plantonista-exu/fontes/historia-geografia-exu-fatos.json):
+  só fatos `CONFIRMADO_*` podem virar gabarito, e toda questão da disciplina
+  exige conferência humana na página oficial antes de `VALIDADA`. Nenhuma
+  prova anterior cobrou História de Exu; a IGEDUC cobrou "História e
+  Geografia do município" em Pombos (2023) e Itapissuma (2024), que servem de
+  calibração de formato.
 - **Saúde Pública:** mesmos temas da Saúde Pública de Trindade. A regra de 0%
   de reuso literal vale; a trava P4 compara contra todos os manifestos.
 - **Direito Administrativo:** base na Constituição, nas Leis 8.429/1992
@@ -422,8 +429,8 @@ Verificado no código de produção (`cf961c2`) e na branch paralela.
 | Ponto | Hoje | Situação |
 |---|---|---|
 | Painel e Matérias | enviam o módulo selecionado; o painel sem `module_id` somaria os módulos e usaria a maior data de prova | ok: o frontend sempre envia o módulo |
-| Desempenho por tópico (Perfil) | agrupa por **título** de disciplina e tópico em todos os módulos: "Saúde Pública / SUS" de Trindade e de Exu viram uma linha só | a frente paralela acrescenta filtro por módulo nessa rota; resolvido após a integração, se o Perfil enviar o módulo |
-| Zerar respostas e zerar simulados (Perfil) | apagam o histórico da conta inteira | pendente: zerar no módulo de Exu apagaria também o de Trindade. Corrigir com escopo por módulo, depois da integração (a frente paralela mexe no mesmo arquivo) |
+| Desempenho por tópico (Perfil) | no código de `cf961c2`, agrupava por **título** em todos os módulos | **resolvido**: o filtro por módulo do Perfil já está em produção (confirmado pelo responsável em 23/09) |
+| Zerar respostas e zerar simulados (Perfil) | no código de `cf961c2`, apagam o histórico da conta inteira | a confirmar se o filtro novo também limita o "zerar" ao módulo; se não, corrigir o escopo depois da integração |
 | Tempo de estudo | por conta | aceitável: é o tempo da pessoa, não do cargo |
 
 **Risco operacional:** o acesso é concedido pelo admin por módulo. Liberar o
