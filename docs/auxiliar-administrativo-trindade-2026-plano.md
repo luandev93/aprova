@@ -17,7 +17,7 @@ O usuário autorizou planejamento, execução editorial, desenvolvimento e escri
 - Edital vigente reconferido na página oficial do IGEDUC e na versão atualizada em 17/09/2026: 4 disciplinas e 59 tópicos oficiais (9 + 15 + 20 + 15), sem alteração da matriz. A primeira retificação alterou a distribuição de vagas de Auxiliar Administrativo para 19 AC + 2 PCD (21 no total).
 - Código do CLI e implementação do importador v3 inspecionados. Existem riscos específicos descritos abaixo.
 - Inventário integral do banco de produção: PENDENTE. O GitHub/staging já foi inventariado, mas não prova que o acervo em produção é idêntico.
-- Questões produzidas nesta frente: **1.118** = 50 de calibração + **240 de Português** + **180 de Informática** + **480 de Conhecimentos Profissionais** + **168 de Direito Administrativo**. Todas permanecem PENDENTE; questões globalmente validadas: **0/1.000**. Há **52/59 tópicos com aula em rascunho**.
+- Questões produzidas nesta frente: **1.250** = 50 de calibração + **1.200 tópicas** (240 Português + 180 Informática + 480 Conhecimentos Profissionais + 300 Direito Administrativo). Todas permanecem PENDENTE; questões globalmente validadas: **0/1.000**. Há **59/59 tópicos com aula em rascunho**.
 - Migration, importação, publicação e deploy: NÃO EXECUTADOS.
 
 ## Progresso verificável
@@ -34,7 +34,7 @@ Etapas de acompanhamento, com peso igual apenas como checklist (não como estima
 9. [ ] Aprovar ensaio transacional e pacote de implantação.
 10. [ ] Implantar após autorização e confirmar funcionamento.
 
-Checklist estrutural: Fase 1 concluída para produção editorial; Fase 2 permanece aberta no baseline real de produção; Fase 3 possui calibração de 50 questões; Fase 4 concluiu Português, Informática e Conhecimentos Profissionais e avançou Direito Administrativo para **168/300 em 8/15 tópicos**. Produzidas: **1.118 PENDENTE**. O volume bruto supera 1.000, mas o gate de 1.000 globalmente validadas continua **0/1.000** até deduplicação e auditoria contra produção.
+Checklist estrutural: Fase 1 concluída para produção editorial; Fase 2 permanece aberta no baseline real de produção; Fase 3 possui calibração de 50 questões; Fase 4 atingiu **produção bruta completa: 1.200 questões tópicas em 59/59 tópicos**. Total incluindo calibração: **1.250 PENDENTE**. O gate global continua **0/1.000** até deduplicação contra produção, auditoria semântica final e testes isolados.
 Atualizar este arquivo e os relatórios a cada lote/commit; registrar produzido, revisado, bloqueado e aprovado separadamente. Não apresentar 30% do checklist como 30% do curso pronto.
 
 ## Matriz e metas
@@ -528,3 +528,21 @@ Atualização 2026-09-23:
 - total da frente: **1.118 questões PENDENTE**;
 - próximo: **AUX-DA-09 Poderes administrativos — 22 questões**;
 - produção continua intocada.
+
+
+### Marco F4 final — produção bruta completa
+- Português: **240/240 em 9/9 tópicos**;
+- Informática: **180/180 em 15/15 tópicos**;
+- Conhecimentos Profissionais: **480/480 em 20/20 tópicos**;
+- Direito Administrativo: **300/300 em 15/15 tópicos**;
+- total tópico oficial: **1.200/1.200 questões**;
+- lote de calibração separado: **50 questões**;
+- total produzido na frente: **1.250 PENDENTE**;
+- aulas em rascunho: **59/59**;
+- Direito Administrativo final: **89 fácil / 113 média / 98 difícil**;
+- gabarito Direito Administrativo: **A64/B64/C60/D57/E55**, ordem randomizada, max streak 3, 25/25 transições;
+- erros estruturais locais em Direito Administrativo: **0**;
+- duplicatas exatas de enunciado dentro do bloco Direito Administrativo: **0**;
+- referências explícitas à posição correta A–E: **0**;
+- próximo estágio: **Fase 5 — auditoria global, deduplicação e reposição se necessária**;
+- nenhum dado de produção foi alterado.
