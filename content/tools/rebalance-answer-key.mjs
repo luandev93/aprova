@@ -58,12 +58,9 @@ function shuffle(array, rng) {
   return copy;
 }
 
-// Monta um vetor de alvos [0..4] balanceado (quotas iguais +-1), sem letra repetindo
-// mais de MAX_STREAK vezes seguidas. Estratégia gulosa clássica: em cada posição,
-// escolhe entre as letras ainda disponíveis (excluindo a última usada, se ela já
-// completou a sequência máxima) aquela com maior cota restante — isso garante que a
-// solução sempre existe dado que as cotas ficam próximas de n/5 — com empates
-// desfeitos pelo rng para não produzir um padrão previsível tipo "A,B,C,D,E,A,B,C...".
+// Métricas usadas para rejeitar sequências excessivamente artificiais.
+// Repetições curtas são naturais; o objetivo é impedir ciclos, alternância forçada,
+// blocos A-B-C-D-E e outras periodicidades facilmente percebidas.
 function sequenceStats(targets) {
   let longest = 0;
   let current = 0;
