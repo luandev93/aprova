@@ -43,8 +43,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Ouvir a demanda, identificar o serviço procurado e orientar de forma clara o setor ou procedimento adequado.",
-            "is_correct": true
+            "body": "Encaminhar o cidadão ao primeiro setor disponível, sem verificar a demanda.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -55,19 +55,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Encaminhar o cidadão ao primeiro setor disponível, sem verificar a demanda.",
-            "is_correct": false
+            "body": "Ouvir a demanda, identificar o serviço procurado e orientar de forma clara o setor ou procedimento adequado.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Pedir que volte outro dia para evitar dúvidas no atendimento.",
+            "body": "Recusar orientação porque o servidor não executa pessoalmente o serviço solicitado.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Recusar orientação porque o servidor não executa pessoalmente o serviço solicitado.",
+            "body": "Pedir que volte outro dia para evitar dúvidas no atendimento.",
             "is_correct": false
           }
         ],
@@ -99,19 +99,19 @@
           {
             "position": 2,
             "label": "B",
-            "body": "adaptar a explicação para linguagem simples e compreensível, preservando a precisão.",
-            "is_correct": true
+            "body": "usar jargões para reduzir o tempo de atendimento.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "repetir o texto normativo sem qualquer contextualização.",
-            "is_correct": false
+            "body": "adaptar a explicação para linguagem simples e compreensível, preservando a precisão.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar jargões para reduzir o tempo de atendimento.",
+            "body": "repetir o texto normativo sem qualquer contextualização.",
             "is_correct": false
           },
           {
@@ -143,8 +143,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "priorizar aquele que possui relação pessoal com o servidor.",
-            "is_correct": false
+            "body": "aplicar critérios objetivos e tratamento igual, observadas as prioridades legais.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -155,19 +155,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "aplicar critérios objetivos e tratamento igual, observadas as prioridades legais.",
-            "is_correct": true
+            "body": "alterar requisitos conforme a impressão subjetiva do atendente.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "oferecer procedimento mais simples apenas a usuários conhecidos.",
+            "body": "priorizar aquele que possui relação pessoal com o servidor.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar requisitos conforme a impressão subjetiva do atendente.",
+            "body": "oferecer procedimento mais simples apenas a usuários conhecidos.",
             "is_correct": false
           }
         ],
@@ -193,25 +193,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "confirmar a informação em fonte institucional ou com a unidade competente antes de orientar.",
-            "is_correct": true
+            "body": "informar que qualquer documento serve.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "improvisar uma resposta para evitar espera.",
-            "is_correct": false
+            "body": "confirmar a informação em fonte institucional ou com a unidade competente antes de orientar.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "informar que qualquer documento serve.",
+            "body": "encerrar o atendimento sem explicação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "encerrar o atendimento sem explicação.",
+            "body": "improvisar uma resposta para evitar espera.",
             "is_correct": false
           },
           {
@@ -243,13 +243,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Responder no mesmo tom para impor autoridade.",
+            "body": "exigir pedido de desculpas antes de prestar informação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar a reclamação e continuar outro atendimento.",
+            "body": "Responder no mesmo tom para impor autoridade.",
             "is_correct": false
           },
           {
@@ -261,13 +261,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "interromper o serviço automaticamente.",
+            "body": "ignorar a reclamação e continuar outro atendimento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "exigir pedido de desculpas antes de prestar informação.",
+            "body": "interromper o serviço automaticamente.",
             "is_correct": false
           }
         ],
@@ -293,31 +293,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "A ordem de chegada é absoluta e nunca admite exceções.",
-            "is_correct": false
+            "body": "Prioridades legais podem justificar atendimento preferencial, além de situações de urgência e agendamento previstas.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "A chefia pode criar prioridade pessoal sem critério.",
+            "body": "A ordem de chegada é absoluta e nunca admite exceções.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Somente servidores públicos têm direito a prioridade.",
+            "body": "Quem reclamar recebe automaticamente prioridade.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Prioridades legais podem justificar atendimento preferencial, além de situações de urgência e agendamento previstas.",
-            "is_correct": true
+            "body": "Somente servidores públicos têm direito a prioridade.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Quem reclamar recebe automaticamente prioridade.",
+            "body": "A chefia pode criar prioridade pessoal sem critério.",
             "is_correct": false
           }
         ],
@@ -355,13 +355,13 @@
           {
             "position": 3,
             "label": "C",
-            "body": "informar somente metade dos requisitos para agilizar a fila.",
+            "body": "mandar o usuário pesquisar por conta própria, sem qualquer indicação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "mandar o usuário pesquisar por conta própria, sem qualquer indicação.",
+            "body": "informar somente metade dos requisitos para agilizar a fila.",
             "is_correct": false
           },
           {
@@ -393,13 +393,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "interromper o usuário assim que reconhecer uma palavra-chave.",
-            "is_correct": false
+            "body": "ouvir a solicitação, confirmar o entendimento e esclarecer pontos necessários antes do encaminhamento.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "presumir o pedido com base na aparência do usuário.",
+            "body": "evitar perguntas para encerrar rapidamente.",
             "is_correct": false
           },
           {
@@ -411,14 +411,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "evitar perguntas para encerrar rapidamente.",
+            "body": "presumir o pedido com base na aparência do usuário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ouvir a solicitação, confirmar o entendimento e esclarecer pontos necessários antes do encaminhamento.",
-            "is_correct": true
+            "body": "interromper o usuário assim que reconhecer uma palavra-chave.",
+            "is_correct": false
           }
         ],
         "explanation": "Confirmar o entendimento reduz ruído e ajuda a orientar corretamente.",
@@ -443,19 +443,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ocultar a manifestação para preservar indicadores.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "orientar o canal competente e, quando fizer parte do fluxo, registrar ou encaminhar a demanda.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "decidir pessoalmente toda reclamação, mesmo sem competência.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "exigir que toda manifestação seja presencial.",
+            "body": "ocultar a manifestação para preservar indicadores.",
             "is_correct": false
           },
           {
@@ -467,7 +467,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "decidir pessoalmente toda reclamação, mesmo sem competência.",
+            "body": "exigir que toda manifestação seja presencial.",
             "is_correct": false
           }
         ],
@@ -493,20 +493,20 @@
           {
             "position": 1,
             "label": "A",
-            "body": "identificar o serviço/protocolo, consultar a referência institucional vigente e explicar objetivamente o procedimento correto.",
-            "is_correct": true
+            "body": "desconsiderar os atendimentos anteriores e fornecer uma terceira orientação informal.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "desconsiderar os atendimentos anteriores e fornecer uma terceira orientação informal.",
+            "body": "afirmar que divergências são normais e não precisam ser corrigidas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "pedir que escolha a orientação que considerar melhor.",
-            "is_correct": false
+            "body": "identificar o serviço/protocolo, consultar a referência institucional vigente e explicar objetivamente o procedimento correto.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -517,7 +517,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "afirmar que divergências são normais e não precisam ser corrigidas.",
+            "body": "pedir que escolha a orientação que considerar melhor.",
             "is_correct": false
           }
         ],
@@ -543,7 +543,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "exigir o documento, porque o atendente pode criar requisitos preventivos.",
+            "body": "registrar a exigência como regra pessoal.",
             "is_correct": false
           },
           {
@@ -561,13 +561,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "substituir o requisito por taxa informal.",
+            "body": "exigir o documento, porque o atendente pode criar requisitos preventivos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar a exigência como regra pessoal.",
+            "body": "substituir o requisito por taxa informal.",
             "is_correct": false
           }
         ],
@@ -593,31 +593,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "informar aprovação para evitar nova consulta.",
+            "body": "alterar a data de entrada para reduzir percepção de atraso.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "dizer que não existe qualquer informação enquanto não houver decisão.",
-            "is_correct": false
+            "body": "explicar o status efetivamente disponível, o setor responsável e eventual prazo/canal de acompanhamento.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "fornecer documento interno restrito para provar que houve movimentação.",
+            "body": "dizer que não existe qualquer informação enquanto não houver decisão.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "explicar o status efetivamente disponível, o setor responsável e eventual prazo/canal de acompanhamento.",
-            "is_correct": true
+            "body": "fornecer documento interno restrito para provar que houve movimentação.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar a data de entrada para reduzir percepção de atraso.",
+            "body": "informar aprovação para evitar nova consulta.",
             "is_correct": false
           }
         ],
@@ -643,7 +643,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "recusar auxílio porque o formulário é responsabilidade exclusiva do usuário.",
+            "body": "omitir campos obrigatórios.",
             "is_correct": false
           },
           {
@@ -661,13 +661,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "mandar outro usuário preencher.",
+            "body": "recusar auxílio porque o formulário é responsabilidade exclusiva do usuário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "omitir campos obrigatórios.",
+            "body": "mandar outro usuário preencher.",
             "is_correct": false
           }
         ],
@@ -693,7 +693,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "praticar o ato para evitar reclamação.",
+            "body": "informar que nenhum órgão poderá tratar do assunto.",
             "is_correct": false
           },
           {
@@ -705,20 +705,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "informar que nenhum órgão poderá tratar do assunto.",
+            "body": "ignorar o cidadão.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar o cidadão.",
-            "is_correct": false
+            "body": "explicar com respeito o limite do setor e indicar, quando possível, o canal ou unidade competente.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "explicar com respeito o limite do setor e indicar, quando possível, o canal ou unidade competente.",
-            "is_correct": true
+            "body": "praticar o ato para evitar reclamação.",
+            "is_correct": false
           }
         ],
         "explanation": "Urbanidade não significa ultrapassar competência. O correto é orientar sem criar falsa expectativa.",
@@ -743,14 +743,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "continuar em voz alta porque o atendimento é público.",
+            "body": "dispensar qualquer verificação de identidade.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "reduzir exposição e adotar meio mais reservado quando a natureza da informação exigir.",
-            "is_correct": true
+            "body": "pedir ao usuário que publique os dados por escrito.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -761,13 +761,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "pedir ao usuário que publique os dados por escrito.",
-            "is_correct": false
+            "body": "reduzir exposição e adotar meio mais reservado quando a natureza da informação exigir.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "dispensar qualquer verificação de identidade.",
+            "body": "continuar em voz alta porque o atendimento é público.",
             "is_correct": false
           }
         ],
@@ -793,14 +793,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "orientar oralmente sem registrar nada, mesmo quando o sistema prevê protocolo.",
+            "body": "alterar o roteiro a cada atendimento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registrar a demanda e fornecer ao usuário referência para acompanhamento quando prevista.",
-            "is_correct": true
+            "body": "evitar confirmar o número do protocolo.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -811,14 +811,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o roteiro a cada atendimento.",
+            "body": "orientar oralmente sem registrar nada, mesmo quando o sistema prevê protocolo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "evitar confirmar o número do protocolo.",
-            "is_correct": false
+            "body": "registrar a demanda e fornecer ao usuário referência para acompanhamento quando prevista.",
+            "is_correct": true
           }
         ],
         "explanation": "Registro e referência de acompanhamento aumentam rastreabilidade e reduzem retornos desnecessários.",
@@ -843,7 +843,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar apenas a sigla, sem explicação.",
+            "body": "criar nova sigla mais curta.",
             "is_correct": false
           },
           {
@@ -861,13 +861,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "evitar qualquer explicação para não alongar o atendimento.",
+            "body": "usar apenas a sigla, sem explicação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar nova sigla mais curta.",
+            "body": "evitar qualquer explicação para não alongar o atendimento.",
             "is_correct": false
           }
         ],
@@ -893,31 +893,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "inadequada; o atendimento deve observar os meios oficialmente oferecidos e as regras de cada serviço.",
-            "is_correct": true
+            "body": "adequada apenas para pessoas idosas.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "adequada, porque e-mail sempre substitui os demais canais.",
-            "is_correct": false
+            "body": "inadequada; o atendimento deve observar os meios oficialmente oferecidos e as regras de cada serviço.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "adequada apenas para pessoas idosas.",
+            "body": "obrigatória para qualquer município.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "obrigatória para qualquer município.",
+            "body": "irrelevante, pois canais não integram a prestação do serviço.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "irrelevante, pois canais não integram a prestação do serviço.",
+            "body": "adequada, porque e-mail sempre substitui os demais canais.",
             "is_correct": false
           }
         ],
@@ -943,32 +943,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir toda legislação do órgão.",
+            "body": "registrar apenas nomes de servidores.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar taxas sem base legal.",
+            "body": "substituir toda legislação do órgão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar apenas nomes de servidores.",
-            "is_correct": false
+            "body": "informar serviços, formas de acesso, requisitos, etapas, prazos e padrões de atendimento.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "eliminar necessidade de atualização de procedimentos.",
+            "body": "criar taxas sem base legal.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "informar serviços, formas de acesso, requisitos, etapas, prazos e padrões de atendimento.",
-            "is_correct": true
+            "body": "eliminar necessidade de atualização de procedimentos.",
+            "is_correct": false
           }
         ],
         "explanation": "A Lei 13.460/2017 prevê Carta de Serviços com informações claras sobre serviços, requisitos, etapas, prazo, formas de prestação e manifestações.",
@@ -993,19 +993,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "dispensar toda documentação prevista.",
+            "body": "ignorar indícios objetivos de fraude.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "aceitar qualquer informação contraditória sem conferência.",
+            "body": "dispensar toda documentação prevista.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar indícios objetivos de fraude.",
+            "body": "substituir documentos obrigatórios por declaração verbal em qualquer hipótese.",
             "is_correct": false
           },
           {
@@ -1017,7 +1017,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "substituir documentos obrigatórios por declaração verbal em qualquer hipótese.",
+            "body": "aceitar qualquer informação contraditória sem conferência.",
             "is_correct": false
           }
         ],
@@ -1043,7 +1043,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "orientação clara e confirmada.",
+            "body": "uso de linguagem simples.",
             "is_correct": false
           },
           {
@@ -1061,14 +1061,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "informação vaga, contraditória e sem confirmação do procedimento.",
-            "is_correct": true
+            "body": "orientação clara e confirmada.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "uso de linguagem simples.",
-            "is_correct": false
+            "body": "informação vaga, contraditória e sem confirmação do procedimento.",
+            "is_correct": true
           }
         ],
         "explanation": "Informações vagas ou conflitantes favorecem retornos, erros e atrasos — exatamente o problema explorado na prova de Garanhuns.",
@@ -1093,26 +1093,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar prioridades porque a fila começou antes.",
+            "body": "atender sempre o agendado antes de qualquer prioridade legal.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "atender sempre o agendado antes de qualquer prioridade legal.",
+            "body": "deixar que os usuários decidam entre si.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "aplicar as regras institucionais compatíveis com prioridades legais, urgência e agendamento, sem criar favorecimento pessoal.",
-            "is_correct": true
+            "body": "ignorar prioridades porque a fila começou antes.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "deixar que os usuários decidam entre si.",
-            "is_correct": false
+            "body": "aplicar as regras institucionais compatíveis com prioridades legais, urgência e agendamento, sem criar favorecimento pessoal.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -1143,32 +1143,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "indicar um nome provável para tranquilizá-lo.",
+            "body": "recusar qualquer informação sobre o andamento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "recusar qualquer informação sobre o andamento.",
+            "body": "dizer que o processo foi perdido.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "dizer que o processo foi perdido.",
+            "body": "alterar o registro para incluir um analista qualquer.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o registro para incluir um analista qualquer.",
-            "is_correct": false
+            "body": "informar apenas o que está confirmado, explicar a limitação e consultar/encaminhar a verificação pelo fluxo competente.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "informar apenas o que está confirmado, explicar a limitação e consultar/encaminhar a verificação pelo fluxo competente.",
-            "is_correct": true
+            "body": "indicar um nome provável para tranquilizá-lo.",
+            "is_correct": false
           }
         ],
         "explanation": "Informação institucional deve ser precisa. Quando algo não está confirmado, o servidor deve distinguir fato de hipótese e buscar verificação.",
@@ -1193,31 +1193,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "orientar o uso do formulário simplificado, sem criar exigências que inviabilizem a manifestação.",
-            "is_correct": true
+            "body": "exigir justificativa sobre os motivos pessoais do cidadão.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "condicionar o recebimento ao pagamento de taxa.",
+            "body": "receber apenas se houver autorização prévia da chefia.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "recusar a reclamação se o usuário não souber citar a norma violada.",
+            "body": "condicionar o recebimento ao pagamento de taxa.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "exigir justificativa sobre os motivos pessoais do cidadão.",
-            "is_correct": false
+            "body": "orientar o uso do formulário simplificado, sem criar exigências que inviabilizem a manifestação.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "receber apenas se houver autorização prévia da chefia.",
+            "body": "recusar a reclamação se o usuário não souber citar a norma violada.",
             "is_correct": false
           }
         ],
@@ -1243,14 +1243,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "emitir opinião pessoal como se fosse orientação oficial.",
+            "body": "pedir ao usuário para decidir a interpretação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "inventar resposta provável.",
-            "is_correct": false
+            "body": "explicar o limite da atuação, fornecer a informação administrativa disponível e encaminhar a questão técnica ao setor competente.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -1261,13 +1261,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "explicar o limite da atuação, fornecer a informação administrativa disponível e encaminhar a questão técnica ao setor competente.",
-            "is_correct": true
+            "body": "inventar resposta provável.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "pedir ao usuário para decidir a interpretação.",
+            "body": "emitir opinião pessoal como se fosse orientação oficial.",
             "is_correct": false
           }
         ],
@@ -1293,7 +1293,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "é adequada porque economiza tempo.",
+            "body": "é obrigatória em serviços digitais.",
             "is_correct": false
           },
           {
@@ -1305,20 +1305,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "viola a igualdade de tratamento e pode prejudicar justamente quem mais necessita de orientação acessível.",
-            "is_correct": true
+            "body": "é recomendada pela Carta de Serviços.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "é obrigatória em serviços digitais.",
+            "body": "é adequada porque economiza tempo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "é recomendada pela Carta de Serviços.",
-            "is_correct": false
+            "body": "viola a igualdade de tratamento e pode prejudicar justamente quem mais necessita de orientação acessível.",
+            "is_correct": true
           }
         ],
         "explanation": "A Lei 13.460/2017 exige igualdade e acessibilidade. A comunicação pode ser adaptada para compreensão, mas não para restringir atendimento por julgamento pessoal.",
@@ -1343,25 +1343,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "sempre obrigatória.",
+            "body": "obrigatória em atendimento presencial.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "adequada por cautela.",
+            "body": "permitida apenas se a fila estiver pequena.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "obrigatória em atendimento presencial.",
+            "body": "adequada por cautela.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "permitida apenas se a fila estiver pequena.",
+            "body": "sempre obrigatória.",
             "is_correct": false
           },
           {
@@ -1393,32 +1393,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "redução automática do tempo de atendimento.",
+            "body": "maior segurança do usuário.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "maior segurança do usuário.",
+            "body": "redução automática do tempo de atendimento.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminação de retornos.",
+            "body": "dispensa de qualquer registro.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "retrabalho, insegurança e repetição de atendimentos.",
-            "is_correct": true
+            "body": "eliminação de retornos.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "dispensa de qualquer registro.",
-            "is_correct": false
+            "body": "retrabalho, insegurança e repetição de atendimentos.",
+            "is_correct": true
           }
         ],
         "explanation": "A prova de Garanhuns explora exatamente a relação entre comunicação vaga, retornos e retrabalho. Clareza e confirmação são componentes do atendimento eficiente.",
@@ -1443,25 +1443,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas a velocidade de digitação.",
-            "is_correct": false
+            "body": "Adequação das exigências, linguagem compreensível e transparência/orientação do serviço.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Somente a aparência do balcão.",
+            "body": "Apenas a ordem de chegada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Adequação das exigências, linguagem compreensível e transparência/orientação do serviço.",
-            "is_correct": true
+            "body": "Apenas a velocidade de digitação.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Apenas a ordem de chegada.",
+            "body": "Somente a aparência do balcão.",
             "is_correct": false
           },
           {
@@ -1494,7 +1494,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas III está correta.",
+            "body": "Apenas II e III estão corretas.",
             "is_correct": false
           },
           {
@@ -1506,13 +1506,13 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas II e III estão corretas.",
+            "body": "I, II e III estão corretas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas III está correta.",
             "is_correct": false
           },
           {
