@@ -74,25 +74,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "garantir que qualquer pessoa possa alterar os dados.",
+            "body": "eliminar a necessidade de autenticação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "assegurar apenas a velocidade da internet.",
+            "body": "tornar todos os arquivos públicos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "eliminar a necessidade de autenticação.",
+            "body": "garantir que qualquer pessoa possa alterar os dados.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "tornar todos os arquivos públicos.",
+            "body": "assegurar apenas a velocidade da internet.",
             "is_correct": false
           }
         ],
@@ -118,7 +118,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "garantir que o sistema permaneça sempre ligado, independentemente de falhas.",
+            "body": "ocultar necessariamente todos os dados, mesmo de usuários autorizados.",
             "is_correct": false
           },
           {
@@ -130,13 +130,13 @@
           {
             "position": 3,
             "label": "C",
-            "body": "ocultar necessariamente todos os dados, mesmo de usuários autorizados.",
+            "body": "aumentar a capacidade de armazenamento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "aumentar a capacidade de armazenamento.",
+            "body": "garantir que o sistema permaneça sempre ligado, independentemente de falhas.",
             "is_correct": false
           },
           {
@@ -168,31 +168,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Fazer cópia de segurança de todos os arquivos automaticamente.",
+            "body": "Compactar documentos antes do envio por e-mail.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Compactar documentos antes do envio por e-mail.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "Controlar o fluxo de tráfego de rede conforme regras de segurança.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "Aumentar a memória RAM do computador.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "Aumentar a memória RAM do computador.",
+            "body": "Converter arquivos em PDF.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Converter arquivos em PDF.",
+            "body": "Fazer cópia de segurança de todos os arquivos automaticamente.",
             "is_correct": false
           }
         ],
@@ -218,19 +218,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Reutilizar a mesma senha forte em todos os serviços.",
+            "body": "Compartilhar a senha com colegas de confiança para evitar bloqueio.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Compartilhar a senha com colegas de confiança para evitar bloqueio.",
+            "body": "Manter a senha anotada em arquivo público na rede.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Usar nome e data de nascimento porque são fáceis de lembrar.",
+            "body": "Reutilizar a mesma senha forte em todos os serviços.",
             "is_correct": false
           },
           {
@@ -242,7 +242,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Manter a senha anotada em arquivo público na rede.",
+            "body": "Usar nome e data de nascimento porque são fáceis de lembrar.",
             "is_correct": false
           }
         ],
@@ -268,32 +268,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "clicar no link e conferir se o logotipo parece autêntico.",
+            "body": "digitar uma senha antiga para verificar a página.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "encaminhar a mensagem a todos para testar.",
+            "body": "clicar no link e conferir se o logotipo parece autêntico.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "digitar uma senha antiga para verificar a página.",
-            "is_correct": false
+            "body": "não fornecer credenciais, verificar o endereço por canal oficial e reportar a tentativa.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "desativar temporariamente o antivírus.",
+            "body": "encaminhar a mensagem a todos para testar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "não fornecer credenciais, verificar o endereço por canal oficial e reportar a tentativa.",
-            "is_correct": true
+            "body": "desativar temporariamente o antivírus.",
+            "is_correct": false
           }
         ],
         "explanation": "Urgência, link externo e pedido de credenciais são sinais clássicos de phishing. A recomendação é não fornecer dados, verificar por canal confiável e reportar a tentativa.",
@@ -319,31 +319,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Porque exige fatores adicionais além da senha, dificultando acesso mesmo quando a senha é comprometida.",
-            "is_correct": true
+            "body": "Porque impede qualquer ataque de phishing em todos os cenários.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Porque elimina a necessidade de qualquer senha ou fator de autenticação em todos os sistemas.",
-            "is_correct": false
+            "body": "Porque exige fatores adicionais além da senha, dificultando acesso mesmo quando a senha é comprometida.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Porque transforma automaticamente qualquer conexão em rede privada.",
+            "body": "Porque elimina a necessidade de qualquer senha ou fator de autenticação em todos os sistemas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Porque impede qualquer ataque de phishing em todos os cenários.",
+            "body": "Porque substitui atualizações de software e controle de acesso.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Porque substitui atualizações de software e controle de acesso.",
+            "body": "Porque transforma automaticamente qualquer conexão em rede privada.",
             "is_correct": false
           }
         ],
@@ -369,31 +369,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Adiar indefinidamente, porque atualizar sempre reduz a segurança.",
+            "body": "Bloquear backups até a atualização terminar.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Aplicar atualizações conforme política da organização e prioridade do risco, mantendo sistemas suportados.",
-            "is_correct": true
+            "body": "Adiar indefinidamente, porque atualizar sempre reduz a segurança.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Desinstalar o antivírus antes de toda atualização.",
+            "body": "Compartilhar credenciais administrativas entre usuários para acelerar o processo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Compartilhar credenciais administrativas entre usuários para acelerar o processo.",
-            "is_correct": false
+            "body": "Aplicar atualizações conforme política da organização e prioridade do risco, mantendo sistemas suportados.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Bloquear backups até a atualização terminar.",
+            "body": "Desinstalar o antivírus antes de toda atualização.",
             "is_correct": false
           }
         ],
@@ -419,32 +419,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Disponibilidade.",
+            "body": "Redundância.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Redundância.",
+            "body": "Compactação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Menor privilégio.",
-            "is_correct": true
+            "body": "Sincronização.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Compactação.",
+            "body": "Disponibilidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Sincronização.",
-            "is_correct": false
+            "body": "Menor privilégio.",
+            "is_correct": true
           }
         ],
         "explanation": "Menor privilégio significa conceder apenas as permissões necessárias para a função. Permissões administrativas excessivas ampliam o impacto de erro ou comprometimento.",
@@ -469,13 +469,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Confidencialidade.",
-            "is_correct": false
+            "body": "Disponibilidade.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Integridade.",
+            "body": "Confidencialidade.",
             "is_correct": false
           },
           {
@@ -487,8 +487,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Disponibilidade.",
-            "is_correct": true
+            "body": "Integridade.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -519,13 +519,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Disponibilidade.",
+            "body": "Redundância.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Confidencialidade.",
+            "body": "Usabilidade.",
             "is_correct": false
           },
           {
@@ -537,13 +537,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Usabilidade.",
+            "body": "Confidencialidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Redundância.",
+            "body": "Disponibilidade.",
             "is_correct": false
           }
         ],
@@ -569,20 +569,20 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
+            "body": "Apenas II e III estão corretas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas I e II estão corretas.",
-            "is_correct": true
+            "body": "Apenas I está correta.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas II e III estão corretas.",
-            "is_correct": false
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -620,19 +620,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Senha compartilhada + desativação de MFA + links públicos.",
+            "body": "Bloqueio de backups e permissão administrativa para todos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Somente troca mensal de senha, sem treinamento ou segundo fator.",
+            "body": "Uso exclusivo de navegação privada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Bloqueio de backups e permissão administrativa para todos.",
+            "body": "Somente troca mensal de senha, sem treinamento ou segundo fator.",
             "is_correct": false
           },
           {
@@ -644,7 +644,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Uso exclusivo de navegação privada.",
+            "body": "Senha compartilhada + desativação de MFA + links públicos.",
             "is_correct": false
           }
         ],
@@ -673,32 +673,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Trocar a senha comprometida por senha única, acionar procedimentos institucionais de resposta e revisar/fortalecer MFA conforme aplicável.",
-            "is_correct": true
+            "body": "Ignorar o fato se o site tinha cadeado no navegador.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Ignorar o fato se o site tinha cadeado no navegador.",
+            "body": "Compartilhar a senha antiga com a equipe para verificar se ainda funciona.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Compartilhar a senha antiga com a equipe para verificar se ainda funciona.",
+            "body": "Desativar registros de acesso para evitar exposição.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Desativar registros de acesso para evitar exposição.",
+            "body": "Continuar usando a mesma senha em outros serviços até surgir evidência de abuso.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Continuar usando a mesma senha em outros serviços até surgir evidência de abuso.",
-            "is_correct": false
+            "body": "Trocar a senha comprometida por senha única, acionar procedimentos institucionais de resposta e revisar/fortalecer MFA conforme aplicável.",
+            "is_correct": true
           }
         ],
         "explanation": "Após comprometimento, é adequado substituir a credencial, evitar reutilização e seguir o processo institucional de resposta. MFA fortalece a conta, mas não elimina a necessidade de tratar a senha exposta.",
@@ -725,32 +725,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "A confidencialidade foi necessariamente perdida, mas a integridade está preservada.",
-            "is_correct": false
+            "body": "A principal falha é de integridade, pois há modificação indevida de informação.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "A disponibilidade foi necessariamente perdida.",
+            "body": "Não existe problema de segurança, pois os arquivos continuam acessíveis.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Não existe problema de segurança, pois os arquivos continuam acessíveis.",
+            "body": "A confidencialidade foi necessariamente perdida, mas a integridade está preservada.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "O único problema é desempenho.",
+            "body": "A disponibilidade foi necessariamente perdida.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "A principal falha é de integridade, pois há modificação indevida de informação.",
-            "is_correct": true
+            "body": "O único problema é desempenho.",
+            "is_correct": false
           }
         ],
         "explanation": "O cenário preserva disponibilidade e não relata vazamento, mas permite alteração não autorizada. Isso viola integridade.",
