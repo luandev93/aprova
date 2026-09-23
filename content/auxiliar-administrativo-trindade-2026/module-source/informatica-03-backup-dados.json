@@ -115,25 +115,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "somente os arquivos modificados desde o último backup, seja completo ou incremental.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "somente os arquivos modificados desde o último backup completo.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "somente os arquivos modificados desde o último backup, seja completo ou incremental.",
+            "is_correct": true
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "apenas os arquivos que o usuário abriu, mesmo sem modificação.",
+            "body": "somente arquivos maiores que os existentes no backup anterior.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "somente arquivos maiores que os existentes no backup anterior.",
+            "body": "apenas os arquivos que o usuário abriu, mesmo sem modificação.",
             "is_correct": false
           }
         ],
@@ -160,25 +160,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "somente arquivos alterados desde o último incremental.",
-            "is_correct": false
+            "body": "os arquivos alterados desde o último backup completo.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "todos os arquivos do sistema em cada execução.",
+            "body": "somente arquivos alterados desde o último incremental.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "os arquivos alterados desde o último backup completo.",
-            "is_correct": true
+            "body": "apenas arquivos excluídos desde o último backup.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apenas arquivos excluídos desde o último backup.",
+            "body": "todos os arquivos do sistema em cada execução.",
             "is_correct": false
           },
           {
@@ -261,14 +261,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Somente o diferencial de quarta.",
+            "body": "Somente o completo de domingo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "O completo de domingo e todos os diferenciais de segunda a quarta.",
-            "is_correct": false
+            "body": "O completo de domingo e o diferencial mais recente, de quarta.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -279,14 +279,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Somente o completo de domingo.",
+            "body": "Somente o diferencial de quarta.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "O completo de domingo e o diferencial mais recente, de quarta.",
-            "is_correct": true
+            "body": "O completo de domingo e todos os diferenciais de segunda a quarta.",
+            "is_correct": false
           }
         ],
         "explanation": "O diferencial de quarta acumula as mudanças desde o último full. Em regra, a restauração usa o backup completo de base e o diferencial mais recente.",
@@ -311,32 +311,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Porque todo backup offline é automaticamente criptografado e impossível de apagar.",
+            "body": "Porque a cópia offline substitui antivírus, controle de acesso e outras medidas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Porque ransomware nunca consegue afetar arquivos armazenados em qualquer mídia externa.",
+            "body": "Porque todo backup offline é automaticamente criptografado e impossível de apagar.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Porque uma cópia não acessível pelo ambiente comprometido pode escapar da criptografia ou exclusão executada pelo ataque.",
-            "is_correct": true
+            "body": "Porque backups offline eliminam a necessidade de atualização e testes de restauração.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Porque backups offline eliminam a necessidade de atualização e testes de restauração.",
+            "body": "Porque ransomware nunca consegue afetar arquivos armazenados em qualquer mídia externa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Porque a cópia offline substitui antivírus, controle de acesso e outras medidas.",
-            "is_correct": false
+            "body": "Porque uma cópia não acessível pelo ambiente comprometido pode escapar da criptografia ou exclusão executada pelo ataque.",
+            "is_correct": true
           }
         ],
         "explanation": "Uma cópia isolada pode permanecer fora do alcance do malware que comprometeu o ambiente principal. A CISA recomenda backups offline e testes regulares; isolamento não torna a mídia invulnerável nem substitui outros controles.",
@@ -367,19 +367,19 @@
           {
             "position": 2,
             "label": "B",
-            "body": "três cópias dos dados, em dois tipos de mídia, com uma cópia fora do local principal.",
-            "is_correct": true
+            "body": "três arquivos na nuvem, dois usuários com acesso e uma senha compartilhada.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "três backups completos por dia, dois incrementais por hora e um diferencial semanal.",
-            "is_correct": false
+            "body": "três cópias dos dados, em dois tipos de mídia, com uma cópia fora do local principal.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "três arquivos na nuvem, dois usuários com acesso e uma senha compartilhada.",
+            "body": "três backups completos por dia, dois incrementais por hora e um diferencial semanal.",
             "is_correct": false
           },
           {
@@ -417,26 +417,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas III está correta.",
+            "body": "I, II e III estão corretas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas II e III estão corretas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Apenas I e II estão corretas.",
-            "is_correct": true
+            "body": "Apenas III está correta.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Apenas II e III estão corretas.",
-            "is_correct": false
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
           }
         ],
         "explanation": "I e II estão corretas: incrementais economizam tempo/espaço, mas podem aumentar a complexidade de restauração. III é falsa: boas práticas recomendam testar a disponibilidade e a integridade das cópias; sucesso da execução não prova recuperação.",
@@ -462,31 +462,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Adicionar cópias independentes, com pelo menos uma isolada/offline ou off-site, e testar periodicamente a restauração.",
-            "is_correct": true
+            "body": "Manter todas as cópias no mesmo dispositivo, mas em pastas diferentes.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Aumentar a frequência da sincronização para que as exclusões sejam propagadas mais rapidamente.",
-            "is_correct": false
+            "body": "Adicionar cópias independentes, com pelo menos uma isolada/offline ou off-site, e testar periodicamente a restauração.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Trocar os nomes dos arquivos antes de cada sincronização.",
+            "body": "Desativar os registros de backup para reduzir exposição.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Manter todas as cópias no mesmo dispositivo, mas em pastas diferentes.",
+            "body": "Aumentar a frequência da sincronização para que as exclusões sejam propagadas mais rapidamente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Desativar os registros de backup para reduzir exposição.",
+            "body": "Trocar os nomes dos arquivos antes de cada sincronização.",
             "is_correct": false
           }
         ],
@@ -513,13 +513,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Cada diferencial contém somente mudanças desde o diferencial imediatamente anterior.",
+            "body": "O diferencial nunca precisa ser testado antes de uma recuperação real.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "O diferencial dispensa completamente um backup completo de base.",
+            "body": "Cada diferencial contém somente mudanças desde o diferencial imediatamente anterior.",
             "is_correct": false
           },
           {
@@ -531,14 +531,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "O diferencial nunca precisa ser testado antes de uma recuperação real.",
-            "is_correct": false
+            "body": "Para restaurar, em regra, basta o último full e o diferencial mais recente, em vez de toda uma cadeia de incrementais.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Para restaurar, em regra, basta o último full e o diferencial mais recente, em vez de toda uma cadeia de incrementais.",
-            "is_correct": true
+            "body": "O diferencial dispensa completamente um backup completo de base.",
+            "is_correct": false
           }
         ],
         "explanation": "O diferencial acumula mudanças desde o último full, de modo que a recuperação normalmente usa o full e o diferencial mais recente. Incrementais são menores por execução, mas a restauração pode exigir todos os incrementais posteriores ao full.",
