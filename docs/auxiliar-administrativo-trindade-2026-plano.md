@@ -482,3 +482,17 @@ Produção acumulada: **324 questões** = 50 calibração + 240 Português + 34 
 - cobertura com aula em rascunho: **44/59 tópicos**;
 - próximo bloco editorial: **Direito Administrativo — 15 tópicos / meta bruta 300 questões**;
 - PostgreSQL de produção, migration, importação, publicação e deploy: **não executados**.
+
+
+### Gate anti-padrão de gabarito
+Atualização 2026-09-23:
+- **950/950 questões já produzidas** tiveram a ordem de alternativas tratada pelo novo gate: 900 tópicas + 50 de calibração;
+- distribuição por letra continua saudável, mas a **ordem deixou de seguir blocos, rotações e compensações previsíveis**;
+- Português: repetição adjacente 19,7%, maior streak 3, 25/25 transições;
+- Informática: repetição adjacente 15,1%, maior streak 3, 25/25 transições;
+- Conhecimentos Profissionais: repetição adjacente 15,9%, maior streak 4, 25/25 transições;
+- os antigos blocos artificiais de calibração com uma resposta A-E por bloco de 5 foram eliminados: **0% após randomização**;
+- referências explícitas da explicação à posição da resposta correta foram neutralizadas: **0 referências A-E restantes nos 44 arquivos tópicos e 4 arquivos de calibração**;
+- relatório: `docs/auxiliar-administrativo-trindade-2026-auditoria-gabarito-anti-padrao.md`;
+- regra: não proibir AA/BBB, porque repetições curtas são naturais e bani-las criaria novo padrão;
+- produção permanece intocada.
