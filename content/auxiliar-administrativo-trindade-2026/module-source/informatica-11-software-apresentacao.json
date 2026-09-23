@@ -63,8 +63,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "slides.",
-            "is_correct": true
+            "body": "pastas compactadas.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -75,19 +75,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "pastas compactadas.",
-            "is_correct": false
+            "body": "slides.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "mensagens de e-mail.",
+            "body": "bancos de dados.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "bancos de dados.",
+            "body": "mensagens de e-mail.",
             "is_correct": false
           }
         ],
@@ -119,25 +119,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Layout de slide.",
-            "is_correct": true
+            "body": "Firewall.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Filtro automático.",
-            "is_correct": false
+            "body": "Layout de slide.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Área de Transferência.",
+            "body": "Filtro automático.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Firewall.",
+            "body": "Área de Transferência.",
             "is_correct": false
           }
         ],
@@ -163,8 +163,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Transição atua entre slides; animação atua em objetos dentro de um slide.",
-            "is_correct": true
+            "body": "Transição e animação são nomes para o mesmo recurso.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -175,14 +175,14 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Transição e animação são nomes para o mesmo recurso.",
+            "body": "Animação só altera o tema e transição só salva o arquivo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Animação só altera o tema e transição só salva o arquivo.",
-            "is_correct": false
+            "body": "Transição atua entre slides; animação atua em objetos dentro de um slide.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -264,31 +264,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Com o Anterior.",
+            "body": "Sem transição.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Após o Anterior.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "Ao Clicar.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "Aplicar a Todos.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "Sem transição.",
+            "body": "Com o Anterior.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Aplicar a Todos.",
+            "body": "Após o Anterior.",
             "is_correct": false
           }
         ],
@@ -314,31 +314,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Histórico de downloads.",
-            "is_correct": false
+            "body": "Tema da apresentação.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Filtro de dados.",
+            "body": "Modo InPrivate.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Tema da apresentação.",
-            "is_correct": true
+            "body": "Filtro de dados.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Modo InPrivate.",
+            "body": "Firewall.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Firewall.",
+            "body": "Histórico de downloads.",
             "is_correct": false
           }
         ],
@@ -383,14 +383,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "I, II e III estão corretas.",
-            "is_correct": true
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Apenas II e III estão corretas.",
-            "is_correct": false
+            "body": "I, II e III estão corretas.",
+            "is_correct": true
           }
         ],
         "explanation": "As três afirmações estão corretas segundo os recursos do PowerPoint.",
@@ -417,19 +417,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Somente Salvar Como, pois ele aplica automaticamente todos esses efeitos.",
-            "is_correct": false
+            "body": "Layout/tema para padronização, transições entre slides e animações nos objetos.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Filtro para padronização, comentários para transições e backup para animações.",
+            "body": "Modo InPrivate para padronização, firewall para transições e Cco para animações.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Modo InPrivate para padronização, firewall para transições e Cco para animações.",
+            "body": "Somente Salvar Como, pois ele aplica automaticamente todos esses efeitos.",
             "is_correct": false
           },
           {
@@ -441,8 +441,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Layout/tema para padronização, transições entre slides e animações nos objetos.",
-            "is_correct": true
+            "body": "Filtro para padronização, comentários para transições e backup para animações.",
+            "is_correct": false
           }
         ],
         "explanation": "Layout/tema organiza e padroniza o visual; transições atuam entre slides; animações controlam efeitos em objetos.",
