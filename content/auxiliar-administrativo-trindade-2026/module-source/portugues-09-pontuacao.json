@@ -34,27 +34,32 @@
           {
             "position": 1,
             "body": "Senhor usuário, aguarde a chamada do protocolo.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "Senhor, usuário aguarde a chamada do protocolo.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Senhor usuário aguarde, a chamada do protocolo.",
-            "is_correct": false
+            "body": "Senhor usuário aguarde a chamada, do protocolo.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "Senhor usuário aguarde a, chamada do protocolo.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Senhor usuário aguarde a chamada, do protocolo.",
-            "is_correct": false
+            "body": "Senhor usuário aguarde, a chamada do protocolo.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O vocativo “Senhor usuário” deve ser separado do restante da oração por vírgula.",
@@ -116,27 +121,32 @@
           {
             "position": 1,
             "body": "Os documentos do processo, chegaram ontem.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "A equipe de atendimento, revisou os formulários.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Os documentos do processo chegaram ontem.",
-            "is_correct": true
+            "body": "Os servidores do protocolo, encaminharam as pastas.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Os servidores do protocolo, encaminharam as pastas.",
-            "is_correct": false
+            "body": "Os documentos do processo chegaram ontem.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "O relatório final, foi aprovado.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Não se deve separar o sujeito de seu verbo por vírgula sem motivo sintático específico.",
@@ -156,28 +166,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O novo sistema isto é será usado amanhã.",
-            "is_correct": false
+            "body": "O novo sistema, isto é, será usado amanhã.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O novo sistema isto é, será usado amanhã.",
-            "is_correct": false
+            "body": "O novo sistema, isto é será usado amanhã.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O novo sistema, isto é será usado amanhã.",
-            "is_correct": false
+            "body": "O novo sistema isto, é, será usado amanhã.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O novo sistema, isto é, será usado amanhã.",
-            "is_correct": true
+            "body": "O novo sistema isto é será usado amanhã.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O novo sistema isto, é, será usado amanhã.",
-            "is_correct": false
+            "body": "O novo sistema isto é, será usado amanhã.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A expressão explicativa “isto é” deve ficar isolada por vírgulas.",
@@ -198,27 +213,32 @@
           {
             "position": 1,
             "body": "O setor precisa: conferir.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O setor: precisa conferir os documentos.",
-            "is_correct": false
+            "body": "O setor precisa conferir os documentos: e.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O setor precisa conferir:.",
-            "is_correct": false
+            "body": "O setor: precisa conferir os documentos.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O setor precisa conferir os documentos: e.",
-            "is_correct": false
+            "body": "O setor separou três itens: ofício, requerimento e declaração.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O setor separou três itens: ofício, requerimento e declaração.",
-            "is_correct": true
+            "body": "O setor precisa conferir:.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Os dois-pontos podem introduzir uma enumeração anunciada pelo segmento anterior.",
@@ -238,28 +258,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O usuário perguntou: “Qual é o prazo para resposta?”",
-            "is_correct": true
+            "body": "O prazo? foi prorrogado ontem.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O usuário afirmou? que o prazo terminou.",
-            "is_correct": false
+            "body": "O setor analisou o pedido? e arquivou.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "O usuário entregou? o documento.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O prazo? foi prorrogado ontem.",
-            "is_correct": false
+            "body": "O usuário afirmou? que o prazo terminou.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O setor analisou o pedido? e arquivou.",
-            "is_correct": false
+            "body": "O usuário perguntou: “Qual é o prazo para resposta?”",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "A fala reproduzida é uma pergunta direta e, por isso, termina com ponto de interrogação.",
@@ -279,28 +304,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O processo; foi arquivado ontem.",
-            "is_correct": false
+            "body": "O servidor entregou; o requerimento.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O setor A conferiu os dados; o setor B validou os documentos.",
-            "is_correct": true
+            "body": "O processo; foi arquivado ontem.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O servidor entregou; o requerimento.",
-            "is_correct": false
+            "body": "O relatório foi; aprovado pela chefia.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O relatório foi; aprovado pela chefia.",
-            "is_correct": false
+            "body": "O arquivo; físico está completo.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O arquivo; físico está completo.",
-            "is_correct": false
+            "body": "O setor A conferiu os dados; o setor B validou os documentos.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "O ponto e vírgula pode separar orações coordenadas com relativa independência semântica.",
@@ -320,28 +350,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O protocolo recebeu pela manhã, vinte solicitações.",
-            "is_correct": false
+            "body": "O protocolo, recebeu vinte solicitações pela manhã.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O protocolo, recebeu vinte solicitações pela manhã.",
-            "is_correct": false
+            "body": "Na manhã de segunda-feira o protocolo, recebeu vinte solicitações.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Na manhã de segunda-feira, o protocolo recebeu vinte solicitações.",
-            "is_correct": true
+            "body": "Na manhã, de segunda-feira o protocolo recebeu vinte solicitações.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Na manhã, de segunda-feira o protocolo recebeu vinte solicitações.",
-            "is_correct": false
+            "body": "Na manhã de segunda-feira, o protocolo recebeu vinte solicitações.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Na manhã de segunda-feira o protocolo, recebeu vinte solicitações.",
-            "is_correct": false
+            "body": "O protocolo recebeu pela manhã, vinte solicitações.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Adjunto adverbial deslocado, especialmente quando extenso, pode ser isolado por vírgula: “Na manhã de segunda-feira, ...”.",
@@ -361,28 +396,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O cadastro estava completo mas, faltava a assinatura.",
-            "is_correct": false
+            "body": "O cadastro estava completo mas faltava, a assinatura.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "O cadastro, estava completo mas faltava a assinatura.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "O cadastro estava, completo mas faltava a assinatura.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O cadastro estava completo, mas faltava a assinatura.",
-            "is_correct": true
+            "body": "O cadastro estava completo mas, faltava a assinatura.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O cadastro estava completo mas faltava, a assinatura.",
-            "is_correct": false
+            "body": "O cadastro estava completo, mas faltava a assinatura.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "A conjunção adversativa “mas” liga orações coordenadas e é normalmente precedida de vírgula.",
@@ -402,28 +442,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Se o documento estiver completo o servidor, fará o protocolo.",
-            "is_correct": false
+            "body": "Se o documento estiver completo, o servidor fará o protocolo.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Se, o documento estiver completo o servidor fará o protocolo.",
-            "is_correct": false
+            "body": "Se o documento estiver completo o servidor fará, o protocolo.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "Se o documento, estiver completo o servidor fará o protocolo.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Se o documento estiver completo o servidor fará, o protocolo.",
-            "is_correct": false
+            "body": "Se, o documento estiver completo o servidor fará o protocolo.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Se o documento estiver completo, o servidor fará o protocolo.",
-            "is_correct": true
+            "body": "Se o documento estiver completo o servidor, fará o protocolo.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A oração condicional antecipada “Se o documento estiver completo” deve ser separada por vírgula da oração principal.",
@@ -443,28 +488,33 @@
         "options": [
           {
             "position": 1,
-            "body": "A chefe do setor, responsável pela conferência final, assinou o relatório.",
-            "is_correct": true
+            "body": "A chefe do setor responsável pela conferência, final assinou o relatório.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A chefe, do setor responsável pela conferência final assinou o relatório.",
-            "is_correct": false
+            "body": "A chefe do setor, responsável pela conferência final, assinou o relatório.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "A chefe do setor responsável, pela conferência final assinou o relatório.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A chefe do setor responsável pela conferência, final assinou o relatório.",
-            "is_correct": false
+            "body": "A chefe do setor responsável pela conferência final assinou, o relatório.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "A chefe do setor responsável pela conferência final assinou, o relatório.",
-            "is_correct": false
+            "body": "A chefe, do setor responsável pela conferência final assinou o relatório.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O segmento “responsável pela conferência final” funciona como explicação intercalada e fica entre vírgulas.",
@@ -484,28 +534,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O atendimento será retomado amanhã (às 8h sem previsão.",
-            "is_correct": false
+            "body": "O atendimento será retomado amanhã às (8h)), conforme aviso oficial.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O atendimento será retomado amanhã (às 8h), conforme aviso oficial.",
-            "is_correct": true
+            "body": "O atendimento será retomado amanhã às 8h), conforme aviso oficial.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O atendimento será retomado amanhã às 8h), conforme aviso oficial.",
-            "is_correct": false
+            "body": "O atendimento será retomado amanhã (às 8h), conforme aviso oficial.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "O atendimento será retomado amanhã ((às 8h), conforme aviso oficial.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O atendimento será retomado amanhã às (8h)), conforme aviso oficial.",
-            "is_correct": false
+            "body": "O atendimento será retomado amanhã (às 8h sem previsão.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Os parênteses podem isolar uma informação acessória sem romper a estrutura principal da frase.",
@@ -525,28 +580,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O protocolo — recebeu o documento ontem.",
-            "is_correct": false
+            "body": "O protocolo setor responsável — pelo registro inicial recebeu o documento.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "O protocolo recebeu — o documento ontem.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O protocolo — setor responsável pelo registro inicial — recebeu o documento.",
-            "is_correct": true
+            "body": "O protocolo — recebeu o documento ontem.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O protocolo setor responsável — pelo registro inicial recebeu o documento.",
-            "is_correct": false
+            "body": "O protocolo setor responsável pelo registro inicial recebeu — o documento.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O protocolo setor responsável pelo registro inicial recebeu — o documento.",
-            "is_correct": false
+            "body": "O protocolo — setor responsável pelo registro inicial — recebeu o documento.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "Dois travessões podem delimitar uma explicação intercalada: “setor responsável pelo registro inicial”.",
@@ -566,28 +626,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O servidor conferiu, os documentos e registrou o protocolo.",
-            "is_correct": false
+            "body": "O servidor conferiu os documentos e registrou o protocolo.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O servidor conferiu os documentos, e registrou, o protocolo.",
-            "is_correct": false
+            "body": "O servidor conferiu, os documentos e registrou o protocolo.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O servidor, conferiu os documentos e registrou o protocolo.",
-            "is_correct": false
+            "body": "O servidor conferiu os documentos e registrou, o protocolo.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O servidor conferiu os documentos e registrou o protocolo.",
-            "is_correct": true
+            "body": "O servidor, conferiu os documentos e registrou o protocolo.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O servidor conferiu os documentos e registrou, o protocolo.",
-            "is_correct": false
+            "body": "O servidor conferiu os documentos, e registrou, o protocolo.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Não se deve inserir vírgula entre verbo e complemento sem função sintática que a justifique.",
@@ -607,28 +672,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O documento... foi protocolado normalmente, sem qualquer hesitação necessária.",
-            "is_correct": false
+            "body": "O documento foi protocolado;...",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O documento foi... protocolado normalmente porque a regra exige três pontos.",
-            "is_correct": false
+            "body": "O documento... foi protocolado normalmente, sem qualquer hesitação necessária.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O documento foi protocolado... .",
-            "is_correct": false
+            "body": "O atendente começou a explicar: “O prazo, bem... depende da data do protocolo.”",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O documento foi protocolado;...",
-            "is_correct": false
+            "body": "O documento foi protocolado... .",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O atendente começou a explicar: “O prazo, bem... depende da data do protocolo.”",
-            "is_correct": true
+            "body": "O documento foi... protocolado normalmente porque a regra exige três pontos.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "As reticências podem marcar hesitação ou suspensão na fala, como em “bem... depende”.",
@@ -649,27 +719,32 @@
           {
             "position": 1,
             "body": "O processo não avançou por um motivo: faltava a assinatura obrigatória.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O processo: não avançou por um motivo faltava a assinatura obrigatória.",
-            "is_correct": false
+            "body": "O processo não avançou por: um motivo faltava a assinatura obrigatória.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O processo não avançou: por um motivo faltava a assinatura obrigatória.",
-            "is_correct": false
+            "body": "O processo não: avançou por um motivo faltava a assinatura obrigatória.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O processo não: avançou por um motivo faltava a assinatura obrigatória.",
-            "is_correct": false
+            "body": "O processo: não avançou por um motivo faltava a assinatura obrigatória.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O processo não avançou por: um motivo faltava a assinatura obrigatória.",
-            "is_correct": false
+            "body": "O processo não avançou: por um motivo faltava a assinatura obrigatória.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Os dois-pontos podem introduzir a explicação do motivo anunciado anteriormente.",
@@ -690,27 +765,32 @@
           {
             "position": 1,
             "body": "A equipe A revisou nomes, datas e cargos, a equipe B conferiu assinaturas, anexos e carimbos.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "A equipe A revisou nomes, datas e cargos; a equipe B conferiu assinaturas, anexos e carimbos.",
-            "is_correct": true
+            "body": "A equipe A; revisou nomes, datas e cargos a equipe B; conferiu assinaturas, anexos e carimbos.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "A equipe A; revisou nomes, datas e cargos a equipe B; conferiu assinaturas, anexos e carimbos.",
-            "is_correct": false
+            "body": "A equipe A revisou nomes, datas e cargos; a equipe B conferiu assinaturas, anexos e carimbos.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "A equipe A revisou; nomes, datas e cargos a equipe B conferiu; assinaturas, anexos e carimbos.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "A equipe A revisou nomes; datas e cargos a equipe B conferiu assinaturas; anexos e carimbos.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O ponto e vírgula ajuda a separar unidades maiores que já contêm vírgulas internas.",
@@ -730,28 +810,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O setor de compras recebeu cinco solicitações; o de pessoal recebeu três solicitações.",
-            "is_correct": false
+            "body": "O setor de compras recebeu, cinco solicitações; o de pessoal três.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O setor de compras, cinco solicitações; o de pessoal três.",
-            "is_correct": false
+            "body": "O setor de compras recebeu cinco solicitações; o de pessoal recebeu três solicitações.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "O setor de compras recebeu cinco solicitações; o de pessoal, três.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O setor de compras recebeu, cinco solicitações; o de pessoal três.",
-            "is_correct": false
+            "body": "O setor de compras, cinco solicitações; o de pessoal três.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "O setor de compras recebeu cinco, solicitações; o de pessoal três.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Em “o de pessoal, três”, a vírgula marca a omissão do verbo “recebeu”, recuperável pelo contexto.",
@@ -772,27 +857,32 @@
           {
             "position": 1,
             "body": "Os servidores que concluíram o treinamento, receberam acesso — indicando que só alguns concluíram.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Os servidores, que concluíram o treinamento receberam acesso — indicando explicação.",
-            "is_correct": false
+            "body": "Os servidores que, concluíram o treinamento receberam acesso.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Os servidores que, concluíram o treinamento receberam acesso.",
-            "is_correct": false
+            "body": "Os servidores que concluíram, o treinamento receberam acesso.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "Os servidores, que concluíram o treinamento, receberam acesso.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Os servidores que concluíram, o treinamento receberam acesso.",
-            "is_correct": false
+            "body": "Os servidores, que concluíram o treinamento receberam acesso — indicando explicação.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Entre vírgulas, “que concluíram o treinamento” funciona como oração adjetiva explicativa, acrescentando informação sobre o conjunto dos servidores.",
@@ -812,28 +902,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O pedido foi deferido porém faltava um anexo: por isso foi arquivado.",
-            "is_correct": false
+            "body": "O pedido foi deferido; porém faltava, um anexo: por isso foi arquivado.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O pedido foi deferido, porém faltava um anexo por isso: foi arquivado.",
-            "is_correct": false
+            "body": "O pedido foi deferido; porém, faltava um anexo; por isso, o setor solicitou complementação.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O pedido foi deferido porém, faltava um anexo, por isso foi arquivado.",
-            "is_correct": false
+            "body": "O pedido foi deferido, porém faltava um anexo por isso: foi arquivado.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O pedido foi deferido; porém faltava, um anexo: por isso foi arquivado.",
-            "is_correct": false
+            "body": "O pedido foi deferido porém faltava um anexo: por isso foi arquivado.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O pedido foi deferido; porém, faltava um anexo; por isso, o setor solicitou complementação.",
-            "is_correct": true
+            "body": "O pedido foi deferido porém, faltava um anexo, por isso foi arquivado.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "O ponto e vírgula separa orações relacionadas, a vírgula após “porém” marca sua posição intercalada e a vírgula após “por isso” organiza o conector conclusivo.",
@@ -853,28 +948,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Os documentos, que já foram digitalizados, seguirão para o arquivo físico.",
-            "is_correct": true
+            "body": "Os documentos que já foram digitalizados seguirão para, o arquivo físico.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Os documentos que já foram digitalizados seguirão, para o arquivo físico.",
-            "is_correct": false
+            "body": "Os documentos que, já foram digitalizados seguirão para o arquivo físico.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Os documentos que, já foram digitalizados seguirão para o arquivo físico.",
-            "is_correct": false
+            "body": "Os documentos, que já foram digitalizados, seguirão para o arquivo físico.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Os documentos que já, foram digitalizados seguirão para o arquivo físico.",
-            "is_correct": false
+            "body": "Os documentos que já foram digitalizados seguirão, para o arquivo físico.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Os documentos que já foram digitalizados seguirão para, o arquivo físico.",
-            "is_correct": false
+            "body": "Os documentos que já, foram digitalizados seguirão para o arquivo físico.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "As vírgulas fazem a oração “que já foram digitalizados” ser explicativa; sem elas, a oração passa a restringir quais documentos seguirão.",
@@ -935,28 +1035,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Concluída a conferência os documentos, foram arquivados.",
-            "is_correct": false
+            "body": "Concluída a conferência os documentos foram, arquivados.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Concluída, a conferência os documentos foram arquivados.",
-            "is_correct": false
+            "body": "Concluída a conferência, os documentos, foram arquivados.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Concluída a conferência, os documentos foram arquivados.",
-            "is_correct": true
+            "body": "Concluída a conferência os documentos, foram arquivados.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Concluída a conferência os documentos foram, arquivados.",
-            "is_correct": false
+            "body": "Concluída a conferência, os documentos foram arquivados.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Concluída a conferência, os documentos, foram arquivados.",
-            "is_correct": false
+            "body": "Concluída, a conferência os documentos foram arquivados.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A oração reduzida “Concluída a conferência” aparece antecipada e deve ser separada por vírgula.",
@@ -977,27 +1082,32 @@
           {
             "position": 1,
             "body": "O relatório final, elaborado pela equipe foi entregue à chefia.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O relatório final elaborado, pela equipe, foi entregue à chefia.",
-            "is_correct": false
+            "body": "O relatório final, elaborado pela equipe, foi entregue à chefia.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "O relatório final elaborado pela equipe, foi entregue à chefia.",
-            "is_correct": false
+            "body": "O relatório, final elaborado pela equipe foi entregue, à chefia.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O relatório final, elaborado pela equipe, foi entregue à chefia.",
-            "is_correct": true
+            "body": "O relatório final elaborado pela equipe, foi entregue à chefia.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "O relatório, final elaborado pela equipe foi entregue, à chefia.",
-            "is_correct": false
+            "body": "O relatório final elaborado, pela equipe, foi entregue à chefia.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A expressão participial explicativa “elaborado pela equipe” fica entre vírgulas; sujeito e verbo permanecem corretamente ligados.",
