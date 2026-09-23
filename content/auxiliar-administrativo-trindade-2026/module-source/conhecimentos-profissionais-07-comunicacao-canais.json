@@ -48,26 +48,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar apelido pessoal.",
-            "is_correct": false
+            "body": "identificar o órgão/setor e cumprimentar de forma profissional.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "responder apenas “alô”.",
+            "body": "usar apelido pessoal.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "pedir CPF antes de qualquer identificação.",
+            "body": "responder apenas “alô”.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "identificar o órgão/setor e cumprimentar de forma profissional.",
-            "is_correct": true
+            "body": "pedir CPF antes de qualquer identificação.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -99,31 +99,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "anotar nome, contato, assunto e horário quando pertinente e encaminhar ao responsável.",
-            "is_correct": true
+            "body": "descartar o recado.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "memorizar apenas o primeiro nome.",
+            "body": "inventar retorno.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "inventar retorno.",
+            "body": "pedir que ligue indefinidamente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "descartar o recado.",
-            "is_correct": false
+            "body": "anotar nome, contato, assunto e horário quando pertinente e encaminhar ao responsável.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "pedir que ligue indefinidamente.",
+            "body": "memorizar apenas o primeiro nome.",
             "is_correct": false
           }
         ],
@@ -150,25 +150,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "texto em letras maiúsculas para impor urgência.",
+            "body": "mensagem sem identificação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "assunto vazio e texto informal.",
+            "body": "texto em letras maiúsculas para impor urgência.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "abreviações particulares sem explicação.",
+            "body": "assunto vazio e texto informal.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "mensagem sem identificação.",
+            "body": "abreviações particulares sem explicação.",
             "is_correct": false
           },
           {
@@ -201,19 +201,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aceitar qualquer canal pessoal como protocolo oficial.",
+            "body": "criar novo canal individual.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "orientar o uso do canal previsto e explicar o procedimento.",
-            "is_correct": true
+            "body": "encaminhar para rede social pessoal.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "encaminhar para rede social pessoal.",
+            "body": "aceitar qualquer canal pessoal como protocolo oficial.",
             "is_correct": false
           },
           {
@@ -225,8 +225,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "criar novo canal individual.",
-            "is_correct": false
+            "body": "orientar o uso do canal previsto e explicar o procedimento.",
+            "is_correct": true
           }
         ],
         "explanation": "Uso do canal institucional reduz perda de registro e assegura tratamento uniforme.",
@@ -252,31 +252,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "desligar sem aviso.",
-            "is_correct": false
+            "body": "identificar a demanda e informar para qual setor será transferida, quando possível.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "transferir aleatoriamente.",
+            "body": "pedir ao usuário que adivinhe o ramal.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "identificar a demanda e informar para qual setor será transferida, quando possível.",
-            "is_correct": true
+            "body": "transferir aleatoriamente.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "fornecer dados internos desnecessários.",
+            "body": "desligar sem aviso.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "pedir ao usuário que adivinhe o ramal.",
+            "body": "fornecer dados internos desnecessários.",
             "is_correct": false
           }
         ],
@@ -303,26 +303,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "presumir que entendeu.",
+            "body": "alterar a informação para abreviar.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "confirmar dados essenciais repetindo-os ou registrando-os conforme o fluxo.",
-            "is_correct": true
+            "body": "evitar perguntas.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "evitar perguntas.",
+            "body": "presumir que entendeu.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar a informação para abreviar.",
-            "is_correct": false
+            "body": "confirmar dados essenciais repetindo-os ou registrando-os conforme o fluxo.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -354,32 +354,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "recusar qualquer orientação.",
+            "body": "divulgar a conversa.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "responder de forma igualmente agressiva.",
-            "is_correct": false
+            "body": "manter tom respeitoso e focar na solução possível.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "desligar imediatamente sem motivo.",
+            "body": "responder de forma igualmente agressiva.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "divulgar a conversa.",
+            "body": "desligar imediatamente sem motivo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "manter tom respeitoso e focar na solução possível.",
-            "is_correct": true
+            "body": "recusar qualquer orientação.",
+            "is_correct": false
           }
         ],
         "explanation": "Urbanidade deve ser mantida mesmo em situações tensas.",
@@ -405,31 +405,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "silenciar indefinidamente.",
+            "body": "expor documentos restritos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "prometer aprovação.",
+            "body": "inventar uma decisão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "informar o status real e, quando houver, prazo/canal de acompanhamento.",
-            "is_correct": true
+            "body": "prometer aprovação.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "expor documentos restritos.",
-            "is_correct": false
+            "body": "informar o status real e, quando houver, prazo/canal de acompanhamento.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "inventar uma decisão.",
+            "body": "silenciar indefinidamente.",
             "is_correct": false
           }
         ],
@@ -456,25 +456,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "responsável em Para e setor em Cc.",
-            "is_correct": true
+            "body": "responsável em Anexo.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "todos em Cco obrigatoriamente.",
+            "body": "setor em Assunto.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "setor em Assunto.",
-            "is_correct": false
+            "body": "responsável em Para e setor em Cc.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "responsável em Anexo.",
+            "body": "todos em Cco obrigatoriamente.",
             "is_correct": false
           },
           {
@@ -513,13 +513,13 @@
           {
             "position": 2,
             "label": "B",
-            "body": "enviar por conta pessoal.",
+            "body": "pedir apenas que prometa sigilo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "informar parcialmente para ajudar.",
+            "body": "enviar por conta pessoal.",
             "is_correct": false
           },
           {
@@ -531,7 +531,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "pedir apenas que prometa sigilo.",
+            "body": "informar parcialmente para ajudar.",
             "is_correct": false
           }
         ],
@@ -558,32 +558,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "salvar em celular pessoal.",
+            "body": "alterar o processo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "confiar apenas na memória.",
+            "body": "não registrar por ser ligação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar o contato e a orientação relevante no mecanismo institucional apropriado.",
-            "is_correct": true
+            "body": "salvar em celular pessoal.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "não registrar por ser ligação.",
+            "body": "confiar apenas na memória.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o processo.",
-            "is_correct": false
+            "body": "registrar o contato e a orientação relevante no mecanismo institucional apropriado.",
+            "is_correct": true
           }
         ],
         "explanation": "Comunicações relevantes podem precisar de registro para preservar histórico.",
@@ -609,31 +609,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar conta pessoal obrigatoriamente.",
+            "body": "renomear extensão sem converter.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "enviar primeiro e conferir depois.",
+            "body": "usar conta pessoal obrigatoriamente.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "renomear extensão sem converter.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "label": "D",
             "body": "verificar destinatários, assunto, texto e se o anexo correto foi realmente incluído.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "label": "D",
+            "body": "colocar o arquivo no campo Cc.",
+            "is_correct": false
+          },
+          {
             "position": 5,
             "label": "E",
-            "body": "colocar o arquivo no campo Cc.",
+            "body": "enviar primeiro e conferir depois.",
             "is_correct": false
           }
         ],
@@ -660,32 +660,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "das regras do órgão e dos prazos do serviço, não de promessa pessoal de atendimento 24h.",
-            "is_correct": true
+            "body": "de alterar a data.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "de responder imediatamente sempre.",
+            "body": "de ignorar definitivamente.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "de ignorar definitivamente.",
+            "body": "de encaminhar para conta pessoal.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "de encaminhar para conta pessoal.",
+            "body": "de responder imediatamente sempre.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "de alterar a data.",
-            "is_correct": false
+            "body": "das regras do órgão e dos prazos do serviço, não de promessa pessoal de atendimento 24h.",
+            "is_correct": true
           }
         ],
         "explanation": "Disponibilidade do canal não significa atendimento humano permanente, salvo previsão institucional.",
@@ -711,7 +711,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "manter todas sem explicação.",
+            "body": "remover informações essenciais.",
             "is_correct": false
           },
           {
@@ -729,14 +729,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "remover informações essenciais.",
-            "is_correct": false
+            "body": "explicar siglas necessárias e usar linguagem simples.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "explicar siglas necessárias e usar linguagem simples.",
-            "is_correct": true
+            "body": "manter todas sem explicação.",
+            "is_correct": false
           }
         ],
         "explanation": "A Lei 13.460/2017 orienta linguagem simples e compreensível.",
@@ -762,31 +762,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar prioridade automática.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "avaliar conforme regras objetivas e orientar sem prometer tratamento especial indevido.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar toda urgência.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "ignorar toda urgência.",
+            "body": "alterar o protocolo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o protocolo.",
+            "body": "transferir para chefia sempre.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "transferir para chefia sempre.",
+            "body": "criar prioridade automática.",
             "is_correct": false
           }
         ],
@@ -819,26 +819,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "colocar todos em Para.",
-            "is_correct": false
+            "body": "usar Cco/Bcc ou solução institucional equivalente quando compatível com o fluxo.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "colocar todos em Cc.",
+            "body": "listar e-mails no corpo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "listar e-mails no corpo.",
+            "body": "colocar todos em Cc.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar Cco/Bcc ou solução institucional equivalente quando compatível com o fluxo.",
-            "is_correct": true
+            "body": "colocar todos em Para.",
+            "is_correct": false
           }
         ],
         "explanation": "Cco oculta endereços dos demais destinatários; o uso depende do procedimento institucional.",
@@ -870,19 +870,19 @@
           {
             "position": 2,
             "label": "B",
-            "body": "encaminhar pelo fluxo institucional, preservando contexto e orientando o usuário quando necessário.",
-            "is_correct": true
+            "body": "mudar o conteúdo.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "responder com setor aleatório.",
-            "is_correct": false
+            "body": "encaminhar pelo fluxo institucional, preservando contexto e orientando o usuário quando necessário.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "mudar o conteúdo.",
+            "body": "responder com setor aleatório.",
             "is_correct": false
           },
           {
@@ -915,31 +915,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "presença de palavra urgente.",
+            "body": "excesso de formalidade.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "excesso de formalidade.",
-            "is_correct": false
+            "body": "falta de dados para retorno e priorização adequada.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "uso de canal telefônico.",
+            "body": "presença de palavra urgente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "falta de dados para retorno e priorização adequada.",
-            "is_correct": true
+            "body": "ausência de e-mail.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ausência de e-mail.",
+            "body": "uso de canal telefônico.",
             "is_correct": false
           }
         ],
@@ -966,31 +966,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar três processos automaticamente sem verificar.",
+            "body": "responder apenas pelo canal pessoal.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar os três contatos.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "identificar possível duplicidade, consolidar/relacionar conforme o fluxo e informar o canal válido de acompanhamento.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "ignorar os três contatos.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "responder apenas pelo canal pessoal.",
+            "body": "apagar os registros.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar os registros.",
+            "body": "registrar três processos automaticamente sem verificar.",
             "is_correct": false
           }
         ],
@@ -1023,25 +1023,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "enviar para evitar atraso.",
+            "body": "responder com a planilha sem anexos.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "responder com a planilha sem anexos.",
+            "body": "encaminhar a colegas para testar.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "encaminhar a colegas para testar.",
+            "body": "desativar controles de segurança.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "desativar controles de segurança.",
+            "body": "enviar para evitar atraso.",
             "is_correct": false
           }
         ],
@@ -1068,19 +1068,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "buscar registro/confirmação no canal institucional previsto, preservando a orientação recebida.",
-            "is_correct": true
+            "body": "criar documento em nome da chefia sem autorização.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "executar e apagar qualquer registro.",
-            "is_correct": false
+            "body": "buscar registro/confirmação no canal institucional previsto, preservando a orientação recebida.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar documento em nome da chefia sem autorização.",
+            "body": "publicar a ligação.",
             "is_correct": false
           },
           {
@@ -1092,7 +1092,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "publicar a ligação.",
+            "body": "executar e apagar qualquer registro.",
             "is_correct": false
           }
         ],
@@ -1119,31 +1119,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "redução garantida de contatos.",
-            "is_correct": false
+            "body": "retorno do usuário e retrabalho por falta de orientação completa.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "eliminação de dúvidas.",
+            "body": "redução garantida de contatos.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "retorno do usuário e retrabalho por falta de orientação completa.",
-            "is_correct": true
+            "body": "eliminação de dúvidas.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "invalidação automática do processo.",
+            "body": "nenhum efeito.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "nenhum efeito.",
+            "body": "invalidação automática do processo.",
             "is_correct": false
           }
         ],
@@ -1176,25 +1176,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas I e III estão corretas.",
-            "is_correct": true
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas II está correta.",
-            "is_correct": false
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Apenas II e III estão corretas.",
+            "body": "Apenas II está correta.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas II e III estão corretas.",
             "is_correct": false
           }
         ],
@@ -1221,7 +1221,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar cada canal sem qualquer registro.",
+            "body": "criar três solicitações independentes.",
             "is_correct": false
           },
           {
@@ -1233,14 +1233,14 @@
           {
             "position": 3,
             "label": "C",
-            "body": "criar três solicitações independentes.",
-            "is_correct": false
+            "body": "manter o pedido vinculado ao registro institucional, documentar a confirmação relevante e responder pelo canal oficial previsto.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "manter o pedido vinculado ao registro institucional, documentar a confirmação relevante e responder pelo canal oficial previsto.",
-            "is_correct": true
+            "body": "usar cada canal sem qualquer registro.",
+            "is_correct": false
           },
           {
             "position": 5,
