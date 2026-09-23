@@ -1,0 +1,911 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Direito Administrativo",
+    "topic_key": "AUX-DA-13",
+    "topic": "Sanções administrativas e processo sancionador",
+    "position": 13,
+    "source_section": "Edital Trindade/PE 2026 — Direito Administrativo",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 17,
+    "produced_in_this_file": 17
+  },
+  "lesson": {
+    "title": "Aula 13 — Sanções administrativas e processo sancionador",
+    "objective": "Aplicar legalidade, tipicidade, contraditório, ampla defesa, motivação, proporcionalidade e competência na responsabilização administrativa.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 13 — Sanções administrativas\n\n## 1. Legalidade\nInfração e sanção precisam de base normativa.\n\n## 2. Processo\nResponsabilização exige autoridade competente, intimação, defesa, prova e decisão motivada.\n\n## 3. Proporcionalidade\nA sanção deve considerar gravidade, circunstâncias e critérios legais.\n\n## 4. Lei 14.133/2021\nSanções: advertência, multa, impedimento de licitar/contratar e declaração de inidoneidade.\n\n## 5. Defesa e provas\nA lei prevê defesa e processo de responsabilização para sanções mais graves. Provas podem ser indeferidas apenas de forma fundamentada nas hipóteses legais.\n\n## 6. Reparação\nSanção não elimina a obrigação de reparar dano quando cabível.\n\n## 7. Prescrição\nA Lei 14.133 possui regra específica de cinco anos no art. 158, §4º, com interrupção e suspensão.\n\n## 8. Cuidado\nO regime sancionador varia conforme a matéria; não se deve transplantar sanções ou prazos de uma lei para outra sem base jurídica.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+        "scope": "Lei 14.133/2021 — arts. 155 a 168"
+      },
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+        "scope": "Lei 9.784/1999 — princípios e garantias processuais"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 17,
+      "current_batch": 17,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "answer_order_randomized": true,
+      "anti_pattern_gate": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-DA-SAN-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "garantias",
+        "statement": "Em processo administrativo sancionador, devem ser observados:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "sanção automática sem defesa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apenas conveniência da chefia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "contraditório, ampla defesa, motivação e competência da autoridade.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "presunção absoluta de culpa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "decisão secreta e irrecorrível.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sanção administrativa exige processo compatível com garantias constitucionais e legais.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "legalidade",
+        "statement": "Sanção administrativa deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ter fundamento legal e ser aplicada pela autoridade competente segundo o procedimento cabível.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "depender só de costume.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ser escolhida sem previsão normativa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ser aplicada por qualquer servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ser criada informalmente pelo fiscal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Legalidade e competência limitam o poder sancionador.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "Lei 14133",
+        "statement": "A Lei nº 14.133/2021 prevê, entre suas sanções:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas rescisão contratual.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente multa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "prisão administrativa, cassação de cidadania e multa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "advertência, multa, impedimento de licitar e contratar e declaração de inidoneidade.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "advertência, detenção e perda de nacionalidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 156 lista essas quatro sanções.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "defesa",
+        "statement": "Na aplicação de multa prevista na Lei nº 14.133/2021:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a multa é automática e definitiva.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a defesa é proibida.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "é facultada defesa do interessado no prazo legal.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "não existe intimação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "somente o Judiciário pode aplicar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 157 assegura defesa antes da sanção de multa.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "motivação",
+        "statement": "A decisão sancionadora deve ser:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "sigilosa para o acusado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "baseada em opinião pessoal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "oral e sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "genérica e sem relação com os fatos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "motivada, indicando fatos, fundamento jurídico e razões da conclusão.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Motivação permite defesa e controle.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "proporcionalidade",
+        "statement": "Na dosimetria de sanção administrativa, deve-se considerar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "preferência pessoal da autoridade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apenas valor do contrato.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "tempo de serviço do fiscal apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "publicidade negativa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "gravidade da infração, circunstâncias do caso e proporcionalidade da resposta.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Sanção deve guardar adequação com a infração e critérios legais.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "processo 14133",
+        "statement": "Na Lei nº 14.133/2021, impedimento de licitar/contratar e declaração de inidoneidade:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "são penas criminais.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "dependem apenas de relatório do fiscal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "exigem processo de responsabilização com oportunidade de defesa e produção de provas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "podem ser aplicados verbalmente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dispensam processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 158 exige processo específico para essas sanções.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "provas",
+        "statement": "Pedido de prova no processo sancionador:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "nunca pode ser indeferido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "pode ser indeferido por decisão fundamentada quando a prova for ilícita, impertinente, desnecessária, protelatória ou intempestiva.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "substitui a defesa escrita.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "é sempre obrigatório produzir qualquer prova.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pode ser negado sem motivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 14.133 exige decisão fundamentada para o indeferimento.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "presunção inocência administrativa",
+        "statement": "A Administração não deve tratar notícia de irregularidade como condenação definitiva porque:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a autoridade pode presumir dolo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a apuração e a responsabilização dependem de processo e prova compatíveis com as garantias do sancionador.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a defesa só ocorre depois da sanção.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "não existe ônus argumentativo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "toda denúncia é verdadeira.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Acusação inicia apuração, não substitui julgamento.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "cumulação",
+        "statement": "Segundo a Lei nº 14.133/2021, a multa:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "elimina o contrato automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "pode ser aplicada cumulativamente com determinadas outras sanções previstas na própria lei.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "nunca pode ser cumulada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "é exclusivamente penal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substitui qualquer reparação do dano.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 156, §7º, admite cumulação da multa com as sanções indicadas.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "reparação",
+        "statement": "A aplicação de sanção contratual:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substitui qualquer responsabilidade civil.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "sempre extingue o dever de reparar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "transforma dano em multa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "não exclui a obrigação de reparação integral do dano causado à Administração, quando cabível.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "impede ressarcimento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 14.133 expressamente preserva o dever de reparação.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "tipicidade sancionadora",
+        "statement": "A autoridade pretende punir conduta não prevista como infração, apenas porque a considera inadequada. A principal objeção é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ausência de hierarquia.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "excesso de publicidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "falta de contrato privado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "falta de base legal/tipicidade suficiente para a sanção.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "necessidade de aprovação popular.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Poder sancionador não autoriza criação casuística de infrações.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "retroatividade",
+        "statement": "Regra sancionadora mais gravosa criada depois do fato:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "não deve ser aplicada retroativamente em prejuízo do acusado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "retroage se a autoridade preferir.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dispensa análise temporal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "sempre retroage.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substitui automaticamente a norma anterior.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Segurança jurídica e legalidade limitam retroatividade gravosa.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "competência",
+        "statement": "Fiscal do contrato identifica infração e deseja declarar empresa inidônea imediatamente. A conduta correta é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "publicar a inidoneidade sem defesa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar a ocorrência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "aplicar a sanção por mensagem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "reter documentos do contratado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "registrar e encaminhar a apuração à autoridade competente, observando o processo legal.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Fiscalização não implica competência automática para todas as sanções.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "prescrição 14133",
+        "statement": "Na Lei nº 14.133/2021, a prescrição das sanções submetidas ao art. 158 ocorre, em regra:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "em cinco anos contados da ciência da infração pela Administração, com hipóteses legais de interrupção e suspensão.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "nunca ocorre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "em dez anos sem exceção.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "em seis meses.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a partir do fim do contrato necessariamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 158, §4º, contém a disciplina específica.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Processo sancionador deve assegurar defesa.\nII. Sanção administrativa pode ser criada caso a caso pela autoridade.\nIII. Motivação permite controle da decisão.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretas. II viola legalidade e tipicidade.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-SAN-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Fornecedor é acusado de infração grave. Há relatório técnico, mas a autoridade competente ainda não ouviu a defesa nem analisou provas. A decisão sancionadora imediata seria:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "prematura, pois deve ser precedida do procedimento de responsabilização e das garantias aplicáveis.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "irrelevante quanto ao contraditório.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "obrigatória por existir relatório.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "válida se a sanção for alta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "necessária para eficiência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Relatório instrui a apuração, mas não substitui defesa e decisão motivada.",
+        "topic_tags": [
+          "Sanções administrativas e processo sancionador"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q36 — sanção administrativa com garantia procedimental"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        ]
+      }
+    ]
+  }
+}
