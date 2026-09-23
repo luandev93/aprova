@@ -827,7 +827,7 @@
     }
   ],
   "execution_status": {
-    "updated_at": "2026-09-22",
+    "updated_at": "2026-09-23",
     "corpus_exams": 13,
     "corpus_questions": 800,
     "corpus_answer_keys": 13,
@@ -890,7 +890,56 @@
       "DIFICIL": 147
     },
     "professional_exact_duplicate_statements_across_completed_topics": 0,
-    "professional_topics_structurally_complete": 20
+    "professional_topics_structurally_complete": 20,
+    "answer_order_randomized_questions": 950,
+    "answer_order_randomized_topical_questions": 900,
+    "answer_order_randomized_calibration_questions": 50,
+    "answer_position_explicit_references_remaining": 0,
+    "answer_sequence_policy": "BALANCED_MARGINAL_RANDOM_ORDER_WITH_ANTI_PATTERN_AUDIT",
+    "answer_sequence_metrics": {
+      "portugues": {
+        "n": 240,
+        "distribution": {
+          "A": 49,
+          "B": 49,
+          "C": 50,
+          "D": 47,
+          "E": 45
+        },
+        "max_streak": 3,
+        "adjacent_repeat_rate": 0.197,
+        "perfect_five_rate": 0.104,
+        "transition_kinds": 25
+      },
+      "informatica": {
+        "n": 180,
+        "distribution": {
+          "A": 36,
+          "B": 36,
+          "C": 36,
+          "D": 36,
+          "E": 36
+        },
+        "max_streak": 3,
+        "adjacent_repeat_rate": 0.151,
+        "perfect_five_rate": 0.083,
+        "transition_kinds": 25
+      },
+      "conhecimentos_profissionais": {
+        "n": 480,
+        "distribution": {
+          "A": 96,
+          "B": 96,
+          "C": 96,
+          "D": 96,
+          "E": 96
+        },
+        "max_streak": 4,
+        "adjacent_repeat_rate": 0.159,
+        "perfect_five_rate": 0.042,
+        "transition_kinds": 25
+      }
+    }
   },
   "allocation_basis": {
     "version": "v1",
