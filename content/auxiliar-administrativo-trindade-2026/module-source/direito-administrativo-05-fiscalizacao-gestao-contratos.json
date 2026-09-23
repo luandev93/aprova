@@ -1,0 +1,1039 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Direito Administrativo",
+    "topic_key": "AUX-DA-05",
+    "topic": "Fiscalização e gestão de contratos administrativos",
+    "position": 5,
+    "source_section": "Edital Trindade/PE 2026 — Direito Administrativo",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 20,
+    "produced_in_this_file": 20
+  },
+  "lesson": {
+    "title": "Aula 05 — Fiscalização e gestão de contratos administrativos",
+    "objective": "Acompanhar a execução contratual, registrar ocorrências, distinguir fiscal, gestor e preposto e encaminhar irregularidades conforme a Lei nº 14.133/2021.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 05 — Fiscalização e gestão de contratos\n\n## 1. Fiscalização\nA execução é acompanhada e fiscalizada por um ou mais fiscais designados pela Administração.\n\n## 2. Registro\nO fiscal registra ocorrências e determina regularização das faltas dentro de sua competência.\n\n## 3. Escalonamento\nQuestões que ultrapassem a competência do fiscal devem ser comunicadas aos superiores em tempo hábil.\n\n## 4. Preposto\nO contratado mantém preposto aceito pela Administração para representá-lo na execução.\n\n## 5. Defeitos\nO contratado deve reparar, corrigir, remover, reconstruir ou substituir o que apresentar vício, defeito ou incorreção decorrente da execução ou material empregado.\n\n## 6. Danos\nFiscalização administrativa não elimina responsabilidade do contratado por danos.\n\n## 7. Apoio de terceiros\nA Administração pode contratar apoio técnico para subsidiar o fiscal, sem transformar o terceiro no fiscal único.\n\n## 8. Recebimento\nRecebimento exige verificação da conformidade do objeto.\n\n## 9. Alterações\nFiscal não modifica contrato por iniciativa própria; necessidades devem seguir a competência e formalização previstas.\n\n## 10. Governança\nSegregação de funções, documentação e rastreabilidade fortalecem o controle contratual.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+        "scope": "Lei 14.133/2021 — especialmente arts. 115 a 121 e 140"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 20,
+      "current_batch": 20,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "answer_order_randomized": true,
+      "anti_pattern_gate": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-DA-CONTR-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "fiscalização",
+        "statement": "Segundo a Lei nº 14.133/2021, a execução do contrato deve ser:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "acompanhada e fiscalizada por um ou mais fiscais do contrato, representantes da Administração especialmente designados.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "acompanhada exclusivamente pelo controle externo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "fiscalizada apenas pelo contratado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "dispensada de fiscalização quando houver garantia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "fiscalizada somente ao final do contrato.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 117 exige acompanhamento e fiscalização por representantes da Administração designados.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "registro",
+        "statement": "O fiscal do contrato deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substituir a autoridade competente em qualquer decisão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar unilateralmente o objeto sempre que desejar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dispensar documentação de problemas simples.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "registrar apenas ocorrências favoráveis.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "anotar em registro próprio todas as ocorrências relacionadas à execução e determinar a regularização das faltas ou defeitos observados.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A lei exige registro das ocorrências e providências de regularização dentro da competência do fiscal.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "competência",
+        "statement": "Quando a providência necessária ultrapassar a competência do fiscal, ele deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "encerrar o contrato automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar a irregularidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "informar a situação a seus superiores em tempo hábil para adoção das medidas convenientes.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "transferir a decisão ao contratado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "resolver por conta própria, mesmo sem competência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O fiscal deve escalar tempestivamente o que exceder sua competência.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "preposto",
+        "statement": "O contratado deve manter:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas advogado externo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "servidor público cedido obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "fiscal indicado pela própria Administração.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "preposto aceito pela Administração no local da obra ou do serviço para representá-lo na execução do contrato.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "representante escolhido pelo usuário final.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 14.133 prevê preposto do contratado aceito pela Administração.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "defeitos",
+        "statement": "O contratado é obrigado a:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "corrigir apenas defeitos estéticos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, o objeto com vícios, defeitos ou incorreções resultantes da execução ou dos materiais empregados.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "transferir sempre o custo ao órgão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aguardar decisão judicial para qualquer correção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "recusar qualquer refazimento após entrega parcial.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A obrigação de correção do objeto defeituoso está expressamente prevista na lei.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "danos",
+        "statement": "A fiscalização pela Administração:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "impede indenização a terceiros.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "não exclui nem reduz a responsabilidade do contratado pelos danos causados diretamente à Administração ou a terceiros.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "elimina toda responsabilidade do contratado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "transfere todos os riscos ao fiscal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "gera imunidade para o contratado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O acompanhamento administrativo não exonera a responsabilidade do contratado.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "apoio técnico",
+        "statement": "A Administração pode contratar terceiros para auxiliar o fiscal?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Sim. A lei admite contratação de terceiros para assistência e subsídio com informações pertinentes, sem eximir o fiscal de responsabilidade nos limites das informações recebidas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Não, em hipótese alguma.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Somente com autorização judicial.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Sim, e o terceiro passa a ser o único responsável pela fiscalização.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Sim, mas o fiscal deixa de acompanhar o contrato.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 117 admite apoio de terceiros, sem substituição absoluta da responsabilidade fiscal.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "gestão x fiscalização",
+        "statement": "Em boa governança contratual, gestão e fiscalização:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "não precisam de segregação ou definição de responsabilidades.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "podem ser dispensadas em contratos simples.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "são funções relacionadas, mas com responsabilidades e fluxos próprios definidos pela Administração.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "cabem integralmente ao contratado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "são sempre a mesma atividade e devem ser exercidas pela mesma pessoa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 14.133 valoriza governança, segregação de funções e designação clara dos agentes.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "ocorrência",
+        "statement": "O fiscal identifica atraso reiterado que pode gerar sanção. A conduta mais adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar registros para evitar conflito.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "alterar o prazo contratual verbalmente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "registrar os fatos, cobrar regularização e encaminhar a situação à autoridade competente quando a providência exceder sua atribuição.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aplicar qualquer penalidade sem processo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "aceitar justificativa informal sem análise.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O fiscal documenta, acompanha e encaminha medidas que ultrapassam sua competência.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "recebimento",
+        "statement": "O recebimento do objeto contratual:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "impede qualquer correção posterior.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "deve observar as formas e condições previstas na lei e no contrato, com verificação da conformidade do objeto.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dispensa conferência quando o fornecedor é habitual.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ocorre automaticamente com a emissão da nota fiscal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "é sempre feito pelo mesmo agente que licitou.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Recebimento exige aferição do objeto conforme regime legal e contratual.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "pagamento",
+        "statement": "Antes de atestar documento para pagamento, o responsável deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "verificar se a prestação correspondente foi efetivamente executada e aceita conforme os controles aplicáveis.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar divergências pequenas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "autorizar pagamento antes da execução para agilizar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substituir a medição por estimativa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "atestar com base apenas no valor da nota.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ateste deve refletir execução real e conformidade.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "alteração contratual",
+        "statement": "O fiscal percebe necessidade de alterar quantitativo do objeto. Ele deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "negociar em mensagem pessoal e considerar concluído.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ordenar a mudança verbalmente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "executar a mudança e formalizar depois necessariamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "registrar a necessidade e encaminhá-la à autoridade competente para eventual alteração formal, sem modificar o contrato por iniciativa própria.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "alterar a planilha contratual sem processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Alterações contratuais dependem de competência e formalização próprias.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "documentação",
+        "statement": "Por que o registro da fiscalização é importante?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "porque substitui o próprio contrato.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "porque elimina necessidade de prova documental.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "porque impede qualquer recurso do contratado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "porque serve apenas para estatística.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "porque cria rastreabilidade sobre execução, falhas, providências e decisões relacionadas ao contrato.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Registro consistente permite controle, responsabilização e tomada de decisão.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "representante do contratado",
+        "statement": "O preposto do contratado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "dispensa comunicação formal com o contratado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "representa simultaneamente as duas partes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "é fiscal público do contrato.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "pode aplicar sanções administrativas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "atua como representante na execução e não substitui o fiscal da Administração.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Preposto e fiscal pertencem a polos distintos da relação contratual.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "fiscal e responsabilidade",
+        "statement": "Um fiscal registra defeito grave, mas não comunica à autoridade competente apesar de saber que a correção excede sua alçada. O principal problema é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a omissão no dever de encaminhar tempestivamente situação relevante que extrapola sua competência.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a mera existência do defeito, que sempre torna o fiscal responsável pelo objeto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a ausência de ordem judicial.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a presença de preposto do contratado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o fato de ter feito registro escrito.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O fiscal deve comunicar aos superiores o que demandar providência fora de sua competência.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "terceiro auxiliar",
+        "statement": "A empresa contratada para auxiliar tecnicamente a fiscalização fornece informação incorreta que induz decisão inadequada. Isso significa que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o contratado principal torna-se fiscal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a Administração perde todo poder de fiscalização.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a responsabilidade deve ser analisada conforme os deveres de cada envolvido; a assistência técnica não transforma o terceiro no fiscal único do contrato.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o fiscal nunca responde por nada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o terceiro passa a poder sancionar diretamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A assistência subsidia a fiscalização, mas não elimina a estrutura de responsabilidades legais.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "execução divergente",
+        "statement": "O contratado entrega produto diferente da especificação, mas de valor semelhante. O fiscal deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "aceitar automaticamente porque o preço é parecido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ignorar se o usuário não reclamar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "autorizar pagamento integral sem registro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "alterar o termo de referência depois da entrega.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "tratar a divergência como questão de conformidade contratual, registrar e exigir solução pelo fluxo competente, sem aceitar substituição informal.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Conformidade é definida pelo contrato e seus documentos, não por equivalência informal de preço.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "medição",
+        "statement": "Em contrato por execução continuada, medições repetidamente copiadas sem conferência podem gerar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "dispensa futura de fiscalização.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "convalidação automática do serviço.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "presunção absoluta de execução.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "risco de pagamento por prestação não comprovada e perda de confiabilidade do controle contratual.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "maior segurança por padronização.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Medição deve refletir o que foi efetivamente executado.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "segregação",
+        "statement": "A mesma pessoa elabora requisito técnico, seleciona fornecedor, fiscaliza sozinha, autoriza alteração e atesta pagamento sem controles adicionais. O risco de governança é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "excesso de transparência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "duplicidade obrigatória de fiscalização.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ausência de contrato escrito por definição.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "concentração excessiva de funções e redução de controles independentes sobre o ciclo contratual.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "impossibilidade jurídica de qualquer servidor exercer mais de uma função.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Segregação de funções reduz conflitos e riscos de erro ou fraude.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CONTR-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Fiscal deve registrar ocorrências da execução.\nII. Apoio de terceiro elimina a responsabilidade do fiscal.\nIII. Contratado deve corrigir defeitos do objeto às suas expensas nas hipóteses legais.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretas. II é falsa porque assistência de terceiro não converte a fiscalização em responsabilidade exclusiva do contratado auxiliar.",
+        "topic_tags": [
+          "Fiscalização e gestão de contratos administrativos"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q29 e bloco de contratos — execução e fiscalização contratual"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        ]
+      }
+    ]
+  }
+}
