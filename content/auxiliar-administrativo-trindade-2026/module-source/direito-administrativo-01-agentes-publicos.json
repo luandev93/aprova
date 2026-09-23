@@ -1,0 +1,957 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Direito Administrativo",
+    "topic_key": "AUX-DA-01",
+    "topic": "Agentes públicos: classificação, deveres e responsabilidades",
+    "position": 1,
+    "source_section": "Edital Trindade/PE 2026 — Direito Administrativo",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 18,
+    "produced_in_this_file": 18
+  },
+  "lesson": {
+    "title": "Aula 01 — Agentes públicos: classificação, deveres e responsabilidades",
+    "objective": "Distinguir cargo, emprego, função, vínculos efetivos, comissionados e temporários e aplicar regras constitucionais de acesso, acumulação, legalidade e responsabilidade.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 01 — Agentes públicos\n\n## 1. Conceito amplo\nAgente público é expressão ampla para quem exerce função pública, ainda que a natureza e a duração do vínculo variem.\n\n## 2. Cargo, emprego e função\n- **cargo público**: posição criada por lei e submetida ao regime jurídico aplicável;\n- **emprego público**: vínculo contratual trabalhista com entidade estatal;\n- **função pública**: conjunto de atribuições; pode aparecer sem cargo autônomo, como em função de confiança.\n\n## 3. Concurso\nA investidura em cargo ou emprego público depende, como regra, de aprovação prévia em concurso, ressalvadas as hipóteses constitucionais.\n\n## 4. Cargo em comissão e função de confiança\n- cargo em comissão: livre nomeação e exoneração, destinado a direção, chefia e assessoramento;\n- função de confiança: exercida exclusivamente por servidor efetivo.\n\n## 5. Temporários\nA contratação por prazo determinado depende de lei e de necessidade temporária de excepcional interesse público.\n\n## 6. Estabilidade\nO art. 41 refere-se a servidor nomeado para cargo efetivo em virtude de concurso e exige três anos de efetivo exercício, além dos demais requisitos constitucionais.\n\n## 7. Acumulação\nRegra: vedação. Exceções constitucionais exigem compatibilidade de horários.\n\n## 8. Legalidade\nHierarquia não legitima ordem manifestamente ilegal.\n\n## 9. Responsabilidades\nConforme o caso, podem existir responsabilidades civil, administrativa e penal. A Constituição assegura direito de regresso contra o agente responsável por dano indenizado pelo Estado quando houver dolo ou culpa.\n\n## 10. Cuidado editorial\nDeveres funcionais específicos dependem do estatuto do ente. O curso não transporta automaticamente regras da Lei 8.112/1990 para servidores municipais quando o edital não a indica.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+        "scope": "Constituição Federal — arts. 37 e 41"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 18,
+      "current_batch": 18,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "answer_order_randomized": true,
+      "anti_pattern_gate": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-DA-AG-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "cargo emprego função",
+        "statement": "À luz da Constituição, cargos, empregos e funções públicas:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "dispensam requisitos legais de acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "constituem expressões sempre sinônimas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "são formas distintas de vínculo ou exercício de atribuições públicas, submetidas às regras constitucionais aplicáveis.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "existem apenas na administração direta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "podem ser criados livremente por qualquer autoridade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição distingue cargos, empregos e funções e disciplina o acesso e o exercício de cada figura.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "concurso",
+        "statement": "Como regra, a investidura em cargo ou emprego público depende de:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "entrevista sem critérios públicos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "aprovação prévia em concurso público, ressalvadas as hipóteses constitucionais.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "tempo de serviço privado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "autorização verbal da chefia.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "indicação política em qualquer caso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 37, II, estabelece o concurso como regra para cargo ou emprego, com exceção dos cargos em comissão declarados em lei.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "cargo em comissão",
+        "statement": "Cargo em comissão, nos termos constitucionais, caracteriza-se por:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "livre nomeação e exoneração, dentro das funções de direção, chefia e assessoramento previstas em lei.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "exercício exclusivo de atividade operacional permanente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "estabilidade automática após três anos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "mandato eletivo obrigatório.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "provimento apenas por concurso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição reserva cargos em comissão a direção, chefia e assessoramento e admite livre nomeação e exoneração.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "função de confiança",
+        "statement": "As funções de confiança são exercidas:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "exclusivamente por servidores ocupantes de cargo efetivo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "por contratado temporário, obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "por qualquer cidadão sem vínculo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "somente por agentes políticos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apenas por empregados de empresa privada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 37, V, reserva funções de confiança aos servidores efetivos.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "contratação temporária",
+        "statement": "A contratação por tempo determinado pode ocorrer:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "nos casos estabelecidos em lei para atender necessidade temporária de excepcional interesse público.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "sem prazo ou hipótese legal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "para substituir permanentemente o concurso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "por decisão verbal do gestor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "para qualquer atividade ordinária de forma indefinida.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 37, IX, condiciona a contratação temporária a previsão legal e necessidade temporária de excepcional interesse público.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "estabilidade",
+        "statement": "Segundo a Constituição, a estabilidade do art. 41 alcança, preenchidos os requisitos:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "todo empregado público automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "servidores nomeados para cargo de provimento efetivo em virtude de concurso público.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "qualquer terceirizado que atue no órgão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "todo ocupante de cargo em comissão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "qualquer contratado temporário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A estabilidade constitucional está vinculada ao cargo efetivo provido por concurso, não a todo vínculo com a Administração.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "acumulação",
+        "statement": "A acumulação remunerada de cargos públicos:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "é vedada como regra, admitidas as exceções constitucionais e a compatibilidade de horários.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "depende apenas de autorização da chefia.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "é sempre proibida, sem exceções.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "é sempre permitida se houver boa-fé.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "é livre quando os cargos são de entes diferentes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição estabelece vedação geral e exceções específicas, condicionadas à compatibilidade de horários.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "acumulação professores",
+        "statement": "Qual hipótese pode ser constitucionalmente acumulável, se houver compatibilidade de horários?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "três cargos de professor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "qualquer cargo efetivo com qualquer emprego privado por força constitucional.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dois cargos de professor.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "dois cargos administrativos genéricos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dois cargos em comissão sem limite.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Dois cargos de professor estão entre as exceções do art. 37, XVI.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "legalidade e ordem",
+        "statement": "Um agente recebe ordem manifestamente contrária à lei. A conduta compatível com a legalidade é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "alterar a ordem para parecer legal sem comunicar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "transferir automaticamente a responsabilidade ao usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cumprir sempre, porque toda ordem hierárquica afasta responsabilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "cumprir e apagar o registro depois.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "não praticar o ato ilegal e adotar o encaminhamento institucional cabível.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Hierarquia não autoriza prática de ilegalidade; a atuação administrativa permanece submetida à lei.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "responsabilidade do agente",
+        "statement": "A responsabilização de agente público por determinada conduta:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "é exclusivamente penal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "pode assumir natureza civil, administrativa e penal, conforme os fatos e as normas aplicáveis.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "depende sempre de condenação criminal prévia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "é exclusivamente civil.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "desaparece quando o ato ocorre no expediente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "As esferas possuem fundamentos próprios; a incidência concreta depende do fato e do regime jurídico aplicável.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "responsabilidade estatal",
+        "statement": "Nos termos do art. 37, § 6º, as pessoas jurídicas abrangidas respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "regresso automático independentemente de culpa ou dolo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "direito de regresso contra o responsável nos casos de dolo ou culpa.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "regresso apenas se o agente ocupar cargo em comissão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "responsabilidade exclusiva da vítima.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "imunidade total do agente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição prevê responsabilidade perante o terceiro e ação regressiva contra o agente quando houver dolo ou culpa.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "agente político",
+        "statement": "Em classificação doutrinária usual, o prefeito municipal é exemplo de:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "empregado público celetista.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ocupante necessário de emprego público.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "particular terceirizado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "agente político, por exercer função governamental decorrente de mandato eletivo.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "contratado temporário administrativo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Prefeitos exercem mandato político e são usualmente incluídos na categoria doutrinária dos agentes políticos.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "cargo x emprego",
+        "statement": "Assinale a distinção mais adequada entre cargo público e emprego público:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "emprego público dispensa concurso por definição.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "cargo e emprego são sempre idênticos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cargo existe apenas em empresa pública.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "emprego público gera estabilidade constitucional do art. 41 em qualquer hipótese.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "cargo é posição criada por lei no regime estatutário aplicável; emprego corresponde a vínculo contratual trabalhista com entidade estatal, conforme o regime jurídico pertinente.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A diferença central envolve a natureza jurídica do vínculo; o concurso pode ser exigido para ambos, mas isso não os torna equivalentes.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "comissão e efetivo",
+        "statement": "Servidor efetivo é nomeado para cargo em comissão. Nessa situação:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "perde automaticamente o cargo efetivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "fica dispensado de observar deveres funcionais.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "deixa de ser agente público.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "ele mantém o vínculo efetivo de origem e passa a exercer temporariamente atribuições do cargo em comissão, conforme o regime aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "adquire estabilidade no cargo em comissão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O exercício de cargo em comissão não transforma esse cargo em efetivo nem extingue, por si só, o vínculo efetivo de origem.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "função de confiança x comissão",
+        "statement": "Qual afirmação está correta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "cargo em comissão gera estabilidade após três anos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "função de confiança pode ser exercida por qualquer particular.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ambos dependem necessariamente de concurso específico para seu exercício.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "função de confiança e cargo em comissão são sempre a mesma figura.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "função de confiança é exclusiva de servidor efetivo; cargo em comissão pode ter provimento na forma constitucional e legal, ambos destinados a direção, chefia e assessoramento.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O art. 37, V, diferencia as figuras e delimita suas finalidades.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "acumulação e horários",
+        "statement": "Uma servidora ocupa dois cargos de professor previstos na exceção constitucional, mas os horários são incompatíveis. Nesse caso:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "é válida se um dos cargos for municipal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "é válida se houver autorização verbal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a acumulação não atende ao requisito constitucional de compatibilidade de horários.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "torna-se emprego privado automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "é válida porque a exceção dispensa qualquer condição.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A exceção constitucional não basta sozinha; a compatibilidade de horários é requisito expresso.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "responsabilidade regressiva",
+        "statement": "Um agente causa dano a terceiro no exercício da função, e o ente público indeniza a vítima. Para o regresso contra o agente, a Constituição exige:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "cargo efetivo há mais de três anos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "condenação por improbidade em qualquer caso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dolo ou culpa do responsável.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "autorização da vítima.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "mera existência do dano, sem análise da conduta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 37, § 6º, expressamente vincula o regresso à existência de dolo ou culpa.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-AG-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um município contrata temporariamente pessoa fora das hipóteses legais e a mantém por anos em atividade permanente. Qual aspecto jurídico é central?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a permanência longa cria estabilidade do art. 41.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "qualquer contratação temporária é livre de controle.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o tempo de serviço transforma automaticamente o vínculo em cargo efetivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a contratação temporária não pode ser usada como substituto permanente do concurso fora das hipóteses legais de necessidade temporária excepcional.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a ausência de concurso é irrelevante se o serviço for necessário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 37, II e IX, deve ser lido em conjunto: concurso é regra, e contratação temporária é exceção condicionada.",
+        "topic_tags": [
+          "Agentes públicos: classificação, deveres e responsabilidades"
+        ],
+        "inspiration_refs": [
+          "Serraria/PB 2025 Q14 — deveres e legalidade",
+          "CISRP Paulo Afonso/BA 2026 Q31 — cargo, emprego e função pública"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      }
+    ]
+  }
+}
