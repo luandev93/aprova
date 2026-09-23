@@ -1,0 +1,1039 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Direito Administrativo",
+    "topic_key": "AUX-DA-04",
+    "topic": "Controle da Administração Pública (interno e externo)",
+    "position": 4,
+    "source_section": "Edital Trindade/PE 2026 — Direito Administrativo",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 20,
+    "produced_in_this_file": 20
+  },
+  "lesson": {
+    "title": "Aula 04 — Controle da Administração Pública",
+    "objective": "Distinguir controle interno e externo e aplicar as regras constitucionais de fiscalização, prestação de contas, Tribunais de Contas e controle municipal.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 04 — Controle da Administração Pública\n\n## 1. Controle externo\nNo plano federal, é exercido pelo Congresso Nacional com auxílio do TCU.\n\n## 2. Controle interno\nOs três Poderes mantêm sistemas de controle interno, de forma integrada.\n\n## 3. Dimensões da fiscalização\n- contábil;\n- financeira;\n- orçamentária;\n- operacional;\n- patrimonial.\n\n## 4. Critérios\nA Constituição menciona legalidade, legitimidade e economicidade.\n\n## 5. Prestação de contas\nQuem administra, arrecada, guarda ou gerencia recursos, bens e valores públicos nas hipóteses constitucionais deve prestar contas.\n\n## 6. Finalidades do controle interno\n- avaliar metas, programas e orçamentos;\n- comprovar legalidade e avaliar eficácia/eficiência;\n- controlar operações de crédito, avais, garantias, direitos e haveres;\n- apoiar o controle externo.\n\n## 7. Comunicação de irregularidade\nNo modelo federal, responsável pelo controle interno deve comunicar irregularidade ou ilegalidade ao TCU, sob pena de responsabilidade solidária.\n\n## 8. Município\nO controle externo é exercido pela Câmara Municipal, com auxílio do Tribunal de Contas competente, conforme o art. 31.\n\n## 9. Controle não é substituição do gestor\nO controlador fiscaliza dentro de suas competências; não administra livremente no lugar do responsável.\n\n## 10. Perfil IGEDUC\nAESGA Garanhuns/PE 2025 cobra controle interno e controle legislativo/externo em itens diretos e conceituais.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+        "scope": "Constituição Federal — arts. 31 e 70 a 75"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 20,
+      "current_batch": 20,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "answer_order_randomized": true,
+      "anti_pattern_gate": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-DA-CTRL-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "controle externo",
+        "statement": "No modelo constitucional federal, o controle externo é exercido:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente pelo Poder Judiciário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "pelo Congresso Nacional, com o auxílio do Tribunal de Contas da União.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apenas pelo Ministério Público.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "diretamente pelo Banco Central.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "exclusivamente pelo Poder Executivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição atribui o controle externo ao Congresso Nacional com auxílio do TCU.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "controle interno",
+        "statement": "Os Poderes Legislativo, Executivo e Judiciário devem manter:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "sistema de controle interno, de forma integrada, com as finalidades constitucionais.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "controle interno facultativo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "controle interno apenas no Executivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "sistema subordinado ao TCU.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "controle apenas após o encerramento do exercício.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 74 determina sistema de controle interno em cada Poder, de forma integrada.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "objeto do controle",
+        "statement": "A fiscalização constitucional abrange aspectos:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "contábil, financeiro, orçamentário, operacional e patrimonial.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente penal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apenas eleitoral.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "somente tributário privado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "exclusivamente trabalhista.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 70 lista essas dimensões de fiscalização.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "critérios",
+        "statement": "Entre os critérios constitucionais da fiscalização estão:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "popularidade, conveniência partidária e publicidade comercial.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "preferência pessoal do gestor.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente legalidade formal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apenas lucro.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "legalidade, legitimidade e economicidade.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O art. 70 menciona legalidade, legitimidade e economicidade.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "prestação de contas",
+        "statement": "Deve prestar contas, nos termos constitucionais:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas servidor efetivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente empresa privada sem recursos públicos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente o chefe do Poder Executivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "quem utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos nas hipóteses previstas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "qualquer cidadão sem relação com recursos públicos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O dever constitucional alcança responsáveis por recursos, bens e valores públicos.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "controle municipal",
+        "statement": "No Município, o controle externo é exercido:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "pela Câmara Municipal, com auxílio do Tribunal de Contas competente, conforme o modelo constitucional.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "diretamente pelo TCU em todos os casos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente pelo controle interno.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "pelo Poder Judiciário como gestor das contas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pelo prefeito com auxílio da procuradoria.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 31 prevê controle externo pela Câmara Municipal com auxílio do Tribunal de Contas competente.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "finalidade controle interno",
+        "statement": "É finalidade constitucional do controle interno:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "nomear gestores.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "editar leis orçamentárias.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "avaliar cumprimento de metas e execução dos programas de governo e orçamentos.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "julgar definitivamente todas as contas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substituir o controle externo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 74, I, prevê avaliação de metas, programas e orçamentos.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "legalidade e resultados",
+        "statement": "O controle interno também deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "atuar somente quando houver ordem judicial.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "dispensar análise de eficiência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "comprovar a legalidade e avaliar resultados quanto à eficácia e eficiência da gestão orçamentária, financeira e patrimonial.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "substituir a atividade administrativa ordinária.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "avaliar apenas aparência formal de documentos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 74, II, combina legalidade com avaliação de resultados.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "apoio ao externo",
+        "statement": "Entre as funções do controle interno está:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substituir o Poder Legislativo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "impedir acesso do controle externo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "subordinar o Tribunal de Contas ao órgão auditado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "anular decisões judiciais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apoiar o controle externo no exercício de sua missão institucional.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Apoiar o controle externo é finalidade constitucional expressa.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "irregularidade",
+        "statement": "Ao tomar conhecimento de irregularidade ou ilegalidade, o responsável pelo controle interno deve:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apagar os registros.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ocultar o fato até o fim do mandato.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "comunicar somente ao fornecedor.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aguardar necessariamente condenação criminal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "dar ciência ao Tribunal de Contas competente, nos termos constitucionais aplicáveis.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A Constituição impõe comunicação ao Tribunal de Contas, sob pena de responsabilidade solidária no modelo federal.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "TCU e Congresso",
+        "statement": "Dizer que o TCU auxilia o Congresso Nacional significa que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o TCU não possui competências próprias.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o TCU exerce apenas controle interno.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o Congresso pode rever qualquer decisão técnica do TCU sem limites.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o TCU integra a estrutura administrativa do Executivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o Tribunal participa do controle externo com competências constitucionais próprias, não como simples departamento subordinado ao Congresso.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O auxílio não elimina a autonomia institucional e as competências constitucionais do Tribunal.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "fiscalização operacional",
+        "statement": "A fiscalização operacional busca examinar, entre outros aspectos:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente crimes.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "desempenho, resultados e funcionamento da gestão pública, além da mera conformidade contábil.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apenas arrecadação tributária.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "somente autenticidade de assinaturas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "preferências políticas do gestor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A dimensão operacional amplia o controle para desempenho e resultados.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "economicidade",
+        "statement": "Economicidade relaciona-se à análise de:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "preferência partidária.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "legalidade penal apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "uso racional dos recursos e adequação entre custos e resultados da atuação pública.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "quantidade de servidores sem contexto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "publicidade institucional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Economicidade examina a relação entre meios empregados e resultados, sem se confundir com mera economia absoluta.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "controle interno x externo",
+        "statement": "Qual afirmação é correta?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente um deles pode existir em cada ente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "controle interno é sinônimo de auditoria privada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "controle interno impede fiscalização externa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "controle interno e externo são complementares; a existência de um não elimina a atuação do outro.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "controle externo torna desnecessário qualquer sistema interno.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição estrutura mecanismos complementares de fiscalização.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "município e parecer",
+        "statement": "No controle das contas municipais, o parecer prévio do Tribunal de Contas sobre as contas do prefeito:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "integra o processo de controle externo e é submetido à apreciação da Câmara nos termos constitucionais.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "é emitido pelo próprio prefeito.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dispensa prestação de contas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "é ato do Poder Judiciário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substitui automaticamente a decisão da Câmara em qualquer hipótese.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O modelo municipal combina atuação técnica do Tribunal de Contas e julgamento político-institucional pela Câmara, conforme a Constituição.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "controle e mérito",
+        "statement": "Controle de legalidade não significa:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "verificar conformidade com normas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "substituir livremente escolhas administrativas legítimas apenas porque o controlador prefere outra solução.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "examinar finalidade e limites jurídicos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "avaliar eficiência quando houver competência para isso.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apurar uso de recursos públicos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle deve respeitar competências e não se confunde com administração substitutiva ilimitada.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "controle concomitante",
+        "statement": "Um órgão de controle identifica risco durante a execução de programa, antes de ocorrer dano. A atuação preventiva ou concomitante:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "elimina responsabilidade do administrador.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "transforma o controlador em gestor do programa.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "depende de sentença penal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "é compatível com a função de controle, desde que respeitadas as competências e o devido processo aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "é sempre proibida porque controle só pode ser posterior.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle pode ocorrer antes, durante ou depois dos atos, conforme competência e instrumento jurídico.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "responsabilidade por omissão",
+        "statement": "Responsável pelo controle interno conhece ilegalidade relevante e deliberadamente deixa de comunicar ao Tribunal de Contas nas hipóteses constitucionais. A Constituição federal prevê:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "transferência da responsabilidade à vítima.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "mera advertência sem consequência jurídica.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "possibilidade de responsabilidade solidária.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "perda automática de direitos políticos sem processo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "imunidade automática.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 74, § 1º, prevê responsabilidade solidária pela omissão de comunicação.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Auditoria interna encontra pagamento sem suporte documental suficiente, risco de dano e falha de procedimento. Qual sequência é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "substituir o gestor e executar diretamente o contrato.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "documentar o achado, acionar os responsáveis para esclarecimento/correção e comunicar aos órgãos competentes conforme a gravidade e as regras aplicáveis.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apagar o pagamento do sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "divulgar dados restritos indiscriminadamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "ignorar porque ainda não há sentença.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Controle profissional exige evidência, contraditório quando cabível, correção e encaminhamento institucional.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-CTRL-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Controle externo federal é exercido pelo Congresso com auxílio do TCU.\nII. Controle interno deve apoiar o controle externo.\nIII. Fiscalização constitucional limita-se a aspectos contábeis.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa porque a Constituição inclui fiscalização financeira, orçamentária, operacional e patrimonial.",
+        "topic_tags": [
+          "Controle da Administração Pública (interno e externo)"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q24/Q25 — controle interno e legislativo"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      }
+    ]
+  }
+}
