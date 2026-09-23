@@ -110,6 +110,48 @@ COPY (
 ROLLBACK;
 SQL
 
+
+psql_ro >"$OUT_DIR/questions-audit.tsv" <<'SQL'
+BEGIN READ ONLY;
+COPY (
+  SELECT
+    q.id AS question_id,
+    c.slug AS course_slug,
+    encode(convert_to(q.statement, 'UTF8'), 'hex') AS statement_hex
+  FROM questions q
+  JOIN subjects s ON s.id = q.subject_id
+  JOIN courses c ON c.id = s.course_id
+  ORDER BY c.slug, q.id
+) TO STDOUT WITH (FORMAT csv, HEADER true, DELIMITER E'\t');
+ROLLBACK;
+SQL
+
+psql_ro >"$OUT_DIR/courses-audit.tsv" <<'SQL'
+BEGIN READ ONLY;
+COPY (
+  SELECT
+    c.id AS course_id,
+    c.slug AS course_slug,
+    c.title,
+    c.is_published,
+    COALESCE(m.slug, '') AS module_slug
+  FROM courses c
+  LEFT JOIN modules m ON m.id = c.module_id
+  ORDER BY c.slug
+) TO STDOUT WITH (FORMAT csv, HEADER true, DELIMITER E'\t');
+ROLLBACK;
+SQL
+
+psql_ro >"$OUT_DIR/modules-audit.tsv" <<'SQL'
+BEGIN READ ONLY;
+COPY (
+  SELECT id AS module_id, slug AS module_slug, name, exam_date
+  FROM modules
+  ORDER BY slug
+) TO STDOUT WITH (FORMAT csv, HEADER true, DELIMITER E'\t');
+ROLLBACK;
+SQL
+
 psql_ro >"$OUT_DIR/options.tsv" <<'SQL'
 BEGIN READ ONLY;
 COPY (
