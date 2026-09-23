@@ -128,14 +128,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Mala Direta.",
+            "body": "Controle de Alterações.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Salvar Como.",
-            "is_correct": false
+            "body": "Comentários.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -146,13 +146,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Comentários.",
-            "is_correct": true
+            "body": "Salvar Como.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Controle de Alterações.",
+            "body": "Mala Direta.",
             "is_correct": false
           }
         ],
@@ -179,19 +179,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Localizar e Substituir.",
-            "is_correct": true
+            "body": "Contagem de Palavras.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Contagem de Palavras.",
+            "body": "Controlar Alterações.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Controlar Alterações.",
+            "body": "Inserir Tabela.",
             "is_correct": false
           },
           {
@@ -203,8 +203,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Inserir Tabela.",
-            "is_correct": false
+            "body": "Localizar e Substituir.",
+            "is_correct": true
           }
         ],
         "explanation": "Localizar e Substituir foi feito para localizar uma palavra ou expressão e substituí-la, inclusive em múltiplas ocorrências. Os demais recursos não executam essa alteração em massa.",
@@ -229,31 +229,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Copiar, porque duplica o conteúdo e remove o original.",
-            "is_correct": false
+            "body": "Recortar, porque remove a seleção e a coloca na área de transferência.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Salvar, porque transfere o parágrafo para a área de transferência.",
+            "body": "Localizar, porque move o parágrafo para a próxima ocorrência.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Localizar, porque move o parágrafo para a próxima ocorrência.",
+            "body": "Copiar, porque duplica o conteúdo e remove o original.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Recortar, porque remove a seleção e a coloca na área de transferência.",
-            "is_correct": true
+            "body": "Comentar, porque retira temporariamente o texto do documento.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Comentar, porque retira temporariamente o texto do documento.",
+            "body": "Salvar, porque transfere o parágrafo para a área de transferência.",
             "is_correct": false
           }
         ],
@@ -279,32 +279,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Fechar o Word sem salvar e renomear o arquivo pelo navegador.",
-            "is_correct": false
+            "body": "Usar Salvar uma Cópia/Salvar Como, escolhendo novo nome ou local.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Usar somente Desfazer até voltar à versão anterior.",
+            "body": "Ativar Comentários e digitar o novo nome no primeiro comentário.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Ativar Comentários e digitar o novo nome no primeiro comentário.",
+            "body": "Substituir todo o conteúdo e salvar no mesmo arquivo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Substituir todo o conteúdo e salvar no mesmo arquivo.",
+            "body": "Usar somente Desfazer até voltar à versão anterior.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Usar Salvar uma Cópia/Salvar Como, escolhendo novo nome ou local.",
-            "is_correct": true
+            "body": "Fechar o Word sem salvar e renomear o arquivo pelo navegador.",
+            "is_correct": false
           }
         ],
         "explanation": "Para criar outra versão sem sobrescrever o arquivo original, o caminho apropriado é salvar uma cópia ou usar Salvar Como, escolhendo outro nome/local. Salvar no mesmo arquivo altera a versão já existente.",
@@ -329,32 +329,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Usar Comentários e, ao final, apagar todos os comentários; isso incorpora automaticamente as alterações.",
+            "body": "Salvar o documento como PDF e aprovar as alterações diretamente no PDF.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Ativar Controlar Alterações e, na revisão, aceitar ou rejeitar cada modificação.",
-            "is_correct": true
+            "body": "Usar Localizar e Substituir e, na revisão, converter cada substituição em comentário.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Usar Localizar e Substituir e, na revisão, converter cada substituição em comentário.",
+            "body": "Usar Comentários e, ao final, apagar todos os comentários; isso incorpora automaticamente as alterações.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Salvar o documento como PDF e aprovar as alterações diretamente no PDF.",
+            "body": "Ativar somente a Contagem de Palavras, que registra quem modificou cada trecho.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Ativar somente a Contagem de Palavras, que registra quem modificou cada trecho.",
-            "is_correct": false
+            "body": "Ativar Controlar Alterações e, na revisão, aceitar ou rejeitar cada modificação.",
+            "is_correct": true
           }
         ],
         "explanation": "Controlar Alterações registra inserções, exclusões e outras edições para revisão posterior, permitindo aceitar ou rejeitar modificações. Comentários não substituem esse mecanismo e sua exclusão não incorpora alterações automaticamente.",
@@ -380,13 +380,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Comentários, porque atualizam automaticamente a aparência do texto comentado.",
+            "body": "Área de Transferência, porque mantém um modelo de formatação permanente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Mala Direta, porque replica a formatação entre todos os parágrafos.",
+            "body": "Comentários, porque atualizam automaticamente a aparência do texto comentado.",
             "is_correct": false
           },
           {
@@ -398,7 +398,7 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Área de Transferência, porque mantém um modelo de formatação permanente.",
+            "body": "Mala Direta, porque replica a formatação entre todos os parágrafos.",
             "is_correct": false
           },
           {
@@ -430,8 +430,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Renomear a extensão `.docx` manualmente para `.pdf`.",
-            "is_correct": false
+            "body": "Exportar/salvar uma cópia em PDF e manter o `.docx` como arquivo editável.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -448,13 +448,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Exportar/salvar uma cópia em PDF e manter o `.docx` como arquivo editável.",
-            "is_correct": true
+            "body": "Ativar Controlar Alterações, pois esse recurso transforma o documento em PDF.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Ativar Controlar Alterações, pois esse recurso transforma o documento em PDF.",
+            "body": "Renomear a extensão `.docx` manualmente para `.pdf`.",
             "is_correct": false
           }
         ],
@@ -481,25 +481,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Converter primeiro o arquivo em imagem e inserir a imagem como tabela.",
+            "body": "Usar Localizar para ocultar as tabulações e criar colunas automaticamente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Aplicar Comentários às tabulações e aceitar os comentários.",
+            "body": "Recortar cada campo individualmente e montar a tabela célula por célula.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Usar Localizar para ocultar as tabulações e criar colunas automaticamente.",
+            "body": "Aplicar Comentários às tabulações e aceitar os comentários.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Recortar cada campo individualmente e montar a tabela célula por célula.",
+            "body": "Converter primeiro o arquivo em imagem e inserir a imagem como tabela.",
             "is_correct": false
           },
           {
@@ -531,26 +531,26 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Registrar a sugestão em um comentário associado ao trecho.",
-            "is_correct": true
+            "body": "Exportar o arquivo como PDF antes de registrar a sugestão.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Apagar o parágrafo e confiar no histórico do sistema operacional.",
+            "body": "Substituir o parágrafo e desativar qualquer mecanismo de revisão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Substituir o parágrafo e desativar qualquer mecanismo de revisão.",
+            "body": "Apagar o parágrafo e confiar no histórico do sistema operacional.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Exportar o arquivo como PDF antes de registrar a sugestão.",
-            "is_correct": false
+            "body": "Registrar a sugestão em um comentário associado ao trecho.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -582,31 +582,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Pesquisar somente em comentários.",
+            "body": "Substituir apenas a primeira ocorrência.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Substituir apenas a primeira ocorrência.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "Diferenciar maiúsculas de minúsculas.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "Controlar Alterações por autor.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "Converter automaticamente a pesquisa em tabela.",
+            "body": "Pesquisar somente em comentários.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Controlar Alterações por autor.",
+            "body": "Converter automaticamente a pesquisa em tabela.",
             "is_correct": false
           }
         ],
@@ -632,19 +632,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
+            "body": "Apenas I e II estão corretas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas II e III estão corretas.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas I e II estão corretas.",
+            "body": "Apenas III está correta.",
             "is_correct": false
           },
           {
@@ -656,7 +656,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Apenas III está correta.",
+            "body": "Apenas II e III estão corretas.",
             "is_correct": false
           }
         ],
@@ -682,31 +682,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Excluir todos os comentários; isso aceita automaticamente todas as alterações controladas.",
+            "body": "Converter o documento em imagem; isso registra quais alterações foram aceitas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Examinar as alterações, aceitá-las ou rejeitá-las conforme decisão editorial e tratar os comentários separadamente.",
-            "is_correct": true
+            "body": "Excluir todos os comentários; isso aceita automaticamente todas as alterações controladas.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Desativar Controlar Alterações; isso remove automaticamente todas as marcações existentes e incorpora apenas as aprovadas.",
+            "body": "Executar Localizar e Substituir em branco; isso resolve alterações e comentários.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Converter o documento em imagem; isso registra quais alterações foram aceitas.",
-            "is_correct": false
+            "body": "Examinar as alterações, aceitá-las ou rejeitá-las conforme decisão editorial e tratar os comentários separadamente.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Executar Localizar e Substituir em branco; isso resolve alterações e comentários.",
+            "body": "Desativar Controlar Alterações; isso remove automaticamente todas as marcações existentes e incorpora apenas as aprovadas.",
             "is_correct": false
           }
         ],
@@ -733,7 +733,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Trocar manualmente a extensão do arquivo, sem alterar o formato interno.",
+            "body": "Ativar Controlar Alterações e salvar no mesmo arquivo.",
             "is_correct": false
           },
           {
@@ -745,20 +745,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Ativar Controlar Alterações e salvar no mesmo arquivo.",
+            "body": "Trocar manualmente a extensão do arquivo, sem alterar o formato interno.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Converter o documento em comentário e exportar o comentário.",
-            "is_correct": false
+            "body": "Usar Salvar Como/Salvar uma Cópia e escolher um formato compatível disponível, como RTF quando apropriado.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Usar Salvar Como/Salvar uma Cópia e escolher um formato compatível disponível, como RTF quando apropriado.",
-            "is_correct": true
+            "body": "Converter o documento em comentário e exportar o comentário.",
+            "is_correct": false
           }
         ],
         "explanation": "Salvar Como/Salvar uma Cópia permite escolher outro tipo de arquivo. A documentação da Microsoft cita, por exemplo, RTF como alternativa de compatibilidade. Renomear a extensão não converte o conteúdo interno do arquivo.",
@@ -784,20 +784,20 @@
           {
             "position": 1,
             "label": "A",
-            "body": "O Word pode criar uma cópia convertida para edição, mas a correspondência de layout com o PDF original pode não ser perfeita.",
-            "is_correct": true
+            "body": "O Word altera obrigatoriamente o PDF original assim que o arquivo é aberto.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "O Word altera obrigatoriamente o PDF original assim que o arquivo é aberto.",
+            "body": "A conversão preserva sempre, sem exceção, todas as quebras de linha e página do PDF original.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "A conversão preserva sempre, sem exceção, todas as quebras de linha e página do PDF original.",
-            "is_correct": false
+            "body": "O Word pode criar uma cópia convertida para edição, mas a correspondência de layout com o PDF original pode não ser perfeita.",
+            "is_correct": true
           },
           {
             "position": 4,
@@ -834,13 +834,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Comentários para registrar todas as edições → Localizar para aprová-las → renomear `.docx` para `.pdf`.",
+            "body": "Salvar Como para rastrear cada alteração → Área de Transferência para comentários → excluir o `.docx`.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Salvar Como para rastrear cada alteração → Área de Transferência para comentários → excluir o `.docx`.",
+            "body": "Comentários para registrar todas as edições → Localizar para aprová-las → renomear `.docx` para `.pdf`.",
             "is_correct": false
           },
           {
