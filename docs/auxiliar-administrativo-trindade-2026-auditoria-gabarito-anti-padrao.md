@@ -70,6 +70,12 @@ Também foram removidas referências explícitas à letra correta das explicaç�
 
 Não se deve exigir “nenhuma repetição”. Uma sequência verdadeiramente aleatória pode produzir A-A, B-B ou até três respostas iguais consecutivas. Proibir isso criaria outro padrão perceptível. O gate correto é: **sem ciclos determinísticos ou periodicidade explorável, com distribuição marginal saudável e repetições naturais permitidas**.
 
+## Direito Administrativo em produção
+- DA-01 a DA-08: **168 questões**;
+- distribuição marginal: **A35/B35/C34/D32/E32**;
+- todos os tópicos novos foram produzidos com ordem randomizada desde a origem;
+- referências explícitas à letra correta nas explicações dos lotes DA-01 a DA-08: **0**.
+
 ## Segurança
 
 Nenhum registro de produção foi tocado. Não houve migration, importação, publicação ou deploy.
