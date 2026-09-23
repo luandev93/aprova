@@ -13,10 +13,11 @@
 | sp-02 — Controle Social no SUS | 17 | 5 fácil / 7 média / 5 difícil | 13 padrão / 4 multi-item | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-03 — Determinantes Sociais da Saúde | 16 | 5 fácil / 6 média / 5 difícil | 12 padrão / 4 multi-item | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-04 — Estratégia Saúde da Família | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
-| sp-05 — Humanização da Assistência em Saúde | 16 | — | — | PRÓXIMO |
-| sp-06 a sp-18 | 217 | — | — | PENDENTE |
+| sp-05 — Humanização da Assistência em Saúde | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
+| sp-06 — Lei nº 8.080/1990 | 17 | — | — | PRÓXIMO |
+| sp-07 a sp-18 | 200 | — | — | PENDENTE |
 
-**Progresso desta frente:** 67 / 300 questões (22,3%); 4 / 18 aulas.
+**Progresso desta frente:** 83 / 300 questões (27,7%); 5 / 18 aulas.
 
 ## Registro de commits
 
@@ -69,6 +70,18 @@
 - Delimitação interna: composição/processo de trabalho ficaram em `sp-04`; `sp-10` ficará para leitura sistemática da PNAB e seus dispositivos.
 - Nenhum arquivo fora do escopo paralelo foi alterado.
 
+### 2026-09-23 — sp-05 Humanização da Assistência em Saúde — este commit
+
+- Criado `content/medico-plantonista-exu/sp-05-humanizacao-da-assistencia-em-saude.json`.
+- Aula atualizada com Lei nº 15.126/2025 (atenção humanizada como princípio expresso do SUS) e Lei nº 15.378/2026 (Estatuto dos Direitos do Paciente).
+- Cobertura aplicada: acolhimento, risco, escuta, decisão compartilhada, recusa, confidencialidade, privacidade, acompanhante, comunicação, diretivas antecipadas, clínica ampliada, ambiência, cogestão, segurança e acessibilidade.
+- 16 questões originais `PENDENTE`: **5 FACIL / 6 MEDIO / 5 DIFICIL**; **9 padrao / 4 multi_item / 3 caso_clinico**.
+- Fontes: Leis nº 8.080/1990, 15.126/2025 e 15.378/2026; Portaria nº 1.820/2009 consolidada; HumanizaSUS/BVS; Portaria GM/MS nº 10.273/2026.
+- Delimitação interna: `sp-05` foca assistência e direitos aplicados; `sp-11` ficará para princípios, método, diretrizes e dispositivos da PNH de forma sistemática.
+- Anti-reuso: **0 duplicatas exatas e 0 quase-duplicatas ≥ 0,80** contra módulos existentes de Humanização e expansões relacionadas; maior similaridade 6.5%.
+- Gate local aprovado. A primeira classificação saiu 4/6/6; `sp-05-006` foi ajustada para FACIL porque identifica diretamente confidencialidade/privacidade, sem alteração textual para manipular quota.
+- Nenhum arquivo fora do escopo paralelo foi alterado.
+
 ## Próximo passo
 
-Autorar `sp-05 — Humanização da Assistência em Saúde` com 16 questões.
+Autorar `sp-06 — Lei nº 8.080/1990 (Lei Orgânica da Saúde)` com 17 questões.
