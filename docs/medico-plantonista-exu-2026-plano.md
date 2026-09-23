@@ -214,12 +214,42 @@ matriz de slots (tópico × subtópico × dificuldade × formato × cenário)
   → audit_question_bank.py contra todos os cursos
 ```
 
-Formato do arquivo de autoria (`content/medico-plantonista-exu/<disciplina>-<nn>-<tópico>.json`):
-aula + `questions[]` com `statement`, `correct`, `distractors[]` (cada um com
-`body` e `error_type`: troca de conceito, extrapolação, inversão, dose/valor,
-conduta fora de ordem…), `explanation`, `reference` (norma/diretriz + versão),
-`difficulty`, `format` (`padrao` | `multi_item` | `caso_clinico`),
-`scenario_slot`. O `id` segue a convenção do handoff de autoria (§5).
+Formato do arquivo de autoria — caminho exato no campo `authoring_file` de
+cada tópico do currículo (ex.: `content/medico-plantonista-exu/cp-01-acidente-vascular-cerebral-avc.json`),
+validado por `content/tools/build-medico-plantonista-exu-manifest.mjs`:
+
+```json
+{
+  "topic_key": "cp-01",
+  "lesson": { "title": "Aula — …", "content_markdown": "≥ 4.000 caracteres" },
+  "questions": [{
+    "id": "cp-01-001",
+    "format": "padrao | multi_item | caso_clinico",
+    "difficulty": "FACIL | MEDIO | DIFICIL",
+    "review_status": "PENDENTE | VALIDADA | BLOQUEADA",
+    "statement": "…",
+    "correct": "…",
+    "distractors": [{ "body": "…", "error_type": "troca de conceito | extrapolação | inversão | dose/valor | conduta fora de ordem | …" }],
+    "explanation": "justifica a correta e desmonta cada distrator, sem citar letra",
+    "reference": "norma ou diretriz com versão",
+    "scenario": { "age": 58, "sex": "M", "complaint": "…", "setting": "UPA" }
+  }]
+}
+```
+
+`distractors` tem exatamente 4 itens; `scenario` é obrigatório em
+`caso_clinico`; `multi_item` exige itens `I.` e `II.` em linhas próprias. O
+builder acrescenta a referência ao fim da explicação e atribui as posições.
+
+Ciclo por lote:
+
+```bash
+node content/tools/build-medico-plantonista-exu-manifest.mjs
+python3 scripts/audit_antipadrao.py content/medico-plantonista-exu-pe-2026-v3.json \
+  --content-dir content --authoring-dir content/medico-plantonista-exu
+python3 scripts/audit_question_bank.py content/medico-plantonista-exu-pe-2026-v3.json content
+(cd apps/api && go run -mod=vendor ./cmd/content-import -file ../../content/medico-plantonista-exu-pe-2026-v3.json -dry-run)
+```
 
 ## 9. Implantação no APROVA
 

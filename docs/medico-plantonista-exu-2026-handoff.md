@@ -25,7 +25,7 @@
 | F2 — Aulas | Não iniciada | 0 / 82 |
 | F2 — Questões | Não iniciada | 0 / 1.200 (mínimo 1.000) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
-| F4 — Ferramentas antipadrão | Em andamento: auditoria pronta, builder pendente | 1 / 2 |
+| F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run) | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
 
 ### Cota por disciplina (fonte: `content/medico-plantonista-exu-pe-2026-curriculum.json`)
@@ -72,7 +72,8 @@ Administrativo — não Matemática, Informática ou Raciocínio Lógico.
 | 1 | 2026-09-23 | `a61153b` | Branch alinhada à produção; handoff criado com fatos do edital confirmados por notícias e pendências | Publicar o plano editorial e de implantação |
 | 2 | 2026-09-23 | `cd35340` | Plano publicado: dimensionamento, calibração IGEDUC para Medicina, travas antivício/antipadrão + testes cegos, implantação multiconcurso, cronograma até 05/10 | F0: obter o Anexo do edital |
 | 3 | 2026-09-23 | `5f38d81` | **F0 concluída** com o PDF enviado: currículo com 82 tópicos literais, cotas por tópico (1.200), pontuação e regras de eliminação. Plano corrigido (5 disciplinas, disciplina zerada, riscos de História e Geografia de Exu), regras de convivência com a frente paralela e critérios de gabarito alinhados aos dela | F4: `scripts/audit_antipadrao.py` e builder do manifesto, com testes |
-| 4 | 2026-09-23 | *este commit* | `scripts/audit_antipadrao.py` (V1–V11, P1–P6, P8, calibração) + 11 testes; reaproveita `audit_question_bank.py` por import, sem alterá-lo; 4 s contra os 6.553 itens dos outros cursos. Achado P4 no Farmacêutico registrado acima | Builder do manifesto com embaralhamento restrito |
+| 4 | 2026-09-23 | `9f2830e` | `scripts/audit_antipadrao.py` (V1–V11, P1–P6, P8, calibração) + 11 testes; reaproveita `audit_question_bank.py` por import, sem alterá-lo; 4 s contra os 6.553 itens dos outros cursos. Achado P4 no Farmacêutico registrado acima | Builder do manifesto com embaralhamento restrito |
+| 5 | 2026-09-23 | *este commit* | `content/tools/build-medico-plantonista-exu-manifest.mjs` + 6 testes: valida o arquivo de autoria (4 distratores com `error_type`, referência, cenário no caso clínico, sem citar letra, aula ≥ 4.000 caracteres), atribui gabarito por disciplina com cotas equilibradas e sem padrão, semente fixa. Manifesto de exemplo com os 82 tópicos passou no `content-import -dry-run`. Formato de autoria e ciclo por lote documentados no plano §8 | F1: lote-piloto de 16 questões em um tópico de Conhecimentos Profissionais e calibração |
 
 ## Achado fora do escopo desta frente (para o responsável pelo produto)
 
