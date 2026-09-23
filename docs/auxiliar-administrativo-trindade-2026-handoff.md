@@ -682,3 +682,10 @@ Sincronize a branch sem sobrescrever os commits existentes, leia os arquivos obr
 - compara as 1.200 tópicas contra os manifestos v3 versionados e `desafio-simulado`, com colisão exata e Jaccard >= 0,55;
 - o script **não substitui** o baseline real read-only do PostgreSQL de produção;
 - o próximo bloqueio real continua sendo executar `export-production-content-baseline.sh` no ambiente com acesso ao banco, sem escrita.
+
+
+### Handoff de release no Cloud Shell
+O procedimento operacional completo foi consolidado em:
+`docs/auxiliar-administrativo-trindade-2026-release-cloud-shell.md`.
+
+Ele contém os gates obrigatórios, baseline read-only, build protegido do manifesto final, teste PostgreSQL isolado, backup pré-release, migration 000026, importação aditiva sem `--replace`, verificações pós-importação, publicação controlada e rollback por despublicação.
