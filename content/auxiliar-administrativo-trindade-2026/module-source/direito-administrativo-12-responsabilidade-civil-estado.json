@@ -1,0 +1,939 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Direito Administrativo",
+    "topic_key": "AUX-DA-12",
+    "topic": "Responsabilidade civil do Estado",
+    "position": 12,
+    "source_section": "Edital Trindade/PE 2026 — Direito Administrativo",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 18,
+    "produced_in_this_file": 18
+  },
+  "lesson": {
+    "title": "Aula 12 — Responsabilidade civil do Estado",
+    "objective": "Aplicar a responsabilidade objetiva do art. 37, §6º, distinguindo dano, nexo, excludentes e direito de regresso contra o agente.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 12 — Responsabilidade civil do Estado\n\n## 1. Regra constitucional\nPessoas jurídicas de direito público e privadas prestadoras de serviços públicos respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros.\n\n## 2. Estrutura\nPara a responsabilidade objetiva, examinam-se conduta, dano e nexo causal. A vítima não precisa provar culpa do agente para demandar a pessoa jurídica.\n\n## 3. Nexo\nAusência de nexo pode afastar a responsabilidade. No risco administrativo, fatos exclusivos da vítima ou outras causas podem excluir ou atenuar a obrigação conforme o caso.\n\n## 4. Direito de regresso\nApós indenizar, a pessoa jurídica pode cobrar do agente responsável se houver dolo ou culpa.\n\n## 5. “Nessa qualidade”\nA conduta deve guardar relação funcional com o exercício ou pretexto da função.\n\n## 6. Prestadoras privadas\nO texto constitucional também alcança pessoas jurídicas privadas prestadoras de serviços públicos.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+        "scope": "Constituição Federal — art. 37, §6º"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 18,
+      "current_batch": 18,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "answer_order_randomized": true,
+      "anti_pattern_gate": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-DA-RCE-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "regra constitucional",
+        "statement": "O art. 37, §6º, da Constituição prevê que pessoas jurídicas de direito público:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "respondem apenas se houver condenação penal do agente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "dependem sempre de culpa da vítima.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "nunca respondem por danos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "respondem somente por contrato.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A regra constitucional atribui responsabilidade à pessoa jurídica pelos danos causados por seus agentes nessa qualidade.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "prestadora privada",
+        "statement": "A Constituição também alcança:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "apenas partidos políticos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "somente fornecedores de bens.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente associações civis.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "qualquer empresa privada sem relação com serviço público.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "pessoas jurídicas de direito privado prestadoras de serviços públicos.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O texto constitucional inclui prestadoras privadas de serviço público.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "regresso",
+        "statement": "Após indenizar a vítima, a pessoa jurídica poderá exercer direito de regresso contra o agente:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "nos casos de dolo ou culpa.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "sempre, independentemente da conduta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente se houver crime.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apenas contra agente efetivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "nunca.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 37, §6º, condiciona o regresso a dolo ou culpa.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "agente nessa qualidade",
+        "statement": "A expressão “nessa qualidade” indica que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente ato dentro do prédio público conta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "apenas atos escritos produzem responsabilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o dano deve estar relacionado à atuação do agente no exercício ou a pretexto da função pública.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o vínculo funcional é irrelevante.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "qualquer ato da vida privada gera responsabilidade estatal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É necessária conexão funcional entre a conduta do agente e o dano.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "elementos",
+        "statement": "Para a responsabilidade objetiva estatal, em linhas gerais, examinam-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "exclusivamente culpa grave.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "conduta estatal, dano e nexo causal.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apenas intenção do agente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "somente valor do dano.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apenas existência de processo administrativo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A responsabilidade objetiva dispensa prova de culpa estatal, mas não dispensa dano e nexo.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "culpa",
+        "statement": "Na responsabilidade objetiva prevista no art. 37, §6º, a vítima:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "deve provar dolo do agente sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "não precisa demonstrar nexo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "não precisa provar culpa do agente para demandar a pessoa jurídica responsável.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "precisa de condenação criminal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "não precisa demonstrar dano.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A objetividade recai sobre o elemento culpa; dano e nexo continuam relevantes.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "nexo causal",
+        "statement": "Se ficar demonstrado que o dano não possui relação causal com a atuação estatal:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o nexo é irrelevante.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "pode faltar requisito essencial à responsabilização.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a indenização é automática.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a responsabilidade transforma-se em penal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o Estado responde por qualquer dano social.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sem nexo entre conduta e dano, a responsabilidade civil pode não se configurar.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "culpa exclusiva vítima",
+        "statement": "Em regime de risco administrativo, culpa exclusiva da vítima que rompe o nexo causal:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "pode excluir a responsabilidade estatal.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "é irrelevante em qualquer caso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "nunca produz efeito.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "gera responsabilidade integral.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "substitui o agente público.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Excludentes ligadas ao nexo causal são compatíveis com a teoria do risco administrativo.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "culpa concorrente",
+        "statement": "Se a vítima contribuiu parcialmente para o dano:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o dano deixa de existir.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a vítima sempre recebe valor integral.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a participação pode repercutir na extensão da indenização, conforme o caso.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a ação regressiva é automática.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a Administração sempre fica totalmente isenta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Culpa concorrente pode atenuar a responsabilidade sem necessariamente eliminá-la.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "ação contra agente",
+        "statement": "A ação regressiva contra o agente tem natureza distinta da pretensão da vítima contra o Estado porque:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "na regressiva é necessário demonstrar dolo ou culpa do agente, conforme a Constituição.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o agente responde objetivamente ao Estado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "na regressiva nunca se examina conduta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a vítima deve provar dolo para processar o Estado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "não existe ação regressiva.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição diferencia a responsabilidade objetiva perante terceiros da regressiva subjetiva contra o agente.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "caso motorista oficial",
+        "statement": "Motorista de veículo oficial, em serviço, causa colisão por manobra ligada à função. A vítima, em tese, pode buscar reparação:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "somente do motorista, obrigatoriamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "da pessoa jurídica responsável, demonstrando dano e nexo com a atuação do agente.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "apenas após processo disciplinar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apenas se houver dolo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "nunca da Administração.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O caso se enquadra na lógica do art. 37, §6º.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "prestadora serviço",
+        "statement": "Empregado de concessionária de serviço público causa dano a usuário no desempenho do serviço. A regra constitucional relevante é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "responsabilidade exclusiva do poder concedente em qualquer hipótese.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "necessidade de culpa grave do usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "imunidade da concessionária.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "inexistência de responsabilidade civil.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a responsabilidade da pessoa jurídica privada prestadora de serviço público pelos danos causados por seus agentes nessa qualidade.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O §6º inclui prestadoras privadas de serviços públicos.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "risco administrativo",
+        "statement": "A teoria do risco administrativo distingue-se do risco integral porque:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "impede qualquer indenização.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "exige sempre dolo estatal.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "elimina o nexo causal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "admite análise de excludentes ou atenuantes ligadas ao nexo causal, conforme o caso.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "torna toda atividade estatal ilícita.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "No risco administrativo, a objetividade não equivale a responsabilidade automática e ilimitada.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "agente fora da função",
+        "statement": "Servidor, em disputa estritamente particular e sem relação com a função, causa dano a terceiro. Para o art. 37, §6º:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a ausência de vínculo funcional com a conduta pode afastar a responsabilização estatal por esse fundamento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a condição de servidor basta sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a vítima não pode processar ninguém.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o Estado responde por todo ato privado do servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a responsabilidade vira administrativa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A expressão “nessa qualidade” exige relação entre atuação e função pública.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "regresso",
+        "statement": "O Estado indeniza terceiro por dano causado por agente em serviço. Para cobrar regressivamente do agente:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a cobrança é proibida.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "deverá demonstrar dolo ou culpa na conduta do responsável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "deve provar somente o vínculo funcional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "não precisa de processo ou prova.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "basta demonstrar que houve pagamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O direito de regresso é constitucionalmente condicionado ao elemento subjetivo.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Responsabilidade objetiva dispensa prova de culpa estatal.\nII. Dano e nexo causal continuam relevantes.\nIII. Ação regressiva contra o agente independe de dolo ou culpa.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III contraria o art. 37, §6º.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Agente em serviço causa dano; o Estado indeniza a vítima e depois comprova que o agente agiu culposamente. Qual sequência é compatível com a Constituição?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "imunidade do agente e do Estado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "necessidade de dolo para indenizar a vítima.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "responsabilidade exclusiva da vítima.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "responsabilidade da pessoa jurídica perante o terceiro e possibilidade de regresso contra o agente culpado.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "regresso sem qualquer prova subjetiva.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição separa as relações externo-vítima e interno-regresso.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-RCE-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "síntese",
+        "statement": "Qual formulação melhor resume o art. 37, §6º?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "culpa obrigatória da Administração perante a vítima.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "responsabilidade civil integral sem nexo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "responsabilidade penal objetiva do servidor.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "responsabilidade objetiva das pessoas jurídicas abrangidas por danos de seus agentes nessa qualidade, com regresso subjetivo por dolo ou culpa.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "imunidade das prestadoras privadas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Essa é a estrutura constitucional central.",
+        "topic_tags": [
+          "Responsabilidade civil do Estado"
+        ],
+        "inspiration_refs": [
+          "Câmara de Bezerros/PE 2025 Q24; Câmara de Araripina/PE 2024 Q13 — responsabilidade civil estatal"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        ]
+      }
+    ]
+  }
+}
