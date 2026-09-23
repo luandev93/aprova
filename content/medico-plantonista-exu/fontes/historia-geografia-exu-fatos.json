@@ -1,8 +1,8 @@
 {
-  "version": 2,
+  "version": 3,
   "discipline": "História e Geografia de Exu (PE)",
   "checked_at": "2026-09-23",
-  "method": "v1: pesquisa recebida conferida por buscas cruzadas (domínios oficiais bloqueados no ambiente). v2: texto das páginas oficiais colado pelo responsável pelo produto em 23/09/2026 — IBGE Cidades (Panorama e Histórico), Prefeitura de Exu (História), Câmara Municipal de Exu (História) e SGB/CPRM (Diagnóstico do Município de Exu, out./2005). Quando o texto oficial colado diverge da v1, vale o texto oficial.",
+  "method": "v1: pesquisa recebida conferida por buscas cruzadas (domínios oficiais bloqueados no ambiente). v2: texto das páginas oficiais colado pelo responsável pelo produto em 23/09/2026 — IBGE Cidades (Panorama e Histórico), Prefeitura de Exu (História), Câmara Municipal de Exu (História) e SGB/CPRM (Diagnóstico do Município de Exu, out./2005). Quando o texto oficial colado diverge da v1, vale o texto oficial. v3: PDF completo (5 páginas, impresso em 13/02/2023) da página https://www.exu.pe.gov.br/historia/ enviado pelo responsável. O rodapé da própria página diz 'Fonte: IBGE' — confirma que a Prefeitura reproduz a mesma Enciclopédia dos Municípios Brasileiros do IBGE, não é fonte independente.",
   "usage_rule": "Só fatos CONFIRMADO_OFICIAL podem ser gabarito ou fundamento de distrator; CONFIRMADO_SECUNDARIA só em aula, com a fonte citada. DIVERGENTE e NAO_CONFIRMADO não entram em questão. Toda questão desta disciplina só passa a VALIDADA depois de conferência humana na página oficial citada. Dados com ano (população, PIB, IDHM) devem aparecer na questão com o ano e a fonte.",
   "status_values": {
     "CONFIRMADO_OFICIAL": "texto da página oficial (IBGE, Prefeitura, Câmara, SGB, Planalto) colado pelo responsável ou citado pelo buscador com o mesmo conteúdo",
@@ -17,51 +17,575 @@
     "camara": "https://www.exu.pe.leg.br/institucional/historia",
     "sgb": "https://rigeo.sgb.gov.br/bitstream/doc/15920/1/Rel_Exu.pdf — CPRM/SGB, Projeto Cadastro de Fontes de Abastecimento por Água Subterrânea, Diagnóstico do Município de Exu, out./2005",
     "planalto_13056": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13056.htm",
-    "recife_memorial_lg": "http://www.recife.pe.gov.br/mlg/gui/Biografia.php"
+    "recife_memorial_lg": "http://www.recife.pe.gov.br/mlg/gui/Biografia.php",
+    "prefeitura_pdf_completo": "PDF de 5 páginas da Prefeitura de Exu, seção História, impresso em 13/02/2023, com o texto integral (Histórico + Formação Administrativa + Alterações toponímicas), rodapé 'Fonte: IBGE'"
   },
   "facts": [
-    {"id": "hg-f01", "topic_keys": ["hg-02"], "fact": "A povoação de Exu começou nos primeiros anos do século XVIII, com os contatos da tribo indígena Ançu, da nação Cariris, com a Fazenda da Torre, à margem do Rio São Francisco, habitada por proprietários baianos.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico", "prefeitura"], "note": "A v1 trocou 'Fazenda da Torre' por 'Casa da Torre'. O texto oficial usa 'Fazenda da Torre'; em questão, seguir a redação oficial e não transformar o termo em pegadinha."},
-    {"id": "hg-f02", "topic_keys": ["hg-02"], "fact": "Os vaqueiros informaram aos patrões que as terras dos indígenas tinham fontes de água excelentes e terrenos de boa qualidade; conhecida a região, os fazendeiros se transferiram para lá.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico", "prefeitura"]},
-    {"id": "hg-f03", "topic_keys": ["hg-02", "hg-09", "hg-10"], "fact": "Jesuítas chegaram depois, permaneceram alguns anos e partiram, deixando apenas uma capelinha ao Senhor Bom Jesus dos Aflitos, que se tornou o padroeiro da cidade.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico", "prefeitura"], "note": "Na v1 estava NAO_CONFIRMADO; confirmado pelo texto oficial."},
-    {"id": "hg-f04", "topic_keys": ["hg-01", "hg-10"], "fact": "Há duas versões para o topônimo: corruptela do nome da tribo Ançu, ou nome dado pelos indígenas por causa de uma abelha de ferrão chamada 'Inxu', cuja ferroada causava muita dor.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico", "prefeitura"]},
-    {"id": "hg-f05", "topic_keys": ["hg-02"], "fact": "A penetração do município ocorreu no século XVIII, pelos portugueses, tendo à frente Joaquim Pereira de Alencar, avô do Barão do Exu.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico", "prefeitura"], "note": "A v1 atribuía a liderança inicial a Leonel de Alencar Rego com base em fonte secundária; o texto oficial cita Joaquim Pereira de Alencar. Leonel não entra em questão."},
-    {"id": "hg-f06", "topic_keys": ["hg-01", "hg-03"], "fact": "A freguesia do Senhor Bom Jesus dos Aflitos de Exu foi criada em 1734.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico"]},
-    {"id": "hg-f07", "topic_keys": ["hg-03"], "fact": "Exu foi elevado a vila pela Lei Provincial nº 150, de 30 de março de 1846.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico", "prefeitura"]},
-    {"id": "hg-f08", "topic_keys": ["hg-03"], "fact": "Em 1849 a sede do termo foi transferida para Ouricuri; a vila foi extinta pelas Leis nº 249 (18/06/1849), nº 548 (09/04/1863) e nº 608 (03/04/1895) e recriada pelas Leis nº 442 (02/06/1858) e nº 1.135 (30/04/1874).", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico", "prefeitura"]},
-    {"id": "hg-f09", "topic_keys": ["hg-03"], "fact": "Sequência do século XIX segundo a Prefeitura: 1858 restaurou a vila; 1862 anexação à comarca de Cabrobó; 1863 vila transferida para Granito; 1872 sede da freguesia; 1874 restaurou a vila; 1881 elevação a comarca; 1883 perda da condição de comarca.", "status": "CONFIRMADO_OFICIAL", "sources": ["prefeitura"]},
-    {"id": "hg-f10", "topic_keys": ["hg-03"], "fact": "Data de instalação: o IBGE registra a vila 'instalada em 07-06-1875'; a Prefeitura registra o município 'instalado em 07-06-1885'.", "status": "DIVERGENTE", "sources": ["ibge_historico", "prefeitura"], "note": "Podem ser eventos diferentes (vila recriada em 1874 e instalada em 1875; município em 1885) ou erro de digitação em uma das fontes. Não cobrar a data de instalação."},
-    {"id": "hg-f11", "topic_keys": ["hg-03"], "fact": "O município tornou-se autônomo em 9 de julho de 1893, com base na Lei nº 52, de 3 de agosto de 1892; o primeiro prefeito foi Manoel da Silva Parente.", "status": "CONFIRMADO_OFICIAL", "sources": ["prefeitura"], "note": "Na v1 a Lei nº 52 estava NAO_CONFIRMADO; confirmada pelo texto da Prefeitura."},
-    {"id": "hg-f12", "topic_keys": ["hg-03"], "fact": "O município foi suprimido em 1895 e restaurado em 1907 com o nome de Novo Exu; a Lei Estadual nº 844, de 10 de junho de 1907, elevou-o a sede de município com a denominação de Novo Exú.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico", "prefeitura"]},
-    {"id": "hg-f13", "topic_keys": ["hg-03"], "fact": "A Lei Estadual nº 991, de 1º de julho de 1909, elevou Novo Exú à categoria de cidade, desmembrada de Granito.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico"]},
-    {"id": "hg-f14", "topic_keys": ["hg-03"], "fact": "Pelo Decreto-Lei Estadual nº 235, de 9 de dezembro de 1938, Novo Exú passou a chamar-se Exu, e o distrito de Claranã (ex-Bom Jardim) foi transferido para Bodocó.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico"]},
-    {"id": "hg-f15", "topic_keys": ["hg-03"], "fact": "Distritos antigos: Bom Jardim (Lei Municipal nº 12, de 1914) e Canabrava (Lei nº 101, de 1929); Canabrava passou a Taboca (Lei Municipal nº 14, de 1931).", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico"]},
-    {"id": "hg-f16", "topic_keys": ["hg-03"], "fact": "Pelo Decreto-Lei Estadual nº 952, de 31 de dezembro de 1943, o distrito de Baixio passou a chamar-se Timorante e o de Cana-Brava, Viração.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico"]},
-    {"id": "hg-f17", "topic_keys": ["hg-03"], "fact": "Tabocas foi criado pela Lei Municipal nº 170 e Zé Gomes pela Lei Municipal nº 171, ambas de 1958.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico"], "note": "O texto do IBGE data a Lei 170 de 10/12/1958 e a Lei 171 de 10/05/1958 — numeração inversa à cronologia, possível erro de transcrição. Cobrar só o ano, nunca o dia e o mês."},
-    {"id": "hg-f18", "topic_keys": ["hg-03", "hg-05"], "fact": "Desde a divisão territorial de 1º de julho de 1960, o município tem cinco distritos — Exu (sede), Tabocas, Timorante, Viração e Zé Gomes —, e assim permanecia na divisão de 2023.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_historico"], "note": "A v1 marcou DIVERGENTE por uma fonte secundária que cita seis distritos (com Posto da Serra). O IBGE confirma cinco até 2023; Posto da Serra não entra em questão como distrito."},
-    {"id": "hg-f19", "topic_keys": ["hg-08", "hg-10"], "fact": "Gentílico: exuense ou exuoara.", "status": "CONFIRMADO_OFICIAL", "sources": ["prefeitura"]},
-    {"id": "hg-f20", "topic_keys": ["hg-01", "hg-10"], "fact": "Luiz Gonzaga do Nascimento, o Rei do Baião, nasceu em 13 de dezembro de 1912, na Fazenda Caiçara, em Exu, filho do sanfoneiro Januário José dos Santos e de Ana Batista de Jesus.", "status": "CONFIRMADO_OFICIAL", "sources": ["recife_memorial_lg"]},
-    {"id": "hg-f21", "topic_keys": ["hg-10"], "fact": "'Asa Branca', de Luiz Gonzaga e Humberto Teixeira, foi gravada em 1947 e tornou-se um hino do Nordeste.", "status": "CONFIRMADO_SECUNDARIA", "sources": ["https://www.ebiografia.com/luiz_gonzaga/"]},
-    {"id": "hg-f22", "topic_keys": ["hg-09"], "fact": "O Museu do Gonzagão, construído por Luiz Gonzaga, fica no Parque Aza Branca, às margens da BR-122, e reúne o maior acervo de objetos do Rei do Baião.", "status": "CONFIRMADO_SECUNDARIA", "sources": ["https://gonzagao.com/biografia-de-luiz-gonzaga/"]},
-    {"id": "hg-f23", "topic_keys": ["hg-01", "hg-10"], "fact": "Bárbara Pereira de Alencar nasceu em Exu em 11 de fevereiro de 1760; participou da Revolução Pernambucana de 1817, com atuação no Crato (CE); é lembrada como a primeira presa política do Brasil; era avó do escritor José de Alencar.", "status": "CONFIRMADO_OFICIAL", "sources": ["planalto_13056", "https://www12.senado.leg.br/noticias/infomaterias/2023/03/conheca-os-herois-e-as-heroinas-da-patria"], "note": "'Liderou a Revolução do Crato' e participação pessoal na Confederação do Equador não confirmados."},
-    {"id": "hg-f24", "topic_keys": ["hg-01", "hg-10"], "fact": "A Lei nº 13.056, de 22 de dezembro de 2014, inscreveu o nome de Bárbara Pereira de Alencar no Livro dos Heróis e Heroínas da Pátria.", "status": "CONFIRMADO_OFICIAL", "sources": ["planalto_13056"]},
-    {"id": "hg-f25", "topic_keys": ["hg-01"], "fact": "Guálter Martiniano de Alencar Araripe, único Barão de Exu, nasceu em Exu em 18/06/1822, morreu em 22/07/1889 e recebeu o baronato por decreto de 15/11/1888; era sobrinho de Bárbara de Alencar.", "status": "CONFIRMADO_SECUNDARIA", "sources": ["https://pt.wikipedia.org/wiki/Gu%C3%A1lter_Martiniano_de_Alencar_Araripe"], "note": "A pesquisa recebida dava 22/07/1889 como data do título; é a data da morte. Só o vínculo 'Joaquim Pereira de Alencar, avô do Barão do Exu' é oficial (hg-f05)."},
-    {"id": "hg-f26", "topic_keys": ["hg-01"], "fact": "Raimundo Geraldo de Carvalho, o 'Seu Mundin' (Exu, 03/02/1905 – Fazenda Maniçoba, 17/05/1985), é o patrono da Câmara Municipal ('Casa Mundinho Geraldo'); foi vereador de 1954 a 1958, autor dos projetos de aquisição do açude Itamaragi (Exu) e do açude Rajada (distrito de Timorante), e vice-prefeito na gestão de José Miranda Parente, eleito com votação independente e com mais votos que o prefeito.", "status": "CONFIRMADO_OFICIAL", "sources": ["camara"], "note": "Na v1 estava NAO_CONFIRMADO; confirmado pelo texto da Câmara."},
-    {"id": "hg-f27", "topic_keys": ["hg-04", "hg-05"], "fact": "Exu pertence à mesorregião do Sertão Pernambucano e à microrregião de Araripina (código IBGE 2605301).", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_panorama", "sgb"]},
-    {"id": "hg-f28", "topic_keys": ["hg-05"], "fact": "Limites: ao norte, o Estado do Ceará; ao sul, Granito; a leste, Moreilândia; a oeste, Bodocó.", "status": "CONFIRMADO_OFICIAL", "sources": ["sgb"]},
-    {"id": "hg-f29", "topic_keys": ["hg-04", "hg-05"], "fact": "Área territorial de 1.336,786 km² (IBGE, 2024).", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_panorama"], "note": "Fontes antigas citam 1.494 km²; usar só o valor do IBGE, com o ano."},
-    {"id": "hg-f30", "topic_keys": ["hg-06"], "fact": "Exu está na unidade geoambiental dos Maciços e Serras Baixas, com altitudes entre 300 e 800 metros, relevo pouco acidentado e solos de alta fertilidade; ao norte, parte do território está na unidade das Chapadas Altas (Chapada do Araripe).", "status": "CONFIRMADO_OFICIAL", "sources": ["sgb"]},
-    {"id": "hg-f31", "topic_keys": ["hg-06"], "fact": "Nas Chapadas Altas o clima varia com a altitude — mais ameno nas cotas mais altas e mais quente nos sopés e encostas —, com período chuvoso de janeiro a maio e precipitação média anual de 700 a 900 mm.", "status": "CONFIRMADO_OFICIAL", "sources": ["sgb"], "note": "O trecho do SGB descreve a unidade das Chapadas Altas; não atribuir a precipitação ao município inteiro."},
-    {"id": "hg-f32", "topic_keys": ["hg-06"], "fact": "O município está na Bacia Hidrográfica do Rio da Brígida; os principais tributários incluem os riachos da Brígida e da Carnaúba (ou Carrancudo); todos os cursos d'água são intermitentes, com padrão de drenagem dendrítico.", "status": "CONFIRMADO_OFICIAL", "sources": ["sgb"]},
-    {"id": "hg-f33", "topic_keys": ["hg-06"], "fact": "Hidrogeologia: domínio intersticial (aquíferos sedimentares do Araripe) e domínio fissural (rochas cristalinas fraturadas).", "status": "CONFIRMADO_OFICIAL", "sources": ["sgb"]},
-    {"id": "hg-f34", "topic_keys": ["hg-06"], "fact": "Altitude da sede de 523 m.", "status": "NAO_CONFIRMADO", "sources": [], "note": "Só fonte secundária; o SGB dá a faixa da unidade geoambiental (300 a 800 m), não a cota da sede."},
-    {"id": "hg-f35", "topic_keys": ["hg-08"], "fact": "População de 31.843 pessoas no Censo 2022, densidade de 23,82 hab/km² (2022) e população estimada de 33.436 pessoas (2024).", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_panorama"]},
-    {"id": "hg-f36", "topic_keys": ["hg-08"], "fact": "IDHM de 0,576 (2010) e taxa de escolarização de 6 a 14 anos de 97,81% (2010).", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_panorama"]},
-    {"id": "hg-f37", "topic_keys": ["hg-08"], "fact": "Mortalidade infantil de 7,92 óbitos por mil nascidos vivos (2023).", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_panorama"]},
-    {"id": "hg-f38", "topic_keys": ["hg-07"], "fact": "PIB per capita de R$ 10.253,15 (2021); PIB municipal de cerca de R$ 325,1 milhões em 2021, 77º de Pernambuco.", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_panorama"]},
-    {"id": "hg-f39", "topic_keys": ["hg-07"], "fact": "Receitas brutas realizadas de R$ 182.958.399,24 e despesas brutas empenhadas de R$ 171.965.971,92 (2024).", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_panorama"], "note": "Valores exatos não devem ser cobrados; servem para comparação (receita maior que despesa em 2024)."},
-    {"id": "hg-f40", "topic_keys": ["hg-07"], "fact": "Exu integra a região do Araripe pernambucano, com Araripina, Bodocó, Granito, Ipubi, Moreilândia, Ouricuri, Santa Cruz, Santa Filomena e Trindade; a região abriga o Polo Gesseiro do Araripe.", "status": "CONFIRMADO_SECUNDARIA", "sources": ["http://www.ipa.br/novo/arquivos/paginas/1-Relat%C3%B3rio%20apresenta%C3%A7%C3%B5es.pdf"], "note": "Não afirmar que Exu é produtor relevante de gipsita sem fonte específica."},
-    {"id": "hg-f41", "topic_keys": ["hg-06"], "fact": "A APA da Chapada do Araripe, criada em 1997, abrange áreas de Pernambuco, Ceará e Piauí; a paisagem combina Caatinga e Cerrado.", "status": "CONFIRMADO_SECUNDARIA", "sources": ["https://whc.unesco.org/en/tentativelists/6711/"]},
-    {"id": "hg-f42", "topic_keys": ["hg-04"], "fact": "Prefeito José Pinto Saraiva Júnior (2025).", "status": "CONFIRMADO_OFICIAL", "sources": ["ibge_panorama"], "note": "Dado de mandato, volátil: não cobrar."}
+    {
+      "id": "hg-f01",
+      "topic_keys": [
+        "hg-02"
+      ],
+      "fact": "A povoação de Exu começou nos primeiros anos do século XVIII, com os contatos da tribo indígena Ançu, da nação Cariris, com a Fazenda da Torre, à margem do Rio São Francisco, habitada por proprietários baianos.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico",
+        "prefeitura"
+      ],
+      "note": "A v1 trocou 'Fazenda da Torre' por 'Casa da Torre'. O texto oficial usa 'Fazenda da Torre'; em questão, seguir a redação oficial e não transformar o termo em pegadinha."
+    },
+    {
+      "id": "hg-f02",
+      "topic_keys": [
+        "hg-02"
+      ],
+      "fact": "Os vaqueiros informaram aos patrões que as terras dos indígenas tinham fontes de água excelentes e terrenos de boa qualidade; conhecida a região, os fazendeiros se transferiram para lá.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico",
+        "prefeitura"
+      ]
+    },
+    {
+      "id": "hg-f03",
+      "topic_keys": [
+        "hg-02",
+        "hg-09",
+        "hg-10"
+      ],
+      "fact": "Jesuítas chegaram depois, permaneceram alguns anos e partiram, deixando apenas uma capelinha ao Senhor Bom Jesus dos Aflitos, que se tornou o padroeiro da cidade.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico",
+        "prefeitura"
+      ],
+      "note": "Na v1 estava NAO_CONFIRMADO; confirmado pelo texto oficial."
+    },
+    {
+      "id": "hg-f04",
+      "topic_keys": [
+        "hg-01",
+        "hg-10"
+      ],
+      "fact": "Há duas versões para o topônimo: corruptela do nome da tribo Ançu, ou nome dado pelos indígenas por causa de uma abelha de ferrão chamada 'Inxu', cuja ferroada causava muita dor.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico",
+        "prefeitura"
+      ]
+    },
+    {
+      "id": "hg-f05",
+      "topic_keys": [
+        "hg-02"
+      ],
+      "fact": "A penetração do município ocorreu no século XVIII, pelos portugueses, tendo à frente Joaquim Pereira de Alencar, avô do Barão do Exu.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico",
+        "prefeitura"
+      ],
+      "note": "A v1 atribuía a liderança inicial a Leonel de Alencar Rego com base em fonte secundária; o texto oficial cita Joaquim Pereira de Alencar. Leonel não entra em questão."
+    },
+    {
+      "id": "hg-f06",
+      "topic_keys": [
+        "hg-01",
+        "hg-03"
+      ],
+      "fact": "A freguesia do Senhor Bom Jesus dos Aflitos de Exu foi criada em 1734.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico"
+      ]
+    },
+    {
+      "id": "hg-f07",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "Exu foi elevado a vila pela Lei Provincial nº 150, de 30 de março de 1846.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico",
+        "prefeitura"
+      ]
+    },
+    {
+      "id": "hg-f08",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "Em 1849 a sede do termo foi transferida para Ouricuri; a vila foi extinta pelas Leis nº 249 (18/06/1849), nº 548 (09/04/1863) e nº 608 (03/04/1895) e recriada pelas Leis nº 442 (02/06/1858) e nº 1.135 (30/04/1874).",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico",
+        "prefeitura"
+      ]
+    },
+    {
+      "id": "hg-f09",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "Sequência do século XIX segundo a Prefeitura: 1858 restaurou a vila; 1862 anexação à comarca de Cabrobó; 1863 vila transferida para Granito; 1872 sede da freguesia; 1874 restaurou a vila; 1881 elevação a comarca; 1883 perda da condição de comarca.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "prefeitura"
+      ]
+    },
+    {
+      "id": "hg-f10",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "A vila de Exu foi restaurada (leis de 1858 e 1874) e reinstalada em 07/06/1875; o MUNICÍPIO foi instalado em 07/06/1885 — são dois atos distintos, não uma divergência entre fontes: o próprio documento da Prefeitura (fonte: IBGE) registra os dois na mesma página.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "prefeitura_pdf_completo"
+      ],
+      "note": "v2 tratava como DIVERGENTE por comparar IBGE Cidades (que só menciona 1875) com a Prefeitura (que só mencionava 1885, no trecho colado antes). O PDF completo mostra que a própria fonte cita as duas datas, para eventos diferentes (vila × município)."
+    },
+    {
+      "id": "hg-f11",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "O município tornou-se autônomo em 9 de julho de 1893, com base na Lei nº 52, de 3 de agosto de 1892; o primeiro prefeito foi Manoel da Silva Parente.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "prefeitura"
+      ],
+      "note": "Na v1 a Lei nº 52 estava NAO_CONFIRMADO; confirmada pelo texto da Prefeitura."
+    },
+    {
+      "id": "hg-f12",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "O município foi suprimido em 1895 e restaurado em 1907 com o nome de Novo Exu; a Lei Estadual nº 844, de 10 de junho de 1907, elevou-o a sede de município com a denominação de Novo Exú.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico",
+        "prefeitura"
+      ]
+    },
+    {
+      "id": "hg-f13",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "A Lei Estadual nº 991, de 1º de julho de 1909, elevou Novo Exú à categoria de cidade, desmembrada de Granito.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico"
+      ]
+    },
+    {
+      "id": "hg-f14",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "Pelo Decreto-Lei Estadual nº 235, de 9 de dezembro de 1938, Novo Exú passou a chamar-se Exu, e o distrito de Claranã (ex-Bom Jardim) foi transferido para Bodocó.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico"
+      ]
+    },
+    {
+      "id": "hg-f15",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "Distritos antigos: Bom Jardim (Lei Municipal nº 12, de 1914) e Canabrava (Lei nº 101, de 1929); Canabrava passou a Taboca (Lei Municipal nº 14, de 1931).",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico"
+      ]
+    },
+    {
+      "id": "hg-f16",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "Pelo Decreto-Lei Estadual nº 952, de 31 de dezembro de 1943, o distrito de Baixio passou a chamar-se Timorante e o de Cana-Brava, Viração.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico"
+      ]
+    },
+    {
+      "id": "hg-f17",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "Tabocas foi criado pela Lei Municipal nº 170 e Zé Gomes pela Lei Municipal nº 171, ambas de 1958.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico"
+      ],
+      "note": "O texto do IBGE data a Lei 170 de 10/12/1958 e a Lei 171 de 10/05/1958 — numeração inversa à cronologia, possível erro de transcrição. Cobrar só o ano, nunca o dia e o mês."
+    },
+    {
+      "id": "hg-f18",
+      "topic_keys": [
+        "hg-03",
+        "hg-05"
+      ],
+      "fact": "Desde a divisão territorial de 1º de julho de 1960, o município tem cinco distritos — Exu (sede), Tabocas, Timorante, Viração e Zé Gomes —, e assim permanecia na divisão de 2023.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_historico"
+      ],
+      "note": "A v1 marcou DIVERGENTE por uma fonte secundária que cita seis distritos (com Posto da Serra). O IBGE confirma cinco até 2023; Posto da Serra não entra em questão como distrito."
+    },
+    {
+      "id": "hg-f19",
+      "topic_keys": [
+        "hg-08",
+        "hg-10"
+      ],
+      "fact": "Gentílico: exuense ou exuoara.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "prefeitura"
+      ]
+    },
+    {
+      "id": "hg-f20",
+      "topic_keys": [
+        "hg-01",
+        "hg-10"
+      ],
+      "fact": "Luiz Gonzaga do Nascimento, o Rei do Baião, nasceu em 13 de dezembro de 1912, na Fazenda Caiçara, em Exu, filho do sanfoneiro Januário José dos Santos e de Ana Batista de Jesus.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "recife_memorial_lg"
+      ]
+    },
+    {
+      "id": "hg-f21",
+      "topic_keys": [
+        "hg-10"
+      ],
+      "fact": "'Asa Branca', de Luiz Gonzaga e Humberto Teixeira, foi gravada em 1947 e tornou-se um hino do Nordeste.",
+      "status": "CONFIRMADO_SECUNDARIA",
+      "sources": [
+        "https://www.ebiografia.com/luiz_gonzaga/"
+      ]
+    },
+    {
+      "id": "hg-f22",
+      "topic_keys": [
+        "hg-09"
+      ],
+      "fact": "O Museu do Gonzagão, construído por Luiz Gonzaga, fica no Parque Aza Branca, às margens da BR-122, e reúne o maior acervo de objetos do Rei do Baião.",
+      "status": "CONFIRMADO_SECUNDARIA",
+      "sources": [
+        "https://gonzagao.com/biografia-de-luiz-gonzaga/"
+      ]
+    },
+    {
+      "id": "hg-f23",
+      "topic_keys": [
+        "hg-01",
+        "hg-10"
+      ],
+      "fact": "Bárbara Pereira de Alencar nasceu em Exu em 11 de fevereiro de 1760; participou da Revolução Pernambucana de 1817, com atuação no Crato (CE); é lembrada como a primeira presa política do Brasil; era avó do escritor José de Alencar.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "planalto_13056",
+        "https://www12.senado.leg.br/noticias/infomaterias/2023/03/conheca-os-herois-e-as-heroinas-da-patria"
+      ],
+      "note": "'Liderou a Revolução do Crato' e participação pessoal na Confederação do Equador não confirmados."
+    },
+    {
+      "id": "hg-f24",
+      "topic_keys": [
+        "hg-01",
+        "hg-10"
+      ],
+      "fact": "A Lei nº 13.056, de 22 de dezembro de 2014, inscreveu o nome de Bárbara Pereira de Alencar no Livro dos Heróis e Heroínas da Pátria.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "planalto_13056"
+      ]
+    },
+    {
+      "id": "hg-f25",
+      "topic_keys": [
+        "hg-01"
+      ],
+      "fact": "Guálter Martiniano de Alencar Araripe, único Barão de Exu, nasceu em Exu em 18/06/1822, morreu em 22/07/1889 e recebeu o baronato por decreto de 15/11/1888; era sobrinho de Bárbara de Alencar.",
+      "status": "CONFIRMADO_SECUNDARIA",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Gu%C3%A1lter_Martiniano_de_Alencar_Araripe"
+      ],
+      "note": "A pesquisa recebida dava 22/07/1889 como data do título; é a data da morte. Só o vínculo 'Joaquim Pereira de Alencar, avô do Barão do Exu' é oficial (hg-f05)."
+    },
+    {
+      "id": "hg-f26",
+      "topic_keys": [
+        "hg-01"
+      ],
+      "fact": "Raimundo Geraldo de Carvalho, o 'Seu Mundin' (Exu, 03/02/1905 – Fazenda Maniçoba, 17/05/1985), é o patrono da Câmara Municipal ('Casa Mundinho Geraldo'); foi vereador de 1954 a 1958, autor dos projetos de aquisição do açude Itamaragi (Exu) e do açude Rajada (distrito de Timorante), e vice-prefeito na gestão de José Miranda Parente, eleito com votação independente e com mais votos que o prefeito.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "camara"
+      ],
+      "note": "Na v1 estava NAO_CONFIRMADO; confirmado pelo texto da Câmara."
+    },
+    {
+      "id": "hg-f27",
+      "topic_keys": [
+        "hg-04",
+        "hg-05"
+      ],
+      "fact": "Exu pertence à mesorregião do Sertão Pernambucano e à microrregião de Araripina (código IBGE 2605301).",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_panorama",
+        "sgb"
+      ]
+    },
+    {
+      "id": "hg-f28",
+      "topic_keys": [
+        "hg-05"
+      ],
+      "fact": "Limites: ao norte, o Estado do Ceará; ao sul, Granito; a leste, Moreilândia; a oeste, Bodocó.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "sgb"
+      ]
+    },
+    {
+      "id": "hg-f29",
+      "topic_keys": [
+        "hg-04",
+        "hg-05"
+      ],
+      "fact": "Área territorial de 1.336,786 km² (IBGE, 2024).",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_panorama"
+      ],
+      "note": "Fontes antigas citam 1.494 km²; usar só o valor do IBGE, com o ano."
+    },
+    {
+      "id": "hg-f30",
+      "topic_keys": [
+        "hg-06"
+      ],
+      "fact": "Exu está na unidade geoambiental dos Maciços e Serras Baixas, com altitudes entre 300 e 800 metros, relevo pouco acidentado e solos de alta fertilidade; ao norte, parte do território está na unidade das Chapadas Altas (Chapada do Araripe).",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "sgb"
+      ]
+    },
+    {
+      "id": "hg-f31",
+      "topic_keys": [
+        "hg-06"
+      ],
+      "fact": "Nas Chapadas Altas o clima varia com a altitude — mais ameno nas cotas mais altas e mais quente nos sopés e encostas —, com período chuvoso de janeiro a maio e precipitação média anual de 700 a 900 mm.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "sgb"
+      ],
+      "note": "O trecho do SGB descreve a unidade das Chapadas Altas; não atribuir a precipitação ao município inteiro."
+    },
+    {
+      "id": "hg-f32",
+      "topic_keys": [
+        "hg-06"
+      ],
+      "fact": "O município está na Bacia Hidrográfica do Rio da Brígida; os principais tributários incluem os riachos da Brígida e da Carnaúba (ou Carrancudo); todos os cursos d'água são intermitentes, com padrão de drenagem dendrítico.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "sgb"
+      ]
+    },
+    {
+      "id": "hg-f33",
+      "topic_keys": [
+        "hg-06"
+      ],
+      "fact": "Hidrogeologia: domínio intersticial (aquíferos sedimentares do Araripe) e domínio fissural (rochas cristalinas fraturadas).",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "sgb"
+      ]
+    },
+    {
+      "id": "hg-f34",
+      "topic_keys": [
+        "hg-06"
+      ],
+      "fact": "Altitude da sede de 523 m.",
+      "status": "NAO_CONFIRMADO",
+      "sources": [],
+      "note": "Só fonte secundária; o SGB dá a faixa da unidade geoambiental (300 a 800 m), não a cota da sede."
+    },
+    {
+      "id": "hg-f35",
+      "topic_keys": [
+        "hg-08"
+      ],
+      "fact": "População de 31.843 pessoas no Censo 2022, densidade de 23,82 hab/km² (2022) e população estimada de 33.436 pessoas (2024).",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_panorama"
+      ]
+    },
+    {
+      "id": "hg-f36",
+      "topic_keys": [
+        "hg-08"
+      ],
+      "fact": "IDHM de 0,576 (2010) e taxa de escolarização de 6 a 14 anos de 97,81% (2010).",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_panorama"
+      ]
+    },
+    {
+      "id": "hg-f37",
+      "topic_keys": [
+        "hg-08"
+      ],
+      "fact": "Mortalidade infantil de 7,92 óbitos por mil nascidos vivos (2023).",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_panorama"
+      ]
+    },
+    {
+      "id": "hg-f38",
+      "topic_keys": [
+        "hg-07"
+      ],
+      "fact": "PIB per capita de R$ 10.253,15 (2021); PIB municipal de cerca de R$ 325,1 milhões em 2021, 77º de Pernambuco.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_panorama"
+      ]
+    },
+    {
+      "id": "hg-f39",
+      "topic_keys": [
+        "hg-07"
+      ],
+      "fact": "Receitas brutas realizadas de R$ 182.958.399,24 e despesas brutas empenhadas de R$ 171.965.971,92 (2024).",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_panorama"
+      ],
+      "note": "Valores exatos não devem ser cobrados; servem para comparação (receita maior que despesa em 2024)."
+    },
+    {
+      "id": "hg-f40",
+      "topic_keys": [
+        "hg-07"
+      ],
+      "fact": "Exu integra a região do Araripe pernambucano, com Araripina, Bodocó, Granito, Ipubi, Moreilândia, Ouricuri, Santa Cruz, Santa Filomena e Trindade; a região abriga o Polo Gesseiro do Araripe.",
+      "status": "CONFIRMADO_SECUNDARIA",
+      "sources": [
+        "http://www.ipa.br/novo/arquivos/paginas/1-Relat%C3%B3rio%20apresenta%C3%A7%C3%B5es.pdf"
+      ],
+      "note": "Não afirmar que Exu é produtor relevante de gipsita sem fonte específica."
+    },
+    {
+      "id": "hg-f41",
+      "topic_keys": [
+        "hg-06"
+      ],
+      "fact": "A APA da Chapada do Araripe, criada em 1997, abrange áreas de Pernambuco, Ceará e Piauí; a paisagem combina Caatinga e Cerrado.",
+      "status": "CONFIRMADO_SECUNDARIA",
+      "sources": [
+        "https://whc.unesco.org/en/tentativelists/6711/"
+      ]
+    },
+    {
+      "id": "hg-f42",
+      "topic_keys": [
+        "hg-04"
+      ],
+      "fact": "Prefeito José Pinto Saraiva Júnior (2025).",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "ibge_panorama"
+      ],
+      "note": "Dado de mandato, volátil: não cobrar."
+    },
+    {
+      "id": "hg-f43",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "Em divisão administrativa de 1911, o município era constituído apenas do distrito sede.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "prefeitura_pdf_completo"
+      ]
+    },
+    {
+      "id": "hg-f44",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "As Leis Municipais nº 12, de 15/11/1914, e nº 101, de 15/11/1929, criaram o distrito de Bom Jardim, anexado ao município; a Lei nº 101/1929 também criou o distrito de Canabrava.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "prefeitura_pdf_completo"
+      ]
+    },
+    {
+      "id": "hg-f45",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "A Lei Municipal nº 14, de 20/08/1931, renomeou o distrito de Canabrava para Taboca.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "prefeitura_pdf_completo"
+      ]
+    },
+    {
+      "id": "hg-f46",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "Na divisão administrativa de 1933, o município (já denominado Novo Exu) tinha 4 distritos: Novo Exu (sede), Tabocas (ex-Canabrava), Baixio e Bom Jardim; a mesma composição de 4 distritos aparece nas divisões territoriais de 31/12/1936 e 31/12/1937.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "prefeitura_pdf_completo"
+      ]
+    },
+    {
+      "id": "hg-f47",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "O Decreto-Lei nº 92, de 31/03/1938, renomeou o distrito de Bom Jardim para Claranã — antes, portanto, do Decreto-Lei Estadual nº 235 (09/12/1938), que devolveu o nome Exu ao município e transferiu esse mesmo distrito (já chamado Claranã) para Bodocó.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "prefeitura_pdf_completo"
+      ],
+      "note": "Esclarece a cadeia completa: Bom Jardim (1914) → Claranã (decreto-lei nº 92, 03/1938) → transferido para Bodocó (decreto-lei nº 235, 12/1938). O hg-03-007 já publicado diz só 'Claranã, antigo Bom Jardim', o que é verdade, mas incompleto — não precisa correção, só enriquecimento."
+    },
+    {
+      "id": "hg-f48",
+      "topic_keys": [
+        "hg-03"
+      ],
+      "fact": "A denominação do município mudou de Exu para Novo Exu, registrada na divisão administrativa de 1933; e de Novo Exu para Exu, pelo Decreto-Lei Estadual nº 235, de 09/12/1938.",
+      "status": "CONFIRMADO_OFICIAL",
+      "sources": [
+        "prefeitura_pdf_completo"
+      ],
+      "note": "Nuance: a Lei Estadual nº 844/1907 já eleva o núcleo 'com a denominação de Novo Exu', mas a seção 'Alterações toponímicas' do próprio documento registra a mudança de nome como formalizada na divisão administrativa de 1933. Não contar isso como contradição em questão — é o mesmo processo administrativo registrado em dois momentos."
+    }
   ],
   "coverage_by_topic": {
     "hg-01": "História de Exu — suficiente (topônimo, freguesia, personalidades).",
