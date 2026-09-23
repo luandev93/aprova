@@ -1,0 +1,911 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Direito Administrativo",
+    "topic_key": "AUX-DA-11",
+    "topic": "Prescrição e decadência no Direito Administrativo",
+    "position": 11,
+    "source_section": "Edital Trindade/PE 2026 — Direito Administrativo",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 17,
+    "produced_in_this_file": 17
+  },
+  "lesson": {
+    "title": "Aula 11 — Prescrição e decadência no Direito Administrativo",
+    "objective": "Distinguir prescrição e decadência e aplicar, sem generalizações indevidas, os regimes federais das Leis 9.784/1999 e 9.873/1999.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 11 — Prescrição e decadência\n\n## 1. Regra de ouro\nNão existe um único prazo universal para todo o Direito Administrativo. Identifique a norma e o tipo de pretensão ou poder.\n\n## 2. Lei 9.784/1999\nNo processo administrativo federal, o art. 54 prevê decadência de cinco anos para anular atos favoráveis, salvo comprovada má-fé.\n\n## 3. Lei 9.873/1999\nNa ação punitiva federal de polícia administrativa:\n- regra: cinco anos;\n- infração permanente/continuada: conta da cessação;\n- processo parado por mais de três anos: prescrição intercorrente, nos termos legais;\n- há causas de interrupção.\n\n## 4. Crime\nSe o fato também constituir crime, a lei remete ao prazo penal.\n\n## 5. Exclusões\nA Lei 9.873 não se aplica a infrações funcionais nem a processos/procedimentos tributários.\n\n## 6. Cuidado municipal\nEssas leis federais não devem ser tratadas como prazos universais do Município sem base normativa.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+        "scope": "Lei 9.784/1999 — art. 54"
+      },
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm",
+        "scope": "Lei 9.873/1999 — arts. 1º a 5º"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 17,
+      "current_batch": 17,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "answer_order_randomized": true,
+      "anti_pattern_gate": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-DA-PRES-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito",
+        "statement": "Em sentido geral, prescrição e decadência no Direito Administrativo:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "dependem apenas da vontade do agente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "nunca se aplicam à Administração.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "só existem no direito penal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "são sempre sinônimos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "são institutos ligados à perda, pelo decurso do tempo, de pretensões ou poderes jurídicos, conforme a disciplina legal aplicável.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Os efeitos e prazos variam conforme a norma, mas ambos limitam juridicamente atuações ao longo do tempo.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "lei federal",
+        "statement": "A Lei nº 9.784/1999 regula processo administrativo:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "no âmbito da Administração Pública Federal.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "em todos os municípios automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "exclusivamente em empresas privadas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "somente no Poder Judiciário estadual.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "apenas em matéria tributária.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A própria ementa e o art. 1º delimitam o âmbito federal.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "decadência federal",
+        "statement": "Segundo o art. 54 da Lei nº 9.784/1999, o direito da Administração de anular atos administrativos favoráveis aos destinatários decai, em regra, em:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "cinco anos, salvo comprovada má-fé.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "dois anos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "dez anos em qualquer caso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "prazo imprescritível sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "um ano, sem exceção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A regra federal estabelece cinco anos e ressalva má-fé.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "ação punitiva federal",
+        "statement": "A Lei nº 9.873/1999 estabelece, como regra, prazo de:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "dez anos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "cinco anos para a ação punitiva da Administração Pública Federal no exercício do poder de polícia.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "seis meses.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "prazo ilimitado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "um ano.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 1º fixa cinco anos, ressalvadas hipóteses legais.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "infrações continuadas",
+        "statement": "Na Lei nº 9.873/1999, para infração permanente ou continuada, o prazo conta:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "da assinatura do contrato.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "do fim do mandato do agente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "do dia em que tiver cessado a permanência ou continuidade.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "da publicação da sanção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "sempre da primeira suspeita.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A lei prevê termo inicial específico para infrações permanentes ou continuadas.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "prescrição intercorrente",
+        "statement": "Na Lei nº 9.873/1999, incide prescrição no processo administrativo paralisado por mais de:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "dez anos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "seis meses.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "cinco anos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "três anos, pendente de julgamento ou despacho, ressalvadas as regras legais.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "um ano.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 1º, §1º, prevê prescrição intercorrente superior a três anos.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "interrupção",
+        "statement": "É causa de interrupção da prescrição punitiva federal prevista na Lei nº 9.873/1999:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "mera anotação particular sem efeito processual.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "troca de servidor responsável.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "arquivamento definitivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "notificação ou citação do indiciado ou acusado.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "silêncio do processo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A notificação ou citação válida é hipótese legal de interrupção.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "ato inequívoco",
+        "statement": "A prescrição punitiva também pode ser interrompida por:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "recesso administrativo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "mera passagem do tempo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "ato inequívoco que importe apuração do fato.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "mudança de endereço do órgão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "qualquer boato.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 2º prevê ato inequívoco de apuração como causa interruptiva.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "crime",
+        "statement": "Quando o fato objeto da ação punitiva federal também constitui crime:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "afasta qualquer prescrição.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a Lei nº 9.873/1999 remete a prescrição ao prazo previsto na lei penal.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "depende só do regulamento interno.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "sempre mantém exatamente cinco anos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "aplica prazo civil automaticamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O §2º do art. 1º contém essa regra.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "limite de aplicação",
+        "statement": "A Lei nº 9.873/1999 expressamente não se aplica:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a qualquer poder de polícia.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a multas administrativas em geral.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a infrações continuadas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "à Administração indireta federal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "às infrações de natureza funcional e aos processos e procedimentos de natureza tributária.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O art. 5º traz essas exclusões.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "má-fé",
+        "statement": "No art. 54 da Lei nº 9.784/1999, a comprovada má-fé:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "impede qualquer controle.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "convalida o ato.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "afasta a regra decadencial de cinco anos prevista para atos favoráveis.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "reduz o prazo para um ano.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "transforma o ato em contrato.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A exceção está expressamente prevista no dispositivo.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "ato favorável",
+        "statement": "A Administração Federal percebe, após seis anos, vício em ato favorável concedido a destinatário de boa-fé. Considerando apenas o art. 54 da Lei nº 9.784/1999:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a anulação é sempre possível.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "há, em regra, decadência do direito de anular, se ausente comprovada má-fé.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o ato torna-se constitucional automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o prazo é de dez anos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "boa-fé é irrelevante.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A regra busca segurança jurídica para atos favoráveis após cinco anos.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "interrupção efeito",
+        "statement": "Quando ocorre causa interruptiva da prescrição:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o prazo é interrompido e a contagem recomeça conforme a disciplina jurídica aplicável.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a decadência de outro instituto desaparece.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a sanção torna-se imediata.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o prazo fica definitivamente extinto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o processo é automaticamente arquivado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Interrupção não se confunde com suspensão ou prescrição consumada.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "prescrição x decadência",
+        "statement": "Qual distinção é mais segura para prova?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "os institutos são intercambiáveis.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "prescrição sempre é cinco anos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "decadência sempre é dois anos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "todo prazo administrativo é decadencial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a qualificação depende do direito/poder atingido e da lei aplicável; não se deve transportar automaticamente prazo de uma norma para outra situação.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "No Direito Administrativo há múltiplos regimes legais; generalizações absolutas geram erro.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "âmbito municipal",
+        "statement": "Em concurso municipal, usar o prazo de cinco anos da Lei nº 9.873/1999 como regra universal para qualquer sanção municipal é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "incorreto, porque a lei disciplina a ação punitiva da Administração Pública Federal e possui exclusões expressas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "correto em qualquer município.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "irrelevante porque não existe prescrição administrativa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "correto para qualquer tributo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "obrigatório para matéria funcional municipal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O âmbito federal da lei precisa ser respeitado.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. O art. 54 da Lei 9.784/1999 trata de decadência do direito de anular certos atos favoráveis.\nII. A Lei 9.873/1999 prevê prescrição intercorrente após paralisação superior a três anos.\nIII. A Lei 9.873/1999 aplica-se expressamente a infrações funcionais.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e II estão corretas. III é falsa porque a lei exclui infrações funcionais.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-PRES-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Órgão federal apura infração de polícia administrativa; o processo fica mais de três anos parado, pendente de despacho, sem causa interruptiva identificada. A primeira questão jurídica a verificar é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a anulação automática de todos os atos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a incidência da prescrição intercorrente prevista na Lei nº 9.873/1999.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a inexistência de qualquer prazo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a decadência do art. 54 da Lei 9.784 como única regra.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a estabilidade do acusado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A situação coincide com a hipótese do art. 1º, §1º, da Lei 9.873.",
+        "topic_tags": [
+          "Prescrição e decadência no Direito Administrativo"
+        ],
+        "inspiration_refs": [
+          "Câmara de Araripina/PE — Analista Jurídico 2024 Q47 — prescrição/decadência administrativa"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l9873.htm"
+        ]
+      }
+    ]
+  }
+}
