@@ -11,10 +11,11 @@
 |---|---:|---|---|---|
 | sp-01 — Atenção Primária à Saúde | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-02 — Controle Social no SUS | 17 | 5 fácil / 7 média / 5 difícil | 13 padrão / 4 multi-item | CONCLUÍDO — autoria PENDENTE de revisão global |
-| sp-03 — Determinantes Sociais da Saúde | 16 | — | — | PRÓXIMO |
-| sp-04 a sp-18 | 250 | — | — | PENDENTE |
+| sp-03 — Determinantes Sociais da Saúde | 16 | 5 fácil / 6 média / 5 difícil | 12 padrão / 4 multi-item | CONCLUÍDO — autoria PENDENTE de revisão global |
+| sp-04 — Estratégia Saúde da Família | 17 | — | — | PRÓXIMO |
+| sp-05 a sp-18 | 233 | — | — | PENDENTE |
 
-**Progresso desta frente:** 34 / 300 questões (11,3%); 2 / 18 aulas.
+**Progresso desta frente:** 50 / 300 questões (16,7%); 3 / 18 aulas.
 
 ## Registro de commits
 
@@ -44,6 +45,17 @@
 - Problema editorial tratado: os bancos anteriores já cobriam diretamente “Conselho permanente”, “Conferência a cada 4 anos”, paridade e ouvidoria. O novo lote desloca a cobrança para conflitos institucionais, autonomia representativa, coexistência de controles, transparência substantiva e ciclo de planejamento/prestação de contas.
 - Nenhum currículo, manifesto, script, builder, migration, backend/frontend ou produção foi alterado.
 
+### 2026-09-23 — sp-03 Determinantes Sociais da Saúde — este commit
+
+- Criado `content/medico-plantonista-exu/sp-03-determinantes-sociais-da-saude.json`.
+- Aula cobre conceito legal ampliado, art. 3º vigente da Lei nº 8.080/1990, inclusão de atividade física, causalidade não reducionista, equidade/iniquidade, vulnerabilidade, território, intersetorialidade, promoção da saúde, redes de apoio e avaliação distributiva de políticas.
+- 16 questões originais `PENDENTE`: **5 FACIL / 6 MEDIO / 5 DIFICIL**; **12 padrao / 4 multi_item**.
+- Fontes: Lei nº 8.080/1990 em redação vigente; Lei nº 12.864/2013; páginas oficiais de Equidade e Promoção da Saúde do Ministério da Saúde; BVS/MS; materiais oficiais de 2026 do Programa Brasil Saudável.
+- Anti-reuso: comparação por shingles de 5 palavras contra módulos e expansões relacionados a DSS/saúde pública de ACE, ACS, Farmacêutico, Enfermeiro e Técnico de Enfermagem; **0 duplicatas exatas e 0 quase-duplicatas ≥ 0,80**; maior similaridade 3.8%.
+- Ajuste editorial: bancos antigos já cobravam definições diretas de DSS, equidade, vulnerabilidade e intersetorialidade. O lote novo enfatiza inferência causal, interação exposição-proteção, média populacional x desigualdade interna, DSS na segurança terapêutica e diferença entre articulação intersetorial e transferência de responsabilidade.
+- Gate local aprovado: schema, IDs, alternativas, referências, multi-itens, explicações sem letra e controle de comprimento.
+- Nenhum arquivo fora do namespace permitido foi alterado.
+
 ## Próximo passo
 
-Autorar `sp-03 — Determinantes Sociais da Saúde` com 16 questões, mantendo o isolamento e o mesmo gate editorial.
+Autorar `sp-04 — Estratégia Saúde da Família (ESF)` com 17 questões.
