@@ -43,19 +43,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Ctrl+X.",
-            "is_correct": true
+            "body": "Ctrl+C.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Ctrl+C.",
+            "body": "Ctrl+V.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Ctrl+V.",
+            "body": "Alt+Tab.",
             "is_correct": false
           },
           {
@@ -67,8 +67,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Alt+Tab.",
-            "is_correct": false
+            "body": "Ctrl+X.",
+            "is_correct": true
           }
         ],
         "explanation": "Ctrl+X recorta o item selecionado. Ctrl+C copia e Ctrl+V cola.",
@@ -93,32 +93,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Ctrl+V.",
+            "body": "Alt+F4.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Alt+F4.",
+            "body": "Ctrl+X.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Ctrl+X.",
+            "body": "Ctrl+V.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Ctrl+Z.",
-            "is_correct": false
+            "body": "Ctrl+C.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Ctrl+C.",
-            "is_correct": true
+            "body": "Ctrl+Z.",
+            "is_correct": false
           }
         ],
         "explanation": "Ctrl+C copia o item selecionado sem removê-lo do local original.",
@@ -143,20 +143,20 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Ctrl+X.",
-            "is_correct": false
+            "body": "Ctrl+V.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Ctrl+Z.",
+            "body": "Ctrl+X.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Ctrl+V.",
-            "is_correct": true
+            "body": "Ctrl+Z.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -193,31 +193,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Alt+Tab.",
-            "is_correct": false
+            "body": "Ctrl+Z.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Windows+D.",
+            "body": "Windows+L.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "F5.",
+            "body": "Windows+D.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Ctrl+Z.",
-            "is_correct": true
+            "body": "F5.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Windows+L.",
+            "body": "Alt+Tab.",
             "is_correct": false
           }
         ],
@@ -243,7 +243,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Windows+E.",
+            "body": "Windows+I.",
             "is_correct": false
           },
           {
@@ -255,19 +255,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "F2.",
+            "body": "Windows+E.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Ctrl+C.",
+            "body": "F2.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Windows+I.",
+            "body": "Ctrl+C.",
             "is_correct": false
           }
         ],
@@ -293,32 +293,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Windows+E — abrir o Explorador de Arquivos.",
-            "is_correct": true
+            "body": "Windows+E — bloquear computador.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Windows+E — bloquear computador.",
+            "body": "Windows+E — fechar aplicativo ativo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Windows+E — abrir Configurações.",
+            "body": "Windows+E — mostrar área de trabalho.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Windows+E — mostrar área de trabalho.",
+            "body": "Windows+E — abrir Configurações.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Windows+E — fechar aplicativo ativo.",
-            "is_correct": false
+            "body": "Windows+E — abrir o Explorador de Arquivos.",
+            "is_correct": true
           }
         ],
         "explanation": "Windows+E abre o Explorador de Arquivos.",
@@ -343,13 +343,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Windows+D.",
+            "body": "Ctrl+V.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Windows+I.",
+            "body": "Windows+D.",
             "is_correct": false
           },
           {
@@ -361,13 +361,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "F2.",
+            "body": "Windows+I.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Ctrl+V.",
+            "body": "F2.",
             "is_correct": false
           }
         ],
@@ -399,26 +399,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "F3.",
+            "body": "F10.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "F5.",
+            "body": "F3.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "F10.",
-            "is_correct": false
+            "body": "F2.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "F2.",
-            "is_correct": true
+            "body": "F5.",
+            "is_correct": false
           }
         ],
         "explanation": "F2 renomeia o item selecionado.",
@@ -455,19 +455,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Ctrl+V → Ctrl+X → Alt+Tab.",
+            "body": "Windows+E → F2 → F5.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Windows+E → F2 → F5.",
+            "body": "Ctrl+Z → Ctrl+C → Ctrl+X.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Ctrl+Z → Ctrl+C → Ctrl+X.",
+            "body": "Ctrl+V → Ctrl+X → Alt+Tab.",
             "is_correct": false
           }
         ],
@@ -543,32 +543,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Ctrl+X — recortar.",
+            "body": "Ctrl+C — copiar.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Ctrl+C — copiar.",
+            "body": "F5 — atualizar a janela ativa.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "F5 — atualizar a janela ativa.",
-            "is_correct": false
+            "body": "Windows+D — abrir Configurações.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Alt+Tab — alternar aplicativos.",
+            "body": "Ctrl+X — recortar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Windows+D — abrir Configurações.",
-            "is_correct": true
+            "body": "Alt+Tab — alternar aplicativos.",
+            "is_correct": false
           }
         ],
         "explanation": "Windows+D mostra/oculta a área de trabalho. Quem abre Configurações é Windows+I.",
@@ -593,13 +593,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Windows+I → F3 → F2 → Windows+D.",
+            "body": "Ctrl+X → Ctrl+V → F3 → Alt+F4.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Alt+Tab → F5 → Ctrl+Z → Windows+E.",
+            "body": "Windows+I → F3 → F2 → Windows+D.",
             "is_correct": false
           },
           {
@@ -611,14 +611,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Windows+E → F2 → F5 → Windows+L.",
-            "is_correct": true
+            "body": "Alt+Tab → F5 → Ctrl+Z → Windows+E.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Ctrl+X → Ctrl+V → F3 → Alt+F4.",
-            "is_correct": false
+            "body": "Windows+E → F2 → F5 → Windows+L.",
+            "is_correct": true
           }
         ],
         "explanation": "Windows+E abre o Explorador; F2 renomeia; F5 atualiza; Windows+L bloqueia.",
