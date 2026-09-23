@@ -12,10 +12,11 @@
 | sp-01 — Atenção Primária à Saúde | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-02 — Controle Social no SUS | 17 | 5 fácil / 7 média / 5 difícil | 13 padrão / 4 multi-item | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-03 — Determinantes Sociais da Saúde | 16 | 5 fácil / 6 média / 5 difícil | 12 padrão / 4 multi-item | CONCLUÍDO — autoria PENDENTE de revisão global |
-| sp-04 — Estratégia Saúde da Família | 17 | — | — | PRÓXIMO |
-| sp-05 a sp-18 | 233 | — | — | PENDENTE |
+| sp-04 — Estratégia Saúde da Família | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
+| sp-05 — Humanização da Assistência em Saúde | 16 | — | — | PRÓXIMO |
+| sp-06 a sp-18 | 217 | — | — | PENDENTE |
 
-**Progresso desta frente:** 50 / 300 questões (16,7%); 3 / 18 aulas.
+**Progresso desta frente:** 67 / 300 questões (22,3%); 4 / 18 aulas.
 
 ## Registro de commits
 
@@ -56,6 +57,18 @@
 - Gate local aprovado: schema, IDs, alternativas, referências, multi-itens, explicações sem letra e controle de comprimento.
 - Nenhum arquivo fora do namespace permitido foi alterado.
 
+### 2026-09-23 — sp-04 Estratégia Saúde da Família — este commit
+
+- Criado `content/medico-plantonista-exu/sp-04-estrategia-saude-da-familia-esf.json`.
+- Aula atualizada com distinção ESF x eSF, composição mínima, carga horária de 40 h, comparação eSF x eAP, territorialização, população vinculada, atuação domiciliar/comunitária, ACS, trabalho multiprofissional, eMulti, coordenação e organização da agenda.
+- 17 questões originais `PENDENTE`: **5 FACIL / 7 MEDIO / 5 DIFICIL**; **10 padrao / 4 multi_item / 3 caso_clinico**.
+- Fontes atuais: páginas oficiais do Ministério da Saúde sobre Estratégia Saúde da Família, equipe de Saúde da Família, FAQ de composição/carga horária e atribuições, eAP e eMulti; Portarias GM/MS nº 2.436/2017 e nº 3.493/2024.
+- Atualização conferida em setembro/2026: composição mínima da eSF mantém médico, enfermeiro, auxiliar/técnico de enfermagem e ACS; membros da eSF com 40 h; ESF segue modelo prioritário; parâmetros atuais de pessoas vinculadas variam conforme porte municipal.
+- Anti-reuso: comparação por shingles contra conteúdos existentes de APS, Saúde da Família e trabalho multiprofissional; **0 duplicatas exatas e 0 quase-duplicatas ≥ 0,80**; maior similaridade 1.4%.
+- Gate local aprovado: schema, cenários, 4 distratores, IDs, multi-itens, referências, frases-muleta e comprimento. A primeira versão foi bloqueada por 4/7/6; `sp-04-005` foi corretamente classificada como FACIL pelo conteúdo cognitivo básico, fechando 5/7/5 sem reescrever a questão para forçar quota.
+- Delimitação interna: composição/processo de trabalho ficaram em `sp-04`; `sp-10` ficará para leitura sistemática da PNAB e seus dispositivos.
+- Nenhum arquivo fora do escopo paralelo foi alterado.
+
 ## Próximo passo
 
-Autorar `sp-04 — Estratégia Saúde da Família (ESF)` com 17 questões.
+Autorar `sp-05 — Humanização da Assistência em Saúde` com 16 questões.
