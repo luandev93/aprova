@@ -49,14 +49,14 @@
           {
             "position": 2,
             "label": "B",
-            "body": "criar novo cadastro duplicado.",
+            "body": "alterar também dados não informados.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "atualizar os campos autorizados no sistema a partir de informação verificada e registrar conforme o fluxo.",
-            "is_correct": true
+            "body": "criar novo cadastro duplicado.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -67,8 +67,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "alterar também dados não informados.",
-            "is_correct": false
+            "body": "atualizar os campos autorizados no sistema a partir de informação verificada e registrar conforme o fluxo.",
+            "is_correct": true
           }
         ],
         "explanation": "Atualização deve refletir informação verificada, sem gerar duplicidade ou mudanças indevidas.",
@@ -94,31 +94,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "conferir dados obrigatórios, formatos e consistência antes de salvar.",
-            "is_correct": true
+            "body": "usar abreviações pessoais em identificadores.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "preencher campos desconhecidos com valores fictícios.",
+            "body": "duplicar o registro quando houver dúvida.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar abreviações pessoais em identificadores.",
+            "body": "ignorar alertas de inconsistência.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "duplicar o registro quando houver dúvida.",
-            "is_correct": false
+            "body": "conferir dados obrigatórios, formatos e consistência antes de salvar.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar alertas de inconsistência.",
+            "body": "preencher campos desconhecidos com valores fictícios.",
             "is_correct": false
           }
         ],
@@ -145,25 +145,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar outro registro e comparar depois.",
+            "body": "alterar o nome do cadastro existente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o nome do cadastro existente.",
+            "body": "apagar o registro anterior.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar o registro anterior.",
+            "body": "usar CPF de terceiro temporariamente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar CPF de terceiro temporariamente.",
+            "body": "criar outro registro e comparar depois.",
             "is_correct": false
           },
           {
@@ -196,14 +196,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "preencher com qualquer sequência.",
-            "is_correct": false
+            "body": "seguir o procedimento de regularização ou pendência, sem inventar dado apenas para salvar.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "seguir o procedimento de regularização ou pendência, sem inventar dado apenas para salvar.",
-            "is_correct": true
+            "body": "digitar “000” mesmo quando isso tiver significado válido.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -214,13 +214,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "digitar “000” mesmo quando isso tiver significado válido.",
+            "body": "alterar a regra do sistema sem autorização.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar a regra do sistema sem autorização.",
+            "body": "preencher com qualquer sequência.",
             "is_correct": false
           }
         ],
@@ -247,31 +247,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar senha de colega.",
-            "is_correct": false
+            "body": "acionar o fluxo ou usuário autorizado para correção, em vez de tentar contornar a permissão.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar conta paralela.",
+            "body": "alterar diretamente o banco.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar diretamente o banco.",
+            "body": "ignorar o erro para sempre.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "acionar o fluxo ou usuário autorizado para correção, em vez de tentar contornar a permissão.",
-            "is_correct": true
+            "body": "criar conta paralela.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar o erro para sempre.",
+            "body": "usar senha de colega.",
             "is_correct": false
           }
         ],
@@ -310,20 +310,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "dispensar identificação do usuário responsável.",
+            "body": "eliminar necessidade de validação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "identificar a atualidade do dado e apoiar conferências futuras.",
-            "is_correct": true
+            "body": "dispensar identificação do usuário responsável.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "eliminar necessidade de validação.",
-            "is_correct": false
+            "body": "identificar a atualidade do dado e apoiar conferências futuras.",
+            "is_correct": true
           }
         ],
         "explanation": "Data de atualização fornece contexto temporal, mas não prova sozinha que o conteúdo continua válido.",
@@ -349,31 +349,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "sobrescrever tudo sem verificar impactos.",
+            "body": "alterar documentos já emitidos silenciosamente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "atualizar conforme o procedimento e verificar se o processo em andamento também precisa ser notificado/ajustado, preservando histórico quando aplicável.",
-            "is_correct": true
+            "body": "apagar o cadastro e criar outro.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "manter dois endereços ativos sem identificação.",
-            "is_correct": false
+            "body": "atualizar conforme o procedimento e verificar se o processo em andamento também precisa ser notificado/ajustado, preservando histórico quando aplicável.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar o cadastro e criar outro.",
+            "body": "sobrescrever tudo sem verificar impactos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar documentos já emitidos silenciosamente.",
+            "body": "manter dois endereços ativos sem identificação.",
             "is_correct": false
           }
         ],
@@ -400,32 +400,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar a divergência e corrigir somente após verificação conforme o procedimento.",
-            "is_correct": true
+            "body": "usar média entre as datas.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escolher a data mais recente.",
+            "body": "alterar o documento apresentado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "manter qualquer uma.",
+            "body": "escolher a data mais recente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o documento apresentado.",
+            "body": "manter qualquer uma.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar média entre as datas.",
-            "is_correct": false
+            "body": "registrar a divergência e corrigir somente após verificação conforme o procedimento.",
+            "is_correct": true
           }
         ],
         "explanation": "Divergência exige verificação; não se escolhe valor por conveniência.",
@@ -451,7 +451,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "para permitir apagar qualquer erro sem vestígio.",
+            "body": "para tornar dados públicos.",
             "is_correct": false
           },
           {
@@ -463,20 +463,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "para tornar dados públicos.",
+            "body": "para permitir apagar qualquer erro sem vestígio.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "para substituir documentos comprobatórios.",
-            "is_correct": false
+            "body": "para permitir rastreabilidade de quem alterou o quê e quando, quando o sistema/política prevê esse registro.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "para permitir rastreabilidade de quem alterou o quê e quando, quando o sistema/política prevê esse registro.",
-            "is_correct": true
+            "body": "para substituir documentos comprobatórios.",
+            "is_correct": false
           }
         ],
         "explanation": "Trilha de auditoria ajuda a investigar alterações e responsabilizar ações.",
@@ -502,31 +502,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "quanto mais dados, melhor em qualquer situação.",
+            "body": "todo dado disponível deve ser coletado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "todo dado disponível deve ser coletado.",
+            "body": "quanto mais dados, melhor em qualquer situação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o campo deve ser justificado pela finalidade e necessidade do tratamento, evitando coleta excessiva.",
-            "is_correct": true
+            "body": "dados pessoais podem ser coletados sem finalidade.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "campos extras não possuem impacto.",
-            "is_correct": false
+            "body": "o campo deve ser justificado pela finalidade e necessidade do tratamento, evitando coleta excessiva.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "dados pessoais podem ser coletados sem finalidade.",
+            "body": "campos extras não possuem impacto.",
             "is_correct": false
           }
         ],
@@ -553,7 +553,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "mantém o fornecedor apto a qualquer nova compra.",
+            "body": "substitui toda documentação.",
             "is_correct": false
           },
           {
@@ -565,20 +565,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "torna o cadastro público.",
+            "body": "mantém o fornecedor apto a qualquer nova compra.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "substitui toda documentação.",
-            "is_correct": false
+            "body": "preserva referências históricas e evita uso indevido em novas operações, conforme as regras de retenção.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "preserva referências históricas e evita uso indevido em novas operações, conforme as regras de retenção.",
-            "is_correct": true
+            "body": "torna o cadastro público.",
+            "is_correct": false
           }
         ],
         "explanation": "Inativação pode preservar vínculos históricos sem manter o cadastro operacionalmente ativo.",
@@ -604,31 +604,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "permitir qualquer formato indefinidamente.",
+            "body": "converter telefones em campo de observação livre.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "converter telefones em campo de observação livre.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "adotar padrão de preenchimento e validação consistente.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "remover o telefone de todos os cadastros.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "remover o telefone de todos os cadastros.",
+            "body": "usar um telefone genérico para todos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar um telefone genérico para todos.",
+            "body": "permitir qualquer formato indefinidamente.",
             "is_correct": false
           }
         ],
@@ -655,14 +655,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "rodar diretamente em produção sem conferência.",
+            "body": "alterar campos além do necessário.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar filtro amplo sem testar.",
-            "is_correct": false
+            "body": "validar critérios, escopo e mecanismo de reversão/controle aplicável, evitando alteração indevida em lote.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -673,13 +673,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "validar critérios, escopo e mecanismo de reversão/controle aplicável, evitando alteração indevida em lote.",
-            "is_correct": true
+            "body": "usar filtro amplo sem testar.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar campos além do necessário.",
+            "body": "rodar diretamente em produção sem conferência.",
             "is_correct": false
           }
         ],
@@ -712,25 +712,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "dispensar validação do dado.",
+            "body": "eliminar controles de acesso.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "tornar a informação automaticamente verdadeira.",
+            "body": "dispensar validação do dado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "substituir o usuário responsável.",
+            "body": "tornar a informação automaticamente verdadeira.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "eliminar controles de acesso.",
+            "body": "substituir o usuário responsável.",
             "is_correct": false
           }
         ],
@@ -757,7 +757,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "excluir o mais antigo automaticamente.",
+            "body": "mesclar apenas pelo nome.",
             "is_correct": false
           },
           {
@@ -769,19 +769,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "manter ambos para sempre.",
+            "body": "excluir o mais antigo automaticamente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar um CPF para evitar conflito.",
+            "body": "manter ambos para sempre.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "mesclar apenas pelo nome.",
+            "body": "alterar um CPF para evitar conflito.",
             "is_correct": false
           }
         ],
@@ -808,31 +808,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar todo o histórico.",
+            "body": "criar dado fictício compensatório.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "seguir o procedimento de correção e avaliar impactos nos registros derivados, preservando trilha quando aplicável.",
-            "is_correct": true
+            "body": "alterar relatórios anteriores silenciosamente.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "corrigir apenas a tela atual e ignorar efeitos.",
-            "is_correct": false
+            "body": "seguir o procedimento de correção e avaliar impactos nos registros derivados, preservando trilha quando aplicável.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar relatórios anteriores silenciosamente.",
+            "body": "corrigir apenas a tela atual e ignorar efeitos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar dado fictício compensatório.",
+            "body": "apagar todo o histórico.",
             "is_correct": false
           }
         ],
@@ -859,7 +859,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "manter qualquer dado indefinidamente.",
+            "body": "usar dados desatualizados por conveniência.",
             "is_correct": false
           },
           {
@@ -871,20 +871,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "dispensar correções solicitadas.",
-            "is_correct": false
+            "body": "garantir, quando necessário, exatidão, clareza, relevância e atualização dos dados de acordo com a finalidade.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar dados desatualizados por conveniência.",
+            "body": "manter qualquer dado indefinidamente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "garantir, quando necessário, exatidão, clareza, relevância e atualização dos dados de acordo com a finalidade.",
-            "is_correct": true
+            "body": "dispensar correções solicitadas.",
+            "is_correct": false
           }
         ],
         "explanation": "A qualidade dos dados é princípio expresso da LGPD.",
@@ -910,8 +910,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "editar diretamente o banco sem autorização.",
-            "is_correct": false
+            "body": "usar o fluxo de correção apropriado para a origem integrada, sem burlar o bloqueio.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -922,8 +922,8 @@
           {
             "position": 3,
             "label": "C",
-            "body": "usar o fluxo de correção apropriado para a origem integrada, sem burlar o bloqueio.",
-            "is_correct": true
+            "body": "editar diretamente o banco sem autorização.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -961,31 +961,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
+            "body": "Apenas II está correta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas II está correta.",
-            "is_correct": false
+            "body": "Apenas I e II estão corretas.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas II e III estão corretas.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Apenas I e II estão corretas.",
-            "is_correct": true
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas II e III estão corretas.",
             "is_correct": false
           }
         ],
@@ -1012,25 +1012,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "validar os dados, identificar o registro correto/duplicidade, aplicar as alterações autorizadas e registrar o tratamento conforme o fluxo.",
-            "is_correct": true
+            "body": "apagar o cadastro antigo antes da conferência.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "sobrescrever todos os registros com os dados informados verbalmente.",
+            "body": "criar terceiro cadastro.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar o cadastro antigo antes da conferência.",
-            "is_correct": false
+            "body": "validar os dados, identificar o registro correto/duplicidade, aplicar as alterações autorizadas e registrar o tratamento conforme o fluxo.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar terceiro cadastro.",
+            "body": "sobrescrever todos os registros com os dados informados verbalmente.",
             "is_correct": false
           },
           {
