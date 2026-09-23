@@ -26,7 +26,7 @@ if (seedArgIndex < 0 || !process.argv[seedArgIndex + 1]) {
 }
 const seedText = process.argv[seedArgIndex + 1];
 const LETTERS = ["A", "B", "C", "D", "E"];
-const LETTER_REFERENCE = /\b(?:alternativa|opção|letra)\s+[A-E]\b|\bitem\s+[A-E]\)/i;
+const LETTER_REFERENCE = /\b(?:alternativa|Alternativa|opção|Opção|letra|Letra)\s+[A-E]\b|\b(?:item|Item)\s+[A-E]\)/;
 
 function fnv1a(str) {
   let h = 0x811c9dc5;
