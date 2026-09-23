@@ -1,0 +1,1319 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Direito Administrativo",
+    "topic_key": "AUX-DA-02",
+    "topic": "Atos administrativos: conceito, requisitos, atributos e invalidação",
+    "position": 2,
+    "source_section": "Edital Trindade/PE 2026 — Direito Administrativo",
+    "course_slug": "auxiliar-administrativo-trindade-pe-2026",
+    "planned_questions": 25,
+    "produced_in_this_file": 25
+  },
+  "lesson": {
+    "title": "Aula 02 — Atos administrativos",
+    "objective": "Identificar conceito, elementos, atributos e formas de invalidação dos atos administrativos, distinguindo anulação, revogação e convalidação.",
+    "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
+    "content_markdown": "# Aula 02 — Atos administrativos\n\n## 1. Conceito\nAto administrativo, em sentido típico, é manifestação unilateral da Administração submetida ao regime jurídico administrativo e destinada a produzir efeitos jurídicos.\n\n## 2. Elementos\n- competência;\n- finalidade;\n- forma;\n- motivo;\n- objeto.\n\nA Lei 4.717/1965 descreve vícios relacionados a incompetência, forma, objeto, motivo e finalidade.\n\n## 3. Atributos\nA doutrina tradicional trabalha:\n- presunção de legitimidade/veracidade;\n- imperatividade;\n- autoexecutoriedade;\n- tipicidade.\n\nNem todo atributo aparece em todo ato.\n\n## 4. Presunção\nÉ relativa e admite prova em contrário.\n\n## 5. Imperatividade\nAlguns atos impõem deveres independentemente da concordância do destinatário.\n\n## 6. Autoexecutoriedade\nNão é universal. Pode existir quando a lei autoriza ou quando a situação jurídica admite atuação direta, sem afastar controle judicial.\n\n## 7. Anulação\nIlegalidade → anulação.\n\n## 8. Revogação\nAto válido + conveniência/oportunidade → possível revogação, respeitados os limites jurídicos.\n\n## 9. Convalidação\nDefeito sanável + ausência de lesão ao interesse público e prejuízo a terceiros → possível convalidação.\n\n## 10. Lei 9.784/1999\nA regra de decadência de cinco anos do art. 54 refere-se ao processo administrativo federal e ressalva comprovada má-fé.\n\n## 11. Perfil IGEDUC\nAESGA Garanhuns/PE 2025 cobra diretamente atributos dos atos administrativos. O APROVA amplia a cobrança para elementos, vícios, autotutela e casos práticos.",
+    "primary_sources": [
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+        "scope": "Lei 9.784/1999 — arts. 2º e 53 a 55"
+      },
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm",
+        "scope": "Lei 4.717/1965 — art. 2º, vícios do ato"
+      }
+    ],
+    "question_pool_policy": {
+      "target": 25,
+      "current_batch": 25,
+      "original_questions": true,
+      "igeduc_style_calibrated": true,
+      "answer_order_randomized": true,
+      "anti_pattern_gate": true,
+      "senior_editorial_gate": true,
+      "review_status_required": "PENDENTE",
+      "global_uniqueness_required_before_validation": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-AUX-DA-ATO-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "conceito",
+        "statement": "Ato administrativo pode ser compreendido, em sentido típico, como:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "manifestação unilateral da Administração, sob regime de direito público, destinada a produzir efeitos jurídicos imediatos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "qualquer fato material sem conteúdo jurídico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "somente leis aprovadas pelo Legislativo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apenas atos praticados pelo Poder Judiciário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "todo contrato celebrado pelo poder público.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O conceito típico destaca manifestação unilateral administrativa apta a produzir efeitos jurídicos.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "elementos",
+        "statement": "Qual conjunto corresponde aos elementos clássicos de validade do ato administrativo?",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "competência, orçamento, patrimônio, processo e controle.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "legalidade, publicidade, eficiência, concurso e cargo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "competência, finalidade, forma, motivo e objeto.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "autoridade, usuário, contrato, edital e sanção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "prazo, preço, testemunha, protocolo e recurso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A doutrina tradicional trabalha competência, finalidade, forma, motivo e objeto, em sintonia com os vícios descritos pela Lei da Ação Popular.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "competência",
+        "statement": "Há vício de competência quando:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o motivo existe e é verdadeiro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o ato é praticado por agente que não possui atribuição legal para aquela decisão.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o objeto é permitido.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o ato produz efeito favorável.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a forma é escrita.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Competência relaciona-se ao círculo de atribuições legais do agente.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "finalidade",
+        "statement": "Desvio de finalidade ocorre quando:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a autoridade registra os motivos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o agente pratica o ato visando fim diverso daquele previsto, explícita ou implicitamente, na regra de competência.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o objeto é lícito.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o ato segue exatamente a finalidade legal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o ato é publicado quando exigido.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 4.717/1965 define o desvio de finalidade nesses termos.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "presunção",
+        "statement": "A presunção de legitimidade dos atos administrativos é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "relativa, admitindo prova em contrário e controle de legalidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "garantia de que o ato nunca será anulado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "absoluta e impossível de afastar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "equivalente à coisa julgada judicial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "inexistente em qualquer ato administrativo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A presunção facilita a eficácia inicial do ato, mas não impede impugnação ou invalidação.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "imperatividade",
+        "statement": "Imperatividade significa, em linhas gerais, que certos atos:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "nunca produzem deveres.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "dependem sempre de contrato.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "só existem com autorização judicial prévia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "são sempre discricionários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "podem impor obrigações independentemente da concordância do destinatário, quando a ordem jurídica autoriza.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Nem todo ato é imperativo, mas a Administração pode impor comandos em hipóteses juridicamente autorizadas.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "FACIL",
+        "style": "autoexecutoriedade",
+        "statement": "Autoexecutoriedade não significa que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "alguns atos possam ser executados diretamente nos casos admitidos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a atuação administrativa continue sujeita a controle judicial.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "todo ato possa ser executado coercitivamente pela Administração sem previsão legal ou situação que a autorize.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a lei possa autorizar execução direta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "situações urgentes possam justificar atuação imediata em certas hipóteses.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Autoexecutoriedade não é atributo universal nem elimina limites legais ou controle jurisdicional.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "motivo",
+        "statement": "O motivo do ato administrativo corresponde:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ao resultado jurídico produzido, que corresponde ao objeto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "à forma de exteriorização.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "à finalidade pública abstrata.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "aos pressupostos de fato e de direito que justificam sua prática.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "à autoridade que possui atribuição, que corresponde à competência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Motivo é a situação fática e jurídica que fundamenta a decisão.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "objeto",
+        "statement": "O objeto do ato é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a forma documental usada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o efeito jurídico imediato que o ato pretende produzir.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o interesse público abstrato.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a atribuição legal da autoridade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a razão de fato que antecede a decisão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Objeto é o conteúdo jurídico da decisão, distinto de motivo, competência e forma.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "forma",
+        "statement": "Vício de forma, segundo a Lei 4.717/1965, relaciona-se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "ao fato de o ato ser desfavorável.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ao mero desacordo do destinatário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "à ausência de interesse pessoal do agente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "à omissão ou observância incompleta ou irregular de formalidades indispensáveis à existência ou seriedade do ato.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "à conveniência administrativa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A lei associa vício de forma a formalidades essenciais.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "anulação",
+        "statement": "A Administração deve anular seus próprios atos quando:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a decisão produzir qualquer efeito.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "mudarem os interesses políticos do gestor.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "estiverem eivados de vício de legalidade.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o destinatário pedir revogação de ato vinculado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "forem apenas inconvenientes, mesmo sendo legais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 9.784/1999 distingue anulação por ilegalidade de revogação por conveniência ou oportunidade.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "revogação",
+        "statement": "Revogação é medida adequada, em regra, quando:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "há vício insanável de competência exclusiva.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "ato válido e discricionário deixa de ser conveniente ou oportuno, respeitados os limites jurídicos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o ato nasceu ilegal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o Poder Judiciário discorda do mérito administrativo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o ato é vinculado e todos os requisitos legais permanecem preenchidos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Revogação atinge ato válido por razões de mérito administrativo, não para corrigir ilegalidade.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "convalidação",
+        "statement": "A Lei 9.784/1999 admite convalidação quando:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o objeto é ilícito.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "há defeito sanável e a correção não acarreta lesão ao interesse público nem prejuízo a terceiros.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o defeito é necessariamente insanável.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "há desvio de finalidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "qualquer ilegalidade pode ser mantida por conveniência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 55 condiciona a convalidação à sanabilidade do defeito e ausência de prejuízo relevante.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "decadência",
+        "statement": "No processo administrativo federal, o direito de anular ato favorável ao destinatário decai, em regra, em:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "vinte anos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "dez anos, inclusive com má-fé.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "prazo inexistente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "um ano, sem exceção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "cinco anos, salvo comprovada má-fé.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O art. 54 da Lei 9.784/1999 fixa cinco anos para atos favoráveis, ressalvada má-fé.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "teoria dos motivos determinantes",
+        "statement": "Quando a Administração declara os motivos de um ato, sua validade pode ser afetada se:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o destinatário discordar do resultado.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o ato for praticado em dia útil.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "os motivos declarados forem materialmente inexistentes ou juridicamente inadequados ao resultado.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o documento tiver mais de uma página.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a autoridade preferir não publicar o nome completo do usuário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Motivos falsos ou inadequados podem comprometer a validade do ato.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "MEDIO",
+        "style": "tipicidade",
+        "statement": "Tipicidade, como atributo doutrinário, expressa a ideia de que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "todo ato é necessariamente contrato.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a tipicidade elimina a discricionariedade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "o ato nunca precisa de finalidade pública.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o ato administrativo deve corresponder a uma figura admitida pelo ordenamento para a finalidade perseguida.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a Administração pode criar qualquer espécie de ato sem base jurídica.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Tipicidade limita a atuação a figuras juridicamente reconhecidas.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "anulação x revogação",
+        "statement": "Uma licença foi concedida em desacordo com requisito legal essencial. Depois, a Administração percebe o vício. A providência juridicamente adequada é analisar:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a anulação por ilegalidade, e não mera revogação por conveniência.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a impossibilidade de qualquer controle administrativo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a manutenção obrigatória do ato porque já produziu efeitos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a revogação como única opção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "a transformação automática em contrato.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ilegalidade aponta para invalidação/anulação; mérito administrativo não corrige vício de legalidade.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "judiciário e mérito",
+        "statement": "Sobre o controle judicial dos atos administrativos, é correto afirmar que:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "legalidade nunca pode ser examinada judicialmente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o mérito administrativo e a legalidade são conceitos idênticos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "atos discricionários são imunes a controle.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "o Judiciário pode revogar qualquer ato por mera preferência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o Judiciário pode controlar legalidade, mas não substitui a Administração na escolha legítima de conveniência e oportunidade.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Discricionariedade não afasta controle de legalidade, mas o Judiciário não exerce o mérito administrativo como gestor.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "autoexecutoriedade caso",
+        "statement": "A Administração identifica construção em risco iminente de desabamento e atua diretamente com fundamento legal de emergência. O caso pode envolver:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "revogação de ato inexistente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "presunção absoluta de legalidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "convalidação de objeto ilícito.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "autoexecutoriedade, desde que presentes os pressupostos jurídicos que autorizam a atuação direta.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "imperatividade sem qualquer limite jurídico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A atuação direta exige fundamento jurídico; urgência pode integrar as hipóteses de autoexecutoriedade.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "competência exclusiva",
+        "statement": "Um ato foi praticado por autoridade incompetente em matéria de competência exclusiva de outra autoridade. Em regra:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "o destinatário pode escolher a autoridade competente depois.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "o vício desaparece com publicação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a autoridade incompetente pode ratificar a si própria.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "qualquer incompetência é irrelevante.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o vício não é sanado por simples convalidação se a competência for exclusiva.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Competência exclusiva não admite delegação e, por isso, não é tratada como defeito sanável comum.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "finalidade e aparência legal",
+        "statement": "Um ato apresenta forma regular, autoridade competente e objeto aparentemente lícito, mas foi praticado para perseguir adversário pessoal. O vício principal é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "vício de forma.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "falta de autoexecutoriedade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "inexistência de competência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "desvio de finalidade.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "mera inconveniência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A utilização da competência pública para fim pessoal diverso do previsto caracteriza desvio de finalidade.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "motivo falso",
+        "statement": "A autoridade remove servidor alegando necessidade operacional inexistente e comprovadamente criada apenas para justificar a medida. O problema central é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "a falsidade ou inexistência do motivo declarado, que pode invalidar o ato.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "a presença de autoridade competente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "a publicação oficial.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "a existência de destinatário determinado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "o fato de o ato ser escrito.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Se o fundamento fático invocado não existe, o motivo declarado pode comprometer a validade.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "efeitos da revogação",
+        "statement": "A revogação de ato válido por razões de mérito administrativo:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "é obrigatória sempre que houver mudança de gestor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "transforma o ato em ilegal desde a origem.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "pode ser feita pelo Judiciário por mera conveniência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "apaga automaticamente todos os efeitos passados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "deve respeitar direitos adquiridos e opera dentro dos limites legais do poder de autotutela.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A Lei 9.784/1999 condiciona a revogação ao mérito e ao respeito aos direitos adquiridos.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "caso integrado",
+        "statement": "Um ato apresenta forma irregular sanável, não causou prejuízo a terceiros e atende ao interesse público. A Administração pretende corrigir o defeito sem desfazer todo o ato. A figura pertinente é:",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "anulação obrigatória sem análise da sanabilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "prescrição.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "convalidação, se atendidos os requisitos legais.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "revogação por ilegalidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "cassação automática.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Defeito sanável sem lesão ao interesse público ou a terceiros é hipótese típica de convalidação.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      },
+      {
+        "id": "APROVA-AUX-DA-ATO-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "review_status": "PENDENTE",
+        "difficulty": "DIFICIL",
+        "style": "assertivas",
+        "statement": "Analise:\nI. Presunção de legitimidade é relativa.\nII. Revogação corrige vício de legalidade.\nIII. Convalidação depende de defeito sanável e ausência de prejuízo nos termos legais.\nAssinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "label": "A",
+            "body": "Apenas I e III estão corretas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "label": "B",
+            "body": "Apenas II está correta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "label": "C",
+            "body": "Apenas II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "label": "D",
+            "body": "I, II e III estão corretas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "label": "E",
+            "body": "Apenas I está correta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "I e III estão corretas. II é falsa: vício de legalidade conduz à anulação, não à revogação.",
+        "topic_tags": [
+          "Atos administrativos: conceito, requisitos, atributos e invalidação"
+        ],
+        "inspiration_refs": [
+          "AESGA Garanhuns/PE 2025 Q22 — atributos dos atos administrativos"
+        ],
+        "source_basis": [
+          "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+        ]
+      }
+    ]
+  }
+}
