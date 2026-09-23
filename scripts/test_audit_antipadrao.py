@@ -76,6 +76,11 @@ class ItemCues(unittest.TestCase):
         self.assertTrue(hit)
         self.assertTrue(ascending)
 
+    def test_combination_options_are_not_recycled_distractors(self):
+        self.assertTrue(aa.is_combination("I e III, apenas."))
+        self.assertTrue(aa.is_combination("I, II, III e IV."))
+        self.assertFalse(aa.is_combination("I e III tratam de choque."))
+
     def test_opposite_pair(self):
         q = question(LONG, ["A pressão aumenta na fase inicial.", "A pressão diminui na fase inicial.", "x", "y", "z"], 0)
         self.assertTrue(aa.has_opposite_pair(q))

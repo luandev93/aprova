@@ -21,9 +21,9 @@
 | Frente | Status | Contador |
 |---|---|---|
 | F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
-| F1 — Calibração e matriz de slots | Não iniciada | 0 lotes-piloto |
-| F2 — Aulas | Não iniciada | 0 / 82 |
-| F2 — Questões | Não iniciada | 0 / 1.200 (mínimo 1.000) |
+| F1 — Calibração e matriz de slots | Lote-piloto autorado (Anafilaxia); calibração em provas IGEDUC de Médico pendente | 1 lote-piloto |
+| F2 — Aulas | Em andamento | 1 / 82 |
+| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 16 / 1.200 (mínimo 1.000) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run) | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
@@ -35,9 +35,9 @@
 | Língua Portuguesa | 10 × 1,25 | 15 | 0 / 15 | 0 / 200 |
 | História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 0 / 10 | 0 / 110 |
 | Direito Administrativo | 5 × 1,25 | 9 | 0 / 9 | 0 / 110 |
-| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 0 / 30 | 0 / 480 |
+| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 1 / 30 | 16 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 0 / 18 | 0 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **0 / 82** | **0 / 1.200** |
+| **Total** | **50 / 100 pts** | **82** | **1 / 82** | **16 / 1.200** |
 
 ## Edital — fonte e fatos
 
@@ -73,7 +73,26 @@ Administrativo — não Matemática, Informática ou Raciocínio Lógico.
 | 2 | 2026-09-23 | `cd35340` | Plano publicado: dimensionamento, calibração IGEDUC para Medicina, travas antivício/antipadrão + testes cegos, implantação multiconcurso, cronograma até 05/10 | F0: obter o Anexo do edital |
 | 3 | 2026-09-23 | `5f38d81` | **F0 concluída** com o PDF enviado: currículo com 82 tópicos literais, cotas por tópico (1.200), pontuação e regras de eliminação. Plano corrigido (5 disciplinas, disciplina zerada, riscos de História e Geografia de Exu), regras de convivência com a frente paralela e critérios de gabarito alinhados aos dela | F4: `scripts/audit_antipadrao.py` e builder do manifesto, com testes |
 | 4 | 2026-09-23 | `9f2830e` | `scripts/audit_antipadrao.py` (V1–V11, P1–P6, P8, calibração) + 11 testes; reaproveita `audit_question_bank.py` por import, sem alterá-lo; 4 s contra os 6.553 itens dos outros cursos. Achado P4 no Farmacêutico registrado acima | Builder do manifesto com embaralhamento restrito |
-| 5 | 2026-09-23 | *este commit* | `content/tools/build-medico-plantonista-exu-manifest.mjs` + 6 testes: valida o arquivo de autoria (4 distratores com `error_type`, referência, cenário no caso clínico, sem citar letra, aula ≥ 4.000 caracteres), atribui gabarito por disciplina com cotas equilibradas e sem padrão, semente fixa. Manifesto de exemplo com os 82 tópicos passou no `content-import -dry-run`. Formato de autoria e ciclo por lote documentados no plano §8 | F1: lote-piloto de 16 questões em um tópico de Conhecimentos Profissionais e calibração |
+| 5 | 2026-09-23 | `3feae55` | `content/tools/build-medico-plantonista-exu-manifest.mjs` + 6 testes: valida o arquivo de autoria (4 distratores com `error_type`, referência, cenário no caso clínico, sem citar letra, aula ≥ 4.000 caracteres), atribui gabarito por disciplina com cotas equilibradas e sem padrão, semente fixa. Manifesto de exemplo com os 82 tópicos passou no `content-import -dry-run`. Formato de autoria e ciclo por lote documentados no plano §8 | F1: lote-piloto de 16 questões em um tópico de Conhecimentos Profissionais e calibração |
+| 6 | 2026-09-23 | *este commit* | **Piloto cp-02 Anafilaxia**: aula de 8,7 mil caracteres + 16 questões (3 fáceis, 7 médias, 6 difíceis; 4 multi-item, 6 casos clínicos; enunciado médio de 507 caracteres). Ciclo completo rodado: builder → `audit_antipadrao.py` (0 bloqueios, 3 avisos estatísticos de lote pequeno) → `content-import -dry-run` (válido). Auditoria ajustada para não tratar combinações "I e III, apenas" como distrator reciclado | Testes cegos e revisão médica do piloto; calibração em provas IGEDUC de Médico; seguir para os demais tópicos de Conhecimentos Profissionais |
+
+## Lições do lote-piloto
+
+- **O vício de comprimento aparece sozinho.** Na primeira versão do piloto, a
+  correta era a alternativa mais longa em 8 de 12 questões (67%, contra 20% do
+  acaso): quem escreve tende a deixar a correta mais completa e ressalvada. A
+  trava V2 pegou; a correção foi encurtar a correta ou dar aos distratores o
+  mesmo grau de detalhe, deixando a correta como a mais longa em 2 de 12 e
+  a mais curta em 2 de 12. Regra de redação daqui em diante: escrever os
+  distratores com a mesma estrutura e a mesma extensão da correta.
+- **Cópia da aula.** Uma correta repetia 12+ palavras seguidas da aula (P8);
+  reescrita.
+- **Lote pequeno reprova no auditor antigo por construção.** Com 16 questões,
+  uma letra fica necessariamente com 25%; `audit_question_bank.py` não tem
+  tolerância para n pequeno. Ele passa a valer como gate a partir de 50
+  questões na disciplina; `audit_antipadrao.py` já trata isso como aviso.
+- **Status das questões:** todas `PENDENTE` até os testes cegos (plano §6.3) e
+  a revisão médica humana; só então passam a `VALIDADA`.
 
 ## Achado fora do escopo desta frente (para o responsável pelo produto)
 
@@ -98,5 +117,12 @@ cursos de Trindade; relatório reproduzível com
 - Colisão já existente: `000022_student_payment_status` (auxiliar/audit) e
   `000022_legal_acceptances` (programa-parceiros). Não é desta frente, mas
   bloqueia qualquer migration nova até ser resolvida.
+- `content/tools/audit-question-expansion-baseline.mjs` já falha na linha de
+  produção (`cf961c2`) com "farmaceutico-trindade-pe-2026: 193 questão(ões) da
+  baseline foram removidas ou alteradas" — anterior a esta frente e não
+  causado por ela (o script só verifica cursos congelados na baseline).
+- O manifesto de Exu fica fora de `rebalance-answer-key.mjs` e
+  `audit-answer-key-balance.mjs`, que filtram `-trindade-pe-2026-v3.json`; nenhuma
+  ferramenta da frente paralela reescreve arquivos desta frente.
 - História e Geografia de Exu é a disciplina de maior risco factual: exige
   fonte primária citada em cada questão (plano §4).

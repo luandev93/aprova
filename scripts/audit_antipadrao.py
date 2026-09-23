@@ -193,6 +193,14 @@ def numeric_rank(question: dict) -> int | None:
     return sorted(values).index(correct) + 1
 
 
+COMBINATION_WORDS = {"i", "ii", "iii", "iv", "v", "e", "apenas", "somente", "todas", "as", "afirmativas", "itens"}
+
+
+def is_combination(body: str) -> bool:
+    tokens = words(body)
+    return bool(tokens) and set(tokens) <= COMBINATION_WORDS
+
+
 def roman_set(body: str) -> tuple[int, ...]:
     return tuple(sorted({ROMAN_VALUE[m] for m in ROMAN.findall(body)}))
 
@@ -396,7 +404,10 @@ def check_templates(rows: list[dict], f: Findings) -> None:
         for opening, count in openings.items():
             if opening and count > limit:
                 f.stat(n, code, "banco", f"{count} textos de {field} abrem com '{opening}' (limite {limit:.0f}).")
-    distractors = Counter(normalize(o["body"]) for row in rows for o in row["question"]["options"] if not o.get("is_correct"))
+    distractors = Counter(
+        normalize(o["body"]) for row in rows for o in row["question"]["options"]
+        if not o.get("is_correct") and not is_combination(o["body"])
+    )
     for body, count in distractors.items():
         if count > MAX_DISTRACTOR_REUSE:
             f.add(BLOCK, "P5", "banco", f"distrator repetido {count}×: '{body[:80]}'.")
