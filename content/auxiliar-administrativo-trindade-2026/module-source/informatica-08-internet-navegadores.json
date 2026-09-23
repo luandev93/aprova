@@ -58,19 +58,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Microsoft Edge.",
-            "is_correct": true
+            "body": "Bloco de Notas.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Microsoft Excel.",
-            "is_correct": false
+            "body": "Microsoft Edge.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Windows Defender Firewall.",
+            "body": "Microsoft Excel.",
             "is_correct": false
           },
           {
@@ -82,7 +82,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Bloco de Notas.",
+            "body": "Windows Defender Firewall.",
             "is_correct": false
           }
         ],
@@ -108,19 +108,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Histórico de downloads.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "Favoritos/indicadores.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "Cache obrigatório.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "Cache obrigatório.",
+            "body": "Histórico de downloads.",
             "is_correct": false
           },
           {
@@ -164,25 +164,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "apenas senhas digitadas pelo usuário.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "endereços/URLs visitados e informações de visita.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "somente páginas abertas em modo privado.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "todos os arquivos existentes no disco rígido.",
+            "body": "apenas senhas digitadas pelo usuário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "somente páginas abertas em modo privado.",
+            "body": "todos os arquivos existentes no disco rígido.",
             "is_correct": false
           }
         ],
@@ -208,32 +208,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "É um antivírus embutido que remove malware de qualquer arquivo baixado.",
+            "body": "É o protocolo usado para enviar e-mail.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "É uma lista de favoritos obrigatoriamente sincronizada na nuvem.",
+            "body": "É um antivírus embutido que remove malware de qualquer arquivo baixado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "É o protocolo usado para enviar e-mail.",
+            "body": "É uma lista de favoritos obrigatoriamente sincronizada na nuvem.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Armazena cópias temporárias de conteúdo para acelerar carregamentos futuros, podendo ser limpo quando necessário.",
-            "is_correct": true
+            "body": "É uma senha temporária criada para cada site.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "É uma senha temporária criada para cada site.",
-            "is_correct": false
+            "body": "Armazena cópias temporárias de conteúdo para acelerar carregamentos futuros, podendo ser limpo quando necessário.",
+            "is_correct": true
           }
         ],
         "explanation": "O cache guarda cópias locais de recursos de páginas para acelerar acessos. Ele pode ser limpo, mas não substitui antivírus nem é protocolo de e-mail.",
@@ -258,32 +258,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "arquivos executáveis obrigatoriamente maliciosos.",
+            "body": "atalhos que substituem URLs.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "drivers necessários para abrir páginas.",
+            "body": "cópias completas do sistema operacional.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "cópias completas do sistema operacional.",
+            "body": "drivers necessários para abrir páginas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "atalhos que substituem URLs.",
-            "is_correct": false
+            "body": "dados que sites podem armazenar no dispositivo para manter preferências, sessões e outras informações.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "dados que sites podem armazenar no dispositivo para manter preferências, sessões e outras informações.",
-            "is_correct": true
+            "body": "arquivos executáveis obrigatoriamente maliciosos.",
+            "is_correct": false
           }
         ],
         "explanation": "Cookies são dados de site usados, por exemplo, para preferências e sessão. Não são, por definição, malware.",
@@ -314,25 +314,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Ele impede tecnicamente qualquer site de identificar o endereço IP do usuário.",
+            "body": "Ele apaga os arquivos baixados ao encerrar a janela.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Ele criptografa automaticamente todos os arquivos do computador.",
+            "body": "Ele garante anonimato absoluto na internet.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Ele apaga os arquivos baixados ao encerrar a janela.",
+            "body": "Ele criptografa automaticamente todos os arquivos do computador.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Ele garante anonimato absoluto na internet.",
+            "body": "Ele impede tecnicamente qualquer site de identificar o endereço IP do usuário.",
             "is_correct": false
           }
         ],
@@ -364,7 +364,7 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Eles são convertidos em favoritos.",
+            "body": "Todos são enviados para a nuvem.",
             "is_correct": false
           },
           {
@@ -376,7 +376,7 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Todos são enviados para a nuvem.",
+            "body": "Eles são convertidos em favoritos.",
             "is_correct": false
           },
           {
@@ -414,25 +414,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Favorito e arquivo baixado podem permanecer, embora dados de navegação da sessão privada sejam limpos conforme as regras do modo.",
-            "is_correct": true
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "O PDF permanece, mas qualquer Favorito criado é sempre apagado.",
             "is_correct": false
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "Favorito e arquivo baixado podem permanecer, embora dados de navegação da sessão privada sejam limpos conforme as regras do modo.",
+            "is_correct": true
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "O Favorito permanece, mas todo download é destruído.",
+            "body": "Nenhum dado pode persistir em hipótese alguma.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Nenhum dado pode persistir em hipótese alguma.",
+            "body": "O Favorito permanece, mas todo download é destruído.",
             "is_correct": false
           }
         ],
@@ -458,13 +458,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Os Favoritos deixam de existir localmente e passam a funcionar apenas offline.",
+            "body": "O navegador converte todos os Favoritos em histórico.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "O navegador converte todos os Favoritos em histórico.",
+            "body": "Os Favoritos deixam de existir localmente e passam a funcionar apenas offline.",
             "is_correct": false
           },
           {
@@ -476,14 +476,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Os Favoritos podem ser disponibilizados nos dispositivos vinculados à mesma conta conforme as configurações de sincronização.",
-            "is_correct": true
+            "body": "Cada dispositivo apaga os Favoritos do outro.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Cada dispositivo apaga os Favoritos do outro.",
-            "is_correct": false
+            "body": "Os Favoritos podem ser disponibilizados nos dispositivos vinculados à mesma conta conforme as configurações de sincronização.",
+            "is_correct": true
           }
         ],
         "explanation": "A sincronização pode disponibilizar favoritos e outros dados do perfil em diferentes dispositivos vinculados, conforme a configuração escolhida.",
@@ -508,7 +508,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Cache para guardar portal; Favoritos para histórico; Downloads para privacidade.",
+            "body": "Downloads para guardar portal; InPrivate para histórico; Cache para privacidade.",
             "is_correct": false
           },
           {
@@ -520,20 +520,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Downloads para guardar portal; InPrivate para histórico; Cache para privacidade.",
+            "body": "Favoritos para guardar portal; Downloads para histórico; Sincronização para privacidade.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Favoritos para guardar portal; Downloads para histórico; Sincronização para privacidade.",
-            "is_correct": false
+            "body": "Favoritos para guardar portal; Histórico para páginas visitadas; InPrivate para reduzir registros locais da sessão.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Favoritos para guardar portal; Histórico para páginas visitadas; InPrivate para reduzir registros locais da sessão.",
-            "is_correct": true
+            "body": "Cache para guardar portal; Favoritos para histórico; Downloads para privacidade.",
+            "is_correct": false
           }
         ],
         "explanation": "Favoritos atendem ao acesso recorrente; Histórico permite consultar visitas anteriores; InPrivate reduz persistência local da sessão, sem prometer anonimato absoluto.",
