@@ -23,8 +23,12 @@ const root = process.cwd();
 const contentDir = path.join(root, "content");
 const LETTERS = ["A", "B", "C", "D", "E"];
 const MAX_LETTER_SHARE = 0.3; // alvo teórico é 20%; tolerância antes de acusar vício
-const MAX_STREAK = 3; // mesma letra não pode se repetir mais que isso em sequência
+const MAX_STREAK = 5; // salvaguarda extrema; repetições curtas são naturais em sequência aleatória
 const LENGTH_BIAS_WARNING_RATIO = 1.3; // correta 30% mais longa em média já é pista de vício
+const MIN_ADJACENT_REPEAT_RATE = 0.08;
+const MAX_ADJACENT_REPEAT_RATE = 0.35;
+const MAX_PERFECT_FIVE_RATE = 0.25;
+const MAX_LAG_MATCH_RATE = 0.42;
 
 function assert(condition, message) {
   if (!condition) throw new Error(message);
@@ -52,6 +56,8 @@ for (const file of files) {
     let maxStreak = 0;
     let currentStreak = 0;
     let currentLetter = -1;
+    let adjacentRepeats = 0;
+    const sequence = [];
 
     for (const lesson of subject.lessons ?? []) {
       for (const question of lesson.questions ?? []) {
@@ -68,8 +74,11 @@ for (const file of files) {
           }
         });
 
-        if (correctIdx === currentLetter) currentStreak += 1;
-        else {
+        sequence.push(correctIdx);
+        if (correctIdx === currentLetter) {
+          currentStreak += 1;
+          if (n > 1) adjacentRepeats += 1;
+        } else {
           currentLetter = correctIdx;
           currentStreak = 1;
         }
@@ -82,6 +91,34 @@ for (const file of files) {
     const avgCorrectLen = correctLenSum / n;
     const avgWrongLen = wrongLenSum / wrongCount;
     const lengthRatio = avgWrongLen > 0 ? avgCorrectLen / avgWrongLen : 1;
+    const adjacentRepeatRate = n > 1 ? adjacentRepeats / (n - 1) : 0;
+
+    const lagMatchRates = {};
+    for (let lag = 2; lag <= Math.min(8, n - 1); lag++) {
+      let same = 0;
+      let pairs = 0;
+      for (let i = lag; i < sequence.length; i++) {
+        pairs += 1;
+        if (sequence[i] === sequence[i - lag]) same += 1;
+      }
+      lagMatchRates[lag] = pairs ? same / pairs : 0;
+    }
+
+    let fiveBlocks = 0;
+    let perfectFiveBlocks = 0;
+    for (let i = 0; i + 5 <= sequence.length; i += 5) {
+      fiveBlocks += 1;
+      const blockCounts = [0, 0, 0, 0, 0];
+      for (let j = i; j < i + 5; j++) blockCounts[sequence[j]] += 1;
+      if (blockCounts.every((count) => count === 1)) perfectFiveBlocks += 1;
+    }
+    const perfectFiveRate = fiveBlocks ? perfectFiveBlocks / fiveBlocks : 0;
+
+    const transitions = Array.from({ length: 5 }, () => Array(5).fill(0));
+    for (let i = 1; i < sequence.length; i++) {
+      transitions[sequence[i - 1]][sequence[i]] += 1;
+    }
+    const transitionKinds = transitions.flat().filter((count) => count > 0).length;
 
     subjectsReport.push({
       subject: subject.title,
@@ -89,6 +126,10 @@ for (const file of files) {
       distribution: Object.fromEntries(LETTERS.map((L, i) => [L, counts[i]])),
       max_letter_share: Number(maxShare.toFixed(3)),
       max_streak: maxStreak,
+      adjacent_repeat_rate: Number(adjacentRepeatRate.toFixed(3)),
+      lag_match_rates: Object.fromEntries(Object.entries(lagMatchRates).map(([lag, rate]) => [lag, Number(rate.toFixed(3))])),
+      perfect_five_block_rate: Number(perfectFiveRate.toFixed(3)),
+      transition_kinds: transitionKinds,
       avg_correct_length: Number(avgCorrectLen.toFixed(1)),
       avg_wrong_length: Number(avgWrongLen.toFixed(1)),
       length_ratio: Number(lengthRatio.toFixed(2)),
@@ -99,6 +140,22 @@ for (const file of files) {
     }
     if (maxStreak > MAX_STREAK) {
       failures.push(`${courseSlug}/${subject.title}: mesma letra se repete ${maxStreak}x seguidas no gabarito (limite ${MAX_STREAK}x)`);
+    }
+    if (n >= 30 && (adjacentRepeatRate < MIN_ADJACENT_REPEAT_RATE || adjacentRepeatRate > MAX_ADJACENT_REPEAT_RATE)) {
+      failures.push(`${courseSlug}/${subject.title}: repetição adjacente ${(adjacentRepeatRate * 100).toFixed(1)}% fora da faixa aleatória ampla ${(MIN_ADJACENT_REPEAT_RATE * 100).toFixed(0)}%–${(MAX_ADJACENT_REPEAT_RATE * 100).toFixed(0)}%`);
+    }
+    if (n >= 30 && perfectFiveRate > MAX_PERFECT_FIVE_RATE) {
+      failures.push(`${courseSlug}/${subject.title}: ${(perfectFiveRate * 100).toFixed(1)}% dos blocos de 5 têm exatamente A/B/C/D/E uma vez — padrão excessivo`);
+    }
+    if (n >= 30) {
+      for (const [lag, rate] of Object.entries(lagMatchRates)) {
+        if (rate > MAX_LAG_MATCH_RATE) {
+          failures.push(`${courseSlug}/${subject.title}: coincidência em lag ${lag} = ${(rate * 100).toFixed(1)}% — possível periodicidade`);
+        }
+      }
+    }
+    if (n >= 80 && transitionKinds < 20) {
+      failures.push(`${courseSlug}/${subject.title}: somente ${transitionKinds}/25 transições entre letras aparecem — possível padrão de sequência`);
     }
     if (lengthRatio > LENGTH_BIAS_WARNING_RATIO) {
       warnings.push(`${courseSlug}/${subject.title}: alternativa correta em média ${lengthRatio.toFixed(2)}x mais longa que as erradas`);
