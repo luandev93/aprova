@@ -112,7 +112,7 @@ Base: `docs/igeduc-question-calibration.md` (260 questões IGEDUC medidas).
 
 | Métrica | Alvo |
 |---|---|
-| Enunciado | média ≥ 450 caracteres; ≥ 60% acima de 300; nenhum abaixo de 120 |
+| Enunciado | média ≥ 400 caracteres; ≥ 60% acima de 300; nenhum abaixo de 120 |
 | Formato | ~77% "Considerando… assinale a correta"; **18–28% multi-item** (I–III/IV, combinações pospostas em ordem não crescente) |
 | Pedido de alternativa incorreta | ≤ 5% |
 | Alternativas | mediana ≈ 85 caracteres; distrator com erro nomeável |

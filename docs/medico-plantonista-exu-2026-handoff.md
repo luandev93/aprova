@@ -108,10 +108,12 @@ Rodando `python3 scripts/audit_antipadrao.py content/medico-plantonista-exu-pe-2
 - **V5 (ressalvas desbalanceadas):** o oposto — corretas usam "pode/geralmente/em regra" em 10,6% contra 4,4% nas erradas, acima do limite de 1,6×. Mesmo problema, sentido inverso.
 - **CALIBRACAO (enunciado curto):** média do banco caiu para 428 caracteres, abaixo do piso de 450 que o script ainda usa. Isso pode ser o **script desatualizado**, não o conteúdo errado: a calibração de 450 veio de uma extrapolação anterior; a medição de 3 provas reais de Médico da IGEDUC (registrada no plano §5.2) achou um perfil **bimodal**, com um caderno (Salgueiro) de média 110 caracteres. Antes de encurtar ou alongar questões para bater 450, vale reavaliar se o limiar do script (`CALIBRATION["mean_min"]` em `scripts/audit_antipadrao.py`) ainda faz sentido à luz desse dado melhor.
 
-**Status atual:** P2/V4/V5 já foram resolvidos. Falta somente alinhar a constante de calibração do auditor ao piso médico de 400 caracteres documentado no plano §5.2; depois a autoria pode prosseguir.
+**Status atual:** os 7 bloqueios daquele estado estão resolvidos. P2/V4/V5 foram corrigidos sem alterar posições do gabarito; a calibração foi ajustada de forma **específica por curso**: Médico Plantonista Exu usa piso médio 400, enquanto o padrão global do auditor permanece 450. O banco atual está em 425 caracteres de média, 83.6% acima de 300 e 24.7% multi-item.
 
 
 | 22 | 2026-09-23 | *este commit* | **QA P2/V4/V5 resolvido**: 4 frases-muleta bloqueantes removidas de cp-08/cp-21; 12 distratores absolutistas reescritos com erro técnico mais plausível; corretas reequilibradas apenas onde a regra clínica é categórica/condicional. V4: 6.3% corretas × 8.3% erradas; V5: 7.3% × 4.7%. Posições A–E preservadas. Resta apenas alinhar o piso de calibração 450→400 já definido no plano §5.2 | Commit seguinte: alinhar auditor/teste/plano; depois retomar cp-09 |
+
+| 23 | 2026-09-23 | *este commit* | **QA dos 7 bloqueios fechado**: auditor passa a usar média mínima 400 apenas para `medico-plantonista-exu-pe-2026`, preservando 450 para os demais cursos; testes cobrem override específico e default global; plano/runbook alinhados; frase-muleta residual removida da aula cp-26. Banco: média 425, 83.6% >300, 24.7% multi-item | Retomar cp-09 Emergências Cardiovasculares; depois cp-01 AVC e cp-17 Intoxicações |
 
 ## O simulado é 100% do cargo?
 

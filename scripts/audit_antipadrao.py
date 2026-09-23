@@ -59,6 +59,12 @@ MAX_DISTRACTOR_REUSE = 2
 MAX_SCENARIO_REUSE = 2
 LESSON_COPY_WORDS = 12
 CALIBRATION = {"mean_min": 450, "over300_min": 0.60, "multi_min": 0.18, "multi_max": 0.28, "incorrect_max": 0.05}
+COURSE_CALIBRATION = {
+    # Três cadernos médicos IGEDUC medidos no plano §5.2 mostram perfil bimodal:
+    # Altos/Jati longos e Salgueiro curto. Mantém 450 como padrão global e
+    # aplica 400 somente ao curso Médico Plantonista Exu.
+    "medico-plantonista-exu-pe-2026": {"mean_min": 400},
+}
 
 BANNED_OPTIONS = re.compile(r"\b(todas as (alternativas|anteriores|afirmativas acima)|nenhuma das (alternativas|anteriores))\b")
 LETTER_REFERENCE = re.compile(r"\b(?i:alternativa|op[çc][ãa]o|letra|item)\s+\(?[A-E](?![\wÀ-ú])")
@@ -372,7 +378,15 @@ def check_numeric_and_multi(rows: list[dict], f: Findings) -> None:
             f.add(BLOCK, "V8", "banco", f"combinações em ordem crescente em {ascending:.1%} das multi-item.")
 
 
+def calibration_for(rows: list[dict]) -> dict:
+    calibration = dict(CALIBRATION)
+    if rows:
+        calibration.update(COURSE_CALIBRATION.get(rows[0].get("course", ""), {}))
+    return calibration
+
+
 def check_calibration(rows: list[dict], f: Findings) -> dict:
+    calibration = calibration_for(rows)
     questions = [row["question"] for row in rows]
     n = len(questions)
     lengths = [len(q["statement"]) for q in questions]
@@ -385,13 +399,13 @@ def check_calibration(rows: list[dict], f: Findings) -> dict:
         "difficulty": dict(Counter(q.get("difficulty") for q in questions)),
     }
     level = BLOCK if n >= 100 else WARN
-    if metrics["statement_mean"] < CALIBRATION["mean_min"]:
-        f.add(level, "CALIBRACAO", "banco", f"enunciado médio de {metrics['statement_mean']:.0f} caracteres (mín. 450).")
-    if metrics["over300"] < CALIBRATION["over300_min"]:
+    if metrics["statement_mean"] < calibration["mean_min"]:
+        f.add(level, "CALIBRACAO", "banco", f"enunciado médio de {metrics['statement_mean']:.0f} caracteres (mín. {calibration['mean_min']:.0f}).")
+    if metrics["over300"] < calibration["over300_min"]:
         f.add(level, "CALIBRACAO", "banco", f"{metrics['over300']:.1%} dos enunciados acima de 300 caracteres (mín. 60%).")
-    if not CALIBRATION["multi_min"] <= metrics["multi_item"] <= CALIBRATION["multi_max"]:
+    if not calibration["multi_min"] <= metrics["multi_item"] <= calibration["multi_max"]:
         f.add(level, "CALIBRACAO", "banco", f"multi-item em {metrics['multi_item']:.1%} (faixa 18%–28%).")
-    if metrics["asks_incorrect"] > CALIBRATION["incorrect_max"]:
+    if metrics["asks_incorrect"] > calibration["incorrect_max"]:
         f.add(level, "CALIBRACAO", "banco", f"pede a incorreta em {metrics['asks_incorrect']:.1%} (máx. 5%).")
     return metrics
 

@@ -40,6 +40,16 @@ def codes(findings: aa.Findings, level: str | None = None) -> set[str]:
 LONG = "Considerando o atendimento de urgência em unidade de pequeno porte do sertão, com recursos limitados e necessidade de regulação, " * 2
 
 
+class CalibrationConfig(unittest.TestCase):
+    def test_default_mean_floor_remains_450(self):
+        rows = [{"course": "outro-curso", "question": {}}]
+        self.assertEqual(aa.calibration_for(rows)["mean_min"], 450)
+
+    def test_medico_exu_uses_specific_mean_floor(self):
+        rows = [{"course": "medico-plantonista-exu-pe-2026", "question": {}}]
+        self.assertEqual(aa.calibration_for(rows)["mean_min"], 400)
+
+
 class SequenceMetrics(unittest.TestCase):
     def test_perfect_blocks_detected(self):
         values = [1, 2, 3, 4, 5] * 20
