@@ -995,23 +995,23 @@
               ],
               "options": [
                 {
-                  "body": "Trata-se de anafilaxia, por lesão cutâneo-mucosa associada a comprometimento respiratório, e a adrenalina intramuscular não deve aguardar queda da pressão.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "A associação de urticária e edema labial indica angioedema mediado por bradicinina, e o tratamento de escolha é o concentrado de inibidor de C1 esterase.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "O quadro ainda não configura anafilaxia porque a pressão arterial está preservada, cabendo iniciar anti-histamínico e corticoide e reavaliar em trinta minutos.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "A adrenalina deve ser aplicada por via subcutânea no deltoide, local que proporciona absorção mais rápida e previsível do que a musculatura da coxa.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Trata-se de anafilaxia, por lesão cutâneo-mucosa associada a comprometimento respiratório, e a adrenalina intramuscular não deve aguardar queda da pressão.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -1049,13 +1049,13 @@
                   "position": 3
                 },
                 {
-                  "body": "Solução de 1 mg/mL em bolus intravenoso de 1 mg, repetido a cada três a cinco minutos até a normalização da pressão arterial sistólica.",
-                  "is_correct": false,
+                  "body": "Solução de 1 mg/mL por via intramuscular, na face anterolateral do terço médio da coxa, na dose de 0,01 mg/kg, até o máximo de 0,5 mg por aplicação.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
-                  "body": "Solução de 1 mg/mL por via intramuscular, na face anterolateral do terço médio da coxa, na dose de 0,01 mg/kg, até o máximo de 0,5 mg por aplicação.",
-                  "is_correct": true,
+                  "body": "Solução de 1 mg/mL em bolus intravenoso de 1 mg, repetido a cada três a cinco minutos até a normalização da pressão arterial sistólica.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -1083,13 +1083,13 @@
                   "position": 2
                 },
                 {
-                  "body": "I, III e IV, apenas.",
-                  "is_correct": true,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -1112,28 +1112,28 @@
               ],
               "options": [
                 {
-                  "body": "O betabloqueador pode reduzir a resposta à adrenalina, e o glucagon intravenoso é opção terapêutica, associado à infusão contínua de adrenalina sob monitorização.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "A prioridade passa a ser a retirada dos ferrões remanescentes, pois o veneno ainda presente explica a refratariedade e dispensa outras medidas.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "O uso de betabloqueador contraindica novas doses de adrenalina, que devem ser suspensas e substituídas por anti-histamínico intravenoso em altas doses.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Indica-se adrenalina 1 mg em bolus intravenoso a cada três minutos, como na parada cardiorrespiratória, até a pressão sistólica superar 90 mmHg.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "A hipotensão mantida após duas doses indica choque cardiogênico primário, e a expansão volêmica deve ser interrompida para evitar congestão pulmonar.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O betabloqueador pode reduzir a resposta à adrenalina, e o glucagon intravenoso é opção terapêutica, associado à infusão contínua de adrenalina sob monitorização.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -1156,18 +1156,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Requer o comprometimento simultâneo de ao menos três sistemas orgânicos, sendo o cardiovascular um deles em qualquer apresentação.",
-                  "is_correct": false,
+                  "body": "Dispensa sinais cutâneos quando hipotensão, broncoespasmo ou acometimento laríngeo agudos surgem após exposição a alérgeno provável.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Somente se estabelece após exclusão de reação vasovagal por eletrocardiograma e dosagem de lactato, antes da primeira dose de adrenalina.",
+                  "body": "Requer o comprometimento simultâneo de ao menos três sistemas orgânicos, sendo o cardiovascular um deles em qualquer apresentação.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Dispensa sinais cutâneos quando hipotensão, broncoespasmo ou acometimento laríngeo agudos surgem após exposição a alérgeno provável.",
-                  "is_correct": true,
+                  "body": "Somente se estabelece após exclusão de reação vasovagal por eletrocardiograma e dosagem de lactato, antes da primeira dose de adrenalina.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -1200,13 +1200,13 @@
                   "position": 2
                 },
                 {
-                  "body": "A elevação da triptase é mais consistente na anafilaxia desencadeada por alimentos do que naquela causada por fármacos ou veneno de insetos.",
-                  "is_correct": false,
+                  "body": "Deve ser colhida nas primeiras horas, sem atrasar o tratamento, e ganha valor quando comparada a uma dosagem basal feita após a recuperação.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "Deve ser colhida nas primeiras horas, sem atrasar o tratamento, e ganha valor quando comparada a uma dosagem basal feita após a recuperação.",
-                  "is_correct": true,
+                  "body": "A elevação da triptase é mais consistente na anafilaxia desencadeada por alimentos do que naquela causada por fármacos ou veneno de insetos.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -1229,18 +1229,18 @@
               ],
               "options": [
                 {
-                  "body": "A paciente pode ir ao banheiro acompanhada, pois a posição ortostática aumenta o retorno venoso e ajuda a recuperar a pressão arterial.",
-                  "is_correct": false,
+                  "body": "Deve ser deitada com as pernas elevadas e impedida de levantar-se de forma abrupta, pelo risco de colapso circulatório súbito.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "A deambulação precoce, assim que a pressão arterial normalizar, é recomendada para reduzir o risco de reação bifásica nas horas seguintes.",
+                  "body": "A paciente pode ir ao banheiro acompanhada, pois a posição ortostática aumenta o retorno venoso e ajuda a recuperar a pressão arterial.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "Deve ser deitada com as pernas elevadas e impedida de levantar-se de forma abrupta, pelo risco de colapso circulatório súbito.",
-                  "is_correct": true,
+                  "body": "A deambulação precoce, assim que a pressão arterial normalizar, é recomendada para reduzir o risco de reação bifásica nas horas seguintes.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -1268,23 +1268,23 @@
               ],
               "options": [
                 {
-                  "body": "III, apenas.",
-                  "is_correct": false,
+                  "body": "I e III, apenas.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "I, III e IV, apenas.",
+                  "body": "III, apenas.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "I, II e III, apenas.",
+                  "body": "I, III e IV, apenas.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "I e III, apenas.",
-                  "is_correct": true,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -1312,13 +1312,13 @@
                   "position": 1
                 },
                 {
-                  "body": "O angioedema ligado aos inibidores da ECA decorre sobretudo de bradicinina, costuma surgir sem urticária e responde pouco a anti-histamínicos.",
-                  "is_correct": true,
+                  "body": "O angioedema por inibidor da ECA ocorre apenas nas primeiras semanas de uso, o que permite descartá-lo em quem usa o fármaco há mais de um ano.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "O angioedema por inibidor da ECA ocorre apenas nas primeiras semanas de uso, o que permite descartá-lo em quem usa o fármaco há mais de um ano.",
-                  "is_correct": false,
+                  "body": "O angioedema ligado aos inibidores da ECA decorre sobretudo de bradicinina, costuma surgir sem urticária e responde pouco a anti-histamínicos.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -1429,23 +1429,23 @@
                   "position": 1
                 },
                 {
-                  "body": "I e II, apenas.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "I e III, apenas.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "III, apenas.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "I, II e III.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -1502,23 +1502,23 @@
               ],
               "options": [
                 {
-                  "body": "A infusão contínua de adrenalina deve ser feita em veia periférica sem monitorização cardíaca, já que a instalação do monitor atrasa o início do tratamento na unidade.",
-                  "is_correct": false,
+                  "body": "Indica-se adrenalina em infusão intravenosa contínua, sob monitorização, quando a instabilidade persiste após duas doses intramusculares adequadas e reposição volêmica.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Após duas doses intramusculares sem resposta, a adrenalina deve ser abandonada por ineficácia, e o corticoide em pulsoterapia passa a ser o tratamento principal, a ser mantido até a transferência.",
+                  "body": "A infusão contínua de adrenalina deve ser feita em veia periférica sem monitorização cardíaca, já que a instalação do monitor atrasa o início do tratamento na unidade.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "A anafilaxia refratária é definida pela persistência de urticária após a primeira dose de adrenalina, ainda que o paciente permaneça estável do ponto de vista hemodinâmico e respiratório.",
+                  "body": "Após duas doses intramusculares sem resposta, a adrenalina deve ser abandonada por ineficácia, e o corticoide em pulsoterapia passa a ser o tratamento principal, a ser mantido até a transferência.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Indica-se adrenalina em infusão intravenosa contínua, sob monitorização, quando a instabilidade persiste após duas doses intramusculares adequadas e reposição volêmica.",
-                  "is_correct": true,
+                  "body": "A anafilaxia refratária é definida pela persistência de urticária após a primeira dose de adrenalina, ainda que o paciente permaneça estável do ponto de vista hemodinâmico e respiratório.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -1541,13 +1541,13 @@
               ],
               "options": [
                 {
-                  "body": "I e IV, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "I e IV, apenas.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
@@ -1580,18 +1580,18 @@
               ],
               "options": [
                 {
-                  "body": "A adrenalina intramuscular segue como primeira escolha, com a gestante em decúbito lateral esquerdo e monitorização materna e fetal.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "A prioridade é a interrupção imediata da gestação por cesariana, que reverte o choque ao eliminar a principal causa da instabilidade hemodinâmica.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "A gestante deve ser mantida em decúbito dorsal horizontal estrito, posição que maximiza o débito cardíaco a partir da vigésima semana de gestação.",
                   "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A adrenalina intramuscular segue como primeira escolha, com a gestante em decúbito lateral esquerdo e monitorização materna e fetal.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -1634,18 +1634,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Choque distributivo exige redução absoluta do volume sanguíneo, sendo a hemorragia sua causa fisiopatológica típica.",
-                  "is_correct": false,
+                  "body": "Choque obstrutivo decorre de barreira mecânica ao enchimento cardíaco ou à ejeção, como ocorre no tamponamento ou na embolia pulmonar grave.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Choque hipovolêmico decorre primariamente de falência contrátil do ventrículo esquerdo, mesmo quando o volume circulante está preservado.",
+                  "body": "Choque distributivo exige redução absoluta do volume sanguíneo, sendo a hemorragia sua causa fisiopatológica típica.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Choque obstrutivo decorre de barreira mecânica ao enchimento cardíaco ou à ejeção, como ocorre no tamponamento ou na embolia pulmonar grave.",
-                  "is_correct": true,
+                  "body": "Choque hipovolêmico decorre primariamente de falência contrátil do ventrículo esquerdo, mesmo quando o volume circulante está preservado.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -1668,23 +1668,23 @@
               ],
               "options": [
                 {
-                  "body": "I e IV, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "I, II, III e IV.",
+                  "body": "I e IV, apenas.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "I, III e IV, apenas.",
+                  "body": "I, II, III e IV.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -1722,13 +1722,13 @@
                   "position": 3
                 },
                 {
-                  "body": "Controlar imediatamente a hemorragia externa exsanguinante, incorporando o princípio xABCDE e avançando para controle definitivo da fonte.",
-                  "is_correct": true,
+                  "body": "Aguardar queda acentuada da pressão arterial, já que choque hemorrágico não deve ser tratado enquanto a pressão estiver inicialmente preservada.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Aguardar queda acentuada da pressão arterial, já que choque hemorrágico não deve ser tratado enquanto a pressão estiver inicialmente preservada.",
-                  "is_correct": false,
+                  "body": "Controlar imediatamente a hemorragia externa exsanguinante, incorporando o princípio xABCDE e avançando para controle definitivo da fonte.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -1756,18 +1756,18 @@
                   "position": 2
                 },
                 {
-                  "body": "Dopamina deve ser usada de rotina antes da norepinefrina porque produz menor risco de arritmia em pacientes sépticos.",
-                  "is_correct": false,
+                  "body": "Norepinefrina é o vasopressor de primeira linha no choque séptico.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "Terlipressina deve ser preferida por apresentar benefício de sobrevida superior aos catecolaminérgicos na sepse.",
+                  "body": "Dopamina deve ser usada de rotina antes da norepinefrina porque produz menor risco de arritmia em pacientes sépticos.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Norepinefrina é o vasopressor de primeira linha no choque séptico.",
-                  "is_correct": true,
+                  "body": "Terlipressina deve ser preferida por apresentar benefício de sobrevida superior aos catecolaminérgicos na sepse.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -1790,23 +1790,23 @@
                   "position": 1
                 },
                 {
-                  "body": "I, II, III e IV.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "II e IV, apenas.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "I e II, apenas.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "I, II e III, apenas.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -1902,28 +1902,28 @@
               ],
               "options": [
                 {
-                  "body": "Nunca aguardar imagem se isso atrasar a descompressão de pneumotórax hipertensivo clinicamente evidente; depois, providenciar tratamento definitivo.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "Infundir grandes volumes de cristalóide como tratamento definitivo porque o mecanismo principal é perda intravascular de volume.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "Administrar apenas vasopressor até normalização da pressão e só então avaliar drenagem torácica.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Realizar pericardiocentese imediata porque ausência unilateral de murmúrio vesicular indica tamponamento cardíaco.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "Aguardar radiografia portátil antes da descompressão, mesmo quando a instabilidade e os achados clínicos já sustentam pneumotórax hipertensivo.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Nunca aguardar imagem se isso atrasar a descompressão de pneumotórax hipertensivo clinicamente evidente; depois, providenciar tratamento definitivo.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -1980,13 +1980,13 @@
               ],
               "options": [
                 {
-                  "body": "Terapias avançadas de reperfusão podem ser apropriadas na falência cardiopulmonar, escolhidas conforme gravidade, contraindicações e recursos disponíveis.",
-                  "is_correct": true,
+                  "body": "Embolia pulmonar só causa choque após parada cardíaca; hipotensão persistente com pulso deve ser atribuída a outra etiologia.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "Embolia pulmonar só causa choque após parada cardíaca; hipotensão persistente com pulso deve ser atribuída a outra etiologia.",
-                  "is_correct": false,
+                  "body": "Terapias avançadas de reperfusão podem ser apropriadas na falência cardiopulmonar, escolhidas conforme gravidade, contraindicações e recursos disponíveis.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -2029,18 +2029,18 @@
                   "position": 2
                 },
                 {
-                  "body": "Choque hipovolêmico, porque toda hipotensão em sepse representa redução absoluta do volume sanguíneo.",
-                  "is_correct": false,
+                  "body": "Choque distributivo, com redução inadequada da resistência vascular sistêmica e distribuição anormal do fluxo.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "Choque cardiogênico, cuja característica definidora é vasodilatação sistêmica primária com débito necessariamente alto.",
+                  "body": "Choque hipovolêmico, porque toda hipotensão em sepse representa redução absoluta do volume sanguíneo.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Choque distributivo, com redução inadequada da resistência vascular sistêmica e distribuição anormal do fluxo.",
-                  "is_correct": true,
+                  "body": "Choque cardiogênico, cuja característica definidora é vasodilatação sistêmica primária com débito necessariamente alto.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -2073,13 +2073,13 @@
                   "position": 3
                 },
                 {
-                  "body": "II e IV, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "II e IV, apenas.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -2136,28 +2136,28 @@
               ],
               "options": [
                 {
-                  "body": "Vasoconstrição periférica com aumento da resistência vascular sistêmica para preservar perfusão de órgãos vitais.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "Obstrução mecânica da ejeção do ventrículo direito como resposta fisiológica esperada à desidratação.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "Vasodilatação sistêmica marcada como mecanismo primário, com redução da resistência vascular e pele quente como padrão obrigatório.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Redução reflexa da frequência cardíaca como mecanismo universal para aumentar débito durante perda aguda de volume.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "Aumento das pressões de enchimento cardíaco com congestão pulmonar como consequência necessária da perda de volume.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Vasoconstrição periférica com aumento da resistência vascular sistêmica para preservar perfusão de órgãos vitais.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -2214,18 +2214,18 @@
               ],
               "options": [
                 {
-                  "body": "Escolher vasopressor como tratamento definitivo universal, porque elevar a pressão corrige qualquer causa de hipoperfusão.",
-                  "is_correct": false,
+                  "body": "Tratar ameaças imediatas enquanto se identifica o mecanismo, reavaliando perfusão, congestão, resposta a volume, achados pulmonares e sinais de obstrução.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Usar a pressão arterial como critério principal e manter a mesma hipótese mesmo quando o paciente não responde ao tratamento inicial.",
+                  "body": "Escolher vasopressor como tratamento definitivo universal, porque elevar a pressão corrige qualquer causa de hipoperfusão.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "Tratar ameaças imediatas enquanto se identifica o mecanismo, reavaliando perfusão, congestão, resposta a volume, achados pulmonares e sinais de obstrução.",
-                  "is_correct": true,
+                  "body": "Usar a pressão arterial como critério principal e manter a mesma hipótese mesmo quando o paciente não responde ao tratamento inicial.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -2268,18 +2268,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Obter e interpretar ECG de 12 derivações para STEMI em até 10 minutos e colher troponina cardíaca o mais cedo possível.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "Observar por duas horas antes de qualquer exame quando a pressão arterial e a saturação estiverem preservadas.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Realizar inicialmente ecocardiograma e reservar o ECG para pacientes que apresentem alteração segmentar da contratilidade.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Obter e interpretar ECG de 12 derivações para STEMI em até 10 minutos e colher troponina cardíaca o mais cedo possível.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -2302,23 +2302,23 @@
               ],
               "options": [
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "I e III, apenas.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "I, III e IV, apenas.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "I, II, III e IV.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -2419,28 +2419,28 @@
               ],
               "options": [
                 {
-                  "body": "Substituir o AAS por prasugrel isolado já na chegada como estratégia padrão, sem vincular a escolha ao método de reperfusão.",
-                  "is_correct": false,
+                  "body": "Administrar dose de ataque de AAS de 162–325 mg, mastigada quando possível, apesar do uso crônico prévio.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Adiar o AAS até haver troponina elevada, sob a premissa de que angina instável não se beneficia de antiagregação inicial.",
+                  "body": "Substituir o AAS por prasugrel isolado já na chegada como estratégia padrão, sem vincular a escolha ao método de reperfusão.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "Manter apenas a dose domiciliar, pois qualquer dose adicional de AAS em quem já usa aspirina aumenta mortalidade por sangramento.",
+                  "body": "Adiar o AAS até haver troponina elevada, sob a premissa de que angina instável não se beneficia de antiagregação inicial.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Suspender o AAS até a definição anatômica coronariana, porque antiagregação antes da angiografia impede intervenção percutânea.",
+                  "body": "Manter apenas a dose domiciliar, pois qualquer dose adicional de AAS em quem já usa aspirina aumenta mortalidade por sangramento.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Administrar dose de ataque de AAS de 162–325 mg, mastigada quando possível, apesar do uso crônico prévio.",
-                  "is_correct": true,
+                  "body": "Suspender o AAS até a definição anatômica coronariana, porque antiagregação antes da angiografia impede intervenção percutânea.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -2468,13 +2468,13 @@
                   "position": 2
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "II, III e IV, apenas.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "II, III e IV, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -2502,18 +2502,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Administrar fibrinolítico prontamente e organizar transferência para centro com PCI, pois o atraso previsto à PCI primária supera 120 minutos.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "Administrar fibrinolítico somente após completar 120 minutos no hospital, para comprovar que a transferência realmente atrasou.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Aguardar transferência para PCI sem fibrinólise, porque qualquer angioplastia, mesmo muito tardia, é superior à reperfusão farmacológica precoce.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Administrar fibrinolítico prontamente e organizar transferência para centro com PCI, pois o atraso previsto à PCI primária supera 120 minutos.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -2585,13 +2585,13 @@
                   "position": 2
                 },
                 {
-                  "body": "Fibrinólise não deve ser administrada por depressão isolada de ST, exceto quando o padrão representar suspeita de verdadeiro STEMI posterior.",
-                  "is_correct": true,
+                  "body": "A ausência de supradesnivelamento convencional exclui infarto posterior e torna desnecessárias derivações V7–V9.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "A ausência de supradesnivelamento convencional exclui infarto posterior e torna desnecessárias derivações V7–V9.",
-                  "is_correct": false,
+                  "body": "Fibrinólise não deve ser administrada por depressão isolada de ST, exceto quando o padrão representar suspeita de verdadeiro STEMI posterior.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -2731,23 +2731,23 @@
               ],
               "options": [
                 {
-                  "body": "I, III e IV, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "I e III, apenas.",
+                  "body": "I, III e IV, apenas.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "I, II, III e IV.",
+                  "body": "I e III, apenas.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -2780,18 +2780,18 @@
                   "position": 2
                 },
                 {
-                  "body": "Concentrar a repetição em DII, DIII e aVF com ganho dobrado, sob a premissa de que o infarto posterior se manifesta como supradesnivelamento inferior.",
-                  "is_correct": false,
+                  "body": "Registrar derivações posteriores V7–V9 para investigar infarto posterior quando a suspeita clínica é intermediária ou alta.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "Dispensar novos traçados e aguardar a troponina, assumindo que derivações posteriores não modificariam a estratégia de reperfusão.",
+                  "body": "Concentrar a repetição em DII, DIII e aVF com ganho dobrado, sob a premissa de que o infarto posterior se manifesta como supradesnivelamento inferior.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Registrar derivações posteriores V7–V9 para investigar infarto posterior quando a suspeita clínica é intermediária ou alta.",
-                  "is_correct": true,
+                  "body": "Dispensar novos traçados e aguardar a troponina, assumindo que derivações posteriores não modificariam a estratégia de reperfusão.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -2809,23 +2809,23 @@
               ],
               "options": [
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "I, II, III e IV.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "II e III, apenas.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "I, III e IV, apenas.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -2848,28 +2848,662 @@
               ],
               "options": [
                 {
-                  "body": "Usar analgesia de forma criteriosa sem permitir que opiáceos atrasem ou mascarem a necessidade de revascularização de isquemia persistente.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "Priorizar morfina até ausência total de dor, pois o alívio sintomático demonstra reperfusão miocárdica eficaz mesmo sem intervenção coronariana.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "Evitar revascularização enquanto houver resposta parcial a analgésicos, porque persistência de dor não modifica risco se a troponina estiver estável.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Suspender toda terapia anti-isquêmica até a definição anatômica, já que nitrato e analgésicos alteram a interpretação do ECG.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "Administrar anti-inflamatório não esteroide como primeira opção para evitar efeito dos opiáceos sobre absorção de P2Y12.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Usar analgesia de forma criteriosa sem permitir que opiáceos atrasem ou mascarem a necessidade de revascularização de isquemia persistente.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aula — Emergências Cardiovasculares",
+          "position": 9,
+          "content_markdown": "# Emergências Cardiovasculares\n\n## 1. Escopo do tópico\n\nEste capítulo complementa os módulos específicos de síndrome coronariana aguda, choque e suporte avançado de vida. O foco é reconhecer outras condições cardiovasculares tempo-dependentes que exigem decisão rápida no plantão: **elevação grave da pressão arterial com ou sem dano agudo de órgão-alvo, síndrome aórtica aguda, insuficiência cardíaca aguda com congestão e síndromes inflamatórias miopericárdicas**.\n\nA pergunta central não é apenas “qual é o número da pressão?” ou “a troponina está elevada?”. O raciocínio deve identificar **repercussão aguda, mecanismo e prioridade terapêutica**.\n\n## 2. Pressão arterial muito elevada\n\nA diretriz AHA/ACC de 2025 define hipertensão grave, em adultos não gestantes, como pressão acima de **180/120 mmHg**. Esse valor isolado, porém, não transforma o paciente em emergência hipertensiva.\n\n### Sem dano agudo de órgão-alvo\n\nNa ausência de lesão aguda ou progressiva de órgão-alvo, a recomendação é avaliação clínica e **início, reinício ou intensificação oportuna de tratamento anti-hipertensivo oral**, geralmente em ambiente ambulatorial. Reduzir a pressão de forma brusca com fármaco intravenoso em paciente assintomático e sem dano agudo pode provocar hipoperfusão.\n\n### Com dano agudo de órgão-alvo\n\nQuando a elevação pressórica acompanha lesão aguda ou progressiva, o quadro é uma **emergência hipertensiva**. Entre as apresentações relevantes estão edema pulmonar agudo, encefalopatia hipertensiva, síndrome aórtica aguda, isquemia miocárdica e algumas emergências neurológicas.\n\nA meta e a velocidade da redução variam conforme a síndrome. Por isso, não existe uma única meta imediata aplicável a qualquer paciente com pressão muito alta.\n\n## 3. Síndrome aórtica aguda\n\nDor de início abrupto e forte intensidade no tórax ou dorso, déficit de pulso, diferença importante de pressão entre membros, síncope, déficit neurológico ou novo sopro de insuficiência aórtica aumentam a suspeita de síndrome aórtica aguda. Nenhum desses achados isoladamente é obrigatório.\n\nA diretriz ACC/AHA de doença aórtica recomenda tratamento **anti-impulso** durante a avaliação e organização do tratamento definitivo:\n- pressão sistólica abaixo de **120 mmHg** ou a menor pressão que mantenha perfusão adequada dos órgãos;\n- frequência cardíaca entre **60 e 80 bpm**;\n- **beta-bloqueador intravenoso** como terapia inicial, salvo contraindicação;\n- se a pressão continuar inadequadamente elevada após o beta-bloqueio, acrescentar vasodilatador.\n\nA sequência é importante. Vasodilatação intensa antes de controlar frequência e força de ejeção pode desencadear resposta adrenérgica reflexa e aumentar o estresse sobre a parede aórtica.\n\n### Tipo A\n\nA dissecção aguda **tipo A**, que envolve a aorta ascendente, exige avaliação cirúrgica e **reparo operatório imediato**. Estabilizar pressão e frequência reduz risco durante a preparação, mas não converte o tratamento em estratégia exclusivamente medicamentosa.\n\n### Tipo B\n\nNa dissecção aguda **tipo B não complicada**, terapia médica é a estratégia inicial. Ruptura, malperfusão, extensão progressiva, aumento do diâmetro, dor intratável ou hipertensão não controlada caracterizam complicação e favorecem intervenção. Quando a anatomia permite, tratamento endovascular tem papel importante.\n\n## 4. Insuficiência cardíaca aguda e congestão\n\nPaciente hospitalizado com insuficiência cardíaca e **sobrecarga volêmica significativa** deve receber **diurético de alça intravenoso prontamente**. O objetivo é reduzir sinais e sintomas de congestão, acompanhado por reavaliação de pressão, função renal, eletrólitos e resposta diurética.\n\nQuando a diurese é insuficiente para aliviar congestão, a diretriz considera razoável:\n1. aumentar a dose do diurético de alça intravenoso; ou\n2. acrescentar um segundo diurético.\n\nEm insuficiência cardíaca descompensada **sem hipotensão sistêmica**, nitroglicerina ou nitroprussiato intravenosos são opções adjuvantes ao diurético para alívio da dispneia. Essa recomendação não se aplica automaticamente ao paciente hipotenso ou em choque.\n\nEdema pulmonar agudo associado a hipertensão grave representa dano agudo de órgão-alvo e deve ser reconhecido como emergência cardiovascular.\n\n## 5. Miocardite e pericardite: espectro IMPS\n\nAs diretrizes ESC de 2025 introduziram o termo **Inflammatory Myopericardial Syndrome (IMPS)** para descrever o espectro inflamatório que inclui miocardite, pericardite e formas sobrepostas durante o processo diagnóstico.\n\nA avaliação inicial integra história, exame físico, ECG, biomarcadores, radiografia de tórax e ecocardiografia. A **ressonância magnética cardiovascular (CMR)** é recomendada para diagnóstico não invasivo da reação inflamatória em pacientes com suspeita clínica de miocardite e/ou pericardite.\n\nTroponina elevada demonstra lesão miocárdica, mas não identifica sozinha a causa. Miocardite pode produzir dor torácica, alterações de ECG e elevação de troponina e, por isso, pode imitar síndrome coronariana aguda.\n\nA **biópsia endomiocárdica** conserva papel importante nos casos de miocardite de alto risco, instabilidade hemodinâmica e situações intermediárias selecionadas nas quais a definição histológica e etiológica influencia a terapia.\n\n## 6. Derrame pericárdico e tamponamento\n\nDerrame pericárdico requer avaliação de tamanho, sintomas, causa provável e repercussão hemodinâmica. A presença de **tamponamento cardíaco** muda a prioridade: a compressão do coração por líquido sob pressão limita o enchimento e exige drenagem/pericardiocentese ou abordagem cirúrgica apropriada, conforme a etiologia e o ambiente.\n\nA tríade clínica clássica completa não é requisito para reconhecer tamponamento. Ecocardiografia é peça importante na avaliação, mas um paciente instável deve ser tratado de acordo com a repercussão hemodinâmica.\n\n## 7. Armadilhas de prova\n\n- pressão acima de 180/120 mmHg sem dano agudo não equivale automaticamente a emergência hipertensiva;\n- síndrome aórtica aguda exige controle de frequência e impulso, não apenas “baixar a pressão”;\n- vasodilatador isolado antes do beta-bloqueio na dissecção pode ser uma escolha inadequada;\n- dissecção tipo A não se torna “clínica” porque a pressão melhorou;\n- dissecção tipo B não complicada começa com tratamento médico;\n- congestão por insuficiência cardíaca pede decongestão; grande expansão volêmica indiscriminada pode piorar o quadro;\n- vasodilatação IV na insuficiência cardíaca exige atenção à pressão;\n- troponina elevada não é sinônimo de ruptura de placa;\n- CMR e biópsia têm papéis diferentes na avaliação de miocardite;\n- tamponamento é problema mecânico e não se resolve apenas corrigindo o número da pressão arterial.\n\n## 8. Perfil editorial\n\nA amostra médica da IGEDUC mostrou perfil bimodal: alguns cadernos usam itens diretos e curtos, enquanto outros utilizam preâmbulos longos e sequências de assertivas. Este lote combina pergunta direta, casos e multi-item, sem copiar a redação de provas anteriores.\n\n## 9. Referências\n\n- Jones DW, Ferdinand KC, Taler SJ, et al. 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults.\n- Isselbacher EM, Preventza O, Black JH 3rd, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease.\n- Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure.\n- Schulz-Menger J, Imazio M, et al. 2025 ESC Guidelines for the management of myocarditis and pericarditis.\n",
+          "topic_keys": [
+            "cp-09"
+          ],
+          "questions": [
+            {
+              "statement": "Um adulto não gestante comparece ao serviço com pressão arterial de 188/124 mmHg, confirmada em nova medida com técnica adequada. Ele nega dor, dispneia, alterações neurológicas e outros sintomas, e a avaliação não identifica lesão aguda de órgão-alvo. Qual conduta traduz melhor a diferença entre hipertensão grave e emergência hipertensiva?",
+              "explanation": "Pressão acima de 180/120 mmHg caracteriza hipertensão grave, mas a emergência hipertensiva depende de dano agudo ou progressivo de órgão-alvo. Sem essa repercussão, a diretriz de 2025 orienta avaliação e início, reinício ou intensificação oportuna de tratamento oral. Redução parenteral rápida baseada apenas no número expõe o paciente a hipoperfusão desnecessária.\n\nReferência: Jones DW, Ferdinand KC, Taler SJ, et al. 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults. Circulation. 2025. DOI 10.1161/CIR.0000000000001356.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "Administrar vasodilatador parenteral e liberar o paciente quando a primeira aferição cair, dispensando ajuste do tratamento crônico.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Realizar avaliação clínica e ajustar oportunamente a terapia anti-hipertensiva oral, sem indicar redução intravenosa apenas pelo valor pressórico.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "Internar em UTI e iniciar anti-hipertensivo intravenoso porque pressão acima de 180/120 mmHg define emergência mesmo sem lesão aguda.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Reduzir a pressão para valores normais em poucos minutos para evitar que apareça lesão de órgão-alvo durante a observação.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Suspender qualquer medicamento até obter monitorização ambulatorial de 24 horas, pois medidas muito elevadas no serviço não orientam tratamento.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Mulher de 70 anos chega com pressão arterial de 224/132 mmHg, dispneia intensa, hipoxemia, crepitações difusas e sinais de edema pulmonar agudo. Não há tempo para tratar o episódio como simples descontrole crônico assintomático. Qual elemento é decisivo para classificar a apresentação como emergência hipertensiva?",
+              "explanation": "Emergência hipertensiva é definida pela elevação importante da pressão associada a lesão aguda ou progressiva de órgão-alvo. Edema pulmonar agudo é uma dessas manifestações e muda ambiente, velocidade de tratamento e escolha do fármaco. Idade e número da pressão, isoladamente, não substituem a demonstração de repercussão aguda.\n\nReferência: Jones DW, Ferdinand KC, Taler SJ, et al. 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults. Circulation. 2025. DOI 10.1161/CIR.0000000000001356.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "A associação da elevação grave da pressão com lesão aguda de órgão-alvo, representada pelo edema pulmonar.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A idade acima de 65 anos, independentemente da repercussão respiratória ou cardiovascular identificada no exame.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O valor diastólico acima de 120 mmHg isoladamente, mesmo que todos os exames fossem normais e a paciente estivesse assintomática.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A necessidade de confirmar hipertensão por monitorização ambulatorial antes de reconhecer qualquer complicação da pressão elevada.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A presença de edema periférico crônico, ainda que não existisse deterioração respiratória ou outro dano novo.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Na síndrome aórtica aguda, a equipe busca reduzir o estresse mecânico sobre a parede da aorta enquanto organiza imagem e tratamento definitivo. Analise as proposições.\n\nI. A pressão sistólica deve ser reduzida para menos de 120 mmHg ou para o menor valor que mantenha perfusão adequada de órgãos.\nII. A frequência cardíaca alvo inicial situa-se entre 60 e 80 bpm.\nIII. Beta-bloqueador intravenoso é recomendado como terapia inicial, salvo contraindicação.\nIV. Se a pressão continuar elevada após o beta-bloqueio, um vasodilatador pode ser acrescentado.\n\nAssinale a combinação correta.",
+              "explanation": "As quatro proposições integram a estratégia anti-impulso recomendada para síndrome aórtica aguda. O beta-bloqueio IV reduz frequência e força de ejeção; a pressão é levada abaixo de 120 mmHg ou ao menor nível que preserve perfusão. Persistindo hipertensão após esse controle, o vasodilatador é acrescentado. A sequência evita vasodilatação isolada com resposta reflexa indesejada.\n\nReferência: Isselbacher EM, Preventza O, Black JH 3rd, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease. Circulation. 2022. DOI 10.1161/CIR.0000000000001106.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "II e IV, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um paciente com dissecção aguda envolvendo a aorta ascendente melhora a pressão e a frequência após o tratamento anti-impulso. A equipe questiona se a estabilidade inicial autoriza substituir a estratégia definitiva por observação clínica. Qual conduta é recomendada para a dissecção aguda tipo A?",
+              "explanation": "A dissecção aguda tipo A envolve a aorta ascendente e apresenta alto risco de ruptura, tamponamento, insuficiência aórtica e malperfusão. A diretriz recomenda reparo operatório imediato. Beta-bloqueio e controle pressórico reduzem o estresse aórtico durante a preparação, mas não substituem o tratamento definitivo.\n\nReferência: Isselbacher EM, Preventza O, Black JH 3rd, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease. Circulation. 2022. DOI 10.1161/CIR.0000000000001106.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "Realizar fibrinólise para dissolver o flap íntimo e restabelecer o fluxo antes de discutir cirurgia.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Manter apenas beta-bloqueador durante a internação e reservar cirurgia para recorrência da hipertensão ou da dor.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Adotar tratamento médico prolongado como primeira escolha, estratégia reservada à dissecção tipo A sem malperfusão.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Indicar reparo operatório imediato, mantendo a estabilização hemodinâmica como ponte até a abordagem definitiva.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "Aguardar aumento documentado do diâmetro da aorta em exames seriados para então decidir sobre operação.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "A dissecção aórtica tipo B possui manejo diferente quando o quadro é não complicado ou apresenta sinais de progressão. Analise os itens.\n\nI. Na forma aguda não complicada, a terapia médica é a estratégia inicial.\nII. Ruptura ou malperfusão de órgão ou ramo arterial caracterizam complicação e favorecem intervenção.\nIII. Dor intratável ou hipertensão não controlada também exigem reconsiderar tratamento exclusivamente clínico.\nIV. Toda dissecção tipo B requer cirurgia aberta emergencial, mesmo com sintomas controlados e sem malperfusão.\n\nAssinale a combinação correta.",
+              "explanation": "A dissecção tipo B aguda não complicada é inicialmente tratada com terapia médica e vigilância. Ruptura, malperfusão, extensão progressiva, aumento do diâmetro, dor intratável ou hipertensão não controlada indicam complicação. A necessidade de intervenção é guiada pelo risco e pela anatomia; cirurgia aberta não é regra para todos os casos.\n\nReferência: Isselbacher EM, Preventza O, Black JH 3rd, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease. Circulation. 2022. DOI 10.1161/CIR.0000000000001106.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "II e IV, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I e IV, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Homem de 58 anos apresenta dor torácica súbita de forte intensidade irradiada para o dorso, déficit de pulso em membro superior e pressão de 210/118 mmHg. A equipe suspeita de síndrome aórtica aguda e acelera a confirmação por imagem. Enquanto o diagnóstico e a avaliação especializada avançam, qual sequência farmacológica é mais adequada?",
+              "explanation": "O tratamento anti-impulso começa enquanto a confirmação diagnóstica e a organização da terapia definitiva ocorrem. Beta-bloqueador IV reduz frequência e força de ejeção; vasodilatador é adicionado se a pressão seguir elevada. Vasodilatação isolada pode intensificar a resposta adrenérgica, e fibrinólise é perigosa quando dissecção é uma possibilidade relevante.\n\nReferência: Isselbacher EM, Preventza O, Black JH 3rd, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease. Circulation. 2022. DOI 10.1161/CIR.0000000000001106.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "Iniciar vasodilatador potente isolado e postergar o beta-bloqueio, utilizando a taquicardia reflexa para sustentar o débito.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Iniciar beta-bloqueador intravenoso, salvo contraindicação, e acrescentar vasodilatador se a pressão continuar elevada após o controle do impulso.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "Administrar grande volume de cristaloide para normalizar a pressão antes de controlar frequência e força de ejeção.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Aguardar a tomografia antes de qualquer controle pressórico, apesar da alta suspeita e da hipertensão grave persistente.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Tratar inicialmente como trombose coronariana com fibrinolítico porque dor torácica intensa deve preceder investigação da aorta.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Paciente é hospitalizado por insuficiência cardíaca agudamente descompensada com edema de membros, turgência jugular, crepitações e evidência de sobrecarga volêmica significativa. Não há sinais de choque. Qual intervenção deve ser instituída prontamente para iniciar a estratégia de decongestão?",
+              "explanation": "Na insuficiência cardíaca hospitalizada com sobrecarga volêmica significativa, diurético de alça IV é recomendado prontamente para aliviar congestão. A resposta deve ser acompanhada e a estratégia ajustada. Oxigênio trata hipoxemia quando indicada, não o excesso de volume; expansão indiscriminada pode piorar a congestão.\n\nReferência: Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure. Circulation. 2022. DOI 10.1161/CIR.0000000000001063.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "Usar oxigênio como tratamento isolado da congestão, independentemente da saturação e do excesso de volume demonstrado.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Administrar diurético de alça intravenoso e reavaliar a resposta clínica, a diurese, a função renal e os eletrólitos.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "Suspender todos os diuréticos até a creatinina retornar ao basal, mesmo diante de congestão clínica importante.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Iniciar trombólise porque edema pulmonar em insuficiência cardíaca indica oclusão coronariana até prova em contrário.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Expandir volume com solução salina até desaparecer a turgência jugular, interpretando a congestão como marcador de hipovolemia.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Após a primeira estratégia com diurético de alça intravenoso, um paciente permanece muito congesto e apresenta diurese insuficiente para aliviar sinais e sintomas. Pressão, eletrólitos e função renal estão sendo monitorados. Qual ajuste terapêutico é considerado razoável antes de concluir que a decongestão farmacológica falhou?",
+              "explanation": "Quando a diurese é insuficiente para resolver congestão, a diretriz considera razoável intensificar o diurético de alça IV ou adicionar um segundo diurético. A decisão exige monitorização de pressão, função renal e eletrólitos. Resposta subótima isolada não impõe diálise nem vasopressor.\n\nReferência: Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure. Circulation. 2022. DOI 10.1161/CIR.0000000000001063.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "Indicar terapia renal substitutiva imediatamente em toda resposta diurética insuficiente, mesmo sem outra indicação dialítica.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Manter indefinidamente a mesma dose inicial, pois intensificar diuréticos durante a internação aumenta rehospitalização por definição.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Aumentar a dose do diurético de alça intravenoso ou associar um segundo diurético, acompanhando resposta e segurança.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Suspender a decongestão e iniciar grande expansão com cristaloide para elevar a pressão de filtração em qualquer resposta subótima.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Acrescentar dois vasopressores com pressão arterial normal para aumentar a diurese pela elevação da resistência vascular.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Paciente com insuficiência cardíaca descompensada continua congesto e dispneico após início da decongestão. A pressão arterial permanece adequada e não há sinais de choque. A equipe considera vasodilatação intravenosa para alívio sintomático adicional. Qual uso está de acordo com a diretriz AHA/ACC/HFSA?",
+              "explanation": "Nitroglicerina ou nitroprussiato IV são opções adjuvantes em insuficiência cardíaca descompensada quando a pressão permite, especialmente para aliviar dispneia. Eles não substituem a terapia de decongestão e não devem ser aplicados automaticamente no paciente hipotenso, no qual a vasodilatação pode agravar perfusão.\n\nReferência: Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure. Circulation. 2022. DOI 10.1161/CIR.0000000000001063.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "Usar nitroglicerina ou nitroprussiato intravenoso como adjuvante ao diurético para aliviar dispneia quando não há hipotensão sistêmica.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "Evitar nitroglicerina na congestão pulmonar porque o fármaco eleva a pré-carga e aumenta a pressão capilar pulmonar.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Usar vasodilatador intravenoso em todo paciente congesto mesmo com hipotensão, porque a redução de pós-carga corrige qualquer hipoperfusão.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Substituir o diurético por nitroprussiato, considerando que vasodilatação remove diretamente o excesso corporal de sódio e água.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Reservar vasodilatação para o período após a alta, sem papel no alívio de dispneia durante a hospitalização.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "A elevação grave da pressão arterial exige procurar repercussão aguda antes de definir ambiente e via terapêutica. Analise as proposições.\n\nI. Edema pulmonar agudo associado a hipertensão grave é exemplo de lesão aguda de órgão-alvo.\nII. Encefalopatia hipertensiva também representa dano agudo de órgão-alvo.\nIII. Pressão acima de 180/120 mmHg sem dano agudo demonstrado exige infusão anti-hipertensiva em UTI.\nIV. Síndrome aórtica aguda possui metas e sequência de redução próprias, definidas pelo mecanismo da doença.\n\nAssinale a combinação correta.",
+              "explanation": "Edema pulmonar e encefalopatia são exemplos de lesão aguda associada à pressão elevada. Síndrome aórtica demanda terapia anti-impulso específica. O item incorreto é o que transforma hipertensão grave sem lesão aguda de órgão-alvo em indicação automática de UTI e fármaco intravenoso.\n\nReferência: Jones DW, Ferdinand KC, Taler SJ, et al. 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults. Circulation. 2025. DOI 10.1161/CIR.0000000000001356. Isselbacher EM, Preventza O, Black JH 3rd, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease. Circulation. 2022. DOI 10.1161/CIR.0000000000001106.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "I e III, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Na investigação de paciente com suspeita clínica de síndrome miopericárdica inflamatória, a equipe pretende utilizar o método não invasivo que ganhou papel central nas diretrizes ESC de 2025 para demonstrar envolvimento inflamatório do miocárdio e/ou pericárdio. Qual exame ocupa esse papel?",
+              "explanation": "A CMR é recomendada na suspeita clínica de miocardite e/ou pericardite para diagnóstico não invasivo da reação inflamatória. Ela complementa a avaliação inicial e não elimina o papel de ECG, biomarcadores, ecocardiografia ou biópsia em apresentações selecionadas.\n\nReferência: Schulz-Menger J, Imazio M, et al. 2025 ESC Guidelines for the management of myocarditis and pericarditis. Eur Heart J. 2025. DOI 10.1093/eurheartj/ehaf192.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "Doppler de carótidas, método utilizado para identificar edema e realce tardio do miocárdio.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Radiografia simples de tórax, utilizada para definir o histótipo da inflamação miocárdica e substituir a biópsia.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Ultrassonografia abdominal, escolhida para detectar inflamação cardíaca pela variação do fluxo portal.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Ressonância magnética cardiovascular, integrada aos achados clínicos, eletrocardiográficos, laboratoriais e ecocardiográficos.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "Teste ergométrico máximo durante a fase aguda, empregado para demonstrar inflamação pela resposta cronotrópica.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "As diretrizes ESC de 2025 organizam miocardite e pericardite dentro do espectro denominado síndrome miopericárdica inflamatória. Analise os itens.\n\nI. A avaliação inicial inclui história, exame físico, ECG, biomarcadores e ecocardiografia.\nII. Ressonância magnética cardiovascular é recomendada para confirmar de forma não invasiva envolvimento inflamatório em suspeita clínica apropriada.\nIII. Troponina elevada isoladamente define a etiologia como miocardite e dispensa avaliação por imagem.\nIV. Biópsia endomiocárdica conserva papel em miocardite de alto risco ou situações selecionadas em que o diagnóstico histológico modifica tratamento.\n\nAssinale a combinação correta.",
+              "explanation": "O diagnóstico de miocardite/pericardite é integrado. CMR demonstra inflamação de forma não invasiva em pacientes apropriados; troponina documenta lesão miocárdica, mas não estabelece sozinha a causa. Biópsia endomiocárdica continua relevante em apresentações de alto risco e quando identificar o subtipo influencia a terapia.\n\nReferência: Schulz-Menger J, Imazio M, et al. 2025 ESC Guidelines for the management of myocarditis and pericarditis. Eur Heart J. 2025. DOI 10.1093/eurheartj/ehaf192.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Paciente com derrame pericárdico apresenta hipotensão progressiva, turgência jugular e achados ecocardiográficos compatíveis com tamponamento. A equipe discute observação, anti-inflamatório, vasopressor e drenagem. Qual prioridade trata diretamente o mecanismo responsável pela deterioração hemodinâmica?",
+              "explanation": "Tamponamento é uma emergência mecânica: o líquido sob pressão compromete enchimento cardíaco. Quando há repercussão hemodinâmica, drenagem/pericardiocentese ou abordagem cirúrgica conforme a etiologia trata o mecanismo. Medidas de suporte podem ser necessárias, mas não substituem a remoção da compressão.\n\nReferência: Schulz-Menger J, Imazio M, et al. 2025 ESC Guidelines for the management of myocarditis and pericarditis. Eur Heart J. 2025. DOI 10.1093/eurheartj/ehaf192.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "Utilizar diurético em dose alta para reduzir a pressão intrapericárdica sem necessidade de remover o líquido acumulado.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Administrar trombolítico para fluidificar o conteúdo pericárdico e facilitar sua reabsorção espontânea.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Manter apenas observação ambulatorial porque derrames pericárdicos devem ser acompanhados por imagem antes de qualquer intervenção.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Reduzir a pós-carga com vasodilatador até normalizar a pressão, dispensando drenagem enquanto houver resposta transitória.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Realizar drenagem pericárdica ou pericardiocentese apropriada, associada à investigação etiológica e ao suporte necessário.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um paciente com dor torácica e elevação de troponina apresenta coronárias sem obstrução relevante. Há história viral recente, alterações de ECG inespecíficas e suspeita de miocardite. Qual raciocínio evita concluir que todo biomarcador elevado represente ruptura de placa coronariana?",
+              "explanation": "Troponina indica lesão de cardiomiócitos, não o mecanismo específico. Miocardite pode causar dor, alterações de ECG e elevação do biomarcador. O diagnóstico etiológico exige integração com clínica e imagem; CMR tem papel central quando há suspeita de processo inflamatório.\n\nReferência: Schulz-Menger J, Imazio M, et al. 2025 ESC Guidelines for the management of myocarditis and pericarditis. Eur Heart J. 2025. DOI 10.1093/eurheartj/ehaf192.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "Descartar miocardite quando há dor torácica, porque inflamação miocárdica se manifesta apenas por insuficiência cardíaca.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Interpretar a troponina como evidência de lesão miocárdica e integrar clínica, ECG, ecocardiografia e CMR para definir a etiologia.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "Usar radiografia de tórax normal para excluir inflamação do miocárdio e dispensar a avaliação cardiovascular adicional.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Administrar fibrinolítico com base na troponina antes de avaliar se existe evidência eletrocardiográfica ou anatômica de oclusão.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Considerar a troponina específica de aterotrombose e encerrar a investigação após o primeiro valor acima do limite de referência.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um plantonista revisa quatro emergências que podem compartilhar dor, dispneia, hipotensão ou pressão muito elevada. A decisão correta depende de reconhecer o mecanismo predominante. Analise as proposições.\n\nI. Na dissecção aguda tipo A, melhora transitória da pressão não elimina a necessidade de reparo operatório imediato.\nII. Na insuficiência cardíaca com sobrecarga volêmica significativa, diurético de alça IV integra a decongestão inicial.\nIII. Hipertensão grave sem lesão aguda de órgão-alvo exige terapia intravenosa imediata para normalizar a pressão.\nIV. Tamponamento com repercussão hemodinâmica exige abordagem de drenagem, e não apenas correção farmacológica da pressão.\n\nAssinale a combinação correta.",
+              "explanation": "Dissecção tipo A permanece indicação operatória após estabilização inicial; insuficiência cardíaca congesta exige decongestão; tamponamento instável requer correção mecânica. A proposição incorreta é a que usa o número pressórico, sem dano agudo, para justificar terapia intravenosa imediata.\n\nReferência: Isselbacher EM, Preventza O, Black JH 3rd, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease. Circulation. 2022. DOI 10.1161/CIR.0000000000001106. Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure. Circulation. 2022. DOI 10.1161/CIR.0000000000001063. Jones DW, Ferdinand KC, Taler SJ, et al. 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults. Circulation. 2025. DOI 10.1161/CIR.0000000000001356. Schulz-Menger J, Imazio M, et al. 2025 ESC Guidelines for the management of myocarditis and pericarditis. Eur Heart J. 2025. DOI 10.1093/eurheartj/ehaf192.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "I e III, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Paciente com insuficiência cardíaca aguda apresenta congestão pulmonar e dispneia, porém a pressão é de 82/54 mmHg e existem sinais de hipoperfusão. Um profissional propõe nitroprussiato intravenoso apenas porque vasodilatadores aliviam dispneia em alguns pacientes descompensados. Qual detalhe modifica decisivamente essa recomendação?",
+              "explanation": "Vasodilatação IV pode aliviar dispneia em insuficiência cardíaca descompensada quando não há hipotensão sistêmica. Com pressão de 82/54 mmHg e hipoperfusão, nitroprussiato pode agravar a instabilidade. O quadro precisa ser reavaliado para mecanismo de baixo débito e tratado segundo a hemodinâmica.\n\nReferência: Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure. Circulation. 2022. DOI 10.1161/CIR.0000000000001063.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-09"
+              ],
+              "options": [
+                {
+                  "body": "Hipotensão com congestão determina grande expansão volêmica antes de avaliar falência de bomba ou choque cardiogênico.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A pressão arterial não interfere na escolha de vasodilatador quando há edema pulmonar documentado por exame de imagem.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Nitroprussiato funciona como diurético de alça e substitui a abordagem de perfusão quando a pressão está reduzida.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A presença de congestão torna vasodilatação mandatória mesmo com hipotensão, porque redução de pós-carga corrige qualquer forma de hipoperfusão.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A recomendação de vasodilatação IV como adjuvante pressupõe ausência de hipotensão sistêmica; a pressão baixa exige reavaliação e outra estratégia hemodinâmica.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -2897,23 +3531,23 @@
               ],
               "options": [
                 {
-                  "body": "Frequência de 100 a 120 compressões por minuto, sem limite superior de profundidade, priorizando sempre a compressão mais forte possível.",
-                  "is_correct": false,
+                  "body": "Frequência de 100 a 120 compressões por minuto e profundidade de ao menos 5 cm, sem exceder 6 cm no adulto.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Frequência de 80 a 100 compressões por minuto e profundidade de ao menos 3 cm, para evitar fratura de costelas.",
+                  "body": "Frequência de 100 a 120 compressões por minuto, sem limite superior de profundidade, priorizando sempre a compressão mais forte possível.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "Frequência fixa em 100 compressões por minuto, com profundidade ajustada ao peso estimado do paciente.",
+                  "body": "Frequência de 80 a 100 compressões por minuto e profundidade de ao menos 3 cm, para evitar fratura de costelas.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Frequência de 100 a 120 compressões por minuto e profundidade de ao menos 5 cm, sem exceder 6 cm no adulto.",
-                  "is_correct": true,
+                  "body": "Frequência fixa em 100 compressões por minuto, com profundidade ajustada ao peso estimado do paciente.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -2936,23 +3570,23 @@
               ],
               "options": [
                 {
-                  "body": "As compressões só devem ser retomadas após a administração de adrenalina, que deve preceder qualquer nova compressão.",
-                  "is_correct": false,
+                  "body": "As compressões devem ser retomadas imediatamente após o choque, sem checar pulso ou ritmo naquele momento.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "A equipe deve aguardar um minuto de observação clínica para verificar sinais de retorno da circulação espontânea.",
+                  "body": "As compressões só devem ser retomadas após a administração de adrenalina, que deve preceder qualquer nova compressão.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "O ritmo deve ser reavaliado no monitor antes de qualquer nova ação, e as compressões só recomeçam se persistir fibrilação ventricular.",
+                  "body": "A equipe deve aguardar um minuto de observação clínica para verificar sinais de retorno da circulação espontânea.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "As compressões devem ser retomadas imediatamente após o choque, sem checar pulso ou ritmo naquele momento.",
-                  "is_correct": true,
+                  "body": "O ritmo deve ser reavaliado no monitor antes de qualquer nova ação, e as compressões só recomeçam se persistir fibrilação ventricular.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -2980,23 +3614,23 @@
                   "position": 1
                 },
                 {
-                  "body": "II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I e III, apenas.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "I, II e III.",
+                  "body": "II e III, apenas.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "I e II, apenas.",
+                  "body": "I, II e III.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "I e III, apenas.",
-                  "is_correct": true,
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -3053,23 +3687,23 @@
               ],
               "options": [
                 {
-                  "body": "Somente fibrilação ventricular e taquicardia ventricular sem pulso são chocáveis; assistolia e atividade elétrica sem pulso nunca são chocadas.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "Deve-se desfibrilar imediatamente, pois qualquer ritmo organizado no monitor indica fibrilação ventricular fina não reconhecida.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "A adrenalina só deve ser administrada após o segundo ciclo de compressões sem sucesso, como nos ritmos chocáveis.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "A prioridade é a via aérea avançada antes de qualquer outra medida, interrompendo as compressões até a intubação estar concluída.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Somente fibrilação ventricular e taquicardia ventricular sem pulso são chocáveis; assistolia e atividade elétrica sem pulso nunca são chocadas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -3102,13 +3736,13 @@
                   "position": 2
                 },
                 {
-                  "body": "Mantém-se a relação de 30 compressões para 2 ventilações, mesmo após a via aérea avançada estar posicionada.",
-                  "is_correct": false,
+                  "body": "Uma ventilação a cada 6 segundos, de forma assíncrona com as compressões torácicas contínuas, que não devem parar.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "Uma ventilação a cada 6 segundos, de forma assíncrona com as compressões torácicas contínuas, que não devem parar.",
-                  "is_correct": true,
+                  "body": "Mantém-se a relação de 30 compressões para 2 ventilações, mesmo após a via aérea avançada estar posicionada.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -3146,13 +3780,13 @@
                   "position": 3
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "I, II, III e IV.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -3185,13 +3819,13 @@
                   "position": 3
                 },
                 {
-                  "body": "Inclinação lateral do corpo inteiro da paciente a 30 graus, técnica preferida ao deslocamento manual do útero.",
-                  "is_correct": false,
+                  "body": "Manter compressões de alta qualidade e realizar deslocamento uterino manual para a esquerda durante a reanimação.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
-                  "body": "Manter compressões de alta qualidade e realizar deslocamento uterino manual para a esquerda durante a reanimação.",
-                  "is_correct": true,
+                  "body": "Inclinação lateral do corpo inteiro da paciente a 30 graus, técnica preferida ao deslocamento manual do útero.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -3209,23 +3843,23 @@
               ],
               "options": [
                 {
-                  "body": "A checagem deve ser sequencial: primeiro a respiração por até 10 segundos e, só depois, o pulso por mais 10 segundos.",
-                  "is_correct": false,
+                  "body": "Respiração e pulso central devem ser avaliados simultaneamente por no máximo 10 segundos; na dúvida sobre pulso, inicia-se a RCP.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Não havendo certeza sobre a presença de pulso, deve-se aguardar a chegada do monitor cardíaco antes de iniciar compressões.",
+                  "body": "A checagem deve ser sequencial: primeiro a respiração por até 10 segundos e, só depois, o pulso por mais 10 segundos.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "A respiração agônica (gasping) indica respiração normal presente, afastando a hipótese de parada cardiorrespiratória.",
+                  "body": "Não havendo certeza sobre a presença de pulso, deve-se aguardar a chegada do monitor cardíaco antes de iniciar compressões.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Respiração e pulso central devem ser avaliados simultaneamente por no máximo 10 segundos; na dúvida sobre pulso, inicia-se a RCP.",
-                  "is_correct": true,
+                  "body": "A respiração agônica (gasping) indica respiração normal presente, afastando a hipótese de parada cardiorrespiratória.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -3253,23 +3887,23 @@
                   "position": 1
                 },
                 {
-                  "body": "A relação recomendada é de 30 compressões para 2 ventilações enquanto não houver via aérea avançada.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "A relação recomendada é de 15 compressões para 2 ventilações, igual à usada em crianças com dois socorristas.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "A relação recomendada é de 5 compressões para 1 ventilação, independentemente do número de socorristas.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "A relação recomendada é de 30 compressões para 1 ventilação, para reduzir o tempo sem compressão torácica.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A relação recomendada é de 30 compressões para 2 ventilações enquanto não houver via aérea avançada.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -3287,18 +3921,18 @@
               ],
               "options": [
                 {
-                  "body": "O achado indica falha na compressão torácica, que deve ser imediatamente intensificada em frequência e profundidade.",
-                  "is_correct": false,
+                  "body": "A elevação abrupta e sustentada do CO2 expirado sugere retorno de circulação espontânea, e a equipe deve checar o pulso.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "O achado não tem relevância clínica durante a reanimação e não deve alterar a conduta da equipe.",
+                  "body": "O achado indica falha na compressão torácica, que deve ser imediatamente intensificada em frequência e profundidade.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "A elevação abrupta e sustentada do CO2 expirado sugere retorno de circulação espontânea, e a equipe deve checar o pulso.",
-                  "is_correct": true,
+                  "body": "O achado não tem relevância clínica durante a reanimação e não deve alterar a conduta da equipe.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -3365,13 +3999,13 @@
               ],
               "options": [
                 {
-                  "body": "Tenta-se primeiro acesso intravenoso; se ele falhar ou não for viável, o acesso intraósseo é alternativa razoável.",
-                  "is_correct": true,
+                  "body": "Deve-se manter a fração inspirada de oxigênio em cem por cento por pelo menos vinte e quatro horas após o retorno, independentemente da saturação periférica obtida.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "Deve-se manter a fração inspirada de oxigênio em cem por cento por pelo menos vinte e quatro horas após o retorno, independentemente da saturação periférica obtida.",
-                  "is_correct": false,
+                  "body": "Tenta-se primeiro acesso intravenoso; se ele falhar ou não for viável, o acesso intraósseo é alternativa razoável.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -3414,18 +4048,18 @@
                   "position": 2
                 },
                 {
-                  "body": "Após medida confiável, titular oxigênio, corrigir hipotensão e aplicar controle protocolizado de temperatura se não houver resposta a comandos.",
-                  "is_correct": true,
-                  "position": 3
-                },
-                {
                   "body": "Deve-se manter a fração inspirada de oxigênio em 100% por pelo menos 24 horas, independentemente da saturação obtida.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "A prioridade imediata é extubar o paciente assim que possível, para permitir avaliação neurológica precoce.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Após medida confiável, titular oxigênio, corrigir hipotensão e aplicar controle protocolizado de temperatura se não houver resposta a comandos.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -3458,13 +4092,13 @@
                   "position": 3
                 },
                 {
-                  "body": "A RCP pode não ser iniciada com sinais inequívocos de morte irreversível ou ordem de não reanimar conhecida.",
-                  "is_correct": true,
+                  "body": "A RCP deve ser iniciada e mantida por, no mínimo, trinta minutos antes que qualquer decisão de não iniciar seja considerada.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "A RCP deve ser iniciada e mantida por, no mínimo, trinta minutos antes que qualquer decisão de não iniciar seja considerada.",
-                  "is_correct": false,
+                  "body": "A RCP pode não ser iniciada com sinais inequívocos de morte irreversível ou ordem de não reanimar conhecida.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -3492,18 +4126,18 @@
                   "position": 2
                 },
                 {
-                  "body": "Deve-se usar 360 J apenas em desfibriladores monofásicos, e nunca em aparelhos bifásicos, que não comportam essa carga.",
-                  "is_correct": false,
+                  "body": "Deve-se usar a energia máxima disponível no desfibrilador, quando a dose específica do fabricante é desconhecida.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "Deve-se aguardar a leitura do manual do fabricante antes de aplicar qualquer choque, mesmo que isso atrase o atendimento.",
+                  "body": "Deve-se usar 360 J apenas em desfibriladores monofásicos, e nunca em aparelhos bifásicos, que não comportam essa carga.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Deve-se usar a energia máxima disponível no desfibrilador, quando a dose específica do fabricante é desconhecida.",
-                  "is_correct": true,
+                  "body": "Deve-se aguardar a leitura do manual do fabricante antes de aplicar qualquer choque, mesmo que isso atrase o atendimento.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -3536,18 +4170,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Colher hemoculturas sem atrasar o antimicrobiano, iniciá-lo na primeira hora e infundir cristaloide, com vasopressor se a PAM seguir abaixo de 65 mmHg.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "Iniciar dobutamina como fármaco vasoativo de primeira linha, já que as extremidades frias indicam disfunção miocárdica predominante no quadro.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Aguardar o resultado das hemoculturas para escolher o antimicrobiano, mantendo hidratação venosa de manutenção até a transferência para a UTI de referência.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Colher hemoculturas sem atrasar o antimicrobiano, iniciá-lo na primeira hora e infundir cristaloide, com vasopressor se a PAM seguir abaixo de 65 mmHg.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -3570,13 +4204,13 @@
               ],
               "options": [
                 {
-                  "body": "Sepse é disfunção orgânica ameaçadora à vida causada por resposta desregulada do hospedeiro à infecção.",
-                  "is_correct": true,
+                  "body": "Sepse é a presença de infecção associada a pelo menos dois critérios da síndrome da resposta inflamatória sistêmica.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "Sepse é a presença de infecção associada a pelo menos dois critérios da síndrome da resposta inflamatória sistêmica.",
-                  "is_correct": false,
+                  "body": "Sepse é disfunção orgânica ameaçadora à vida causada por resposta desregulada do hospedeiro à infecção.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -3614,23 +4248,23 @@
                   "position": 1
                 },
                 {
-                  "body": "I e II, apenas.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "I, II e III.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "II e III, apenas.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "I e III, apenas.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -3658,13 +4292,13 @@
                   "position": 2
                 },
                 {
-                  "body": "O qSOFA positivo é o critério diagnóstico de sepse no Sepsis-3 e substitui a avaliação do escore SOFA.",
-                  "is_correct": false,
+                  "body": "O qSOFA não deve ser usado isoladamente na triagem, pois é menos sensível que SIRS, NEWS ou MEWS.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "O qSOFA não deve ser usado isoladamente na triagem, pois é menos sensível que SIRS, NEWS ou MEWS.",
-                  "is_correct": true,
+                  "body": "O qSOFA positivo é o critério diagnóstico de sepse no Sepsis-3 e substitui a avaliação do escore SOFA.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -3692,13 +4326,13 @@
                   "position": 1
                 },
                 {
-                  "body": "Iniciar noradrenalina pelo acesso periférico calibroso e proximal, sem esperar o cateter central, vigiando o sítio de infusão.",
-                  "is_correct": true,
+                  "body": "Manter apenas infusão de cristaloide até completar 6 litros, reservando qualquer vasopressor para depois desse volume.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "Manter apenas infusão de cristaloide até completar 6 litros, reservando qualquer vasopressor para depois desse volume.",
-                  "is_correct": false,
+                  "body": "Iniciar noradrenalina pelo acesso periférico calibroso e proximal, sem esperar o cateter central, vigiando o sítio de infusão.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -3731,13 +4365,13 @@
                   "position": 1
                 },
                 {
-                  "body": "A meta inicial é pressão arterial média de 65 mmHg, preferida a metas mais elevadas.",
-                  "is_correct": true,
+                  "body": "A meta é pressão sistólica de 140 mmHg, para compensar a vasodilatação provocada pelos mediadores inflamatórios.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "A meta é pressão sistólica de 140 mmHg, para compensar a vasodilatação provocada pelos mediadores inflamatórios.",
-                  "is_correct": false,
+                  "body": "A meta inicial é pressão arterial média de 65 mmHg, preferida a metas mais elevadas.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -3804,18 +4438,18 @@
               ],
               "options": [
                 {
-                  "body": "II, III e IV, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "I, II, III e IV.",
+                  "body": "II, III e IV, apenas.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -3843,28 +4477,28 @@
               ],
               "options": [
                 {
-                  "body": "Com sepse só possível e sem choque, avalia-se rápido e inicia-se o antimicrobiano em até três horas, se a suspeita persistir.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "A ausência de hipotensão exclui sepse, e o paciente pode ser liberado sem antimicrobiano até o resultado da urocultura.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "O corticoide deve ser prescrito já na admissão para impedir a progressão da infecção urinária para choque séptico.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "O lactato normal exclui sepse em qualquer situação, dispensando reavaliação clínica nas horas seguintes.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "A noradrenalina deve ser iniciada de forma preventiva, pois a taquicardia antecede o choque na maioria dos casos.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Com sepse só possível e sem choque, avalia-se rápido e inicia-se o antimicrobiano em até três horas, se a suspeita persistir.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -3882,18 +4516,18 @@
               ],
               "options": [
                 {
-                  "body": "Um lactato dentro da normalidade exclui sepse e dispensa a coleta de culturas e o início do antimicrobiano.",
-                  "is_correct": false,
+                  "body": "Deve ser medido na suspeita de sepse e repetido quando elevado, com sua redução usada para guiar a reanimação.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Lactato elevado indica bicarbonato de sódio para corrigir a acidose antes de qualquer reposição volêmica.",
+                  "body": "Um lactato dentro da normalidade exclui sepse e dispensa a coleta de culturas e o início do antimicrobiano.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "Deve ser medido na suspeita de sepse e repetido quando elevado, com sua redução usada para guiar a reanimação.",
-                  "is_correct": true,
+                  "body": "Lactato elevado indica bicarbonato de sódio para corrigir a acidose antes de qualquer reposição volêmica.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -3936,13 +4570,13 @@
                   "position": 3
                 },
                 {
-                  "body": "O tempo de enchimento capilar serve como complemento de outras medidas de perfusão na condução da reanimação.",
-                  "is_correct": true,
+                  "body": "O tempo de enchimento capilar substitui o lactato e dispensa reavaliar pressão arterial, diurese e estado mental.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "O tempo de enchimento capilar substitui o lactato e dispensa reavaliar pressão arterial, diurese e estado mental.",
-                  "is_correct": false,
+                  "body": "O tempo de enchimento capilar serve como complemento de outras medidas de perfusão na condução da reanimação.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -3960,18 +4594,18 @@
               ],
               "options": [
                 {
-                  "body": "Sugere-se hidrocortisona intravenosa, em geral 200 mg por dia, no choque com necessidade persistente de vasopressor.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "O corticoide deve ser prescrito a todo paciente com sepse, com ou sem choque, logo na admissão ao pronto atendimento.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "A dexametasona deve ser dada antes do antimicrobiano, para evitar insuficiência adrenal durante a indução anestésica.",
                   "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Sugere-se hidrocortisona intravenosa, em geral 200 mg por dia, no choque com necessidade persistente de vasopressor.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -4004,23 +4638,23 @@
                   "position": 1
                 },
                 {
-                  "body": "O controle do foco só deve ser feito após 72 horas de antimicrobiano, quando o paciente estiver estável e sem vasopressor.",
-                  "is_correct": false,
+                  "body": "Foco passível de controle, como abscesso ou cateter infectado, deve ser abordado assim que viável clínica e logisticamente.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "O controle cirúrgico do foco é contraindicado no choque séptico, devendo aguardar a suspensão completa do vasopressor.",
+                  "body": "O controle do foco só deve ser feito após 72 horas de antimicrobiano, quando o paciente estiver estável e sem vasopressor.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "O antimicrobiano de amplo espectro dispensa a drenagem de abscessos, que só se indica em caso de falha terapêutica.",
+                  "body": "O controle cirúrgico do foco é contraindicado no choque séptico, devendo aguardar a suspensão completa do vasopressor.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Foco passível de controle, como abscesso ou cateter infectado, deve ser abordado assim que viável clínica e logisticamente.",
-                  "is_correct": true,
+                  "body": "O antimicrobiano de amplo espectro dispensa a drenagem de abscessos, que só se indica em caso de falha terapêutica.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -4043,18 +4677,18 @@
                   "position": 1
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "III e IV, apenas.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "II, III e IV, apenas.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -4116,28 +4750,28 @@
               ],
               "options": [
                 {
-                  "body": "Evitar cristaloide e usar hidroxietilamido na dose de 30 mL/kg, por ter maior efeito de expansão plasmática.",
-                  "is_correct": false,
+                  "body": "Infundir cerca de 2.100 mL de cristaloide nas primeiras três horas, reavaliando a resposta e os sinais de congestão.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Restringir o volume a 10 mL/kg pela idade do paciente, iniciando dobutamina para corrigir a hipotensão.",
+                  "body": "Evitar cristaloide e usar hidroxietilamido na dose de 30 mL/kg, por ter maior efeito de expansão plasmática.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "Infundir 6 litros de cristaloide na primeira hora, antes de qualquer reavaliação, para normalizar logo o lactato.",
+                  "body": "Restringir o volume a 10 mL/kg pela idade do paciente, iniciando dobutamina para corrigir a hipotensão.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Infundir 500 mL de cristaloide e aguardar seis horas antes de reavaliar a necessidade de mais volume ou de vasopressor.",
+                  "body": "Infundir 6 litros de cristaloide na primeira hora, antes de qualquer reavaliação, para normalizar logo o lactato.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Infundir cerca de 2.100 mL de cristaloide nas primeiras três horas, reavaliando a resposta e os sinais de congestão.",
-                  "is_correct": true,
+                  "body": "Infundir 500 mL de cristaloide e aguardar seis horas antes de reavaliar a necessidade de mais volume ou de vasopressor.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -4204,13 +4838,13 @@
               ],
               "options": [
                 {
-                  "body": "Empregar manobra vagal e considerar adenosina para tratamento agudo do ritmo regular de complexo estreito.",
-                  "is_correct": true,
+                  "body": "Reservar adenosina exclusivamente para fibrilação atrial, usando-a para obter controle sustentado da resposta ventricular.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "Reservar adenosina exclusivamente para fibrilação atrial, usando-a para obter controle sustentado da resposta ventricular.",
-                  "is_correct": false,
+                  "body": "Empregar manobra vagal e considerar adenosina para tratamento agudo do ritmo regular de complexo estreito.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -4248,18 +4882,18 @@
                   "position": 1
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "I e III, apenas.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "II, III e IV, apenas.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -4370,13 +5004,13 @@
                   "position": 2
                 },
                 {
-                  "body": "Utilizar, em paciente selecionado, diltiazem ou verapamil IV, ou um bloqueador beta IV, observando contraindicações clínicas.",
-                  "is_correct": true,
+                  "body": "Realizar desfibrilação não sincronizada para controle de frequência sempre que a resposta ventricular superar 100 batimentos por minuto.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Realizar desfibrilação não sincronizada para controle de frequência sempre que a resposta ventricular superar 100 batimentos por minuto.",
-                  "is_correct": false,
+                  "body": "Utilizar, em paciente selecionado, diltiazem ou verapamil IV, ou um bloqueador beta IV, observando contraindicações clínicas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -4414,13 +5048,13 @@
                   "position": 3
                 },
                 {
-                  "body": "II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -4448,18 +5082,18 @@
                   "position": 2
                 },
                 {
-                  "body": "Selecionar pelo menos 200 J como energia inicial, com escalonamento em caso de falha conforme as características do equipamento.",
-                  "is_correct": true,
-                  "position": 3
-                },
-                {
                   "body": "Iniciar obrigatoriamente em 50 J e reduzir a energia nos choques seguintes para limitar lesão miocárdica cumulativa.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "Começar em 20 J e duplicar a energia a cada tentativa, independentemente do tipo de desfibrilador bifásico disponível.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Selecionar pelo menos 200 J como energia inicial, com escalonamento em caso de falha conforme as características do equipamento.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -4477,28 +5111,28 @@
               ],
               "options": [
                 {
-                  "body": "Aplicar choque não sincronizado imediatamente para a taquicardia ventricular polimórfica sustentada.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "Insistir em cardioversão sincronizada de baixa energia até que o aparelho reconheça um único complexo QRS dominante.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "Aplicar adenosina para transformar o ritmo polimórfico em monomórfico e somente então decidir sobre choque.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Adiar o choque até ocorrer perda do pulso, porque terapia não sincronizada é reservada exclusivamente a pacientes sem circulação.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "Administrar verapamil e aguardar estabilização da morfologia antes de qualquer terapia elétrica.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Aplicar choque não sincronizado imediatamente para a taquicardia ventricular polimórfica sustentada.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -4516,28 +5150,28 @@
               ],
               "options": [
                 {
-                  "body": "I e II, apenas.",
-                  "is_correct": false,
+                  "body": "I, II, III e IV.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "I, III e IV, apenas.",
+                  "body": "I e II, apenas.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "II, III e IV, apenas.",
+                  "body": "I, III e IV, apenas.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "I, II e IV, apenas.",
+                  "body": "II, III e IV, apenas.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "I, II, III e IV.",
-                  "is_correct": true,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -4555,13 +5189,13 @@
               ],
               "options": [
                 {
-                  "body": "A adenosina IV pode ser considerada no complexo largo estável, regular e monomórfico para tratamento ou auxílio diagnóstico.",
-                  "is_correct": true,
+                  "body": "A adenosina é útil apenas quando a origem ventricular já foi confirmada, porque atua diretamente no miocárdio ventricular.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "A adenosina é útil apenas quando a origem ventricular já foi confirmada, porque atua diretamente no miocárdio ventricular.",
-                  "is_correct": false,
+                  "body": "A adenosina IV pode ser considerada no complexo largo estável, regular e monomórfico para tratamento ou auxílio diagnóstico.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -4604,18 +5238,18 @@
                   "position": 2
                 },
                 {
-                  "body": "A asma torna a cardioversão sincronizada absolutamente proibida, mesmo que a paciente evolua com instabilidade pela arritmia.",
-                  "is_correct": false,
+                  "body": "A adenosina nunca deve ser administrada a paciente com asma, pelo risco de broncoespasmo grave.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "O broncoespasmo só ocorre com verapamil; adenosina pode ser administrada sem cautela respiratória em pacientes asmáticos.",
+                  "body": "A asma torna a cardioversão sincronizada absolutamente proibida, mesmo que a paciente evolua com instabilidade pela arritmia.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "A adenosina nunca deve ser administrada a paciente com asma, pelo risco de broncoespasmo grave.",
-                  "is_correct": true,
+                  "body": "O broncoespasmo só ocorre com verapamil; adenosina pode ser administrada sem cautela respiratória em pacientes asmáticos.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -4638,18 +5272,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Manter inicialmente oxigênio a 100% e, quando a medida for confiável, titular a FiO2 para SpO2 de 90% a 98%.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "Usar SpO2 de exatamente 100% como alvo depois que a monitorização for confiável, reduzindo a FiO2 apenas abaixo desse valor.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Manter oxigênio a 100% por pelo menos 24 horas, independentemente da SpO2 ou PaO2 obtida durante a estabilização.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Manter inicialmente oxigênio a 100% e, quando a medida for confiável, titular a FiO2 para SpO2 de 90% a 98%.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -4682,18 +5316,18 @@
                   "position": 2
                 },
                 {
-                  "body": "I e II, apenas.",
-                  "is_correct": false,
+                  "body": "I, II, III e IV.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "I, III e IV, apenas.",
+                  "body": "I e II, apenas.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "I, II, III e IV.",
-                  "is_correct": true,
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -4716,23 +5350,23 @@
                   "position": 1
                 },
                 {
-                  "body": "Administrar diltiazem para bloquear o nó AV, pois isso reduz obrigatoriamente a frequência conduzida pela via acessória.",
-                  "is_correct": false,
+                  "body": "Evitar bloqueadores nodais e amiodarona IV na fibrilação atrial com pré-excitação e priorizar cardioversão se a instabilidade for atribuída ao ritmo.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Infundir amiodarona IV porque, na presença de via acessória, ela impede a condução ventricular rápida sem risco de fibrilação ventricular.",
+                  "body": "Administrar diltiazem para bloquear o nó AV, pois isso reduz obrigatoriamente a frequência conduzida pela via acessória.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Aguardar a perda do pulso antes de qualquer choque, pois cardioversão sincronizada não deve ser feita em fibrilação atrial com pré-excitação.",
+                  "body": "Infundir amiodarona IV porque, na presença de via acessória, ela impede a condução ventricular rápida sem risco de fibrilação ventricular.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Evitar bloqueadores nodais e amiodarona IV na fibrilação atrial com pré-excitação e priorizar cardioversão se a instabilidade for atribuída ao ritmo.",
-                  "is_correct": true,
+                  "body": "Aguardar a perda do pulso antes de qualquer choque, pois cardioversão sincronizada não deve ser feita em fibrilação atrial com pré-excitação.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -4750,18 +5384,18 @@
               ],
               "options": [
                 {
-                  "body": "Adiar obrigatoriamente a cardioversão até sedação profunda e intubação, mesmo se a pressão arterial continuar caindo durante a preparação.",
-                  "is_correct": false,
+                  "body": "Considerar sedação quando o estado clínico e o tempo permitirem, sem atrasar cardioversão necessária diante de instabilidade.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Evitar sedação em qualquer cardioversão sincronizada, porque analgésicos e sedativos anulam a sincronização do desfibrilador.",
+                  "body": "Adiar obrigatoriamente a cardioversão até sedação profunda e intubação, mesmo se a pressão arterial continuar caindo durante a preparação.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "Considerar sedação quando o estado clínico e o tempo permitirem, sem atrasar cardioversão necessária diante de instabilidade.",
-                  "is_correct": true,
+                  "body": "Evitar sedação em qualquer cardioversão sincronizada, porque analgésicos e sedativos anulam a sincronização do desfibrilador.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -4809,13 +5443,13 @@
                   "position": 2
                 },
                 {
-                  "body": "Aguardar a conexão do monitor cardíaco para diferenciar atividade elétrica sem pulso de bradicardia antes de iniciar qualquer compressão.",
-                  "is_correct": false,
+                  "body": "A checagem de pulso nunca deve ultrapassar 10 segundos; sem pulso definitivamente palpável nesse intervalo, deve-se assumir parada e iniciar RCP.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "A checagem de pulso nunca deve ultrapassar 10 segundos; sem pulso definitivamente palpável nesse intervalo, deve-se assumir parada e iniciar RCP.",
-                  "is_correct": true,
+                  "body": "Aguardar a conexão do monitor cardíaco para diferenciar atividade elétrica sem pulso de bradicardia antes de iniciar qualquer compressão.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -4838,13 +5472,13 @@
               ],
               "options": [
                 {
-                  "body": "Ventilar a cada 2 segundos até recuperação da consciência e checar o pulso apenas quando a paciente voltar a respirar espontaneamente.",
-                  "is_correct": false,
+                  "body": "Fornecer 1 ventilação a cada 6 segundos, reavaliar pulso aproximadamente a cada 2 minutos e administrar antagonista opioide sem atrasar a ventilação.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Fornecer 1 ventilação a cada 6 segundos, reavaliar pulso aproximadamente a cada 2 minutos e administrar antagonista opioide sem atrasar a ventilação.",
-                  "is_correct": true,
+                  "body": "Ventilar a cada 2 segundos até recuperação da consciência e checar o pulso apenas quando a paciente voltar a respirar espontaneamente.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
@@ -4882,23 +5516,23 @@
                   "position": 1
                 },
                 {
-                  "body": "II e IV, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "I, II, III e IV.",
+                  "body": "II e IV, apenas.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "I e III, apenas.",
+                  "body": "I, II, III e IV.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
+                  "body": "I e III, apenas.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -4921,13 +5555,13 @@
                   "position": 1
                 },
                 {
-                  "body": "Suspender ventilações até a chegada de via aérea avançada, pois bolsa-máscara não deve ser utilizada durante RCP adulta.",
-                  "is_correct": false,
+                  "body": "Realizar ciclos de 30 compressões e 2 ventilações, com cada ventilação suficiente para produzir elevação visível do tórax.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Realizar ciclos de 30 compressões e 2 ventilações, com cada ventilação suficiente para produzir elevação visível do tórax.",
-                  "is_correct": true,
+                  "body": "Suspender ventilações até a chegada de via aérea avançada, pois bolsa-máscara não deve ser utilizada durante RCP adulta.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -4960,13 +5594,13 @@
                   "position": 1
                 },
                 {
-                  "body": "A ventilação deve ser suspensa até intubação, já que vazamento inicial torna qualquer tentativa de bolsa-máscara contraindicada.",
-                  "is_correct": false,
+                  "body": "Um profissional mantém a via aérea e sela a máscara com duas mãos, enquanto o segundo comprime a bolsa durante as pausas ventilatórias.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Um profissional mantém a via aérea e sela a máscara com duas mãos, enquanto o segundo comprime a bolsa durante as pausas ventilatórias.",
-                  "is_correct": true,
+                  "body": "A ventilação deve ser suspensa até intubação, já que vazamento inicial torna qualquer tentativa de bolsa-máscara contraindicada.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -5004,18 +5638,18 @@
                   "position": 2
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
-                  "position": 3
-                },
-                {
                   "body": "II, III e IV, apenas.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "I, III e IV, apenas.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -5072,13 +5706,13 @@
               ],
               "options": [
                 {
-                  "body": "Iniciar e manter RCP padrão sem atraso; antagonista opioide atua como adjuvante, mas não substitui compressões, ventilação ou desfibrilação indicada.",
-                  "is_correct": true,
+                  "body": "Suspender ventilação após naloxona, pois a reversão farmacológica torna desnecessário suporte respiratório mesmo enquanto o paciente permanece apneico.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "Suspender ventilação após naloxona, pois a reversão farmacológica torna desnecessário suporte respiratório mesmo enquanto o paciente permanece apneico.",
-                  "is_correct": false,
+                  "body": "Iniciar e manter RCP padrão sem atraso; antagonista opioide atua como adjuvante, mas não substitui compressões, ventilação ou desfibrilação indicada.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -5116,18 +5750,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Iniciar imediatamente ciclos de cinco golpes dorsais e cinco compressões abdominais apesar de a tosse permanecer forte e eficaz.",
-                  "is_correct": false,
+                  "body": "Estimular a tosse eficaz e observar continuamente o aparecimento de sinais de obstrução grave.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Oferecer líquidos para auxiliar a passagem do alimento, mantendo observação apenas se a tosse desaparecer por completo.",
+                  "body": "Iniciar imediatamente ciclos de cinco golpes dorsais e cinco compressões abdominais apesar de a tosse permanecer forte e eficaz.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Estimular a tosse eficaz e observar continuamente o aparecimento de sinais de obstrução grave.",
-                  "is_correct": true,
+                  "body": "Oferecer líquidos para auxiliar a passagem do alimento, mantendo observação apenas se a tosse desaparecer por completo.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -5199,18 +5833,18 @@
                   "position": 2
                 },
                 {
-                  "body": "Deitar imediatamente a gestante e iniciar RCP completa mesmo enquanto ela permanece responsiva e com circulação preservada.",
-                  "is_correct": false,
+                  "body": "Realizar ciclos de 5 golpes dorsais seguidos de 5 compressões torácicas até desobstrução ou perda da responsividade.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "Aguardar perda de consciência antes de intervir, porque manobras de desobstrução em gestantes responsivas não têm recomendação estabelecida.",
+                  "body": "Deitar imediatamente a gestante e iniciar RCP completa mesmo enquanto ela permanece responsiva e com circulação preservada.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Realizar ciclos de 5 golpes dorsais seguidos de 5 compressões torácicas até desobstrução ou perda da responsividade.",
-                  "is_correct": true,
+                  "body": "Aguardar perda de consciência antes de intervir, porque manobras de desobstrução em gestantes responsivas não têm recomendação estabelecida.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -5228,18 +5862,18 @@
               ],
               "options": [
                 {
-                  "body": "II, III e IV, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "I e III, apenas.",
+                  "body": "II, III e IV, apenas.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
+                  "body": "I e III, apenas.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -5267,13 +5901,13 @@
               ],
               "options": [
                 {
-                  "body": "RCP mecânica é proibida em qualquer situação, inclusive transporte ou ambiente em que compressões manuais exponham a equipe a risco.",
-                  "is_correct": false,
+                  "body": "RCP mecânica não é recomendada de rotina, mas pode ser considerada quando compressões manuais de qualidade forem difíceis ou inseguras e a instalação causar pouca interrupção.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "RCP mecânica não é recomendada de rotina, mas pode ser considerada quando compressões manuais de qualidade forem difíceis ou inseguras e a instalação causar pouca interrupção.",
-                  "is_correct": true,
+                  "body": "RCP mecânica é proibida em qualquer situação, inclusive transporte ou ambiente em que compressões manuais exponham a equipe a risco.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
@@ -5311,18 +5945,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Aguardar transferência para o chão antes de comprimir, porque RCP iniciada sobre colchão hospitalar não produz qualquer perfusão útil.",
-                  "is_correct": false,
+                  "body": "Iniciar RCP sem atraso usando a mesma técnica geral do adulto, ajustando a força necessária para atingir profundidade adequada.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Reduzir intencionalmente a profundidade para cerca de 3 cm, pois a espessura da parede torácica aumenta o risco de fraturas.",
+                  "body": "Aguardar transferência para o chão antes de comprimir, porque RCP iniciada sobre colchão hospitalar não produz qualquer perfusão útil.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Iniciar RCP sem atraso usando a mesma técnica geral do adulto, ajustando a força necessária para atingir profundidade adequada.",
-                  "is_correct": true,
+                  "body": "Reduzir intencionalmente a profundidade para cerca de 3 cm, pois a espessura da parede torácica aumenta o risco de fraturas.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -5350,13 +5984,13 @@
                   "position": 1
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "I, II, III e IV.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -5389,23 +6023,23 @@
                   "position": 1
                 },
                 {
-                  "body": "O esquema 30:2 é razoável antes da via aérea avançada; profissionais também podem considerar compressões contínuas com ventilações assíncronas em contexto apropriado.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "Compressões contínuas com ventilações assíncronas são obrigatórias em todo adulto desde o primeiro minuto, tornando 30:2 uma prática obsoleta.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "As duas estratégias devem ser alternadas a cada dois minutos para impedir padrão previsível de ventilação durante a parada.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "Ventilações devem ser omitidas completamente enquanto não houver tubo endotraqueal, independentemente da formação dos socorristas.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O esquema 30:2 é razoável antes da via aérea avançada; profissionais também podem considerar compressões contínuas com ventilações assíncronas em contexto apropriado.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -5433,18 +6067,18 @@
               ],
               "options": [
                 {
-                  "body": "Pontuação 10 (ocular 2, verbal 3, motora 5), compatível com TCE moderado, com indicação de tomografia de crânio e reavaliação neurológica seriada.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "Pontuação 8 (ocular 2, verbal 2, motora 4), compatível com TCE grave, com indicação de intubação orotraqueal antes de qualquer exame de imagem.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "Pontuação 10 (ocular 2, verbal 3, motora 5), mas classificada como TCE grave pela resposta verbal inadequada, o que obriga a intubação imediata.",
                   "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Pontuação 10 (ocular 2, verbal 3, motora 5), compatível com TCE moderado, com indicação de tomografia de crânio e reavaliação neurológica seriada.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -5477,13 +6111,13 @@
                   "position": 1
                 },
                 {
-                  "body": "A escala vai de 0 a 15 pontos, pois cada componente recebe zero quando não há resposta, como ocorre no paciente em coma profundo.",
-                  "is_correct": false,
+                  "body": "A escala vai de 3 a 15 pontos e soma abertura ocular, com até 4 pontos, resposta verbal, com até 5, e resposta motora, com até 6.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "A escala vai de 3 a 15 pontos e soma abertura ocular, com até 4 pontos, resposta verbal, com até 5, e resposta motora, com até 6.",
-                  "is_correct": true,
+                  "body": "A escala vai de 0 a 15 pontos, pois cada componente recebe zero quando não há resposta, como ocorre no paciente em coma profundo.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -5560,18 +6194,18 @@
                   "position": 2
                 },
                 {
-                  "body": "I, III e IV, apenas.",
-                  "is_correct": true,
-                  "position": 3
-                },
-                {
                   "body": "II e III, apenas.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "I, II, III e IV.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -5604,13 +6238,13 @@
                   "position": 3
                 },
                 {
-                  "body": "É um sinal precoce de hipertensão intracraniana, que costuma surgir antes de qualquer alteração do nível de consciência ou das pupilas.",
-                  "is_correct": false,
+                  "body": "Reúne hipertensão arterial, bradicardia e alteração do padrão respiratório, e costuma indicar hipertensão intracraniana grave, já tardia.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
-                  "body": "Reúne hipertensão arterial, bradicardia e alteração do padrão respiratório, e costuma indicar hipertensão intracraniana grave, já tardia.",
-                  "is_correct": true,
+                  "body": "É um sinal precoce de hipertensão intracraniana, que costuma surgir antes de qualquer alteração do nível de consciência ou das pupilas.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -5677,13 +6311,13 @@
                   "position": 2
                 },
                 {
-                  "body": "A hiperventilação profilática contínua, com PaCO2 em torno de 25 mmHg, é recomendada nas primeiras vinte e quatro horas do TCE grave.",
-                  "is_correct": false,
+                  "body": "Evitar hipóxia e hipotensão é prioridade, pois mesmo episódios isolados se associam a pior desfecho neurológico no TCE grave.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "Evitar hipóxia e hipotensão é prioridade, pois mesmo episódios isolados se associam a pior desfecho neurológico no TCE grave.",
-                  "is_correct": true,
+                  "body": "A hiperventilação profilática contínua, com PaCO2 em torno de 25 mmHg, é recomendada nas primeiras vinte e quatro horas do TCE grave.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -5755,18 +6389,18 @@
                   "position": 2
                 },
                 {
-                  "body": "A tomografia só está indicada se a perda de consciência tiver durado mais de trinta minutos, o que não ocorreu no caso.",
-                  "is_correct": false,
+                  "body": "Os dois episódios de vômito após trauma com perda de consciência indicam tomografia, mesmo com Glasgow 15.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "A indicação de tomografia depende de radiografia de crânio prévia que mostre fratura, exame que deve ser feito primeiro.",
+                  "body": "A tomografia só está indicada se a perda de consciência tiver durado mais de trinta minutos, o que não ocorreu no caso.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Os dois episódios de vômito após trauma com perda de consciência indicam tomografia, mesmo com Glasgow 15.",
-                  "is_correct": true,
+                  "body": "A indicação de tomografia depende de radiografia de crânio prévia que mostre fratura, exame que deve ser feito primeiro.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -5784,18 +6418,18 @@
               ],
               "options": [
                 {
-                  "body": "Do Glasgow total subtrai-se o número de pupilas não reativas à luz, e a escala resultante varia de 1 a 15 pontos.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "Ao Glasgow total soma-se um ponto para cada pupila reativa à luz, e a escala resultante passa a variar de 3 a 17 pontos.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "A resposta pupilar substitui a resposta verbal nos pacientes intubados, mantendo a escala entre 3 e 15 pontos.",
                   "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Do Glasgow total subtrai-se o número de pupilas não reativas à luz, e a escala resultante varia de 1 a 15 pontos.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -5828,18 +6462,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Deve-se presumir lesão cervical e manter a restrição de movimento da coluna, com estabilização manual em linha durante a intubação.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "A hiperextensão cervical é a manobra de escolha para abrir a via aérea desse paciente antes da intubação orotraqueal.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "O colar cervical deve ser retirado e o pescoço hiperestendido, pois a prioridade da via aérea supera o risco de lesão da coluna.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Deve-se presumir lesão cervical e manter a restrição de movimento da coluna, com estabilização manual em linha durante a intubação.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -5867,18 +6501,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Predomina em idosos, etilistas e anticoagulados e surge semanas após trauma leve, com declínio cognitivo.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "Decorre da ruptura da artéria meníngea média e surge minutos após o trauma, com intervalo lúcido característico.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Predomina em jovens após trauma de alta energia e raramente ocorre em quem usa anticoagulante ou antiagregante.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Predomina em idosos, etilistas e anticoagulados e surge semanas após trauma leve, com declínio cognitivo.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -5906,13 +6540,13 @@
                   "position": 1
                 },
                 {
-                  "body": "I e II, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -5945,18 +6579,18 @@
                   "position": 1
                 },
                 {
-                  "body": "A hipotensão deve ser atribuída a sangramento extracraniano, e a hipotensão permissiva é inadequada no paciente com TCE.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "A hipotensão permissiva, com sistólica em torno de 70 mmHg, é a estratégia indicada até o controle cirúrgico do sangramento.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Com Glasgow 9, o FAST positivo é esperado e não altera a conduta, que deve se concentrar na proteção cerebral.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A hipotensão deve ser atribuída a sangramento extracraniano, e a hipotensão permissiva é inadequada no paciente com TCE.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -5984,23 +6618,23 @@
                   "position": 1
                 },
                 {
-                  "body": "A alta exige acompanhante responsável e orientação escrita sobre sinais de alarme, como vômitos e sonolência crescente.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "A alta pode ser dada sem acompanhante sempre que o Glasgow for 15, pois a normalidade da tomografia afasta complicações.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Recomenda-se repouso absoluto no leito por um mês, com proibição de leitura e de qualquer atividade cognitiva.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "A prescrição de benzodiazepínico para a primeira noite faz parte das orientações habituais de alta nesses pacientes.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A alta exige acompanhante responsável e orientação escrita sobre sinais de alarme, como vômitos e sonolência crescente.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -6033,13 +6667,13 @@
                   "position": 3
                 },
                 {
-                  "body": "A profilaxia por cerca de sete dias reduz crises precoces no TCE grave, mas não previne a epilepsia pós-traumática tardia.",
-                  "is_correct": true,
+                  "body": "O benzodiazepínico em infusão contínua por trinta dias é a profilaxia recomendada para crises precoces e tardias.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "O benzodiazepínico em infusão contínua por trinta dias é a profilaxia recomendada para crises precoces e tardias.",
-                  "is_correct": false,
+                  "body": "A profilaxia por cerca de sete dias reduz crises precoces no TCE grave, mas não previne a epilepsia pós-traumática tardia.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]

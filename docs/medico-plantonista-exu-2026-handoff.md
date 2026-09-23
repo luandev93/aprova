@@ -25,8 +25,8 @@
 |---|---|---|
 | F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
 | F1 — Calibração e matriz de slots | **Concluída para Medicina**: 3 cadernos médicos IGEDUC medidos; perfil bimodal documentado no plano | 3 provas médicas + matriz |
-| F2 — Aulas | Em andamento | 9 / 82 |
-| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 146 / 1.203 (mínimo 1.000) |
+| F2 — Aulas | Em andamento | 10 / 82 |
+| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 162 / 1.203 (mínimo 1.000) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run) | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
@@ -38,9 +38,9 @@
 | Língua Portuguesa | 10 × 1,25 | 15 | 0 / 15 | 0 / 200 |
 | História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 1 / 10 | 18 / 113 |
 | Direito Administrativo | 5 × 1,25 | 9 | 0 / 9 | 0 / 110 |
-| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 8 / 30 | 128 / 480 |
+| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 9 / 30 | 144 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 0 / 18 | 0 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **9 / 82** | **146 / 1.203** |
+| **Total** | **50 / 100 pts** | **82** | **10 / 82** | **162 / 1.203** |
 
 ## Edital — fonte e fatos
 
@@ -114,6 +114,8 @@ Rodando `python3 scripts/audit_antipadrao.py content/medico-plantonista-exu-pe-2
 | 22 | 2026-09-23 | *este commit* | **QA P2/V4/V5 resolvido**: 4 frases-muleta bloqueantes removidas de cp-08/cp-21; 12 distratores absolutistas reescritos com erro técnico mais plausível; corretas reequilibradas apenas onde a regra clínica é categórica/condicional. V4: 6.3% corretas × 8.3% erradas; V5: 7.3% × 4.7%. Posições A–E preservadas. Resta apenas alinhar o piso de calibração 450→400 já definido no plano §5.2 | Commit seguinte: alinhar auditor/teste/plano; depois retomar cp-09 |
 
 | 23 | 2026-09-23 | *este commit* | **QA dos 7 bloqueios fechado**: auditor passa a usar média mínima 400 apenas para `medico-plantonista-exu-pe-2026`, preservando 450 para os demais cursos; testes cobrem override específico e default global; plano/runbook alinhados; frase-muleta residual removida da aula cp-26. Banco: média 425, 83.6% >300, 24.7% multi-item | Retomar cp-09 Emergências Cardiovasculares; depois cp-01 AVC e cp-17 Intoxicações |
+
+| 24 | 2026-09-23 | *este commit* | **cp-09 Emergências Cardiovasculares**: aula + 16 questões originais (5 fáceis/6 médias/5 difíceis; 5 multi-item; 2 casos; 9 diretas), com AHA/ACC hipertensão 2025, ACC/AHA aorta 2022, AHA/ACC/HFSA IC 2022 e ESC IMPS 2025. Cobertura: emergência hipertensiva, síndrome aórtica aguda, IC aguda/congestão, miocardite/pericardite e tamponamento. Busca cruzada: 0/16 correspondências. Banco chega a 162 questões; todas PENDENTE | Próximo: cp-01 AVC; depois cp-17 Intoxicações |
 
 ## O simulado é 100% do cargo?
 
