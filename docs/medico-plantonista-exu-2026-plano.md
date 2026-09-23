@@ -150,6 +150,18 @@ o ponto ou declara a referência no enunciado.
 - **Gate semântico do editor-chefe:** bloqueia ambiguidade, duas respostas defensáveis, pegadinha injusta, dado desatualizado, distrator impossível, explicação incompleta ou diferença irrelevante entre opções.
 - **Qualidade prevalece sobre volume:** 1.000+ é piso de quantidade, não licença para repetição ou superficialidade.
 
+### 5.2 Calibração específica em provas médicas IGEDUC — anexos de 23/09/2026
+
+Foram medidos os blocos profissionais de três cadernos reais anexados pelo responsável pelo produto, sem incorporar texto das questões ao banco:
+
+| Caderno | Questões profissionais medidas | Média do enunciado | Mediana | >300 caracteres | Multi-item/assertivas |
+|---|---:|---:|---:|---:|---:|
+| Médico — Altos/PI | 30 | 754 | 709 | 83% | 67% |
+| Médico Plantonista — Salgueiro/PE | 15 | 110 | 103 | 0% | 0% |
+| Médico Plantonista — Jati/CE | 30 | 717 | 785 | 70% | 67% |
+
+**Leitura editorial:** o perfil médico da IGEDUC é bimodal. Altos e Jati usam preâmbulos longos e forte presença de assertivas; Salgueiro usa perguntas diretas e curtas. Portanto, não reproduzir um único caderno. Em lotes de 16, alternar itens diretos, 4–6 multi-item e 2–4 situações clínicas quando o tópico comportar, mantendo o alvo global de dificuldade e as travas antipadrão. O alvo de média ≥400 continua conservador porque preserva carga de leitura sem eliminar o estilo direto observado em Salgueiro. A originalidade permanece absoluta: a amostra serve somente para estrutura e nível cognitivo.
+
 ## 6. Antivício e antipadrão — especificação
 
 Um item com vício é aquele que o aluno acerta **sem saber a matéria**, ou que o
