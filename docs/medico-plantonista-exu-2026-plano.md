@@ -305,6 +305,37 @@ a mudança de pontuação é construída em cima dela.
 - Testes: `admin_test.go`/testes de simulado cobrindo curso com e sem
   pontuação (regressão de Trindade).
 
+#### O simulado é 100% do cargo? Estado verificado no código (`cf961c2`)
+
+**Conteúdo: sim.** O simulado é gerado por curso (um curso por cargo), só
+depois de checar o acesso do aluno ao módulo. O modo completo sorteia apenas
+entre as disciplinas do curso, só questões ativas e só questões ligadas a
+tópicos `OFICIAL` do edital (`selectRandomQuestionIDs`, `officialOnly`). No
+curso de Exu os 82 tópicos são `OFICIAL`, e nenhuma questão de Trindade
+pode entrar.
+
+**Proporção: sim, com os pesos gravados.** Com 50 questões e pesos
+20/10/10/30/30, sai exatamente 10/5/5/15/15. Sem pesos gravados, o sistema
+divide igualmente, com 10 por disciplina. Isso está provado em
+`apps/api/internal/httpserver/mock_exams_medico_exu_test.go`. Os pesos
+entram na migration do módulo e precisam ser **reaplicados depois de todo
+import com `-replace`**, que os zera.
+
+**Fidelidade à prova: ainda não.** Lacunas, todas para a F3:
+
+| Lacuna | Hoje | Alvo para Exu |
+|---|---|---|
+| Quantidade | aluno escolhe; padrão 20 | 50 no "simulado oficial do cargo" |
+| Tempo | padrão 60 min; máximo 120 | 240 min (14h–18h) |
+| Nota | conta acertos | pontos 1,25/2,5, corte 70, eliminação por disciplina zerada |
+| Ordem | disciplinas embaralhadas | agrupadas por disciplina, na ordem do Anexo II |
+| Correção | imediata | modo "tradicional", só no fim — a frente paralela já implementa (`000024_mock_exam_feedback_mode`) |
+| Questões não revisadas | o app filtra só `is_active`, não `review_status` | o builder deste curso exclui `BLOQUEADA` e o build de publicação exige tudo `VALIDADA` |
+
+Proposta: um botão "Simulado oficial do cargo" que preenche esses valores a
+partir do curso (quantidade, duração e pontuação vindas da migration de
+pontuação), mantendo os modos livres atuais para treino.
+
 ### 9.4 Conteúdo
 
 - Gerador próprio `content/tools/build-medico-plantonista-exu-manifest.mjs`

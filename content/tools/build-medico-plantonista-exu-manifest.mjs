@@ -7,6 +7,10 @@
 // (docs/medico-plantonista-exu-2026-plano.md §6.4). As posições são recalculadas
 // a cada build: depois da publicação, o manifesto publicado é congelado.
 //
+// O app do aluno não filtra review_status (só is_active): questão BLOQUEADA
+// nunca entra no manifesto, e --require-complete (build de publicação) exige
+// que todas as demais estejam VALIDADA.
+//
 // Uso:
 //   node content/tools/build-medico-plantonista-exu-manifest.mjs [--dry-run]
 //     [--require-complete] [--curriculum ARQ] [--out ARQ] [--seed TEXTO]
@@ -52,7 +56,7 @@ function shuffle(values, rng) {
   return out;
 }
 
-const normalize = (text) => text.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const normalize = (text) => text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
 export function sequenceMetrics(seq) {
   const n = seq.length;
@@ -156,6 +160,7 @@ export function buildManifest(curriculum, loadTopic, { seed, requireComplete = f
   const errors = [];
   const missing = [];
   const seenIds = new Set();
+  let blocked = 0;
   const subjects = [];
   for (const subject of curriculum.subjects) {
     const lessons = [];
@@ -165,7 +170,14 @@ export function buildManifest(curriculum, loadTopic, { seed, requireComplete = f
       const topicErrors = validateTopicFile(doc, topic, seenIds);
       errors.push(...topicErrors);
       if (topicErrors.length) continue;
-      lessons.push({ topic, doc });
+      const kept = doc.questions.filter((q) => q.review_status !== 'BLOQUEADA');
+      blocked += doc.questions.length - kept.length;
+      if (requireComplete) {
+        const pending = kept.filter((q) => q.review_status !== 'VALIDADA').map((q) => q.id);
+        if (pending.length) errors.push(`${topic.key}: questões ainda não validadas: ${pending.join(', ')}`);
+      }
+      if (!kept.length) { missing.push(topic.key); continue; }
+      lessons.push({ topic, doc: { ...doc, questions: kept } });
     }
     if (!lessons.length) continue;
     const questions = lessons.flatMap(({ topic, doc }) => doc.questions.map((q) => ({ topic, q })));
@@ -215,7 +227,7 @@ export function buildManifest(curriculum, loadTopic, { seed, requireComplete = f
     },
     subjects,
   };
-  return { manifest, missing };
+  return { manifest, missing, blocked };
 }
 
 export function summarize(manifest) {
@@ -242,9 +254,9 @@ function main() {
     const file = path.join(root, topic.authoring_file);
     return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
   };
-  const { manifest, missing } = buildManifest(curriculum, loadTopic, { seed, requireComplete: process.argv.includes('--require-complete') });
+  const { manifest, missing, blocked } = buildManifest(curriculum, loadTopic, { seed, requireComplete: process.argv.includes('--require-complete') });
   const summary = summarize(manifest);
-  console.log(JSON.stringify({ subjects: summary, missing_topics: missing.length }, null, 2));
+  console.log(JSON.stringify({ subjects: summary, missing_topics: missing.length, blocked_questions_excluded: blocked }, null, 2));
   if (!summary.length) {
     console.log('Nenhum tópico com arquivo de autoria; manifesto não gerado.');
     return;

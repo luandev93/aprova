@@ -110,3 +110,17 @@ test('aula curta é rejeitada', () => {
   doc.lesson.content_markdown = 'curta';
   assert.match(validateTopicFile(doc, { key: 'aa-01' }, new Set()).join('\n'), /mínimo 4000/);
 });
+
+test('BLOQUEADA nunca entra e build final exige VALIDADA', () => {
+  const doc = topicDoc('bb-01', 5);
+  doc.questions[0].review_status = 'BLOQUEADA';
+  const only = { ...curriculum, subjects: [curriculum.subjects[1]] };
+  const { manifest, blocked } = buildManifest(only, () => doc, { seed: 's1' });
+  const statements = manifest.subjects[0].lessons[0].questions.map((x) => x.statement);
+  assert.equal(blocked, 1);
+  assert.equal(statements.length, 4);
+  assert.ok(!statements.includes(doc.questions[0].statement));
+  assert.throws(() => buildManifest(only, () => doc, { seed: 's1', requireComplete: true }), /não validadas: bb-01-002/);
+  for (const q of doc.questions) if (q.review_status !== 'BLOQUEADA') q.review_status = 'VALIDADA';
+  assert.doesNotThrow(() => buildManifest(only, () => doc, { seed: 's1', requireComplete: true }));
+});
