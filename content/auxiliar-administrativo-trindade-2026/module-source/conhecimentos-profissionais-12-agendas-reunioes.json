@@ -37,7 +37,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apenas o nome do organizador.",
+            "body": "cor preferida dos participantes.",
             "is_correct": false
           },
           {
@@ -49,20 +49,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "cor preferida dos participantes.",
+            "body": "quantidade de páginas do material.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "quantidade de páginas do material.",
-            "is_correct": false
+            "body": "data, horário, responsável/participantes e finalidade do compromisso.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "data, horário, responsável/participantes e finalidade do compromisso.",
-            "is_correct": true
+            "body": "apenas o nome do organizador.",
+            "is_correct": false
           }
         ],
         "explanation": "Agenda precisa conter dados suficientes para identificar e preparar o compromisso.",
@@ -85,7 +85,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "manter ambos sem aviso.",
+            "body": "cancelar o mais antigo automaticamente.",
             "is_correct": false
           },
           {
@@ -97,7 +97,7 @@
           {
             "position": 3,
             "label": "C",
-            "body": "cancelar o mais antigo automaticamente.",
+            "body": "manter ambos sem aviso.",
             "is_correct": false
           },
           {
@@ -133,31 +133,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir a ata.",
+            "body": "registrar somente presenças.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registrar somente presenças.",
-            "is_correct": false
+            "body": "organizar os assuntos que serão tratados e orientar a preparação dos participantes.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminar necessidade de horário.",
+            "body": "substituir a ata.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "organizar os assuntos que serão tratados e orientar a preparação dos participantes.",
-            "is_correct": true
+            "body": "impedir inclusão de qualquer informação.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "impedir inclusão de qualquer informação.",
+            "body": "eliminar necessidade de horário.",
             "is_correct": false
           }
         ],
@@ -181,8 +181,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "confirmar participantes, horário, local/canal e pauta com antecedência suficiente.",
-            "is_correct": true
+            "body": "convidar todos os servidores do órgão independentemente do tema.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -199,14 +199,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "convidar todos os servidores do órgão independentemente do tema.",
+            "body": "marcar sem verificar disponibilidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "marcar sem verificar disponibilidade.",
-            "is_correct": false
+            "body": "confirmar participantes, horário, local/canal e pauta com antecedência suficiente.",
+            "is_correct": true
           }
         ],
         "explanation": "Preparação adequada reduz atrasos e ausências.",
@@ -235,14 +235,14 @@
           {
             "position": 2,
             "label": "B",
-            "body": "enviar link incorreto para evitar acesso externo.",
-            "is_correct": false
+            "body": "verificar previamente acesso, link, equipamentos e material de apoio.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "verificar previamente acesso, link, equipamentos e material de apoio.",
-            "is_correct": true
+            "body": "usar conta pessoal obrigatoriamente.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -253,7 +253,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "usar conta pessoal obrigatoriamente.",
+            "body": "enviar link incorreto para evitar acesso externo.",
             "is_correct": false
           }
         ],
@@ -277,19 +277,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "organizar a agenda e controlar o tempo disponível para a pauta.",
-            "is_correct": true
+            "body": "impedir qualquer discussão.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "eliminar necessidade de pauta.",
+            "body": "garantir decisão unânime.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "garantir decisão unânime.",
+            "body": "eliminar necessidade de pauta.",
             "is_correct": false
           },
           {
@@ -301,8 +301,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "impedir qualquer discussão.",
-            "is_correct": false
+            "body": "organizar a agenda e controlar o tempo disponível para a pauta.",
+            "is_correct": true
           }
         ],
         "explanation": "Limites de tempo ajudam no planejamento e na disciplina da reunião.",
@@ -325,13 +325,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "escolher o compromisso com mais participantes.",
+            "body": "cancelar o de prazo legal.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "manter ambos.",
+            "body": "escolher o compromisso com mais participantes.",
             "is_correct": false
           },
           {
@@ -343,7 +343,7 @@
           {
             "position": 4,
             "label": "D",
-            "body": "cancelar o de prazo legal.",
+            "body": "manter ambos.",
             "is_correct": false
           },
           {
@@ -373,7 +373,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar apenas a própria agenda.",
+            "body": "cancelar sem registro.",
             "is_correct": false
           },
           {
@@ -391,14 +391,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "cancelar sem registro.",
-            "is_correct": false
+            "body": "atualizar a agenda e avisar os participantes pelos canais adequados o quanto antes.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "atualizar a agenda e avisar os participantes pelos canais adequados o quanto antes.",
-            "is_correct": true
+            "body": "alterar apenas a própria agenda.",
+            "is_correct": false
           }
         ],
         "explanation": "Alterações precisam ser comunicadas para evitar ausência e atraso.",
@@ -421,31 +421,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "entregar somente após a reunião.",
+            "body": "substituir o relatório por resumo oral improvisado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "enviar o material com antecedência razoável e indicar o que deverá ser analisado.",
-            "is_correct": true
+            "body": "enviar versão não validada sem aviso.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "omitir o objetivo da leitura.",
-            "is_correct": false
+            "body": "enviar o material com antecedência razoável e indicar o que deverá ser analisado.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "enviar versão não validada sem aviso.",
+            "body": "entregar somente após a reunião.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "substituir o relatório por resumo oral improvisado.",
+            "body": "omitir o objetivo da leitura.",
             "is_correct": false
           }
         ],
@@ -475,26 +475,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "apenas pessoas do mesmo cargo.",
+            "body": "qualquer pessoa disponível.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "somente quem já concorda com a decisão.",
+            "body": "apenas pessoas do mesmo cargo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "participantes necessários à decisão, informação ou execução, evitando convites sem relação com a pauta.",
-            "is_correct": true
+            "body": "somente quem já concorda com a decisão.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "qualquer pessoa disponível.",
-            "is_correct": false
+            "body": "participantes necessários à decisão, informação ou execução, evitando convites sem relação com a pauta.",
+            "is_correct": true
           }
         ],
         "explanation": "Participação deve ser adequada ao objetivo, evitando excesso ou ausência de atores essenciais.",
@@ -517,8 +517,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "confiar apenas na memória.",
-            "is_correct": false
+            "body": "registrar decisões, responsáveis e prazos no instrumento adotado pelo setor.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -529,14 +529,14 @@
           {
             "position": 3,
             "label": "C",
-            "body": "omitir prazos.",
+            "body": "confiar apenas na memória.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "registrar decisões, responsáveis e prazos no instrumento adotado pelo setor.",
-            "is_correct": true
+            "body": "omitir prazos.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -571,25 +571,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "considerar concluída no momento da reunião.",
+            "body": "aguardar indefinidamente.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar da agenda.",
+            "body": "mudar o responsável sem autorização.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "aguardar indefinidamente.",
+            "body": "considerar concluída no momento da reunião.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "mudar o responsável sem autorização.",
+            "body": "apagar da agenda.",
             "is_correct": false
           }
         ],
@@ -613,31 +613,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "de cancelar sempre.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "da necessidade de sua participação, da urgência e da possibilidade de substituição ou remarcação.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "de alterar a pauta sem comunicar ninguém.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "de manter sempre.",
+            "body": "de excluir o participante definitivamente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "de excluir o participante definitivamente.",
+            "body": "de manter sempre.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "de alterar a pauta sem comunicar ninguém.",
+            "body": "de cancelar sempre.",
             "is_correct": false
           }
         ],
@@ -661,32 +661,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "permitir alterações anônimas.",
+            "body": "usar títulos genéricos como “reunião” para tudo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar eventos duplicados.",
+            "body": "manter agendas paralelas sem sincronização.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "manter agendas paralelas sem sincronização.",
-            "is_correct": false
+            "body": "registrar compromissos de forma atualizada, com horários e responsáveis claros, evitando edições sem identificação.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar títulos genéricos como “reunião” para tudo.",
+            "body": "permitir alterações anônimas.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar compromissos de forma atualizada, com horários e responsáveis claros, evitando edições sem identificação.",
-            "is_correct": true
+            "body": "criar eventos duplicados.",
+            "is_correct": false
           }
         ],
         "explanation": "Agenda confiável depende de informação atualizada e identificável.",
@@ -715,26 +715,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "seguir sempre a primeira opinião.",
+            "body": "escolher a opção defendida pelo participante mais antigo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "definir critérios relevantes, analisar dados disponíveis e registrar a decisão e seus fundamentos essenciais.",
-            "is_correct": true
+            "body": "evitar dados para não influenciar.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "evitar dados para não influenciar.",
+            "body": "seguir sempre a primeira opinião.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "escolher a opção defendida pelo participante mais antigo.",
-            "is_correct": false
+            "body": "definir critérios relevantes, analisar dados disponíveis e registrar a decisão e seus fundamentos essenciais.",
+            "is_correct": true
           }
         ],
         "explanation": "Belo Jardim explora a importância de analisar problema, dados e contribuições, rejeitando decisão puramente impulsiva.",
@@ -757,20 +757,20 @@
           {
             "position": 1,
             "label": "A",
-            "body": "manter todos sem limite.",
-            "is_correct": false
+            "body": "priorizar assuntos, estimar tempo e redistribuir ou agendar itens que não cabem realisticamente no encontro.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "eliminar qualquer preparação.",
+            "body": "decidir todos por votação rápida sem discussão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "priorizar assuntos, estimar tempo e redistribuir ou agendar itens que não cabem realisticamente no encontro.",
-            "is_correct": true
+            "body": "eliminar qualquer preparação.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -781,7 +781,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "decidir todos por votação rápida sem discussão.",
+            "body": "manter todos sem limite.",
             "is_correct": false
           }
         ],
@@ -817,20 +817,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "convidar mais pessoas sem critério.",
-            "is_correct": false
+            "body": "iniciar com acompanhamento das ações anteriores e manter responsáveis/prazos registrados.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "eliminar atas e registros.",
+            "body": "convidar mais pessoas sem critério.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "iniciar com acompanhamento das ações anteriores e manter responsáveis/prazos registrados.",
-            "is_correct": true
+            "body": "eliminar atas e registros.",
+            "is_correct": false
           }
         ],
         "explanation": "Follow-up fecha o ciclo entre decisão e execução.",
@@ -853,7 +853,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ocultar o conflito.",
+            "body": "remover os dois eventos.",
             "is_correct": false
           },
           {
@@ -871,13 +871,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "manter ambas e esperar a chefia escolher no momento.",
+            "body": "ocultar o conflito.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "remover os dois eventos.",
+            "body": "manter ambas e esperar a chefia escolher no momento.",
             "is_correct": false
           }
         ],
@@ -901,13 +901,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "recapitular decisões, responsáveis e prazos e confirmar próximos passos quando necessários.",
-            "is_correct": true
+            "body": "encerrar sem registrar nada.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "encerrar sem registrar nada.",
+            "body": "deixar todas as tarefas sem responsável.",
             "is_correct": false
           },
           {
@@ -919,8 +919,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "deixar todas as tarefas sem responsável.",
-            "is_correct": false
+            "body": "recapitular decisões, responsáveis e prazos e confirmar próximos passos quando necessários.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -949,19 +949,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
+            "body": "Apenas II e III estão corretas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Apenas II está correta.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Apenas II e III estão corretas.",
+            "body": "I, II e III estão corretas.",
             "is_correct": false
           },
           {
@@ -973,7 +973,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas II está correta.",
             "is_correct": false
           }
         ],
