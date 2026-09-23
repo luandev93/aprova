@@ -58,32 +58,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "serviço digital para envio e recebimento de mensagens e arquivos por redes de computadores.",
-            "is_correct": true
+            "body": "recurso usado apenas para conversas em tempo real por vídeo.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "serviço dos Correios destinado exclusivamente a encomendas sem atendimento presencial.",
+            "body": "tipo de armazenamento local que não utiliza rede.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "recurso usado apenas para conversas em tempo real por vídeo.",
+            "body": "aplicativo destinado apenas a editar documentos de texto.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "tipo de armazenamento local que não utiliza rede.",
+            "body": "serviço dos Correios destinado exclusivamente a encomendas sem atendimento presencial.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "aplicativo destinado apenas a editar documentos de texto.",
-            "is_correct": false
+            "body": "serviço digital para envio e recebimento de mensagens e arquivos por redes de computadores.",
+            "is_correct": true
           }
         ],
         "explanation": "E-mail é um serviço eletrônico de mensagens em rede. A questão retoma a armadilha observada na prova histórica de Belo Jardim, que confundia correio eletrônico com o serviço postal físico.",
@@ -108,31 +108,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "armazenar o anexo enviado.",
+            "body": "ocultar todos os destinatários.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "resumir o tema ou propósito da mensagem.",
-            "is_correct": true
+            "body": "especificar o servidor SMTP.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ocultar todos os destinatários.",
+            "body": "definir a senha da conta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "definir a senha da conta.",
-            "is_correct": false
+            "body": "resumir o tema ou propósito da mensagem.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "especificar o servidor SMTP.",
+            "body": "armazenar o anexo enviado.",
             "is_correct": false
           }
         ],
@@ -158,7 +158,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Para.",
+            "body": "Assunto.",
             "is_correct": false
           },
           {
@@ -170,20 +170,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Cco/Bcc.",
-            "is_correct": true
+            "body": "Para.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Assunto.",
+            "body": "Anexo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Anexo.",
-            "is_correct": false
+            "body": "Cco/Bcc.",
+            "is_correct": true
           }
         ],
         "explanation": "Cco/Bcc é usado para cópia oculta, evitando que os destinatários vejam os endereços inseridos nesse campo.",
@@ -208,31 +208,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "colocar ambos apenas em Cco, pois Cco sempre indica responsabilidade principal.",
+            "body": "colocar o responsável em Cc e o informado em Para.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "colocar o responsável em Cc e o informado em Para.",
+            "body": "colocar ambos apenas em Cco, pois Cco sempre indica responsabilidade principal.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "colocar o responsável no Assunto e o informado em Cc.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "label": "D",
             "body": "colocar o responsável em Para e o servidor apenas informado em Cc.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "label": "D",
+            "body": "colocar o informado em Para e retirar o responsável da mensagem.",
+            "is_correct": false
+          },
+          {
             "position": 5,
             "label": "E",
-            "body": "colocar o informado em Para e retirar o responsável da mensagem.",
+            "body": "colocar o responsável no Assunto e o informado em Cc.",
             "is_correct": false
           }
         ],
@@ -264,26 +264,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Responder somente ao remetente.",
+            "body": "Salvar a mensagem como rascunho.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Salvar a mensagem como rascunho.",
+            "body": "Responder somente ao remetente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Apagar os destinatários e criar uma nova mensagem sem referência.",
-            "is_correct": false
+            "body": "Usar Responder a Todos, verificando antes se todos realmente precisam receber a resposta.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Usar Responder a Todos, verificando antes se todos realmente precisam receber a resposta.",
-            "is_correct": true
+            "body": "Apagar os destinatários e criar uma nova mensagem sem referência.",
+            "is_correct": false
           }
         ],
         "explanation": "Responder a Todos inclui o remetente e os demais destinatários aplicáveis. A checagem é importante para evitar exposição ou tráfego desnecessário.",
@@ -308,14 +308,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Inserir o endereço do destinatário no nome do arquivo e enviar a mensagem vazia.",
+            "body": "Colocar o arquivo no campo Cc.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Renomear o PDF para `.txt` e colá-lo no campo Assunto.",
-            "is_correct": false
+            "body": "Anexar o arquivo à mensagem e descrevê-lo no corpo, verificando se o anexo foi incluído antes do envio.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -326,13 +326,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Anexar o arquivo à mensagem e descrevê-lo no corpo, verificando se o anexo foi incluído antes do envio.",
-            "is_correct": true
+            "body": "Inserir o endereço do destinatário no nome do arquivo e enviar a mensagem vazia.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Colocar o arquivo no campo Cc.",
+            "body": "Renomear o PDF para `.txt` e colá-lo no campo Assunto.",
             "is_correct": false
           }
         ],
@@ -364,7 +364,7 @@
           {
             "position": 2,
             "label": "B",
-            "body": "FTP.",
+            "body": "POP3.",
             "is_correct": false
           },
           {
@@ -382,7 +382,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "POP3.",
+            "body": "FTP.",
             "is_correct": false
           }
         ],
@@ -410,14 +410,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "IMAP é usado apenas para enviar mensagens, enquanto POP3 é usado apenas para criptografá-las.",
-            "is_correct": false
+            "body": "IMAP mantém uma visão sincronizada das mensagens no servidor entre clientes; POP3 é orientado à recuperação/download de mensagens e pode operar de forma mais local, conforme configuração.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "IMAP mantém uma visão sincronizada das mensagens no servidor entre clientes; POP3 é orientado à recuperação/download de mensagens e pode operar de forma mais local, conforme configuração.",
-            "is_correct": true
+            "body": "IMAP é usado apenas para enviar mensagens, enquanto POP3 é usado apenas para criptografá-las.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -428,13 +428,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "IMAP funciona apenas sem internet, enquanto POP3 exige conexão permanente.",
+            "body": "IMAP e POP3 são nomes diferentes do mesmo protocolo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "IMAP e POP3 são nomes diferentes do mesmo protocolo.",
+            "body": "IMAP funciona apenas sem internet, enquanto POP3 exige conexão permanente.",
             "is_correct": false
           }
         ],
@@ -462,32 +462,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Colocar todos em Cc.",
+            "body": "Enviar a lista como anexo e usar Para para todos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Colocar todos em Para.",
-            "is_correct": false
+            "body": "Usar Cco/Bcc para os destinatários, evitando exposição da lista entre eles.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Usar o campo Assunto para inserir os endereços.",
+            "body": "Colocar todos em Para.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Enviar a lista como anexo e usar Para para todos.",
+            "body": "Usar o campo Assunto para inserir os endereços.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Usar Cco/Bcc para os destinatários, evitando exposição da lista entre eles.",
-            "is_correct": true
+            "body": "Colocar todos em Cc.",
+            "is_correct": false
           }
         ],
         "explanation": "Cco/Bcc oculta os endereços dos destinatários entre si. Para e Cc normalmente tornam os destinatários visíveis aos demais participantes.",
