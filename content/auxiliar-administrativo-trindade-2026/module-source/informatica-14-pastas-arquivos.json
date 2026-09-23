@@ -58,31 +58,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Organizar e agrupar arquivos e outras pastas.",
-            "is_correct": true
+            "body": "Enviar e-mails.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Executar cálculos de planilha.",
+            "body": "Substituir memória RAM.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Substituir memória RAM.",
+            "body": "Executar cálculos de planilha.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Controlar tráfego de rede.",
-            "is_correct": false
+            "body": "Organizar e agrupar arquivos e outras pastas.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Enviar e-mails.",
+            "body": "Controlar tráfego de rede.",
             "is_correct": false
           }
         ],
@@ -108,14 +108,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Usar somente F5.",
+            "body": "Abrir o Gerenciador de Tarefas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Selecionar Novo > Pasta e informar um nome.",
-            "is_correct": true
+            "body": "Alterar a extensão de um arquivo.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -126,14 +126,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Abrir o Gerenciador de Tarefas.",
+            "body": "Usar somente F5.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Alterar a extensão de um arquivo.",
-            "is_correct": false
+            "body": "Selecionar Novo > Pasta e informar um nome.",
+            "is_correct": true
           }
         ],
         "explanation": "O Explorador permite criar uma nova pasta no local atual e nomeá-la.",
@@ -158,31 +158,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Renomear.",
-            "is_correct": true
+            "body": "Excluir.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Excluir.",
+            "body": "Imprimir.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Compactar.",
+            "body": "Restaurar.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Restaurar.",
-            "is_correct": false
+            "body": "Renomear.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Imprimir.",
+            "body": "Compactar.",
             "is_correct": false
           }
         ],
@@ -208,14 +208,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Copiar e copiar novamente.",
-            "is_correct": false
+            "body": "Recortar o arquivo, navegar até o destino e Colar.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Recortar o arquivo, navegar até o destino e Colar.",
-            "is_correct": true
+            "body": "Adicionar aos Favoritos do navegador.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -226,13 +226,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Abrir o arquivo e pressionar F5.",
+            "body": "Copiar e copiar novamente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Adicionar aos Favoritos do navegador.",
+            "body": "Abrir o arquivo e pressionar F5.",
             "is_correct": false
           }
         ],
@@ -258,31 +258,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Recortar na pasta A e Colar na B.",
-            "is_correct": false
+            "body": "Copiar na A e Colar na B.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Excluir na A e restaurar na B.",
+            "body": "Renomear o arquivo na A.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Copiar na A e Colar na B.",
-            "is_correct": true
+            "body": "Recortar na pasta A e Colar na B.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Renomear o arquivo na A.",
+            "body": "Compactar e apagar o original.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Compactar e apagar o original.",
+            "body": "Excluir na A e restaurar na B.",
             "is_correct": false
           }
         ],
@@ -308,31 +308,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "mover fisicamente a pasta para outra unidade.",
-            "is_correct": false
+            "body": "criar acesso facilitado à pasta no Explorador, sem necessariamente mudar seu local físico.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar arquivos antigos da pasta.",
+            "body": "converter a pasta em ZIP.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "converter a pasta em ZIP.",
+            "body": "apagar arquivos antigos da pasta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar acesso facilitado à pasta no Explorador, sem necessariamente mudar seu local físico.",
-            "is_correct": true
+            "body": "tornar todos os arquivos públicos.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "tornar todos os arquivos públicos.",
+            "body": "mover fisicamente a pasta para outra unidade.",
             "is_correct": false
           }
         ],
@@ -358,31 +358,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "O arquivo torna-se PDF válido em qualquer aplicativo.",
+            "body": "O documento é enviado para a nuvem.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "O documento é enviado para a nuvem.",
+            "body": "O Word converte o arquivo mesmo estando fechado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "O arquivo é automaticamente compactado.",
-            "is_correct": false
-          },
-          {
-            "position": 4,
-            "label": "D",
             "body": "Apenas o nome/extensão foi alterado; o conteúdo interno não foi convertido necessariamente.",
             "is_correct": true
           },
           {
+            "position": 4,
+            "label": "D",
+            "body": "O arquivo é automaticamente compactado.",
+            "is_correct": false
+          },
+          {
             "position": 5,
             "label": "E",
-            "body": "O Word converte o arquivo mesmo estando fechado.",
+            "body": "O arquivo torna-se PDF válido em qualquer aplicativo.",
             "is_correct": false
           }
         ],
@@ -408,32 +408,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Substituir permanentemente o sistema operacional.",
+            "body": "Garantir criptografia forte automática em qualquer ZIP.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Garantir criptografia forte automática em qualquer ZIP.",
-            "is_correct": false
+            "body": "Agrupar um ou mais arquivos e, em muitos casos, reduzir o espaço ocupado para armazenamento/transporte.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Aumentar memória RAM.",
+            "body": "Executar arquivos sem extração em qualquer cenário.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Executar arquivos sem extração em qualquer cenário.",
+            "body": "Aumentar memória RAM.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Agrupar um ou mais arquivos e, em muitos casos, reduzir o espaço ocupado para armazenamento/transporte.",
-            "is_correct": true
+            "body": "Substituir permanentemente o sistema operacional.",
+            "is_correct": false
           }
         ],
         "explanation": "ZIP é formato de compactação/agrupamento. A redução varia conforme o tipo de arquivo, e compactação comum não deve ser tratada como garantia universal de criptografia.",
@@ -458,31 +458,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Pesquisar pelo nome ou parte do nome no local relevante.",
-            "is_correct": true
+            "body": "Esvaziar a Lixeira.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Alterar todas as extensões para `.pdf`.",
-            "is_correct": false
+            "body": "Pesquisar pelo nome ou parte do nome no local relevante.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Esvaziar a Lixeira.",
+            "body": "Alterar todas as extensões para `.pdf`.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Desinstalar o aplicativo padrão.",
+            "body": "Criar nova conta de usuário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Criar nova conta de usuário.",
+            "body": "Desinstalar o aplicativo padrão.",
             "is_correct": false
           }
         ],
@@ -509,7 +509,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Converte os arquivos para outro formato.",
+            "body": "Muda a pasta física dos arquivos.",
             "is_correct": false
           },
           {
@@ -521,19 +521,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Altera a forma de apresentação dos itens e pode exibir colunas como nome, data e tipo, sem modificar o conteúdo dos arquivos.",
-            "is_correct": true
+            "body": "Compacta automaticamente todos os itens.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Muda a pasta física dos arquivos.",
-            "is_correct": false
+            "body": "Altera a forma de apresentação dos itens e pode exibir colunas como nome, data e tipo, sem modificar o conteúdo dos arquivos.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Compacta automaticamente todos os itens.",
+            "body": "Converte os arquivos para outro formato.",
             "is_correct": false
           }
         ],
@@ -559,7 +559,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Mover todos para a Lixeira.",
+            "body": "Compactar todos e apagar os originais.",
             "is_correct": false
           },
           {
@@ -571,20 +571,20 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Compactar todos e apagar os originais.",
+            "body": "Alterar as extensões.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Classificar/ordenar a exibição pela data de modificação.",
-            "is_correct": true
+            "body": "Mover todos para a Lixeira.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Alterar as extensões.",
-            "is_correct": false
+            "body": "Classificar/ordenar a exibição pela data de modificação.",
+            "is_correct": true
           }
         ],
         "explanation": "Ordenar a exibição por data ajuda a localizar os mais recentes sem modificar os arquivos.",
@@ -609,19 +609,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ZIP comum garante, por definição, confidencialidade forte contra qualquer acesso.",
+            "body": "Compactar elimina a necessidade de permissões.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Compactação impede cópia do arquivo.",
-            "is_correct": false
+            "body": "Compactação e proteção de acesso são conceitos diferentes; é necessário avaliar criptografia e controles adequados.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Compactar elimina a necessidade de permissões.",
+            "body": "ZIP comum garante, por definição, confidencialidade forte contra qualquer acesso.",
             "is_correct": false
           },
           {
@@ -633,8 +633,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "Compactação e proteção de acesso são conceitos diferentes; é necessário avaliar criptografia e controles adequados.",
-            "is_correct": true
+            "body": "Compactação impede cópia do arquivo.",
+            "is_correct": false
           }
         ],
         "explanation": "Compactação organiza/reduz tamanho, mas não deve ser confundida com controle de acesso ou criptografia robusta. A própria Microsoft alerta sobre aspectos de arquivos criptografados ao compactar/descompactar.",
@@ -659,13 +659,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "`ferias.xlsx` é a unidade; `C:` é o arquivo.",
+            "body": "`RH` é o arquivo e `2026` é a extensão.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "`RH` é o arquivo e `2026` é a extensão.",
+            "body": "`Prefeitura` é a extensão do arquivo.",
             "is_correct": false
           },
           {
@@ -677,13 +677,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "`Prefeitura` é a extensão do arquivo.",
+            "body": "Todo o caminho representa apenas um nome de arquivo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Todo o caminho representa apenas um nome de arquivo.",
+            "body": "`ferias.xlsx` é a unidade; `C:` é o arquivo.",
             "is_correct": false
           }
         ],
@@ -709,31 +709,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Recortar original → excluir → renomear pasta → imprimir.",
+            "body": "Fixar em Acesso rápido → apagar original → criar comentário.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Copiar original → Colar no destino → renomear a cópia → compactar a cópia.",
-            "is_correct": true
+            "body": "Renomear original → esvaziar Lixeira → copiar atalho.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Excluir original → restaurar → mover para Lixeira → compactar.",
-            "is_correct": false
+            "body": "Copiar original → Colar no destino → renomear a cópia → compactar a cópia.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Renomear original → esvaziar Lixeira → copiar atalho.",
+            "body": "Recortar original → excluir → renomear pasta → imprimir.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Fixar em Acesso rápido → apagar original → criar comentário.",
+            "body": "Excluir original → restaurar → mover para Lixeira → compactar.",
             "is_correct": false
           }
         ],
