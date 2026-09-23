@@ -4,7 +4,7 @@
 **Repositório privado:** `luandev93/aprova`  
 **Branch exclusiva:** `content/auxiliar-administrativo-trindade-2026`  
 **Commit-base:** `07ca69f35f9b96d18e8ac95d7d1c772b37a6ae57`  
-**Estado:** Fase 1 concluída para produção editorial. Fase 2 segue aberta pelo baseline real de produção e testes PostgreSQL isolados. Fase 3 possui 50 questões de calibração. Fase 4 concluiu Português (240/240), Informática (180/180) e Conhecimentos Profissionais (480/480) e avançou Direito Administrativo para **168/300 em 8/15 tópicos**. Total da frente: **1.118 questões PENDENTE**, **52/59 aulas em rascunho** e **0/1.000 globalmente validadas**. Gate editorial sênior e gate anti-padrão do gabarito ativos.
+**Estado:** Fase 1 concluída para produção editorial. Fase 2 segue aberta pelo baseline real de produção e testes PostgreSQL isolados. Fase 3 possui 50 questões de calibração. **Fase 4 está editorialmente completa: 1.200 questões tópicas em 59/59 tópicos** (240 Português + 180 Informática + 480 Conhecimentos Profissionais + 300 Direito Administrativo). Total da frente: **1.250 questões PENDENTE** e **0/1.000 globalmente validadas**. Gate editorial sênior e gate anti-padrão do gabarito ativos.
 
 ---
 
@@ -130,9 +130,9 @@ Essa base correspondia à ponta consultada de `audit/aaa-product-ux` em 22/09/20
 ### Estado editorial
 
 - tópicos extraídos: **59/59**;
-- questões produzidas: **1.118 no total (50 calibração + 240 Português + 180 Informática + 480 Conhecimentos Profissionais + 168 Direito Administrativo), todas PENDENTE e fora do banco**;
+- questões produzidas: **1.250 no total (50 calibração + 1.200 tópicas), todas PENDENTE e fora do banco**;
 - questões validadas: **0/1.000**;
-- aulas produzidas em rascunho: **52/59 tópicos (Português 9/9; Informática 15/15; Conhecimentos Profissionais 20/20; Direito Administrativo 8/15)**; aulas globalmente concluídas após auditoria: **0/59**;
+- aulas produzidas em rascunho: **59/59 tópicos (Português 9/9; Informática 15/15; Conhecimentos Profissionais 20/20; Direito Administrativo 15/15)**; aulas globalmente concluídas após auditoria: **0/59**;
 - corpus IGEDUC documentado: **13 cadernos administrativos, 800 questões e 13 gabaritos; 59/59 tópicos com evidência documental mapeada**;
 - inventário do acervo versionado: **8 manifestos schema v3, 7.753 questões e 38.765 alternativas; 1.116 questões adicionais de desafio-simulado; exportação do banco de produção sem PII e inventário global ainda pendentes**;
 - manifesto v3 final: **pendente**;
@@ -452,8 +452,8 @@ Atualize este quadro somente com evidência:
 | Retificações e corpus IGEDUC | Concluído para produção editorial — edital atualizado de 17/09/2026; 13 cadernos administrativos/800 questões/13 gabaritos; evidência documental 59/59 tópicos |
 | Inventário global | Em andamento — baseline GitHub: 8 manifestos / 7.753 questões; produção sem PII ainda não exportada |
 | Dossiê e alocação final | Dossiê documental concluído 59/59; alocação quantitativa final ainda aberta, sem inventar frequência estatística |
-| Aulas | 52/59 produzidas em rascunho; 0/59 globalmente concluídas |
-| Questões validadas | 0/1.000 — 1.118 produzidas no total, todas PENDENTE |
+| Aulas | 59/59 produzidas em rascunho; 0/59 globalmente concluídas |
+| Questões validadas | 0/1.000 — 1.250 produzidas no total, todas PENDENTE |
 | Auditorias globais | Pendente |
 | Manifesto final | Pendente |
 | Ensaio transacional | Pendente — correção de colisão de `question_sources` e testes de integração já versionados, ainda não executados contra PostgreSQL |
@@ -657,3 +657,18 @@ Sincronize a branch sem sobrescrever os commits existentes, leia os arquivos obr
 - cobertura com aula em rascunho: **52/59 tópicos**;
 - próximo: **AUX-DA-09 Poderes administrativos — 22 questões**;
 - produção, migration, importação, publicação e deploy: **não executados**.
+
+
+### Marco final de produção bruta — 1.200 tópicas
+- Português: **240/240**;
+- Informática: **180/180**;
+- Conhecimentos Profissionais: **480/480**;
+- Direito Administrativo: **300/300**;
+- cobertura editorial: **59/59 tópicos**;
+- total tópico: **1.200/1.200**;
+- calibração: **50**;
+- total produzido: **1.250 PENDENTE**;
+- Direito Administrativo final: dificuldade **89/113/98**, gabarito **A64/B64/C60/D57/E55**, max streak 3, 25/25 transições;
+- próximo trabalho: **Fase 5 — auditoria global/deduplicação/reposição**;
+- Fase 2 continua aberta no baseline real do PostgreSQL e testes isolados;
+- produção, migration, importação, publicação e deploy continuam **não executados**.
