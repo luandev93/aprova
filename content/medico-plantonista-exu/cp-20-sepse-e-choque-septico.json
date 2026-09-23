@@ -1,0 +1,487 @@
+{
+  "topic_key": "cp-20",
+  "lesson": {
+    "title": "Aula — Sepse e Choque Séptico",
+    "content_markdown": "# Sepse e Choque Séptico\n\n## 1. O que o edital pede\n\n\"Sepse e Choque Séptico\" é tópico expresso de Conhecimentos Profissionais do Médico Plantonista (Edital nº 001/2026 de Exu/PE, Anexo II). É o cenário típico da UPA e do hospital de pequeno porte: reconhecer cedo, iniciar antimicrobiano e reanimação, e regular a transferência para terapia intensiva sem atrasar o tratamento.\n\n## 2. Definições (Sepsis-3, 2016)\n\n- **Sepse:** disfunção orgânica ameaçadora à vida causada por resposta desregulada do hospedeiro à infecção. Operacionalmente, aumento de **2 ou mais pontos no escore SOFA** atribuído à infecção.\n- **Choque séptico:** subgrupo da sepse com alterações circulatórias e metabólicas graves: necessidade de **vasopressor para manter pressão arterial média (PAM) de 65 mmHg ou mais** e **lactato acima de 2 mmol/L**, apesar de reposição volêmica adequada.\n- O termo \"sepse grave\" e o uso dos critérios de SIRS como definição foram abandonados. Hemocultura positiva **não** é necessária para o diagnóstico.\n\nO SOFA avalia seis sistemas: respiratório (PaO2/FiO2), coagulação (plaquetas), fígado (bilirrubina), cardiovascular (PAM e vasopressores), sistema nervoso central (Glasgow) e rim (creatinina ou diurese).\n\n**qSOFA** (frequência respiratória de 22 irpm ou mais, alteração do estado mental, pressão sistólica de 100 mmHg ou menos) identifica maior risco de desfecho ruim, mas **a Surviving Sepsis Campaign 2021 recomenda não usá-lo isoladamente como ferramenta de triagem**, por baixa sensibilidade, em comparação com SIRS, NEWS ou MEWS.\n\n## 3. Reconhecimento e primeira hora\n\n1. **Triagem** com ferramenta sensível e reavaliação frequente.\n2. **Lactato**: medir na suspeita de sepse; se elevado, repetir e usar sua redução para guiar a reanimação. Lactato normal não exclui sepse.\n3. **Culturas** (incluindo hemoculturas) antes do antimicrobiano, **desde que isso não atrase** a primeira dose.\n4. **Antimicrobiano:**\n   - choque ou sepse provável: iniciar **idealmente na primeira hora** após o reconhecimento;\n   - sepse possível sem choque: avaliação rápida da causa e, se a suspeita de infecção persistir, iniciar em **até três horas**.\n5. **Controle do foco** (drenagem de abscesso, retirada de cateter infectado, desobstrução de via urinária) assim que for viável clínica e logisticamente.\n\n## 4. Reanimação hemodinâmica\n\n- **Volume:** na hipoperfusão induzida por sepse ou no choque séptico, sugere-se ao menos **30 mL/kg de cristaloide nas primeiras 3 horas**, com reavaliação frequente da resposta e de sinais de congestão. Em um adulto de 70 kg, cerca de 2.100 mL.\n- **Tipo de fluido:** cristaloides **balanceados** são sugeridos em preferência à solução salina; **amidos (hidroxietilamido) não devem ser usados**; gelatinas não são recomendadas; albumina pode ser considerada em quem recebeu grandes volumes de cristaloide.\n- **Guias de perfusão:** medidas dinâmicas de responsividade a volume, lactato e **tempo de enchimento capilar** como complemento.\n- **Vasopressor:** **noradrenalina** é a primeira linha. A meta inicial é **PAM de 65 mmHg**, e não metas mais altas. Pode ser iniciada **por acesso periférico** calibroso e proximal, sem aguardar o cateter central, com vigilância do sítio. Quando a dose de noradrenalina chega a **0,25–0,5 µg/kg/min**, sugere-se **associar vasopressina** em vez de escalonar só a noradrenalina. Dopamina não é a primeira escolha.\n- **Corticoide:** no choque séptico com **necessidade persistente de vasopressor**, sugere-se hidrocortisona intravenosa (em geral 200 mg por dia, fracionada ou em infusão). Não há indicação para sepse sem choque.\n- **Bicarbonato:** não usar para hiperlactatemia com pH igual ou superior a 7,2. Pode ser considerado na acidemia metabólica grave (pH de 7,2 ou menos) associada a lesão renal aguda moderada a grave.\n\n## 5. Na UPA e no hospital de pequeno porte\n\n- Não atrasar antimicrobiano, volume e vasopressor à espera de vaga em UTI ou de acesso central.\n- Registrar horário de reconhecimento, de coleta de culturas, da primeira dose de antimicrobiano e do início do vasopressor — é o que a regulação e a equipe de destino precisam saber.\n- Reavaliar perfusão a cada intervenção: pressão, diurese, estado mental, tempo de enchimento capilar e lactato.\n\n## 6. Como a banca cobra\n\nA IGEDUC abre com \"Considerando…\", fecha com \"assinale a alternativa correta\" e usa itens I, II, III em cerca de um quarto das questões; o item 3.1.6 do edital prevê situações-problema. Armadilhas prováveis:\n\n- definir sepse por SIRS ou exigir hemocultura positiva;\n- usar qSOFA negativo para excluir sepse;\n- atrasar antimicrobiano à espera de culturas;\n- dopamina ou dobutamina como primeira linha;\n- meta de PAM alta demais ou hipotensão permissiva;\n- amido para reposição volêmica;\n- corticoide para toda sepse ou bicarbonato de rotina para lactato alto.\n\n## 7. Referências\n\n- Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med. 2021;49(11):e1063-e1143.\n- Singer M, Deutschman CS, Seymour CW, et al. The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3). JAMA. 2016;315(8):801-810.\n"
+  },
+  "questions": [
+    {
+      "id": "cp-20-001",
+      "format": "caso_clinico",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Uma mulher de 68 anos chega à UPA com tosse produtiva, febre há três dias e confusão mental. Está com frequência respiratória de 28 irpm, saturação de 90% em ar ambiente, pressão arterial de 82 x 48 mmHg, frequência cardíaca de 118 bpm e extremidades frias. A radiografia mostra consolidação em base direita, e o lactato venoso é de 4,5 mmol/L. A vaga de UTI de referência ainda não foi liberada. Considerando as recomendações atuais, assinale a alternativa correta quanto à conduta inicial.",
+      "correct": "Colher hemoculturas sem atrasar o antimicrobiano, iniciá-lo na primeira hora e infundir cristaloide, com vasopressor se a PAM seguir abaixo de 65 mmHg.",
+      "distractors": [
+        {
+          "body": "Aguardar o resultado das hemoculturas para escolher o antimicrobiano, mantendo hidratação venosa de manutenção até a transferência para a UTI de referência.",
+          "error_type": "atrasa o antimicrobiano"
+        },
+        {
+          "body": "Iniciar dobutamina como fármaco vasoativo de primeira linha, já que as extremidades frias indicam disfunção miocárdica predominante no quadro.",
+          "error_type": "troca o vasopressor de primeira linha"
+        },
+        {
+          "body": "Restringir a infusão de volume, porque o lactato de 4,5 mmol/L indica sobrecarga hídrica e risco de edema pulmonar nesta paciente idosa.",
+          "error_type": "interpreta o lactato ao contrário"
+        },
+        {
+          "body": "Prescrever corticoide em dose alta antes do volume e do antimicrobiano, para estabilizar a pressão arterial enquanto a vaga não é liberada.",
+          "error_type": "antecipa o corticoide"
+        }
+      ],
+      "explanation": "Há suspeita de sepse com hipoperfusão (hipotensão, confusão, lactato de 4,5 mmol/L). A conduta é colher culturas sem atrasar o antimicrobiano, iniciado na primeira hora, medir o lactato, repor ao menos 30 mL/kg de cristaloide nas primeiras 3 horas com reavaliação, e iniciar noradrenalina se a PAM persistir abaixo de 65 mmHg. Esperar culturas atrasa o antimicrobiano. Dobutamina não é vasopressor de primeira linha. Lactato elevado indica hipoperfusão, não sobrecarga. Corticoide só entra no choque com necessidade persistente de vasopressor.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143); Sepsis-3 — The Third International Consensus Definitions for Sepsis and Septic Shock (Singer M. et al., JAMA. 2016;315:801-810)",
+      "scenario": {
+        "age": 68,
+        "sex": "F",
+        "complaint": "pneumonia com hipotensão e lactato elevado",
+        "setting": "UPA"
+      }
+    },
+    {
+      "id": "cp-20-002",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Considerando as definições do Terceiro Consenso Internacional de Sepse e Choque Séptico (Sepsis-3), publicado em 2016 e adotado pelas diretrizes atuais, que substituíram os critérios baseados na síndrome da resposta inflamatória sistêmica, assinale a alternativa correta a respeito da definição de sepse.",
+      "correct": "Sepse é disfunção orgânica ameaçadora à vida causada por resposta desregulada do hospedeiro à infecção.",
+      "distractors": [
+        {
+          "body": "Sepse é a presença de infecção associada a pelo menos dois critérios da síndrome da resposta inflamatória sistêmica.",
+          "error_type": "usa a definição abandonada"
+        },
+        {
+          "body": "Sepse exige hemocultura positiva, sem a qual o quadro deve ser classificado apenas como infecção localizada.",
+          "error_type": "exige cultura"
+        },
+        {
+          "body": "Sepse é definida por febre acima de 38,5 °C associada a leucocitose, independentemente de disfunção de órgãos.",
+          "error_type": "reduz a sinais inflamatórios"
+        },
+        {
+          "body": "Sepse grave é a categoria intermediária entre sepse e choque séptico, com critérios próprios no Sepsis-3.",
+          "error_type": "mantém categoria extinta"
+        }
+      ],
+      "explanation": "O Sepsis-3 define sepse como disfunção orgânica ameaçadora à vida causada por resposta desregulada do hospedeiro à infecção, operacionalizada por aumento de 2 ou mais pontos no SOFA. Os critérios de SIRS e a categoria 'sepse grave' foram abandonados. Hemocultura positiva não é necessária, e febre com leucocitose não define disfunção orgânica.",
+      "reference": "Sepsis-3 — The Third International Consensus Definitions for Sepsis and Septic Shock (Singer M. et al., JAMA. 2016;315:801-810)"
+    },
+    {
+      "id": "cp-20-003",
+      "format": "multi_item",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Considerando os critérios clínicos de choque séptico propostos pelo Sepsis-3, que identificam um subgrupo de pacientes com sepse e mortalidade hospitalar substancialmente maior, informação importante para a decisão de regulação a partir de serviços sem terapia intensiva, analise as afirmativas a seguir.\n\nI. Há necessidade de vasopressor para manter pressão arterial média de 65 mmHg ou mais.\nII. O lactato sérico permanece acima de 2 mmol/L apesar de reposição volêmica adequada.\nIII. A hemocultura positiva é exigida para confirmar o diagnóstico.\n\nAssinale a alternativa correta.",
+      "correct": "I e II, apenas.",
+      "distractors": [
+        {
+          "body": "I, II e III.",
+          "error_type": "exige cultura"
+        },
+        {
+          "body": "II e III, apenas.",
+          "error_type": "exige cultura e rejeita o vasopressor"
+        },
+        {
+          "body": "I e III, apenas.",
+          "error_type": "exige cultura e rejeita o lactato"
+        },
+        {
+          "body": "I, apenas.",
+          "error_type": "rejeita o critério de lactato"
+        }
+      ],
+      "explanation": "Choque séptico, pelo Sepsis-3, é a sepse com necessidade de vasopressor para manter PAM de 65 mmHg ou mais e lactato acima de 2 mmol/L apesar de reposição volêmica adequada (I e II corretas). A III está errada: hemocultura positiva não é critério; muitos pacientes com sepse têm culturas negativas.",
+      "reference": "Sepsis-3 — The Third International Consensus Definitions for Sepsis and Septic Shock (Singer M. et al., JAMA. 2016;315:801-810)"
+    },
+    {
+      "id": "cp-20-004",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Considerando o uso de escores de triagem para sepse nos serviços de urgência, em que a equipe de acolhimento precisa identificar precocemente os pacientes graves, e a recomendação da Surviving Sepsis Campaign de 2021 sobre o qSOFA em comparação com outras ferramentas, assinale a alternativa correta.",
+      "correct": "O qSOFA não deve ser usado isoladamente na triagem, pois é menos sensível que SIRS, NEWS ou MEWS.",
+      "distractors": [
+        {
+          "body": "O qSOFA positivo é o critério diagnóstico de sepse no Sepsis-3 e substitui a avaliação do escore SOFA.",
+          "error_type": "troca qSOFA por SOFA"
+        },
+        {
+          "body": "O qSOFA inclui lactato acima de 2 mmol/L, pressão sistólica de 100 mmHg ou menos e taquipneia.",
+          "error_type": "inclui componente inexistente"
+        },
+        {
+          "body": "O qSOFA negativo exclui sepse e dispensa a coleta de lactato e o início de antimicrobiano no plantão.",
+          "error_type": "usa escore para excluir"
+        },
+        {
+          "body": "O qSOFA considera frequência cardíaca acima de 90 bpm e temperatura acima de 38 °C como componentes.",
+          "error_type": "troca por critérios de SIRS"
+        }
+      ],
+      "explanation": "A Surviving Sepsis Campaign 2021 recomenda não usar o qSOFA como ferramenta única de triagem, em comparação com SIRS, NEWS ou MEWS, porque sua sensibilidade é baixa. O qSOFA tem três componentes: frequência respiratória de 22 irpm ou mais, alteração do estado mental e pressão sistólica de 100 mmHg ou menos. O diagnóstico de sepse usa o SOFA, e um qSOFA negativo não exclui sepse. Frequência cardíaca e temperatura pertencem à SIRS.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143); Sepsis-3 — The Third International Consensus Definitions for Sepsis and Septic Shock (Singer M. et al., JAMA. 2016;315:801-810)"
+    },
+    {
+      "id": "cp-20-005",
+      "format": "caso_clinico",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Um homem de 57 anos, com celulite extensa em membro inferior, recebeu antimicrobiano na primeira hora e 2 litros de cristaloide no hospital municipal, mas mantém pressão arterial média de 58 mmHg, oligúria e lactato de 3,8 mmol/L. Não há médico habilitado nem material para cateter venoso central no plantão, e a transferência deve levar mais de quatro horas. Tem dois acessos periféricos calibrosos em antebraço. Considerando a situação, assinale a alternativa correta.",
+      "correct": "Iniciar noradrenalina pelo acesso periférico calibroso e proximal, sem esperar o cateter central, vigiando o sítio de infusão.",
+      "distractors": [
+        {
+          "body": "Aguardar a transferência para iniciar vasopressor, que só pode ser infundido com segurança por cateter venoso central.",
+          "error_type": "atrasa o vasopressor"
+        },
+        {
+          "body": "Iniciar dopamina, fármaco de primeira escolha no choque séptico por ser segura em veia periférica de pequeno calibre.",
+          "error_type": "troca o vasopressor e o acesso"
+        },
+        {
+          "body": "Manter apenas infusão de cristaloide até completar 6 litros, reservando qualquer vasopressor para depois desse volume.",
+          "error_type": "exige volume excessivo antes do vasopressor"
+        },
+        {
+          "body": "Administrar adrenalina em bolus de 1 mg a cada três minutos até a pressão arterial média superar 65 mmHg.",
+          "error_type": "usa dose de parada em paciente com pulso"
+        }
+      ],
+      "explanation": "Persistindo a hipotensão após a reposição inicial, indica-se noradrenalina, vasopressor de primeira linha. A Surviving Sepsis Campaign 2021 sugere iniciar o vasopressor por acesso periférico, em vez de atrasá-lo até a obtenção de acesso central, com vigilância do sítio pelo risco de extravasamento. Dopamina não é primeira escolha. Volume excessivo antes do vasopressor prolonga a hipotensão e aumenta o risco de congestão. Bolus de adrenalina de 1 mg é conduta de parada.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143)",
+      "scenario": {
+        "age": 57,
+        "sex": "M",
+        "complaint": "choque séptico sem acesso central disponível",
+        "setting": "hospital municipal"
+      }
+    },
+    {
+      "id": "cp-20-006",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Considerando a reanimação hemodinâmica do adulto com choque séptico em uso de vasopressor, situação em que a definição da meta pressórica orienta o ajuste da dose do fármaco e a avaliação da resposta ao tratamento na sala de emergência, assinale a alternativa correta sobre a meta inicial recomendada.",
+      "correct": "A meta inicial é pressão arterial média de 65 mmHg, preferida a metas mais elevadas.",
+      "distractors": [
+        {
+          "body": "A meta inicial é pressão arterial média de 85 mmHg, que melhora a perfusão renal e a sobrevida no choque séptico.",
+          "error_type": "eleva a meta"
+        },
+        {
+          "body": "A meta é pressão sistólica de 140 mmHg, para compensar a vasodilatação provocada pelos mediadores inflamatórios.",
+          "error_type": "usa meta sistólica alta"
+        },
+        {
+          "body": "A meta é pressão arterial média de 50 mmHg, em estratégia de hipotensão permissiva até o controle do foco.",
+          "error_type": "aplica hipotensão permissiva"
+        },
+        {
+          "body": "A meta é reduzir a frequência cardíaca abaixo de 60 bpm, parâmetro que substitui a pressão na titulação do fármaco.",
+          "error_type": "troca o alvo da titulação"
+        }
+      ],
+      "explanation": "A Surviving Sepsis Campaign 2021 recomenda meta inicial de pressão arterial média de 65 mmHg em adultos com choque séptico em uso de vasopressor, em vez de metas mais altas, que não mostraram benefício e aumentam a exposição ao vasopressor. Hipotensão permissiva é estratégia do trauma hemorrágico, não da sepse. A frequência cardíaca não é o alvo da titulação.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143)"
+    },
+    {
+      "id": "cp-20-007",
+      "format": "padrao",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Considerando o paciente com choque séptico que, após reposição volêmica adequada, necessita de doses crescentes de noradrenalina para manter a pressão arterial média na meta, e a recomendação da Surviving Sepsis Campaign de 2021 sobre a associação de um segundo vasopressor nesse cenário, assinale a alternativa correta.",
+      "correct": "Sugere-se associar vasopressina com noradrenalina entre 0,25 e 0,5 µg/kg/min, em vez de escalonar só a noradrenalina.",
+      "distractors": [
+        {
+          "body": "A vasopressina deve ser o vasopressor inicial e isolado no choque séptico, com a noradrenalina reservada aos casos refratários.",
+          "error_type": "inverte a ordem dos vasopressores"
+        },
+        {
+          "body": "A dopamina é o segundo fármaco recomendado quando a noradrenalina ultrapassa a dose de 0,1 µg/kg/min.",
+          "error_type": "troca o segundo fármaco"
+        },
+        {
+          "body": "A noradrenalina deve ser substituída por fenilefrina assim que a dose ultrapassar 0,25 µg/kg/min.",
+          "error_type": "troca em vez de associar"
+        },
+        {
+          "body": "A vasopressina só deve ser associada quando a pressão arterial média já estiver acima de 90 mmHg.",
+          "error_type": "inverte a indicação"
+        }
+      ],
+      "explanation": "A noradrenalina é a primeira linha. Quando a dose chega a 0,25–0,5 µg/kg/min e a PAM não se mantém, a Surviving Sepsis Campaign 2021 sugere associar vasopressina em vez de apenas aumentar a noradrenalina. A vasopressina não é recomendada como fármaco inicial isolado. Dopamina e fenilefrina não são as escolhas recomendadas nessa etapa. Associar vasopressor em paciente acima da meta não faz sentido.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143)"
+    },
+    {
+      "id": "cp-20-008",
+      "format": "multi_item",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Considerando a escolha do tipo de fluido na reanimação do adulto com sepse ou choque séptico, decisão que influencia a incidência de lesão renal e de acidose hiperclorêmica e que é frequentemente tomada no pronto atendimento antes da transferência, analise as afirmativas a seguir.\n\nI. Cristaloides balanceados são sugeridos em preferência à solução salina a 0,9%.\nII. Amidos, como o hidroxietilamido, não devem ser usados na reanimação.\nIII. Albumina pode ser considerada em pacientes que já receberam grandes volumes de cristaloide.\nIV. Gelatinas são preferíveis aos cristaloides na reanimação inicial.\n\nAssinale a alternativa correta.",
+      "correct": "I, II e III, apenas.",
+      "distractors": [
+        {
+          "body": "I e IV, apenas.",
+          "error_type": "aceita gelatina e rejeita recomendações corretas"
+        },
+        {
+          "body": "II, III e IV, apenas.",
+          "error_type": "aceita gelatina e rejeita balanceados"
+        },
+        {
+          "body": "I, II, III e IV.",
+          "error_type": "aceita gelatina"
+        },
+        {
+          "body": "II e III, apenas.",
+          "error_type": "rejeita a preferência por balanceados"
+        }
+      ],
+      "explanation": "A Surviving Sepsis Campaign 2021 sugere cristaloides balanceados em preferência à salina (I), recomenda não usar amidos, que aumentam lesão renal e mortalidade (II), e sugere considerar albumina em quem recebeu grandes volumes de cristaloide (III). A IV está errada: gelatinas não são recomendadas na reanimação.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143)"
+    },
+    {
+      "id": "cp-20-009",
+      "format": "caso_clinico",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Um homem de 45 anos procura a UPA com febre de 38,6 °C, disúria e dor lombar leve há um dia. Está lúcido, com frequência cardíaca de 104 bpm, pressão arterial de 128 x 80 mmHg, frequência respiratória de 18 irpm e saturação de 97%. O lactato é de 1,4 mmol/L, e a avaliação inicial não identifica disfunção de órgãos, embora a suspeita de infecção urinária persista. Considerando o tempo recomendado para o antimicrobiano, assinale a alternativa correta.",
+      "correct": "Com sepse só possível e sem choque, avalia-se rápido e inicia-se o antimicrobiano em até três horas, se a suspeita persistir.",
+      "distractors": [
+        {
+          "body": "A ausência de hipotensão exclui sepse, e o paciente pode ser liberado sem antimicrobiano até o resultado da urocultura.",
+          "error_type": "exclui sepse pela pressão"
+        },
+        {
+          "body": "A noradrenalina deve ser iniciada de forma preventiva, pois a taquicardia antecede o choque na maioria dos casos.",
+          "error_type": "indica vasopressor sem hipotensão"
+        },
+        {
+          "body": "O corticoide deve ser prescrito já na admissão para impedir a progressão da infecção urinária para choque séptico.",
+          "error_type": "indica corticoide sem choque"
+        },
+        {
+          "body": "O lactato normal exclui sepse em qualquer situação, dispensando reavaliação clínica nas horas seguintes.",
+          "error_type": "usa lactato para excluir"
+        }
+      ],
+      "explanation": "Para adultos com sepse possível, sem choque, a Surviving Sepsis Campaign 2021 sugere avaliação rápida da causa e, se a suspeita de infecção persistir, antimicrobiano em até 3 horas; na sepse provável ou no choque, na primeira hora. A ausência de hipotensão e o lactato normal não excluem sepse, e o paciente precisa de reavaliação. Vasopressor e corticoide não têm indicação sem choque.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143)",
+      "scenario": {
+        "age": 45,
+        "sex": "M",
+        "complaint": "febre e disúria com taquicardia sem hipotensão",
+        "setting": "UPA"
+      }
+    },
+    {
+      "id": "cp-20-010",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Considerando o papel do lactato sérico na abordagem inicial do paciente com suspeita de sepse no pronto atendimento, exame hoje disponível à beira do leito em muitas unidades por gasometria, e sua utilidade para estratificar a gravidade e acompanhar a resposta à reanimação, assinale a alternativa correta.",
+      "correct": "Deve ser medido na suspeita de sepse e repetido quando elevado, com sua redução usada para guiar a reanimação.",
+      "distractors": [
+        {
+          "body": "Um lactato dentro da normalidade exclui sepse e dispensa a coleta de culturas e o início do antimicrobiano.",
+          "error_type": "usa lactato para excluir"
+        },
+        {
+          "body": "Só deve ser dosado em unidade de terapia intensiva, pois não influencia a conduta tomada no pronto atendimento.",
+          "error_type": "restringe o exame"
+        },
+        {
+          "body": "Lactato elevado indica bicarbonato de sódio para corrigir a acidose antes de qualquer reposição volêmica.",
+          "error_type": "indica bicarbonato de rotina"
+        },
+        {
+          "body": "Lactato acima de 2 mmol/L define choque séptico mesmo em paciente sem hipotensão nem uso de vasopressor.",
+          "error_type": "define choque só pelo lactato"
+        }
+      ],
+      "explanation": "A Surviving Sepsis Campaign 2021 sugere medir o lactato na suspeita de sepse e, se elevado, usar sua redução para guiar a reanimação. Lactato normal não exclui sepse. Bicarbonato não é usado para hiperlactatemia com pH igual ou superior a 7,2. Choque séptico exige vasopressor para PAM de 65 mmHg e lactato acima de 2 mmol/L apesar de volume adequado.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143); Sepsis-3 — The Third International Consensus Definitions for Sepsis and Septic Shock (Singer M. et al., JAMA. 2016;315:801-810)"
+    },
+    {
+      "id": "cp-20-011",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Considerando a avaliação da perfusão periférica durante a reanimação do adulto com choque séptico, especialmente em unidades em que a dosagem seriada de lactato não está disponível com a rapidez necessária e o médico plantonista precisa decidir se mantém ou reduz a infusão de volume, assinale a alternativa correta.",
+      "correct": "O tempo de enchimento capilar serve como complemento de outras medidas de perfusão na condução da reanimação.",
+      "distractors": [
+        {
+          "body": "O tempo de enchimento capilar substitui o lactato e dispensa reavaliar pressão arterial, diurese e estado mental.",
+          "error_type": "substitui outras medidas"
+        },
+        {
+          "body": "O tempo de enchimento capilar só tem validade em crianças e não deve ser usado para avaliar adultos com sepse.",
+          "error_type": "restringe à pediatria"
+        },
+        {
+          "body": "O tempo de enchimento capilar prolongado indica suspender o volume, por sugerir sobrecarga hídrica do paciente.",
+          "error_type": "interpreta ao contrário"
+        },
+        {
+          "body": "A diurese não tem valor na avaliação da perfusão do paciente séptico e não deve ser monitorizada no plantão.",
+          "error_type": "descarta parâmetro útil"
+        }
+      ],
+      "explanation": "A Surviving Sepsis Campaign 2021 sugere usar o tempo de enchimento capilar como complemento de outras medidas de perfusão para guiar a reanimação. Ele não substitui lactato, pressão, diurese e estado mental, vale também para adultos e, quando prolongado, indica hipoperfusão, não sobrecarga.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143)"
+    },
+    {
+      "id": "cp-20-012",
+      "format": "caso_clinico",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Uma mulher de 72 anos, com peritonite por perfuração de víscera, foi operada e segue no hospital municipal aguardando UTI. Já recebeu antimicrobiano adequado e reposição volêmica guiada por parâmetros de perfusão, mas há mais de quatro horas precisa de noradrenalina em dose crescente, hoje acima de 0,25 µg/kg/min, para manter a pressão arterial média em 65 mmHg. Considerando o uso de corticoide nesse cenário, assinale a alternativa correta.",
+      "correct": "Sugere-se hidrocortisona intravenosa, em geral 200 mg por dia, no choque com necessidade persistente de vasopressor.",
+      "distractors": [
+        {
+          "body": "Indica-se metilprednisolona em pulsoterapia de 1 g por dia durante três dias, para reverter o choque de forma mais rápida.",
+          "error_type": "troca fármaco e dose"
+        },
+        {
+          "body": "O corticoide deve ser prescrito a todo paciente com sepse, com ou sem choque, logo na admissão ao pronto atendimento.",
+          "error_type": "estende a indicação"
+        },
+        {
+          "body": "A dexametasona deve ser dada antes do antimicrobiano, para evitar insuficiência adrenal durante a indução anestésica.",
+          "error_type": "troca fármaco e momento"
+        },
+        {
+          "body": "O corticoide é contraindicado no choque séptico, pois aumenta a mortalidade por infecção secundária nesses pacientes.",
+          "error_type": "cria contraindicação"
+        }
+      ],
+      "explanation": "Para adultos com choque séptico e necessidade persistente de vasopressor, a Surviving Sepsis Campaign 2021 sugere corticoide intravenoso; o esquema habitual é hidrocortisona 200 mg por dia, iniciada quando a noradrenalina chega a 0,25 µg/kg/min ou mais por pelo menos 4 horas. Não há indicação na sepse sem choque. Pulsoterapia com metilprednisolona e dexametasona antes do antimicrobiano não são recomendadas.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143)",
+      "scenario": {
+        "age": 72,
+        "sex": "F",
+        "complaint": "choque séptico abdominal com noradrenalina crescente",
+        "setting": "hospital municipal"
+      }
+    },
+    {
+      "id": "cp-20-013",
+      "format": "padrao",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Considerando o controle do foco infeccioso no paciente com sepse ou choque séptico, medida que depende muitas vezes de cirurgião, radiologia intervencionista ou transferência, e cuja demora pode anular o benefício do antimicrobiano adequado iniciado no pronto atendimento, assinale a alternativa correta.",
+      "correct": "Foco passível de controle, como abscesso ou cateter infectado, deve ser abordado assim que viável clínica e logisticamente.",
+      "distractors": [
+        {
+          "body": "O controle do foco só deve ser feito após 72 horas de antimicrobiano, quando o paciente estiver estável e sem vasopressor.",
+          "error_type": "adia o controle"
+        },
+        {
+          "body": "O antimicrobiano de amplo espectro dispensa a drenagem de abscessos, que só se indica em caso de falha terapêutica.",
+          "error_type": "substitui drenagem por antibiótico"
+        },
+        {
+          "body": "O cateter venoso suspeito só deve ser retirado se a hemocultura coletada por ele for positiva após cinco dias de incubação.",
+          "error_type": "condiciona a retirada ao resultado"
+        },
+        {
+          "body": "O controle cirúrgico do foco é contraindicado no choque séptico, devendo aguardar a suspensão completa do vasopressor.",
+          "error_type": "cria contraindicação"
+        }
+      ],
+      "explanation": "A Surviving Sepsis Campaign 2021 recomenda identificar rapidamente a fonte que exige controle (abscesso, víscera perfurada, obstrução urinária, cateter infectado) e realizar a intervenção assim que for viável do ponto de vista clínico e logístico. O antimicrobiano não substitui a drenagem, o cateter suspeito deve ser removido após obter outro acesso, e o choque não contraindica o controle do foco — muitas vezes é o que permite revertê-lo.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143)"
+    },
+    {
+      "id": "cp-20-014",
+      "format": "multi_item",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Considerando o reconhecimento de disfunção orgânica no paciente com infecção atendido no pronto atendimento, elemento central da definição atual de sepse e da estratificação feita pelo escore SOFA, que avalia seis sistemas orgânicos, analise as afirmativas a seguir.\n\nI. Rebaixamento do nível de consciência pode indicar disfunção orgânica.\nII. Oligúria e elevação da creatinina podem indicar disfunção renal.\nIII. Hipoxemia com queda da relação PaO2/FiO2 indica disfunção respiratória.\nIV. Febre alta isolada, sem outras alterações, caracteriza disfunção orgânica.\n\nAssinale a alternativa correta.",
+      "correct": "I, II e III, apenas.",
+      "distractors": [
+        {
+          "body": "I e II, apenas.",
+          "error_type": "rejeita a disfunção respiratória"
+        },
+        {
+          "body": "III e IV, apenas.",
+          "error_type": "aceita febre como disfunção"
+        },
+        {
+          "body": "I, II, III e IV.",
+          "error_type": "aceita febre como disfunção"
+        },
+        {
+          "body": "II, III e IV, apenas.",
+          "error_type": "aceita febre como disfunção"
+        }
+      ],
+      "explanation": "O SOFA avalia sistema nervoso central (Glasgow), rim (creatinina ou diurese), respiração (PaO2/FiO2), coagulação, fígado e sistema cardiovascular. Rebaixamento de consciência, oligúria e hipoxemia são sinais de disfunção orgânica (I, II e III). A IV está errada: febre é resposta à infecção, não disfunção de órgão.",
+      "reference": "Sepsis-3 — The Third International Consensus Definitions for Sepsis and Septic Shock (Singer M. et al., JAMA. 2016;315:801-810)"
+    },
+    {
+      "id": "cp-20-015",
+      "format": "padrao",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Considerando o manejo da acidose metabólica no paciente com choque séptico e hiperlactatemia, situação em que a gasometria frequentemente mostra pH baixo e bicarbonato reduzido, e a recomendação atual sobre a administração de bicarbonato de sódio nesses pacientes, assinale a alternativa correta.",
+      "correct": "Não se usa bicarbonato para hiperlactatemia com pH de 7,2 ou mais; ele é considerado na acidemia grave com lesão renal aguda.",
+      "distractors": [
+        {
+          "body": "O bicarbonato deve ser administrado de rotina sempre que o lactato ultrapassar 4 mmol/L, independentemente do pH arterial.",
+          "error_type": "indica de rotina"
+        },
+        {
+          "body": "O bicarbonato melhora a resposta ao vasopressor e é tratamento de primeira linha do choque séptico com acidose láctica.",
+          "error_type": "atribui benefício inexistente"
+        },
+        {
+          "body": "O bicarbonato é contraindicado em qualquer situação na sepse, mesmo na acidemia grave associada à lesão renal aguda.",
+          "error_type": "generaliza a contraindicação"
+        },
+        {
+          "body": "A meta do tratamento é corrigir o pH até 7,40 com bicarbonato, antes de iniciar a reposição volêmica e o vasopressor.",
+          "error_type": "cria meta e ordem inadequadas"
+        }
+      ],
+      "explanation": "A Surviving Sepsis Campaign 2021 recomenda não usar bicarbonato para tratar hiperlactatemia por hipoperfusão com pH igual ou superior a 7,2, e sugere considerá-lo na acidemia metabólica grave (pH de 7,2 ou menos) associada a lesão renal aguda moderada a grave. O tratamento da acidose láctica é restaurar a perfusão com volume, vasopressor e controle do foco.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143)"
+    },
+    {
+      "id": "cp-20-016",
+      "format": "caso_clinico",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Um homem de 60 anos, com 70 kg, chega à UPA com febre, dor lombar e calafrios. Tem pressão arterial de 78 x 40 mmHg, frequência cardíaca de 124 bpm, pele moteada e lactato de 5 mmol/L. Não há sinais de congestão pulmonar nem história de insuficiência cardíaca. O antimicrobiano foi iniciado após a coleta de culturas. Considerando a reposição volêmica inicial recomendada, assinale a alternativa correta.",
+      "correct": "Infundir cerca de 2.100 mL de cristaloide nas primeiras três horas, reavaliando a resposta e os sinais de congestão.",
+      "distractors": [
+        {
+          "body": "Infundir 500 mL de cristaloide e aguardar seis horas antes de reavaliar a necessidade de mais volume ou de vasopressor.",
+          "error_type": "subdosa e atrasa a reavaliação"
+        },
+        {
+          "body": "Infundir 6 litros de cristaloide na primeira hora, antes de qualquer reavaliação, para normalizar logo o lactato.",
+          "error_type": "volume excessivo sem reavaliação"
+        },
+        {
+          "body": "Evitar cristaloide e usar hidroxietilamido na dose de 30 mL/kg, por ter maior efeito de expansão plasmática.",
+          "error_type": "usa fluido contraindicado"
+        },
+        {
+          "body": "Restringir o volume a 10 mL/kg pela idade do paciente, iniciando dobutamina para corrigir a hipotensão.",
+          "error_type": "restringe volume e troca o fármaco"
+        }
+      ],
+      "explanation": "Na hipoperfusão induzida por sepse ou no choque séptico, a Surviving Sepsis Campaign 2021 sugere ao menos 30 mL/kg de cristaloide nas primeiras 3 horas, com reavaliação frequente: para 70 kg, cerca de 2.100 mL. Subdosar e esperar seis horas atrasa a reanimação; infundir volume excessivo sem reavaliar aumenta o risco de congestão. Amidos não devem ser usados. A idade, sem outros fatores, não justifica restringir volume, e dobutamina não é vasopressor.",
+      "reference": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Evans L. et al., Crit Care Med. 2021;49:e1063-e1143)",
+      "scenario": {
+        "age": 60,
+        "sex": "M",
+        "complaint": "pielonefrite com hipotensão e lactato 5",
+        "setting": "UPA"
+      }
+    }
+  ]
+}
