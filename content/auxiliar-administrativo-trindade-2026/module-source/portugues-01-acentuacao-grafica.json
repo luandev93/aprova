@@ -31,28 +31,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Ontem, a chefia pode concluir a análise antes do prazo.",
-            "is_correct": false
+            "body": "Hoje, a chefia pôde concluir a análise se receber os anexos.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Ontem, a chefia pôde concluir a análise antes do prazo.",
-            "is_correct": true
+            "body": "A chefia não pôde analisar o processo neste momento, pois ainda aguarda os documentos de hoje.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Hoje, a chefia pôde concluir a análise se receber os anexos.",
-            "is_correct": false
+            "body": "Ontem, a chefia pode concluir a análise antes do prazo.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "A chefia não pôde analisar o processo neste momento, pois ainda aguarda os documentos de hoje.",
-            "is_correct": false
+            "body": "Ontem, a chefia pôde concluir a análise antes do prazo.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "A equipe sempre pôde acessar o sistema quando ele está disponível.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Pôde” é a forma do pretérito perfeito e recebe acento diferencial para se distinguir de “pode”, forma do presente. Na frase correta, o marcador “ontem” exige o passado.",
@@ -72,28 +77,33 @@
         "options": [
           {
             "position": 1,
-            "body": "herói — ideia",
-            "is_correct": true
+            "body": "heroi — idéia",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "heroi — idéia",
-            "is_correct": false
+            "body": "herói — ideia",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "heróí — idéia",
-            "is_correct": false
+            "body": "herói — idéia",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "heroi — ideia",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "herói — idéia",
-            "is_correct": false
+            "body": "heróí — idéia",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Herói” é oxítona com ditongo aberto tônico e mantém o acento. “Ideia” é paroxítona com ditongo aberto e perdeu o acento com o Acordo Ortográfico.",
@@ -114,28 +124,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O acento ocorre porque a palavra é proparoxítona.",
-            "is_correct": false
+            "body": "O acento decorre de regra aplicável a toda palavra terminada em “a”.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "O acento decorre de regra aplicável a toda palavra terminada em “a”.",
-            "is_correct": false
+            "body": "A palavra é oxítona terminada em ditongo aberto.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "O “i” tônico forma hiato, fica sozinho na sílaba e recebe acento nas condições da regra.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O acento é diferencial e serve para distinguir “saída” de outra palavra homógrafa.",
-            "is_correct": false
+            "body": "O acento ocorre porque a palavra é proparoxítona.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "A palavra é oxítona terminada em ditongo aberto.",
-            "is_correct": false
+            "body": "O acento é diferencial e serve para distinguir “saída” de outra palavra homógrafa.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Em “saída” (sa-í-da), o “i” é tônico e forma hiato, ficando sozinho na sílaba. A regra do hiato justifica o acento.",
@@ -155,28 +170,33 @@
         "options": [
           {
             "position": 1,
-            "body": "relatório — possível — caráter",
-            "is_correct": false
+            "body": "saída — saúde — baú",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "médico — público — lâmpada",
-            "is_correct": true
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "também — alguém — parabéns",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "saída — saúde — baú",
-            "is_correct": false
+            "body": "relatório — possível — caráter",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "fácil — júri — tórax",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Médico”, “público” e “lâmpada” têm a sílaba tônica na antepenúltima posição; todas as proparoxítonas são acentuadas.",
@@ -197,27 +217,32 @@
           {
             "position": 1,
             "body": "item",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "jovem",
-            "is_correct": false
+            "body": "ordem",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "também",
-            "is_correct": true
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "ordem",
-            "is_correct": false
+            "body": "jovem",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "origem",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Também” é oxítona terminada em “em”, por isso recebe acento. As demais são paroxítonas e não recebem acento pela regra apresentada.",
@@ -237,28 +262,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Apenas III.",
-            "is_correct": false
+            "body": "Apenas I.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Apenas I.",
-            "is_correct": false
+            "body": "Apenas III.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "Apenas II e III.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Apenas I e II.",
-            "is_correct": true
+            "body": "I, II e III.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "I, II e III.",
-            "is_correct": false
+            "body": "Apenas I e II.",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "I e II estão corretas. A afirmativa III é falsa: a terminação “a” é comum em paroxítonas não acentuadas, como “casa”.",
@@ -278,28 +308,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O servidor saiu cedo pôr causa da reunião.",
-            "is_correct": false
+            "body": "O setor deve pôrque a data no cabeçalho.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "É necessário por o número do processo no campo indicado.",
-            "is_correct": false
+            "body": "O servidor saiu cedo pôr causa da reunião.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "A equipe decidiu pôr os documentos na pasta correta.",
-            "is_correct": true
+            "body": "É necessário por o número do processo no campo indicado.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "O setor deve pôrque a data no cabeçalho.",
-            "is_correct": false
+            "body": "A equipe decidiu pôr os documentos na pasta correta.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "O formulário foi enviado pôr e-mail.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Pôr”, verbo, recebe acento diferencial; a preposição “por” não recebe. A frase C usa o verbo no sentido de colocar.",
@@ -319,28 +354,33 @@
         "options": [
           {
             "position": 1,
-            "body": "O setor têm três computadores disponíveis.",
-            "is_correct": false
+            "body": "A unidade têm um servidor responsável pelo arquivo.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "Os setores tem três computadores disponíveis.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "A unidade têm um servidor responsável pelo arquivo.",
-            "is_correct": false
+            "body": "As unidades têm procedimentos próprios de conferência.",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "As unidades têm procedimentos próprios de conferência.",
-            "is_correct": true
+            "body": "A chefia e o protocolo tem acesso ao sistema.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "A chefia e o protocolo tem acesso ao sistema.",
-            "is_correct": false
+            "body": "O setor têm três computadores disponíveis.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Na terceira pessoa do plural, usa-se “têm”; na terceira pessoa do singular, “tem”. “As unidades têm” está correto.",
@@ -361,27 +401,32 @@
           {
             "position": 1,
             "body": "vôo",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "enjôo",
-            "is_correct": false
+            "body": "enjoo",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "vôos",
-            "is_correct": false
+            "body": "lêem",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "enjoo",
-            "is_correct": true
+            "body": "vôos",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "lêem",
-            "is_correct": false
+            "body": "enjôo",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Com o Acordo Ortográfico, palavras como “voo” e “enjoo” perderam o circunflexo, assim como “leem”. Entre as opções, “enjoo” está correta.",
@@ -401,28 +446,33 @@
         "options": [
           {
             "position": 1,
-            "body": "feiúra",
-            "is_correct": false
+            "body": "feiura",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "feiura",
-            "is_correct": true
+            "body": "bocaiúva",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "bocaiúva",
-            "is_correct": false
+            "body": "feiúra",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "baú",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "saída",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Feiura” perdeu o acento no “u” porque, em palavra paroxítona, o “i” ou “u” tônico após ditongo não recebe acento nessa configuração. “Baú” e “saída” seguem outras condições e mantêm o acento.",
@@ -442,28 +492,33 @@
         "options": [
           {
             "position": 1,
-            "body": "ideia",
-            "is_correct": false
+            "body": "heroico",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "assembleia",
-            "is_correct": false
+            "body": "jiboia",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "heroico",
-            "is_correct": false
+            "body": "Piauí",
+            "is_correct": true,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "jiboia",
-            "is_correct": false
+            "body": "ideia",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Piauí",
-            "is_correct": true
+            "body": "assembleia",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Piauí” mantém o acento no “i” tônico em hiato. “Ideia”, “assembleia”, “heroico” e “jiboia” são exemplos de formas que perderam o acento dos ditongos abertos em paroxítonas.",
@@ -484,27 +539,32 @@
           {
             "position": 1,
             "body": "fácil — júri — tórax",
-            "is_correct": true
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "facil — júri — tórax",
-            "is_correct": false
+            "body": "fácil — júri — torax",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "fácil — juri — toráx",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "fácíl — júri — tórax",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "fácil — júri — torax",
-            "is_correct": false
+            "body": "facil — júri — tórax",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Fácil”, “júri” e “tórax” são paroxítonas que recebem acento em razão de suas terminações.",
@@ -524,28 +584,33 @@
         "options": [
           {
             "position": 1,
-            "body": "Ele têm acesso; eles tem acesso; ele vêm cedo; eles vem cedo.",
-            "is_correct": false
+            "body": "Ele têm acesso; eles têm acesso; ele vem cedo; eles vem cedo.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "Ele tem acesso; eles têm acesso; ele vem cedo; eles vêm cedo.",
-            "is_correct": true
+            "body": "Ele tem acesso; eles tem acesso; ele vêm cedo; eles vêm cedo.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "Ele têm acesso; eles têm acesso; ele vem cedo; eles vem cedo.",
-            "is_correct": false
+            "body": "Ele tem acesso; eles têm acesso; ele vêm cedo; eles vem cedo.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "Ele tem acesso; eles tem acesso; ele vêm cedo; eles vêm cedo.",
-            "is_correct": false
+            "body": "Ele tem acesso; eles têm acesso; ele vem cedo; eles vêm cedo.",
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "Ele tem acesso; eles têm acesso; ele vêm cedo; eles vem cedo.",
-            "is_correct": false
+            "body": "Ele têm acesso; eles tem acesso; ele vêm cedo; eles vem cedo.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Singular: “ele tem”, “ele vem”. Plural: “eles têm”, “eles vêm”. Os acentos diferenciais marcam a forma plural.",
@@ -565,28 +630,33 @@
         "options": [
           {
             "position": 1,
-            "body": "oxítona terminada em “a”.",
-            "is_correct": false
+            "body": "paroxítona terminada em “r”.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "paroxítona terminada em ditongo.",
-            "is_correct": false
+            "body": "monossílabo tônico.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "monossílabo tônico.",
-            "is_correct": false
+            "body": "oxítona terminada em “a”.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "proparoxítona.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "paroxítona terminada em “r”.",
-            "is_correct": false
+            "body": "paroxítona terminada em ditongo.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "“Lâmpada” é proparoxítona, pois a sílaba tônica é a antepenúltima. Toda proparoxítona é acentuada.",
@@ -606,28 +676,33 @@
         "options": [
           {
             "position": 1,
-            "body": "manter “gratuíto”, pois todo “i” tônico recebe acento.",
-            "is_correct": false
+            "body": "substituir por “gratuito”, sem acento.",
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "substituir por “gratúito”.",
-            "is_correct": false
+            "body": "as duas formas, “gratuito” e “gratuíto”, são equivalentes na escrita formal.",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "substituir por “gratuito”, sem acento.",
-            "is_correct": true
+            "body": "substituir por “gratuîtó”.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "substituir por “gratuîtó”.",
-            "is_correct": false
+            "body": "manter “gratuíto”, pois todo “i” tônico recebe acento.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "as duas formas, “gratuito” e “gratuíto”, são equivalentes na escrita formal.",
-            "is_correct": false
+            "body": "substituir por “gratúito”.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "A grafia padrão é “gratuito”, sem acento gráfico. A sequência “ui” funciona como ditongo na pronúncia-padrão indicada para a forma escrita.",
@@ -647,28 +722,33 @@
         "options": [
           {
             "position": 1,
-            "body": "V, F, V.",
-            "is_correct": false
+            "body": "V, V, V.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "F, V, F.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "V, V, V.",
-            "is_correct": false
+            "body": "V, F, V.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "F, F, V.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "V, V, F.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "As duas primeiras são verdadeiras. “Ideia” não recebe mais acento na ortografia vigente.",
@@ -689,28 +769,33 @@
         "options": [
           {
             "position": 1,
-            "body": "“Baú” recebe acento porque é proparoxítona.",
-            "is_correct": false
+            "body": "“Tórax” recebe acento porque é oxítona terminada em “x”.",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "“Você” recebe acento porque é paroxítona terminada em “e”.",
-            "is_correct": false
+            "body": "“Saúde” recebe acento no “u” por regra de hiato.",
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "“Tórax” recebe acento porque é oxítona terminada em “x”.",
-            "is_correct": false
+            "body": "“Público” recebe acento por ser paroxítona terminada em “o”.",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "“Público” recebe acento por ser paroxítona terminada em “o”.",
-            "is_correct": false
+            "body": "“Você” recebe acento porque é paroxítona terminada em “e”.",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "“Saúde” recebe acento no “u” por regra de hiato.",
-            "is_correct": true
+            "body": "“Baú” recebe acento porque é proparoxítona.",
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Em “saúde”, o “u” tônico forma hiato e recebe acento nas condições da regra. As classificações apresentadas nos demais itens estão erradas.",
@@ -730,28 +815,33 @@
         "options": [
           {
             "position": 1,
-            "body": "ideia — jiboia — heroico",
-            "is_correct": true
+            "body": "idéia — jibóia — heróico",
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
-            "body": "idéia — jibóia — heróico",
-            "is_correct": false
+            "body": "facil — torax — juri",
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
-            "body": "saude — bau — saida",
-            "is_correct": false
+            "body": "voce — tambem — parabens",
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
-            "body": "facil — torax — juri",
-            "is_correct": false
+            "body": "saude — bau — saida",
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
-            "body": "voce — tambem — parabens",
-            "is_correct": false
+            "body": "ideia — jiboia — heroico",
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "Na ortografia atual, “ideia”, “jiboia” e “heroico” são escritas sem acento. As demais alternativas contêm palavras que exigem acento ou grafias antigas.",
