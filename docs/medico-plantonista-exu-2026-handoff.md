@@ -25,8 +25,8 @@
 |---|---|---|
 | F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
 | F1 — Calibração e matriz de slots | **Concluída para Medicina**: 3 cadernos médicos IGEDUC medidos; perfil bimodal documentado no plano | 3 provas médicas + matriz |
-| F2 — Aulas | Em andamento | 8 / 82 |
-| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 127 / 1.200 (mínimo 1.000) |
+| F2 — Aulas | Em andamento | 9 / 82 |
+| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 143 / 1.200 (mínimo 1.000) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run) | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
@@ -38,9 +38,9 @@
 | Língua Portuguesa | 10 × 1,25 | 15 | 0 / 15 | 0 / 200 |
 | História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 1 / 10 | 15 / 110 |
 | Direito Administrativo | 5 × 1,25 | 9 | 0 / 9 | 0 / 110 |
-| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 7 / 30 | 112 / 480 |
+| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 8 / 30 | 128 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 0 / 18 | 0 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **8 / 82** | **127 / 1.200** |
+| **Total** | **50 / 100 pts** | **82** | **9 / 82** | **143 / 1.200** |
 
 ## Edital — fonte e fatos
 
@@ -95,6 +95,8 @@ Administrativo — não Matemática, Informática ou Raciocínio Lógico.
 | 18 | 2026-09-23 | *este commit* | **cp-22 Suporte Básico de Vida (BLS)**: aula AHA 2025 + 16 questões originais (5 fáceis/6 médias/5 difíceis; 4 multi-item; 2 casos). Recorte deliberadamente distinto do cp-19: reconhecimento/gasping, parada respiratória com pulso, bolsa-máscara, qualidade/CCF, DEA, opioides, FBAO 2025 (5 golpes dorsais + 5 abdominais; gestante com torácicas; sem varredura cega), obesidade e RCP mecânica. Busca cruzada por frases distintivas: 0 correspondências. Banco chega a 111 questões; todas PENDENTE | Próximo: cp-08 Dor Torácica/SCA e depois cp-05 Choque |
 
 | 19 | 2026-09-23 | *este commit* | **F1 médica concluída + cp-08 Dor Torácica/SCA**: medidos 75 itens profissionais em 3 provas IGEDUC anexadas (Altos: média 754, 67% multi; Salgueiro: média 110, 0% multi; Jati: média 717, 67% multi), documentando perfil bimodal. cp-08: aula com ACC/AHA 2025 + Chest Pain 2021 e 16 questões originais (5 fáceis/6 médias/5 difíceis; 6 multi, 2 casos, 8 diretas), incluindo ECG ≤10 min, hs-cTn, oxigênio <90%, nitrato/PDE5/RV, AAS/P2Y12, reperfusão FMC→PCI 120 min, fibrinólise/contraindicações, NSTE-ACS, radial e estatina. Questões PENDENTE | Próximo: cp-05 Choque; depois cp-09 Emergências Cardiovasculares e cp-01 AVC |
+
+| 20 | 2026-09-23 | *este commit* | **cp-05 Choque**: aula + 16 questões originais sobre choque hipovolêmico/hemorrágico, cardiogênico, distributivo e obstrutivo; fontes ATLS 11, SSC 2026, ACC/AHA SCA 2025 e AHA/ACC TEP 2026. 5 fáceis/6 médias/5 difíceis, 5 multi-item e 2 casos. Busca cruzada prévia por 16 conjuntos de frases distintivas: zero correspondências. Questões permanecem PENDENTE | Próximo: cp-09 Emergências Cardiovasculares; depois cp-01 AVC e cp-17 Intoxicações |
 
 ## O simulado é 100% do cargo?
 
