@@ -48,31 +48,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Conferir identificação, integridade aparente, anexos exigidos e campos essenciais antes do encaminhamento.",
-            "is_correct": true
+            "body": "Descartar cópias que pareçam repetidas sem verificar o fluxo.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Alterar dados do interessado para adequá-los ao padrão do setor.",
+            "body": "Registrar somente no fim da semana.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Separar anexos do requerimento e encaminhá-los sem referência entre si.",
+            "body": "Alterar dados do interessado para adequá-los ao padrão do setor.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Descartar cópias que pareçam repetidas sem verificar o fluxo.",
-            "is_correct": false
+            "body": "Conferir identificação, integridade aparente, anexos exigidos e campos essenciais antes do encaminhamento.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Registrar somente no fim da semana.",
+            "body": "Separar anexos do requerimento e encaminhá-los sem referência entre si.",
             "is_correct": false
           }
         ],
@@ -99,31 +99,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar a ocorrência/pendência conforme o fluxo e evitar alterar o documento sem autorização.",
-            "is_correct": true
+            "body": "eliminar as páginas soltas.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "reorganizar por suposição e completar a numeração manualmente.",
+            "body": "encaminhar sem qualquer observação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminar as páginas soltas.",
-            "is_correct": false
+            "body": "registrar a ocorrência/pendência conforme o fluxo e evitar alterar o documento sem autorização.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "carimbar como completo sem conferir.",
+            "body": "reorganizar por suposição e completar a numeração manualmente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "encaminhar sem qualquer observação.",
+            "body": "carimbar como completo sem conferir.",
             "is_correct": false
           }
         ],
@@ -150,31 +150,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "abreviar nomes livremente.",
-            "is_correct": false
+            "body": "reproduzir fielmente os dados e sinalizar divergências em vez de inventar informação.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "corrigir datas com base na memória.",
+            "body": "substituir números ilegíveis por zeros.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "reproduzir fielmente os dados e sinalizar divergências em vez de inventar informação.",
-            "is_correct": true
+            "body": "abreviar nomes livremente.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "substituir números ilegíveis por zeros.",
+            "body": "preencher campos ausentes com estimativa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "preencher campos ausentes com estimativa.",
+            "body": "corrigir datas com base na memória.",
             "is_correct": false
           }
         ],
@@ -201,7 +201,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "misturar processos de assuntos diferentes para economizar espaço.",
+            "body": "renomear arquivos a cada consulta conforme preferência pessoal.",
             "is_correct": false
           },
           {
@@ -213,14 +213,14 @@
           {
             "position": 3,
             "label": "C",
-            "body": "renomear arquivos a cada consulta conforme preferência pessoal.",
-            "is_correct": false
+            "body": "identificar e classificar os documentos segundo critérios padronizados do setor.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "identificar e classificar os documentos segundo critérios padronizados do setor.",
-            "is_correct": true
+            "body": "misturar processos de assuntos diferentes para economizar espaço.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -252,31 +252,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "reter obrigatoriamente o original.",
+            "body": "recusar a cópia em todos os casos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "exigir reconhecimento de firma em qualquer situação.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "conferir o original e aplicar o procedimento de autenticação previsto, sem criar exigência adicional.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "alterar o documento para padronizar a assinatura.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "alterar o documento para padronizar a assinatura.",
+            "body": "exigir reconhecimento de firma em qualquer situação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "recusar a cópia em todos os casos.",
+            "body": "reter obrigatoriamente o original.",
             "is_correct": false
           }
         ],
@@ -303,32 +303,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar a pendência conforme o procedimento e orientar o usuário sobre o item faltante.",
-            "is_correct": true
+            "body": "apagar a referência ao anexo ausente.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar um terceiro anexo fictício.",
+            "body": "aceitar como completo e ocultar a falta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar a referência ao anexo ausente.",
+            "body": "substituir o anexo por documento de outro usuário.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "aceitar como completo e ocultar a falta.",
+            "body": "criar um terceiro anexo fictício.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "substituir o anexo por documento de outro usuário.",
-            "is_correct": false
+            "body": "registrar a pendência conforme o procedimento e orientar o usuário sobre o item faltante.",
+            "is_correct": true
           }
         ],
         "explanation": "A falta deve ser identificada e tratada conforme o fluxo; não se altera o conteúdo nem se mascara a pendência.",
@@ -354,14 +354,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "decorar a capa.",
+            "body": "eliminar necessidade de encaminhamento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "permitir rastreabilidade temporal e apoiar controle de prazos.",
-            "is_correct": true
+            "body": "dispensar identificação do interessado.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -372,13 +372,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "dispensar identificação do interessado.",
-            "is_correct": false
+            "body": "permitir rastreabilidade temporal e apoiar controle de prazos.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "eliminar necessidade de encaminhamento.",
+            "body": "decorar a capa.",
             "is_correct": false
           }
         ],
@@ -405,13 +405,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "abri-lo para satisfazer curiosidade antes do registro.",
+            "body": "fotografá-lo para grupo informal.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "fotografá-lo para grupo informal.",
+            "body": "divulgar o conteúdo para acelerar a análise.",
             "is_correct": false
           },
           {
@@ -423,13 +423,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "deixá-lo em balcão aberto.",
+            "body": "abri-lo para satisfazer curiosidade antes do registro.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "divulgar o conteúdo para acelerar a análise.",
+            "body": "deixá-lo em balcão aberto.",
             "is_correct": false
           }
         ],
@@ -456,14 +456,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "eliminar a segunda automaticamente.",
+            "body": "misturar as páginas das duas vias.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "misturar as páginas das duas vias.",
-            "is_correct": false
+            "body": "verificar se ambas têm função no processo, assinaturas, autenticações, anexos ou destinação distintas.",
+            "is_correct": true
           },
           {
             "position": 3,
@@ -474,14 +474,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "apagar as duas e pedir nova emissão.",
+            "body": "eliminar a segunda automaticamente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "verificar se ambas têm função no processo, assinaturas, autenticações, anexos ou destinação distintas.",
-            "is_correct": true
+            "body": "apagar as duas e pedir nova emissão.",
+            "is_correct": false
           }
         ],
         "explanation": "Duplicidade aparente não autoriza descarte automático; diferenças formais ou funcionais podem ser relevantes.",
@@ -507,25 +507,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "confirmar a versão válida com a origem/responsável e registrar a referência correta antes do uso.",
-            "is_correct": true
+            "body": "escolher o arquivo maior.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar a versão mais antiga por data.",
-            "is_correct": false
+            "body": "confirmar a versão válida com a origem/responsável e registrar a referência correta antes do uso.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "escolher o arquivo maior.",
+            "body": "mesclar os dois automaticamente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "mesclar os dois automaticamente.",
+            "body": "apagar a versão mais antiga por data.",
             "is_correct": false
           },
           {
@@ -558,14 +558,14 @@
           {
             "position": 1,
             "label": "A",
-            "body": "assinar pelo interessado para agilizar.",
+            "body": "considerar assinatura dispensada sem base.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registrar a ausência e orientar correção conforme o fluxo.",
-            "is_correct": true
+            "body": "ocultar a página.",
+            "is_correct": false
           },
           {
             "position": 3,
@@ -576,13 +576,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "considerar assinatura dispensada sem base.",
-            "is_correct": false
+            "body": "registrar a ausência e orientar correção conforme o fluxo.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ocultar a página.",
+            "body": "assinar pelo interessado para agilizar.",
             "is_correct": false
           }
         ],
@@ -609,32 +609,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "considerar legível porque existe arquivo.",
+            "body": "tentar adivinhar o conteúdo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "tentar adivinhar o conteúdo.",
+            "body": "arquivar como definitivo sem observação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar contraste e preencher manualmente dados que continuam ilegíveis.",
+            "body": "considerar legível porque existe arquivo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "solicitar ou providenciar nova digitalização/cópia legível conforme o fluxo.",
-            "is_correct": true
+            "body": "alterar contraste e preencher manualmente dados que continuam ilegíveis.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "arquivar como definitivo sem observação.",
-            "is_correct": false
+            "body": "solicitar ou providenciar nova digitalização/cópia legível conforme o fluxo.",
+            "is_correct": true
           }
         ],
         "explanation": "A informação precisa ser utilizável; documento ilegível deve ser corrigido por nova captura/cópia adequada, não por adivinhação.",
@@ -660,31 +660,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir o conteúdo do documento.",
+            "body": "dispensar controle de acesso.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "facilitar identificação, recuperação e rastreabilidade.",
-            "is_correct": true
+            "body": "permitir alteração livre do documento.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminar necessidade de guarda.",
-            "is_correct": false
+            "body": "facilitar identificação, recuperação e rastreabilidade.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "permitir alteração livre do documento.",
+            "body": "eliminar necessidade de guarda.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "dispensar controle de acesso.",
+            "body": "substituir o conteúdo do documento.",
             "is_correct": false
           }
         ],
@@ -711,8 +711,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "descartar para evitar retrabalho.",
-            "is_correct": false
+            "body": "registrar/encaminhar corretamente segundo o fluxo, preservando a rastreabilidade.",
+            "is_correct": true
           },
           {
             "position": 2,
@@ -729,14 +729,14 @@
           {
             "position": 4,
             "label": "D",
-            "body": "devolver sem qualquer registro quando o sistema exige controle.",
+            "body": "descartar para evitar retrabalho.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar/encaminhar corretamente segundo o fluxo, preservando a rastreabilidade.",
-            "is_correct": true
+            "body": "devolver sem qualquer registro quando o sistema exige controle.",
+            "is_correct": false
           }
         ],
         "explanation": "O erro de destino deve ser corrigido no fluxo, mantendo registro quando exigido.",
@@ -762,31 +762,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "embaralhar a ordem para evitar viés.",
-            "is_correct": false
-          },
-          {
-            "position": 2,
-            "label": "B",
             "body": "manter/estabelecer a ordenação prevista pelo método de arquivamento ou processo, sem romper vínculos documentais.",
             "is_correct": true
           },
           {
+            "position": 2,
+            "label": "B",
+            "body": "separar anexos de suas referências.",
+            "is_correct": false
+          },
+          {
             "position": 3,
             "label": "C",
-            "body": "separar anexos de suas referências.",
+            "body": "retirar páginas com pouca informação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "retirar páginas com pouca informação.",
+            "body": "ordenar apenas por cor do papel.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ordenar apenas por cor do papel.",
+            "body": "embaralhar a ordem para evitar viés.",
             "is_correct": false
           }
         ],
@@ -819,26 +819,26 @@
           {
             "position": 2,
             "label": "B",
-            "body": "marcar como completo porque os anexos existem.",
+            "body": "encaminhar como definitivo e ocultar a falta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar a pendência e orientar o complemento conforme o fluxo.",
-            "is_correct": true
+            "body": "alterar o formulário para remover o campo.",
+            "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o formulário para remover o campo.",
+            "body": "marcar como completo porque os anexos existem.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "encaminhar como definitivo e ocultar a falta.",
-            "is_correct": false
+            "body": "registrar a pendência e orientar o complemento conforme o fluxo.",
+            "is_correct": true
           }
         ],
         "explanation": "Anexos completos não suprem automaticamente campo obrigatório do requerimento.",
@@ -864,32 +864,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "autenticar mesmo assim porque a maioria dos dados coincide.",
+            "body": "corrigir a cópia à mão e autenticar.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "corrigir a cópia à mão e autenticar.",
+            "body": "autenticar mesmo assim porque a maioria dos dados coincide.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "desconsiderar a divergência se o usuário estiver com pressa.",
+            "body": "alterar o original.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o original.",
-            "is_correct": false
+            "body": "não atestar conformidade e orientar a regularização conforme o procedimento.",
+            "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "não atestar conformidade e orientar a regularização conforme o procedimento.",
-            "is_correct": true
+            "body": "desconsiderar a divergência se o usuário estiver com pressa.",
+            "is_correct": false
           }
         ],
         "explanation": "Autenticação de cópia pressupõe correspondência com o original; divergência impede atestar conformidade.",
@@ -915,8 +915,8 @@
           {
             "position": 1,
             "label": "A",
-            "body": "renomeá-lo segundo padrão institucional preservando vínculo e metadados relevantes, quando o procedimento permitir.",
-            "is_correct": true
+            "body": "salvar várias cópias com nomes aleatórios.",
+            "is_correct": false
           },
           {
             "position": 2,
@@ -933,8 +933,8 @@
           {
             "position": 4,
             "label": "D",
-            "body": "salvar várias cópias com nomes aleatórios.",
-            "is_correct": false
+            "body": "renomeá-lo segundo padrão institucional preservando vínculo e metadados relevantes, quando o procedimento permitir.",
+            "is_correct": true
           },
           {
             "position": 5,
@@ -966,31 +966,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "deixá-los disponíveis a qualquer servidor independentemente da função.",
-            "is_correct": false
+            "body": "aplicar acesso conforme necessidade e regras institucionais, evitando exposição desnecessária.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar conta compartilhada sem controle.",
+            "body": "deixá-los disponíveis a qualquer servidor independentemente da função.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "publicar lista de dados para facilitar busca.",
+            "body": "dispensar registro de acesso em qualquer situação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "aplicar acesso conforme necessidade e regras institucionais, evitando exposição desnecessária.",
-            "is_correct": true
+            "body": "usar conta compartilhada sem controle.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "dispensar registro de acesso em qualquer situação.",
+            "body": "publicar lista de dados para facilitar busca.",
             "is_correct": false
           }
         ],
@@ -1017,25 +1017,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar a inconsistência e solicitar esclarecimento/correção antes de consolidar o cadastro.",
-            "is_correct": true
+            "body": "escolher o número que aparece primeiro.",
+            "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o documento de identidade.",
+            "body": "usar ambos os números no mesmo campo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "escolher o número que aparece primeiro.",
-            "is_correct": false
+            "body": "registrar a inconsistência e solicitar esclarecimento/correção antes de consolidar o cadastro.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar ambos os números no mesmo campo.",
+            "body": "alterar o documento de identidade.",
             "is_correct": false
           },
           {
@@ -1080,14 +1080,14 @@
           {
             "position": 3,
             "label": "C",
-            "body": "apagar digitalmente a rasura.",
-            "is_correct": false
+            "body": "avaliar a validade segundo o tipo documental e o procedimento, registrando a ocorrência e buscando regularização quando necessária.",
+            "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "avaliar a validade segundo o tipo documental e o procedimento, registrando a ocorrência e buscando regularização quando necessária.",
-            "is_correct": true
+            "body": "apagar digitalmente a rasura.",
+            "is_correct": false
           },
           {
             "position": 5,
@@ -1119,32 +1119,32 @@
           {
             "position": 1,
             "label": "A",
-            "body": "considerar automaticamente protocolado.",
+            "body": "registrar data fictícia anterior.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "orientar o envio/registro pelo canal oficial e não confundir recebimento informal com protocolo válido.",
-            "is_correct": true
+            "body": "apagar o arquivo e não responder.",
+            "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar o arquivo e não responder.",
+            "body": "considerar automaticamente protocolado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "registrar data fictícia anterior.",
+            "body": "usar a mensagem pessoal como único registro institucional.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar a mensagem pessoal como único registro institucional.",
-            "is_correct": false
+            "body": "orientar o envio/registro pelo canal oficial e não confundir recebimento informal com protocolo válido.",
+            "is_correct": true
           }
         ],
         "explanation": "Receber informalmente um arquivo não substitui o procedimento oficial de ingresso e rastreabilidade quando o órgão exige canal próprio.",
@@ -1176,19 +1176,19 @@
           {
             "position": 2,
             "label": "B",
-            "body": "todo original deve ser guardado para sempre.",
-            "is_correct": false
-          },
-          {
-            "position": 3,
-            "label": "C",
             "body": "a destinação do original depende de regras de gestão documental e temporalidade; digitalizar, por si só, não autoriza descarte.",
             "is_correct": true
           },
           {
+            "position": 3,
+            "label": "C",
+            "body": "basta o arquivo estar em PDF.",
+            "is_correct": false
+          },
+          {
             "position": 4,
             "label": "D",
-            "body": "basta o arquivo estar em PDF.",
+            "body": "todo original deve ser guardado para sempre.",
             "is_correct": false
           },
           {
@@ -1221,19 +1221,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "arquivar apenas pelo primeiro nome.",
-            "is_correct": false
+            "body": "usar identificadores estáveis do processo/documento e critérios padronizados de classificação.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ordenar apenas por tamanho do arquivo.",
+            "body": "misturar os documentos e localizar visualmente depois.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "misturar os documentos e localizar visualmente depois.",
+            "body": "ordenar apenas por tamanho do arquivo.",
             "is_correct": false
           },
           {
@@ -1245,8 +1245,8 @@
           {
             "position": 5,
             "label": "E",
-            "body": "usar identificadores estáveis do processo/documento e critérios padronizados de classificação.",
-            "is_correct": true
+            "body": "arquivar apenas pelo primeiro nome.",
+            "is_correct": false
           }
         ],
         "explanation": "Identificadores estáveis e classificação padronizada reduzem ambiguidades e facilitam recuperação.",
@@ -1272,20 +1272,20 @@
           {
             "position": 1,
             "label": "A",
-            "body": "renumerar o III como II sem autorização.",
-            "is_correct": false
+            "body": "registrar a ausência e providenciar regularização/solicitação do anexo segundo o fluxo.",
+            "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "retirar a referência ao Anexo II do ofício.",
+            "body": "considerar o conjunto completo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar a ausência e providenciar regularização/solicitação do anexo segundo o fluxo.",
-            "is_correct": true
+            "body": "retirar a referência ao Anexo II do ofício.",
+            "is_correct": false
           },
           {
             "position": 4,
@@ -1296,7 +1296,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "considerar o conjunto completo.",
+            "body": "renumerar o III como II sem autorização.",
             "is_correct": false
           }
         ],
@@ -1323,31 +1323,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "é sempre proibida, mesmo com dúvida.",
+            "body": "pode ser substituída por assinatura do próprio agente no original.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "depende apenas da preferência do usuário.",
-            "is_correct": false
+            "body": "pode ser cabível quando houver dúvida de autenticidade, conforme a regra aplicável.",
+            "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "é obrigatória para todo documento.",
+            "body": "depende apenas da preferência do usuário.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "pode ser cabível quando houver dúvida de autenticidade, conforme a regra aplicável.",
-            "is_correct": true
+            "body": "é sempre proibida, mesmo com dúvida.",
+            "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "pode ser substituída por assinatura do próprio agente no original.",
+            "body": "é obrigatória para todo documento.",
             "is_correct": false
           }
         ],
@@ -1374,7 +1374,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "nenhum, pois o conteúdo está correto.",
+            "body": "invalidade automática da assinatura.",
             "is_correct": false
           },
           {
@@ -1386,13 +1386,13 @@
           {
             "position": 3,
             "label": "C",
-            "body": "invalidade automática da assinatura.",
+            "body": "necessidade de refazer todos os anexos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "necessidade de refazer todos os anexos.",
+            "body": "nenhum, pois o conteúdo está correto.",
             "is_correct": false
           },
           {
@@ -1425,7 +1425,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Apenas I está correta.",
+            "body": "Apenas II e III estão corretas.",
             "is_correct": false
           },
           {
@@ -1437,13 +1437,13 @@
           {
             "position": 3,
             "label": "C",
-            "body": "I, II e III estão corretas.",
+            "body": "Apenas I está correta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Apenas II e III estão corretas.",
+            "body": "I, II e III estão corretas.",
             "is_correct": false
           },
           {
