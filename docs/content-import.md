@@ -23,6 +23,7 @@ O schema v3 acrescenta taxonomia, proveniência editorial, dificuldade e revisã
   "subjects": [{
     "title": "Disciplina",
     "position": 1,
+    "exam_weight_percent": 20,
     "topics": [
       {"key": "edital-01", "title": "Tópico exato do edital", "position": 1},
       {"key": "edital-01-subtopico", "parent_key": "edital-01", "title": "Subtópico", "position": 2}
@@ -59,6 +60,13 @@ O schema v3 acrescenta taxonomia, proveniência editorial, dificuldade e revisã
 - `source_type`: `OFICIAL_IGEDUC`, `OFICIAL_OUTRA_BANCA`, `INEDITA_APROVA_VALIDADA`, `LEGADO_NAO_OFICIAL`.
 - Fontes não autorais precisam de `question_ref` ou `source_url`.
 - `topic_keys` de aulas e questões devem apontar para chaves declaradas na própria disciplina.
+
+## Peso de prova por disciplina
+
+- `exam_weight_percent` é opcional e pode ser informado no subject do schema v3.
+- Se uma disciplina informar o campo, todas as disciplinas do manifesto devem informá-lo.
+- Os pesos devem ser > 0, <= 100 e somar 100.
+- O importador grava o peso diretamente em `subjects.exam_weight_percent`, evitando um passo pós-importação separado.
 
 ## Compatibilidade
 
