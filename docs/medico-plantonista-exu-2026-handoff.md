@@ -25,8 +25,8 @@
 |---|---|---|
 | F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
 | F1 — Calibração e matriz de slots | Lote-piloto autorado (Anafilaxia); calibração em provas IGEDUC de Médico pendente | 1 lote-piloto |
-| F2 — Aulas | Em andamento | 5 / 82 |
-| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 79 / 1.200 (mínimo 1.000) |
+| F2 — Aulas | Em andamento | 6 / 82 |
+| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 95 / 1.200 (mínimo 1.000) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run) | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
@@ -38,9 +38,9 @@
 | Língua Portuguesa | 10 × 1,25 | 15 | 0 / 15 | 0 / 200 |
 | História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 1 / 10 | 15 / 110 |
 | Direito Administrativo | 5 × 1,25 | 9 | 0 / 9 | 0 / 110 |
-| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 4 / 30 | 64 / 480 |
+| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 5 / 30 | 80 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 0 / 18 | 0 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **5 / 82** | **79 / 1.200** |
+| **Total** | **50 / 100 pts** | **82** | **6 / 82** | **95 / 1.200** |
 
 ## Edital — fonte e fatos
 
@@ -89,6 +89,8 @@ Administrativo — não Matemática, Informática ou Raciocínio Lógico.
 | 15 | 2026-09-23 | *este commit* | Publicado `medico-plantonista-exu-2026-runbook-continuidade.md`: documento único para handoff de continuidade a qualquer ferramenta/sessão (não só Claude Code), cobrindo o ciclo completo de autoria, os gates de qualidade, o trabalho de plataforma pendente (F3), a revisão pré-publicação (F5) e as regras de convivência com a frente paralela. Nenhum conteúdo novo autorado neste commit | Continuar a autoria por outra sessão/ferramenta a partir do runbook, priorizando ACLS, BLS, SCA e choque |
 
 | 16 | 2026-09-23 | *este commit* | **QA corretivo do cp-19 PCR/RCP**: revisão semântica encontrou 6 gabaritos textualmente deslocados entre questões apesar das auditorias estruturais anteriores. Corrigidos cp-19-002/008/009/010/013/014 sem alterar nenhuma posição A–E; referências e conteúdo pós-PCR atualizados para AHA 2025 (SpO2 90–98%, PAM ≥65 mmHg, temperatura 32–37,5 °C) e gestante atualizada para deslocamento uterino + parto ressuscitativo. Trava de comprimento recalculada: profissionais não multi-item com correta mais longa 21,6% e mais curta 21,6%, sem razão >1,5× | Autorar cp-21 ACLS com AHA 2025, mantendo QA semântica além das travas automáticas |
+
+| 17 | 2026-09-23 | *este commit* | **cp-21 Suporte Avançado de Vida (ACLS) + norma editorial reforçada**: aula AHA 2025 com 16 questões originais, 5 fáceis/6 médias/5 difíceis, 4 multi-item e 2 casos concretos. Cobertura: instabilidade e cardioversão, taquicardia estreita/larga, TV polimórfica, FA com pré-excitação, bradicardia, acesso IV→IO e pós-PCR. Busca cruzada por frases distintivas não encontrou reuso nos demais cursos. Plano e runbook atualizados para originalidade absoluta, 5 alternativas plausíveis, dificuldade ~30/40/30, gate semântico e anti-reuso lexical/semântico. Questões permanecem PENDENTE | Próximo: cp-22 BLS; depois cp-08 SCA e cp-05 Choque, repetindo o mesmo gate editorial |
 
 ## O simulado é 100% do cargo?
 

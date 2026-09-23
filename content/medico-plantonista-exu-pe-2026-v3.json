@@ -966,13 +966,13 @@
                   "position": 2
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "I, III e IV, apenas.",
-                  "is_correct": true,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -1078,13 +1078,13 @@
                   "position": 1
                 },
                 {
-                  "body": "A amostra deve ser colhida antes da adrenalina, já que o fármaco reduz artificialmente a triptase e torna o resultado inválido para o diagnóstico.",
-                  "is_correct": false,
+                  "body": "Deve ser colhida nas primeiras horas, sem atrasar o tratamento, e ganha valor quando comparada a uma dosagem basal feita após a recuperação.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Deve ser colhida nas primeiras horas, sem atrasar o tratamento, e ganha valor quando comparada a uma dosagem basal feita após a recuperação.",
-                  "is_correct": true,
+                  "body": "A amostra deve ser colhida antes da adrenalina, já que o fármaco reduz artificialmente a triptase e torna o resultado inválido para o diagnóstico.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -1834,13 +1834,13 @@
                   "position": 2
                 },
                 {
-                  "body": "A respiração agônica (gasping) indica respiração normal presente, afastando a hipótese de parada cardiorrespiratória.",
-                  "is_correct": false,
+                  "body": "Respiração e pulso central devem ser avaliados simultaneamente por no máximo 10 segundos; na dúvida sobre pulso, inicia-se a RCP.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "Respiração e pulso central devem ser avaliados simultaneamente por no máximo 10 segundos; na dúvida sobre pulso, inicia-se a RCP.",
-                  "is_correct": true,
+                  "body": "A respiração agônica (gasping) indica respiração normal presente, afastando a hipótese de parada cardiorrespiratória.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -2760,6 +2760,640 @@
           ]
         },
         {
+          "title": "Aula — Suporte Avançado de Vida (ACLS)",
+          "position": 21,
+          "content_markdown": "# Suporte Avançado de Vida (ACLS)\n\n## 1. O raciocínio do ACLS\n\nO suporte avançado de vida do adulto não é uma coleção de doses e setas para decorar. O atendimento exige reconhecer rapidamente quatro elementos: **há pulso? o paciente está hemodinamicamente estável? o QRS é estreito ou largo? o ritmo é regular ou irregular?** A combinação dessas respostas direciona a terapia elétrica, farmacológica e de suporte.\n\nEsta aula segue as **Diretrizes 2025 da American Heart Association (AHA) para CPR e ECC**, principalmente a Parte 9, Adult Advanced Life Support. Para cuidados depois do retorno da circulação espontânea, usa também a Parte 11, Post–Cardiac Arrest Care. Em 2025, a AHA publicou a primeira revisão completa desde 2020; por isso, números e condutas mutáveis devem ser estudados pela versão atual.\n\n## 2. Taquiarritmia com pulso: estabilidade vem antes do nome do ritmo\n\nUma frequência elevada, por si só, não define indicação de cardioversão. A equipe precisa decidir se a taquiarritmia está causando má perfusão. Hipotensão, alteração aguda do estado mental, sinais de choque, desconforto torácico isquêmico e insuficiência cardíaca aguda são manifestações importantes.\n\nQuando a instabilidade é atribuída à taquiarritmia, a prioridade é **cardioversão sincronizada**. A sincronização coordena a descarga com o complexo QRS e reduz o risco de liberar energia no período vulnerável da repolarização. Em paciente consciente, sedação é desejável quando houver tempo e segurança clínica, mas não deve atrasar uma cardioversão urgente.\n\n## 3. Complexo estreito e regular\n\nNo paciente estável com taquicardia de QRS estreito e regular, manobras vagais constituem intervenção inicial recomendada. A adenosina também é recomendada para tratamento agudo de taquicardias regulares de complexo estreito.\n\nA adenosina bloqueia transitoriamente a condução pelo nó atrioventricular. Pode terminar ritmos dependentes do nó AV e pode expor atividade atrial subjacente. Esse mecanismo também explica por que seu uso exige seleção adequada do ritmo e do contexto.\n\nDiltiazem ou verapamil intravenosos podem ser eficazes em taquicardias regulares de complexo estreito hemodinamicamente estáveis. Como podem produzir hipotensão e têm efeito inotrópico negativo, exigem cautela; em suspeita de insuficiência cardíaca sistólica, a AHA recomenda evitá-los.\n\n## 4. Complexo largo: não trate às cegas\n\nTaquicardia de complexo largo pode ser ventricular, supraventricular com aberrância, conduzida por via acessória ou decorrente de outras condições. Em paciente instável, a AHA recomenda cardioversão sincronizada imediata.\n\nNo paciente estável com taquicardia de complexo largo **regular e monomórfica**, adenosina IV pode ser considerada para tratamento ou auxílio diagnóstico quando a causa não está definida. Essa permissão é estreita: adenosina não deve ser administrada em taquicardia de complexo largo instável, irregularmente irregular ou polimórfica.\n\nVerapamil e diltiazem **não devem ser administrados** em taquicardia de complexo largo. Se o ritmo for ventricular, podem precipitar hipotensão grave, choque ou parada. Para taquicardia de complexo largo estável, amiodarona, procainamida ou sotalol podem ser considerados; a coadministração empírica de antiarrítmicos deve ser evitada por potencial pró-arrítmico.\n\nA taquicardia ventricular polimórfica sustentada é outra situação: a AHA recomenda **choque não sincronizado imediato**, porque a morfologia variável impede sincronização confiável. Magnésio pode ser considerado quando houver recorrência de taquicardia ventricular polimórfica associada a QT longo, como torsades de pointes.\n\n## 5. Fibrilação atrial, flutter e pré-excitação\n\nNa fibrilação atrial ou flutter com resposta ventricular rápida e instabilidade hemodinâmica atribuível à arritmia, deve-se realizar cardioversão elétrica imediata.\n\nSem pré-excitação, bloqueadores beta intravenosos ou bloqueadores dos canais de cálcio não di-hidropiridínicos podem ser utilizados para controle de frequência em pacientes selecionados. Diltiazem costuma ter início mais rápido do que digoxina; amiodarona pode ser alternativa em alguns pacientes críticos sem pré-excitação quando as opções usuais são inadequadas.\n\nCom **pré-excitação**, o cenário muda. Digoxina, bloqueadores beta, diltiazem, verapamil e amiodarona IV podem aumentar a resposta ventricular ao favorecer condução pela via acessória; a AHA os considera potencialmente prejudiciais nesse contexto. Cardioversão é a abordagem apropriada quando é necessária restauração rápida do ritmo.\n\nNa cardioversão sincronizada de fibrilação atrial com desfibrilador bifásico atualmente aprovado, a AHA 2025 considera razoável energia inicial de **pelo menos 200 J**, com escalonamento se houver falha conforme o equipamento.\n\n## 6. Bradicardia sintomática\n\nBradicardia deve ser interpretada no contexto clínico. Uma frequência baixa pode ser fisiológica, mas também pode causar tontura, alteração do estado mental, hipotensão, dor isquêmica, insuficiência cardíaca ou síncope por redução do débito cardíaco.\n\nNo adulto com bradicardia aguda sintomática, avaliação e tratamento das causas reversíveis devem ocorrer junto da estabilização. Entre elas estão hipóxia, isquemia miocárdica, alterações eletrolíticas ou metabólicas, hipotermia e medicamentos ou toxinas.\n\nQuando há comprometimento hemodinâmico, atropina é opção razoável para elevar a frequência cardíaca. Se a resposta for inadequada, epinefrina ou dopamina IV com efeito cronotrópico e estimulação transcutânea podem ser usadas enquanto se prepara terapia definitiva. Na bradicardia persistentemente instável e refratária à terapia médica, marcapasso transvenoso temporário é razoável. Em bloqueio AV de alto grau instável e sem acesso IV/IO, estimulação imediata pode ser considerada.\n\n## 7. Acesso vascular na parada\n\nUma atualização relevante de 2025 é a preferência explícita por **tentativa inicial de acesso intravenoso** para administração de fármacos em adultos em parada cardíaca. Se a tentativa IV inicial falhar ou não for viável, o acesso intraósseo é razoável. Para profissionais treinados, acesso venoso central pode ser considerado quando IV e IO não são obtidos ou não são viáveis.\n\nA razão não é afirmar que IO “não funciona”; três grandes estudos não demonstraram superioridade da estratégia IO inicial. A prova pode explorar exatamente essa diferença entre **preferência inicial** e **alternativa válida após falha ou inviabilidade**.\n\n## 8. Pós-retorno da circulação espontânea\n\nO cuidado avançado continua após o retorno da circulação. Até que SpO2 ou PaO2 possam ser medidas com confiabilidade, recomenda-se oxigênio inspirado a 100%. Depois, a FiO2 deve ser titulada para evitar hipóxia e hiperóxia, com alvo de **SpO2 entre 90% e 98%**.\n\nEm pacientes comatosos após o retorno, a PaCO2 deve ser mantida em faixa fisiológica, geralmente **35 a 45 mmHg**. A hipotensão deve ser evitada, com **PAM de pelo menos 65 mmHg**. ECG de 12 derivações deve integrar a investigação precoce.\n\nNos adultos que permanecem sem resposta a comandos verbais, recomenda-se estratégia deliberada e protocolizada de controle de temperatura entre **32 °C e 37,5 °C**, mantida por pelo menos **36 horas**. A recomendação não significa que todo paciente precise ser resfriado a 32–34 °C; o ponto é manter controle ativo dentro da faixa e prevenir febre.\n\n## 9. Como diferenciar as pegadinhas\n\n- **Instabilidade clínica** decide a urgência da cardioversão; não um limite isolado de frequência.\n- **Adenosina**: apropriada em taquicardia regular estreita e possível em complexo largo estável, regular e monomórfico; inadequada em complexo largo instável, irregular ou polimórfico.\n- **Verapamil/diltiazem**: podem ter papel no complexo estreito estável, mas não no complexo largo.\n- **FA com pré-excitação**: bloqueio nodal pode ser perigoso.\n- **TV polimórfica sustentada**: choque não sincronizado, e não cardioversão sincronizada.\n- **Acesso na PCR**: IV primeiro; IO se IV falha ou é inviável.\n- **Pós-PCR**: SpO2 90–98% após medida confiável, PaCO2 35–45 mmHg, PAM ≥65 mmHg e temperatura 32–37,5 °C quando indicado.\n\n## 10. Referências\n\n- Wigginton JG, Agarwal S, Bartos JA, et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(Suppl 2):S538–S577. DOI: 10.1161/CIR.0000000000001376.\n- American Heart Association. Part 11: Post–Cardiac Arrest Care: 2025 American Heart Association Guidelines for CPR and Emergency Cardiovascular Care.\n- American Heart Association. 2025 CPR & ECC Algorithms: Adult Tachyarrhythmia With a Pulse; Adult Bradycardia With a Pulse; Adult Post–Cardiac Arrest Care.\n",
+          "topic_keys": [
+            "cp-21"
+          ],
+          "questions": [
+            {
+              "statement": "Na sala de emergência, um adulto apresenta taquicardia de QRS largo com pulso, pressão arterial em queda, confusão que surgiu junto com a arritmia e sinais periféricos de hipoperfusão. A equipe já confirmou que a deterioração hemodinâmica é consequência do ritmo rápido. Qual intervenção deve receber prioridade segundo o suporte avançado de vida atual?",
+              "explanation": "A repercussão hemodinâmica causada pela taquiarritmia indica cardioversão sincronizada imediata. Procainamida e outros antiarrítmicos são opções em contextos selecionados de taquicardia larga estável, não devem atrasar a terapia elétrica de quem está deteriorando. Adenosina não deve ser usada em complexo largo instável. Choque não sincronizado fica para ritmos em que a sincronização não é apropriada, como TV polimórfica sustentada ou ritmos sem pulso.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "Realizar cardioversão sincronizada prontamente, porque a instabilidade é atribuível à taquiarritmia.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "Aguardar a frequência ultrapassar 200 batimentos por minuto, pois a instabilidade só é atribuída à arritmia acima desse limiar.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Aplicar adenosina em bolus para definir a origem do QRS largo antes de decidir sobre cardioversão elétrica.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Administrar procainamida intravenosa antes da terapia elétrica, pois a presença de pulso torna obrigatório tentar um antiarrítmico inicialmente.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Realizar choque não sincronizado de rotina, porque qualquer taquicardia de QRS largo deve ser tratada como fibrilação ventricular.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Uma paciente estável apresenta taquicardia de início súbito, regular, com QRS estreito. Não há hipotensão, alteração do estado mental, dor isquêmica nem sinais de insuficiência cardíaca aguda. O traçado é compatível com taquicardia regular de complexo estreito. Entre as estratégias abaixo, qual está alinhada ao manejo agudo recomendado pela AHA 2025?",
+              "explanation": "Manobras vagais e adenosina são recomendadas para taquicardia regular de complexo estreito em paciente estável. Cardioversão pode ser necessária se houver instabilidade ou falha das medidas adequadas, mas desfibrilação não sincronizada não é tratamento rotineiro desse cenário. A adenosina tem efeito transitório no nó AV e não é fármaco de controle sustentado da fibrilação atrial.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "Reservar adenosina exclusivamente para fibrilação atrial, usando-a para obter controle sustentado da resposta ventricular.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Administrar verapamil e adenosina simultaneamente, porque a associação inicial aumenta a conversão sem elevar risco hemodinâmico.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Evitar qualquer manobra vagal, pois sua utilização é restrita a pacientes com taquicardia de complexo largo monomórfica.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Empregar manobra vagal e considerar adenosina para tratamento agudo do ritmo regular de complexo estreito.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "Proceder a desfibrilação não sincronizada antes de qualquer medida vagal, já que a regularidade não reduz o risco de deterioração.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Ao discutir taquicardia de complexo largo com residentes, o plantonista enfatiza que uma mesma largura de QRS pode representar mecanismos diferentes e que o uso inadequado de drogas bloqueadoras do nó atrioventricular pode produzir deterioração grave. Analise as afirmativas.\n\nI. Na taquicardia de complexo largo instável, cardioversão sincronizada imediata é indicada.\nII. Em ritmo largo estável, regular e monomórfico, adenosina IV pode ser considerada para tratamento ou auxílio diagnóstico.\nIII. Verapamil e diltiazem podem ser utilizados empiricamente se a pressão arterial estiver inicialmente preservada.\nIV. Adenosina deve ser evitada em complexo largo irregularmente irregular ou polimórfico.\n\nAssinale a combinação correta.",
+              "explanation": "A primeira afirmativa aplica a prioridade da cardioversão à instabilidade. A segunda descreve a exceção em que a adenosina pode ser útil no QRS largo. A terceira é incorreta: verapamil e diltiazem não devem ser administrados em taquicardia de complexo largo, ainda que a pressão esteja inicialmente preservada. A quarta delimita situações em que a adenosina pode precipitar dano e deve ser evitada.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "II, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I e IV, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Homem de 74 anos procura atendimento por tontura intensa e quase síncope. Está pálido, com pressão arterial de 82/48 mmHg e frequência ventricular de 36 bpm. O ECG confirma bradicardia; a equipe inicia monitorização e procura hipóxia, isquemia, distúrbios metabólicos e efeito de medicamentos. À luz do algoritmo de bradicardia com pulso, qual conduta farmacológica inicial é defensável nesse contexto?",
+              "explanation": "A atropina é considerada razoável na bradicardia aguda com repercussão hemodinâmica, enquanto as causas reversíveis são procuradas e tratadas. Adenosina e diltiazem reduzem condução pelo nó AV e podem agravar o problema. Amiodarona e procainamida são antiarrítmicos usados em outros cenários e não representam terapia inicial para elevar a frequência nessa bradicardia.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "O diltiazem deve ser usado para aumentar o débito cardíaco quando a pressão sistólica está abaixo de 90 mmHg.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A amiodarona é a primeira escolha para elevar a frequência ventricular antes da investigação das causas reversíveis.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A adenosina é preferida porque reduz a condução atrioventricular e permite recuperar a frequência de escape ventricular.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A atropina é opção razoável quando a bradicardia aguda está associada a comprometimento hemodinâmico.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "A procainamida deve preceder qualquer tentativa de estimulação, pois trata simultaneamente bloqueios AV de alto grau.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Durante uma parada cardíaca no adulto, dois profissionais tentam definir rapidamente a via para administração dos fármacos. Um deles afirma que, nas recomendações de 2025, a estratégia intraóssea substituiu a intravenosa como primeira escolha. O outro propõe começar pela via intravenosa e recorrer à intraóssea se a tentativa inicial falhar ou não for viável. Qual afirmação traduz a recomendação atual?",
+              "explanation": "A atualização de 2025 recomenda tentar primeiro acesso IV na parada cardíaca do adulto. IO é alternativa razoável se as tentativas IV iniciais falharem ou forem inviáveis. Acesso central fica para circunstâncias selecionadas quando IV e IO não são obtidos ou não são viáveis. A recomendação não estabelece alternância entre vias nem superioridade do IO.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "A tentativa inicial deve ser intravenosa; a via intraóssea é alternativa razoável após falha ou inviabilidade do acesso IV.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A via endotraqueal é preferível sempre que o paciente já esteja intubado, pois produz absorção mais previsível do que IV ou IO.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A via intraóssea deve ser obrigatoriamente a primeira escolha porque demonstrou superioridade de sobrevida sobre o acesso intravenoso.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "As vias IV e IO devem ser alternadas a cada ciclo de RCP para reduzir a possibilidade de falha na administração dos fármacos.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A via venosa central deve preceder IV periférico e IO, mesmo quando sua obtenção exige interromper compressões torácicas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Paciente com fibrilação atrial e resposta ventricular rápida está consciente, normotenso, sem sinais de choque e sem evidência de pré-excitação. Não apresenta insuficiência cardíaca descompensada. A equipe pretende controlar a frequência sem cardioversão imediata. Qual estratégia é compatível com as opções de controle agudo descritas nas diretrizes de suporte avançado?",
+              "explanation": "Sem pré-excitação e em paciente selecionado, bloqueadores beta IV ou bloqueadores de canal de cálcio não di-hidropiridínicos podem controlar a resposta ventricular. Adenosina não oferece controle sustentado da fibrilação atrial. A associação rotineira de diltiazem e verapamil não é estratégia recomendada e pode intensificar hipotensão. Digoxina tem início relativamente lento no contexto agudo. Se cardioversão for necessária, ela é sincronizada.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "Utilizar, em paciente selecionado, diltiazem ou verapamil IV, ou um bloqueador beta IV, observando contraindicações clínicas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "Usar adenosina em doses seriadas para manter o bloqueio do nó AV e obter controle sustentado da frequência ventricular.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Escolher digoxina como opção de início mais rápido que diltiazem em toda fibrilação atrial atendida na emergência.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Realizar desfibrilação não sincronizada para controle de frequência sempre que a resposta ventricular superar 100 batimentos por minuto.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Associar diltiazem e verapamil de rotina, porque o duplo bloqueio nodal reduz hipotensão e evita deterioração da função ventricular.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "A fibrilação atrial com pré-excitação exige distinguir drogas úteis na fibrilação atrial habitual daquelas capazes de aumentar a condução ventricular pela via acessória. Com base nessa diferença, examine os itens.\n\nI. Digoxina pode ser prejudicial na fibrilação atrial com pré-excitação.\nII. Bloqueadores beta e bloqueadores dos canais de cálcio não di-hidropiridínicos podem precipitar resposta ventricular perigosa nesse cenário.\nIII. Amiodarona intravenosa é recomendada como bloqueador nodal de primeira escolha quando a via acessória está presente.\nIV. Cardioversão elétrica é abordagem apropriada quando é necessária restauração rápida do ritmo.\n\nAssinale a opção correta.",
+              "explanation": "Digoxina, bloqueadores beta, diltiazem, verapamil e amiodarona IV podem favorecer condução rápida pela via acessória na fibrilação atrial ou flutter com pré-excitação; portanto, os dois primeiros itens estão corretos e o terceiro está errado. Quando se necessita restauração rápida e segura do ritmo, a cardioversão é a abordagem indicada.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I e IV, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Uma unidade dispõe de desfibrilador bifásico e precisa realizar cardioversão sincronizada por fibrilação atrial. A equipe recorda que as diretrizes de 2025 modificaram a ênfase histórica em energias iniciais mais baixas e passaram a favorecer maior energia inicial para aumentar a taxa de conversão. Qual configuração inicial está de acordo com essa atualização?",
+              "explanation": "Para fibrilação atrial em adulto com desfibrilador bifásico atualmente aprovado, energia inicial de pelo menos 200 J é considerada razoável e pode ser incrementada em caso de falha conforme o equipamento. Isso não transforma a cardioversão em choque não sincronizado, nem autoriza protocolos universais de 20 ou 50 J.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "Deixar o aparelho escolher automaticamente qualquer energia, porque a cardioversão sincronizada não exige seleção de joules pelo operador.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Selecionar pelo menos 200 J como energia inicial, com escalonamento em caso de falha conforme as características do equipamento.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "Aplicar 360 J de modo não sincronizado na primeira tentativa, pois a fibrilação atrial deve ser tratada como fibrilação ventricular.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Iniciar obrigatoriamente em 50 J e reduzir a energia nos choques seguintes para limitar lesão miocárdica cumulativa.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Começar em 20 J e duplicar a energia a cada tentativa, independentemente do tipo de desfibrilador bifásico disponível.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "O monitor mostra taquicardia ventricular polimórfica sustentada em um adulto que ainda apresenta pulso, porém o traçado exibe complexos de morfologia variável e rápida deterioração clínica. A equipe tenta selecionar o modo sincronizado, mas reconhece que a variação contínua do QRS dificulta sincronização confiável. Qual é a estratégia elétrica recomendada?",
+              "explanation": "A TV polimórfica sustentada requer choque não sincronizado imediato porque a morfologia variável dificulta sincronização confiável. Tentar forçar cardioversão sincronizada pode atrasar a terapia. Verapamil não é tratamento apropriado, adenosina não converte TV polimórfica em monomórfica e não se deve esperar a perda do pulso para intervir.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "Insistir em cardioversão sincronizada de baixa energia até que o aparelho reconheça um único complexo QRS dominante.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Aplicar choque não sincronizado imediatamente para a taquicardia ventricular polimórfica sustentada.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "Aplicar adenosina para transformar o ritmo polimórfico em monomórfico e somente então decidir sobre choque.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Adiar o choque até ocorrer perda do pulso, porque terapia não sincronizada é reservada exclusivamente a pacientes sem circulação.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Administrar verapamil e aguardar estabilização da morfologia antes de qualquer terapia elétrica.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "No algoritmo de bradicardia com pulso, a falha de uma primeira medida não encerra o atendimento: suporte da perfusão, causas reversíveis e alternativas de estimulação ou drogas cronotrópicas são articulados conforme a resposta. Analise as proposições.\n\nI. Causas reversíveis devem ser investigadas e tratadas em paralelo à estabilização.\nII. Atropina é razoável na bradicardia aguda associada a comprometimento hemodinâmico.\nIII. Se atropina for ineficaz, epinefrina ou dopamina IV e estimulação transcutânea podem ser utilizadas.\nIV. Marcapasso transvenoso temporário pode ser razoável quando a bradicardia instável persiste apesar da terapia médica.\n\nQual combinação está correta?",
+              "explanation": "Todas as proposições representam etapas ou opções reconhecidas no manejo atual. O ponto-chave é não tratar apenas o número da frequência: causas reversíveis são abordadas simultaneamente. Atropina pode ser usada quando há repercussão; se não funcionar, estimulação transcutânea ou agonistas adrenérgicos podem servir de ponte, e pacing transvenoso pode ser necessário na instabilidade persistente.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "II, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um adulto hemodinamicamente estável apresenta taquicardia regular monomórfica de complexo largo. Após avaliação inicial e ECG, a origem do ritmo permanece incerta. O plantonista cogita adenosina, enquanto outro médico sugere que qualquer QRS largo torna esse fármaco proibido. Qual interpretação distingue corretamente a exceção prevista nas diretrizes de 2025?",
+              "explanation": "A exceção é estreita: em complexo largo regular e monomórfico com estabilidade hemodinâmica, adenosina pode ser considerada e também ajudar a esclarecer o ritmo. A recomendação não se estende a ritmos irregulares ou polimórficos. Verapamil não deve ser usado em complexo largo. A adenosina atua principalmente no nó AV, e não diretamente no miocárdio ventricular.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "A adenosina IV pode ser considerada no complexo largo estável, regular e monomórfico para tratamento ou auxílio diagnóstico.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A adenosina é útil apenas quando a origem ventricular já foi confirmada, porque atua diretamente no miocárdio ventricular.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A adenosina só pode ser usada depois de verapamil, porque o bloqueio cálcico reduz o risco de hipotensão induzida pelo fármaco.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O QRS largo exclui qualquer tentativa farmacológica; todo paciente com pulso deve receber desfibrilação não sincronizada imediata.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A adenosina é indicada em qualquer taquicardia de complexo largo estável, inclusive quando o ritmo é irregular ou polimórfico.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Mulher com asma conhecida chega por taquicardia regular de QRS estreito e permanece hemodinamicamente estável. O ritmo seria, em outras circunstâncias, candidato a adenosina após manobras vagais. Entretanto, a equipe revisa as contraindicações antes da aplicação. Qual particularidade clínica exige modificar essa escolha farmacológica?",
+              "explanation": "A AHA registra que adenosina pode causar broncoespasmo grave em pacientes com asma e a considera contraindicada nesse contexto. Isso não torna cardioversão sincronizada proibida se surgir instabilidade. Também não cria uma substituição automática por procainamida nem justifica desfibrilação não sincronizada em uma taquicardia estreita estável.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "A asma exige substituir adenosina por procainamida em qualquer taquicardia regular de QRS estreito, sem considerar outras opções.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A presença de asma obriga a realizar desfibrilação não sincronizada ainda na fase estável para evitar exposição a bloqueadores nodais.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A asma torna a cardioversão sincronizada absolutamente proibida, mesmo que a paciente evolua com instabilidade pela arritmia.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O broncoespasmo só ocorre com verapamil; adenosina pode ser administrada sem cautela respiratória em pacientes asmáticos.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A adenosina pode provocar broncoespasmo grave em pacientes com asma e é contraindicada nesse contexto.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Após retorno da circulação espontânea, a oximetria de um paciente ainda não é confiável devido à perfusão periférica ruim. A equipe discute se deve reduzir imediatamente a fração inspirada de oxigênio para evitar hiperóxia ou manter concentração alta até obter medida confiável. De acordo com o cuidado pós-parada de 2025, qual sequência é recomendada?",
+              "explanation": "Enquanto SpO2 ou PaO2 não puderem ser medidas de forma confiável, recomenda-se oxigênio a 100%. Depois, a FiO2 é titulada para evitar hipóxia e hiperóxia, com alvo de SpO2 entre 90% e 98%. A diretriz não recomenda manter 100% por período fixo nem retirar oxigênio antes de avaliar adequadamente a oxigenação.\n\nReferência: American Heart Association. Part 11: Post–Cardiac Arrest Care: 2025 American Heart Association Guidelines for CPR and ECC.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "Reduzir imediatamente para ar ambiente, mesmo sem medida confiável, porque qualquer exposição breve a oxigênio a 100% é contraindicada.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Usar SpO2 de exatamente 100% como alvo depois que a monitorização for confiável, reduzindo a FiO2 apenas abaixo desse valor.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Manter inicialmente oxigênio a 100% e, quando a medida for confiável, titular a FiO2 para SpO2 de 90% a 98%.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Manter oxigênio a 100% por pelo menos 24 horas, independentemente da SpO2 ou PaO2 obtida durante a estabilização.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Suspender suplementação até obter gasometria arterial, pois a oximetria nunca pode ser usada para titular oxigênio no pós-parada.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "O cuidado pós-retorno da circulação espontânea busca prevenir lesão secundária neurológica e cardiovascular. As metas atuais não se resumem à presença de pulso e exigem controle de oxigenação, ventilação, pressão e temperatura. Avalie os itens.\n\nI. Após medida confiável, a FiO2 pode ser titulada para SpO2 de 90% a 98%.\nII. Em pacientes comatosos, a PaCO2 deve permanecer em faixa fisiológica, geralmente 35 a 45 mmHg.\nIII. Deve-se evitar hipotensão, mantendo pressão arterial média de pelo menos 65 mmHg.\nIV. Em adultos sem resposta a comandos verbais, recomenda-se controle protocolizado de temperatura entre 32 °C e 37,5 °C.\n\nAssinale a combinação adequada.",
+              "explanation": "As quatro proposições correspondem às recomendações atuais. O pós-parada combina oxigenação titulada após mensuração confiável, ventilação em faixa fisiológica nos comatosos, prevenção de hipotensão com PAM de pelo menos 65 mmHg e controle protocolizado da temperatura nos pacientes que não obedecem a comandos. O erro dos distratores é suprimir uma ou mais dimensões do cuidado integrado.\n\nReferência: American Heart Association. Part 11: Post–Cardiac Arrest Care: 2025 American Heart Association Guidelines for CPR and ECC.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "II e IV, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Homem de 52 anos chega com palpitações intensas e tontura. O monitor mostra taquicardia de QRS largo, irregularmente irregular, com frequências ventriculares muito elevadas. O ECG prévio disponível no prontuário documenta via acessória. Apesar de ainda manter pulso, a pressão começa a cair. A equipe discute adenosina, diltiazem, amiodarona IV ou terapia elétrica. Qual raciocínio evita uma intervenção potencialmente perigosa?",
+              "explanation": "FA com pré-excitação é uma armadilha clássica: bloquear o nó AV pode favorecer condução rápida pela via acessória. AHA alerta para digoxina, bloqueadores beta, diltiazem, verapamil e amiodarona IV nesse contexto. Adenosina também não deve ser usada em taquicardia larga irregularmente irregular ou instável. Com deterioração atribuível ao ritmo e pulso presente, cardioversão elétrica é a opção apropriada.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "Evitar bloqueadores nodais e amiodarona IV na fibrilação atrial com pré-excitação e priorizar cardioversão se a instabilidade for atribuída ao ritmo.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "Aplicar adenosina para esclarecer o ritmo largo irregular, já que seu uso diagnóstico é seguro mesmo em pré-excitação com instabilidade.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Administrar diltiazem para bloquear o nó AV, pois isso reduz obrigatoriamente a frequência conduzida pela via acessória.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Infundir amiodarona IV porque, na presença de via acessória, ela impede a condução ventricular rápida sem risco de fibrilação ventricular.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Aguardar a perda do pulso antes de qualquer choque, pois cardioversão sincronizada não deve ser feita em fibrilação atrial com pré-excitação.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Paciente consciente com taquiarritmia e pulso necessita cardioversão sincronizada após falha das medidas iniciais. A pressão ainda permite alguns minutos de preparação, mas a equipe receia que a sedação possa retardar um procedimento que se tornará urgente caso a perfusão piore. Qual princípio orienta essa decisão no suporte avançado de vida?",
+              "explanation": "A cardioversão é dolorosa, e sedação é apropriada quando o paciente está consciente e há tempo clínico. Entretanto, a segurança hemodinâmica prevalece: sedação não deve atrasar cardioversão necessária na instabilidade. Falta de tempo para sedar não transforma automaticamente um ritmo com pulso organizado em indicação de choque não sincronizado, nem justifica combinar antiarrítmicos antes da terapia elétrica.\n\nReferência: Wigginton JG et al. Part 9: Advanced Life Support: 2025 American Heart Association Guidelines for CPR and ECC. Circulation. 2025;152(Suppl 2):S538-S577. DOI 10.1161/CIR.0000000000001376.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "cp-21"
+              ],
+              "options": [
+                {
+                  "body": "Adiar obrigatoriamente a cardioversão até sedação profunda e intubação, mesmo se a pressão arterial continuar caindo durante a preparação.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Evitar sedação em qualquer cardioversão sincronizada, porque analgésicos e sedativos anulam a sincronização do desfibrilador.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Considerar sedação quando o estado clínico e o tempo permitirem, sem atrasar cardioversão necessária diante de instabilidade.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Realizar primeiro infusão de dois antiarrítmicos diferentes e reservar cardioversão apenas para após falha farmacológica combinada.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Transformar o procedimento em choque não sincronizado sempre que não houver tempo para sedação, mesmo com ritmo organizado e pulso.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
           "title": "Aula — Trauma Cranioencefálico",
           "position": 26,
           "content_markdown": "# Trauma Cranioencefálico (TCE)\n\n## 1. O que o edital pede\n\n\"Trauma Cranioencefálico\" é tópico expresso de Conhecimentos Profissionais do Médico Plantonista (Edital nº 001/2026 de Exu/PE, Anexo II). As atribuições do cargo incluem estabilizar o paciente até o encaminhamento e decidir sobre observação, internação ou transferência — decisões centrais no TCE, porque o hospital de referência com neurocirurgia costuma estar longe.\n\n## 2. Lesão primária e lesão secundária\n\nA **lesão primária** acontece no impacto e não é revertida pelo atendimento. O que o plantonista controla é a **lesão secundária**: hipóxia, hipotensão, hipercapnia, hipoglicemia, febre e hipertensão intracraniana. Um único episódio de hipotensão ou de hipóxia associa-se a pior desfecho no TCE grave. Por isso:\n\n- oxigenação adequada, evitando saturação abaixo de 90%;\n- pressão arterial sistólica mantida em níveis adequados — a Brain Trauma Foundation recomenda metas de pelo menos 100 mmHg entre 50 e 69 anos e de pelo menos 110 mmHg entre 15 e 49 anos ou acima de 70 anos;\n- hipotensão no TCE **não** é atribuída ao cérebro até que se exclua sangramento em outro sítio; hipotensão permissiva não serve para o paciente com TCE.\n\n## 3. Escala de Coma de Glasgow\n\n| Componente | Pontos |\n|---|---|\n| Abertura ocular | espontânea 4 · ao som 3 · à pressão 2 · nenhuma 1 |\n| Resposta verbal | orientada 5 · confusa 4 · palavras 3 · sons 2 · nenhuma 1 |\n| Resposta motora | obedece 6 · localiza 5 · flexão normal (retirada) 4 · flexão anormal (decorticação) 3 · extensão (descerebração) 2 · nenhuma 1 |\n\nA soma vai de **3 a 15**. Classificação do TCE: **leve 13–15, moderado 9–12, grave 3–8**. Glasgow igual ou inferior a 8 costuma indicar via aérea definitiva.\n\n**GCS-P:** a pontuação de reatividade pupilar (0 = as duas reagem; 1 = uma não reage; 2 = nenhuma reage) é **subtraída** do Glasgow, e a escala resultante vai de 1 a 15. Ela melhora a estimativa de prognóstico sem substituir o exame completo.\n\n## 4. Lesões que mais caem\n\n- **Hematoma extradural (epidural):** em geral por lesão da artéria meníngea média associada a fratura temporal. Imagem **biconvexa (lente)**, limitada pelas suturas. O **intervalo lúcido** é clássico, embora não obrigatório. Tratamento cirúrgico de urgência quando há efeito de massa.\n- **Hematoma subdural agudo:** ruptura de veias-ponte, imagem **em crescente**, que cruza suturas; frequentemente com lesão cerebral subjacente e pior prognóstico.\n- **Hematoma subdural crônico:** predomina em idosos, etilistas e anticoagulados; pode aparecer semanas após trauma leve, com cefaleia, declínio cognitivo ou déficit progressivo.\n- **Lesão axonal difusa:** mecanismo de aceleração e desaceleração; coma desproporcional à tomografia inicial, que pode ser pouco alterada.\n- **Fratura de base de crânio:** equimose periorbitária (olhos de guaxinim), equimose retroauricular (sinal de Battle), hemotímpano, otorreia ou rinorreia de líquor. As equimoses podem demorar horas para aparecer. Na suspeita, a sonda gástrica é passada **por via oral**.\n\n## 5. Hipertensão intracraniana e herniação\n\nSinais de alarme: rebaixamento progressivo do nível de consciência, anisocoria com midríase, postura em decorticação ou descerebração. A **tríade de Cushing** — hipertensão arterial, bradicardia e alteração do padrão respiratório — é sinal **tardio** de hipertensão intracraniana grave; não se trata a hipertensão reflexa com anti-hipertensivo.\n\nDiante de sinais de herniação, enquanto se viabiliza o tratamento definitivo:\n\n- cabeceira elevada a cerca de 30 graus, com coluna protegida;\n- terapia hiperosmolar (manitol ou solução salina hipertônica); o manitol exige paciente sem hipotensão, porque é diurético osmótico;\n- **hiperventilação breve** como ponte, apenas nesse contexto. A hiperventilação profilática prolongada, com PaCO2 igual ou inferior a 25 mmHg, **não** é recomendada;\n- avaliação neurocirúrgica urgente e regulação da transferência.\n\n**Corticoide não é usado no TCE:** o estudo CRASH mostrou aumento de mortalidade com metilprednisolona.\n\n**Profilaxia anticonvulsivante** no TCE grave, por cerca de sete dias, reduz crises precoces; não previne epilepsia pós-traumática tardia.\n\n## 6. Coluna cervical\n\nTodo paciente com TCE e alteração do nível de consciência tem lesão cervical presumida até prova em contrário: restrição de movimento da coluna, abertura de via aérea por elevação da mandíbula e intubação com estabilização manual em linha. Radiografia normal não libera a coluna de paciente inconsciente.\n\n## 7. TCE leve: quem precisa de tomografia\n\nA **Canadian CT Head Rule** vale para adultos com Glasgow 13–15 que tiveram perda de consciência, amnésia ou desorientação testemunhadas. Alto risco: Glasgow abaixo de 15 duas horas após o trauma, suspeita de fratura aberta ou com afundamento, sinais de fratura de base, **dois ou mais episódios de vômito** e **idade de 65 anos ou mais**. Médio risco: amnésia retrógrada de 30 minutos ou mais e mecanismo perigoso (atropelamento, ejeção do veículo, queda de mais de 1 metro ou cinco degraus).\n\n**Anticoagulados** foram excluídos do estudo original e têm indicação de tomografia após trauma craniano mesmo com Glasgow 15 (NICE NG232). Radiografia simples de crânio não exclui lesão intracraniana.\n\n**Alta no TCE leve:** acompanhante responsável e orientação por escrito sobre sinais de alarme — cefaleia progressiva, vômitos repetidos, sonolência crescente, confusão, convulsão, fraqueza ou alteração visual.\n\n## 8. Como a banca cobra\n\nA IGEDUC usa preâmbulo com \"Considerando…\", comando \"assinale a alternativa correta\" e itens I, II, III em cerca de um quarto das questões; o item 3.1.6 do edital prevê situações-problema. Armadilhas prováveis neste tópico:\n\n- somar errado o Glasgow ou trocar a faixa de gravidade;\n- trocar epidural (biconvexo, arterial, intervalo lúcido) por subdural (crescente, venoso);\n- tratar a tríade de Cushing como sinal precoce ou tratá-la com anti-hipertensivo;\n- indicar hiperventilação profilática ou corticoide;\n- dispensar tomografia em idoso ou anticoagulado com Glasgow 15;\n- aceitar hipotensão permissiva no paciente com TCE;\n- passar sonda nasogástrica com suspeita de fratura de base.\n\n## 9. Referências\n\n- American College of Surgeons. ATLS — Advanced Trauma Life Support. 10ª edição, 2018.\n- Carney N, Totten AM, O'Reilly C, et al. Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition. Neurosurgery. 2017;80(1):6-15.\n- Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357:1391-1396.\n- National Institute for Health and Care Excellence. Head injury: assessment and early management (NG232), 2023.\n- Brennan PM, Murray GD, Teasdale GM. Simplifying the use of prognostic information in traumatic brain injury. Part 1: the GCS-Pupils score. J Neurosurg. 2018;128:1612-1620.\n- CRASH trial collaborators. Effect of intravenous corticosteroids on death within 14 days in 10008 adults with clinically significant head injury. Lancet. 2004;364:1321-1328.\n",
@@ -2780,18 +3414,18 @@
               ],
               "options": [
                 {
-                  "body": "Pontuação 10 (ocular 2, verbal 3, motora 5), compatível com TCE moderado, com indicação de tomografia de crânio e reavaliação neurológica seriada.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "Pontuação 8 (ocular 2, verbal 2, motora 4), compatível com TCE grave, com indicação de intubação orotraqueal antes de qualquer exame de imagem.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "Pontuação 10 (ocular 2, verbal 3, motora 5), mas classificada como TCE grave pela resposta verbal inadequada, o que obriga a intubação imediata.",
                   "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Pontuação 10 (ocular 2, verbal 3, motora 5), compatível com TCE moderado, com indicação de tomografia de crânio e reavaliação neurológica seriada.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -2834,13 +3468,13 @@
                   "position": 3
                 },
                 {
-                  "body": "A escala vai de 3 a 15 pontos e soma abertura ocular, com até 4 pontos, resposta verbal, com até 5, e resposta motora, com até 6.",
-                  "is_correct": true,
+                  "body": "A reatividade pupilar é somada à escala clássica na versão GCS-P, que passa a variar de 3 a 18 pontos no paciente com pupilas normais.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "A reatividade pupilar é somada à escala clássica na versão GCS-P, que passa a variar de 3 a 18 pontos no paciente com pupilas normais.",
-                  "is_correct": false,
+                  "body": "A escala vai de 3 a 15 pontos e soma abertura ocular, com até 4 pontos, resposta verbal, com até 5, e resposta motora, com até 6.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -2868,18 +3502,18 @@
                   "position": 2
                 },
                 {
-                  "body": "Trata-se de lesão axonal difusa, caracterizada pelo intervalo lúcido e por grande coleção hiperdensa extra-axial na tomografia inicial.",
-                  "is_correct": false,
+                  "body": "Trata-se de hematoma extradural, em geral por lesão da artéria meníngea média, com indicação de drenagem neurocirúrgica de urgência.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "Trata-se de hemorragia subaracnóidea traumática, que dispensa neurocirurgia e deve ser tratada com nimodipino e controle pressórico.",
+                  "body": "Trata-se de lesão axonal difusa, caracterizada pelo intervalo lúcido e por grande coleção hiperdensa extra-axial na tomografia inicial.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Trata-se de hematoma extradural, em geral por lesão da artéria meníngea média, com indicação de drenagem neurocirúrgica de urgência.",
-                  "is_correct": true,
+                  "body": "Trata-se de hemorragia subaracnóidea traumática, que dispensa neurocirurgia e deve ser tratada com nimodipino e controle pressórico.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -2907,13 +3541,13 @@
                   "position": 2
                 },
                 {
-                  "body": "I, III e IV, apenas.",
-                  "is_correct": true,
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -2936,13 +3570,13 @@
               ],
               "options": [
                 {
-                  "body": "Reúne hipertensão arterial, bradicardia e alteração do padrão respiratório, e costuma indicar hipertensão intracraniana grave, já tardia.",
-                  "is_correct": true,
+                  "body": "É formada por hipotensão, taquicardia e taquipneia, e indica choque hemorrágico de origem intracraniana, comum no adulto com TCE isolado.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "É formada por hipotensão, taquicardia e taquipneia, e indica choque hemorrágico de origem intracraniana, comum no adulto com TCE isolado.",
-                  "is_correct": false,
+                  "body": "Reúne hipertensão arterial, bradicardia e alteração do padrão respiratório, e costuma indicar hipertensão intracraniana grave, já tardia.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -2975,18 +3609,18 @@
               ],
               "options": [
                 {
-                  "body": "O uso de anticoagulante e a idade avançada indicam tomografia de crânio, mesmo com Glasgow 15.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "A tomografia só se justifica se surgir déficit focal nas vinte e quatro horas seguintes, durante observação domiciliar da paciente.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "Com Glasgow 15 e sem perda de consciência, a tomografia é dispensável, e a alta pode ser dada com orientação verbal aos familiares.",
                   "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O uso de anticoagulante e a idade avançada indicam tomografia de crânio, mesmo com Glasgow 15.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -3014,13 +3648,13 @@
               ],
               "options": [
                 {
-                  "body": "A hipotensão no TCE isolado é esperada e dispensa a investigação de sangramento abdominal, torácico ou pélvico associado.",
-                  "is_correct": false,
+                  "body": "Evitar hipóxia e hipotensão é prioridade, pois mesmo episódios isolados se associam a pior desfecho neurológico no TCE grave.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Evitar hipóxia e hipotensão é prioridade, pois mesmo episódios isolados se associam a pior desfecho neurológico no TCE grave.",
-                  "is_correct": true,
+                  "body": "A hipotensão no TCE isolado é esperada e dispensa a investigação de sangramento abdominal, torácico ou pélvico associado.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
@@ -3053,13 +3687,13 @@
               ],
               "options": [
                 {
-                  "body": "IV, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "IV, apenas.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
@@ -3097,18 +3731,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Os dois episódios de vômito após trauma com perda de consciência indicam tomografia, mesmo com Glasgow 15.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "Os vômitos indicam antiemético e observação domiciliar por vinte e quatro horas, sem necessidade de exame de imagem.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "A tomografia só está indicada se a perda de consciência tiver durado mais de trinta minutos, o que não ocorreu no caso.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Os dois episódios de vômito após trauma com perda de consciência indicam tomografia, mesmo com Glasgow 15.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -3136,18 +3770,18 @@
                   "position": 1
                 },
                 {
-                  "body": "A resposta pupilar substitui a resposta verbal nos pacientes intubados, mantendo a escala entre 3 e 15 pontos.",
-                  "is_correct": false,
+                  "body": "Do Glasgow total subtrai-se o número de pupilas não reativas à luz, e a escala resultante varia de 1 a 15 pontos.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "A versão com pupilas é reservada às crianças menores de 2 anos, nas quais a resposta verbal não pode ser avaliada.",
+                  "body": "A resposta pupilar substitui a resposta verbal nos pacientes intubados, mantendo a escala entre 3 e 15 pontos.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Do Glasgow total subtrai-se o número de pupilas não reativas à luz, e a escala resultante varia de 1 a 15 pontos.",
-                  "is_correct": true,
+                  "body": "A versão com pupilas é reservada às crianças menores de 2 anos, nas quais a resposta verbal não pode ser avaliada.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -3175,18 +3809,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Deve-se presumir lesão cervical e manter a restrição de movimento da coluna, com estabilização manual em linha durante a intubação.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "A hiperextensão cervical é a manobra de escolha para abrir a via aérea desse paciente antes da intubação orotraqueal.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "O colar cervical deve ser retirado e o pescoço hiperestendido, pois a prioridade da via aérea supera o risco de lesão da coluna.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Deve-se presumir lesão cervical e manter a restrição de movimento da coluna, com estabilização manual em linha durante a intubação.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -3224,13 +3858,13 @@
                   "position": 3
                 },
                 {
-                  "body": "Dispensa investigação por imagem, pois o diagnóstico é clínico e o tratamento é sempre conservador.",
-                  "is_correct": false,
+                  "body": "Predomina em idosos, etilistas e anticoagulados e surge semanas após trauma leve, com declínio cognitivo.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
-                  "body": "Predomina em idosos, etilistas e anticoagulados e surge semanas após trauma leve, com declínio cognitivo.",
-                  "is_correct": true,
+                  "body": "Dispensa investigação por imagem, pois o diagnóstico é clínico e o tratamento é sempre conservador.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -3248,18 +3882,18 @@
               ],
               "options": [
                 {
-                  "body": "I, II, III e IV.",
-                  "is_correct": false,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "I e II, apenas.",
+                  "body": "I, II, III e IV.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -3302,13 +3936,13 @@
                   "position": 3
                 },
                 {
-                  "body": "A hipotensão deve ser atribuída a sangramento extracraniano, e a hipotensão permissiva é inadequada no paciente com TCE.",
-                  "is_correct": true,
+                  "body": "O manitol deve ser usado para tratar ao mesmo tempo a hipotensão e a possível hipertensão intracraniana do paciente.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "O manitol deve ser usado para tratar ao mesmo tempo a hipotensão e a possível hipertensão intracraniana do paciente.",
-                  "is_correct": false,
+                  "body": "A hipotensão deve ser atribuída a sangramento extracraniano, e a hipotensão permissiva é inadequada no paciente com TCE.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -3326,13 +3960,13 @@
               ],
               "options": [
                 {
-                  "body": "A alta exige acompanhante responsável e orientação escrita sobre sinais de alarme, como vômitos e sonolência crescente.",
-                  "is_correct": true,
+                  "body": "O paciente deve ser orientado a acordar de hora em hora durante duas semanas, independentemente da evolução clínica.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "O paciente deve ser orientado a acordar de hora em hora durante duas semanas, independentemente da evolução clínica.",
-                  "is_correct": false,
+                  "body": "A alta exige acompanhante responsável e orientação escrita sobre sinais de alarme, como vômitos e sonolência crescente.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -3375,13 +4009,13 @@
                   "position": 2
                 },
                 {
-                  "body": "A profilaxia por cerca de sete dias reduz crises precoces no TCE grave, mas não previne a epilepsia pós-traumática tardia.",
-                  "is_correct": true,
+                  "body": "A profilaxia deve ser mantida por tempo indefinido, pois previne a epilepsia pós-traumática tardia na maioria dos casos.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "A profilaxia deve ser mantida por tempo indefinido, pois previne a epilepsia pós-traumática tardia na maioria dos casos.",
-                  "is_correct": false,
+                  "body": "A profilaxia por cerca de sete dias reduz crises precoces no TCE grave, mas não previne a epilepsia pós-traumática tardia.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {

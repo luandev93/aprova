@@ -74,8 +74,7 @@ prova** e **número de tópicos** (cada tópico precisa de cobertura mínima):
 - Específicos somam 780 (65%) e Gerais 420 (35%), mais peso onde está a nota.
 - A menor disciplina (110) garante 22 simulados completos sem repetir item.
 - A cota por tópico está no campo `target_questions` do currículo.
-- Dificuldade alvo: **20% fácil · 45% médio · 35% difícil**. Mais difícil que a
-  média de Trindade porque o público é médico e o corte é 70.
+- Dificuldade alvo global: **aprox. 30% fácil · 40% médio · 30% difícil**. A classificação decorre do nível cognitivo: item difícil deve exigir integração de regras, exceções, aplicação clínica ou diferenciação entre conceitos próximos; não basta alongar o enunciado.
 - Critério de aceite: nenhum tópico abaixo da cota menos 2; nenhuma disciplina
   fora de ±3 p.p. da cota; 1.000 é o piso para publicar, 1.200 é a meta.
 
@@ -124,10 +123,7 @@ Base: `docs/igeduc-question-calibration.md` (260 questões IGEDUC medidas).
 saúde de nível médio/técnico. Para médico isso não se sustenta sem medição:
 na F1, buscar provas **IGEDUC de Médico** (outros municípios, 2024–2026),
 medir o percentual de vinheta clínica e registrar em
-`igeduc-question-calibration.md`. Até lá, hipótese de trabalho: **30–40% de
-vinhetas** em CE, com cenário coerente com a realidade do cargo — UPA/hospital
-de pequeno porte do Sertão do Araripe, transferência inter-hospitalar,
-regulação, SAMU, recursos limitados.
+`igeduc-question-calibration.md`. Até haver amostra específica suficiente de Médico, prevalece a calibração editorial observada da banca: **situações clínicas com parcimônia, sem transformar o banco em coleção de vinhetas**. Em lote de 16, 2–4 casos concretos são suficientes quando o tópico comportar; os demais formatos variam entre regra/exceção, pergunta direta, aplicação curta e multi-item.
 
 **Fontes clínicas permitidas** (registrar a versão usada no campo de
 referência de cada questão): diretrizes AHA/ILCOR vigentes; ATLS vigente;
@@ -137,6 +133,22 @@ compulsória vigente); Código de Ética Médica (Resolução CFM nº 2.217/2018
 alterações); normas CFM sobre declaração de óbito e prontuário. Onde houver
 divergência entre diretriz internacional e protocolo do MS, a questão ou evita
 o ponto ou declara a referência no enunciado.
+
+### 5.1 Norma editorial obrigatória — atualização de 23/09/2026
+
+- **Originalidade absoluta:** provas reais/IGEDUC servem para calibrar estrutura, extensão, pegadinha e nível cognitivo; copiar literalmente ou fazer paráfrase superficial é proibido. Fidelidade é cognitiva e estrutural, não textual.
+- **Cinco alternativas exatas:** uma correta e quatro distratores distintos, plausíveis e profissionalmente defensáveis até a análise do ponto-chave. Distrator absurdo, palavra inventada ou erro caricatural não passa no gate editorial.
+- **Dificuldade global 30/40/30:** difícil exige integração, exceção, caso concreto ou conceitos próximos; tamanho não define dificuldade.
+- **Explicação pedagógica:** fundamenta a correta e desmonta as armadilhas relevantes, sem citar letra de gabarito.
+- **Gabarito sem padrão detectável:** equilíbrio global é desejável, mas não se força alternância, rotação ou compensação; repetições naturais são permitidas e auditadas por sequência, adjacência, blocos, lag e transições.
+- **Variação de formato:** evitar dezenas de itens idênticos. Usar pergunta direta, regra/exceção, aplicação, caso concreto, assertivas e outros formatos compatíveis com a banca.
+- **Perfil IGEDUC acima de criatividade livre:** questões inéditas devem parecer da mesma família editorial das provas medidas, sem reproduzir texto-fonte.
+- **Fonte primária vigente:** fatos técnicos mutáveis usam diretriz, norma ou manual oficial vigente; não se inventam referências, doses, artigos ou valores.
+- **Cobertura e legislação:** só tópicos do edital; nenhuma lei federal é transportada automaticamente para regime municipal sem fundamento aplicável.
+- **Anti-reuso entre cursos:** zero reuso literal e bloqueio de quase-duplicata; além da auditoria lexical, o editor-chefe revisa semelhança semântica e troca de contexto superficial.
+- **Classificação e status:** questão original segue como `INEDITA_APROVA_VALIDADA` no manifesto técnico legado, mas seu `review_status` autoral permanece `PENDENTE` até revisão. “Produzida” não significa validada editorialmente.
+- **Gate semântico do editor-chefe:** bloqueia ambiguidade, duas respostas defensáveis, pegadinha injusta, dado desatualizado, distrator impossível, explicação incompleta ou diferença irrelevante entre opções.
+- **Qualidade prevalece sobre volume:** 1.000+ é piso de quantidade, não licença para repetição ou superficialidade.
 
 ## 6. Antivício e antipadrão — especificação
 

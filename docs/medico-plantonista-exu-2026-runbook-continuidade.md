@@ -142,7 +142,7 @@ mínimo) em linhas próprias no `statement`.
 
 **Meta por lote: ~16 questões por tópico** (cota exata está em
 `target_questions` de cada tópico no currículo), mistura de dificuldade
-20% fácil / 45% médio / 35% difícil, ~20% multi-item, ~30-40% caso clínico
+aprox. 30% fácil / 40% médio / 30% difícil, ~20–25% multi-item e casos clínicos com parcimônia conforme a calibração IGEDUC
 em Conhecimentos Profissionais (a calibração exata está no plano, §5).
 
 **Referências clínicas permitidas** (citar sempre com ano/versão): AHA/ILCOR
@@ -151,7 +151,11 @@ manuais do Ministério da Saúde, Código de Ética Médica (CFM 2.217/2018).
 **Nunca invente dose, artigo de lei ou valor de corte.** Se não tiver
 certeza de um número, não cite o número — descreva a conduta sem ele.
 
-### 4.3 Regra de ouro: comprimento da alternativa correta
+### 4.3 Gate editorial obrigatório antes da auditoria
+
+Além das travas automáticas, aplique a norma editorial do plano §5.1: **originalidade absoluta**, cinco alternativas plausíveis, dificuldade cognitiva real, explicação que desmonta distratores, fontes primárias vigentes, anti-reuso lexical e semântico e revisão de ambiguidade/mais de uma resposta defensável. A questão permanece `PENDENTE` até revisão completa. Não aumente volume sacrificando qualidade.
+
+### 4.4 Regra de ouro: comprimento da alternativa correta
 
 Em **todos os lotes escritos até aqui**, a correta saiu como a alternativa
 mais longa em mais da metade das questões na primeira versão — mesmo
@@ -175,7 +179,7 @@ alongue os distratores só para empatar — isso também é detectável). O
 distrator deve ter a mesma estrutura sintática e extensão comparável à
 correta, mudando um fato-chave.
 
-### 4.4 Rode o ciclo de validação (nesta ordem, sempre)
+### 4.5 Rode o ciclo de validação (nesta ordem, sempre)
 
 ```bash
 # 1. Gera o manifesto a partir de todos os arquivos de autoria existentes
@@ -211,7 +215,7 @@ para usar esse tipo de termo **só onde o fato é genuinamente absoluto**
 7,2" — é a recomendação categórica da diretriz). Não force um termo absoluto
 em um fato que tem exceção.
 
-### 4.5 Marque o tópico e faça o commit
+### 4.6 Marque o tópico e faça o commit
 
 ```bash
 python3 -c "
