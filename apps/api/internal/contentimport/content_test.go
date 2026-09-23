@@ -634,3 +634,39 @@ func TestImportMissingModuleRollsBackWithoutCreatingCourse(t *testing.T) {
 		t.Fatalf("missing-module failure left %d course row(s)", count)
 	}
 }
+
+
+func TestValidateAcceptsCompleteExamWeights(t *testing.T) {
+	payload := validPayload()
+	payload.Subjects = []Subject{
+		payload.Subjects[0],
+		{Title: "Disciplina 2", Position: 2, Topics: []Topic{{Key: "t2", Title: "T2", Position: 1}}, Lessons: []Lesson{{Title: "Aula 2", Position: 1, ContentMarkdown: "Teoria", TopicKeys: []string{"t2"}, Questions: []Question{func() Question { q := validQuestion(); q.Source = &Source{SourceType: "INEDITA_APROVA_VALIDADA"}; q.Difficulty = "MEDIO"; q.ReviewStatus = "VALIDADA"; q.TopicKeys = []string{"t2"}; return q }()}}},
+	}
+	w1, w2 := 40.0, 60.0
+	payload.Subjects[0].ExamWeightPercent = &w1
+	payload.Subjects[1].ExamWeightPercent = &w2
+	if err := Validate(payload); err != nil {
+		t.Fatalf("valid weighted payload rejected: %v", err)
+	}
+}
+
+func TestValidateRejectsPartialExamWeights(t *testing.T) {
+	payload := validPayload()
+	payload.Subjects = append(payload.Subjects, payload.Subjects[0])
+	payload.Subjects[1].Title = "Disciplina 2"
+	payload.Subjects[1].Position = 2
+	w := 100.0
+	payload.Subjects[0].ExamWeightPercent = &w
+	if err := Validate(payload); err == nil {
+		t.Fatal("expected partial exam weights to be rejected")
+	}
+}
+
+func TestValidateRejectsExamWeightsNotSummingTo100(t *testing.T) {
+	payload := validPayload()
+	w := 90.0
+	payload.Subjects[0].ExamWeightPercent = &w
+	if err := Validate(payload); err == nil {
+		t.Fatal("expected exam weights not summing to 100 to be rejected")
+	}
+}
