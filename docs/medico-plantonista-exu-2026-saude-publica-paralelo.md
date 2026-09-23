@@ -14,10 +14,11 @@
 | sp-03 — Determinantes Sociais da Saúde | 16 | 5 fácil / 6 média / 5 difícil | 12 padrão / 4 multi-item | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-04 — Estratégia Saúde da Família | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-05 — Humanização da Assistência em Saúde | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
-| sp-06 — Lei nº 8.080/1990 | 17 | — | — | PRÓXIMO |
-| sp-07 a sp-18 | 200 | — | — | PENDENTE |
+| sp-06 — Lei nº 8.080/1990 | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
+| sp-07 — Lei nº 8.142/1990 | 17 | — | — | PRÓXIMO |
+| sp-08 a sp-18 | 183 | — | — | PENDENTE |
 
-**Progresso desta frente:** 83 / 300 questões (27,7%); 5 / 18 aulas.
+**Progresso desta frente:** 100 / 300 questões (33,3%); 6 / 18 aulas.
 
 ## Registro de commits
 
@@ -82,6 +83,18 @@
 - Gate local aprovado. A primeira classificação saiu 4/6/6; `sp-05-006` foi ajustada para FACIL porque identifica diretamente confidencialidade/privacidade, sem alteração textual para manipular quota.
 - Nenhum arquivo fora do escopo paralelo foi alterado.
 
+### 2026-09-23 — sp-06 Lei nº 8.080/1990 — este commit
+
+- Criado `content/medico-plantonista-exu/sp-06-lei-no-8-080-1990-lei-organica.json`.
+- Aula baseada no texto consolidado vigente em setembro/2026, cobrindo fundamentos, campo de atuação, princípios, direção, competências interfederativas, participação privada e assistência terapêutica.
+- Atualizações: saúde bucal e estoques (2023), atenção humanizada (2025), imunoterapia em PCDT de câncer (abril/2026) e Ceis/Ensceis (julho/2026).
+- 17 questões originais `PENDENTE`: **5 FACIL / 7 MEDIO / 5 DIFICIL**; **10 padrao / 4 multi_item / 3 caso_clinico**.
+- Fontes: Lei nº 8.080/1990 consolidada; Leis nº 14.572/2023, 14.654/2023, 15.126/2025, 15.379/2026 e 15.471/2026; Constituição Federal, arts. 196–200.
+- Anti-reuso: **0 duplicatas exatas e 0 quase-duplicatas ≥ 0,80** contra bancos de Lei 8.080 e expansões correlatas; maior similaridade 8.3%.
+- Gate local aprovado. A primeira classificação saiu 4/8/5; `sp-06-006` foi classificada como FACIL por exigir identificação direta de alteração legal.
+- Delimitação: `sp-06` cobra literalidade/aplicação da Lei Orgânica; `sp-15` ficará para arquitetura sistêmica do SUS.
+- Nenhum arquivo fora do escopo paralelo foi alterado.
+
 ## Próximo passo
 
-Autorar `sp-06 — Lei nº 8.080/1990 (Lei Orgânica da Saúde)` com 17 questões.
+Autorar `sp-07 — Lei nº 8.142/1990 (Participação da Comunidade e Transferências Intergovernamentais)` com 17 questões.
