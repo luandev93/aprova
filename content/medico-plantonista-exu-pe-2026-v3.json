@@ -164,23 +164,23 @@
               ],
               "options": [
                 {
-                  "body": "Todas são proparoxítonas, e toda palavra proparoxítona é acentuada graficamente, sem exceção, independentemente da letra em que termina.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "São paroxítonas terminadas em ditongo oral, regra que exige acento gráfico nessa terminação específica, semelhante ao que ocorre em 'mágoa' e 'água'.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "Recebem acento diferencial para distinguir de outras palavras homógrafas de grafia idêntica sem o sinal gráfico, regra hoje restrita a poucos casos.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "São oxítonas terminadas em a, e ou o, terminação que exige acento gráfico segundo a regra específica dessa classe de palavras.",
                   "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Todas são proparoxítonas, e toda palavra proparoxítona é acentuada graficamente, sem exceção, independentemente da letra em que termina.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -208,23 +208,23 @@
                   "position": 1
                 },
                 {
-                  "body": "São proparoxítonas, e por isso recebem acento obrigatório independentemente da letra em que terminam, como ocorre em 'médico' e 'público'.",
-                  "is_correct": false,
+                  "body": "São oxítonas terminadas em a, em e ens, terminações que exigem acento gráfico segundo a regra das oxítonas, independentemente de haver s após a vogal final.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Recebem acento por serem monossílabos tônicos terminados em vogal aberta, regra que se aplica a palavras de uma única sílaba pronunciada com intensidade.",
+                  "body": "São proparoxítonas, e por isso recebem acento obrigatório independentemente da letra em que terminam, como ocorre em 'médico' e 'público'.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Recebem acento diferencial para se distinguirem de outras palavras de grafia idêntica sem o sinal gráfico, prática hoje aplicada a qualquer palavra terminada em vogal nasal.",
+                  "body": "Recebem acento por serem monossílabos tônicos terminados em vogal aberta, regra que se aplica a palavras de uma única sílaba pronunciada com intensidade.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "São oxítonas terminadas em a, em e ens, terminações que exigem acento gráfico segundo a regra das oxítonas, independentemente de haver s após a vogal final.",
-                  "is_correct": true,
+                  "body": "Recebem acento diferencial para se distinguirem de outras palavras de grafia idêntica sem o sinal gráfico, prática hoje aplicada a qualquer palavra terminada em vogal nasal.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -242,7 +242,7 @@
               ],
               "options": [
                 {
-                  "body": "Nunca tiveram acento gráfico em nenhuma versão da ortografia da língua portuguesa, já que ditongos abertos em posição átona nunca foram acentuados por regra alguma.",
+                  "body": "Nunca tiveram acento gráfico em nenhuma versão da ortografia da língua portuguesa, já que ditongos abertos em posição átona nunca foram acentuados por regra alguma. Essa afirmação desconsidera que a regra de acentuação de ditongos abertos tônicos sempre existiu para as palavras oxítonas, como em 'herói' e 'chapéu', mudando apenas nas paroxítonas.",
                   "is_correct": false,
                   "position": 1
                 },
@@ -252,18 +252,18 @@
                   "position": 2
                 },
                 {
-                  "body": "São paroxítonas com ditongo aberto tônico ei/oi na última sílaba, e o acordo ortográfico vigente eliminou o acento gráfico dessa terminação nas palavras paroxítonas, mantendo-o apenas nas oxítonas e monossílabos, como em 'herói' e 'chapéu'.",
-                  "is_correct": true,
+                  "body": "Mantêm-se corretas apenas em textos informais, sendo obrigatório o acento gráfico em documentos oficiais e em provas de concursos públicos, segundo exceção reconhecida pela banca.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Mantêm-se corretas apenas em textos informais, sendo obrigatório o acento gráfico em documentos oficiais e em provas de concursos públicos, segundo exceção reconhecida pela banca.",
+                  "body": "São oxítonas com ditongo aberto tônico, e a regra atual elimina o acento gráfico dessa terminação em todas as palavras oxítonas da língua portuguesa, sem exceção. Essa leitura ignora tanto a posição real da sílaba tônica quanto a distinção entre as classes oxítona e paroxítona previstas na norma vigente.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "São oxítonas com ditongo aberto tônico, e a regra atual elimina o acento gráfico dessa terminação em todas as palavras oxítonas da língua portuguesa, sem exceção.",
-                  "is_correct": false,
+                  "body": "São paroxítonas com ditongo aberto tônico ei/oi na última sílaba, e o acordo ortográfico vigente eliminou o acento gráfico dessa terminação nas palavras paroxítonas, mantendo-o apenas nas oxítonas e monossílabos, como em 'herói' e 'chapéu'.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -286,23 +286,23 @@
                   "position": 1
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "I e II, apenas.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "II e III, apenas.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "I, II, III e IV.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -325,23 +325,23 @@
                   "position": 1
                 },
                 {
-                  "body": "O acordo ortográfico vigente eliminou a acentuação de todos os hiatos formados por i ou u tônico, inclusive quando a vogal está isolada na sílaba, como em 'saída' e 'país'.",
+                  "body": "O acordo ortográfico vigente eliminou a acentuação de todos os hiatos formados por i ou u tônico, inclusive quando a vogal está isolada na sílaba, como em 'saída' e 'país'. Essa afirmação não corresponde ao texto do acordo ortográfico, que trata apenas de hiatos com i/u tônico isolado na sílaba, sem excluir palavras por número de sílabas.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "O i tônico de 'rainha' não forma hiato com a vogal anterior, pois 'ai' seria sempre ditongo em qualquer posição da palavra, independentemente da letra seguinte.",
-                  "is_correct": false,
+                  "body": "O i tônico seguido de nh não recebe acento gráfico, mesmo formando hiato com a vogal anterior, porque a regra de acentuação de hiatos com i/u tônico exige que a vogal esteja sozinha na sílaba, sem ser seguida de nh.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "A ausência de acento se deve à posição átona da vogal i em 'rainha', já que, segundo essa leitura, a sílaba tônica da palavra estaria na primeira posição.",
+                  "body": "O i tônico de 'rainha' não forma hiato com a vogal anterior, pois 'ai' seria sempre ditongo em qualquer posição da palavra, independentemente da letra seguinte. Essa leitura desconsidera completamente a posição da sílaba tônica de cada palavra analisada no enunciado da questão.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "O i tônico seguido de nh não recebe acento gráfico, mesmo formando hiato com a vogal anterior, porque a regra de acentuação de hiatos com i/u tônico exige que a vogal esteja sozinha na sílaba, sem ser seguida de nh.",
-                  "is_correct": true,
+                  "body": "A ausência de acento se deve à posição átona da vogal i em 'rainha', já que, segundo essa leitura, a sílaba tônica da palavra estaria na primeira posição.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -359,28 +359,28 @@
               ],
               "options": [
                 {
-                  "body": "As palavras sem acento seriam oxítonas terminadas em consoante, terminação que, segundo essa leitura equivocada, dispensaria qualquer acentuação de vogais internas à palavra, o que não corresponde à regra real de acentuação de hiatos.",
-                  "is_correct": false,
+                  "body": "Nas palavras acentuadas, o i (ou u) é tônico, forma hiato com a vogal anterior e está sozinho na sílaba, seguido no máximo de s; nas palavras sem acento, o i tônico integra ditongo ou é seguido de outra vogal na mesma sílaba, não caracterizando o hiato que a regra exige.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "A diferença estaria apenas no número de sílabas de cada palavra, já que palavras com mais de três sílabas nunca receberiam acento gráfico no i ou no u, independentemente da estrutura silábica ou da posição da sílaba tônica em cada caso analisado.",
+                  "body": "As palavras sem acento seriam oxítonas terminadas em consoante, terminação que, segundo essa leitura equivocada, dispensaria qualquer acentuação de vogais internas à palavra, o que não corresponde à regra real de acentuação de hiatos.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "A diferença estaria na origem etimológica das palavras, sendo acentuadas apenas as de origem latina direta, e não as formadas por derivação verbal como 'constituiu' e 'sairmos', critério estranho à regra ortográfica vigente.",
+                  "body": "A diferença estaria apenas no número de sílabas de cada palavra, já que palavras com mais de três sílabas nunca receberiam acento gráfico no i ou no u, independentemente da estrutura silábica ou da posição da sílaba tônica em cada caso analisado.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "O acordo ortográfico vigente teria eliminado a acentuação de hiatos em todas as palavras de mais de duas sílabas, mantendo-a apenas em palavras dissílabas como 'país', afirmação que não corresponde ao texto do acordo.",
+                  "body": "A diferença estaria na origem etimológica das palavras, sendo acentuadas apenas as de origem latina direta, e não as formadas por derivação verbal como 'constituiu' e 'sairmos', critério estranho à regra ortográfica vigente.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Nas palavras acentuadas, o i (ou u) é tônico, forma hiato com a vogal anterior e está sozinho na sílaba, seguido no máximo de s; nas palavras sem acento, o i tônico integra ditongo ou é seguido de outra vogal na mesma sílaba, não caracterizando o hiato que a regra exige.",
-                  "is_correct": true,
+                  "body": "O acordo ortográfico vigente teria eliminado a acentuação de hiatos em todas as palavras de mais de duas sílabas, mantendo-a apenas em palavras dissílabas como 'país', afirmação que não corresponde ao texto do acordo.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -398,7 +398,7 @@
               ],
               "options": [
                 {
-                  "body": "Todos os acentos diferenciais da língua portuguesa, incluindo 'fôrma/forma', 'pêlo/pelo' e 'pára/para', continuam obrigatórios pela norma vigente desde o acordo ortográfico de 2008.",
+                  "body": "Todos os acentos diferenciais da língua portuguesa, incluindo 'fôrma/forma', 'pêlo/pelo' e 'pára/para', continuam obrigatórios pela norma vigente desde o acordo ortográfico de 2008. Essa afirmação desconsidera que o próprio acordo ortográfico eliminou expressamente a maior parte dos pares diferenciais antes consagrados pela tradição gramatical.",
                   "is_correct": false,
                   "position": 1
                 },
@@ -442,18 +442,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Recebem acento por serem proparoxítonas, já que a regra dessa classe se aplicaria a qualquer palavra cuja terminação não fosse a, e, o, em ou ens.",
+                  "body": "Recebem acento por serem proparoxítonas, já que a regra dessa classe se aplicaria a qualquer palavra cuja terminação não fosse a, e, o, em ou ens. Essa afirmação desconsidera que a regra das proparoxítonas depende exclusivamente da posição da sílaba tônica na antepenúltima posição, e não da terminação específica da palavra.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "São paroxítonas terminadas em x, ão(s) e us, terminações que a regra das paroxítonas exige acentuação por não estarem entre as terminações mais comuns dessa classe (a, e, o, em, ens), que normalmente dispensam acento.",
-                  "is_correct": true,
+                  "body": "São oxítonas terminadas em consoante, terminação que, segundo essa leitura, exigiria acento gráfico sempre que a última sílaba não terminasse em vogal simples. Essa leitura ignora que a regra das oxítonas terminadas em consoante não existe como categoria geral de acentuação na língua portuguesa.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "São oxítonas terminadas em consoante, terminação que, segundo essa leitura, exigiria acento gráfico sempre que a última sílaba não terminasse em vogal simples.",
-                  "is_correct": false,
+                  "body": "São paroxítonas terminadas em x, ão(s) e us, terminações que a regra das paroxítonas exige acentuação por não estarem entre as terminações mais comuns dessa classe (a, e, o, em, ens), que normalmente dispensam acento.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -476,13 +476,13 @@
               ],
               "options": [
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -554,18 +554,18 @@
               ],
               "options": [
                 {
-                  "body": "O acordo ortográfico eliminou a maioria dos acentos diferenciais, mas manteve como obrigatório o de pôde (pretérito perfeito) e pode (presente do indicativo), justamente para diferenciar tempos verbais que, sem o acento, seriam graficamente idênticos.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "O acento circunflexo em 'pôde' deveria ser substituído por acento agudo, já que a reforma ortográfica teria padronizado esse tipo de marca gráfica para todos os verbos irregulares da segunda conjugação.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "A distinção entre 'pôde' e 'pode' seria feita apenas pelo contexto da frase, e não por acento gráfico, já que nenhuma forma verbal do português contemporâneo usaria esse tipo de marca diacrítica.",
                   "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O acordo ortográfico eliminou a maioria dos acentos diferenciais, mas manteve como obrigatório o de pôde (pretérito perfeito) e pode (presente do indicativo), justamente para diferenciar tempos verbais que, sem o acento, seriam graficamente idênticos.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -574,7 +574,7 @@
                   "position": 4
                 },
                 {
-                  "body": "O acento em 'pôde' seria apenas estilístico, usado facultativamente por alguns autores para dar ênfase à ação passada, sem qualquer exigência normativa da ortografia vigente.",
+                  "body": "O acento em 'pôde' seria apenas estilístico, usado facultativamente por alguns autores para dar ênfase à ação passada, sem qualquer exigência normativa da ortografia vigente. Essa leitura trata como estilística uma distinção que a norma culta considera obrigatória entre duas formas verbais de tempos diferentes.",
                   "is_correct": false,
                   "position": 5
                 }
@@ -614,6 +614,484 @@
                 },
                 {
                   "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aula — Adjetivo",
+          "position": 2,
+          "content_markdown": "# Adjetivo\n\n## 1. Definição e função\n\nAdjetivo é a classe de palavras que atribui uma qualidade, estado, aspecto ou característica ao substantivo, concordando com ele em gênero e número. Diferentemente do substantivo, que nomeia seres, o adjetivo os qualifica: \"casa antiga\", \"menino inteligente\", \"problema complexo\". Sintaticamente, o adjetivo exerce a função de adjunto adnominal (quando junto ao substantivo) ou de predicativo (quando ligado ao sujeito ou ao objeto por um verbo, geralmente de ligação): \"A casa é antiga\" (predicativo do sujeito); \"Consideraram o problema complexo\" (predicativo do objeto).\n\n## 2. Flexão de gênero\n\nOs adjetivos podem ser **biformes**, com uma forma para o masculino e outra para o feminino (bonito/bonita, trabalhador/trabalhadora), ou **uniformes**, com uma única forma para os dois gêneros (feliz, hábil, simples, azul, verde, otimista, cortês). Adjetivos uniformes concordam apenas em número com o substantivo: \"homem feliz\", \"mulher feliz\", \"homens felizes\".\n\n## 3. Flexão de número\n\nO plural dos adjetivos segue, em geral, as mesmas regras do plural dos substantivos: acréscimo de -s (bonito/bonitos), troca de -il por -eis nos oxítonos (fácil seria exceção — na verdade \"fácil\" é paroxítono e faz \"fáceis\"; já \"civil\", oxítono, faz \"civis\"), e regras específicas para terminações em -ão (cidadão/cidadãos, são/sãos, alemão/alemães, conforme o caso). Adjetivos compostos, em regra, flexionam apenas o último elemento (calças verde-escuras), exceto quando o primeiro elemento é substantivo (blusas amarelo-canário, invariável) ou quando são \"surdo-mudo\" e similares, em que ambos flexionam (meninos surdos-mudos).\n\n## 4. Locução adjetiva\n\nLocução adjetiva é uma expressão formada por preposição + substantivo que exerce a mesma função de um adjetivo: \"amor de mãe\" (equivalente a \"amor maternal\"), \"problema de coração\" (cardíaco), \"chuva de verão\" (estival), \"governo da cidade\" (municipal). Muitas locuções adjetivas correspondem a um adjetivo de origem erudita (latina ou grega), enquanto a locução tem origem popular: \"olho\" → ocular; \"boca\" → bucal; \"noite\" → noturno; \"casa\" → doméstico.\n\n## 5. Graus do adjetivo\n\nO adjetivo pode variar em **grau comparativo** (de igualdade: \"tão alto quanto\"; de superioridade: \"mais alto que\"; de inferioridade: \"menos alto que\") e em **grau superlativo** (absoluto sintético: \"altíssimo\"; absoluto analítico: \"muito alto\"; relativo de superioridade: \"o mais alto da turma\"; relativo de inferioridade: \"o menos alto da turma\"). Alguns adjetivos têm comparativo e superlativo sintéticos irregulares, herdados do latim: bom → melhor (comparativo), ótimo (superlativo absoluto); mau → pior, péssimo; grande → maior, máximo; pequeno → menor, mínimo.\n\n## 6. Adjetivos pátrios (gentílicos)\n\nAdjetivos pátrios indicam a nacionalidade, o estado ou a cidade de origem de uma pessoa ou coisa: brasileiro, pernambucano, exuense, paulistano. A formação varia conforme o topônimo e nem sempre segue um sufixo único e previsível, sendo necessário conhecer a forma consagrada pelo uso: recifense (Recife), fortalezense (Fortaleza), são-paulense ou paulistano (São Paulo, com sentidos ligeiramente distintos conforme o contexto).\n\n## 7. Posição do adjetivo e mudança de sentido\n\nEm português, o adjetivo pode vir antes ou depois do substantivo, e essa posição pode alterar o sentido da expressão. Antes do substantivo, o adjetivo tende a valor subjetivo, afetivo ou enfático; depois, tende a valor objetivo, restritivo ou classificatório: \"um grande homem\" (importante, ilustre) versus \"um homem grande\" (de estatura física elevada); \"pobre mulher\" (digna de pena) versus \"mulher pobre\" (sem recursos financeiros); \"amigo velho\" (de idade avançada) versus \"velho amigo\" (amizade antiga).\n\n## 8. Adjetivo composto\n\nAdjetivos compostos por justaposição de dois adjetivos referentes a cores, quando o segundo elemento é um substantivo usado como adjetivo de cor, permanecem invariáveis: \"camisas verde-oliva\", \"sapatos azul-marinho\". Quando ambos os elementos são adjetivos comuns, flexiona-se apenas o último: \"acordos político-econômicos\", \"relações luso-brasileiras\" (aqui o primeiro elemento, de origem erudita, também não varia por regra própria dos compostos com forma reduzida culta).\n\n## 9. Adjetivo e particípio\n\nMuitos particípios de verbos funcionam como adjetivos quando não estão formando tempo composto ou voz passiva com o verbo auxiliar correspondente: \"a porta está aberta\" (particípio com função adjetiva, concordando com \"porta\"), diferente de \"ele tinha aberto a porta\" (particípio em locução verbal, forma invariável -aberto- apenas na regência com \"ter\"/\"haver\"). Vários verbos têm dois particípios, um regular (terminado em -ado/-ido) usado com \"ter\"/\"haver\", e outro irregular, mais curto, usado com \"ser\"/\"estar\" e com função adjetiva mais frequente: entregue/entregado, aceito/aceitado, expresso/expressado, ganho/ganhado.\n\n## 10. Armadilhas de prova\n\n- Confundir adjetivo uniforme (uma forma para os dois gêneros) com a ausência de flexão de número — adjetivos uniformes ainda flexionam em número.\n- Trocar a regra de plural de compostos: quando o primeiro elemento é substantivo indicando cor (verde-oliva, azul-marinho), o composto é invariável; quando são dois adjetivos comuns, flexiona-se só o último.\n- Não perceber a mudança de sentido conforme a posição do adjetivo (grande homem × homem grande).\n- Confundir locução adjetiva com locução adverbial — a locução adjetiva sempre modifica um substantivo, nunca um verbo, adjetivo ou outro advérbio.\n- Usar particípio regular em vez do irregular (mais curto) junto de \"ser\"/\"estar\", quando a norma culta preferiria a forma irregular nesse contexto (a questão foi aceita, não \"aceitada\", embora \"aceitada\" também seja aceita por alguns gramáticos em certos casos — a norma predominante prefere o particípio irregular com \"ser\"/\"estar\").\n\n## 11. Referências\n\n- Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.\n- Cegalla, Domingos Paschoal. Novíssima Gramática da Língua Portuguesa.\n- Bechara, Evanildo. Moderna Gramática Portuguesa.\n- Academia Brasileira de Letras. Vocabulário Ortográfico da Língua Portuguesa (VOLP), 6ª edição.",
+          "topic_keys": [
+            "lp-02"
+          ],
+          "questions": [
+            {
+              "statement": "Um professor pede que os alunos identifiquem a função sintática do termo destacado em 'A prefeitura considerou o projeto viável', comparando-a com a de 'O projeto viável foi aprovado'. Nas duas frases, o adjetivo 'viável' desempenha funções diferentes. Qual alternativa identifica corretamente essas duas funções, na ordem apresentada?",
+              "explanation": "Em 'considerou o projeto viável', o adjetivo qualifica o objeto direto por meio do verbo 'considerar' (predicativo do objeto). Em 'o projeto viável foi aprovado', o adjetivo está diretamente junto ao substantivo, dentro do mesmo grupo nominal, exercendo função de adjunto adnominal.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-02"
+              ],
+              "options": [
+                {
+                  "body": "Na primeira frase, 'viável' é predicativo do objeto, ligado a 'projeto' pelo verbo 'considerou'; na segunda, é adjunto adnominal, ligado diretamente ao substantivo 'projeto' dentro do mesmo grupo nominal.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "Na primeira frase, 'viável' é objeto direto do verbo 'considerou', e na segunda é sujeito da oração, concordando em gênero e número com o verbo 'foi aprovado'.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Em ambas as frases, 'viável' exerce a função de predicativo do sujeito, já que qualifica diretamente o substantivo a que se refere em cada uma das orações apresentadas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Em ambas as frases, 'viável' exerce a função de adjunto adverbial, modificando o verbo da oração e indicando a circunstância em que a ação ocorre.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Na primeira frase, 'viável' é adjunto adnominal do objeto direto 'projeto', e na segunda é predicativo do sujeito, ligado a 'projeto' pelo verbo de ligação 'foi aprovado'. Essa leitura desconsidera que apenas a segunda oração apresenta o adjetivo diretamente junto ao substantivo, sem qualquer verbo de ligação intermediando a relação sintática entre os dois termos analisados.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Uma revisora de texto encontra as frases 'a médica competente', 'o médico competente' e 'os pacientes ansiosos', e precisa explicar a um estagiário por que o adjetivo 'competente' não muda de forma entre o masculino e o feminino, ao contrário de 'ansioso/ansiosa'. Qual classificação explica corretamente essa diferença?",
+              "explanation": "Competente é adjetivo uniforme: possui uma única forma para os dois gêneros (o médico competente, a médica competente), variando apenas em número (competentes). Ansioso/ansiosa é biforme, com formas próprias para masculino e feminino.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-02"
+              ],
+              "options": [
+                {
+                  "body": "'Competente' é adjetivo uniforme, com uma única forma para os dois gêneros, variando apenas em número; 'ansioso/ansiosa' é adjetivo biforme, com formas distintas para masculino e feminino.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "'Competente' seria um substantivo abstrato usado ocasionalmente como adjetivo, o que explicaria a ausência de flexão de gênero nesse caso específico, diferentemente de 'ansioso', que seria sempre adjetivo próprio.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "'Competente' seria adjetivo pátrio, categoria que nunca varia em gênero por designar procedência, ao passo que 'ansioso' pertenceria à categoria dos adjetivos qualificativos comuns, sempre flexionados.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Ambos os adjetivos seriam uniformes, e a diferença de grafia entre 'ansioso' e 'ansiosa' se deveria apenas a uma variação estilística de registro, sem relação com a concordância de gênero.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A ausência de flexão em 'competente' ocorreria apenas quando a palavra qualifica profissões de nível superior, regra específica do português formal para substantivos dessa natureza semântica.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma redação, um candidato escreve 'ela é hábil, cortês e feliz em tudo o que faz', e o corretor observa que nenhum dos três adjetivos muda de forma caso a frase se referisse a um sujeito masculino. Qual classificação gramatical justifica corretamente essa observação?",
+              "explanation": "Hábil, cortês e feliz são adjetivos uniformes: mantêm a mesma forma para os dois gêneros, variando apenas em número (hábeis, corteses, felizes), diferentemente dos adjetivos biformes como bonito/bonita.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-02"
+              ],
+              "options": [
+                {
+                  "body": "Hábil, cortês e feliz são adjetivos uniformes, isto é, mantêm a mesma forma para os gêneros masculino e feminino, flexionando-se apenas em número (hábeis, corteses, felizes).",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "Os três adjetivos seriam substantivos abstratos empregados adjetivamente apenas nesse caso específico específico, o que explicaria por que não variam conforme o gênero do sujeito da oração.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Hábil, cortês e feliz seriam locuções adjetivas, e não adjetivos simples, categoria que por definição não apresenta flexão de gênero segundo a gramática normativa da língua portuguesa.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Os três adjetivos seriam invariáveis também em número, motivo pelo qual a forma no plural seria idêntica à do singular em qualquer contexto de concordância nominal dentro da oração.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A ausência de flexão de gênero ocorreria apenas porque os três adjetivos estão no grau superlativo absoluto sintético, forma que suprimiria a marcação de gênero na concordância nominal.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um professor de redação orienta os alunos a substituírem locuções adjetivas por adjetivos de origem erudita sempre que possível, para tornar o texto mais conciso. Diante da expressão 'problema de coração', qual adjetivo substitui corretamente a locução adjetiva, preservando o sentido original?",
+              "explanation": "A locução adjetiva 'de coração' corresponde ao adjetivo erudito 'cardíaco', que mantém o sentido de relação direta com o órgão. 'Cardiológico' relaciona-se à especialidade médica; 'coronário' restringe-se às artérias; 'cordial' mudou de sentido para 'afável'; 'torácico' amplia o sentido para toda a região do tórax.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-02"
+              ],
+              "options": [
+                {
+                  "body": "Problema cordial, adjetivo que na língua portuguesa contemporânea passou a significar 'amável' ou 'afável', afastando-se completamente do sentido físico relativo ao órgão cardíaco pretendido.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Problema coronário, termo que restringe o sentido especificamente às artérias coronárias, sendo mais estreito do que a relação geral com o coração expressa pela locução adjetiva original.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Problema cardíaco, já que 'cardíaco' é o adjetivo de origem erudita equivalente à locução adjetiva 'de coração', ambos indicando relação com o órgão cardíaco.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Problema cardiológico, termo que, apesar de próximo, designaria a especialidade médica dedicada ao coração, e não a qualidade de algo relativo ao próprio órgão descrita pela locução original.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Problema torácico, termo que se refere de forma genérica a toda a região do tórax, e não especificamente ao coração, ampliando indevidamente o sentido da locução adjetiva original.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre a flexão dos adjetivos na língua portuguesa, analise as proposições.\n\nI. Adjetivos biformes têm uma forma para o masculino e outra para o feminino, como 'bonito/bonita'.\nII. Adjetivos uniformes, como 'feliz' e 'azul', não variam em gênero nem em número, mantendo sempre a mesma forma na frase.\nIII. O plural dos adjetivos, em geral, segue regras semelhantes às do plural dos substantivos.\nIV. Adjetivos compostos flexionam, em regra, apenas o último elemento, salvo exceções específicas como as cores formadas por substantivo.\n\nAssinale a combinação correta.",
+              "explanation": "Adjetivos biformes têm formas distintas para os gêneros; adjetivos uniformes têm uma única forma para os dois gêneros, mas ainda flexionam em número (feliz/felizes); o plural segue regras análogas às dos substantivos; compostos flexionam, em regra, só o último elemento, salvo exceções como cores.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-02"
+              ],
+              "options": [
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um editor revisa a frase 'Foram compradas camisas verde-oliva e blusas azul-marinho para o evento' e um colega sugere corrigir para 'camisas verdes-oliva e blusas azuis-marinho', alegando que todo adjetivo composto deve flexionar ambos os elementos no plural. Por que a sugestão do colega está incorreta?",
+              "explanation": "Quando o segundo elemento de um adjetivo composto de cor é um substantivo (oliva, marinho), o composto é invariável: 'camisas verde-oliva', 'blusas azul-marinho'. A sugestão de flexionar ambos os elementos contraria essa regra específica dos compostos de cor.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-02"
+              ],
+              "options": [
+                {
+                  "body": "A frase estaria de fato incorreta, mas a forma adequada seria 'camisa verde-oliva' e 'blusa azul-marinho' no singular, já que substantivos que indicam cor nunca admitiriam uso no plural em nenhum contexto.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A sugestão estaria correta, pois toda cor composta por dois elementos deveria flexionar ambos no plural, tornando 'verdes-oliva' e 'azuis-marinho' as formas exigidas pela norma culta nessa situação. Essa afirmação desconsidera expressamente a exceção consagrada pela gramática normativa para compostos de cor cujo segundo elemento é um substantivo indicando o tom específico da cor mencionada.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Tanto 'verde-oliva' quanto 'azul-marinho' deveriam ser grafados sem hífen diante desse quadro, unindo-se em uma única palavra, o que tornaria desnecessária qualquer discussão sobre flexão de plural.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A forma correta seria flexionar apenas o primeiro elemento, resultando em 'verdes-oliva' e 'azuis-marinho', regra que se aplicaria a todo adjetivo composto de cor na língua portuguesa.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Quando o segundo elemento do adjetivo composto de cor é um substantivo (oliva, marinho como nome próprio de tom), o composto permanece invariável, não flexionando nenhum dos elementos; por isso 'verde-oliva' e 'azul-marinho' corretamente não variam no plural.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma reportagem, lê-se: 'Um grande médico se aposentou após uma carreira marcada por gestos de generosidade' e, mais adiante, 'Ele sempre foi um homem grande, com mais de dois metros de altura'. Um leitor pergunta por que o adjetivo 'grande' parece ter sentidos diferentes nas duas frases. Qual explicação está correta?",
+              "explanation": "Em português, a posição do adjetivo pode alterar o sentido: antes do substantivo, tende a valor subjetivo/afetivo ('um grande médico' = importante, ilustre); depois, tende a valor objetivo/restritivo ('homem grande' = de estatura física elevada).\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-02"
+              ],
+              "options": [
+                {
+                  "body": "A diferença ocorreria apenas porque a primeira frase estaria no registro jornalístico formal e a segunda no registro coloquial, sem qualquer relação com a posição sintática do adjetivo.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A diferença de sentido decorreria exclusivamente do gênero do substantivo a que o adjetivo se refere, e não de sua posição, já que 'médico' e 'homem' teriam conotações distintas por si mesmos.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Não haveria diferença real de sentido entre as duas frases, e a impressão do leitor decorreria apenas de uma ambiguidade estilística sem qualquer relação com a posição do adjetivo na oração. Essa leitura desconsidera que a alteração de sentido pela posição do adjetivo é fenômeno amplamente reconhecido pela gramática normativa da língua portuguesa em pares consagrados pelo uso corrente.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "'Grande', antes do substantivo, indicaria sempre tamanho físico elevado, e depois do substantivo indicaria sempre importância ou prestígio, invertendo a relação real entre posição e sentido do adjetivo.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A posição do adjetivo antes ou depois do substantivo pode alterar seu sentido: antes, 'grande' tende a valor subjetivo (importante, ilustre); depois, tende a valor objetivo (de estatura física elevada), como ocorre nas duas frases citadas.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um relatório técnico, um revisor encontra a frase 'A proposta foi aceita pela diretoria' e outra, 'A diretoria tinha aceitado a proposta na reunião anterior', e observa que a forma do particípio do verbo 'aceitar' muda entre as duas frases. Qual regra gramatical explica corretamente essa diferença?",
+              "explanation": "Verbos com duplo particípio usam a forma irregular (mais curta, como 'aceita', 'entregue', 'expressa') com 'ser'/'estar', em voz passiva ou função adjetiva; e a forma regular (como 'aceitado', 'entregado') com 'ter'/'haver', em tempos compostos da voz ativa.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-02"
+              ],
+              "options": [
+                {
+                  "body": "A forma 'aceita' seria exclusiva da linguagem oral informal, sendo obrigatória a forma 'aceitada' em qualquer registro escrito formal, incluindo relatórios técnicos e documentos oficiais.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A escolha entre as duas formas dependeria exclusivamente do tempo verbal da oração principal, e não do verbo auxiliar utilizado, sendo irrelevante se o auxiliar é 'ser', 'estar', 'ter' ou 'haver'.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A regra determinaria o oposto: 'ter'/'haver' exigiriam a forma irregular mais curta, e 'ser'/'estar' exigiriam a forma regular mais longa, invertendo a relação real entre auxiliar e particípio.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A diferença ocorreria por mero erro de digitação em uma das duas frases, já que a língua portuguesa exigiria sempre a mesma forma de particípio, independentemente do verbo auxiliar empregado na oração. Essa afirmação desconsidera que a distribuição entre as duas formas do particípio é regra consolidada da gramática normativa, prevista de modo sistemático para verbos que apresentam duplo particípio na língua portuguesa.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Verbos com duplo particípio usam a forma irregular (mais curta), como 'aceita', com os verbos 'ser'/'estar' em construções de voz passiva ou função adjetiva; e a forma regular, como 'aceitado', com os verbos 'ter'/'haver' em tempos compostos.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Ao descrever um acordo entre representantes de Portugal e do Brasil, um redator escreve 'relações luso-brasileiras' e um estagiário pergunta por que o primeiro elemento do composto, de origem erudita, não recebe a marca de plural, ao contrário do segundo elemento. Qual explicação está correta?",
+              "explanation": "Em compostos com primeiro elemento de forma reduzida erudita ('luso-', 'greco-', 'anglo-', 'ítalo-'), esse elemento é invariável por convenção morfológica, flexionando-se apenas o segundo elemento, que concorda normalmente com o substantivo qualificado: 'relações luso-brasileiras'.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-02"
+              ],
+              "options": [
+                {
+                  "body": "A regra correta exigiria flexionar ambos os elementos, resultando em 'relações lusas-brasileiras', forma que estaria sendo empregada de modo abreviado apenas por economia editorial no texto analisado. Essa leitura desconsidera que a forma consagrada pelo uso culto e pelos dicionários de referência mantém o primeiro elemento sempre invariável nesses compostos de origem erudita reduzida.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Em adjetivos compostos formados por elementos de origem erudita reduzida (como 'luso-', 'greco-', 'ítalo-'), o primeiro elemento é invariável por convenção morfológica própria desses compostos, flexionando-se apenas o último elemento, que concorda normalmente com o substantivo.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "A ausência de flexão no primeiro elemento ocorreria apenas em textos diplomáticos e jurídicos, por convenção de estilo formal específica desse gênero textual, e não por regra gramatical geral da língua.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O primeiro elemento não flexionaria porque 'luso' seria, nesse composto, um substantivo próprio referente a um povo específico, categoria que jamais admitiria flexão de número em nenhuma construção da língua.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O composto 'luso-brasileiras' seria, na verdade, uma locução adjetiva, e não um adjetivo composto, categoria sintática que por definição nunca recebe qualquer marca de plural em nenhum de seus elementos.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre a concordância e a formação dos adjetivos compostos, analise as proposições.\n\nI. 'Calças verde-escuras' flexiona apenas o último elemento porque ambos são adjetivos comuns de cor, sem substantivo indicando o tom.\nII. 'Blusas amarelo-canário' permanece invariável porque o segundo elemento é um substantivo que indica o tom da cor.\nIII. Compostos como 'surdo-mudo' flexionam somente o primeiro elemento, nunca o segundo, por se tratar de composto com hífen.\nIV. Compostos como 'político-econômicos' flexionam apenas o último elemento, mantendo o primeiro invariável.\n\nAssinale a combinação correta.",
+              "explanation": "Calças verde-escuras flexionam só o último elemento (ambos adjetivos comuns); amarelo-canário é invariável (segundo elemento substantivo); surdo-mudo é exceção que flexiona os dois elementos (meninos surdos-mudos); político-econômicos flexiona apenas o último elemento.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-02"
+              ],
+              "options": [
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um texto sobre relações internacionais, um autor escreve 'pobre mulher, perdeu tudo o que tinha na enchente' e, em outro trecho do mesmo texto, 'mulher pobre não tinha acesso a crédito bancário para reconstruir a casa'. Um leitor atento percebe que o adjetivo 'pobre' assume sentidos diferentes nas duas ocorrências. Qual análise identifica corretamente essa diferença e sua causa gramatical?",
+              "explanation": "Antes do substantivo, 'pobre' tende a sentido subjetivo/afetivo (digna de pena, infeliz); depois do substantivo, tende a sentido objetivo (sem recursos financeiros). É o mesmo fenômeno de mudança semântica pela posição observado em 'grande homem' × 'homem grande'.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-02"
+              ],
+              "options": [
+                {
+                  "body": "Antes do substantivo, 'pobre' indicaria condição financeira precária, e depois indicaria sentimento de compaixão, invertendo a relação correta entre a posição do adjetivo e o sentido que ele assume na frase.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O sentido de 'pobre' seria sempre relativo à condição financeira em qualquer posição da frase, e a impressão de sentido diferente decorreria apenas do contexto narrativo mais amplo do texto, não da posição do adjetivo. Essa leitura desconsidera que o contexto de cada ocorrência, junto à posição do adjetivo em relação ao substantivo, é o que determina qual dos dois sentidos possíveis deve prevalecer na interpretação do trecho analisado.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A diferença de sentido ocorreria apenas porque a primeira ocorrência estaria no grau superlativo e a segunda no grau positivo, distinção gramatical que não tem relação alguma com a posição do adjetivo na frase.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Antes do substantivo, 'pobre' assume sentido subjetivo de compaixão (digna de pena); depois do substantivo, assume sentido objetivo relativo à condição financeira (sem recursos), ilustrando como a posição do adjetivo em relação ao substantivo pode alterar seu significado.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "'Pobre' seria, na primeira ocorrência, substantivo abstrato empregado como sujeito da oração, e não adjetivo, o que explicaria a diferença de sentido percebida pelo leitor ao longo do texto.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um linguista analisa a frase 'Os documentos foram entregues ontem, mas a empresa ainda não tinha entregado o relatório final', destacando que os dois particípios de 'entregar' aparecem em contextos diferentes dentro do mesmo período. Um estudante propõe substituir 'entregues' por 'entregado' e 'entregado' por 'entregue', mantendo o restante da frase inalterado. Por que essa troca proposta está incorreta?",
+              "explanation": "Verbos com duplo particípio distribuem as formas conforme o auxiliar: a irregular (mais curta) acompanha 'ser'/'estar' (voz passiva: 'foram entregues'), e a regular acompanha 'ter'/'haver' (tempos compostos: 'tinha entregado'). Trocar as formas viola essa distribuição consagrada pela norma culta.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-02"
+              ],
+              "options": [
+                {
+                  "body": "A troca proposta estaria correta, pois a norma culta exigiria exatamente o oposto do que a frase original apresenta, tornando 'entregado' obrigatório com 'ser'/'estar' e 'entregue' obrigatório com 'ter'/'haver'.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A distinção entre as duas formas dependeria do sujeito da oração ser singular ou plural, e não do verbo auxiliar empregado, sendo irrelevante se a construção usa 'ser', 'estar', 'ter' ou 'haver'.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A troca inverteria a regra do duplo particípio: a forma irregular 'entregue' deve acompanhar 'ser'/'estar' (voz passiva, como em 'foram entregues'), e a forma regular 'entregado' deve acompanhar 'ter'/'haver' (tempos compostos, como em 'tinha entregado'); trocar as formas viola essa distribuição.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Ambas as formas seriam intercambiáveis em qualquer contexto na norma culta atual, não havendo distinção real entre 'entregue' e 'entregado' quanto ao verbo auxiliar que as acompanha na oração. Essa afirmação desconsidera que a distinção entre as duas formas do particípio é regra consolidada e amplamente registrada pelos manuais de gramática normativa consultados por revisores e editores de texto.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A troca estaria correta apenas na segunda ocorrência, já que 'tinha entregue' seria a forma preferida pela norma culta em tempos compostos formados com o verbo auxiliar 'ter' em qualquer contexto.",
                   "is_correct": false,
                   "position": 5
                 }
