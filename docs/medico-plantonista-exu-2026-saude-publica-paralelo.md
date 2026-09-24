@@ -21,10 +21,11 @@
 | sp-10 — PNAB | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-11 — PNH | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-12 — Prevenção e Promoção da Saúde | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
-| sp-13 — PNI | 17 | — | — | PRÓXIMO |
-| sp-14 a sp-18 | 84 | — | — | PENDENTE |
+| sp-13 — PNI | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
+| sp-14 — Saúde Coletiva | 16 | — | — | PRÓXIMO |
+| sp-15 a sp-18 | 68 | — | — | PENDENTE |
 
-**Progresso desta frente:** 199 / 300 questões (66,3%); 12 / 18 aulas.
+**Progresso desta frente:** 216 / 300 questões (72,0%); 13 / 18 aulas.
 
 ## Registro de commits
 
@@ -175,6 +176,18 @@
 - Gate aprovado. A primeira passagem saiu 4/7/6; `sp-12-007` foi classificada como FACIL por cobrar definição direta de sobrediagnóstico.
 - Nenhum arquivo fora do escopo paralelo foi alterado.
 
+### 2026-09-23 — sp-13 Programa Nacional de Imunizações (PNI) — este commit
+
+- Criado `content/medico-plantonista-exu/sp-13-programa-nacional-de-imunizacoes-pni.json`.
+- Aula cobre organização do PNI, calendário dinâmico, atualização de esquemas, Rede/Cadeia de Frio, simultaneidade, contraindicações, CRIE, ESAVI, erros de imunização, cobertura, homogeneidade, oportunidade perdida e hesitação.
+- 17 questões originais `PENDENTE`: **5 FACIL / 7 MEDIO / 5 DIFICIL**; **10 padrao / 4 multi_item / 3 caso_clinico**.
+- Fontes atuais: Calendário 2026; Manual de Normas e Procedimentos 2024; Manual da Rede de Frio 2025; Manual CRIE; FAQ ESAVI/Erros 2026.
+- Atualidade: notas técnicas de 2026 confirmam que estratégias podem ser ajustadas no decorrer do ano; o lote evita cristalizar estratégias temporárias.
+- Anti-reuso externo: buscas por PNI, Rede de Frio, ESAVI, CRIE, cobertura, simultaneidade e erros retornaram 0 resultados de código.
+- Anti-reuso interno: comparação contra **199 enunciados de sp-01 a sp-12**, com **0 duplicatas exatas e 0 quase-duplicatas ≥ 0,80**.
+- Gate aprovado. A primeira passagem saiu 4/7/6; `sp-13-009` foi classificada como FACIL por cobrar a distinção direta entre temporalidade e causalidade em ESAVI.
+- Nenhum arquivo fora do escopo paralelo foi alterado.
+
 ## Próximo passo
 
-Autorar `sp-13 — Programa Nacional de Imunizações (PNI)` com 17 questões.
+Autorar `sp-14 — Saúde Coletiva` com 16 questões.
