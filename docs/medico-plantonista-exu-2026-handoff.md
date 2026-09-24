@@ -25,8 +25,8 @@
 |---|---|---|
 | F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
 | F1 — Calibração e matriz de slots | **Concluída para Medicina**: 3 cadernos médicos IGEDUC medidos; perfil bimodal documentado no plano | 3 provas médicas + matriz |
-| F2 — Aulas | Em andamento | 14 / 82 |
-| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 227 / 1.203 (mínimo 1.000) |
+| F2 — Aulas | Em andamento | 15 / 82 |
+| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 243 / 1.203 (mínimo 1.000) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run) | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
@@ -38,9 +38,9 @@
 | Língua Portuguesa | 10 × 1,25 | 15 | 0 / 15 | 0 / 200 |
 | História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 1 / 10 | 18 / 113 |
 | Direito Administrativo | 5 × 1,25 | 9 | 0 / 9 | 0 / 110 |
-| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 12 / 30 | 192 / 480 |
+| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 13 / 30 | 208 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 1 / 18 | 17 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **14 / 82** | **227 / 1.203** |
+| **Total** | **50 / 100 pts** | **82** | **15 / 82** | **243 / 1.203** |
 
 ## Edital — fonte e fatos
 
@@ -123,6 +123,7 @@ Rodando `python3 scripts/audit_antipadrao.py content/medico-plantonista-exu-pe-2
 
 | 27 | 2026-09-23 | *este commit* | **cp-03 Atendimento ao Paciente Politraumatizado**: aula + 16 questões originais (5 fáceis/6 médias/5 difíceis; 5 multi-item; 2 casos). ATLS 11 + guideline europeu de hemorragia: xABCDE, via aérea/cervical, tórax, FAST/CT, pelve, TXA, transfusão, cálcio, hipotermia e damage control. Busca anti-reuso: 0/16. Gate local: 1 correta isoladamente mais longa e 0 mais curtas; global V2 21.4%, V3 22.9%, A–E 38/39/38/39/38, 25/25 transições. Todas PENDENTE | Próximo: cp-06 Distúrbios Hidroeletrolíticos e Ácido-Base |
 | 28 | 2026-09-24 | *este commit* | **Integração da frente paralela de Saúde Pública — sp-13 PNI**: aula + 17 questões originais incorporadas à branch principal; currículo e manifesto reconstruídos. O builder revelou e foi corrigido um falso gatilho editorial residual em cp-03 (“letra A” no sentido de etapa do xABCDE), sem mudar o gabarito. Manifesto agora contém 227 questões, com Saúde Pública em 17 questões e distribuição A–E 3/3/4/4/3 | Rodar gates globais completos no ambiente integral e seguir com cp-06; em Saúde Pública, próximo sp-01 ou sp-06 |
+| 29 | 2026-09-24 | *este commit* | **cp-06 Distúrbios Hidroeletrolíticos e Ácido-Base**: aula de 7,8 mil caracteres + 16 questões originais (5 fáceis/6 médias/5 difíceis; 5 multi-item; 4 casos). Cobertura: sódio/tonicidade, hiponatremia sintomática, hipernatremia, potássio, cálcio/magnésio e interpretação ácido-base. Referências centrais: UKKA 2026, diretriz europeia de hiponatremia e KDIGO 2024. Builder aprovado, 0 bloqueadas, manifesto com 243 questões | Executar auditoria antipadrão global e revisão semântica cega; depois cp-04 Emergências Endócrinas ou cp-07 Emergências Respiratórias |
 
 ## O simulado é 100% do cargo?
 

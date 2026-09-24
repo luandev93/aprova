@@ -10,8 +10,8 @@
       "format": "padrao",
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
-      "statement": "Qual distinção entre Rede de Frio e Cadeia de Frio é mais adequada no PNI?",
-      "correct": "Rede de Frio é a estrutura físico-administrativa; Cadeia de Frio é o processo logístico de armazenamento, transporte e manuseio em condições adequadas.",
+      "statement": "Durante treinamento de uma equipe municipal, surgem dúvidas sobre organização e logística dos imunobiológicos. Qual distinção entre Rede de Frio e Cadeia de Frio é adequada no PNI?",
+      "correct": "Rede de Frio é a estrutura organizacional; Cadeia de Frio é o processo logístico que preserva os imunobiológicos.",
       "distractors": [
         {
           "body": "Rede de Frio corresponde apenas aos refrigeradores e Cadeia de Frio apenas aos veículos do Ministério.",
@@ -39,7 +39,7 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Uma criança iniciou esquema vacinal e retorna meses depois do intervalo recomendado, com registro válido das doses anteriores. Qual regra geral orienta a atualização?",
-      "correct": "Considerar as doses válidas já recebidas e completar o esquema conforme calendário e intervalos aplicáveis, sem reiniciar automaticamente.",
+      "correct": "Manter as doses válidas e completar o esquema conforme os intervalos aplicáveis, sem reinício automático.",
       "distractors": [
         {
           "body": "Reiniciar toda série sempre que qualquer intervalo recomendado for ultrapassado.",
@@ -95,7 +95,7 @@
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
       "statement": "Uma pessoa chega à UBS sem cartão de vacinação e relata perda do documento. A recepção decide que nenhuma vacina pode ser administrada até que o cartão original seja encontrado. Qual orientação contraria essa conduta?",
-      "correct": "A ausência do cartão não deve impedir automaticamente a vacinação; o serviço deve buscar registros e atualizar a situação conforme as informações disponíveis.",
+      "correct": "Buscar registros disponíveis e atualizar a vacinação; perder o cartão não bloqueia automaticamente o atendimento.",
       "distractors": [
         {
           "body": "Sem cartão original, qualquer dose é proibida porque não existe outra fonte válida de histórico.",
@@ -122,7 +122,7 @@
       "format": "padrao",
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
-      "statement": "Quais vacinas permanecem recomendadas ao nascer no Calendário Nacional de Vacinação infantil de 2026?",
+      "statement": "Ao revisar a caderneta de um recém-nascido antes da alta, a equipe consulta o Calendário Nacional de Vacinação infantil de 2026. Quais vacinas permanecem recomendadas ao nascer?",
       "correct": "BCG e hepatite B.",
       "distractors": [
         {
@@ -151,7 +151,7 @@
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
       "statement": "Após queda de energia, uma sala de vacinação encontra imunobiológicos fora da faixa recomendada por período incerto. Um profissional sugere aplicar imediatamente; outro propõe descartar tudo sem análise. Qual conduta é mais segura?",
-      "correct": "Segregar os imunobiológicos, registrar a ocorrência e solicitar avaliação técnica considerando produto, tempo, temperatura e orientações da Rede de Frio antes de usar ou descartar.",
+      "correct": "Segregar os produtos, registrar a ocorrência e aguardar avaliação técnica antes de decidir pelo uso ou descarte.",
       "distractors": [
         {
           "body": "Aplicar todos imediatamente, pois exposição térmica só interfere depois do vencimento.",
@@ -213,7 +213,7 @@
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
       "statement": "Um adulto com condição clínica especial pergunta por que recebeu orientação para avaliação em CRIE. Qual é a finalidade desses centros?",
-      "correct": "Ofertar e orientar imunobiológicos e esquemas especiais para pessoas com condições que exigem proteção diferenciada.",
+      "correct": "Avaliar e ofertar imunobiológicos especiais a pessoas com indicações clínicas específicas.",
       "distractors": [
         {
           "body": "Substituir todas as salas de rotina para pessoas com qualquer doença crônica.",
@@ -241,7 +241,7 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Duas horas após vacinação, uma pessoa apresenta evento clínico. A equipe registra “reação causada pela vacina” antes de qualquer investigação. Qual conceito de ESAVI foi mal aplicado?",
-      "correct": "A ocorrência temporal após vacinação torna o evento suspeito de associação, mas não estabelece causalidade sem investigação e avaliação.",
+      "correct": "A relação temporal exige investigação, mas não confirma causalidade atribuível à vacina.",
       "distractors": [
         {
           "body": "Todo evento ocorrido após vacinação é necessariamente causado pelo imunobiológico.",
@@ -297,7 +297,7 @@
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
       "statement": "Uma criança recebe por engano imunobiológico em dose inadequada e não apresenta sintomas imediatos. A equipe considera esconder o ocorrido dos responsáveis. Qual abordagem é compatível com vacinação segura?",
-      "correct": "Comunicar o erro com clareza, avaliar repercussões, orientar sinais de alerta, acompanhar e registrar/notificar conforme as normas do PNI.",
+      "correct": "Comunicar o erro, avaliar riscos, orientar a família e registrar ou notificar conforme as normas.",
       "distractors": [
         {
           "body": "Não informar a família quando não houver sintoma imediato, para preservar confiança.",
@@ -330,7 +330,7 @@
       "format": "padrao",
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
-      "statement": "Uma campanha nacional de vacinação torna desnecessária a vacinação de rotina durante o restante do ano?",
+      "statement": "Após uma campanha nacional com grande adesão, um gestor propõe suspender a sala de vacina até o próximo ciclo. A campanha torna desnecessária a vacinação de rotina durante o restante do ano?",
       "correct": "Não. Campanhas complementam a rotina, que deve permanecer disponível ao longo do ano.",
       "distractors": [
         {
@@ -359,7 +359,7 @@
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
       "statement": "Um município alcança cobertura vacinal média elevada, mas vários bairros apresentam cobertura muito baixa. Qual conceito ajuda a identificar essa vulnerabilidade?",
-      "correct": "Homogeneidade da cobertura e análise territorial, pois a média pode esconder bolsões de suscetíveis.",
+      "correct": "Homogeneidade e análise territorial, porque a média pode ocultar bolsões suscetíveis.",
       "distractors": [
         {
           "body": "Somente número absoluto de doses, tornando desnecessária análise territorial.",
@@ -415,7 +415,7 @@
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
       "statement": "Gestante imunossuprimida procura atualização vacinal. Um profissional afirma que todas as vacinas são seguras na gestação; outro diz que nenhuma pode ser usada. Qual abordagem é correta?",
-      "correct": "Avaliar cada imunobiológico, condição clínica e calendário vigente, distinguindo vacinas indicadas de produtos vivos ou situações que podem exigir contraindicação ou adiamento.",
+      "correct": "Avaliar cada produto e a condição clínica, distinguindo vacinas indicadas daquelas contraindicadas ou adiadas.",
       "distractors": [
         {
           "body": "Aplicar todas as vacinas, porque gestação elimina contraindicações de produtos vivos.",
@@ -477,7 +477,7 @@
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
       "statement": "Em setembro de 2026, por que um profissional não deve basear toda sua conduta vacinal apenas em uma tabela impressa no início do ano?",
-      "correct": "Porque o calendário é referência central, mas notas técnicas posteriores podem ajustar produtos, grupos, estratégias e situações epidemiológicas durante o ano.",
+      "correct": "Porque notas técnicas posteriores podem atualizar produtos, grupos e estratégias durante o ano.",
       "distractors": [
         {
           "body": "Porque o calendário anual perde validade automaticamente três meses após publicação.",
@@ -501,4 +501,3 @@
     }
   ]
 }
-
