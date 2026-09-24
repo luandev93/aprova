@@ -18,10 +18,11 @@
 | sp-07 — Lei nº 8.142/1990 | 17 | 5 fácil / 7 média / 5 difícil | 12 padrão / 5 multi-item | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-08 — Lei nº 13.146/2015 (LBI) | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-09 — Pactos e Redes de Atenção à Saúde | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
-| sp-10 — PNAB | 17 | — | — | PRÓXIMO |
-| sp-11 a sp-18 | 134 | — | — | PENDENTE |
+| sp-10 — PNAB | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
+| sp-11 — PNH | 16 | — | — | PRÓXIMO |
+| sp-12 a sp-18 | 118 | — | — | PENDENTE |
 
-**Progresso desta frente:** 149 / 300 questões (49,7%); 9 / 18 aulas.
+**Progresso desta frente:** 166 / 300 questões (55,3%); 10 / 18 aulas.
 
 ## Registro de commits
 
@@ -135,6 +136,18 @@
 - Gate local aprovado. A primeira passagem saiu 4/7/5; `sp-09-013` foi classificada como FACIL por cobrar distinção direta RENASES x RENAME.
 - Nenhum arquivo fora do escopo paralelo foi alterado.
 
+### 2026-09-23 — sp-10 Política Nacional de Atenção Básica (PNAB) — este commit
+
+- Criado `content/medico-plantonista-exu/sp-10-pnab.json`.
+- Aula sistematiza PNAB: princípios/diretrizes, responsabilidades interfederativas, UBS, integração AB–Vigilância, territorialização, atribuições profissionais, ACS/ACE, gerente, educação permanente, demanda espontânea e relação com financiamento atual.
+- 17 questões originais `PENDENTE`: **5 FACIL / 7 MEDIO / 5 DIFICIL**; **10 padrao / 4 multi_item / 3 caso_clinico**.
+- Fontes: Portaria GM/MS nº 2.436/2017/Anexo XXII da Portaria de Consolidação nº 2/2017; Portarias nº 3.493/2024 e 7.799/2025; legislação e FAQ oficiais da SAPS atualizados até 2026.
+- Delimitação interna: `sp-01` cobre atributos gerais da APS; `sp-04` cobre ESF aplicada; `sp-10` concentra estrutura normativa da PNAB.
+- Anti-reuso externo: buscas por gerente de AB, UBS, integração Vigilância–AB, outras estratégias e educação permanente retornaram 0 resultados de código.
+- Anti-reuso interno: comparação contra **149 enunciados de sp-01 a sp-09**, com **0 duplicatas exatas e 0 quase-duplicatas ≥ 0,80**; maior similaridade 16.0%.
+- Gate local aprovado. A primeira passagem saiu 5/6/6; `sp-10-012` foi classificada como MEDIO por cobrar aplicação direta da recomendação sobre gerente.
+- Nenhum arquivo fora do escopo paralelo foi alterado.
+
 ## Próximo passo
 
-Autorar `sp-10 — Política Nacional de Atenção Básica (PNAB)` com 17 questões.
+Autorar `sp-11 — Política Nacional de Humanização (PNH)` com 16 questões.
