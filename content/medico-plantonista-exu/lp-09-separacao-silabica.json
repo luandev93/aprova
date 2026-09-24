@@ -1,0 +1,345 @@
+{
+  "topic_key": "lp-09",
+  "lesson": {
+    "title": "Aula — Separação Silábica",
+    "content_markdown": "# Separação Silábica\n\n## 1. Sílaba: definição\n\nSílaba é o grupo de fonemas pronunciados em uma única emissão de voz, organizado em torno de uma vogal (núcleo silábico obrigatório). Toda sílaba do português tem pelo menos uma vogal; não existe sílaba sem vogal. A separação silábica gráfica (usada em hifenização no fim de linha, por exemplo) segue regras específicas, nem sempre idênticas à divisão fonética real da fala.\n\n## 2. Ditongo: não se separa\n\nDitongo é o encontro de uma vogal com uma semivogal (ou vice-versa) na mesma sílaba. Ditongos, sejam crescentes (semivogal + vogal: \"água\", \"série\") ou decrescentes (vogal + semivogal: \"pai\", \"herói\", \"ceu\"), não se separam na divisão silábica: \"á-gua\" (não \"á-gu-a\"), \"pai\" é monossílabo, \"he-rói\".\n\n## 3. Hiato: separa-se\n\nHiato é o encontro de duas vogais pronunciadas em sílabas distintas (não formam ditongo). Hiatos sempre se separam na divisão silábica: \"sa-í-da\", \"vo-o\", \"ca-a-tin-ga\", \"pa-ís\". A diferença entre ditongo e hiato depende da pronúncia consolidada da palavra na língua, não apenas da grafia — por isso é preciso conhecer a palavra, não apenas aplicar uma regra mecânica às letras.\n\n## 4. Tritongo: não se separa\n\nTritongo é o encontro de semivogal + vogal + semivogal na mesma sílaba, sempre nessa ordem: \"Pa-ra-guai\", \"quais-quer\" (na sílaba \"quais\"), \"sa-guão\". Assim como o ditongo, o tritongo nunca se separa na divisão silábica.\n\n## 5. Dígrafos consonantais: não se separam (a maioria)\n\nDígrafos que representam um único fonema consonantal — \"ch\", \"lh\", \"nh\" — nunca se separam: \"cha-ve\", \"fi-lho\", \"ni-nho\". Já os dígrafos \"rr\", \"ss\", \"sc\", \"sç\", \"xc\" (que representam sons de \"s\" ou variações) se separam, ficando uma letra em cada sílaba: \"car-ro\", \"pas-so\", \"nas-cer\", \"cres-ça\", \"ex-ce-ção\" (nesse caso \"xc\" divide-se entre sílabas).\n\n## 6. Encontros consonantais que não se separam\n\nEncontros formados por consoante + \"l\" ou \"r\" (chamados de encontros consonantais perfeitos), quando pronunciados na mesma sílaba, não se separam: \"bloco\" → \"blo-co\", \"prato\" → \"pra-to\", \"flor\" (monossílabo), \"grande\" → \"gran-de\". Esses grupos (bl, br, cl, cr, dr, fl, fr, gl, gr, pl, pr, tl, tr, vl, vr) mantêm-se unidos na mesma sílaba.\n\n## 7. Encontros consonantais que se separam\n\nOutros encontros consonantais, que não formam grupo pronunciado numa única sílaba, se separam: \"ad-vo-ga-do\" (dv), \"op-ção\" (pç), \"rit-mo\" (tm), \"ad-mi-rar\" (dm), \"sub-me-ter\" (bm). A diferença em relação aos encontros com \"l\"/\"r\" é que, nesses casos, cada consoante pertence a uma sílaba distinta na pronúncia padrão.\n\n## 8. Letras x, ss, sc e outros casos de s com valor de fonema diferente\n\nQuando \"x\" tem valor de \"cs\" (fixo, táxi), separa-se entre as duas sílabas que essas duas unidades fonéticas ocupam: \"fi-xo\" não se separa dessa forma pois x aqui vale /ks/ mas permanece na mesma sílaba graficamente, ficando \"fi-xo\". Já em compostos como \"trans-porte\", o prefixo \"trans\" mantém-se como sílaba própria antes de consoante.\n\n## 9. Prefixos e a separação silábica\n\nAlguns prefixos, especialmente terminados em consoante (sub-, ab-, ad-, ob-, ab-rogar), tendem a manter-se como unidade na separação silábica mesmo quando isso resulta em padrão diferente do que ocorreria em palavra simples: \"sub-linhar\" (e não \"su-bli-nhar\"), \"ab-rupto\". Essa é uma área de maior variação entre gramáticos, e provas costumam cobrar os casos mais consolidados e menos controversos.\n\n## 10. Armadilhas de prova\n\n- Separar ditongo como se fosse hiato (ex.: tratar \"ai\" de \"pai\" como duas sílabas).\n- Não separar hiato, tratando duas vogais em sílabas distintas como se fossem ditongo.\n- Separar dígrafos \"ch\", \"lh\", \"nh\" (nunca se separam) ou não separar \"rr\", \"ss\" (sempre se separam).\n- Separar encontros consonantais com \"l\" ou \"r\" que formam grupo pronunciado numa única sílaba (bl, br, cr, tr etc.), quando na verdade não se separam.\n- Confundir a separação silábica gráfica (usada para hifenização) com a divisão fonética/fonológica mais detalhada usada em estudos de fonética, que pode ter critérios ligeiramente diferentes.\n\n## 11. Referências\n\n- Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.\n- Cegalla, Domingos Paschoal. Novíssima Gramática da Língua Portuguesa.\n- Academia Brasileira de Letras. Vocabulário Ortográfico da Língua Portuguesa (VOLP), 6ª edição."
+  },
+  "questions": [
+    {
+      "id": "lp-09-001",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Um professor pede aos alunos que separem silabicamente a palavra 'água', e um aluno propõe a divisão 'á-gu-a', separando as três vogais em sílabas distintas. Por que essa divisão está incorreta?",
+      "correct": "A sequência 'gua' forma um ditongo crescente (semivogal + vogal) na mesma sílaba, e ditongos não se separam na divisão silábica; a divisão correta é 'á-gua', com duas sílabas, não três.",
+      "distractors": [
+        {
+          "body": "A divisão proposta estaria correta, já que toda sequência de vogais na língua portuguesa deveria ser separada em sílabas distintas, independentemente de formar ditongo, hiato ou tritongo na pronúncia da palavra.",
+          "error_type": "generaliza separação de vogais sem distinguir ditongo de hiato"
+        },
+        {
+          "body": "O erro estaria apenas na posição do acento gráfico, e não na divisão silábica proposta, já que a palavra deveria ser separada corretamente como 'agu-a', mantendo o acento na primeira sílaba da divisão.",
+          "error_type": "desvia o erro para questão de acentuação irrelevante"
+        },
+        {
+          "body": "A sequência 'gua' formaria um hiato, e não um ditongo, sendo a divisão 'á-gu-a' a forma tecnicamente correta para separar as duas vogais que compõem esse hiato na palavra analisada pelo professor.",
+          "error_type": "classifica ditongo incorretamente como hiato"
+        },
+        {
+          "body": "A palavra 'água' não admitiria divisão silábica alguma, devendo ser tratada como sílaba única para fins de hifenização, independentemente da quantidade de vogais e consoantes que a compõem na escrita.",
+          "error_type": "nega possibilidade de divisão silábica da palavra"
+        }
+      ],
+      "explanation": "'Gua' é ditongo crescente (semivogal 'u' + vogal 'a') na mesma sílaba. Ditongos não se separam na divisão silábica. A divisão correta é 'á-gua', com duas sílabas — 'á-gu-a' separaria indevidamente um ditongo.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição."
+    },
+    {
+      "id": "lp-09-002",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Em uma atividade escolar, pede-se a separação silábica das palavras 'saída' e 'pai'. Um aluno separa ambas da mesma forma, tratando as vogais adjacentes de maneira idêntica em cada palavra. Por que essa abordagem está incorreta?",
+      "correct": "'Saída' tem hiato (a-í, vogais em sílabas distintas: sa-í-da), enquanto 'pai' tem ditongo (ai na mesma sílaba, sendo monossílabo); hiatos sempre se separam e ditongos nunca se separam, por isso as duas palavras exigem tratamento diferente.",
+      "distractors": [
+        {
+          "body": "As duas palavras deveriam realmente ser tratadas da mesma forma, já que qualquer sequência de duas vogais adjacentes na língua portuguesa seguiria exatamente a mesma regra de separação silábica, sem exceção.",
+          "error_type": "nega diferença entre ditongo e hiato"
+        },
+        {
+          "body": "'Saída' teria ditongo, e 'pai' teria hiato, invertendo a classificação correta das duas palavras e, consequentemente, a forma adequada de dividi-las silabicamente segundo a norma gramatical vigente.",
+          "error_type": "inverte a classificação de ditongo e hiato entre as palavras"
+        },
+        {
+          "body": "A diferença de tratamento dependeria apenas da posição do acento gráfico em cada palavra, e não da relação fonética entre as vogais adjacentes, critério irrelevante para a separação silábica correta.",
+          "error_type": "atribui a diferença ao acento gráfico, ignorando a relação fonética"
+        },
+        {
+          "body": "'Pai' não poderia ser separada silabicamente por ser monossílaba, e 'saída' deveria ser tratada como uma única sílaba também, por analogia à estrutura fonética da primeira palavra mencionada na atividade.",
+          "error_type": "trata saída como monossílaba por analogia indevida"
+        }
+      ],
+      "explanation": "'Saída' tem hiato (vogais 'a' e 'í' em sílabas distintas: sa-í-da); 'pai' tem ditongo (vogal + semivogal na mesma sílaba, monossílabo). Hiatos sempre se separam; ditongos nunca se separam — por isso as duas palavras exigem tratamento diferente.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição."
+    },
+    {
+      "id": "lp-09-003",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Em uma prova, pede-se a separação silábica da palavra 'carro'. Um candidato propõe 'ca-rro', mantendo o dígrafo 'rr' unido na mesma sílaba, por analogia ao que ocorre com 'ch' em 'chave'. Por que essa analogia não se aplica a esse caso?",
+      "correct": "O dígrafo 'rr' representa um som que se separa na divisão silábica, ao contrário de 'ch', 'lh' e 'nh', que nunca se separam; a divisão correta de 'carro' é 'car-ro', com uma letra 'r' em cada sílaba.",
+      "distractors": [
+        {
+          "body": "A analogia estaria correta, e 'ca-rro' seria a divisão adequada, já que todo dígrafo consonantal da língua portuguesa seguiria a mesma regra de não separação aplicada a 'ch', 'lh' e 'nh' nas divisões silábicas.",
+          "error_type": "generaliza indevidamente a regra de não separação a todo dígrafo"
+        },
+        {
+          "body": "O erro estaria apenas na posição do hífen, e não na manutenção do dígrafo unido, sendo a forma correta 'car-r-o', com o segundo 'r' isolado em sílaba própria, diferente da proposta original do candidato.",
+          "error_type": "propõe divisão silábica tecnicamente inválida"
+        },
+        {
+          "body": "'Rr' não seria dígrafo, mas encontro consonantal perfeito, categoria que se comportaria de forma idêntica aos grupos 'bl', 'br', 'cr' e 'tr', que também permaneceriam unidos numa única sílaba nessa divisão.",
+          "error_type": "reclassifica rr como encontro consonantal perfeito de bl/br/cr/tr"
+        },
+        {
+          "body": "A palavra 'carro' não admitiria separação silábica alguma, devendo permanecer como bloco único para fins de hifenização, assim como ocorreria com qualquer palavra que contivesse dígrafos consonantais em sua grafia.",
+          "error_type": "nega possibilidade de separação silábica da palavra"
+        }
+      ],
+      "explanation": "'Rr' é dígrafo que se separa na divisão silábica (diferente de 'ch', 'lh', 'nh', que nunca se separam). A divisão correta é 'car-ro', com uma letra 'r' em cada sílaba, assim como ocorre com 'ss' em 'passo' → 'pas-so'.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição."
+    },
+    {
+      "id": "lp-09-004",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Em uma lista de palavras para hifenização, aparece 'bloco'. Um estudante separa como 'bl-o-co', isolando o encontro consonantal 'bl' em sílaba própria. Por que essa divisão está incorreta?",
+      "correct": "O encontro consonantal 'bl' (consoante + 'l') é pronunciado na mesma sílaba, formando encontro consonantal perfeito que não se separa; a divisão correta é 'blo-co', com 'bl' unido à vogal seguinte.",
+      "distractors": [
+        {
+          "body": "A divisão estaria correta, já que todo encontro consonantal da língua portuguesa, independentemente das consoantes envolvidas, deveria ser isolado em sílaba própria, sem união com a vogal que o segue na palavra.",
+          "error_type": "generaliza separação de todo encontro consonantal"
+        },
+        {
+          "body": "O erro estaria apenas na ausência de acento gráfico na primeira sílaba da divisão proposta, e não na forma como o encontro consonantal 'bl' foi isolado em relação ao restante da palavra 'bloco'.",
+          "error_type": "desvia o erro para questão de acentuação irrelevante"
+        },
+        {
+          "body": "'Bl' seria dígrafo, e não encontro consonantal, categoria que exigiria separação obrigatória entre as duas consoantes envolvidas, semelhante ao que ocorre com 'rr' e 'ss' em outras palavras da língua portuguesa.",
+          "error_type": "reclassifica bl como dígrafo, aplicando regra de rr/ss"
+        },
+        {
+          "body": "A palavra 'bloco' deveria ser separada como uma única sílaba para fins de hifenização, já que encontros consonantais com 'l' sempre impediriam qualquer divisão silábica da palavra em que ocorrem.",
+          "error_type": "nega possibilidade de separação silábica da palavra"
+        }
+      ],
+      "explanation": "'Bl' (consoante + 'l') é encontro consonantal perfeito, pronunciado na mesma sílaba, e não se separa. A divisão correta é 'blo-co', com 'bl' unido à vogal seguinte, assim como ocorre com 'pr', 'tr', 'cr' e outros grupos semelhantes.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição."
+    },
+    {
+      "id": "lp-09-005",
+      "format": "multi_item",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Sobre a separação silábica na língua portuguesa, analise as proposições.\n\nI. Ditongos e tritongos nunca se separam na divisão silábica.\nII. Hiatos sempre se separam na divisão silábica.\nIII. Os dígrafos 'ch', 'lh' e 'nh' se separam, ficando uma letra em cada sílaba, ao contrário de 'rr' e 'ss'.\nIV. Toda sílaba do português tem pelo menos uma vogal como núcleo.\n\nAssinale a combinação correta.",
+      "correct": "I, II e IV, apenas.",
+      "distractors": [
+        {
+          "body": "I, II, III e IV.",
+          "error_type": "inverte a regra de separação entre ch/lh/nh e rr/ss"
+        },
+        {
+          "body": "I e II, apenas.",
+          "error_type": "mantém erro sobre ch/lh/nh e omite regra sobre núcleo silábico"
+        },
+        {
+          "body": "II e III, apenas.",
+          "error_type": "mantém erro sobre ch/lh/nh"
+        },
+        {
+          "body": "I, III e IV, apenas.",
+          "error_type": "mantém erro sobre ch/lh/nh"
+        }
+      ],
+      "explanation": "Ditongos e tritongos nunca se separam; hiatos sempre se separam; 'ch', 'lh' e 'nh' NÃO se separam (o oposto do afirmado na proposição III — quem se separa é 'rr' e 'ss'); toda sílaba tem ao menos uma vogal como núcleo.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição."
+    },
+    {
+      "id": "lp-09-006",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Em uma prova, pede-se a separação silábica de 'advogado' e 'grande'. Um candidato separa ambas mantendo o encontro consonantal inicial (ou interno) unido: 'a-dvo-ga-do' e 'gran-de'. Um dos dois está incorreto. Qual é o erro e a correção adequada?",
+      "correct": "'Advogado' está incorreto: o encontro 'dv' não é pronunciado na mesma sílaba, devendo se separar, resultando em 'ad-vo-ga-do'; já 'grande' está correto, pois 'gr' é encontro consonantal perfeito (consoante + 'r'), que não se separa.",
+      "distractors": [
+        {
+          "body": "'Grande' está incorreto, e 'advogado' está correto: 'gr' deveria se separar em 'g-ran-de', enquanto 'dv' deveria permanecer unido em 'a-dvo-ga-do', invertendo a análise correta apresentada na explicação da questão.",
+          "error_type": "inverte qual das duas divisões está correta"
+        },
+        {
+          "body": "Ambas as divisões estão corretas, já que 'dv' e 'gr' seguiriam exatamente a mesma regra de encontro consonantal, permanecendo unidos à vogal seguinte em qualquer contexto de separação silábica na língua portuguesa.",
+          "error_type": "trata dv como encontro consonantal perfeito, igualando-o a gr"
+        },
+        {
+          "body": "Ambas as divisões estão incorretas, sendo a forma correta 'ad-vo-ga-do' e 'gr-an-de', separando o encontro consonantal 'gr' de forma diferente da apresentada nas duas propostas originais do candidato na prova.",
+          "error_type": "propõe divisão tecnicamente inválida para grande"
+        },
+        {
+          "body": "O erro estaria apenas na acentuação de 'advogado', e não na separação silábica em si, sendo a divisão 'a-dvo-ga-do' estruturalmente adequada, exigindo apenas ajuste no sinal gráfico empregado na palavra.",
+          "error_type": "desvia o erro para questão de acentuação irrelevante"
+        }
+      ],
+      "explanation": "'Dv' não forma encontro consonantal perfeito (não é consoante + l/r), separando-se: 'ad-vo-ga-do'. 'Gr' é encontro consonantal perfeito (consoante + r), não se separa: 'gran-de' está correto.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição."
+    },
+    {
+      "id": "lp-09-007",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Em uma atividade de hifenização, um estudante separa 'Paraguai' como 'Pa-ra-gua-i', isolando o 'i' final em sílaba própria. Um professor aponta um erro nessa divisão. Qual é o erro e a correção adequada?",
+      "correct": "A sequência 'uai' forma um tritongo (semivogal + vogal + semivogal na mesma sílaba), que nunca se separa; a divisão correta é 'Pa-ra-guai', mantendo toda a sequência 'guai' na última sílaba.",
+      "distractors": [
+        {
+          "body": "A divisão do estudante estaria correta, já que tritongos deveriam sempre ser separados em duas partes na divisão silábica, isolando a última vogal da sequência em sílaba própria e independente das demais.",
+          "error_type": "nega regra de não separação do tritongo"
+        },
+        {
+          "body": "O erro estaria em não separar também o 'g' inicial da sílaba 'gua', que deveria formar sílaba própria isolada, resultando na divisão 'Pa-ra-g-uai', diferente da forma apresentada pelo estudante na atividade.",
+          "error_type": "propõe separação indevida do g antes do tritongo"
+        },
+        {
+          "body": "A sequência 'uai' formaria hiato, e não tritongo, sendo necessário separar cada vogal em sílaba distinta, resultando na divisão 'Pa-ra-gu-a-i', com quatro sílabas ao final da palavra analisada.",
+          "error_type": "classifica tritongo incorretamente como hiato"
+        },
+        {
+          "body": "A palavra 'Paraguai' não poderia ser dividida silabicamente por se tratar de nome próprio, devendo permanecer como bloco único para fins de hifenização em qualquer tipo de texto ou documento formal.",
+          "error_type": "nega possibilidade de divisão silábica de nome próprio"
+        }
+      ],
+      "explanation": "'Uai' é tritongo (semivogal + vogal + semivogal na mesma sílaba), que nunca se separa. A divisão correta é 'Pa-ra-guai', mantendo 'guai' unido na última sílaba, sem isolar o 'i' final.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição."
+    },
+    {
+      "id": "lp-09-008",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Em uma lista de palavras, aparecem 'nascer' e 'exceção'. Um estudante pergunta se os grupos 'sc' e 'xc' seguem a mesma regra de separação dos encontros consonantais com 'l' ou 'r', permanecendo unidos na mesma sílaba. Qual é a resposta correta?",
+      "correct": "Não seguem a mesma regra: 'sc' e 'xc', que representam variações do som de 's', se separam na divisão silábica, ficando uma letra em cada sílaba: 'nas-cer' e 'ex-ce-ção', diferente dos encontros com 'l' ou 'r', que permanecem unidos.",
+      "distractors": [
+        {
+          "body": "Seguem a mesma regra, permanecendo unidos na mesma sílaba, resultando nas divisões 'na-scer' e 'e-xce-ção', assim como ocorreria com os grupos 'bl', 'pr', 'cr' e outros encontros consonantais com 'l' ou 'r'.",
+          "error_type": "iguala sc/xc aos encontros consonantais com l/r"
+        },
+        {
+          "body": "Seguem regra própria, mas oposta à apresentada: 'sc' e 'xc' permaneceriam sempre unidos apenas quando a palavra fosse proparoxítona, separando-se apenas em palavras oxítonas ou paroxítonas como as citadas.",
+          "error_type": "condiciona a regra à classificação tônica sem base gramatical"
+        },
+        {
+          "body": "A resposta dependeria do registro do texto: em textos técnicos, os grupos permaneceriam unidos; em textos informais, se separariam, distinção que não teria relação com a estrutura fonética das palavras analisadas. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+          "error_type": "condiciona a regra a registro textual sem base gramatical"
+        },
+        {
+          "body": "'Sc' e 'xc' não poderiam ocorrer nas palavras 'nascer' e 'exceção', sendo necessário reescrever ambas as palavras antes de aplicar qualquer regra de separação silábica sugerida pela pergunta do estudante.",
+          "error_type": "nega a existência dos grupos consonantais nas palavras citadas"
+        }
+      ],
+      "explanation": "'Sc' e 'xc', que representam variações do som de 's', se separam na divisão silábica: 'nas-cer', 'ex-ce-ção' — diferente dos encontros consonantais com 'l' ou 'r' (bl, pr, cr etc.), que permanecem unidos na mesma sílaba.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição."
+    },
+    {
+      "id": "lp-09-009",
+      "format": "multi_item",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Sobre encontros consonantais e sua separação silábica, analise as proposições.\n\nI. Encontros formados por consoante + 'l' ou 'r' (bl, br, cl, cr, dr, fl, fr, gl, gr, pl, pr, tr), quando pronunciados na mesma sílaba, não se separam.\nII. O grupo 'pç' (como em 'opção') se separa, ficando uma letra em cada sílaba.\nIII. O grupo 'tm' (como em 'ritmo') não se separa, permanecendo unido na mesma sílaba, seguindo a mesma regra de 'bl' e 'pr'.\nIV. O grupo 'dm' (como em 'admirar') se separa, ficando uma letra em cada sílaba.\n\nAssinale a combinação correta.",
+      "correct": "I, II e IV, apenas.",
+      "distractors": [
+        {
+          "body": "I, II, III e IV.",
+          "error_type": "afirma que tm não se separa, igualando-o indevidamente a bl e pr"
+        },
+        {
+          "body": "I e II, apenas.",
+          "error_type": "mantém erro sobre tm e omite regra sobre dm"
+        },
+        {
+          "body": "II e III, apenas.",
+          "error_type": "mantém erro sobre tm"
+        },
+        {
+          "body": "I, III e IV, apenas.",
+          "error_type": "mantém erro sobre tm"
+        }
+      ],
+      "explanation": "Encontros com l/r (bl, br, cr, pr etc.) não se separam; pç se separa (op-ção); tm SE separa (rit-mo), ao contrário do afirmado na proposição III — não segue a regra de bl/pr; dm também se separa (ad-mi-rar).",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição."
+    },
+    {
+      "id": "lp-09-010",
+      "format": "padrao",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Um linguista analisa a palavra 'caatinga' e observa que ela contém a sequência 'aa', formada por duas vogais idênticas adjacentes. Um estudante pergunta se essa sequência deveria ser tratada como ditongo, já que as duas vogais são iguais. Qual é a resposta tecnicamente correta?",
+      "correct": "Não deve ser tratada como ditongo: ditongo exige uma vogal e uma semivogal na mesma sílaba, e 'aa' é sequência de duas vogais plenas, pronunciadas em sílabas distintas, formando hiato; a divisão correta é 'ca-a-tin-ga', separando as duas vogais.",
+      "distractors": [
+        {
+          "body": "Deveria ser tratada como ditongo, já que vogais idênticas adjacentes sempre se fundiriam foneticamente em uma única sílaba, independentemente da distinção entre vogal plena e semivogal na análise fonética da palavra.",
+          "error_type": "trata vogais idênticas como fusão automática em ditongo"
+        },
+        {
+          "body": "A sequência formaria tritongo, e não hiato nem ditongo, já que envolveria três elementos fonéticos distintos organizados em uma única sílaba da palavra 'caatinga' analisada pelo linguista mencionado no enunciado.",
+          "error_type": "classifica incorretamente como tritongo"
+        },
+        {
+          "body": "A classificação dependeria exclusivamente da origem etimológica da palavra, sendo hiato apenas em palavras de origem indígena e ditongo em palavras de origem latina, distinção sem relação com a pronúncia real da sequência vocálica. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+          "error_type": "propõe critério etimológico irrelevante"
+        },
+        {
+          "body": "Não seria possível classificar essa sequência de vogais idênticas segundo nenhuma categoria da fonética portuguesa, tratando-se de caso excepcional sem regra aplicável reconhecida pela gramática normativa da língua.",
+          "error_type": "nega existência de classificação aplicável ao caso"
+        }
+      ],
+      "explanation": "Ditongo exige vogal + semivogal na mesma sílaba. 'Aa' é sequência de duas vogais plenas em sílabas distintas, formando hiato — independentemente de serem vogais idênticas. A divisão correta é 'ca-a-tin-ga', separando as duas vogais.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição."
+    },
+    {
+      "id": "lp-09-011",
+      "format": "padrao",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Em uma análise comparativa, um professor apresenta as palavras 'sublinhar' e 'sujar', ambas contendo a sequência de letras 'su' seguida de consoante, e pergunta por que a separação silábica das duas palavras não segue exatamente o mesmo padrão simples. Qual explicação está correta?",
+      "correct": "Em 'sublinhar', o prefixo 'sub-' tende a manter-se como unidade na separação silábica, resultando em 'sub-li-nhar' (e não 'su-bli-nhar'), reconhecendo o valor morfológico do prefixo; já 'sujar', sem prefixo identificável dessa forma, segue a divisão silábica comum baseada apenas na estrutura fonética, resultando em 'su-jar'.",
+      "distractors": [
+        {
+          "body": "As duas palavras deveriam seguir exatamente o mesmo padrão de divisão silábica, já que a presença ou ausência de prefixo reconhecível não teria qualquer relevância para a separação silábica gráfica das palavras da língua portuguesa. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+          "error_type": "nega influência do prefixo na separação silábica"
+        },
+        {
+          "body": "'Sujar' teria prefixo reconhecível, e 'sublinhar' não teria, invertendo a análise morfológica correta apresentada na explicação sobre as duas palavras comparadas pelo professor na atividade de sala de aula.",
+          "error_type": "inverte qual das duas palavras contém prefixo reconhecível"
+        },
+        {
+          "body": "A diferença estaria exclusivamente na classe gramatical das duas palavras, sendo 'sublinhar' verbo e 'sujar' substantivo, distinção que determinaria regras de separação silábica completamente diferentes entre as duas.",
+          "error_type": "atribui a diferença a classe gramatical incorreta e irrelevante"
+        },
+        {
+          "body": "Nenhuma das duas palavras admitiria separação silábica diferente da divisão fonética simples, sendo 'su-bli-nhar' e 'su-jar' as únicas formas corretas reconhecidas pela norma culta para ambas as palavras analisadas.",
+          "error_type": "nega o tratamento morfológico especial de sub-"
+        }
+      ],
+      "explanation": "O prefixo 'sub-' tende a manter-se como unidade na separação silábica ('sub-li-nhar'), reconhecendo seu valor morfológico, mesmo resultando em padrão diferente do que ocorreria em palavra simples. 'Sujar', sem esse prefixo, segue a divisão fonética comum ('su-jar').",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição."
+    },
+    {
+      "id": "lp-09-012",
+      "format": "multi_item",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Sobre casos avançados de separação silábica envolvendo prefixos, dígrafos e encontros vocálicos, analise as proposições.\n\nI. 'Transporte' mantém o prefixo 'trans-' como sílaba própria antes de consoante, resultando em 'trans-por-te'.\nII. Em 'táxi', o 'x' com valor fonético de 'cs' exige separação gráfica entre as duas unidades sonoras que representa, resultando em 'tac-si'.\nIII. A separação silábica gráfica, usada para hifenização, pode não coincidir exatamente com a divisão fonética mais detalhada estudada pela fonética.\nIV. Conhecer se duas vogais adjacentes formam ditongo ou hiato depende da pronúncia consolidada da palavra na língua, não apenas da sequência de letras na escrita.\n\nAssinale a combinação correta.",
+      "correct": "I, III e IV, apenas.",
+      "distractors": [
+        {
+          "body": "I, II, III e IV.",
+          "error_type": "propõe separação gráfica indevida do x com valor de cs em táxi"
+        },
+        {
+          "body": "I e II, apenas.",
+          "error_type": "mantém erro sobre táxi e omite regras sobre hifenização e ditongo/hiato"
+        },
+        {
+          "body": "II e III, apenas.",
+          "error_type": "mantém erro sobre táxi"
+        },
+        {
+          "body": "I, II e III, apenas.",
+          "error_type": "mantém erro sobre táxi"
+        }
+      ],
+      "explanation": "Transporte mantém 'trans-' como sílaba própria; 'táxi' NÃO se separa entre 't' e 'x' apesar do valor fonético /ks/, permanecendo graficamente 'tá-xi' (a separação gráfica não reflete todo detalhe fonético); a separação gráfica pode diferir da fonética detalhada; ditongo/hiato depende da pronúncia consolidada.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição."
+    }
+  ]
+}
