@@ -1,0 +1,401 @@
+{
+  "topic_key": "lp-07",
+  "lesson": {
+    "title": "Aula — Pontuação",
+    "content_markdown": "# Pontuação\n\n## 1. Vírgula: separação de termos coordenados\n\nA vírgula separa termos de mesma função sintática numa enumeração: \"Comprou maçãs, peras, uvas e melancias\". Não se usa vírgula antes da conjunção \"e\" quando ela liga o último item de uma enumeração simples, salvo quando os elementos ligados têm sujeitos diferentes ou quando a conjunção é repetida para dar ênfase (\"Não convidou nem os pais, nem os avós, nem os padrinhos\").\n\n## 2. Vírgula: isolamento de termos deslocados\n\nUsa-se vírgula para isolar o adjunto adverbial deslocado do seu lugar habitual (no fim da frase): \"Ontem, choveu bastante na cidade\" (adjunto no início); \"Choveu, ontem, bastante na cidade\" (adjunto intercalado). Quando o adjunto adverbial curto permanece em posição inicial, a vírgula é facultativa em muitos casos, mas obrigatória para adjuntos mais longos ou quando há risco de ambiguidade.\n\n## 3. Vírgula: isolamento do aposto e do vocativo\n\nO aposto explicativo é isolado por vírgulas: \"Machado de Assis, autor de Dom Casmurro, é considerado um dos maiores escritores brasileiros\". O vocativo também é isolado por vírgula(s): \"Maria, venha até aqui\" ou \"Venha até aqui, Maria\" ou \"Venha, Maria, até aqui\".\n\n## 4. Vírgula: orações subordinadas adverbiais deslocadas\n\nOrações subordinadas adverbiais antepostas à oração principal são separadas por vírgula: \"Quando o sinal tocar, todos deverão sair em fila\". Quando a ordem é direta (oração principal antes da subordinada), a vírgula geralmente não é usada: \"Todos deverão sair em fila quando o sinal tocar\".\n\n## 5. Vírgula: orações adjetivas explicativas versus restritivas\n\nOrações adjetivas explicativas (que acrescentam informação não essencial à identificação do antecedente) são isoladas por vírgulas: \"Os alunos, que estudaram bastante, foram aprovados\" (todos os alunos estudaram e foram aprovados — informação adicional). Orações adjetivas restritivas (que delimitam, restringem o universo do antecedente) não levam vírgula: \"Os alunos que estudaram bastante foram aprovados\" (apenas os que estudaram, não todos, foram aprovados — informação essencial para identificar quem é aprovado).\n\n## 6. Ponto e vírgula\n\nO ponto e vírgula separa orações coordenadas mais longas ou que já contêm vírgulas internas, evitando ambiguidade: \"Na reunião, ficou definido que o prazo seria estendido; que a equipe técnica avaliaria os riscos; e que um novo cronograma seria apresentado em trinta dias\". Também é usado para separar itens de uma enumeração vertical (leis, incisos) e para marcar oposição mais forte entre orações do que a vírgula permitiria com clareza.\n\n## 7. Dois-pontos\n\nOs dois-pontos introduzem uma enumeração, uma citação direta, uma explicação ou um esclarecimento do que foi dito antes: \"Faltam três itens: caneta, caderno e régua\"; \"Ele disse: 'Não vou mais participar'\"; \"O resultado foi claro: a proposta foi rejeitada por unanimidade\".\n\n## 8. Ponto final, ponto de interrogação e ponto de exclamação\n\nO ponto final encerra período declarativo. O ponto de interrogação encerra pergunta direta (não se usa em pergunta indireta: \"Perguntou se ele viria\" não leva ponto de interrogação, pois é pergunta indireta, incorporada à sintaxe da frase como oração subordinada substantiva). O ponto de exclamação marca surpresa, emoção ou ênfase.\n\n## 9. Vírgula e o sujeito: erro clássico\n\nNunca se separa o sujeito do predicado por vírgula, salvo se houver aposto, vocativo ou outra estrutura intercalada exigindo isolamento: \"O prefeito, anunciou novas medidas\" está incorreto (vírgula indevida entre sujeito simples e verbo); \"O prefeito, visivelmente cansado, anunciou novas medidas\" está correto (vírgula isola aposto/expressão intercalada, não separa sujeito de predicado isoladamente).\n\n## 10. Vírgula com conjunções adversativas e conclusivas\n\nConjunções como \"mas\", \"porém\", \"todavia\", \"contudo\", \"logo\", \"portanto\" costumam vir precedidas de vírgula quando ligam orações: \"Estudou bastante, mas não foi aprovado\". Quando essas conjunções (exceto \"mas\") aparecem deslocadas para o meio da oração, ficam isoladas por vírgulas: \"Estudou bastante; não foi aprovado, porém, por falta de sorte\".\n\n## 11. Armadilhas de prova\n\n- Separar sujeito de predicado por vírgula sem que haja estrutura intercalada que justifique o isolamento.\n- Confundir oração adjetiva explicativa (com vírgula, sentido de \"todos\") com restritiva (sem vírgula, sentido de \"apenas alguns\").\n- Esquecer a vírgula antes de oração adversativa como \"mas\" quando liga duas orações.\n- Usar ponto de interrogação em pergunta indireta, que não leva esse sinal por estar sintaticamente incorporada como subordinada.\n- Não usar ponto e vírgula para separar itens de enumeração que já contêm vírgulas internas, gerando ambiguidade sobre onde cada item começa e termina.\n\n## 12. Referências\n\n- Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.\n- Bechara, Evanildo. Moderna Gramática Portuguesa.\n- Cegalla, Domingos Paschoal. Novíssima Gramática da Língua Portuguesa."
+  },
+  "questions": [
+    {
+      "id": "lp-07-001",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Um professor escreve no quadro a frase 'O prefeito, anunciou novas medidas para a cidade' e pede aos alunos que identifiquem o erro de pontuação presente na construção. Qual é o erro e por que ele ocorre?",
+      "correct": "A vírgula separa indevidamente o sujeito ('o prefeito') do predicado ('anunciou novas medidas'), construção que a norma culta não admite, salvo quando há aposto, vocativo ou outra expressão intercalada que justifique o isolamento.",
+      "distractors": [
+        {
+          "body": "O erro estaria na ausência de vírgula após 'medidas', já que toda enumeração de complementos verbais exigiria pontuação final antes do complemento circunstancial de lugar mencionado na frase.",
+          "error_type": "aponta erro inexistente na frase"
+        },
+        {
+          "body": "O erro estaria no uso do verbo 'anunciou' no pretérito perfeito, quando a norma culta exigiria o presente do indicativo para anúncios oficiais de autoridades públicas em comunicados formais.",
+          "error_type": "desvia o erro para questão verbal irrelevante"
+        },
+        {
+          "body": "Não haveria erro de pontuação na frase, sendo a vírgula empregada corretamente para marcar uma pausa естilística intencional entre o sujeito e o predicado da oração apresentada pelo professor.",
+          "error_type": "nega existência do erro de pontuação"
+        },
+        {
+          "body": "O erro estaria na ausência de vírgula antes de 'para a cidade', expressão que exigiria isolamento obrigatório por se tratar de adjunto adverbial de finalidade deslocado para o fim do período analisado.",
+          "error_type": "aponta erro inexistente relacionado a adjunto final"
+        }
+      ],
+      "explanation": "A vírgula entre 'o prefeito' e 'anunciou' separa indevidamente sujeito e predicado. A norma culta não admite esse isolamento, salvo com aposto, vocativo ou expressão intercalada exigindo vírgulas, o que não ocorre nessa frase.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-002",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Em um convite formal, lê-se: 'Maria venha até aqui para conhecer os convidados'. Um revisor aponta que faltam vírgulas na frase, relacionadas ao uso do nome próprio 'Maria'. Qual correção é adequada e por quê?",
+      "correct": "É necessário isolar 'Maria' por vírgula, já que funciona como vocativo (termo usado para chamar ou interpelar diretamente alguém), resultando em 'Maria, venha até aqui para conhecer os convidados'.",
+      "distractors": [
+        {
+          "body": "Não seria necessária nenhuma vírgula na frase, já que nomes próprios de pessoas nunca exigiriam isolamento por vírgula em nenhuma posição da oração, independentemente da função sintática exercida por eles.",
+          "error_type": "nega necessidade de isolamento do vocativo"
+        },
+        {
+          "body": "Seria necessário isolar 'Maria' por vírgula apenas porque o nome estaria em posição inicial da frase, e não por exercer função de vocativo, regra que se aplicaria a qualquer palavra nessa mesma posição.",
+          "error_type": "atribui a regra à posição, não à função de vocativo"
+        },
+        {
+          "body": "Seria necessário isolar 'até aqui' por vírgulas, e não 'Maria', já que essa expressão funcionaria como aposto explicativo relacionado ao local mencionado implicitamente na frase do convite formal.",
+          "error_type": "aponta isolamento incorreto em termo irrelevante"
+        },
+        {
+          "body": "A frase deveria ser reescrita substituindo a vírgula por ponto de exclamação após 'Maria', já que vocativos exigiriam sempre esse sinal de pontuação para expressar a intenção de chamar alguém.",
+          "error_type": "propõe pontuação incorreta para vocativo"
+        }
+      ],
+      "explanation": "'Maria' funciona como vocativo (termo usado para chamar diretamente alguém), devendo ser isolado por vírgula: 'Maria, venha até aqui...'. O vocativo é isolado por vírgula(s) independentemente de sua posição na frase — início, meio ou fim.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-003",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Em uma lista de compras redigida à mão, lê-se: 'Preciso comprar arroz feijão macarrão e óleo no mercado'. Um revisor aponta a ausência de vírgulas na enumeração. Onde as vírgulas devem ser inseridas, segundo a norma culta?",
+      "correct": "As vírgulas devem separar os itens da enumeração antes da conjunção 'e': 'arroz, feijão, macarrão e óleo', sem vírgula antes do 'e' que liga o último item, já que essa conjunção substitui a vírgula nesse ponto da enumeração simples.",
+      "distractors": [
+        {
+          "body": "As vírgulas devem ser inseridas após cada item, inclusive antes da conjunção 'e' que liga o último elemento, resultando em 'arroz, feijão, macarrão, e óleo', com vírgula obrigatória antes de toda conjunção aditiva.",
+          "error_type": "insere vírgula indevida antes do e final"
+        },
+        {
+          "body": "Apenas uma vírgula deve ser inserida, entre 'macarrão' e 'e óleo', sendo desnecessário separar os demais itens da lista, já que a pontuação de enumeração exigiria apenas uma pausa antes do último elemento mencionado.",
+          "error_type": "reduz indevidamente o número de vírgulas necessárias"
+        },
+        {
+          "body": "Nenhuma vírgula é necessária na frase, já que a conjunção 'e' antes de 'óleo' seria suficiente para indicar toda a estrutura de enumeração, dispensando qualquer pontuação adicional entre os demais itens da lista.",
+          "error_type": "nega necessidade de vírgulas na enumeração"
+        },
+        {
+          "body": "As vírgulas devem ser inseridas apenas entre os dois primeiros itens da lista, 'arroz' e 'feijão', mantendo os demais itens sem pontuação, por já estarem suficientemente próximos do verbo principal da oração.",
+          "error_type": "aplica vírgulas de forma incompleta e sem critério"
+        }
+      ],
+      "explanation": "A vírgula separa itens de enumeração de mesma função: 'arroz, feijão, macarrão e óleo'. Não se usa vírgula antes do 'e' que liga o último item de uma enumeração simples, pois a conjunção já exerce a função de ligação nesse ponto.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-004",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Em um texto informativo, lê-se: 'Ele perguntou se o evento seria adiado devido à previsão de chuva'. Um estudante propõe inserir um ponto de interrogação ao final da frase, alegando que ela contém uma pergunta. Por que essa proposta está incorreta?",
+      "correct": "A frase contém uma pergunta indireta ('se o evento seria adiado'), incorporada sintaticamente como oração subordinada substantiva ao verbo 'perguntou'; perguntas indiretas nunca recebem ponto de interrogação, diferentemente das perguntas diretas.",
+      "distractors": [
+        {
+          "body": "A proposta estaria correta, já que toda frase que contém o verbo 'perguntar' exigiria obrigatoriamente ponto de interrogação ao final, independentemente da estrutura sintática empregada na construção da oração. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+          "error_type": "generaliza indevidamente a exigência do ponto de interrogação"
+        },
+        {
+          "body": "A frase não conteria pergunta alguma, direta ou indireta, sendo o verbo 'perguntou' empregado nesse caso apenas como sinônimo de 'informou', sem qualquer relação com estrutura interrogativa na oração.",
+          "error_type": "nega existência de estrutura interrogativa na frase"
+        },
+        {
+          "body": "A proposta estaria correta apenas se a frase fosse reescrita com aspas ao redor de toda a oração subordinada, transformando a pergunta indireta em citação direta que exigiria pontuação interrogativa específica.",
+          "error_type": "propõe solução com aspas irrelevante ao problema de pontuação"
+        },
+        {
+          "body": "O ponto de interrogação deveria ser substituído por reticências ao final da frase, já que perguntas indiretas exigiriam esse sinal de pontuação para indicar incerteza sobre o adiamento do evento mencionado.",
+          "error_type": "propõe pontuação incorreta (reticências) para pergunta indireta"
+        }
+      ],
+      "explanation": "A frase contém pergunta indireta, incorporada como oração subordinada substantiva ao verbo 'perguntou'. Perguntas indiretas não recebem ponto de interrogação — apenas perguntas diretas ('Ele perguntou: \"O evento será adiado?\"') recebem esse sinal.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-005",
+      "format": "multi_item",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Sobre o uso da vírgula na língua portuguesa, analise as proposições.\n\nI. A vírgula separa itens de uma enumeração de mesma função sintática.\nII. A vírgula deve sempre separar o sujeito do predicado, mesmo quando não há aposto, vocativo ou expressão intercalada.\nIII. O vocativo é isolado por vírgula(s), independentemente de sua posição na frase.\nIV. O aposto explicativo é isolado por vírgulas.\n\nAssinale a combinação correta.",
+      "correct": "I, III e IV, apenas.",
+      "distractors": [
+        {
+          "body": "I, II, III e IV.",
+          "error_type": "afirma que a vírgula deve sempre separar sujeito e predicado"
+        },
+        {
+          "body": "I e II, apenas.",
+          "error_type": "mantém erro sobre separação de sujeito e predicado e omite regras de vocativo e aposto"
+        },
+        {
+          "body": "II e III, apenas.",
+          "error_type": "mantém erro sobre separação de sujeito e predicado"
+        },
+        {
+          "body": "I, II e III, apenas.",
+          "error_type": "mantém erro sobre separação de sujeito e predicado"
+        }
+      ],
+      "explanation": "A vírgula separa itens de enumeração; nunca separa sujeito de predicado sem estrutura intercalada que justifique o isolamento; o vocativo é isolado por vírgula(s) em qualquer posição; o aposto explicativo é isolado por vírgulas.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-006",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Compare as duas frases: 'Os funcionários, que chegaram atrasados, foram advertidos' e 'Os funcionários que chegaram atrasados foram advertidos'. Um gestor de recursos humanos precisa entender a diferença de sentido entre as duas construções antes de redigir um comunicado interno. Qual é a diferença correta?",
+      "correct": "Na primeira frase, a oração adjetiva é explicativa (com vírgulas): todos os funcionários chegaram atrasados e todos foram advertidos. Na segunda, a oração é restritiva (sem vírgulas): apenas os funcionários que chegaram atrasados foram advertidos, havendo outros que não chegaram atrasados e não foram advertidos.",
+      "distractors": [
+        {
+          "body": "As duas frases teriam exatamente o mesmo sentido, sendo a presença ou ausência das vírgulas uma questão puramente estilística, sem qualquer impacto no significado transmitido pelo comunicado interno da empresa.",
+          "error_type": "nega diferença de sentido entre explicativa e restritiva"
+        },
+        {
+          "body": "Na primeira frase, apenas parte dos funcionários chegou atrasada, e na segunda, todos os funcionários chegaram atrasados, invertendo a relação correta entre presença de vírgulas e sentido explicativo ou restritivo.",
+          "error_type": "inverte a relação entre pontuação e sentido"
+        },
+        {
+          "body": "A diferença estaria apenas no tempo verbal empregado em cada oração, e não no uso das vírgulas, que seriam irrelevantes para a interpretação do sentido geral transmitido pelas duas frases comparadas pelo gestor.",
+          "error_type": "atribui diferença a tempo verbal, ignorando papel da vírgula"
+        },
+        {
+          "body": "Na primeira frase, a oração entre vírgulas seria um aposto explicativo referente à empresa, e não uma oração adjetiva relacionada aos funcionários, alterando completamente a análise sintática da construção apresentada. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+          "error_type": "reclassifica oração adjetiva como aposto"
+        }
+      ],
+      "explanation": "Oração adjetiva explicativa (com vírgulas) acrescenta informação não essencial, valendo para todo o antecedente: todos chegaram atrasados e todos foram advertidos. Oração adjetiva restritiva (sem vírgulas) delimita o antecedente: apenas quem chegou atrasado foi advertido, havendo outros funcionários não abrangidos.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-007",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Em uma ata de reunião, lê-se: 'Ficou definido que o prazo seria estendido, que a equipe avaliaria os riscos, e que um novo cronograma seria apresentado em trinta dias, com detalhamento das etapas'. Um revisor sugere substituir as vírgulas entre os três itens por ponto e vírgula. Por que essa sugestão melhora a clareza do período?",
+      "correct": "Quando os itens de uma enumeração já são longos ou contêm estrutura interna complexa (como a última oração, que traz informação adicional após vírgula própria), o ponto e vírgula separa melhor os itens principais, evitando ambiguidade sobre onde cada um começa e termina.",
+      "distractors": [
+        {
+          "body": "A sugestão estaria incorreta, já que o ponto e vírgula seria reservado exclusivamente para textos jurídicos e legislativos, nunca podendo ser empregado em atas de reunião ou documentos administrativos semelhantes.",
+          "error_type": "restringe indevidamente o uso do ponto e vírgula a gênero específico"
+        },
+        {
+          "body": "A sugestão não traria qualquer melhoria real de clareza, já que vírgula e ponto e vírgula seriam sinais de pontuação plenamente equivalentes em qualquer contexto de uso na língua portuguesa contemporânea.",
+          "error_type": "nega diferença funcional entre vírgula e ponto e vírgula"
+        },
+        {
+          "body": "A sugestão estaria correta, mas pelo motivo errado: o ponto e vírgula seria necessário porque a ata mudaria de assunto entre um item e outro, e não porque os itens seriam longos ou teriam estrutura interna complexa. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+          "error_type": "atribui a melhoria a motivo incorreto"
+        },
+        {
+          "body": "A sugestão exigiria também a substituição da vírgula final antes de 'com detalhamento das etapas' por ponto final, encerrando a enumeração antes desse trecho, que deveria constituir período à parte no texto da ata.",
+          "error_type": "propõe fragmentação desnecessária do período"
+        }
+      ],
+      "explanation": "O ponto e vírgula separa melhor itens de enumeração longos ou com vírgulas internas, evitando ambiguidade sobre os limites de cada item — como ocorre no terceiro item da ata, que já contém vírgula própria antes do detalhamento adicional.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-008",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Em um texto argumentativo, lê-se: 'Estudou bastante mas não foi aprovado no concurso'. Um revisor aponta a ausência de vírgula antes de 'mas'. Qual é a justificativa correta para a inserção dessa vírgula?",
+      "correct": "Conjunções adversativas como 'mas' que ligam duas orações costumam vir precedidas de vírgula, marcando a oposição de sentido entre as duas ideias apresentadas: 'Estudou bastante, mas não foi aprovado'.",
+      "distractors": [
+        {
+          "body": "A vírgula seria desnecessária nesse caso, já que 'mas' seria conjunção aditiva, e não adversativa, categoria que dispensaria qualquer pontuação antecedente em orações coordenadas ligadas por esse tipo de conectivo.",
+          "error_type": "classifica mas incorretamente como conjunção aditiva"
+        },
+        {
+          "body": "A vírgula seria necessária apenas se a frase estivesse em registro formal escrito, sendo dispensável em qualquer outro contexto de comunicação, oral ou escrita, independentemente do tipo de conjunção empregada.",
+          "error_type": "restringe indevidamente a regra a registro formal"
+        },
+        {
+          "body": "A vírgula deveria ser inserida depois de 'mas', e não antes, já que a conjunção adversativa exigiria pausa imediatamente posterior à sua ocorrência, e não anterior a ela, na estrutura sintática da oração.",
+          "error_type": "inverte a posição correta da vírgula em relação à conjunção"
+        },
+        {
+          "body": "A vírgula seria facultativa nessa situação, podendo ser omitida sem qualquer prejuízo à clareza ou à correção gramatical da frase, já que conjunções adversativas não exigiriam pontuação obrigatória antes de sua ocorrência.",
+          "error_type": "trata como facultativa uma vírgula exigida pela norma culta"
+        }
+      ],
+      "explanation": "Conjunções adversativas como 'mas' que ligam duas orações costumam vir precedidas de vírgula, marcando a oposição entre as ideias: 'Estudou bastante, mas não foi aprovado'.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-009",
+      "format": "multi_item",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Sobre o uso dos dois-pontos e do ponto e vírgula, analise as proposições.\n\nI. Os dois-pontos podem introduzir uma enumeração, como em 'Faltam três itens: caneta, caderno e régua'.\nII. Os dois-pontos podem introduzir uma citação direta.\nIII. O ponto e vírgula nunca pode ser usado para separar itens de uma enumeração vertical, sendo reservado exclusivamente para orações coordenadas em texto corrido.\nIV. Os dois-pontos podem introduzir uma explicação ou esclarecimento do que foi dito antes.\n\nAssinale a combinação correta.",
+      "correct": "I, II e IV, apenas.",
+      "distractors": [
+        {
+          "body": "I, II, III e IV.",
+          "error_type": "nega uso do ponto e vírgula em enumeração vertical"
+        },
+        {
+          "body": "I e II, apenas.",
+          "error_type": "mantém restrição indevida ao ponto e vírgula e omite função explicativa dos dois-pontos"
+        },
+        {
+          "body": "II e III, apenas.",
+          "error_type": "mantém restrição indevida ao ponto e vírgula"
+        },
+        {
+          "body": "I, III e IV, apenas.",
+          "error_type": "mantém restrição indevida ao ponto e vírgula"
+        }
+      ],
+      "explanation": "Dois-pontos introduzem enumeração, citação direta e explicação/esclarecimento; o ponto e vírgula também é usado para separar itens de enumeração vertical (leis, incisos), além de orações coordenadas longas em texto corrido.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-010",
+      "format": "padrao",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Compare as frases: 'Chamei o motorista, que estava atrasado' e 'Chamei o motorista que estava atrasado'. Em um contexto no qual há mais de um motorista disponível, um redator precisa escolher a construção correta para indicar que apenas um deles, especificamente o que estava atrasado, foi chamado. Qual das duas construções é adequada e por quê?",
+      "correct": "A segunda construção, sem vírgula, é adequada: a oração adjetiva restritiva ('que estava atrasado') delimita, entre os vários motoristas disponíveis, qual foi chamado — apenas aquele especificamente atrasado, e não outro.",
+      "distractors": [
+        {
+          "body": "A primeira construção, com vírgula, seria adequada, já que a oração adjetiva explicativa identificaria com mais precisão qual motorista específico foi chamado dentre os vários disponíveis diante desse quadro descrito.",
+          "error_type": "inverte a função de explicativa e restritiva"
+        },
+        {
+          "body": "Ambas as construções seriam igualmente adequadas para o contexto descrito, já que a presença ou ausência de vírgula não alteraria o sentido de identificação de um motorista específico entre vários disponíveis.",
+          "error_type": "nega diferença de sentido relevante ao contexto"
+        },
+        {
+          "body": "Nenhuma das duas construções seria adequada, sendo necessário reescrever a frase como 'Chamei um dos motoristas, que estava atrasado', forma considerada a única capaz de expressar o sentido pretendido pelo redator. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+          "error_type": "rejeita ambas as formas sem justificativa sólida"
+        },
+        {
+          "body": "A escolha entre as duas construções dependeria exclusivamente do tempo verbal empregado na oração adjetiva, e não da presença de vírgula, sendo irrelevante a pontuação para o sentido pretendido nesse cenário descrito.",
+          "error_type": "atribui a escolha a tempo verbal, ignorando papel da vírgula"
+        }
+      ],
+      "explanation": "Sem vírgula, a oração adjetiva é restritiva, delimitando qual motorista, entre vários, foi chamado: apenas o que estava atrasado. Com vírgula, seria explicativa, sugerindo um único motorista já identificado, com informação adicional sobre seu atraso — sentido inadequado ao contexto de múltiplos motoristas.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-011",
+      "format": "padrao",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Em um texto técnico, lê-se: 'A pesquisa constatou que o produto, testado em três países diferentes obteve resultados inconsistentes'. Um revisor identifica um problema de pontuação relacionado à ausência de uma segunda vírgula. Qual é o problema e como corrigi-lo?",
+      "correct": "A expressão 'testado em três países diferentes' funciona como aposto explicativo intercalado, que precisa ser isolado por vírgulas nos dois lados; a correção é 'o produto, testado em três países diferentes, obteve resultados inconsistentes', com vírgula também depois de 'diferentes'.",
+      "distractors": [
+        {
+          "body": "O problema estaria na primeira vírgula, que deveria ser removida, já que 'testado em três países diferentes' não constituiria aposto nem exigiria qualquer isolamento dentro da estrutura sintática da frase analisada. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+          "error_type": "propõe remoção da vírgula correta em vez de completar o par"
+        },
+        {
+          "body": "O problema estaria na ausência de vírgula depois de 'constatou', já que toda oração subordinada substantiva introduzida por 'que' exigiria pontuação obrigatória logo após o verbo da oração principal analisada.",
+          "error_type": "aponta problema inexistente após constatou"
+        },
+        {
+          "body": "Não haveria problema de pontuação na frase, já que a única vírgula presente seria suficiente para isolar toda a expressão intercalada, independentemente de quantos elementos ela contivesse em sua estrutura interna.",
+          "error_type": "nega necessidade da segunda vírgula do par"
+        },
+        {
+          "body": "O problema estaria no uso de vírgula em vez de travessão para isolar a expressão intercalada, já que expressões desse tipo exigiriam exclusivamente travessões duplos, nunca vírgulas, segundo a norma culta vigente.",
+          "error_type": "propõe substituição por travessão, ignorando validade da vírgula"
+        }
+      ],
+      "explanation": "'Testado em três países diferentes' é expressão intercalada (aposto explicativo) que precisa de vírgula nos dois lados, não apenas um: 'o produto, testado em três países diferentes, obteve resultados inconsistentes'. A vírgula única deixa a frase incompleta, sugerindo erroneamente que o sujeito é 'diferentes obteve'.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-012",
+      "format": "padrao",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Um editor discute com um autor sobre a frase 'Segundo os pesquisadores a vacina reduz significativamente o risco de complicações graves'. O editor sugere inserir uma vírgula após 'pesquisadores'. O autor questiona se essa vírgula é realmente necessária, já que o adjunto é curto. Qual é a posição tecnicamente mais defensável?",
+      "correct": "A vírgula após 'pesquisadores' é recomendável: embora adjuntos adverbiais curtos antepostos admitam certa flexibilidade, o adjunto 'segundo os pesquisadores' introduz uma atribuição de fonte que se beneficia do isolamento, evitando leitura precipitada de 'pesquisadores' como sujeito de um verbo ainda não revelado na primeira leitura do período.",
+      "distractors": [
+        {
+          "body": "A vírgula seria estritamente obrigatória em qualquer caso de adjunto adverbial anteposto, independentemente de seu comprimento, não havendo qualquer margem de flexibilidade reconhecida pela norma culta para adjuntos curtos.",
+          "error_type": "trata como estritamente obrigatória uma regra que admite flexibilidade para adjuntos curtos"
+        },
+        {
+          "body": "A vírgula seria desnecessária e incorreta, já que adjuntos adverbiais antepostos nunca admitiriam pontuação antes do restante da oração, independentemente de seu comprimento ou de sua função na frase analisada.",
+          "error_type": "nega qualquer uso de vírgula com adjunto anteposto"
+        },
+        {
+          "body": "A discussão seria irrelevante, já que a frase estaria construída de forma ambígua e deveria ser totalmente reescrita, substituindo 'segundo os pesquisadores' por 'de acordo com o estudo', eliminando a necessidade de decidir sobre a vírgula. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+          "error_type": "evita a análise gramatical propondo reformulação desnecessária"
+        },
+        {
+          "body": "A vírgula deveria ser inserida depois de 'vacina', e não depois de 'pesquisadores', já que esse seria o único ponto do período que exigiria pontuação para separar sujeito e predicado da oração principal.",
+          "error_type": "propõe vírgula indevida entre sujeito e predicado"
+        }
+      ],
+      "explanation": "Adjuntos adverbiais curtos antepostos admitem certa flexibilidade quanto à vírgula, mas atribuições de fonte como 'segundo os pesquisadores' beneficiam-se do isolamento, evitando leitura precipitada do termo seguinte como sujeito antes que o restante do período seja lido.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-013",
+      "format": "multi_item",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Sobre situações avançadas de pontuação, analise as proposições.\n\nI. Em 'O réu, alegou o advogado, não estava no local do crime', as vírgulas isolam a oração intercalada 'alegou o advogado', que interrompe a oração principal.\nII. Orações adjetivas restritivas sempre exigem vírgula para se distinguir de orações adjetivas explicativas, que nunca levam vírgula.\nIII. O ponto e vírgula pode substituir a vírgula em enumerações cujos itens já contêm vírgulas internas, evitando ambiguidade sobre os limites de cada item.\nIV. Conjunções conclusivas como 'portanto', quando deslocadas para o meio da oração, ficam isoladas por vírgulas.\n\nAssinale a combinação correta.",
+      "correct": "I, III e IV, apenas.",
+      "distractors": [
+        {
+          "body": "I, II, III e IV.",
+          "error_type": "inverte a regra de vírgula entre orações restritivas e explicativas"
+        },
+        {
+          "body": "I e II, apenas.",
+          "error_type": "mantém a inversão da regra e omite o uso do ponto e vírgula e das conjunções conclusivas"
+        },
+        {
+          "body": "II e III, apenas.",
+          "error_type": "mantém a inversão da regra sobre restritivas e explicativas"
+        },
+        {
+          "body": "I, II e IV, apenas.",
+          "error_type": "mantém a inversão da regra sobre restritivas e explicativas"
+        }
+      ],
+      "explanation": "Em 'alegou o advogado' intercalado, as vírgulas isolam a oração que interrompe a principal; é o oposto do afirmado na proposição II: restritivas não levam vírgula, explicativas levam; o ponto e vírgula substitui a vírgula em itens com vírgulas internas; conjunções conclusivas deslocadas ficam isoladas por vírgulas.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    },
+    {
+      "id": "lp-07-014",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Em um manual de instruções, lê-se: 'Antes de ligar o aparelho verifique se a voltagem indicada corresponde à da tomada'. Um revisor aponta a ausência de vírgula após 'aparelho'. Qual é a justificativa gramatical para essa correção?",
+      "correct": "A oração subordinada adverbial 'antes de ligar o aparelho' está anteposta à oração principal, e orações subordinadas adverbiais antepostas são normalmente separadas por vírgula da oração principal que as segue.",
+      "distractors": [
+        {
+          "body": "A vírgula seria desnecessária, já que orações subordinadas adverbiais anteriores à oração principal nunca exigiriam pontuação de separação, independentemente da ordem em que aparecem no período analisado.",
+          "error_type": "nega regra de vírgula para adverbial anteposta"
+        },
+        {
+          "body": "A vírgula deveria ser inserida depois de 'verifique', e não depois de 'aparelho', já que esse seria o ponto de transição entre duas orações principais coordenadas dentro do mesmo período do manual.",
+          "error_type": "posiciona a vírgula em local sintaticamente incorreto"
+        },
+        {
+          "body": "A frase estaria correta sem qualquer vírgula, já que manuais de instrução seguiriam convenção própria de pontuação, dispensando as regras gerais de separação de orações adverbiais aplicáveis a outros gêneros textuais.",
+          "error_type": "inventa exceção de gênero textual inexistente"
+        },
+        {
+          "body": "A vírgula deveria ser inserida entre 'voltagem' e 'indicada', isolando um aposto explicativo nessa posição, e não entre a oração adverbial e a oração principal, como sugerido pelo revisor do manual.",
+          "error_type": "propõe isolamento de aposto inexistente no trecho"
+        }
+      ],
+      "explanation": "'Antes de ligar o aparelho' é oração subordinada adverbial anteposta à oração principal ('verifique...'). Orações adverbiais antepostas são normalmente separadas por vírgula da principal que as segue, diferente da ordem direta, em que a vírgula geralmente não é usada.",
+      "reference": "Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa."
+    }
+  ]
+}
