@@ -3417,7 +3417,7 @@
                   "position": 1
                 },
                 {
-                  "body": "Porque 'grande parte' funciona como expressão partitiva, seguindo regra semelhante à do coletivo: quando vem seguida de especificador no plural, a concordância pode ser feita tanto com o núcleo partitivo, no singular, quanto com o especificador, no plural, sendo ambas as formas reconhecidas pela norma culta, e não apenas a primeira.",
+                  "body": "Porque 'grande parte' funciona como expressão partitiva, seguindo regra semelhante à do coletivo: quando vem seguida de especificador no plural, a concordância é feita tanto com o núcleo partitivo, no singular, quanto com o especificador, no plural, sendo ambas as formas reconhecidas pela norma culta, e não apenas a primeira.",
                   "is_correct": true,
                   "position": 2
                 },
@@ -4027,7 +4027,7 @@
                   "position": 4
                 },
                 {
-                  "body": "A oração subordinada adverbial 'antes de ligar o aparelho' está anteposta à oração principal, e orações subordinadas adverbiais antepostas são normalmente separadas por vírgula da oração principal que as segue.",
+                  "body": "A oração subordinada adverbial 'antes de ligar o aparelho' está anteposta à oração principal, e orações subordinadas adverbiais antepostas são separadas por vírgula da oração principal que as segue.",
                   "is_correct": true,
                   "position": 5
                 }
@@ -4134,13 +4134,13 @@
               ],
               "options": [
                 {
-                  "body": "'Isto' anuncia o que vem a seguir no texto (a instrução sobre revisar as etapas), enquanto 'isso' retoma o que já foi dito anteriormente (o atraso do projeto); essa distinção entre anúncio e retomada é o critério que orienta o uso dos dois pronomes demonstrativos em textos.",
-                  "is_correct": true,
+                  "body": "A escolha entre os dois pronomes dependeria exclusivamente da distância física entre o autor do texto e o leitor, critério espacial que não se aplicaria a textos escritos como apresentações de slides.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "A escolha entre os dois pronomes dependeria exclusivamente da distância física entre o autor do texto e o leitor, critério espacial que não se aplicaria a textos escritos como apresentações de slides.",
-                  "is_correct": false,
+                  "body": "'Isto' anuncia o que vem a seguir no texto (a instrução sobre revisar as etapas), enquanto 'isso' retoma o que já foi dito anteriormente (o atraso do projeto); essa distinção entre anúncio e retomada é o critério que orienta o uso dos dois pronomes demonstrativos em textos.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -4578,13 +4578,13 @@
                   "position": 1
                 },
                 {
-                  "body": "A sequência 'gua' forma um ditongo crescente (semivogal + vogal) na mesma sílaba, e ditongos não se separam na divisão silábica; a divisão correta é 'á-gua', com duas sílabas, não três.",
-                  "is_correct": true,
+                  "body": "A sequência 'gua' formaria um hiato, e não um ditongo, sendo a divisão 'á-gu-a' a forma tecnicamente correta para separar as duas vogais que compõem esse hiato na palavra analisada pelo professor.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "A sequência 'gua' formaria um hiato, e não um ditongo, sendo a divisão 'á-gu-a' a forma tecnicamente correta para separar as duas vogais que compõem esse hiato na palavra analisada pelo professor.",
-                  "is_correct": false,
+                  "body": "A sequência 'gua' forma um ditongo crescente (semivogal + vogal) na mesma sílaba, e ditongos não se separam na divisão silábica; a divisão correta é 'á-gua', com duas sílabas, não três.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -4661,13 +4661,13 @@
                   "position": 2
                 },
                 {
-                  "body": "O dígrafo 'rr' representa um som que se separa na divisão silábica, ao contrário de 'ch', 'lh' e 'nh', que nunca se separam; a divisão correta de 'carro' é 'car-ro', com uma letra 'r' em cada sílaba.",
-                  "is_correct": true,
+                  "body": "'Rr' não seria dígrafo, mas encontro consonantal perfeito, categoria que se comportaria de forma idêntica aos grupos 'bl', 'br', 'cr' e 'tr', que também permaneceriam unidos numa única sílaba nessa divisão.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "'Rr' não seria dígrafo, mas encontro consonantal perfeito, categoria que se comportaria de forma idêntica aos grupos 'bl', 'br', 'cr' e 'tr', que também permaneceriam unidos numa única sílaba nessa divisão.",
-                  "is_correct": false,
+                  "body": "O dígrafo 'rr' representa um som que se separa na divisão silábica, ao contrário de 'ch', 'lh' e 'nh', que nunca se separam; a divisão correta de 'carro' é 'car-ro', com uma letra 'r' em cada sílaba.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -4929,18 +4929,18 @@
                   "position": 1
                 },
                 {
-                  "body": "Não seria possível classificar essa sequência de vogais idênticas segundo nenhuma categoria da fonética portuguesa, tratando-se de caso excepcional sem regra aplicável reconhecida pela gramática normativa da língua.",
-                  "is_correct": false,
+                  "body": "Não deve ser tratada como ditongo: ditongo exige uma vogal e uma semivogal na mesma sílaba, e 'aa' é sequência de duas vogais plenas, pronunciadas em sílabas distintas, formando hiato; a divisão correta é 'ca-a-tin-ga', separando as duas vogais.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "Deveria ser tratada como ditongo, já que vogais idênticas adjacentes sempre se fundiriam foneticamente em uma única sílaba, independentemente da distinção entre vogal plena e semivogal na análise fonética da palavra.",
+                  "body": "Não seria possível classificar essa sequência de vogais idênticas segundo nenhuma categoria da fonética portuguesa, tratando-se de caso excepcional sem regra aplicável reconhecida pela gramática normativa da língua.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Não deve ser tratada como ditongo: ditongo exige uma vogal e uma semivogal na mesma sílaba, e 'aa' é sequência de duas vogais plenas, pronunciadas em sílabas distintas, formando hiato; a divisão correta é 'ca-a-tin-ga', separando as duas vogais.",
-                  "is_correct": true,
+                  "body": "Deveria ser tratada como ditongo, já que vogais idênticas adjacentes sempre se fundiriam foneticamente em uma única sílaba, independentemente da distinção entre vogal plena e semivogal na análise fonética da palavra.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -4978,13 +4978,13 @@
                   "position": 3
                 },
                 {
-                  "body": "Nenhuma das duas palavras admitiria separação silábica diferente da divisão fonética simples, sendo 'su-bli-nhar' e 'su-jar' as únicas formas corretas reconhecidas pela norma culta para ambas as palavras analisadas.",
-                  "is_correct": false,
+                  "body": "Em 'sublinhar', o prefixo 'sub-' tende a manter-se como unidade na separação silábica, resultando em 'sub-li-nhar' (e não 'su-bli-nhar'), reconhecendo o valor morfológico do prefixo; já 'sujar', sem prefixo identificável dessa forma, segue a divisão silábica comum baseada apenas na estrutura fonética, resultando em 'su-jar'.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
-                  "body": "Em 'sublinhar', o prefixo 'sub-' tende a manter-se como unidade na separação silábica, resultando em 'sub-li-nhar' (e não 'su-bli-nhar'), reconhecendo o valor morfológico do prefixo; já 'sujar', sem prefixo identificável dessa forma, segue a divisão silábica comum baseada apenas na estrutura fonética, resultando em 'su-jar'.",
-                  "is_correct": true,
+                  "body": "Nenhuma das duas palavras admitiria separação silábica diferente da divisão fonética simples, sendo 'su-bli-nhar' e 'su-jar' as únicas formas corretas reconhecidas pela norma culta para ambas as palavras analisadas.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -5007,17 +5007,495 @@
                   "position": 1
                 },
                 {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aula — Sílaba Tônica",
+          "position": 10,
+          "content_markdown": "# Sílaba Tônica\n\n## 1. Definição de tonicidade\n\nEm toda palavra com mais de uma sílaba, uma delas é pronunciada com maior intensidade (força expiratória) do que as demais — é a sílaba tônica. As demais são sílabas átonas. A tonicidade é propriedade da pronúncia, independente de a palavra receber ou não acento gráfico: \"fácil\" tem acento gráfico marcando a tonicidade na primeira sílaba, mas \"casa\" também tem sílaba tônica (a primeira), apenas sem marca gráfica, porque não se enquadra em nenhuma regra de acentuação.\n\n## 2. Classificação quanto à posição da tônica\n\nOxítona: tônica na última sílaba (ca-fé, ja-ne-la não, mas ja-buti sim). Paroxítona: tônica na penúltima sílaba (ca-sa, fá-cil, ja-ne-la). Proparoxítona: tônica na antepenúltima sílaba (mé-di-co, xí-ca-ra). A grande maioria das palavras do português é paroxítona; oxítonas e proparoxítonas são proporcionalmente menos frequentes, sendo as proparoxítonas a classe minoritária.\n\n## 3. Monossílabos tônicos e átonos\n\nMonossílabos (palavras de uma só sílaba) dividem-se em tônicos (pronunciados com força própria: pá, mar, sol, dez) e átonos (sem força própria, apoiando-se na palavra vizinha: artigos como \"o\", \"a\"; preposições como \"de\", \"em\"; pronomes oblíquos átonos como \"me\", \"se\", \"lhe\"; algumas conjunções como \"e\", \"que\"). Monossílabos átonos, por definição, não recebem acento gráfico de intensidade.\n\n## 4. Tonicidade e classe gramatical\n\nAlgumas palavras mudam de classe gramatical (e, por vezes, de tonicidade) conforme o contexto: \"por\" pode ser preposição átona (\"Lutou por uma causa\") ou, combinado com artigo, parte do pronome/verbo \"pôr\" tônico (infinitivo do verbo). Verbos monossilábicos como \"dar\", \"ver\", \"ler\" são tônicos quando usados como núcleo verbal da oração.\n\n## 5. Homógrafas heterotônicas\n\nPalavras escritas da mesma forma (homógrafas), mas com tonicidade diferente conforme a classe gramatical, existem no português, embora sejam menos numerosas do que no espanhol. Um exemplo é a diferenciação entre substantivo e forma verbal em certos contextos, identificável apenas pela pronúncia e pelo contexto sintático, não pela grafia isolada.\n\n## 6. A tonicidade nas proparoxítonas: sempre marcada\n\nDiferentemente de oxítonas e paroxítonas, cuja marcação gráfica da tonicidade depende da terminação da palavra, toda proparoxítona é sempre acentuada graficamente. Isso significa que, ao identificar a tonicidade na antepenúltima sílaba, o candidato já sabe, sem precisar verificar outra regra, que a palavra deve ter acento gráfico.\n\n## 7. Ênclise e tonicidade\n\nQuando um pronome átono se liga ao verbo por hífen (ênclise: \"amá-lo\", \"dizer-lhe\"), a tonicidade do conjunto permanece no verbo, e o pronome enclítico continua átono, apoiando-se foneticamente na sílaba tônica do verbo a que se conecta.\n\n## 8. Palavras átonas em locuções\n\nEm locuções (conjunto de palavras que funciona como uma unidade gramatical, como preposições e conjunções compostas: \"a fim de\", \"apesar de\", \"visto que\"), cada palavra do grupo mantém sua própria tonicidade ou atonia individual, mas o grupo é percebido, na fala corrente, como uma unidade rítmica, com a tônica principal recaindo geralmente na última palavra de conteúdo lexical pleno do grupo.\n\n## 9. Armadilhas de prova\n\n- Confundir tonicidade (fenômeno de pronúncia, presente em toda palavra dissílaba ou maior) com acentuação gráfica (marcação escrita, que só ocorre em certos casos previstos por regra).\n- Achar que toda palavra sem acento gráfico é átona — a maioria das palavras paroxítonas sem acento gráfico é tônica normalmente na penúltima sílaba, apenas sem marca escrita, por a terminação não exigir acento.\n- Classificar incorretamente monossílabos átonos (o, de, se) como tônicos, ou vice-versa.\n- Esquecer que toda proparoxítona é acentuada — a classificação tônica já implica a necessidade de acento gráfico nesse caso específico.\n- Confundir a sílaba tônica com a primeira sílaba da palavra por hábito de leitura, sem realmente identificar a posição correta da força de pronúncia.\n\n## 10. Referências\n\n- Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.\n- Cegalla, Domingos Paschoal. Novíssima Gramática da Língua Portuguesa.\n- Academia Brasileira de Letras. Vocabulário Ortográfico da Língua Portuguesa (VOLP), 6ª edição.",
+          "topic_keys": [
+            "lp-10"
+          ],
+          "questions": [
+            {
+              "statement": "Um professor pronuncia lentamente a palavra 'casa' e pergunta aos alunos onde está a sílaba tônica, mesmo sem a palavra apresentar qualquer acento gráfico. Qual é a resposta correta e sua justificativa?",
+              "explanation": "Toda palavra dissílaba ou maior tem sílaba tônica, independentemente de acento gráfico. 'Casa' é paroxítona, com tônica na primeira sílaba ('ca'); não recebe acento gráfico porque paroxítonas terminadas em 'a' não se enquadram em regra que exija esse acento.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-10"
+              ],
+              "options": [
+                {
+                  "body": "A sílaba tônica estaria na segunda sílaba ('sa'), tornando a palavra oxítona, classificação que exigiria verificação de acento gráfico específico para confirmar essa posição da força de pronúncia na palavra.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A palavra 'casa' seria monossílaba para fins de classificação tônica, já que as duas sílabas gráficas se fundiriam foneticamente em uma única unidade de pronúncia na fala cotidiana dos falantes do português.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A tonicidade da palavra dependeria do contexto da frase em que estivesse inserida, podendo recair em qualquer uma das duas sílabas, conforme a intenção comunicativa do falante em cada situação específica.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A sílaba tônica está na primeira sílaba ('ca'), pois 'casa' é paroxítona; toda palavra dissílaba ou maior tem sílaba tônica, independentemente de receber acento gráfico, exigido apenas quando a terminação da palavra se enquadra em regra específica.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "A palavra não teria sílaba tônica alguma, já que a ausência de acento gráfico indicaria que todas as sílabas são pronunciadas com a mesma intensidade, sem qualquer variação de força na pronúncia da palavra.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma lista de palavras, um estudante classifica 'médico', 'fácil' e 'café' quanto à posição da sílaba tônica, mas erra a classificação de uma delas. Considerando a pronúncia correta de cada palavra, qual classificação está certa para as três, na ordem apresentada?",
+              "explanation": "'Médico' tem tônica na antepenúltima sílaba (mé-di-co, proparoxítona); 'fácil' tem tônica na penúltima (fá-cil, paroxítona); 'café' tem tônica na última (ca-fé, oxítona).\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-10"
+              ],
+              "options": [
+                {
+                  "body": "'Médico' é proparoxítona, 'fácil' é oxítona e 'café' é paroxítona, atribuindo às duas últimas palavras classificações trocadas em relação à posição correta da sílaba tônica identificada pela pronúncia.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "As três palavras seriam paroxítonas, já que a penúltima sílaba concentraria a maior parte das tonicidades do português, tornando essa classe representativa também dessas três palavras específicas da lista.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "'Médico' é proparoxítona (tônica na antepenúltima sílaba), 'fácil' é paroxítona (tônica na penúltima sílaba) e 'café' é oxítona (tônica na última sílaba).",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "'Médico' é paroxítona, 'fácil' é proparoxítona e 'café' é oxítona, invertendo a classificação correta das duas primeiras palavras em relação à posição real da sílaba tônica de cada uma delas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "'Médico' é oxítona, 'fácil' é paroxítona e 'café' é proparoxítona, invertendo completamente a relação entre a primeira e a última palavra da lista apresentada quanto à posição da sílaba tônica.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma frase, aparecem as palavras 'o', 'mar' e 'de', todas monossílabas. Um estudante pergunta se todas são pronunciadas com a mesma força na fala, já que têm apenas uma sílaba cada. Qual é a resposta correta?",
+              "explanation": "'Mar' é monossílabo tônico, com força própria. 'O' (artigo) e 'de' (preposição) são monossílabos átonos, sem força própria, apoiando-se na palavra vizinha — essa distinção depende da classe gramatical, não apenas do número de sílabas.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-10"
+              ],
+              "options": [
+                {
+                  "body": "Nenhuma das três palavras teria tonicidade definida, já que monossílabos, por definição, sempre dependeriam do contexto entoacional da frase completa para receber qualquer classificação de força na pronúncia.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Não, mas pelo motivo invertido: 'o' e 'de' seriam monossílabos tônicos, e 'mar' seria átono, apoiando-se na palavra vizinha, invertendo a classificação correta apresentada para as três palavras da frase.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A diferença de força dependeria exclusivamente da posição de cada palavra na frase, e não de sua classe gramatical, podendo qualquer uma das três palavras ser tônica ou átona conforme o contexto empregado.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Sim, todas seriam pronunciadas com a mesma força, já que qualquer monossílabo da língua portuguesa teria necessariamente tonicidade própria, independentemente de sua classe gramatical ou função na frase analisada.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Não: 'mar' é monossílabo tônico, pronunciado com força própria; 'o' e 'de' são monossílabos átonos, sem força própria, apoiando-se foneticamente na palavra vizinha da frase.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um estudante afirma que toda palavra sem acento gráfico é necessariamente átona, já que não haveria marca escrita indicando força de pronúncia. Um professor discorda dessa afirmação. Por que a posição do professor está correta?",
+              "explanation": "Ausência de acento gráfico não implica ausência de tonicidade. Paroxítonas terminadas em 'a', 'e', 'o' são tônicas na penúltima sílaba sem receber acento gráfico, porque essa terminação não se enquadra em nenhuma regra que exija a marcação — é o padrão mais comum da língua.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-10"
+              ],
+              "options": [
+                {
+                  "body": "A afirmação do estudante estaria correta, e o professor estaria enganado, já que toda palavra sem acento gráfico seria, de fato, pronunciada sem qualquer variação de intensidade entre suas sílabas constituintes.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A ausência de acento gráfico não significa ausência de tonicidade: a maioria das palavras paroxítonas terminadas em 'a', 'e', 'o' (como 'casa', 'livro', 'cadeira') é tônica normalmente na penúltima sílaba, apenas sem marca escrita, porque essa terminação não se enquadra em regra que exija acento.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "A posição do professor estaria correta apenas para palavras monossilábicas, e não para palavras com mais de uma sílaba, que seguiriam exatamente a regra proposta originalmente pelo estudante na discussão em sala.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A posição do professor estaria correta apenas para as proparoxítonas, já que essa seria a única classe capaz de ter tonicidade sem acento gráfico, ao contrário das oxítonas e paroxítonas mencionadas na afirmação original.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A discordância do professor decorreria apenas de uma exceção rara e pouco representativa da língua portuguesa, não se aplicando à grande maioria das palavras comuns utilizadas no cotidiano dos falantes nativos.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre sílaba tônica e tonicidade, analise as proposições.\n\nI. Toda palavra com mais de uma sílaba tem uma sílaba tônica, pronunciada com maior intensidade que as demais.\nII. A tonicidade só existe quando há acento gráfico marcando a sílaba correspondente na escrita da palavra.\nIII. Monossílabos átonos apoiam-se foneticamente na palavra vizinha, não tendo força própria de pronúncia.\nIV. Toda proparoxítona é sempre acentuada graficamente.\n\nAssinale a combinação correta.",
+              "explanation": "Toda palavra com mais de uma sílaba tem tônica; a tonicidade é fenômeno de pronúncia, existindo independentemente de acento gráfico; monossílabos átonos apoiam-se na palavra vizinha; toda proparoxítona é sempre acentuada.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-10"
+              ],
+              "options": [
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
                   "body": "I, III e IV, apenas.",
                   "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "I, II e III, apenas.",
+                  "body": "II e III, apenas.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
                   "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma frase, aparece a construção 'dizer-lhe a verdade foi difícil para ele'. Um estudante pergunta se o pronome enclítico 'lhe', ligado ao verbo por hífen, se torna tônico por estar unido ao infinitivo 'dizer'. Qual é a resposta correta?",
+              "explanation": "Mesmo em ênclise, a tonicidade permanece no verbo; o pronome enclítico continua átono, apoiando-se na sílaba tônica do verbo a que se conecta pelo hífen — o hífen marca ligação gráfica, não transferência de tonicidade.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-10"
+              ],
+              "options": [
+                {
+                  "body": "A tonicidade dependeria do tempo verbal empregado no infinitivo, sendo o pronome tônico apenas quando o verbo estivesse flexionado no futuro, e átono nos demais tempos verbais da língua portuguesa.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Nem o verbo nem o pronome manteriam tonicidade após a união por hífen, já que a ênclise neutralizaria completamente a força de pronúncia de ambos os elementos, tornando o bloco inteiro átono na fala corrente.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Sim, o pronome 'lhe' se tornaria tônico ao se unir ao verbo por hífen, já que a ênclise transferiria a força de pronúncia do verbo para o pronome enclítico em qualquer construção verbal dessa natureza na língua. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Não: mesmo em ênclise (pronome ligado ao verbo por hífen), a tonicidade do conjunto permanece no verbo ('dizer'), e o pronome enclítico continua átono, apoiando-se foneticamente na sílaba tônica do verbo a que se conecta.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "Tanto o verbo quanto o pronome se tornariam igualmente tônicos após a união por hífen, resultando em duas sílabas tônicas dentro do mesmo bloco fonético formado pela construção enclítica apresentada na frase.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um estudante identifica corretamente que 'xícara' é proparoxítona, com tônica na antepenúltima sílaba, mas fica em dúvida se essa classificação já garante, por si só, que a palavra deve ter acento gráfico, sem precisar verificar outra regra. Qual é a resposta correta?",
+              "explanation": "Sim, garante. Toda proparoxítona é sempre acentuada graficamente, sem exceção e sem depender da terminação, do número de sílabas, da classe gramatical ou do registro — é a única classe tônica cuja acentuação não depende de nenhuma outra verificação.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-10"
+              ],
+              "options": [
+                {
+                  "body": "Sim, garante: diferentemente de oxítonas e paroxítonas, cuja acentuação depende da terminação da palavra, toda proparoxítona é sempre acentuada graficamente, sem exceção — identificar a tonicidade na antepenúltima sílaba já basta para saber que a palavra leva acento.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "Garante apenas quando a palavra tiver quatro ou mais sílabas, sendo necessário verificar outra regra para proparoxítonas trissílabas, que seguiriam critério diferente das demais palavras dessa mesma classe tônica.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Garante apenas em textos formais e técnicos, sendo a acentuação de proparoxítonas facultativa em textos informais ou de uso coloquial, diferente da regra obrigatória aplicável aos demais registros da língua.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Não garante, sendo necessário verificar se a palavra é substantivo ou adjetivo, já que apenas substantivos proparoxítonos receberiam acento gráfico obrigatório, ao contrário dos adjetivos dessa mesma classe tônica. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Não garante, sendo necessário verificar também a terminação da palavra, já que proparoxítonas terminadas em vogal não receberiam acento gráfico, ao contrário das terminadas em consoante, que sempre o receberiam.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma locução conjuntiva como 'apesar de', um estudante pergunta se as duas palavras ('apesar' e 'de') mantêm tonicidade própria individual, ou se a locução inteira se comporta como uma única palavra tônica. Qual é a resposta correta?",
+              "explanation": "Cada palavra mantém tonicidade/atonia individual: 'apesar' é tônico, 'de' é átono (preposição, apoiando-se na palavra seguinte). O grupo é percebido como unidade rítmica na fala corrente, mas isso não elimina a tonicidade própria de cada elemento.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-10"
+              ],
+              "options": [
+                {
+                  "body": "Cada palavra do grupo mantém sua própria tonicidade ou atonia individual ('apesar' é tônico, 'de' é átono, apoiando-se na palavra seguinte), mas, na fala corrente, o grupo é percebido como uma unidade rítmica.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A locução se comportaria como uma única palavra tônica, com apenas uma sílaba de força em todo o grupo, perdendo cada elemento sua tonicidade individual ao se combinar na construção da locução conjuntiva analisada.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Nenhuma das duas palavras teria tonicidade na locução, já que locuções conjuntivas seriam sempre integralmente átonas, independentemente da classe gramatical ou da tonicidade individual de cada palavra isolada.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "'De' seria tônico e 'apesar' seria átono na locução, invertendo a relação correta entre as duas palavras quanto à força de pronúncia observada na fala corrente de falantes nativos do português contemporâneo.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A tonicidade de cada palavra dependeria exclusivamente da posição da locução na frase, sendo tônica quando no início do período e átona quando no meio ou final, independentemente da classe gramatical de cada elemento.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre a relação entre tonicidade e classe gramatical, analise as proposições.\n\nI. Verbos monossilábicos como 'dar', 'ver' e 'ler' são tônicos quando usados como núcleo verbal da oração.\nII. A preposição 'por' é átona, diferente do verbo 'pôr', que é tônico.\nIII. Toda preposição da língua portuguesa é obrigatoriamente tônica, exercendo força de pronúncia equivalente à de um substantivo comum.\nIV. Pronomes oblíquos átonos (me, se, lhe, o, a) apoiam-se foneticamente na palavra vizinha, sem força própria de pronúncia.\n\nAssinale a combinação correta.",
+              "explanation": "Verbos monossilábicos como núcleo verbal são tônicos; 'por' (preposição) é átono, diferente de 'pôr' (verbo), tônico; nem toda preposição é tônica — muitas são átonas (de, em, por); pronomes oblíquos átonos apoiam-se na palavra vizinha.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-10"
+              ],
+              "options": [
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um linguista explica que a classificação tônica de uma palavra (oxítona, paroxítona, proparoxítona) é sempre a mesma, independentemente do contexto em que a palavra aparece na frase, salvo raras homógrafas heterotônicas. Um estudante questiona se isso significa que a tonicidade nunca varia dentro de uma mesma classe gramatical fixa. Qual é a resposta tecnicamente mais precisa?",
+              "explanation": "A tonicidade de uma palavra fixa (mesma forma e classe gramatical) é estável, não variando pelo contexto sintático. O que existe são homógrafas heterotônicas: mesma grafia, classes gramaticais e tonicidades diferentes conforme o uso — fenômeno distinto de instabilidade tônica dentro de um mesmo uso fixo.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-10"
+              ],
+              "options": [
+                {
+                  "body": "A tonicidade de uma palavra, fixada sua forma e classe gramatical, é estável e não varia conforme o contexto sintático da frase; o que pode variar é a classe gramatical de uma mesma sequência gráfica (como em homógrafas heterotônicas), alterando a tonicidade associada a cada uso específico, mas isso não significa que a tonicidade de uma palavra fixa seja instável dentro de seu próprio uso.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A estabilidade da tonicidade se aplicaria apenas a monossílabos, variando livremente em todas as palavras de duas ou mais sílabas conforme fatores de entonação regional ou social do falante que pronuncia a palavra.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A tonicidade dependeria exclusivamente da entonação afetiva do falante em cada situação comunicativa específica, podendo a mesma palavra, na mesma classe gramatical, alternar livremente sua sílaba tônica conforme a emoção expressa. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A tonicidade variaria livremente conforme o contexto sintático em que a palavra fosse empregada, mesmo mantendo a mesma classe gramatical e a mesma forma escrita em todas as ocorrências analisadas na frase.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Homógrafas heterotônicas não existiriam na língua portuguesa, sendo esse fenômeno exclusivo do espanhol, língua na qual a tonicidade dependeria inteiramente do contexto sintático em que cada palavra aparecesse.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um professor apresenta a palavra 'saudade' e pede aos alunos que classifiquem sua tonicidade sem recorrer ao acento gráfico (que a palavra não possui), apenas pela pronúncia. Um aluno hesita entre classificar a sílaba 'sau' como ditongo (mantendo-a unida) ou como hiato (separando as vogais), o que afetaria a contagem de sílabas e, consequentemente, a classificação tônica. Qual é o critério correto para resolver essa dúvida?",
+              "explanation": "O critério é a pronúncia consolidada da palavra, não uma regra mecânica. Em 'saudade', 'au' forma ditongo (sau-da-de, três sílabas), com tônica na penúltima ('da'), classificando a palavra como paroxítona — daí a ausência de acento gráfico, já que paroxítonas terminadas em 'e' não exigem marcação.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-10"
+              ],
+              "options": [
+                {
+                  "body": "O critério correto seria verificar exclusivamente a origem etimológica da palavra, classificando como ditongo apenas sequências de origem latina direta e como hiato as demais, independentemente da pronúncia atual da palavra.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O critério é a pronúncia consolidada da palavra na língua, não uma regra mecânica aplicável a qualquer sequência de letras: em 'saudade', 'au' forma ditongo (sau-da-de, três sílabas), e a tônica recai na penúltima sílaba ('da'), classificando a palavra como paroxítona.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "O critério correto seria sempre tratar sequências como 'au' como hiato, separando as vogais em qualquer palavra da língua portuguesa, independentemente da pronúncia real consolidada pelos falantes nativos do idioma.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A dúvida seria irrelevante para a classificação tônica, já que a posição da sílaba tônica não dependeria da contagem total de sílabas da palavra, permanecendo sempre na mesma posição absoluta independentemente da divisão silábica. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A palavra 'saudade' deveria ser classificada como proparoxítona, já que a sequência 'au' formaria hiato, resultando em quatro sílabas (sa-u-da-de) com tônica na antepenúltima posição dessa divisão específica.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre casos avançados de tonicidade, analise as proposições.\n\nI. A classificação tônica de uma palavra fixa (mesma forma e classe gramatical) é estável, não variando conforme o contexto sintático da frase em que aparece.\nII. Homógrafas heterotônicas envolvem a mesma grafia associada a classes gramaticais e tonicidades diferentes, identificáveis pelo contexto e pela pronúncia.\nIII. A maioria das palavras do português é oxítona, sendo as paroxítonas a classe menos frequente na língua.\nIV. Identificar corretamente se uma sequência de vogais forma ditongo ou hiato é necessário para determinar a posição da sílaba tônica em algumas palavras.\n\nAssinale a combinação correta.",
+              "explanation": "A tonicidade de palavra fixa é estável; homógrafas heterotônicas têm mesma grafia com tonicidades diferentes conforme classe/contexto; a maioria das palavras do português é PAROXÍTONA, não oxítona (inversão no item III); identificar ditongo/hiato é necessário para determinar a tônica em certas palavras.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-10"
+              ],
+              "options": [
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "I, III e IV, apenas.",
                   "is_correct": false,
                   "position": 4
                 },
