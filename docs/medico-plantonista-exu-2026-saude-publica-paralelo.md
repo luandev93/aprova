@@ -16,10 +16,11 @@
 | sp-05 — Humanização da Assistência em Saúde | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-06 — Lei nº 8.080/1990 | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-07 — Lei nº 8.142/1990 | 17 | 5 fácil / 7 média / 5 difícil | 12 padrão / 5 multi-item | CONCLUÍDO — autoria PENDENTE de revisão global |
-| sp-08 — Lei nº 13.146/2015 (LBI) | 16 | — | — | PRÓXIMO |
-| sp-09 a sp-18 | 167 | — | — | PENDENTE |
+| sp-08 — Lei nº 13.146/2015 (LBI) | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
+| sp-09 — Pactos e Redes de Atenção à Saúde | 16 | — | — | PRÓXIMO |
+| sp-10 a sp-18 | 151 | — | — | PENDENTE |
 
-**Progresso desta frente:** 117 / 300 questões (39,0%); 7 / 18 aulas.
+**Progresso desta frente:** 133 / 300 questões (44,3%); 8 / 18 aulas.
 
 ## Registro de commits
 
@@ -108,6 +109,19 @@
 - Gate local aprovado: 17 IDs, 4 distratores, referências, 5/7/5, multi-itens em linhas próprias, zero vazamento de letra e zero frase-muleta.
 - Nenhum arquivo compartilhado, import, migration ou produção foi alterado.
 
+### 2026-09-23 — sp-08 Lei nº 13.146/2015 (LBI) — este commit
+
+- Criado `content/medico-plantonista-exu/sp-08-lei-no-13-146-2015-lbi.json`.
+- Aula cobre modelo biopsicossocial, barreiras, avaliação, capacidade civil, curatela, consentimento, habilitação/reabilitação, atenção integral, comunicação acessível, acompanhante, atendimento fora de domicílio, planos privados, violência e prioridade em emergência.
+- Atualizações: Lei nº 14.724/2023, Lei nº 15.249/2025, Lei nº 15.280/2025 e Lei nº 15.492/2026.
+- 16 questões originais `PENDENTE`: **5 FACIL / 6 MEDIO / 5 DIFICIL**; **9 padrao / 4 multi_item / 3 caso_clinico**.
+- Fontes: LBI atualizada no Planalto/Câmara, leis modificadoras e materiais oficiais do MDHC sobre avaliação biopsicossocial.
+- Anti-reuso externo: buscas exatas e amplas no repositório por termos distintivos de LBI/deficiência retornaram 0 ocorrências nos resultados de busca de código.
+- Anti-reuso interno: comparação lexical contra **117 enunciados de sp-01 a sp-07**, com **0 duplicatas exatas e 0 quase-duplicatas ≥ 0,80**; maior similaridade 1.6%.
+- Gate aprovado: 16 IDs, quatro distratores, 5/6/5, cenários completos, multi-itens corretos, referências presentes, zero vazamento de letra e zero frase-muleta.
+- Primeiras passagens bloquearam classificações superestimadas; `sp-08-010` e `sp-08-015` foram corretamente ajustadas para MEDIO, sem alteração do conteúdo jurídico.
+- Nenhum arquivo fora do escopo paralelo foi alterado.
+
 ## Próximo passo
 
-Autorar `sp-08 — Lei nº 13.146/2015 (Lei Brasileira de Inclusão – LBI)` com 16 questões.
+Autorar `sp-09 — Pactos e Redes de Atenção à Saúde` com 16 questões.
