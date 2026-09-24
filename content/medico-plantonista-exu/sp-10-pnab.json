@@ -38,23 +38,23 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "A PNAB estabelece princípios e diretrizes para a Atenção Básica. Analise as proposições.\n\nI. Universalidade, equidade e integralidade integram os princípios.\nII. Territorialização e população adscrita integram as diretrizes.\nIII. Longitudinalidade e coordenação do cuidado integram as diretrizes.\nIV. Participação da comunidade é incompatível com responsabilidade técnica das equipes.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "A PNAB estabelece princípios e diretrizes para a Atenção Básica. Analise as proposições.\n\nI. Participação da comunidade é incompatível com responsabilidade técnica das equipes.\nII. Territorialização e população adscrita integram as diretrizes.\nIII. Longitudinalidade e coordenação do cuidado integram as diretrizes.\nIV. Universalidade, equidade e integralidade integram os princípios.\n\nAssinale a combinação correta.",
+      "correct": "II, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "exclui indevidamente participação comunitária"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "nega diretrizes territoriais e de continuidade"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite princípios explicitados pela PNAB"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite territorialização e mantém erro sobre participação"
         }
       ],
@@ -268,19 +268,19 @@
       "format": "multi_item",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "Sobre responsabilidades das esferas de governo na PNAB, analise as proposições.\n\nI. Existem responsabilidades comuns às três esferas.\nII. A União possui funções nacionais de formulação, financiamento e apoio técnico.\nIII. Estados possuem papel de apoio aos Municípios e articulação regional.\nIV. A descentralização significa que Municípios podem organizar a Atenção Básica sem qualquer articulação ou responsabilidade dos demais entes.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre responsabilidades das esferas de governo na PNAB, analise as proposições.\n\nI. Existem responsabilidades comuns às três esferas.\nII. A União possui funções nacionais de formulação, financiamento e apoio técnico.\nIII. A descentralização significa que Municípios podem organizar a Atenção Básica sem qualquer articulação ou responsabilidade dos demais entes.\nIV. Estados possuem papel de apoio aos Municípios e articulação regional.\n\nAssinale a combinação correta.",
+      "correct": "I, II e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "transforma descentralização em isolamento federativo"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e III, apenas.",
           "error_type": "omite funções específicas federal e estadual"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "II e IV, apenas.",
           "error_type": "omite responsabilidades compartilhadas"
         },
         {
@@ -448,23 +448,23 @@
       "format": "multi_item",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "A metodologia federal de cofinanciamento da APS foi alterada em 2024 e ajustada posteriormente. Analise as afirmações.\n\nI. O modelo atual inclui componente fixo para manutenção de eSF/eAP.\nII. Inclui componente de vínculo e acompanhamento territorial.\nIII. Inclui componente de qualidade.\nIV. A alteração financeira revogou a equivalência entre AB e APS e retirou a prioridade da Saúde da Família prevista na PNAB.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "A metodologia federal de cofinanciamento da APS foi alterada em 2024 e ajustada posteriormente. Analise as afirmações.\n\nI. O modelo atual inclui componente fixo para manutenção de eSF/eAP.\nII. A alteração financeira revogou a equivalência entre AB e APS e retirou a prioridade da Saúde da Família prevista na PNAB.\nIII. Inclui componente de qualidade.\nIV. Inclui componente de vínculo e acompanhamento territorial.\n\nAssinale a combinação correta.",
+      "correct": "I, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "confunde financiamento com revogação do modelo organizativo"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite componentes atuais e mantém revogação inexistente"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite componente fixo"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite vínculo territorial e mantém conclusão normativa errada"
         }
       ],

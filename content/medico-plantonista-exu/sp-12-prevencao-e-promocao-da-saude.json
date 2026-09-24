@@ -38,23 +38,23 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Uma política municipal busca coerência com a PNPS. Analise as estratégias.\n\nI. Planejar ações territorializadas conforme contextos locais.\nII. Articular saúde com outros setores para atuar sobre determinantes.\nIII. Fortalecer participação social e corresponsabilidade.\nIV. Concentrar toda promoção em aconselhamento individual, evitando intervenção sobre ambientes.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Uma política municipal busca coerência com a PNPS. Analise as estratégias.\n\nI. Planejar ações territorializadas conforme contextos locais.\nII. Concentrar toda promoção em aconselhamento individual, evitando intervenção sobre ambientes.\nIII. Fortalecer participação social e corresponsabilidade.\nIV. Articular saúde com outros setores para atuar sobre determinantes.\n\nAssinale a combinação correta.",
+      "correct": "I, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "reduz promoção a aconselhamento apesar das estratégias estruturais"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "nega articulação e participação"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite territorialização"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite intersetorialidade e mantém individualização"
         }
       ],
@@ -156,23 +156,23 @@
       "format": "multi_item",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "Sobre rastreamento, analise as proposições.\n\nI. É direcionado a pessoas assintomáticas de uma população-alvo definida.\nII. Resultado alterado de rastreamento pode exigir confirmação diagnóstica.\nIII. Um programa só faz sentido se houver capacidade de acompanhamento e tratamento dos achados relevantes.\nIV. Ampliar rastreamento para qualquer idade e risco sempre aumenta benefício e reduz danos.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre rastreamento, analise as proposições.\n\nI. Ampliar rastreamento para qualquer idade e risco sempre aumenta benefício e reduz danos.\nII. Resultado alterado de rastreamento pode exigir confirmação diagnóstica.\nIII. Um programa só faz sentido se houver capacidade de acompanhamento e tratamento dos achados relevantes.\nIV. É direcionado a pessoas assintomáticas de uma população-alvo definida.\n\nAssinale a combinação correta.",
+      "correct": "II, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "assume benefício universal da expansão"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite confirmação e continuidade"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite caráter assintomático/populacional"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite confirmação e mantém expansão indiscriminada"
         }
       ],
@@ -386,19 +386,19 @@
       "format": "multi_item",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "Sobre falso-positivo, sobrediagnóstico e prevenção quaternária, analise as proposições.\n\nI. Falso-positivo sugere doença em pessoa que não a possui.\nII. Sobrediagnóstico identifica doença verdadeira que não produziria dano clínico durante a vida da pessoa.\nIII. Ambos podem levar a investigações ou tratamentos desnecessários.\nIV. Todo diagnóstico precoce representa sobrediagnóstico e deve ser evitado.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre falso-positivo, sobrediagnóstico e prevenção quaternária, analise as proposições.\n\nI. Falso-positivo sugere doença em pessoa que não a possui.\nII. Sobrediagnóstico identifica doença verdadeira que não produziria dano clínico durante a vida da pessoa.\nIII. Todo diagnóstico precoce representa sobrediagnóstico e deve ser evitado.\nIV. Ambos podem levar a investigações ou tratamentos desnecessários.\n\nAssinale a combinação correta.",
+      "correct": "I, II e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "generaliza sobrediagnóstico a todo diagnóstico precoce"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e III, apenas.",
           "error_type": "nega conceito de sobrediagnóstico e danos"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "II e IV, apenas.",
           "error_type": "omite falso-positivo"
         },
         {

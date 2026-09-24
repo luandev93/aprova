@@ -38,23 +38,23 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Sobre os princípios estruturantes da Política Nacional de Humanização, analise as proposições.\n\nI. Transversalidade.\nII. Indissociabilidade entre atenção e gestão.\nIII. Protagonismo, corresponsabilidade e autonomia dos sujeitos e coletivos.\nIV. Centralização das decisões como condição para uniformizar relações de cuidado.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre os princípios estruturantes da Política Nacional de Humanização, analise as proposições.\n\nI. Centralização das decisões como condição para uniformizar relações de cuidado.\nII. Indissociabilidade entre atenção e gestão.\nIII. Protagonismo, corresponsabilidade e autonomia dos sujeitos e coletivos.\nIV. Transversalidade.\n\nAssinale a combinação correta.",
+      "correct": "II, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "inclui centralização contrária à PNH"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite princípios centrais e mantém centralização"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite transversalidade"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite indissociabilidade e inclui princípio inexistente"
         }
       ],
@@ -240,19 +240,19 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Sobre cogestão na PNH, analise as afirmações.\n\nI. Busca ampliar participação de gestores, trabalhadores e usuários em processos de análise e decisão.\nII. Pode utilizar colegiados gestores e outros espaços coletivos como dispositivos.\nIII. Compartilhar poder não elimina responsabilidades técnicas e administrativas específicas.\nIV. Exige votação pública de toda decisão clínica individual antes que o profissional possa agir.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre cogestão na PNH, analise as afirmações.\n\nI. Busca ampliar participação de gestores, trabalhadores e usuários em processos de análise e decisão.\nII. Pode utilizar colegiados gestores e outros espaços coletivos como dispositivos.\nIII. Exige votação pública de toda decisão clínica individual antes que o profissional possa agir.\nIV. Compartilhar poder não elimina responsabilidades técnicas e administrativas específicas.\n\nAssinale a combinação correta.",
+      "correct": "I, II e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "transforma cogestão em votação de decisões clínicas individuais"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e III, apenas.",
           "error_type": "omite dispositivos e preservação de responsabilidades"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "II e IV, apenas.",
           "error_type": "omite finalidade participativa"
         },
         {

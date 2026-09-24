@@ -94,23 +94,23 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Sobre a periodicidade da notificação compulsória prevista na Lista Nacional de Notificação Compulsória, analise as proposições.\n\nI. Notificação compulsória imediata, em até 24 horas, é reservada a doenças, agravos e eventos que exigem resposta rápida por potencial de disseminação, gravidade ou relevância para a saúde pública.\nII. Notificação compulsória semanal se aplica a doenças e agravos que exigem acompanhamento contínuo, mas sem a mesma urgência de resposta imediata.\nIII. A classificação de cada doença ou agravo na lista pode ser atualizada por portarias posteriores do Ministério da Saúde.\nIV. Toda doença constante da Lista Nacional de Notificação Compulsória exige necessariamente notificação em até 24 horas, sem exceção.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre a periodicidade da notificação compulsória prevista na Lista Nacional de Notificação Compulsória, analise as proposições.\n\nI. Notificação compulsória imediata, em até 24 horas, é reservada a doenças, agravos e eventos que exigem resposta rápida por potencial de disseminação, gravidade ou relevância para a saúde pública.\nII. Toda doença constante da Lista Nacional de Notificação Compulsória exige necessariamente notificação em até 24 horas, sem exceção.\nIII. A classificação de cada doença ou agravo na lista pode ser atualizada por portarias posteriores do Ministério da Saúde.\nIV. Notificação compulsória semanal se aplica a doenças e agravos que exigem acompanhamento contínuo, mas sem a mesma urgência de resposta imediata.\n\nAssinale a combinação correta.",
+      "correct": "I, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "generaliza notificação imediata a toda a lista"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite notificação semanal e possibilidade de atualização e mantém generalização indevida"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite a notificação compulsória imediata"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite notificação semanal e mantém generalização indevida"
         }
       ],
@@ -178,23 +178,23 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Sobre as definições de caso utilizadas pela vigilância epidemiológica, analise as proposições.\n\nI. Caso suspeito preenche critérios clínicos e/ou epidemiológicos compatíveis com a doença, sem confirmação laboratorial.\nII. Caso confirmado preenche critérios de confirmação estabelecidos, que podem ser laboratoriais, clínico-epidemiológicos ou clínicos, conforme a situação.\nIII. Caso descartado, após investigação, não preenche os critérios necessários para confirmação, sendo excluído da contagem.\nIV. Um caso, uma vez notificado como suspeito, deve permanecer classificado dessa forma indefinidamente, sem qualquer possibilidade de reclassificação após a investigação.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre as definições de caso utilizadas pela vigilância epidemiológica, analise as proposições.\n\nI. Um caso, uma vez notificado como suspeito, deve permanecer classificado dessa forma indefinidamente, sem qualquer possibilidade de reclassificação após a investigação.\nII. Caso confirmado preenche critérios de confirmação estabelecidos, que podem ser laboratoriais, clínico-epidemiológicos ou clínicos, conforme a situação.\nIII. Caso descartado, após investigação, não preenche os critérios necessários para confirmação, sendo excluído da contagem.\nIV. Caso suspeito preenche critérios clínicos e/ou epidemiológicos compatíveis com a doença, sem confirmação laboratorial.\n\nAssinale a combinação correta.",
+      "correct": "II, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "impede reclassificação de caso após investigação"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite definições de caso confirmado e descartado e mantém impedimento indevido"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite a definição de caso suspeito"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite definição de caso confirmado e mantém impedimento indevido"
         }
       ],
@@ -448,19 +448,19 @@
       "format": "multi_item",
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
-      "statement": "Sobre os objetivos da vigilância epidemiológica, conforme a definição legal e sua aplicação prática, analise as proposições.\n\nI. Proporcionar conhecimento e detecção de mudanças nos fatores determinantes e condicionantes de saúde individual ou coletiva.\nII. Recomendar e adotar medidas de prevenção e controle de doenças ou agravos identificados.\nIII. Subsidiar o planejamento de ações de saúde pública a partir da análise de dados consolidados em sistemas como o SINAN.\nIV. Definir exclusivamente sanções administrativas e penalidades aplicáveis a estabelecimentos que descumpram normas sanitárias.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre os objetivos da vigilância epidemiológica, conforme a definição legal e sua aplicação prática, analise as proposições.\n\nI. Proporcionar conhecimento e detecção de mudanças nos fatores determinantes e condicionantes de saúde individual ou coletiva.\nII. Recomendar e adotar medidas de prevenção e controle de doenças ou agravos identificados.\nIII. Definir exclusivamente sanções administrativas e penalidades aplicáveis a estabelecimentos que descumpram normas sanitárias.\nIV. Subsidiar o planejamento de ações de saúde pública a partir da análise de dados consolidados em sistemas como o SINAN.\n\nAssinale a combinação correta.",
+      "correct": "I, II e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "atribui função sancionatória sanitária à vigilância epidemiológica"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e III, apenas.",
           "error_type": "omite recomendação de medidas e uso de sistemas de informação e mantém função sancionatória indevida"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "II e IV, apenas.",
           "error_type": "omite o objetivo de conhecimento e detecção de mudanças"
         },
         {

@@ -94,23 +94,23 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Sobre as competências da União no âmbito do Sistema Nacional de Vigilância Sanitária, conforme a Lei nº 9.782/1999, analise as proposições.\n\nI. Definir a política nacional de vigilância sanitária e o próprio Sistema Nacional de Vigilância Sanitária.\nII. Normatizar, controlar e fiscalizar produtos, substâncias e serviços de interesse para a saúde.\nIII. Exercer a vigilância sanitária de portos, aeroportos e fronteiras.\nIV. Executar, com exclusividade absoluta e sem qualquer participação de Estados ou Municípios, toda e qualquer inspeção sanitária realizada em território nacional.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre as competências da União no âmbito do Sistema Nacional de Vigilância Sanitária, conforme a Lei nº 9.782/1999, analise as proposições.\n\nI. Definir a política nacional de vigilância sanitária e o próprio Sistema Nacional de Vigilância Sanitária.\nII. Executar, com exclusividade absoluta e sem qualquer participação de Estados ou Municípios, toda e qualquer inspeção sanitária realizada em território nacional.\nIII. Exercer a vigilância sanitária de portos, aeroportos e fronteiras.\nIV. Normatizar, controlar e fiscalizar produtos, substâncias e serviços de interesse para a saúde.\n\nAssinale a combinação correta.",
+      "correct": "I, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "atribui exclusividade absoluta de execução à União"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite competências reais e mantém exclusividade indevida"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite competência de definição da política e do sistema nacional"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite competência normativa e mantém exclusividade indevida"
         }
       ],
@@ -206,23 +206,23 @@
       "format": "multi_item",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "Sobre infrações e penalidades sanitárias previstas na Lei nº 6.437/1977, analise as proposições.\n\nI. As sanções incluem advertência, multa, apreensão e inutilização de produto, entre outras.\nII. As sanções incluem interdição parcial ou total do estabelecimento e cassação de licença ou autorização de funcionamento.\nIII. A gradação da sanção deve considerar a gravidade da infração, os antecedentes do infrator e as circunstâncias do caso concreto.\nIV. Qualquer irregularidade sanitária identificada, independentemente de sua gravidade, deve resultar automaticamente na sanção mais severa prevista na lei, sem qualquer gradação.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre infrações e penalidades sanitárias previstas na Lei nº 6.437/1977, analise as proposições.\n\nI. Qualquer irregularidade sanitária identificada, independentemente de sua gravidade, deve resultar automaticamente na sanção mais severa prevista na lei, sem qualquer gradação.\nII. As sanções incluem interdição parcial ou total do estabelecimento e cassação de licença ou autorização de funcionamento.\nIII. A gradação da sanção deve considerar a gravidade da infração, os antecedentes do infrator e as circunstâncias do caso concreto.\nIV. As sanções incluem advertência, multa, apreensão e inutilização de produto, entre outras.\n\nAssinale a combinação correta.",
+      "correct": "II, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "transforma toda irregularidade em sanção automática mais severa"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite sanções de interdição/cassação e o critério de gradação e mantém automatismo indevido"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite sanções de advertência, multa, apreensão e inutilização"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite sanções de interdição/cassação e mantém automatismo indevido"
         }
       ],
@@ -374,19 +374,19 @@
       "format": "multi_item",
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
-      "statement": "Sobre a distinção entre alvará de funcionamento municipal genérico e licenciamento sanitário específico, analise as proposições.\n\nI. O alvará municipal genérico é exigido de qualquer estabelecimento comercial, independentemente de sua atividade estar sujeita a controle sanitário específico.\nII. O licenciamento sanitário é exigido especificamente de estabelecimentos que exercem atividade sujeita a controle sanitário.\nIII. Um estabelecimento pode ter alvará municipal regular e, ainda assim, estar irregular perante a vigilância sanitária.\nIV. Os dois documentos são sempre exatamente equivalentes, sendo impossível existir um sem o outro em qualquer circunstância.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre a distinção entre alvará de funcionamento municipal genérico e licenciamento sanitário específico, analise as proposições.\n\nI. O alvará municipal genérico é exigido de qualquer estabelecimento comercial, independentemente de sua atividade estar sujeita a controle sanitário específico.\nII. O licenciamento sanitário é exigido especificamente de estabelecimentos que exercem atividade sujeita a controle sanitário.\nIII. Os dois documentos são sempre exatamente equivalentes, sendo impossível existir um sem o outro em qualquer circunstância.\nIV. Um estabelecimento pode ter alvará municipal regular e, ainda assim, estar irregular perante a vigilância sanitária.\n\nAssinale a combinação correta.",
+      "correct": "I, II e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "trata os dois documentos como sempre equivalentes"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e III, apenas.",
           "error_type": "omite exigência específica de licenciamento sanitário e possibilidade de irregularidade isolada"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "II e IV, apenas.",
           "error_type": "omite característica geral do alvará municipal"
         },
         {

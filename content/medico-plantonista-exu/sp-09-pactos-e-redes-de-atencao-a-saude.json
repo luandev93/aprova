@@ -98,11 +98,11 @@
       "correct": "As prioridades de 2006 são conteúdo histórico-normativo do Pacto, mas a agenda sanitária e os instrumentos de gestão evoluem por pactuações e normas posteriores.",
       "distractors": [
         {
-          "body": "A lista de 2006 foi incorporada à Constituição e só pode ser modificada por emenda constitucional.",
+          "body": "A lista de 2006 foi formalmente incorporada ao texto da Constituição Federal e, por isso, só poderia ser modificada por meio de emenda constitucional aprovada pelo Congresso Nacional.",
           "error_type": "atribui rigidez constitucional inexistente"
         },
         {
-          "body": "O Pacto pela Vida não teve prioridades definidas, sendo apenas documento genérico de princípios.",
+          "body": "O Pacto pela Vida não teria tido qualquer prioridade sanitária definida em seu texto original, sendo apenas um documento genérico de princípios sem conteúdo concreto.",
           "error_type": "nega conteúdo expresso da Portaria 399"
         },
         {
@@ -386,23 +386,23 @@
       "format": "multi_item",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "As Comissões Intergestores estruturam a pactuação entre entes federativos. Analise as proposições.\n\nI. A CIT atua em âmbito nacional.\nII. A CIB atua no âmbito estadual.\nIII. A CIR atua no espaço regional.\nIV. Essas comissões substituem as Secretarias de Saúde e passam a executar diretamente os serviços pactuados.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "As Comissões Intergestores estruturam a pactuação entre entes federativos. Analise as proposições.\n\nI. A CIT atua em âmbito nacional.\nII. Essas comissões substituem as Secretarias de Saúde e passam a executar diretamente os serviços pactuados.\nIII. A CIR atua no espaço regional.\nIV. A CIB atua no âmbito estadual.\n\nAssinale a combinação correta.",
+      "correct": "I, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "confunde pactuação com execução administrativa direta"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite instâncias estadual e regional e mantém substituição dos gestores"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite a instância nacional"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite CIB e mantém erro sobre execução"
         }
       ],

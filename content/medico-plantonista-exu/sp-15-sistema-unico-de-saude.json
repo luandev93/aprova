@@ -38,23 +38,23 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Sobre as diretrizes constitucionais que organizam o SUS como rede regionalizada e hierarquizada, previstas no art. 198 da Constituição Federal, analise as proposições.\n\nI. Descentralização, com direção única em cada esfera de governo.\nII. Atendimento integral, com prioridade para atividades preventivas, sem prejuízo dos serviços assistenciais.\nIII. Participação da comunidade.\nIV. Centralização decisória exclusiva na esfera federal, vedada qualquer direção própria aos Estados e Municípios.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre as diretrizes constitucionais que organizam o SUS como rede regionalizada e hierarquizada, previstas no art. 198 da Constituição Federal, analise as proposições.\n\nI. Descentralização, com direção única em cada esfera de governo.\nII. Centralização decisória exclusiva na esfera federal, vedada qualquer direção própria aos Estados e Municípios.\nIII. Participação da comunidade.\nIV. Atendimento integral, com prioridade para atividades preventivas, sem prejuízo dos serviços assistenciais.\n\nAssinale a combinação correta.",
+      "correct": "I, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "inclui centralização federal contrária ao texto constitucional"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite atendimento integral e participação da comunidade"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite a diretriz de descentralização"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite atendimento integral e mantém centralização indevida"
         }
       ],
@@ -122,23 +122,23 @@
       "format": "multi_item",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "Sobre as competências do SUS previstas no art. 200 da Constituição Federal, analise as proposições.\n\nI. Executar ações de vigilância sanitária e epidemiológica, bem como de saúde do trabalhador.\nII. Participar da formulação da política e da execução das ações de saneamento básico.\nIII. Fiscalizar e inspecionar alimentos, incluindo o controle de seu teor nutricional, bem como bebidas e águas para consumo humano.\nIV. Executar diretamente, com exclusividade absoluta e sem qualquer participação de outros órgãos ambientais, toda a política nacional de proteção ao meio ambiente do País.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre as competências do SUS previstas no art. 200 da Constituição Federal, analise as proposições.\n\nI. Executar diretamente, com exclusividade absoluta e sem qualquer participação de outros órgãos ambientais, toda a política nacional de proteção ao meio ambiente do País.\nII. Participar da formulação da política e da execução das ações de saneamento básico.\nIII. Fiscalizar e inspecionar alimentos, incluindo o controle de seu teor nutricional, bem como bebidas e águas para consumo humano.\nIV. Executar ações de vigilância sanitária e epidemiológica, bem como de saúde do trabalhador.\n\nAssinale a combinação correta.",
+      "correct": "II, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "atribui exclusividade ambiental absoluta ao SUS"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite saneamento e fiscalização de alimentos e mantém exclusividade ambiental indevida"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite vigilância sanitária, epidemiológica e saúde do trabalhador"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite saneamento básico e mantém exclusividade ambiental indevida"
         }
       ],
@@ -448,19 +448,19 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Sobre as vedações previstas no art. 199 da Constituição Federal relacionadas à participação da iniciativa privada na área da saúde, analise as proposições.\n\nI. É vedada a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos.\nII. É vedada a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, salvo nos casos previstos em lei.\nIII. Instituições privadas sem fins lucrativos e filantrópicas têm preferência na participação complementar do SUS.\nIV. Toda e qualquer instituição privada, com ou sem fins lucrativos, nacional ou estrangeira, pode receber recursos públicos diretos sempre que alegar insuficiência de rede pública na região.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre as vedações previstas no art. 199 da Constituição Federal relacionadas à participação da iniciativa privada na área da saúde, analise as proposições.\n\nI. É vedada a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos.\nII. É vedada a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, salvo nos casos previstos em lei.\nIII. Toda e qualquer instituição privada, com ou sem fins lucrativos, nacional ou estrangeira, pode receber recursos públicos diretos sempre que alegar insuficiência de rede pública na região.\nIV. Instituições privadas sem fins lucrativos e filantrópicas têm preferência na participação complementar do SUS.\n\nAssinale a combinação correta.",
+      "correct": "I, II e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "autoriza destinação de recursos públicos contrária às vedações constitucionais"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e III, apenas.",
           "error_type": "omite vedação ao capital estrangeiro e a preferência filantrópica, mantendo autorização indevida"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "II e IV, apenas.",
           "error_type": "omite a vedação de recursos públicos a instituições com fins lucrativos"
         },
         {

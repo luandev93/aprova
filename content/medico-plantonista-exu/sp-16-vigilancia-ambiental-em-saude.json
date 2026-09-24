@@ -94,23 +94,23 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Sobre os subsistemas e componentes da Vigilância em Saúde Ambiental no Brasil, analise as proposições.\n\nI. Vigiagua acompanha a qualidade da água para consumo humano, com base de dados nacional no Sisagua.\nII. Vigiar acompanha a relação entre qualidade do ar e efeitos sobre a saúde humana.\nIII. A vigilância de populações expostas a contaminantes químicos acompanha exposições a agrotóxicos e metais pesados, entre outras substâncias.\nIV. Todos os componentes da Vigilância em Saúde Ambiental operam de forma totalmente independente entre si, sem qualquer possibilidade de superposição entre eles.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre os subsistemas e componentes da Vigilância em Saúde Ambiental no Brasil, analise as proposições.\n\nI. Vigiagua acompanha a qualidade da água para consumo humano, com base de dados nacional no Sisagua.\nII. Todos os componentes da Vigilância em Saúde Ambiental operam de forma totalmente independente entre si, sem qualquer possibilidade de superposição entre eles.\nIII. A vigilância de populações expostas a contaminantes químicos acompanha exposições a agrotóxicos e metais pesados, entre outras substâncias.\nIV. Vigiar acompanha a relação entre qualidade do ar e efeitos sobre a saúde humana.\n\nAssinale a combinação correta.",
+      "correct": "I, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "nega possibilidade de superposição entre componentes"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite Vigiar e populações expostas e mantém independência absoluta indevida"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite o Vigiagua"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite o Vigiar e mantém independência absoluta indevida"
         }
       ],
@@ -240,23 +240,23 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Sobre a vigilância de populações expostas a contaminantes químicos, analise as proposições.\n\nI. Busca identificar fontes de exposição, vias de contaminação e grupos mais vulneráveis.\nII. Pode acompanhar exposições a agrotóxicos e metais pesados, entre outras substâncias.\nIII. Pode se sobrepor à saúde do trabalhador quando a exposição ocorre em contexto ocupacional.\nIV. Atua sempre isoladamente, sem qualquer articulação com órgãos ambientais ou de fiscalização do trabalho.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre a vigilância de populações expostas a contaminantes químicos, analise as proposições.\n\nI. Atua sempre isoladamente, sem qualquer articulação com órgãos ambientais ou de fiscalização do trabalho.\nII. Pode acompanhar exposições a agrotóxicos e metais pesados, entre outras substâncias.\nIII. Pode se sobrepor à saúde do trabalhador quando a exposição ocorre em contexto ocupacional.\nIV. Busca identificar fontes de exposição, vias de contaminação e grupos mais vulneráveis.\n\nAssinale a combinação correta.",
+      "correct": "II, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "nega necessidade de articulação intersetorial"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite exemplos de substâncias e sobreposição com saúde do trabalhador"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite identificação de fontes, vias e grupos vulneráveis"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite exemplos de substâncias e mantém isolamento indevido"
         }
       ],
@@ -442,19 +442,19 @@
       "format": "multi_item",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "Sobre armadilhas conceituais frequentes envolvendo a Vigilância em Saúde Ambiental, analise as proposições.\n\nI. Confundir controle da água, atribuição do prestador do abastecimento, com vigilância da água, atribuição da autoridade de saúde pública, é erro conceitual comum.\nII. Tratar os quatro campos da vigilância em saúde como sinônimos entre si é simplificação inadequada.\nIII. Considerar que a resposta a desastres é responsabilidade exclusiva da Defesa Civil, sem participação da vigilância em saúde ambiental, é interpretação equivocada.\nIV. A vigilância em saúde ambiental deve sempre aguardar confirmação de caso clínico pela vigilância epidemiológica antes de recomendar qualquer medida preventiva sobre fatores de risco ambientais.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre armadilhas conceituais frequentes envolvendo a Vigilância em Saúde Ambiental, analise as proposições.\n\nI. Confundir controle da água, atribuição do prestador do abastecimento, com vigilância da água, atribuição da autoridade de saúde pública, é erro conceitual comum.\nII. Tratar os quatro campos da vigilância em saúde como sinônimos entre si é simplificação inadequada.\nIII. A vigilância em saúde ambiental deve sempre aguardar confirmação de caso clínico pela vigilância epidemiológica antes de recomendar qualquer medida preventiva sobre fatores de risco ambientais.\nIV. Considerar que a resposta a desastres é responsabilidade exclusiva da Defesa Civil, sem participação da vigilância em saúde ambiental, é interpretação equivocada.\n\nAssinale a combinação correta.",
+      "correct": "I, II e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "confirma indevidamente a necessidade de aguardar confirmação epidemiológica prévia"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e III, apenas.",
           "error_type": "omite armadilhas sobre sinonímia dos campos e resposta a desastres"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "II e IV, apenas.",
           "error_type": "omite armadilha sobre controle x vigilância da água"
         },
         {

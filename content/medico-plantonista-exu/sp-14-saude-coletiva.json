@@ -66,23 +66,23 @@
       "format": "multi_item",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "Sobre os modelos de atenção historicamente disputados na trajetória sanitária brasileira, analise as proposições.\n\nI. O modelo sanitarista campanhista organizava-se por campanhas verticais de combate a doenças específicas.\nII. O modelo médico-assistencial privatista, consolidado sobretudo no período do INAMPS, era centrado em assistência hospitalocêntrica comprada de prestadores privados conveniados.\nIII. O modelo da vigilância da saúde busca integrar vigilância epidemiológica, sanitária e ambiental com a assistência, atuando sobre territórios e grupos populacionais.\nIV. Um desses três modelos históricos permanece hoje em forma absolutamente pura na organização do SUS, sem qualquer combinação com os demais.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre os modelos de atenção historicamente disputados na trajetória sanitária brasileira, analise as proposições.\n\nI. O modelo sanitarista campanhista organizava-se por campanhas verticais de combate a doenças específicas.\nII. Um desses três modelos históricos permanece hoje em forma absolutamente pura na organização do SUS, sem qualquer combinação com os demais.\nIII. O modelo da vigilância da saúde busca integrar vigilância epidemiológica, sanitária e ambiental com a assistência, atuando sobre territórios e grupos populacionais.\nIV. O modelo médico-assistencial privatista, consolidado sobretudo no período do INAMPS, era centrado em assistência hospitalocêntrica comprada de prestadores privados conveniados.\n\nAssinale a combinação correta.",
+      "correct": "I, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "afirma persistência de modelo histórico em forma pura"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite os modelos privatista e da vigilância da saúde"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite o modelo sanitarista campanhista"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite o modelo médico-assistencial privatista e mantém pureza inexistente"
         }
       ],
@@ -240,23 +240,23 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Sobre os sistemas nacionais de informação em saúde utilizados no SUS, analise as proposições.\n\nI. O SIM é alimentado a partir da Declaração de Óbito e voltado a dados de mortalidade.\nII. O SINASC é alimentado a partir da Declaração de Nascido Vivo.\nIII. O SINAN registra doenças e agravos de notificação compulsória.\nIV. O SIM e o SINASC constituem o mesmo sistema, apenas com nomes distintos utilizados em diferentes estados da federação.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre os sistemas nacionais de informação em saúde utilizados no SUS, analise as proposições.\n\nI. O SIM e o SINASC constituem o mesmo sistema, apenas com nomes distintos utilizados em diferentes estados da federação.\nII. O SINASC é alimentado a partir da Declaração de Nascido Vivo.\nIII. O SINAN registra doenças e agravos de notificação compulsória.\nIV. O SIM é alimentado a partir da Declaração de Óbito e voltado a dados de mortalidade.\n\nAssinale a combinação correta.",
+      "correct": "II, III e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "funde dois sistemas distintos em um único"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e II, apenas.",
           "error_type": "omite SINASC e SINAN e mantém fusão indevida"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "III e IV, apenas.",
           "error_type": "omite o SIM"
         },
         {
-          "body": "I, III e IV, apenas.",
+          "body": "I, II e IV, apenas.",
           "error_type": "omite o SINASC e mantém fusão indevida entre SIM e SINASC"
         }
       ],
@@ -352,19 +352,19 @@
       "format": "multi_item",
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
-      "statement": "Sobre a composição interdisciplinar do campo da Saúde Coletiva, analise as proposições.\n\nI. Epidemiologia, que estuda a distribuição e os determinantes de eventos relacionados à saúde em populações.\nII. Planejamento, gestão e políticas de saúde, que estuda a organização, o financiamento e a condução de sistemas e serviços.\nIII. Ciências humanas e sociais em saúde, que investiga dimensões culturais, políticas e sociais do processo saúde-doença-cuidado.\nIV. Exclusivamente estatística aplicada, sendo as demais áreas citadas apenas auxiliares secundárias sem relevância própria no campo.\n\nAssinale a combinação correta.",
-      "correct": "I, II e III, apenas.",
+      "statement": "Sobre a composição interdisciplinar do campo da Saúde Coletiva, analise as proposições.\n\nI. Epidemiologia, que estuda a distribuição e os determinantes de eventos relacionados à saúde em populações.\nII. Planejamento, gestão e políticas de saúde, que estuda a organização, o financiamento e a condução de sistemas e serviços.\nIII. Exclusivamente estatística aplicada, sendo as demais áreas citadas apenas auxiliares secundárias sem relevância própria no campo.\nIV. Ciências humanas e sociais em saúde, que investiga dimensões culturais, políticas e sociais do processo saúde-doença-cuidado.\n\nAssinale a combinação correta.",
+      "correct": "I, II e IV, apenas.",
       "distractors": [
         {
           "body": "I, II, III e IV.",
           "error_type": "reduz as demais áreas a auxiliares da estatística"
         },
         {
-          "body": "I e IV, apenas.",
+          "body": "I e III, apenas.",
           "error_type": "omite planejamento/gestão e ciências humanas e sociais em saúde"
         },
         {
-          "body": "II e III, apenas.",
+          "body": "II e IV, apenas.",
           "error_type": "omite a epidemiologia"
         },
         {
