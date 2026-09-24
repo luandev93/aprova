@@ -20,10 +20,11 @@
 | sp-09 — Pactos e Redes de Atenção à Saúde | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-10 — PNAB | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-11 — PNH | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
-| sp-12 — Prevenção e Promoção da Saúde | 17 | — | — | PRÓXIMO |
-| sp-13 a sp-18 | 101 | — | — | PENDENTE |
+| sp-12 — Prevenção e Promoção da Saúde | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
+| sp-13 — PNI | 17 | — | — | PRÓXIMO |
+| sp-14 a sp-18 | 84 | — | — | PENDENTE |
 
-**Progresso desta frente:** 182 / 300 questões (60,7%); 11 / 18 aulas.
+**Progresso desta frente:** 199 / 300 questões (66,3%); 12 / 18 aulas.
 
 ## Registro de commits
 
@@ -162,6 +163,18 @@
 - Gate aprovado. A primeira passagem saiu 4/6/6; `sp-11-014` foi corretamente classificada como FACIL por exigir reconhecimento direto de dispositivos.
 - Nenhum arquivo fora do escopo paralelo foi alterado.
 
+### 2026-09-23 — sp-12 Prevenção e Promoção da Saúde — este commit
+
+- Criado `content/medico-plantonista-exu/sp-12-prevencao-e-promocao-da-saude.json`.
+- Aula diferencia promoção e prevenção e cobre PNPS, determinantes, intersetorialidade, autonomia, prevenção primordial/primária/secundária/terciária/quaternária, rastreamento, sobrediagnóstico, estratégias populacional e de alto risco e avaliação.
+- 17 questões originais `PENDENTE`: **5 FACIL / 7 MEDIO / 5 DIFICIL**; **10 padrao / 4 multi_item / 3 caso_clinico**.
+- Fontes: PNPS consolidada no Anexo I da Portaria de Consolidação nº 2/2017; páginas oficiais do Departamento de Promoção da Saúde e de Promoção da Saúde/Alimentação Adequada e Saudável, atualizadas até 2026; materiais do MS sobre rastreamento.
+- Atualidade: página de publicações de Promoção da Saúde do Ministério da Saúde estava atualizada em 10/07/2026 e mantém prevenção de DCNT articulada a políticas públicas e fatores de risco populacionais.
+- Anti-reuso externo: buscas por promoção, níveis de prevenção, PNPS, prevenção quaternária e atividade física retornaram 0 resultados de código.
+- Anti-reuso interno: comparação contra **182 enunciados de sp-01 a sp-11**, com **0 duplicatas exatas e 0 quase-duplicatas ≥ 0,80**; maior similaridade 1.7%.
+- Gate aprovado. A primeira passagem saiu 4/7/6; `sp-12-007` foi classificada como FACIL por cobrar definição direta de sobrediagnóstico.
+- Nenhum arquivo fora do escopo paralelo foi alterado.
+
 ## Próximo passo
 
-Autorar `sp-12 — Prevenção e Promoção da Saúde` com 17 questões.
+Autorar `sp-13 — Programa Nacional de Imunizações (PNI)` com 17 questões.
