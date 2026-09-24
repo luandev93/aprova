@@ -19,10 +19,11 @@
 | sp-08 — Lei nº 13.146/2015 (LBI) | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-09 — Pactos e Redes de Atenção à Saúde | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-10 — PNAB | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
-| sp-11 — PNH | 16 | — | — | PRÓXIMO |
-| sp-12 a sp-18 | 118 | — | — | PENDENTE |
+| sp-11 — PNH | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
+| sp-12 — Prevenção e Promoção da Saúde | 17 | — | — | PRÓXIMO |
+| sp-13 a sp-18 | 101 | — | — | PENDENTE |
 
-**Progresso desta frente:** 166 / 300 questões (55,3%); 10 / 18 aulas.
+**Progresso desta frente:** 182 / 300 questões (60,7%); 11 / 18 aulas.
 
 ## Registro de commits
 
@@ -148,6 +149,19 @@
 - Gate local aprovado. A primeira passagem saiu 5/6/6; `sp-10-012` foi classificada como MEDIO por cobrar aplicação direta da recomendação sobre gerente.
 - Nenhum arquivo fora do escopo paralelo foi alterado.
 
+### 2026-09-23 — sp-11 Política Nacional de Humanização (PNH) — este commit
+
+- Criado `content/medico-plantonista-exu/sp-11-politica-nacional-de-humanizacao-pnh.json`.
+- Aula concentra a arquitetura da HumanizaSUS: transversalidade, indissociabilidade atenção–gestão, protagonismo/corresponsabilidade/autonomia, método da tríplice inclusão, diretrizes e dispositivos.
+- Cobertura aplicada: acolhimento, clínica ampliada, PTS, equipe de referência, apoio matricial, cogestão, GTH, ambiência, valorização do trabalhador, sistemas de escuta, visita aberta e memória do “SUS que dá certo”.
+- 16 questões originais `PENDENTE`: **5 FACIL / 6 MEDIO / 5 DIFICIL**; **9 padrao / 4 multi_item / 3 caso_clinico**.
+- Fontes oficiais: HumanizaSUS Documento Base, Cadernos HumanizaSUS, cartilhas de Clínica Ampliada, Cogestão, Acolhimento e Ambiência; contexto legal atualizado pelas Leis nº 15.126/2025 e 15.378/2026.
+- Delimitação interna: `sp-05` ficou com humanização assistencial e direitos do paciente; `sp-11` foca arquitetura político-metodológica da PNH.
+- Anti-reuso externo: buscas por transversalidade, tríplice inclusão, cogestão, clínica ampliada, GTH, PTS, apoio matricial e ambiência retornaram 0 resultados de código.
+- Anti-reuso interno: comparação contra **166 enunciados de sp-01 a sp-10**, com **0 duplicatas exatas e 0 quase-duplicatas ≥ 0,80**; maior similaridade 4.8%.
+- Gate aprovado. A primeira passagem saiu 4/6/6; `sp-11-014` foi corretamente classificada como FACIL por exigir reconhecimento direto de dispositivos.
+- Nenhum arquivo fora do escopo paralelo foi alterado.
+
 ## Próximo passo
 
-Autorar `sp-11 — Política Nacional de Humanização (PNH)` com 16 questões.
+Autorar `sp-12 — Prevenção e Promoção da Saúde` com 17 questões.
