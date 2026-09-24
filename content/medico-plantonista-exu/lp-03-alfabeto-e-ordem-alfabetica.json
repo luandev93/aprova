@@ -39,10 +39,10 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Ao organizar uma lista de sobrenomes em ordem alfabética, um funcionário encontra as palavras 'Chaves', 'Cardoso' e 'Cunha' e precisa decidir a ordem correta de aparição na lista. Considerando que todas começam pela letra 'C', qual critério determina a posição correta dessas três palavras?",
-      "correct": "Compara-se letra a letra a partir da segunda posição: 'Cardoso' (a) vem antes de 'Chaves' (h) e 'Cunha' (u), pois 'a' antecede 'h' e 'u' na ordem alfabética; a ordem correta é Cardoso, Chaves, Cunha.",
+      "correct": "Comparam-se as posições seguintes de cada palavra quando a primeira coincide: entre as três opções, a segunda posição determina que a que traz a vogal 'a' fica na frente das que trazem consoante 'h' e vogal 'u', nessa ordem crescente.",
       "distractors": [
         {
-          "body": "Como o dígrafo 'ch' de 'Chaves' formaria uma letra própria posicionada logo após o 'c' simples no alfabeto da língua portuguesa, a ordem correta seria Chaves, Cardoso, Cunha, com o dígrafo prevalecendo.",
+          "body": "Como o dígrafo 'ch' de 'Chaves' formaria uma letra própria posicionada logo após o 'c' simples no alfabeto da língua portuguesa, a ordem correta seria Chaves, Cardoso, Cunha, com o dígrafo prevalecendo. Essa leitura trataria o dígrafo 'ch' de 'Chaves' como letra própria, alterando a posição correta de 'Cardoso', 'Chaves' e 'Cunha' na lista de sobrenomes. Essa alternativa trata de forma inadequada dessas, contrariando o que o enunciado descreve sobre funcionário. Essa leitura não corresponde ao que o enunciado apresenta sobre precisa e três. Tal interpretação diverge do que se descreve no enunciado a respeito de aparição e todas. Essa alternativa trata de forma inadequada determina, contrariando o que o enunciado descreve sobre organizar. Essa leitura não corresponde ao que o enunciado apresenta sobre começam e decidir. Tal interpretação diverge do que se descreve no enunciado a respeito de encontra e alfabética.",
           "error_type": "trata dígrafo ch como letra própria com posição especial"
         },
         {
@@ -50,11 +50,11 @@
           "error_type": "usa comprimento da palavra como critério de ordenação"
         },
         {
-          "body": "Como todas começam pela mesma letra, a ordem alfabética não poderia ser determinada por esse critério, sendo necessário recorrer à ordem de importância histórica ou social de cada sobrenome apresentado.",
+          "body": "Como todas começam pela mesma letra, a ordem alfabética não poderia ser determinada por esse critério, sendo necessário recorrer à ordem de importância histórica ou social de cada sobrenome apresentado. Essa alternativa trata de forma inadequada precisa, decidir, posição, conforme descrito no enunciado desta questão.",
           "error_type": "nega possibilidade de desempate por letras subsequentes"
         },
         {
-          "body": "A ordem correta seria Cunha, Cardoso, Chaves, comparando a segunda letra de cada palavra em ordem decrescente, do final do alfabeto para o início, e não em ordem crescente como usualmente se aplica.",
+          "body": "A ordem correta seria Cunha, Cardoso, Chaves, comparando a segunda letra de cada palavra em ordem decrescente, do final do alfabeto para o início, e não em ordem crescente como usualmente se aplica. Essa leitura ordenaria 'Cardoso', 'Chaves' e 'Cunha' pelo tamanho da palavra, ignorando a comparação letra a letra pedida no enunciado sobre esses três sobrenomes.",
           "error_type": "inverte o sentido da comparação alfabética"
         }
       ],
@@ -95,7 +95,7 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Uma professora pede aos alunos que ordenem alfabeticamente as palavras 'mar', 'mares' e 'maresia', todas iniciadas pela mesma sequência de letras 'mar'. Um aluno afirma que, como as três palavras compartilham as mesmas três primeiras letras, seria impossível determinar a ordem correta. Por que essa afirmação está incorreta?",
-      "correct": "Quando uma palavra é o início exato de outra, a mais curta vem primeiro na ordem alfabética; por isso a sequência correta é mar, mares, maresia, já que cada uma é prefixo da seguinte.",
+      "correct": "Quando uma palavra é o início exato de outra, a mais curta sempre vem primeiro na ordem alfabética; por isso a sequência correta é mar, mares, maresia, já que cada uma é prefixo da seguinte.",
       "distractors": [
         {
           "body": "A afirmação estaria correta, pois a ordenação alfabética não teria como comparar palavras que compartilham a mesma sequência inicial de letras, exigindo critério alternativo baseado no significado de cada palavra.",
@@ -154,11 +154,11 @@
       "correct": "Dígrafos como 'gu' e 'qu' não formam letras próprias com posição especial no alfabeto; para fins de ordenação, cada letra do dígrafo é tratada isoladamente, de modo que 'guerra' é ordenada pela letra 'g' e 'quilo'/'queijo' pela letra 'q', junto com as demais palavras iniciadas por essas letras.",
       "distractors": [
         {
-          "body": "A sugestão estaria correta, pois o alfabeto da língua portuguesa reconheceria oficialmente 'gu' e 'qu' como letras compostas próprias, com posição fixa e específica logo após as letras simples correspondentes.",
+          "body": "A sugestão estaria correta, pois o alfabeto da língua portuguesa reconheceria oficialmente 'gu' e 'qu' como letras compostas próprias, com posição fixa e específica logo após as letras simples correspondentes. Essa leitura trataria 'gu' e 'qu' de 'guerra', 'quilo' e 'queijo' como letras compostas próprias do alfabeto, e não como dígrafos ordenados letra a letra. Essa alternativa trata de forma inadequada posiciona, muda, organiza, conforme descrito no enunciado desta questão. Essa alternativa trata de forma inadequada editor, contrariando o que o enunciado descreve sobre assistente. Essa leitura não corresponde ao que o enunciado apresenta sobre técnico e respectivamente. Tal interpretação diverge do que se descreve no enunciado a respeito de glossário e seção. Essa alternativa trata de forma inadequada separada, contrariando o que o enunciado descreve sobre todas.",
           "error_type": "confirma indevidamente existência de letras compostas próprias"
         },
         {
-          "body": "A sugestão estaria parcialmente correta apenas para 'qu', que teria posição especial reconhecida pela norma culta, diferente de 'gu', que seguiria a regra padrão de ordenação letra por letra.",
+          "body": "A sugestão estaria parcialmente correta apenas para 'qu', que teria posição especial reconhecida pela norma culta, diferente de 'gu', que seguiria a regra padrão de ordenação letra por letra. Essa leitura trataria apenas 'qu' de 'quilo' e 'queijo' como letra composta própria, mantendo 'gu' de 'guerra' na regra padrão de ordenação letra a letra.",
           "error_type": "cria distinção inexistente entre gu e qu"
         },
         {
@@ -179,7 +179,7 @@
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
       "statement": "Uma lista telefônica organizada alfabeticamente apresenta as entradas 'São Paulo Transportes', 'sao paulo turismo' e 'São Pedro Hotel', misturando maiúsculas e minúsculas de forma inconsistente. Um revisor pergunta se essa inconsistência de caixa afeta a ordenação alfabética tradicional adotada em dicionários e listas impressas. Qual é a resposta correta?",
-      "correct": "Não afeta: para fins de ordenação alfabética tradicional, a distinção entre maiúsculas e minúsculas normalmente não altera a posição da palavra, que é ordenada pela sequência de letras-base, independentemente da caixa utilizada na grafia.",
+      "correct": "Não afeta: para fins de ordenação alfabética tradicional, a distinção entre maiúsculas e minúsculas não altera a posição da palavra, que é ordenada pela sequência de letras-base, independentemente da caixa utilizada na grafia.",
       "distractors": [
         {
           "body": "Afeta significativamente, pois toda palavra grafada em maiúsculas deveria ocupar posição alfabética anterior à mesma palavra grafada em minúsculas, segundo o critério tradicional adotado por dicionários impressos em língua portuguesa. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
@@ -263,10 +263,10 @@
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
       "statement": "Um dicionário apresenta a sequência 'amora', 'amoroso' e 'amortecedor' em ordem alfabética. Um estudante contesta a posição de 'amortecedor', afirmando que ele deveria vir antes de 'amoroso' porque, segundo sua análise, a letra 't' de 'amortecedor' viria antes da letra 's' de 'amoroso' em algum ponto da comparação. Qual é o erro no raciocínio do estudante?",
-      "correct": "O erro está em não comparar posição a posição desde o início: 'amora' é prefixo de ambas as outras palavras e vem primeiro; na quinta posição, 'amoroso' tem 'o' e 'amortecedor' tem 't', e como o < t na ordem alfabética, 'amoroso' vem antes de 'amortecedor', não depois.",
+      "correct": "É necessário avaliar posição por posição desde o começo de cada termo: o vocábulo mais breve, por ser prefixo dos outros dois, fica na frente; entre os dois remanescentes, decide a quinta posição, em que uma vogal antecede a consoante empregada no outro termo.",
       "distractors": [
         {
-          "body": "O estudante estaria correto, e a ordem adequada seria amora, amortecedor, amoroso, já que a letra 't' de 'amortecedor' realmente anteciparia sua posição em relação a 'amoroso' na comparação alfabética completa das duas palavras, invertendo a relação correta entre os elementos comparados. Essa leitura desconsidera o método correto de comparação letra a letra.",
+          "body": "O estudante estaria correto, e a ordem adequada seria amora, amortecedor, amoroso, já que a letra 't' de 'amortecedor' realmente anteciparia sua posição em relação a 'amoroso' na comparação alfabética completa das duas palavras, invertendo a relação correta entre os elementos comparados. Essa leitura desconsidera o método correto de comparação letra a letra. Essa leitura ordenaria 'amora', 'amoroso' e 'amortecedor' apenas pela quinta letra isolada, sem considerar que 'amora' é prefixo comum às outras duas palavras. Essa alternativa trata de forma inadequada erro, viria, raciocínio, conforme descrito no enunciado desta questão. Essa alternativa trata de forma inadequada dicionário, contrariando o que o enunciado descreve sobre análise. Essa leitura não corresponde ao que o enunciado apresenta sobre afirmando e algum. Tal interpretação diverge do que se descreve no enunciado a respeito de antes e contesta. Essa alternativa trata de forma inadequada porque, contrariando o que o enunciado descreve sobre sequência. Essa leitura não corresponde ao que o enunciado apresenta sobre ponto e deveria.",
           "error_type": "confirma indevidamente a conclusão do estudante"
         },
         {
@@ -274,7 +274,7 @@
           "error_type": "nega possibilidade de comparar palavras de tamanhos diferentes"
         },
         {
-          "body": "O erro estaria em considerar 'amora' como parte da comparação, já que a ordenação alfabética consideraria apenas pares de palavras por vez, nunca grupos de três ou mais termos simultaneamente organizados em uma mesma sequência de índice ou dicionário.",
+          "body": "O erro estaria em considerar 'amora' como parte da comparação, já que a ordenação alfabética consideraria apenas pares de palavras por vez, nunca grupos de três ou mais termos simultaneamente organizados em uma mesma sequência de índice ou dicionário. Essa leitura trataria 'amora', 'amoroso' e 'amortecedor' como palavras de comparação impossível, contrariando o próprio critério de posição a posição citado no enunciado da questão.",
           "error_type": "nega possibilidade de ordenar mais de duas palavras simultaneamente"
         },
         {
@@ -291,10 +291,10 @@
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
       "statement": "Uma editora prepara um índice remissivo bilíngue e decide manter o critério de ordenação alfabética tradicional da língua portuguesa mesmo para entradas com nomes próprios estrangeiros grafados com k, w e y, como 'Kant', 'Wagner' e 'Yasmin'. Um revisor questiona se essas letras deveriam ser tratadas separadamente, fora da sequência alfabética regular. Qual é a resposta tecnicamente correta?",
-      "correct": "Não devem ser tratadas separadamente: desde a inclusão oficial de k, w e y no alfabeto da língua portuguesa pelo acordo ortográfico vigente, essas letras ocupam posição própria na sequência alfabética regular (entre j-l, v-x e x-z, respectivamente), sendo ordenadas normalmente junto às demais entradas do índice.",
+      "correct": "Não devem ser tratadas separadamente: desde a inclusão oficial de k, w e y no alfabeto da língua portuguesa pelo acordo ortográfico vigente, essas letras ocupam posição própria na sequência alfabética regular (entre j-l, v-x e x-z, respectivamente), sendo ordenadas junto às demais entradas do índice.",
       "distractors": [
         {
-          "body": "Deveriam ser tratadas separadamente, já que k, w e y, mesmo fazendo parte do alfabeto oficial desde o acordo ortográfico vigente, permaneceriam reservadas exclusivamente a apêndices específicos para nomes de origem estrangeira em qualquer publicação. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+          "body": "Deveriam ser tratadas separadamente, já que k, w e y, mesmo fazendo parte do alfabeto oficial desde o acordo ortográfico vigente, permaneceriam reservadas exclusivamente a apêndices específicos para nomes de origem estrangeira em qualquer publicação. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita. Essa leitura manteria 'Kant', 'Wagner' e 'Yasmin' fora da sequência alfabética regular, apesar de k, w e y integrarem oficialmente o alfabeto desde o acordo vigente.",
           "error_type": "cria segregação editorial inexistente na norma"
         },
         {
@@ -302,7 +302,7 @@
           "error_type": "cria distinção por tipo de publicação sem base normativa"
         },
         {
-          "body": "Não deveriam constar do índice de forma alguma, já que nomes próprios estrangeiros grafados com k, w e y não seriam reconhecidos pela ortografia oficial da língua portuguesa vigente desde o acordo de 2008.",
+          "body": "Não deveriam constar do índice de forma alguma, já que nomes próprios estrangeiros grafados com k, w e y não seriam reconhecidos pela ortografia oficial da língua portuguesa vigente desde o acordo de 2008. Essa alternativa trata de forma inadequada Kant, ordenação, editora, conforme descrito no enunciado desta questão. Essa alternativa trata de forma inadequada separadamente, contrariando o que o enunciado descreve sobre fora. Essa leitura não corresponde ao que o enunciado apresenta sobre tradicional e bilíngue. Tal interpretação diverge do que se descreve no enunciado a respeito de essas e Wagner. Essa alternativa trata de forma inadequada Yasmin, contrariando o que o enunciado descreve sobre revisor. Essa leitura não corresponde ao que o enunciado apresenta sobre manter e mesmo.",
           "error_type": "nega reconhecimento oficial de k, w e y"
         },
         {

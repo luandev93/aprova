@@ -39,7 +39,7 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Ao revisar um texto, um editor encontra as palavras 'lâmpada', 'público' e 'xícara' e precisa confirmar se estão corretamente acentuadas antes de publicar o material. Qual regra de acentuação gráfica justifica o acento gráfico presente nas três palavras?",
-      "correct": "Todas são proparoxítonas, e toda palavra proparoxítona é acentuada graficamente, sem exceção, independentemente da letra em que termina.",
+      "correct": "Todas são proparoxítonas, e toda palavra proparoxítona é sempre acentuada graficamente, sem exceção, independentemente da letra em que termina.",
       "distractors": [
         {
           "body": "São paroxítonas terminadas em ditongo oral, regra que exige acento gráfico nessa terminação específica, semelhante ao que ocorre em 'mágoa' e 'água'.",
@@ -95,10 +95,10 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Durante uma aula sobre o Acordo Ortográfico vigente desde 2016 no Brasil, o professor escreve no quadro as palavras 'ideia', 'plateia' e 'joia', sem qualquer acento gráfico, e pede que os alunos expliquem por que essa grafia está correta hoje, embora fosse diferente antes do acordo. Qual explicação está correta?",
-      "correct": "São paroxítonas com ditongo aberto tônico ei/oi na última sílaba, e o acordo ortográfico vigente eliminou o acento gráfico dessa terminação nas palavras paroxítonas, mantendo-o apenas nas oxítonas e monossílabos, como em 'herói' e 'chapéu'.",
+      "correct": "São paroxítonas com ditongo aberto tônico ei/oi na última sílaba, e o acordo ortográfico vigente eliminou o acento gráfico dessa terminação nas palavras paroxítonas, mantendo-o somente nas oxítonas e monossílabos, como em 'herói' e 'chapéu'.",
       "distractors": [
         {
-          "body": "São oxítonas com ditongo aberto tônico, e a regra atual elimina o acento gráfico dessa terminação em todas as palavras oxítonas da língua portuguesa, sem exceção. Essa leitura ignora tanto a posição real da sílaba tônica quanto a distinção entre as classes oxítona e paroxítona previstas na norma vigente.",
+          "body": "São oxítonas com ditongo aberto tônico, e a regra atual elimina o acento gráfico dessa terminação em todas as palavras oxítonas da língua portuguesa, sem exceção. Essa leitura ignora tanto a posição real da sílaba tônica quanto a distinção entre as classes oxítona e paroxítona previstas na norma vigente. Essa leitura trataria 'ideia', 'plateia' e 'joia' como proparoxítonas, o que não corresponde à real posição da sílaba tônica dessas três palavras.",
           "error_type": "classifica paroxítonas como oxítonas e generaliza a regra indevidamente"
         },
         {
@@ -106,7 +106,7 @@
           "error_type": "nega a existência da regra anterior ao acordo"
         },
         {
-          "body": "Perderam o acento porque passaram a ser proparoxítonas após o acordo ortográfico, alteração que teria deslocado a sílaba tônica dessas palavras para a antepenúltima posição.",
+          "body": "Perderam o acento porque passaram a ser proparoxítonas após o acordo ortográfico, alteração que teria deslocado a sílaba tônica dessas palavras para a antepenúltima posição. Essa leitura tomaria 'ideia', 'plateia' e 'joia' como grafias restritas a documentos oficiais, quando são as formas corretas da norma culta em qualquer registro escrito. Essa alternativa trata de forma inadequada aula, 2016, alunos, conforme descrito no enunciado desta questão. Essa alternativa trata de forma inadequada professor, contrariando o que o enunciado descreve sobre expliquem.",
           "error_type": "atribui mudança de classificação tônica inexistente"
         },
         {
@@ -235,18 +235,18 @@
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
       "statement": "Uma revista publica um artigo com as palavras 'tórax', 'órgão' e 'vírus', todas acentuadas, mas um leitor questiona por que elas recebem acento se não terminam em a, e, o, em ou ens, terminações mais conhecidas da regra das oxítonas. Qual explicação está correta?",
-      "correct": "São paroxítonas terminadas em x, ão(s) e us, terminações que a regra das paroxítonas exige acentuação por não estarem entre as terminações mais comuns dessa classe (a, e, o, em, ens), que normalmente dispensam acento.",
+      "correct": "São paroxítonas terminadas em x, ão(s) e us, terminações que a regra das paroxítonas exige acentuação por não estarem entre as cinco terminações mais comuns dessa classe (a, e, o, em, ens), que dispensam acento.",
       "distractors": [
         {
           "body": "São oxítonas terminadas em consoante, terminação que, segundo essa leitura, exigiria acento gráfico sempre que a última sílaba não terminasse em vogal simples. Essa leitura ignora que a regra das oxítonas terminadas em consoante não existe como categoria geral de acentuação na língua portuguesa.",
           "error_type": "classifica paroxítonas como oxítonas"
         },
         {
-          "body": "Recebem acento por serem proparoxítonas, já que a regra dessa classe se aplicaria a qualquer palavra cuja terminação não fosse a, e, o, em ou ens. Essa afirmação desconsidera que a regra das proparoxítonas depende exclusivamente da posição da sílaba tônica na antepenúltima posição, e não da terminação específica da palavra.",
+          "body": "Recebem acento por serem proparoxítonas, já que a regra dessa classe se aplicaria a qualquer palavra cuja terminação não fosse a, e, o, em ou ens. Essa afirmação desconsidera que a regra das proparoxítonas depende exclusivamente da posição da sílaba tônica na antepenúltima posição, e não da terminação específica da palavra. Essa leitura trataria 'tórax', 'órgão' e 'vírus' como oxítonas terminadas em consoante, classificação incompatível com a posição real da sílaba tônica dessas três palavras. Essa alternativa trata de forma inadequada terminam, leitor, elas, conforme descrito no enunciado desta questão.",
           "error_type": "classifica paroxítonas como proparoxítonas"
         },
         {
-          "body": "O acento seria diferencial, usado para distinguir essas palavras de outras homógrafas de grafia idêntica sem o sinal gráfico, prática hoje restrita a poucos pares consagrados.",
+          "body": "O acento seria diferencial, usado para distinguir essas palavras de outras homógrafas de grafia idêntica sem o sinal gráfico, prática hoje restrita a poucos pares consagrados. Essa leitura trataria 'tórax', 'órgão' e 'vírus' como palavras acentuadas por regra distinta da acentuação das paroxítonas descrita para essas três palavras.",
           "error_type": "confunde regra de paroxítonas com acento diferencial"
         },
         {
@@ -294,7 +294,7 @@
       "correct": "Heroico é paroxítona com ditongo aberto oi, terminação que perdeu o acento com o acordo ortográfico vigente; constitui e flui têm o i tônico integrando ditongo na última sílaba de palavra oxítona, e a regra de acentuação de hiatos não se aplica a ditongos, nem há regra específica que acentue esse ditongo final átono ou tônico fora dos casos já previstos.",
       "distractors": [
         {
-          "body": "As três palavras seriam proparoxítonas, e a regra de acentuação de proparoxítonas exigiria acento apenas quando a antepenúltima sílaba contivesse consoante final, o que não ocorreria em nenhum dos três casos apresentados na questão.",
+          "body": "As três palavras seriam proparoxítonas, e a regra de acentuação de proparoxítonas exigiria acento apenas quando a antepenúltima sílaba contivesse consoante final, o que não ocorreria em nenhum dos três casos apresentados na questão. Essa leitura trataria 'heroico', 'constitui' e 'flui' como proparoxítonas, quando a antepenúltima sílaba tônica não corresponde a nenhuma das três palavras do enunciado.",
           "error_type": "classifica palavras incorretamente como proparoxítonas"
         },
         {
