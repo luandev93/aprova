@@ -63,10 +63,10 @@
     },
     {
       "id": "sp-03-003",
-      "format": "padrao",
+      "format": "caso_clinico",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "Um paciente com diabetes retorna repetidamente ao pronto atendimento por hipoglicemia. A equipe descobre que ele alterna períodos de jejum porque não dispõe regularmente de alimentos, embora esteja utilizando o medicamento conforme prescrito. Qual raciocínio evita culpabilização individual sem abandonar a segurança clínica?",
+      "statement": "Homem de 46 anos, com diabetes tipo 2 em uso de insulina, retorna repetidamente ao pronto atendimento por episódios de hipoglicemia. A equipe descobre que ele alterna períodos de jejum prolongado porque não dispõe regularmente de alimentos em casa, embora relate utilizar o medicamento exatamente conforme prescrito pela equipe. Qual raciocínio evita culpabilização individual sem abandonar a segurança clínica?",
       "correct": "Reavaliar o esquema e reconhecer a insegurança alimentar como condição que interfere no risco, articulando cuidado clínico e suporte disponível.",
       "distractors": [
         {
@@ -87,7 +87,13 @@
         }
       ],
       "explanation": "A insegurança alimentar é condição concreta capaz de alterar o risco terapêutico. A resposta adequada combina revisão clínica do esquema com articulação de recursos sociais e seguimento. Reconhecer um determinante não autoriza abandonar o tratamento, transferir integralmente a responsabilidade nem rotular o paciente como não aderente.",
-      "reference": "Brasil. Lei nº 8.080/1990, arts. 2º e 3º. Ministério da Saúde. Equidade em Saúde, conteúdo oficial consultado em 2026."
+      "reference": "Brasil. Lei nº 8.080/1990, arts. 2º e 3º. Ministério da Saúde. Equidade em Saúde, conteúdo oficial consultado em 2026.",
+      "scenario": {
+        "age": 46,
+        "sex": "M",
+        "complaint": "episódios recorrentes de hipoglicemia associados a insegurança alimentar",
+        "setting": "pronto atendimento"
+      }
     },
     {
       "id": "sp-03-004",
@@ -115,7 +121,7 @@
         }
       ],
       "explanation": "Determinantes sociais modulam tanto exposição quanto proteção e capacidade de resposta. Moradia, ocupação, água, redes de apoio e condições clínicas podem interagir com o calor. A análise não nega o agente ambiental nem reduz o efeito a renda; busca explicar mecanismos combinados e modificáveis.",
-      "reference": "Ministério da Saúde. Plano Distrital de Saúde Indígena de Pernambuco 2024–2027, seção sobre Determinantes Sociais de Saúde; Ministério da Saúde. Equidade em Saúde."
+      "reference": "Ministério da Saúde. Equidade em Saúde; Biblioteca Virtual em Saúde do Ministério da Saúde. Determinantes Sociais da Saúde."
     },
     {
       "id": "sp-03-005",
@@ -227,7 +233,7 @@
         }
       ],
       "explanation": "Territórios são espaços sociais e materiais, não apenas polígonos. Relações de trabalho, mobilidade, ambiente, serviços, violência e redes de apoio alteram exposições e capacidade de resposta. A melhor análise combina informação territorial, social e epidemiológica em vez de excluir qualquer dessas dimensões.",
-      "reference": "Ministério da Saúde. Plano Distrital de Saúde Indígena de Pernambuco 2024–2027, seção 4.2, Determinantes Sociais de Saúde."
+      "reference": "Biblioteca Virtual em Saúde do Ministério da Saúde. Determinantes Sociais da Saúde; Ministério da Saúde. Equidade em Saúde."
     },
     {
       "id": "sp-03-009",
@@ -315,10 +321,10 @@
     },
     {
       "id": "sp-03-012",
-      "format": "padrao",
+      "format": "caso_clinico",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Um serviço observa faltas frequentes de pacientes encaminhados para especialidade. Antes de classificá-las como desinteresse, descobre que a consulta ocorre em município distante, sem transporte público compatível com o horário. Qual uso dos DSS melhora a análise do problema?",
+      "statement": "Homem de 55 anos, encaminhado pela UBS para acompanhamento cardiológico em serviço especializado localizado em município vizinho, falta às duas últimas consultas agendadas. Antes de classificar as faltas como desinteresse, a equipe descobre que a consulta ocorre em município distante, sem transporte público compatível com o horário disponível para esse usuário. Qual uso dos determinantes sociais da saúde melhora a análise desse problema?",
       "correct": "Tratar mobilidade e transporte como fatores que condicionam acesso e incorporar essa barreira ao planejamento do cuidado e da rede.",
       "distractors": [
         {
@@ -339,14 +345,20 @@
         }
       ],
       "explanation": "Transporte é determinante e condicionante citado no art. 3º da Lei nº 8.080/1990. A barreira pode explicar perda de acesso e deve orientar planejamento de rede, horários, regulação e articulação intersetorial. Identificá-la não elimina a responsabilidade assistencial da equipe.",
-      "reference": "Brasil. Lei nº 8.080/1990, art. 3º."
+      "reference": "Brasil. Lei nº 8.080/1990, art. 3º.",
+      "scenario": {
+        "age": 55,
+        "sex": "M",
+        "complaint": "faltas recorrentes a consultas especializadas por barreira de transporte",
+        "setting": "UBS e serviço especializado em município vizinho"
+      }
     },
     {
       "id": "sp-03-013",
-      "format": "padrao",
+      "format": "caso_clinico",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "Uma intervenção de promoção da atividade física distribui aplicativos e metas individuais para moradores de todos os bairros. Nos locais com maior violência urbana e ausência de áreas seguras, a adesão permanece muito menor. Qual revisão está mais alinhada à abordagem dos determinantes?",
+      "statement": "Adolescente de 15 anos, residente em bairro com alta incidência de violência urbana e ausência de áreas públicas seguras para caminhada ou exercício, é incluído em um programa municipal de promoção de atividade física que distribui aplicativos e metas individuais padronizadas para moradores de todos os bairros do município. Meses depois, sua adesão permanece muito abaixo da observada em bairros mais seguros. Qual revisão do programa está mais alinhada à abordagem dos determinantes sociais da saúde?",
       "correct": "Combinar apoio individual com intervenções sobre segurança, espaços e condições territoriais que limitam a prática, articulando setores pertinentes.",
       "distractors": [
         {
@@ -367,7 +379,13 @@
         }
       ],
       "explanation": "Atividade física é influenciada por condições do território. Apoio individual pode permanecer, mas a intervenção precisa reconhecer barreiras que tornam a escolha menos viável em certos grupos. Articulação com políticas urbanas e de segurança pode ser necessária para reduzir desigualdade de oportunidade.",
-      "reference": "Brasil. Lei nº 8.080/1990, art. 3º. Ministério da Saúde. Promoção da Saúde e da Alimentação Adequada e Saudável."
+      "reference": "Brasil. Lei nº 8.080/1990, art. 3º. Ministério da Saúde. Promoção da Saúde e da Alimentação Adequada e Saudável.",
+      "scenario": {
+        "age": 15,
+        "sex": "F",
+        "complaint": "baixa adesão a programa de atividade física em território com violência urbana",
+        "setting": "programa municipal de promoção da saúde"
+      }
     },
     {
       "id": "sp-03-014",
