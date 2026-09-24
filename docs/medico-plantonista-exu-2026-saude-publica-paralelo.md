@@ -17,10 +17,11 @@
 | sp-06 — Lei nº 8.080/1990 | 17 | 5 fácil / 7 média / 5 difícil | 10 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-07 — Lei nº 8.142/1990 | 17 | 5 fácil / 7 média / 5 difícil | 12 padrão / 5 multi-item | CONCLUÍDO — autoria PENDENTE de revisão global |
 | sp-08 — Lei nº 13.146/2015 (LBI) | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
-| sp-09 — Pactos e Redes de Atenção à Saúde | 16 | — | — | PRÓXIMO |
-| sp-10 a sp-18 | 151 | — | — | PENDENTE |
+| sp-09 — Pactos e Redes de Atenção à Saúde | 16 | 5 fácil / 6 média / 5 difícil | 9 padrão / 4 multi-item / 3 casos | CONCLUÍDO — autoria PENDENTE de revisão global |
+| sp-10 — PNAB | 17 | — | — | PRÓXIMO |
+| sp-11 a sp-18 | 134 | — | — | PENDENTE |
 
-**Progresso desta frente:** 133 / 300 questões (44,3%); 8 / 18 aulas.
+**Progresso desta frente:** 149 / 300 questões (49,7%); 9 / 18 aulas.
 
 ## Registro de commits
 
@@ -122,6 +123,18 @@
 - Primeiras passagens bloquearam classificações superestimadas; `sp-08-010` e `sp-08-015` foram corretamente ajustadas para MEDIO, sem alteração do conteúdo jurídico.
 - Nenhum arquivo fora do escopo paralelo foi alterado.
 
+### 2026-09-23 — sp-09 Pactos e Redes de Atenção à Saúde — este commit
+
+- Criado `content/medico-plantonista-exu/sp-09-pactos-e-redes-de-atencao-a-saude.json`.
+- Aula separa o Pacto pela Saúde 2006 (Vida, Defesa do SUS e Gestão) da organização contemporânea das Redes de Atenção, evitando tratar prioridades históricas como agenda sanitária imutável.
+- Cobertura de RAS: Região de Saúde, conteúdo mínimo, portas de entrada, continuidade, ordenação do acesso, CIT/CIB/CIR, Mapa da Saúde, RENASES, RENAME, integralidade, governança, escala e acessibilidade.
+- 16 questões originais `PENDENTE`: **5 FACIL / 6 MEDIO / 5 DIFICIL**; **9 padrao / 4 multi_item / 3 caso_clinico**.
+- Fontes: Portaria GM/MS nº 399/2006; Portaria GM/MS nº 4.279/2010; Decreto nº 7.508/2011; páginas oficiais atuais do Ministério da Saúde sobre regionalização e RAS–APS.
+- Anti-reuso externo: buscas no repositório por RAS, Região de Saúde, Pacto pela Saúde, Pacto pela Vida, Pacto de Gestão, RENASES, RENAME e regionalização retornaram 0 ocorrências de código.
+- Anti-reuso interno: comparação contra **133 enunciados de sp-01 a sp-08**, com **0 duplicatas exatas e 0 quase-duplicatas ≥ 0,80**; maior similaridade 4.0%.
+- Gate local aprovado. A primeira passagem saiu 4/7/5; `sp-09-013` foi classificada como FACIL por cobrar distinção direta RENASES x RENAME.
+- Nenhum arquivo fora do escopo paralelo foi alterado.
+
 ## Próximo passo
 
-Autorar `sp-09 — Pactos e Redes de Atenção à Saúde` com 16 questões.
+Autorar `sp-10 — Política Nacional de Atenção Básica (PNAB)` com 17 questões.
