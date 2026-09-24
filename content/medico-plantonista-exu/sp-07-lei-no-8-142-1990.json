@@ -150,7 +150,7 @@
       "format": "padrao",
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
-      "statement": "Segundo o §2º do art. 3º da Lei nº 8.142/1990, qual percentual mínimo dos recursos referidos naquele artigo deve ser destinado aos Municípios?",
+      "statement": "Durante a preparação de uma prova de residência médica, um candidato revisa o texto literal do §2º do art. 3º da Lei nº 8.142/1990 para memorizar corretamente o percentual mínimo aplicável. Segundo esse dispositivo, qual percentual mínimo dos recursos referidos naquele artigo deve ser destinado especificamente aos Municípios?",
       "correct": "Pelo menos 70%.",
       "distractors": [
         {
@@ -203,10 +203,10 @@
     },
     {
       "id": "sp-07-008",
-      "format": "padrao",
+      "format": "caso_clinico",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "Um Estado possui Conselho de Saúde paritário, Plano de Saúde, Relatórios de Gestão, contrapartida orçamentária e Comissão de elaboração do PCCS, mas não mantém Fundo de Saúde. A gestão argumenta que os demais requisitos compensam essa ausência. À luz do art. 4º, qual conclusão é correta?",
+      "statement": "Um secretário estadual de saúde de 53 anos apresenta, em auditoria do Tribunal de Contas, Conselho de Saúde paritário, Plano de Saúde, Relatórios de Gestão, contrapartida orçamentária e Comissão de elaboração do PCCS, mas admite que o Estado nunca chegou a instituir formalmente seu Fundo de Saúde. Ele argumenta que os demais requisitos atendidos compensariam essa ausência. À luz do art. 4º da Lei nº 8.142/1990, qual conclusão é correta?",
       "correct": "O Fundo de Saúde é requisito próprio e cumulativo; sua ausência não é suprida pelo atendimento dos demais itens do art. 4º.",
       "distractors": [
         {
@@ -227,14 +227,20 @@
         }
       ],
       "explanation": "O art. 4º lista requisitos que os Municípios, Estados e DF devem possuir para receber os recursos do art. 3º. Fundo, Conselho, Plano, Relatórios, contrapartida e Comissão do PCCS são exigências distintas; a lei não prevê compensação entre elas.",
-      "reference": "Brasil. Lei nº 8.142/1990, art. 4º, I a VI."
+      "reference": "Brasil. Lei nº 8.142/1990, art. 4º, I a VI.",
+      "scenario": {
+        "age": 53,
+        "sex": "M",
+        "complaint": "ausência de Fundo de Saúde apesar do cumprimento dos demais requisitos legais",
+        "setting": "auditoria de Tribunal de Contas sobre gestão estadual do SUS"
+      }
     },
     {
       "id": "sp-07-009",
-      "format": "padrao",
+      "format": "caso_clinico",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "Uma administração apresenta um Plano de Saúde detalhado, mas não produz Relatórios de Gestão capazes de demonstrar a execução e permitir controle. Pode o Plano, por ser mais completo, substituir os relatórios para fins do art. 4º?",
+      "statement": "Uma secretária municipal de saúde de 46 anos apresenta ao Conselho Municipal um Plano de Saúde detalhado e tecnicamente bem elaborado, mas não produz Relatórios de Gestão capazes de demonstrar a execução orçamentária e permitir controle pelos conselheiros. Ela argumenta que, por ser mais completo, o Plano deveria substituir a exigência de relatórios para fins do art. 4º da Lei nº 8.142/1990. Essa substituição é possível?",
       "correct": "Não. Plano de Saúde e Relatórios de Gestão aparecem como requisitos distintos e cumprem funções diferentes no ciclo de gestão.",
       "distractors": [
         {
@@ -255,7 +261,13 @@
         }
       ],
       "explanation": "O art. 4º enumera separadamente Plano de Saúde e Relatórios de Gestão. O primeiro orienta a política; os segundos permitem acompanhar e controlar sua execução. Normas posteriores aperfeiçoaram esses instrumentos, mas ambos já aparecem na Lei nº 8.142.",
-      "reference": "Brasil. Lei nº 8.142/1990, art. 4º, III e IV."
+      "reference": "Brasil. Lei nº 8.142/1990, art. 4º, III e IV.",
+      "scenario": {
+        "age": 46,
+        "sex": "F",
+        "complaint": "ausência de Relatórios de Gestão apesar de Plano de Saúde detalhado",
+        "setting": "reunião do Conselho Municipal de Saúde"
+      }
     },
     {
       "id": "sp-07-010",
@@ -318,7 +330,7 @@
       "format": "padrao",
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
-      "statement": "No art. 1º, §4º, a Lei nº 8.142/1990 determina que a representação dos usuários em Conselhos e Conferências seja paritária em relação a quê?",
+      "statement": "Durante uma discussão sobre a composição de um novo Conselho Municipal de Saúde, um servidor tem dúvida sobre a base de comparação usada pela lei para definir a paridade dos usuários. No art. 1º, §4º, a Lei nº 8.142/1990 determina que a representação dos usuários em Conselhos e Conferências seja paritária em relação a quê exatamente?",
       "correct": "Ao conjunto dos demais segmentos.",
       "distractors": [
         {
@@ -343,10 +355,10 @@
     },
     {
       "id": "sp-07-013",
-      "format": "padrao",
+      "format": "caso_clinico",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "Um Município deixa de cumprir requisitos do art. 4º e, simultaneamente, um Estado diferente também não os cumpre. Qual relação de administração dos recursos corresponde ao parágrafo único da Lei nº 8.142/1990?",
+      "statement": "Um auditor de 40 anos do Tribunal de Contas identifica, no mesmo exercício financeiro, que um Município de sua área de fiscalização deixou de cumprir os requisitos do art. 4º da Lei nº 8.142/1990, e que, simultaneamente, o Estado ao qual esse Município pertence também não os cumpre. Qual relação de administração dos recursos corresponde ao parágrafo único da lei, conforme esse auditor deve registrar em seu relatório?",
       "correct": "Os recursos concernentes ao Município serão administrados pelo Estado; os concernentes ao Estado serão administrados pela União.",
       "distractors": [
         {
@@ -367,7 +379,13 @@
         }
       ],
       "explanation": "O parágrafo único cria relação vertical: descumprimento municipal leva à administração dos recursos pelo Estado; descumprimento de Estado ou DF leva à administração pela União. A lei não prevê cancelamento automático ou transferência a ente vizinho.",
-      "reference": "Brasil. Lei nº 8.142/1990, art. 4º, parágrafo único."
+      "reference": "Brasil. Lei nº 8.142/1990, art. 4º, parágrafo único.",
+      "scenario": {
+        "age": 40,
+        "sex": "M",
+        "complaint": "descumprimento simultâneo dos requisitos do art. 4º por Município e Estado",
+        "setting": "auditoria de Tribunal de Contas"
+      }
     },
     {
       "id": "sp-07-014",
