@@ -38,27 +38,27 @@
       "format": "multi_item",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "A PNAB estabelece princípios e diretrizes para a Atenção Básica. Analise as proposições.\n\nI. Participação da comunidade é incompatível com responsabilidade técnica das equipes.\nII. Territorialização e população adscrita integram as diretrizes.\nIII. Longitudinalidade e coordenação do cuidado integram as diretrizes.\nIV. Universalidade, equidade e integralidade integram os princípios.\n\nAssinale a combinação correta.",
-      "correct": "II, III e IV, apenas.",
+      "statement": "Em uma reunião de planejamento, a equipe da unidade básica discute como transformar os princípios da PNAB em organização concreta do cuidado no território. Considere as proposições.\n\nI. A participação da comunidade pode coexistir com a responsabilidade técnica das equipes.\nII. Territorialização e população adscrita orientam a organização da oferta.\nIII. Longitudinalidade e coordenação do cuidado favorecem continuidade na rede.\nIV. Universalidade, equidade e integralidade constituem princípios orientadores.\n\nAssinale a combinação correta.",
+      "correct": "I, II, III e IV.",
       "distractors": [
         {
-          "body": "I, II, III e IV.",
-          "error_type": "exclui indevidamente participação comunitária"
+          "body": "I, II e III, apenas.",
+          "error_type": "omite a integralidade dos princípios orientadores"
         },
         {
-          "body": "I e II, apenas.",
-          "error_type": "nega diretrizes territoriais e de continuidade"
+          "body": "I e IV, apenas.",
+          "error_type": "omite diretrizes territoriais e de continuidade"
         },
         {
-          "body": "III e IV, apenas.",
-          "error_type": "omite princípios explicitados pela PNAB"
+          "body": "II e III, apenas.",
+          "error_type": "omite participação comunitária e princípios do SUS"
         },
         {
-          "body": "I, II e IV, apenas.",
-          "error_type": "omite territorialização e mantém erro sobre participação"
+          "body": "II, III e IV, apenas.",
+          "error_type": "retira participação comunitária, que também integra a organização democrática do cuidado"
         }
       ],
-      "explanation": "A PNAB articula princípios do SUS e diretrizes organizativas. Participação da comunidade aparece entre as diretrizes e não elimina responsabilidades técnicas ou sanitárias.",
+      "explanation": "A PNAB articula princípios do SUS e diretrizes organizativas. Participação da comunidade pode coexistir com responsabilidade técnica; territorialização, população adscrita, longitudinalidade e coordenação orientam a prática cotidiana das equipes.",
       "reference": "Brasil. Ministério da Saúde. Portaria GM/MS nº 2.436/2017, art. 3º."
     },
     {
