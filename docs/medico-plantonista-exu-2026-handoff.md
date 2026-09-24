@@ -25,8 +25,8 @@
 |---|---|---|
 | F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
 | F1 — Calibração e matriz de slots | **Concluída para Medicina**: 3 cadernos médicos IGEDUC medidos; perfil bimodal documentado no plano | 3 provas médicas + matriz |
-| F2 — Aulas | Em andamento | 11 / 82 |
-| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 178 / 1.203 (mínimo 1.000) |
+| F2 — Aulas | Em andamento | 12 / 82 |
+| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 194 / 1.203 (mínimo 1.000) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run) | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
@@ -38,9 +38,9 @@
 | Língua Portuguesa | 10 × 1,25 | 15 | 0 / 15 | 0 / 200 |
 | História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 1 / 10 | 18 / 113 |
 | Direito Administrativo | 5 × 1,25 | 9 | 0 / 9 | 0 / 110 |
-| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 10 / 30 | 160 / 480 |
+| Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 11 / 30 | 176 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 0 / 18 | 0 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **11 / 82** | **178 / 1.203** |
+| **Total** | **50 / 100 pts** | **82** | **12 / 82** | **194 / 1.203** |
 
 ## Edital — fonte e fatos
 
@@ -118,6 +118,8 @@ Rodando `python3 scripts/audit_antipadrao.py content/medico-plantonista-exu-pe-2
 | 24 | 2026-09-23 | *este commit* | **cp-09 Emergências Cardiovasculares**: aula + 16 questões originais (5 fáceis/6 médias/5 difíceis; 5 multi-item; 2 casos; 9 diretas), com AHA/ACC hipertensão 2025, ACC/AHA aorta 2022, AHA/ACC/HFSA IC 2022 e ESC IMPS 2025. Cobertura: emergência hipertensiva, síndrome aórtica aguda, IC aguda/congestão, miocardite/pericardite e tamponamento. Busca cruzada: 0/16 correspondências. Banco chega a 162 questões; todas PENDENTE | Próximo: cp-01 AVC; depois cp-17 Intoxicações |
 
 | 25 | 2026-09-23 | *este commit* | **cp-01 AVC**: aula AHA/ASA AIS 2026 + ICH 2022 e 16 questões originais (5 fáceis/6 médias/5 difíceis; 5 multi-item; 2 casos; 9 diretas). Busca cruzada: 0/16 correspondências. Gate completo antes do commit: V2 24.6%, V3 27.1%, A–E 32/32/32/32/32, streak 3, 25/25 transições, V4 5.1%×7.2%, V5 5.9%×3.8%. Todas PENDENTE | Próximo: cp-17 Intoxicações Exógenas |
+
+| 26 | 2026-09-23 | *este commit* | **cp-17 Intoxicações Exógenas**: aula + 16 questões originais (5 fáceis/6 médias/5 difíceis; 5 multi-item; 2 casos; 9 diretas). Fontes: AHA Toxicology 2023, consenso paracetamol 2023, AACT/EAPCCT, OMS e EXTRIP. Busca anti-reuso: 0/16. Gate de comprimento do lote: 0 corretas isoladamente mais longas e 0 mais curtas; global V2 22.5%, V3 24.8%, A–E 35/35/35/36/35, 25/25 transições. Todas PENDENTE | Próximo: cp-03 Politraumatizado ou cp-06 Distúrbios Hidroeletrolíticos/Ácido-Base |
 
 ## O simulado é 100% do cargo?
 
