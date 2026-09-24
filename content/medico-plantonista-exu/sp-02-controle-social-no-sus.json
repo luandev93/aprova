@@ -147,10 +147,10 @@
     },
     {
       "id": "sp-02-006",
-      "format": "padrao",
+      "format": "caso_clinico",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "A secretaria de saúde envia ao Conselho uma proposta de política já fechada e informa que o colegiado poderá apenas verificar, ao final do ano, se houve fraude na execução. Qual aspecto central do controle social foi indevidamente retirado?",
+      "statement": "Uma secretária municipal de saúde de 44 anos envia ao Conselho Municipal de Saúde uma proposta de política de atenção às urgências já totalmente fechada, sem qualquer espaço para debate prévio, e informa que o colegiado poderá apenas verificar, ao final do ano, se houve fraude na execução dos recursos empregados. Qual aspecto central do controle social foi indevidamente retirado dessa condução?",
       "correct": "A participação do Conselho na formulação de estratégias e no controle da execução da política, inclusive em seus aspectos econômicos e financeiros.",
       "distractors": [
         {
@@ -171,7 +171,13 @@
         }
       ],
       "explanation": "A atuação do Conselho ocorre antes e durante a execução, não apenas após suspeitas de fraude. A Lei nº 8.142/1990 lhe atribui formulação de estratégias e controle da execução, inclusive econômico-financeiro. Isso não o converte em órgão executor, legislador, instância penal ou gestor de pessoal.",
-      "reference": "Brasil. Lei nº 8.142/1990, art. 1º, §2º."
+      "reference": "Brasil. Lei nº 8.142/1990, art. 1º, §2º.",
+      "scenario": {
+        "age": 44,
+        "sex": "F",
+        "complaint": "proposta de política apresentada ao conselho já fechada, sem participação prévia",
+        "setting": "Conselho Municipal de Saúde"
+      }
     },
     {
       "id": "sp-02-007",
@@ -231,10 +237,10 @@
     },
     {
       "id": "sp-02-009",
-      "format": "padrao",
+      "format": "caso_clinico",
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
-      "statement": "O gestor entrega ao Conselho, poucos minutos antes da votação, um relatório financeiro extenso em linguagem técnica e afirma ter garantido controle social porque o arquivo também foi publicado na internet. Qual condição ainda precisa ser assegurada para que a transparência produza participação efetiva?",
+      "statement": "Um secretário municipal de saúde de 51 anos entrega aos conselheiros, poucos minutos antes do início da votação em plenária, um relatório financeiro extenso e redigido em linguagem excessivamente técnica, afirmando ter garantido controle social porque o mesmo arquivo também foi publicado no site da prefeitura horas antes. Qual condição ainda precisa ser assegurada para que essa transparência produza participação efetiva?",
       "correct": "Acesso tempestivo e inteligível às informações, permitindo análise, questionamento e deliberação informada pelo colegiado e pela sociedade.",
       "distractors": [
         {
@@ -255,7 +261,13 @@
         }
       ],
       "explanation": "Transparência útil ao controle social exige mais do que disponibilizar arquivos. A LC nº 141/2012 prevê ampla divulgação e apreciação social; o Conselho precisa receber informação com condições de compreender, confrontar dados e deliberar. Publicação tardia ou ininteligível pode cumprir uma formalidade sem permitir controle substantivo.",
-      "reference": "Brasil. Lei Complementar nº 141/2012, arts. 31 e 36. Conselho Nacional de Saúde. Resolução CNS nº 453/2012."
+      "reference": "Brasil. Lei Complementar nº 141/2012, arts. 31 e 36. Conselho Nacional de Saúde. Resolução CNS nº 453/2012.",
+      "scenario": {
+        "age": 51,
+        "sex": "M",
+        "complaint": "relatório financeiro entregue tardiamente e em linguagem técnica antes de votação",
+        "setting": "reunião plenária do Conselho Municipal de Saúde"
+      }
     },
     {
       "id": "sp-02-010",
@@ -399,10 +411,10 @@
     },
     {
       "id": "sp-02-015",
-      "format": "padrao",
+      "format": "caso_clinico",
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
-      "statement": "Uma entidade de trabalhadores indica como seu representante no Conselho um profissional que, no mesmo período, exerce cargo de direção e confiança na secretaria de saúde. A indicação é questionada por possível conflito entre o segmento representado e a posição institucional ocupada. Qual fundamento é pertinente?",
+      "statement": "Uma entidade sindical de trabalhadores da saúde indica, para ocupar sua cadeira no Conselho Municipal de Saúde, um enfermeiro de 39 anos que, no mesmo período, exerce cargo de direção e confiança na secretaria municipal de saúde. A indicação é questionada por outros conselheiros diante do possível conflito entre o segmento representado e a posição institucional ocupada por esse profissional. Qual fundamento é pertinente para essa análise?",
       "correct": "A representação dos segmentos deve ser autônoma, e função de direção ou confiança na gestão pode ser incompatível com representar trabalhadores ou usuários.",
       "distractors": [
         {
@@ -423,7 +435,13 @@
         }
       ],
       "explanation": "A Resolução CNS nº 453/2012 exige representação distinta e autônoma dos segmentos e identifica cargos de direção ou confiança na gestão como situações que podem impedir representação independente de usuários ou trabalhadores. O problema não é trabalhar no SUS, mas acumular posição capaz de deslocar o interesse representado.",
-      "reference": "Conselho Nacional de Saúde. Resolução CNS nº 453/2012, Terceira Diretriz, itens sobre autonomia representativa."
+      "reference": "Conselho Nacional de Saúde. Resolução CNS nº 453/2012, Terceira Diretriz, itens sobre autonomia representativa.",
+      "scenario": {
+        "age": 39,
+        "sex": "M",
+        "complaint": "indicação de representante de trabalhadores com cargo de direção na gestão do SUS",
+        "setting": "composição do Conselho Municipal de Saúde"
+      }
     },
     {
       "id": "sp-02-016",
