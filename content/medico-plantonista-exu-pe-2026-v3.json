@@ -4183,13 +4183,13 @@
                   "position": 2
                 },
                 {
-                  "body": "Pronomes de tratamento como 'Vossa Excelência' concordam com a terceira pessoa gramatical, mesmo quando se referem ao interlocutor (segunda pessoa do discurso); por isso 'está', na terceira pessoa, é a forma correta, e não 'estás', de segunda pessoa.",
-                  "is_correct": true,
+                  "body": "Nem 'está' nem 'estás' estariam corretas, sendo necessário reescrever a frase substituindo o verbo por uma forma nominal, como 'convidada está Vossa Excelência', para evitar qualquer problema de concordância.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Nem 'está' nem 'estás' estariam corretas, sendo necessário reescrever a frase substituindo o verbo por uma forma nominal, como 'convidada está Vossa Excelência', para evitar qualquer problema de concordância.",
-                  "is_correct": false,
+                  "body": "Pronomes de tratamento como 'Vossa Excelência' concordam com a terceira pessoa gramatical, mesmo quando se referem ao interlocutor (segunda pessoa do discurso); por isso 'está', na terceira pessoa, é a forma correta, e não 'estás', de segunda pessoa.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -4539,13 +4539,13 @@
                   "position": 3
                 },
                 {
-                  "body": "Não de forma direta: 'quem', nesse emprego sem antecedente expresso, já incorpora o sentido de 'a pessoa que', funcionando como pronome relativo indefinido; substituir simplesmente por 'que' exigiria reformular a frase para incluir um antecedente explícito, como 'a pessoa que chegar atrasado'.",
-                  "is_correct": true,
+                  "body": "Não, porque 'quem', nessa situação, funcionaria como pronome pessoal, e não como pronome relativo, categoria gramatical que nunca admitiria qualquer tipo de substituição por 'que' em nenhuma construção da língua.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Não, porque 'quem', nessa situação, funcionaria como pronome pessoal, e não como pronome relativo, categoria gramatical que nunca admitiria qualquer tipo de substituição por 'que' em nenhuma construção da língua.",
-                  "is_correct": false,
+                  "body": "Não de forma direta: 'quem', nesse emprego sem antecedente expresso, já incorpora o sentido de 'a pessoa que', funcionando como pronome relativo indefinido; substituir simplesmente por 'que' exigiria reformular a frase para incluir um antecedente explícito, como 'a pessoa que chegar atrasado'.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -4661,13 +4661,13 @@
                   "position": 2
                 },
                 {
-                  "body": "'Rr' não seria dígrafo, mas encontro consonantal perfeito, categoria que se comportaria de forma idêntica aos grupos 'bl', 'br', 'cr' e 'tr', que também permaneceriam unidos numa única sílaba nessa divisão.",
-                  "is_correct": false,
+                  "body": "O dígrafo 'rr' representa um som que se separa na divisão silábica, ao contrário de 'ch', 'lh' e 'nh', que nunca se separam; a divisão correta de 'carro' é 'car-ro', com uma letra 'r' em cada sílaba.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "O dígrafo 'rr' representa um som que se separa na divisão silábica, ao contrário de 'ch', 'lh' e 'nh', que nunca se separam; a divisão correta de 'carro' é 'car-ro', com uma letra 'r' em cada sílaba.",
-                  "is_correct": true,
+                  "body": "'Rr' não seria dígrafo, mas encontro consonantal perfeito, categoria que se comportaria de forma idêntica aos grupos 'bl', 'br', 'cr' e 'tr', que também permaneceriam unidos numa única sílaba nessa divisão.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -5066,7 +5066,7 @@
                   "position": 3
                 },
                 {
-                  "body": "A sílaba tônica está na primeira sílaba ('ca'), pois 'casa' é paroxítona; toda palavra dissílaba ou maior tem sílaba tônica, independentemente de receber acento gráfico, exigido apenas quando a terminação da palavra se enquadra em regra específica.",
+                  "body": "A sílaba tônica está na primeira sílaba ('ca'), pois 'casa' é paroxítona; toda palavra dissílaba ou maior tem sílaba tônica, independentemente de receber acento gráfico, exigido apenas quando a terminação da palavra corresponde a uma das regras de acentuação.",
                   "is_correct": true,
                   "position": 4
                 },
@@ -5173,7 +5173,7 @@
                   "position": 1
                 },
                 {
-                  "body": "A ausência de acento gráfico não significa ausência de tonicidade: a maioria das palavras paroxítonas terminadas em 'a', 'e', 'o' (como 'casa', 'livro', 'cadeira') é tônica normalmente na penúltima sílaba, apenas sem marca escrita, porque essa terminação não se enquadra em regra que exija acento.",
+                  "body": "A ausência de acento gráfico não implica ausência de tonicidade: a maioria das palavras paroxítonas terminadas em 'a', 'e', 'o' (como 'casa', 'livro', 'cadeira') é tônica na penúltima sílaba, apenas sem marca escrita, porque essa terminação não se enquadra em regra que exija acento.",
                   "is_correct": true,
                   "position": 2
                 },
@@ -5402,13 +5402,13 @@
               ],
               "options": [
                 {
-                  "body": "A tonicidade de uma palavra, fixada sua forma e classe gramatical, é estável e não varia conforme o contexto sintático da frase; o que pode variar é a classe gramatical de uma mesma sequência gráfica (como em homógrafas heterotônicas), alterando a tonicidade associada a cada uso específico, mas isso não significa que a tonicidade de uma palavra fixa seja instável dentro de seu próprio uso.",
-                  "is_correct": true,
+                  "body": "A estabilidade da tonicidade se aplicaria apenas a monossílabos, variando livremente em todas as palavras de duas ou mais sílabas conforme fatores de entonação regional ou social do falante que pronuncia a palavra.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "A estabilidade da tonicidade se aplicaria apenas a monossílabos, variando livremente em todas as palavras de duas ou mais sílabas conforme fatores de entonação regional ou social do falante que pronuncia a palavra.",
-                  "is_correct": false,
+                  "body": "A tonicidade de uma palavra, fixada sua forma e classe gramatical, é estável e não varia conforme o contexto sintático da frase; o que pode variar é a classe gramatical de uma mesma sequência gráfica (como em homógrafas heterotônicas), alterando a tonicidade associada a cada uso específico, mas isso não significa que a tonicidade de uma palavra fixa seja instável dentro de seu próprio uso.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -5441,13 +5441,13 @@
               ],
               "options": [
                 {
-                  "body": "O critério correto seria verificar exclusivamente a origem etimológica da palavra, classificando como ditongo apenas sequências de origem latina direta e como hiato as demais, independentemente da pronúncia atual da palavra.",
-                  "is_correct": false,
+                  "body": "O critério é a pronúncia consolidada da palavra na língua, não uma regra mecânica aplicável a qualquer sequência de letras: em 'saudade', 'au' forma ditongo (sau-da-de, três sílabas), e a tônica recai na penúltima sílaba ('da'), classificando a palavra como paroxítona.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "O critério é a pronúncia consolidada da palavra na língua, não uma regra mecânica aplicável a qualquer sequência de letras: em 'saudade', 'au' forma ditongo (sau-da-de, três sílabas), e a tônica recai na penúltima sílaba ('da'), classificando a palavra como paroxítona.",
-                  "is_correct": true,
+                  "body": "O critério correto seria verificar exclusivamente a origem etimológica da palavra, classificando como ditongo apenas sequências de origem latina direta e como hiato as demais, independentemente da pronúncia atual da palavra.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
@@ -5490,17 +5490,495 @@
                   "position": 2
                 },
                 {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aula — Substantivo",
+          "position": 11,
+          "content_markdown": "# Substantivo\n\n## 1. Definição e classificação semântica\n\nSubstantivo é a classe de palavras que nomeia seres, objetos, lugares, sentimentos, ações substantivadas e conceitos abstratos. Classifica-se semanticamente em: concreto (nomeia seres de existência real ou imaginada com autonomia própria: mesa, fantasma, cidade), abstrato (nomeia qualidade, ação, estado ou sentimento concebido em abstração, dependente de outro ser para existir: beleza, corrida, alegria), próprio (nomeia ser específico, individualizado, grafado com inicial maiúscula: Maria, Brasil, Amazonas) e comum (nomeia qualquer ser de uma espécie, sem individualizá-lo: mulher, país, rio).\n\n## 2. Substantivo coletivo\n\nColetivo é substantivo comum que, mesmo no singular, designa um conjunto de seres da mesma espécie: cardume (peixes), rebanho (bois/ovelhas), alcateia (lobos), atlas (mapas), acervo (obras), constelação (estrelas). Alguns coletivos têm sentido restrito a um único tipo de ser (cardume só se aplica a peixes), enquanto outros são mais genéricos (grupo, conjunto).\n\n## 3. Flexão de gênero\n\nSubstantivos podem ser biformes (uma forma para cada gênero: menino/menina, professor/professora) ou uniformes. Entre os uniformes distinguem-se: epicenos (um só gênero gramatical para designar a espécie animal, independente do sexo real, exigindo \"macho\"/\"fêmea\" para especificar: a cobra macho, a cobra fêmea, o jacaré macho, o jacaré fêmea), sobrecomuns (um só gênero gramatical para pessoas, independente do sexo: a criança, o cônjuge, a testemunha, a vítima, o indivíduo) e comuns de dois gêneros (a forma muda apenas pelo artigo, sem alterar a palavra: o estudante/a estudante, o artista/a artista, o colega/a colega).\n\n## 4. Flexão de número: regras gerais\n\nO plural regular acrescenta -s a palavras terminadas em vogal (casa/casas) ou -es a palavras terminadas em consoante que admite (mar/mares, país/países, luz/luzes). Palavras terminadas em -m fazem plural em -ns (jovem/jovens, homem/homens). Palavras terminadas em -al, -el, -ol, -ul geralmente trocam o -l por -is (animal/animais, papel/papéis, farol/faróis, azul/azuis), com exceção de mal/males, cônsul/cônsules e algumas outras.\n\n## 5. Plural dos substantivos compostos\n\nEm substantivos compostos, a regra de pluralização depende da classe gramatical dos elementos: quando os dois elementos são variáveis (substantivo + substantivo, substantivo + adjetivo), ambos vão ao plural (couve-flor/couves-flores, guarda-noturno/guardas-noturnos); quando um dos elementos é invariável (verbo, advérbio, preposição), apenas o elemento variável flexiona ou o composto permanece invariável, conforme o caso (guarda-chuva/guarda-chuvas — \"guarda\" é forma verbal fixa, \"chuva\" flexiona; beija-flor/beija-flores; saca-rolhas, invariável, pois \"rolhas\" já está no plural na forma fixa da palavra).\n\n## 6. Substantivos só usados no plural (pluralia tantum)\n\nAlguns substantivos só existem, ou são preferencialmente usados, no plural, mesmo designando um único objeto ou conceito: óculos, calças, núpcias, parabéns, fezes, arredores. Embora sintaticamente plurais, alguns desses substantivos podem, no uso corrente, concordar como se fossem singulares em certas construções informais, mas a norma culta trata a concordância conforme a forma gramatical plural.\n\n## 7. Substantivo com significado diferente no singular e no plural\n\nAlguns substantivos mudam de sentido conforme estejam no singular ou no plural: \"bem\" (virtude, no singular) e \"bens\" (patrimônio, no plural); \"honra\" (dignidade) e \"honras\" (homenagens); \"vista\" (visão, panorama) e \"vistas\" (pareceres, no sentido jurídico de \"dar vistas ao processo\").\n\n## 8. Substantivação de outras classes\n\nQualquer classe gramatical pode ser substantivada quando precedida de artigo ou outro determinante, passando a exercer função de substantivo na oração: \"o sim e o não\", \"o comer em excesso faz mal\", \"os prós e os contras da decisão\". Nesse uso, a palavra substantivada pode até flexionar em número, mesmo sendo originalmente advérbio, verbo ou conjunção.\n\n## 9. Armadilhas de prova\n\n- Confundir substantivo abstrato com substantivo concreto quando o ser nomeado é imaginário, mas concebido com existência própria (fantasma, por exemplo, é concreto, não abstrato).\n- Aplicar regra de plural de composto errada, tratando como variável um elemento que é invariável (verbo, advérbio, preposição) no composto.\n- Confundir epiceno (para animais, exige macho/fêmea) com sobrecomum (para pessoas, gênero único fixo, independente do sexo real).\n- Esquecer que substantivos como \"óculos\" e \"parabéns\" são pluralia tantum, exigindo concordância no plural mesmo referindo-se a um único objeto ou evento.\n- Não perceber mudança de sentido entre a forma singular e a forma plural de certos substantivos (bem/bens, honra/honras).\n\n## 10. Referências\n\n- Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.\n- Bechara, Evanildo. Moderna Gramática Portuguesa.\n- Cegalla, Domingos Paschoal. Novíssima Gramática da Língua Portuguesa.",
+          "topic_keys": [
+            "lp-11"
+          ],
+          "questions": [
+            {
+              "statement": "Um professor pede aos alunos que classifiquem os substantivos 'fantasma' e 'beleza' quanto ao critério concreto/abstrato, e um aluno classifica 'fantasma' como abstrato, alegando que se trata de um ser imaginário, sem existência real comprovada. Por que essa classificação está incorreta?",
+              "explanation": "'Fantasma' é concreto: nomeia ser concebido com existência própria e autônoma (real ou imaginária). 'Beleza' é abstrato: nomeia qualidade dependente de outro ser para existir. A distinção concreto/abstrato não depende de comprovação científica de existência real.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-11"
+              ],
+              "options": [
+                {
+                  "body": "A classificação de 'fantasma' dependeria exclusivamente do contexto religioso ou cultural em que a palavra fosse empregada, podendo ser concreta em alguns textos e abstrata em outros, conforme a crença do autor do texto.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "'Fantasma' e 'beleza' seriam ambos substantivos abstratos, já que nenhum dos dois designaria objeto físico palpável, critério que a gramática normativa adotaria para diferenciar concreto de abstrato na língua portuguesa.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "'Fantasma' seria substantivo próprio, e não comum, já que designaria entidade única e específica, individualizada dentro do universo sobrenatural ao qual pertenceria segundo a crença popular tradicional brasileira.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "'Fantasma' é substantivo concreto, pois nomeia um ser concebido com existência própria e autônoma na imaginação (independentemente de existir de fato no mundo real); 'beleza' é abstrato, pois nomeia uma qualidade que depende de outro ser para existir, não tendo autonomia própria.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "A classificação estaria correta, já que substantivos concretos exigiriam comprovação científica da existência real do ser nomeado, critério que 'fantasma' não atenderia por se tratar de entidade imaginária e sobrenatural.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um texto sobre fauna brasileira, lê-se: 'A cobra fêmea deposita os ovos em local protegido'. Um estudante pergunta por que não se usa a forma 'a cobra' sozinha para indicar o sexo do animal, como ocorre com 'o menino' e 'a menina'. Qual é a explicação correta?",
+              "explanation": "'Cobra' é epiceno: tem um só gênero gramatical (feminino) para toda a espécie, exigindo 'macho'/'fêmea' para especificar o sexo real do animal — diferente de substantivos biformes (menino/menina) e de sobrecomuns (aplicáveis a pessoas, não a animais).\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-11"
+              ],
+              "options": [
+                {
+                  "body": "A palavra 'cobra' admitiria dois gêneros gramaticais diferentes, sendo 'o cobra' usado para o macho e 'a cobra' para a fêmea, dispensando o uso dos termos 'macho' e 'fêmea' mencionados no texto sobre fauna.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "'Cobra' é substantivo epiceno: tem um só gênero gramatical (feminino) para designar a espécie, independentemente do sexo real do animal, exigindo os termos 'macho' ou 'fêmea' para especificar o sexo, diferente de substantivos biformes como 'menino/menina'.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "'Cobra' seria substantivo sobrecomum, categoria reservada a pessoas, e não a animais, aplicando-se a mesma regra de gênero único independente de sexo que se aplicaria a palavras como 'criança' ou 'cônjuge'.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "'Cobra' seria substantivo biforme, com uma forma para cada sexo do animal, sendo 'cobro' a forma masculina correspondente, empregada quando o texto precisa especificar que o animal é macho, e não fêmea.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A exigência de 'macho' ou 'fêmea' ocorreria apenas por convenção estilística de textos científicos sobre fauna, não havendo qualquer regra gramatical de classificação de substantivo que justifique essa prática específica.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma notícia, lê-se: 'A vítima do acidente foi socorrida rapidamente pelos bombeiros' e, mais adiante, 'O motorista, principal testemunha do caso, prestou depoimento à polícia'. Um estudante pergunta por que 'vítima' e 'testemunha' mantêm a forma feminina mesmo se referindo, possivelmente, a homens. Qual é a explicação correta?",
+              "explanation": "'Vítima' e 'testemunha' são sobrecomuns: um só gênero gramatical (feminino) para designar pessoas, independentemente do sexo real, sem admitir forma masculina nem exigir macho/fêmea — essa exigência é exclusiva dos epicenos, usados para animais.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-11"
+              ],
+              "options": [
+                {
+                  "body": "As duas palavras seriam substantivos biformes, com uma forma correspondente para o masculino ('vítimo', 'testemunho'), empregada quando o texto precisasse indicar que a pessoa mencionada fosse do sexo masculino.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "'Vítima' e 'testemunha' seriam substantivos comuns de dois gêneros, mudando apenas pelo artigo empregado ('o vítima'/'a vítima'), sem qualquer restrição de forma fixa independente do sexo da pessoa mencionada.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "'Vítima' e 'testemunha' são substantivos sobrecomuns: têm um só gênero gramatical (feminino) para designar pessoas, independentemente do sexo real, sem exigir 'macho'/'fêmea' (que se aplica a epicenos, usados para animais).",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "A manutenção da forma feminina ocorreria apenas por tradição jornalística, não havendo qualquer regra gramatical de classificação de substantivo que explique esse padrão de uso nos textos de notícias policiais.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "'Vítima' e 'testemunha' seriam substantivos epicenos, categoria que exigiria os termos 'macho' ou 'fêmea' para especificar o sexo da pessoa mencionada, prática comum em textos jornalísticos sobre ocorrências policiais. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um texto informal, alguém escreve: 'Comprei um óculos novo para o trabalho'. Um revisor aponta um erro de concordância relacionado ao substantivo 'óculos'. Qual é a correção adequada e sua justificativa?",
+              "explanation": "'Óculos' é substantivo pluralia tantum, existindo apenas no plural mesmo designando um único objeto. A concordância correta exige plural: 'uns óculos novos', e não 'um óculos novo'.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-11"
+              ],
+              "options": [
+                {
+                  "body": "Não haveria erro de concordância na frase, apenas uma escolha estilística menos formal, perfeitamente aceitável em qualquer registro de comunicação, oral ou escrito, culto ou coloquial, na língua portuguesa contemporânea. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A forma correta é 'Comprei uns óculos novos' (ou 'um par de óculos novo'): 'óculos' é substantivo pluralia tantum, existindo apenas no plural mesmo designando um único objeto, exigindo concordância no plural com artigo e adjetivo.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "O erro estaria no adjetivo 'novo', que deveria ser substituído por 'nova', concordando no feminino com 'óculos', substantivo que a norma culta classificaria como pertencente a esse gênero gramatical específico.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O erro estaria apenas no artigo empregado, devendo ser substituído por 'a', resultando em 'Comprei a óculos novo', mantendo o restante da concordância inalterada em relação à frase original apresentada.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A frase original estaria correta, já que 'óculos' seria substantivo singular terminado em 's', forma que não indicaria plural verdadeiro, dispensando qualquer ajuste de concordância no restante da oração analisada.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre a classificação e flexão dos substantivos, analise as proposições.\n\nI. Substantivo concreto nomeia ser concebido com existência própria e autônoma, real ou imaginária.\nII. Substantivo abstrato nomeia qualidade, ação, estado ou sentimento que depende de outro ser para existir.\nIII. Substantivo coletivo é sempre substantivo próprio, nunca substantivo comum.\nIV. Substantivos epicenos exigem os termos 'macho' ou 'fêmea' para especificar o sexo do animal.\n\nAssinale a combinação correta.",
+              "explanation": "Concreto nomeia ser com existência própria; abstrato nomeia qualidade/ação/estado dependente de outro ser; coletivo é substantivo COMUM (não próprio) que designa conjunto de seres; epicenos exigem macho/fêmea para especificar sexo.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-11"
+              ],
+              "options": [
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
                   "body": "I, II e IV, apenas.",
                   "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "I, III e IV, apenas.",
+                  "body": "I e II, apenas.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
                   "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um texto administrativo, aparecem os compostos 'guarda-chuva' e 'couve-flor', ambos precisando ser flexionados para o plural. Um redator escreve 'guarda-chuvas' e 'couve-flores'. Um revisor aponta que um desses plurais está incorreto. Qual está incorreto e por quê?",
+              "explanation": "'Couve-flor' tem dois elementos variáveis (substantivo + substantivo): ambos flexionam → 'couves-flores'. 'Guarda-chuva' tem 'guarda' como forma verbal fixa (invariável) e 'chuva' como elemento variável: apenas este flexiona → 'guarda-chuvas'.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-11"
+              ],
+              "options": [
+                {
+                  "body": "'Couve-flores' está incorreto: como os dois elementos ('couve' e 'flor') são substantivos variáveis, ambos devem ir ao plural, resultando em 'couves-flores'; já 'guarda-chuvas' está correto, pois 'guarda' é forma verbal fixa (invariável) e apenas 'chuva' flexiona.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "Ambos os plurais estão corretos, já que substantivos compostos seguiriam sempre a mesma regra de flexão, independentemente da classe gramatical de cada elemento que compõe a palavra composta analisada pelo revisor.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Ambos os plurais estão incorretos, sendo as formas corretas 'guarda-chuva' e 'couve-flor', mantidas invariáveis no plural, já que substantivos compostos com hífen nunca admitiriam flexão de nenhum de seus elementos. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "'Guarda-chuvas' está incorreto, e 'couve-flores' está correto: a forma correta do primeiro composto seria 'guardas-chuva', flexionando o elemento verbal, e não o substantivo que o acompanha na palavra composta.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O erro estaria apenas na grafia com hífen de ambas as palavras, que deveriam ser escritas sem esse sinal gráfico, unindo os elementos em uma única palavra, independentemente da forma de pluralização empregada.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um relatório financeiro, lê-se: 'Os bens do falecido foram partilhados entre os herdeiros conforme determinação judicial'. Um estudante pergunta se 'bens', nessa situação, tem o mesmo sentido de 'bem' no singular, como em 'fazer o bem'. Qual é a resposta correta?",
+              "explanation": "'Bem' no singular indica virtude (fazer o bem); 'bens' no plural indica patrimônio, propriedades materiais — mudança de sentido adquirida especificamente pela forma plural, fenômeno que ocorre com outros substantivos como 'honra/honras' e 'vista/vistas'.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-11"
+              ],
+              "options": [
+                {
+                  "body": "'Bens' seria plural apenas na forma escrita, mas manteria pronúncia e sentido idênticos ao singular 'bem' em qualquer contexto de uso, formal ou informal, jurídico ou cotidiano, na língua portuguesa contemporânea.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A diferença de sentido dependeria exclusivamente do contexto jurídico em que a palavra fosse empregada, não sendo uma característica inerente à forma singular ou plural da palavra em outros contextos de uso corrente.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Não têm o mesmo sentido: 'bem' no singular indica virtude ou aquilo que é moralmente correto ('fazer o bem'), enquanto 'bens' no plural indica patrimônio, propriedades ou posses materiais, sentido diferente adquirido especificamente na forma plural.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "'Bens', no plural, manteria o sentido de virtude presente no singular, mas 'bem' no singular indicaria exclusivamente patrimônio material, invertendo a relação de sentido apresentada entre as duas formas da palavra.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Têm exatamente o mesmo sentido, apenas com número gramatical diferente, sendo 'bens' simplesmente o plural de 'bem' no sentido de virtude, empregado para designar múltiplas ações ou atitudes moralmente corretas do falecido. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um cardápio de restaurante, lê-se: 'O comer bem faz parte da nossa filosofia'. Um estudante pergunta como classificar a palavra 'comer' nessa frase, já que normalmente é verbo. Qual é a classificação correta?",
+              "explanation": "Qualquer classe gramatical pode ser substantivada quando precedida de artigo ou outro determinante. 'O comer', com artigo antepondo o infinitivo, exerce função de substantivo na oração, mesmo mantendo a forma verbal original.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-11"
+              ],
+              "options": [
+                {
+                  "body": "'Comer' permaneceria verbo em qualquer contexto, sendo impossível a substantivação de formas verbais na língua portuguesa, independentemente da presença de artigo ou outro determinante antecedendo a palavra na frase.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "'O comer' formaria uma locução adverbial fixa, categoria sintática que não teria relação com a classificação individual da palavra 'comer', independentemente do artigo que a antecede nessa construção específica.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A palavra 'comer' seria adjetivo nessa construção, qualificando implicitamente a filosofia do restaurante mencionada no restante da frase, uso que dispensaria qualquer necessidade de determinante antecedendo essa classe gramatical. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "'Comer' seria advérbio nessa construção, modificando o verbo 'faz' da oração principal, classificação que explicaria a presença do artigo 'o' antecedendo a palavra no início da frase do cardápio analisado.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Nessa construção, 'comer' está substantivado: precedido de artigo ('o'), passa a exercer função de substantivo na oração, mesmo mantendo sua forma verbal original, fenômeno possível com qualquer classe gramatical quando antecedida de determinante.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre o plural dos substantivos, analise as proposições.\n\nI. Palavras terminadas em -al, -el, -ol, -ul geralmente trocam o -l por -is no plural (animal/animais, papel/papéis).\nII. 'Mal' faz plural em 'mais', seguindo a regra geral de palavras terminadas em -al.\nIII. Palavras terminadas em -m fazem plural em -ns (jovem/jovens, homem/homens).\nIV. 'Cônsul' é exceção à regra geral de palavras terminadas em -ul, fazendo plural em 'cônsules', e não 'cônsuis'.\n\nAssinale a combinação correta.",
+              "explanation": "Palavras em -al/-el/-ol/-ul geralmente trocam -l por -is; 'mal' é EXCEÇÃO, fazendo plural em 'males', não 'mais' (que é plural de 'mais', quantidade); palavras em -m fazem plural em -ns; 'cônsul' também é exceção, fazendo 'cônsules'.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-11"
+              ],
+              "options": [
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um editor revisa a frase 'O juiz deu vista ao processo para análise da defesa' e, em outro documento do mesmo processo, 'A vista do escritório dava para o tribunal'. Um estagiário pergunta se 'vista', nos dois casos, tem o mesmo sentido, apenas em contextos diferentes. Qual é a resposta tecnicamente correta?",
+              "explanation": "'Vista', no sentido jurídico técnico, já assume esse sentido no singular ('dar vista ao processo' = prazo para manifestação), distinto do sentido comum de panorama visual. Aqui a mudança de sentido decorre do campo semântico (técnico x comum), não da flexão de número, diferente de 'bem/bens'.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-11"
+              ],
+              "options": [
+                {
+                  "body": "Não têm o mesmo sentido: no primeiro caso (jurídico), 'vista' no singular já assume sentido técnico de 'prazo para manifestação processual' ('dar vista ao processo'), distinto do sentido comum de 'panorama visual' empregado no segundo caso; a mudança de sentido, aqui, não depende de número gramatical, mas de campo semântico técnico versus comum.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "O sentido jurídico de 'vista' só existiria na forma plural 'vistas', sendo agramatical o uso no singular para esse sentido técnico, exigindo reformulação obrigatória da frase do primeiro documento mencionado no enunciado.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Teriam exatamente o mesmo sentido nos dois casos, já que 'vista' designaria sempre a capacidade de enxergar ou o panorama visual, independentemente do contexto jurídico ou cotidiano em que a palavra fosse empregada no texto. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A diferença de sentido dependeria exclusivamente da flexão de número da palavra, sendo 'vista' no singular sempre o sentido jurídico e 'vistas' no plural sempre o sentido de panorama, independentemente do contexto empregado.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A diferença de sentido decorreria exclusivamente da posição da palavra na frase, e não do campo semântico jurídico ou comum em que estivesse inserida, sendo irrelevante o contexto textual para a interpretação correta.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um professor apresenta a frase 'O cônjuge da vítima prestou depoimento, assim como o indivíduo suspeito de tê-la ameaçado' e pede aos alunos que identifiquem a classificação de 'cônjuge', 'vítima' e 'indivíduo' quanto à flexão de gênero, considerando que os três podem se referir tanto a homens quanto a mulheres sem qualquer alteração na forma escrita. Qual classificação está correta para as três palavras?",
+              "explanation": "'Cônjuge', 'vítima' e 'indivíduo' são sobrecomuns: gênero gramatical fixo (independente de coincidir ou não com o sexo real da pessoa), sem forma correspondente no outro gênero e sem exigir especificação com 'macho'/'fêmea', que é exclusiva dos epicenos (para animais).\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-11"
+              ],
+              "options": [
+                {
+                  "body": "A classificação dependeria do contexto jurídico do depoimento mencionado na frase, sendo sobrecomuns apenas em textos policiais e comuns de dois gêneros em outros tipos de documentos ou registros formais diversos.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "As três palavras seriam substantivos epicenos, exigindo os termos 'macho' ou 'fêmea' para especificar o sexo da pessoa mencionada, categoria gramatical reservada, no entanto, exclusivamente à designação de animais.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "As três palavras seriam substantivos biformes, com formas correspondentes distintas para cada gênero ('cônjuga', 'vítimo', 'indivídua'), empregadas conforme o sexo real da pessoa mencionada em cada contexto específico.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "As três são substantivos sobrecomuns: têm um só gênero gramatical fixo (masculino para 'cônjuge' e 'indivíduo', feminino para 'vítima'), aplicável a pessoas de qualquer sexo, sem admitir forma correspondente no outro gênero e sem exigir especificação adicional como ocorre com os epicenos.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "As três palavras seriam substantivos comuns de dois gêneros, mudando apenas pelo artigo empregado ('o cônjuge'/'a cônjuge'), admitindo, portanto, concordância tanto no masculino quanto no feminino conforme o sexo da pessoa referida. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre casos avançados de classificação e flexão de substantivos, analise as proposições.\n\nI. 'Honra' (dignidade, no singular) e 'honras' (homenagens, no plural) exemplificam substantivo que muda de sentido conforme o número gramatical.\nII. Substantivos comuns de dois gêneros (estudante, artista, colega) mudam de forma conforme o sexo da pessoa, tendo uma forma para cada gênero.\nIII. 'Parabéns' é substantivo pluralia tantum, existindo apenas no plural mesmo referindo-se a um único evento de felicitação.\nIV. A classificação de substantivo coletivo pode ter sentido restrito a uma única espécie (cardume, para peixes) ou sentido mais genérico (grupo, conjunto).\n\nAssinale a combinação correta.",
+              "explanation": "Honra/honras mudam de sentido conforme o número; comuns de dois gêneros NÃO mudam de forma, apenas o artigo muda (o estudante/a estudante) — a própria palavra permanece igual; parabéns é pluralia tantum; coletivo pode ter sentido restrito ou genérico.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-11"
+              ],
+              "options": [
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II e IV, apenas.",
                   "is_correct": false,
                   "position": 5
                 }
