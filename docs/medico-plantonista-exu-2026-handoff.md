@@ -35,12 +35,12 @@
 
 | Disciplina | Prova | Tópicos | Aulas | Questões |
 |---|---:|---:|---:|---:|
-| Língua Portuguesa | 10 × 1,25 | 15 | 2 / 15 | 25 / 200 |
+| Língua Portuguesa | 10 × 1,25 | 15 | 3 / 15 | 37 / 200 |
 | História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 1 / 10 | 18 / 113 |
 | Direito Administrativo | 5 × 1,25 | 9 | 0 / 9 | 0 / 110 |
 | Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 30 / 30 | 480 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 18 / 18 | 300 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **51 / 82** | **823 / 1.203** |
+| **Total** | **50 / 100 pts** | **82** | **52 / 82** | **835 / 1.203** |
 
 > Nota (23/09, retomada a partir do SHA `4560131`): a tabela acima estava
 > desatualizada em relação aos arquivos reais — Conhecimentos Profissionais
@@ -127,6 +127,7 @@ Rodando `python3 scripts/audit_antipadrao.py content/medico-plantonista-exu-pe-2
 | 24 | 2026-09-23 | *este commit* | **cp-09 Emergências Cardiovasculares**: aula + 16 questões originais (5 fáceis/6 médias/5 difíceis; 5 multi-item; 2 casos; 9 diretas), com AHA/ACC hipertensão 2025, ACC/AHA aorta 2022, AHA/ACC/HFSA IC 2022 e ESC IMPS 2025. Cobertura: emergência hipertensiva, síndrome aórtica aguda, IC aguda/congestão, miocardite/pericardite e tamponamento. Busca cruzada: 0/16 correspondências. Banco chega a 162 questões; todas PENDENTE | Próximo: cp-01 AVC; depois cp-17 Intoxicações |
 | 25 | 2026-09-24 | *este commit* | **Retomada a partir do SHA `4560131`** (branch `codex/integracao-medico-exu-final`): confirmado por contagem direta que Conhecimentos Profissionais (cp-01 a cp-30) e Saúde Pública (sp-01 a sp-18) já estavam completos (798 questões), embora a tabela "Estado atual" estivesse desatualizada — corrigida acima. Rodado `audit_antipadrao.py` sobre o manifesto atual: 6 BLOQUEIOs pré-existentes em Conhecimentos Profissionais e Saúde Pública (fora do escopo desta missão, registrados acima para quem revisar essas disciplinas). Nova missão: completar os 33 tópicos ausentes (15 Português, 9 Direito Administrativo, 9 História/Geografia restantes). **lp-01 Acentuação Gráfica**: aula (5,4 mil caracteres) + 13 questões (5 fáceis/5 médias/3 difíceis; 3 multi-item; sem caso concreto, disciplina não clínica), cobrindo oxítona/paroxítona/proparoxítona, ditongos abertos tônicos, hiatos, acento diferencial remanescente (pôde/pode, pôr/por), extinção do trema e mudanças do Acordo Ortográfico vigente desde 2016. Fonte: Decreto nº 6.583/2008 e VOLP (ABL, 6ª ed.). Corrigido vício de comprimento (regra de ouro §4.4 do runbook): de 70% para 20% de correta-mais-longa | Continuar Língua Portuguesa: lp-02 Adjetivo |
 | 26 | 2026-09-24 | *este commit* | **lp-02 Adjetivo**: aula (6,2 mil caracteres) + 12 questões (5 fáceis/5 médias/2 difíceis; 2 multi-item), cobrindo flexão de gênero/número, locução adjetiva, graus, adjetivos pátrios, posição do adjetivo e mudança de sentido, compostos e duplo particípio. Criado utilitário reaproveitável (`fix_length_bias`, `fix_crutches` no scratchpad) para corrigir automaticamente o vício de comprimento e frases-muleta nos próximos lotes, sem retrabalho manual por tópico | Continuar Língua Portuguesa: lp-03 Alfabeto e ordem alfabética |
+| 27 | 2026-09-24 | *este commit* | **lp-03 Alfabeto e Ordem Alfabética**: aula (5,7 mil caracteres) + 12 questões (5 fáceis/4 médias/3 difíceis; 3 multi-item), cobrindo as 26 letras (k/w/y oficiais desde o acordo vigente), critério de ordenação letra a letra, tratamento de acentos/cedilha/dígrafos na ordenação, regra do prefixo e maiúsculas/minúsculas | Continuar Língua Portuguesa: lp-04 Antônimos e sinônimos |
 
 ## O simulado é 100% do cargo?
 

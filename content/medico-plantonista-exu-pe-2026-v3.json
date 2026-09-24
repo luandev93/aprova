@@ -164,23 +164,23 @@
               ],
               "options": [
                 {
-                  "body": "São paroxítonas terminadas em ditongo oral, regra que exige acento gráfico nessa terminação específica, semelhante ao que ocorre em 'mágoa' e 'água'.",
-                  "is_correct": false,
+                  "body": "Todas são proparoxítonas, e toda palavra proparoxítona é acentuada graficamente, sem exceção, independentemente da letra em que termina.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "Recebem acento diferencial para distinguir de outras palavras homógrafas de grafia idêntica sem o sinal gráfico, regra hoje restrita a poucos casos.",
+                  "body": "São paroxítonas terminadas em ditongo oral, regra que exige acento gráfico nessa terminação específica, semelhante ao que ocorre em 'mágoa' e 'água'.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "São oxítonas terminadas em a, e ou o, terminação que exige acento gráfico segundo a regra específica dessa classe de palavras.",
+                  "body": "Recebem acento diferencial para distinguir de outras palavras homógrafas de grafia idêntica sem o sinal gráfico, regra hoje restrita a poucos casos.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Todas são proparoxítonas, e toda palavra proparoxítona é acentuada graficamente, sem exceção, independentemente da letra em que termina.",
-                  "is_correct": true,
+                  "body": "São oxítonas terminadas em a, e ou o, terminação que exige acento gráfico segundo a regra específica dessa classe de palavras.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -208,23 +208,23 @@
                   "position": 1
                 },
                 {
-                  "body": "São oxítonas terminadas em a, em e ens, terminações que exigem acento gráfico segundo a regra das oxítonas, independentemente de haver s após a vogal final.",
-                  "is_correct": true,
-                  "position": 2
-                },
-                {
                   "body": "São proparoxítonas, e por isso recebem acento obrigatório independentemente da letra em que terminam, como ocorre em 'médico' e 'público'.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "Recebem acento por serem monossílabos tônicos terminados em vogal aberta, regra que se aplica a palavras de uma única sílaba pronunciada com intensidade.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "Recebem acento diferencial para se distinguirem de outras palavras de grafia idêntica sem o sinal gráfico, prática hoje aplicada a qualquer palavra terminada em vogal nasal.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "São oxítonas terminadas em a, em e ens, terminações que exigem acento gráfico segundo a regra das oxítonas, independentemente de haver s após a vogal final.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -252,18 +252,18 @@
                   "position": 2
                 },
                 {
-                  "body": "Mantêm-se corretas apenas em textos informais, sendo obrigatório o acento gráfico em documentos oficiais e em provas de concursos públicos, segundo exceção reconhecida pela banca.",
-                  "is_correct": false,
+                  "body": "São paroxítonas com ditongo aberto tônico ei/oi na última sílaba, e o acordo ortográfico vigente eliminou o acento gráfico dessa terminação nas palavras paroxítonas, mantendo-o apenas nas oxítonas e monossílabos, como em 'herói' e 'chapéu'.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "São oxítonas com ditongo aberto tônico, e a regra atual elimina o acento gráfico dessa terminação em todas as palavras oxítonas da língua portuguesa, sem exceção. Essa leitura ignora tanto a posição real da sílaba tônica quanto a distinção entre as classes oxítona e paroxítona previstas na norma vigente.",
+                  "body": "Mantêm-se corretas apenas em textos informais, sendo obrigatório o acento gráfico em documentos oficiais e em provas de concursos públicos, segundo exceção reconhecida pela banca.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "São paroxítonas com ditongo aberto tônico ei/oi na última sílaba, e o acordo ortográfico vigente eliminou o acento gráfico dessa terminação nas palavras paroxítonas, mantendo-o apenas nas oxítonas e monossílabos, como em 'herói' e 'chapéu'.",
-                  "is_correct": true,
+                  "body": "São oxítonas com ditongo aberto tônico, e a regra atual elimina o acento gráfico dessa terminação em todas as palavras oxítonas da língua portuguesa, sem exceção. Essa leitura ignora tanto a posição real da sílaba tônica quanto a distinção entre as classes oxítona e paroxítona previstas na norma vigente.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -286,23 +286,23 @@
                   "position": 1
                 },
                 {
-                  "body": "I e II, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "II e III, apenas.",
+                  "body": "I e II, apenas.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "I, II, III e IV.",
+                  "body": "II e III, apenas.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -330,18 +330,18 @@
                   "position": 2
                 },
                 {
-                  "body": "O i tônico seguido de nh não recebe acento gráfico, mesmo formando hiato com a vogal anterior, porque a regra de acentuação de hiatos com i/u tônico exige que a vogal esteja sozinha na sílaba, sem ser seguida de nh.",
-                  "is_correct": true,
-                  "position": 3
-                },
-                {
                   "body": "O i tônico de 'rainha' não forma hiato com a vogal anterior, pois 'ai' seria sempre ditongo em qualquer posição da palavra, independentemente da letra seguinte. Essa leitura desconsidera completamente a posição da sílaba tônica de cada palavra analisada no enunciado da questão.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "A ausência de acento se deve à posição átona da vogal i em 'rainha', já que, segundo essa leitura, a sílaba tônica da palavra estaria na primeira posição.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O i tônico seguido de nh não recebe acento gráfico, mesmo formando hiato com a vogal anterior, porque a regra de acentuação de hiatos com i/u tônico exige que a vogal esteja sozinha na sílaba, sem ser seguida de nh.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -359,28 +359,28 @@
               ],
               "options": [
                 {
-                  "body": "Nas palavras acentuadas, o i (ou u) é tônico, forma hiato com a vogal anterior e está sozinho na sílaba, seguido no máximo de s; nas palavras sem acento, o i tônico integra ditongo ou é seguido de outra vogal na mesma sílaba, não caracterizando o hiato que a regra exige.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "As palavras sem acento seriam oxítonas terminadas em consoante, terminação que, segundo essa leitura equivocada, dispensaria qualquer acentuação de vogais internas à palavra, o que não corresponde à regra real de acentuação de hiatos.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "A diferença estaria apenas no número de sílabas de cada palavra, já que palavras com mais de três sílabas nunca receberiam acento gráfico no i ou no u, independentemente da estrutura silábica ou da posição da sílaba tônica em cada caso analisado.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "A diferença estaria na origem etimológica das palavras, sendo acentuadas apenas as de origem latina direta, e não as formadas por derivação verbal como 'constituiu' e 'sairmos', critério estranho à regra ortográfica vigente.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "O acordo ortográfico vigente teria eliminado a acentuação de hiatos em todas as palavras de mais de duas sílabas, mantendo-a apenas em palavras dissílabas como 'país', afirmação que não corresponde ao texto do acordo.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Nas palavras acentuadas, o i (ou u) é tônico, forma hiato com a vogal anterior e está sozinho na sílaba, seguido no máximo de s; nas palavras sem acento, o i tônico integra ditongo ou é seguido de outra vogal na mesma sílaba, não caracterizando o hiato que a regra exige.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -447,13 +447,13 @@
                   "position": 2
                 },
                 {
-                  "body": "São oxítonas terminadas em consoante, terminação que, segundo essa leitura, exigiria acento gráfico sempre que a última sílaba não terminasse em vogal simples. Essa leitura ignora que a regra das oxítonas terminadas em consoante não existe como categoria geral de acentuação na língua portuguesa.",
-                  "is_correct": false,
+                  "body": "São paroxítonas terminadas em x, ão(s) e us, terminações que a regra das paroxítonas exige acentuação por não estarem entre as terminações mais comuns dessa classe (a, e, o, em, ens), que normalmente dispensam acento.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "São paroxítonas terminadas em x, ão(s) e us, terminações que a regra das paroxítonas exige acentuação por não estarem entre as terminações mais comuns dessa classe (a, e, o, em, ens), que normalmente dispensam acento.",
-                  "is_correct": true,
+                  "body": "São oxítonas terminadas em consoante, terminação que, segundo essa leitura, exigiria acento gráfico sempre que a última sílaba não terminasse em vogal simples. Essa leitura ignora que a regra das oxítonas terminadas em consoante não existe como categoria geral de acentuação na língua portuguesa.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -559,13 +559,13 @@
                   "position": 1
                 },
                 {
-                  "body": "A distinção entre 'pôde' e 'pode' seria feita apenas pelo contexto da frase, e não por acento gráfico, já que nenhuma forma verbal do português contemporâneo usaria esse tipo de marca diacrítica.",
-                  "is_correct": false,
+                  "body": "O acordo ortográfico eliminou a maioria dos acentos diferenciais, mas manteve como obrigatório o de pôde (pretérito perfeito) e pode (presente do indicativo), justamente para diferenciar tempos verbais que, sem o acento, seriam graficamente idênticos.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "O acordo ortográfico eliminou a maioria dos acentos diferenciais, mas manteve como obrigatório o de pôde (pretérito perfeito) e pode (presente do indicativo), justamente para diferenciar tempos verbais que, sem o acento, seriam graficamente idênticos.",
-                  "is_correct": true,
+                  "body": "A distinção entre 'pôde' e 'pode' seria feita apenas pelo contexto da frase, e não por acento gráfico, já que nenhuma forma verbal do português contemporâneo usaria esse tipo de marca diacrítica.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
@@ -603,13 +603,13 @@
                   "position": 2
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": false,
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "I, III e IV, apenas.",
-                  "is_correct": true,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
@@ -769,18 +769,18 @@
                   "position": 2
                 },
                 {
-                  "body": "Problema cardíaco, já que 'cardíaco' é o adjetivo de origem erudita equivalente à locução adjetiva 'de coração', ambos indicando relação com o órgão cardíaco.",
-                  "is_correct": true,
-                  "position": 3
-                },
-                {
                   "body": "Problema cardiológico, termo que, apesar de próximo, designaria a especialidade médica dedicada ao coração, e não a qualidade de algo relativo ao próprio órgão descrita pela locução original.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "Problema torácico, termo que se refere de forma genérica a toda a região do tórax, e não especificamente ao coração, ampliando indevidamente o sentido da locução adjetiva original.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Problema cardíaco, já que 'cardíaco' é o adjetivo de origem erudita equivalente à locução adjetiva 'de coração', ambos indicando relação com o órgão cardíaco.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -798,28 +798,28 @@
               ],
               "options": [
                 {
-                  "body": "I, III e IV, apenas.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "I, II e IV, apenas.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "I e II, apenas.",
                   "is_correct": false,
-                  "position": 3
+                  "position": 2
                 },
                 {
                   "body": "I, II, III e IV.",
                   "is_correct": false,
-                  "position": 4
+                  "position": 3
                 },
                 {
                   "body": "II e III, apenas.",
                   "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -837,28 +837,28 @@
               ],
               "options": [
                 {
-                  "body": "A frase estaria de fato incorreta, mas a forma adequada seria 'camisa verde-oliva' e 'blusa azul-marinho' no singular, já que substantivos que indicam cor nunca admitiriam uso no plural em nenhum contexto.",
-                  "is_correct": false,
+                  "body": "Quando o segundo elemento do adjetivo composto de cor é um substantivo (oliva, marinho como nome próprio de tom), o composto permanece invariável, não flexionando nenhum dos elementos; por isso 'verde-oliva' e 'azul-marinho' corretamente não variam no plural.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "A sugestão estaria correta, pois toda cor composta por dois elementos deveria flexionar ambos no plural, tornando 'verdes-oliva' e 'azuis-marinho' as formas exigidas pela norma culta nessa situação. Essa afirmação desconsidera expressamente a exceção consagrada pela gramática normativa para compostos de cor cujo segundo elemento é um substantivo indicando o tom específico da cor mencionada.",
+                  "body": "A frase estaria de fato incorreta, mas a forma adequada seria 'camisa verde-oliva' e 'blusa azul-marinho' no singular, já que substantivos que indicam cor nunca admitiriam uso no plural em nenhum contexto.",
                   "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "Tanto 'verde-oliva' quanto 'azul-marinho' deveriam ser grafados sem hífen diante desse quadro, unindo-se em uma única palavra, o que tornaria desnecessária qualquer discussão sobre flexão de plural.",
+                  "body": "A sugestão estaria correta, pois toda cor composta por dois elementos deveria flexionar ambos no plural, tornando 'verdes-oliva' e 'azuis-marinho' as formas exigidas pela norma culta nessa situação. Essa afirmação desconsidera expressamente a exceção consagrada pela gramática normativa para compostos de cor cujo segundo elemento é um substantivo indicando o tom específico da cor mencionada.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "A forma correta seria flexionar apenas o primeiro elemento, resultando em 'verdes-oliva' e 'azuis-marinho', regra que se aplicaria a todo adjetivo composto de cor na língua portuguesa.",
+                  "body": "Tanto 'verde-oliva' quanto 'azul-marinho' deveriam ser grafados sem hífen diante desse quadro, unindo-se em uma única palavra, o que tornaria desnecessária qualquer discussão sobre flexão de plural.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Quando o segundo elemento do adjetivo composto de cor é um substantivo (oliva, marinho como nome próprio de tom), o composto permanece invariável, não flexionando nenhum dos elementos; por isso 'verde-oliva' e 'azul-marinho' corretamente não variam no plural.",
-                  "is_correct": true,
+                  "body": "A forma correta seria flexionar apenas o primeiro elemento, resultando em 'verdes-oliva' e 'azuis-marinho', regra que se aplicaria a todo adjetivo composto de cor na língua portuguesa.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -886,18 +886,18 @@
                   "position": 2
                 },
                 {
-                  "body": "Não haveria diferença real de sentido entre as duas frases, e a impressão do leitor decorreria apenas de uma ambiguidade estilística sem qualquer relação com a posição do adjetivo na oração. Essa leitura desconsidera que a alteração de sentido pela posição do adjetivo é fenômeno amplamente reconhecido pela gramática normativa da língua portuguesa em pares consagrados pelo uso corrente.",
-                  "is_correct": false,
+                  "body": "A posição do adjetivo antes ou depois do substantivo pode alterar seu sentido: antes, 'grande' tende a valor subjetivo (importante, ilustre); depois, tende a valor objetivo (de estatura física elevada), como ocorre nas duas frases citadas.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
-                  "body": "'Grande', antes do substantivo, indicaria sempre tamanho físico elevado, e depois do substantivo indicaria sempre importância ou prestígio, invertendo a relação real entre posição e sentido do adjetivo.",
+                  "body": "Não haveria diferença real de sentido entre as duas frases, e a impressão do leitor decorreria apenas de uma ambiguidade estilística sem qualquer relação com a posição do adjetivo na oração. Essa leitura desconsidera que a alteração de sentido pela posição do adjetivo é fenômeno amplamente reconhecido pela gramática normativa da língua portuguesa em pares consagrados pelo uso corrente.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "A posição do adjetivo antes ou depois do substantivo pode alterar seu sentido: antes, 'grande' tende a valor subjetivo (importante, ilustre); depois, tende a valor objetivo (de estatura física elevada), como ocorre nas duas frases citadas.",
-                  "is_correct": true,
+                  "body": "'Grande', antes do substantivo, indicaria sempre tamanho físico elevado, e depois do substantivo indicaria sempre importância ou prestígio, invertendo a relação real entre posição e sentido do adjetivo.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -930,13 +930,13 @@
                   "position": 3
                 },
                 {
-                  "body": "A diferença ocorreria por mero erro de digitação em uma das duas frases, já que a língua portuguesa exigiria sempre a mesma forma de particípio, independentemente do verbo auxiliar empregado na oração. Essa afirmação desconsidera que a distribuição entre as duas formas do particípio é regra consolidada da gramática normativa, prevista de modo sistemático para verbos que apresentam duplo particípio na língua portuguesa.",
-                  "is_correct": false,
+                  "body": "Verbos com duplo particípio usam a forma irregular (mais curta), como 'aceita', com os verbos 'ser'/'estar' em construções de voz passiva ou função adjetiva; e a forma regular, como 'aceitado', com os verbos 'ter'/'haver' em tempos compostos.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
-                  "body": "Verbos com duplo particípio usam a forma irregular (mais curta), como 'aceita', com os verbos 'ser'/'estar' em construções de voz passiva ou função adjetiva; e a forma regular, como 'aceitado', com os verbos 'ter'/'haver' em tempos compostos.",
-                  "is_correct": true,
+                  "body": "A diferença ocorreria por mero erro de digitação em uma das duas frases, já que a língua portuguesa exigiria sempre a mesma forma de particípio, independentemente do verbo auxiliar empregado na oração. Essa afirmação desconsidera que a distribuição entre as duas formas do particípio é regra consolidada da gramática normativa, prevista de modo sistemático para verbos que apresentam duplo particípio na língua portuguesa.",
+                  "is_correct": false,
                   "position": 5
                 }
               ]
@@ -959,13 +959,13 @@
                   "position": 1
                 },
                 {
-                  "body": "Em adjetivos compostos formados por elementos de origem erudita reduzida (como 'luso-', 'greco-', 'ítalo-'), o primeiro elemento é invariável por convenção morfológica própria desses compostos, flexionando-se apenas o último elemento, que concorda normalmente com o substantivo.",
-                  "is_correct": true,
+                  "body": "A ausência de flexão no primeiro elemento ocorreria apenas em textos diplomáticos e jurídicos, por convenção de estilo formal específica desse gênero textual, e não por regra gramatical geral da língua.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "A ausência de flexão no primeiro elemento ocorreria apenas em textos diplomáticos e jurídicos, por convenção de estilo formal específica desse gênero textual, e não por regra gramatical geral da língua.",
-                  "is_correct": false,
+                  "body": "Em adjetivos compostos formados por elementos de origem erudita reduzida (como 'luso-', 'greco-', 'ítalo-'), o primeiro elemento é invariável por convenção morfológica própria desses compostos, flexionando-se apenas o último elemento, que concorda normalmente com o substantivo.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -1003,13 +1003,13 @@
                   "position": 2
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "I, II, III e IV.",
-                  "is_correct": false,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -1081,17 +1081,495 @@
                   "position": 2
                 },
                 {
-                  "body": "A troca inverteria a regra do duplo particípio: a forma irregular 'entregue' deve acompanhar 'ser'/'estar' (voz passiva, como em 'foram entregues'), e a forma regular 'entregado' deve acompanhar 'ter'/'haver' (tempos compostos, como em 'tinha entregado'); trocar as formas viola essa distribuição.",
-                  "is_correct": true,
+                  "body": "Ambas as formas seriam intercambiáveis em qualquer contexto na norma culta atual, não havendo distinção real entre 'entregue' e 'entregado' quanto ao verbo auxiliar que as acompanha na oração. Essa afirmação desconsidera que a distinção entre as duas formas do particípio é regra consolidada e amplamente registrada pelos manuais de gramática normativa consultados por revisores e editores de texto.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Ambas as formas seriam intercambiáveis em qualquer contexto na norma culta atual, não havendo distinção real entre 'entregue' e 'entregado' quanto ao verbo auxiliar que as acompanha na oração. Essa afirmação desconsidera que a distinção entre as duas formas do particípio é regra consolidada e amplamente registrada pelos manuais de gramática normativa consultados por revisores e editores de texto.",
-                  "is_correct": false,
+                  "body": "A troca inverteria a regra do duplo particípio: a forma irregular 'entregue' deve acompanhar 'ser'/'estar' (voz passiva, como em 'foram entregues'), e a forma regular 'entregado' deve acompanhar 'ter'/'haver' (tempos compostos, como em 'tinha entregado'); trocar as formas viola essa distribuição.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
                   "body": "A troca estaria correta apenas na segunda ocorrência, já que 'tinha entregue' seria a forma preferida pela norma culta em tempos compostos formados com o verbo auxiliar 'ter' em qualquer contexto.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aula — Alfabeto e Ordem Alfabética",
+          "position": 3,
+          "content_markdown": "# Alfabeto e Ordem Alfabética\n\n## 1. O alfabeto da língua portuguesa\n\nDesde o Acordo Ortográfico vigente desde 2016 no Brasil, o alfabeto da língua portuguesa tem **26 letras**: a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, u, v, w, x, y, z. As letras **k, w e y** — antes consideradas fora do alfabeto regular, usadas apenas em siglas, símbolos e palavras estrangeiras — passaram a integrar oficialmente o alfabeto, sendo usadas normalmente em nomes próprios estrangeiros e seus derivados, símbolos de unidades de medida (km, W, kg) e palavras adotadas de outras línguas (byte, watt, playboy).\n\n## 2. Critério de ordenação alfabética\n\nA ordem alfabética segue a sequência das 26 letras do alfabeto. Para ordenar palavras, compara-se letra a letra, da esquerda para a direita, até encontrar a primeira diferença: \"amora\" vem antes de \"amoroso\" porque, até a quinta letra, são iguais, e a palavra mais curta antecede a mais longa quando uma é prefixo da outra. \"Banana\" vem antes de \"banco\" porque, na quarta letra, \"a\" antecede \"c\" alfabeticamente.\n\n## 3. Tratamento de acentos, cedilha e hífen na ordenação\n\nPara fins de ordenação alfabética (dicionários, listas telefônicas, índices remissivos), **acentos gráficos e o til não alteram a posição da letra na ordem alfabética**: \"acento\" e \"âmbito\" são ordenados como se as vogais não tivessem o sinal gráfico, considerando apenas a letra-base (a, e, i, o, u). A **cedilha** também não altera a posição do \"c\": \"ça\" é ordenado como \"ca\" seguido de til fonético, entre \"c\" e \"d\" apenas pela posição da própria letra c. O **hífen**, em palavras compostas, normalmente é ignorado na ordenação de dicionários e listas, comparando-se as letras como se estivessem justapostas, embora algumas obras de referência adotem convenções próprias e as declarem em nota introdutória.\n\n## 4. Dígrafos e a ordenação\n\nDígrafos são grupos de duas letras que representam um único fonema: \"ch\" (chave), \"lh\" (filho), \"nh\" (ninho), \"rr\" (carro), \"ss\" (passo), \"qu\" (queijo), \"gu\" (guerra). Para fins de ordenação alfabética, cada letra do dígrafo é tratada isoladamente, na sua posição normal no alfabeto — não existe uma \"letra ch\" ou \"letra lh\" com posição própria, diferente do que ocorre em outras línguas (como o espanhol antigo, que tratava \"ch\" e \"ll\" como letras únicas até reforma de 1994). Assim, \"chuva\" é ordenada pela letra \"c\", entre palavras iniciadas por \"c\".\n\n## 5. Maiúsculas e minúsculas na ordenação\n\nPara fins de ordenação alfabética em listas, dicionários e índices, a distinção entre maiúsculas e minúsculas normalmente não altera a posição da palavra: \"São Paulo\" e \"são\" seriam ordenados pela mesma sequência de letras-base, ignorando a diferença de caixa, salvo convenção contrária explicitada pela obra de referência (comum em ordenação computacional ASCII, que trata maiúsculas e minúsculas de forma diferente por padrão, mas que não é o critério da ordenação alfabética tradicional usada em dicionários impressos).\n\n## 6. Numerais e símbolos\n\nListas alfabéticas que incluem itens iniciados por números ou símbolos costumam posicionar esses itens antes das letras do alfabeto ou seguir convenção própria explicitada na introdução da obra (por exemplo, tratando o numeral por extenso: \"1900\" pode ser ordenado como se fosse \"mil e novecentos\", dependendo do critério adotado). Não existe uma regra única e universal para esse caso; o candidato deve seguir o critério indicado no enunciado da questão, quando houver.\n\n## 7. Ordenação de nomes próprios (sobrenomes)\n\nEm listas de nomes de pessoas (agendas, catálogos, listas de aprovados em concursos), o critério mais comum é ordenar pelo **primeiro nome completo**, letra a letra, sem reorganizar pelo sobrenome — diferente do costume de países de língua inglesa, que costumam ordenar pelo sobrenome (last name first). Quando o enunciado da questão especifica ordenação \"pelo sobrenome\" ou \"pelo primeiro nome\", deve-se seguir exatamente o critério indicado.\n\n## 8. Aplicação prática: organização de listas e índices\n\nOrdenar uma lista de palavras corretamente exige comparar posição a posição: primeiro a primeira letra de cada palavra; em caso de empate, a segunda letra; e assim sucessivamente, até a diferença aparecer ou uma das palavras terminar (caso em que a mais curta vem primeiro, se for prefixo da mais longa). Esse critério é a base de provas que pedem para reorganizar listas de palavras, identificar a posição de uma palavra em uma lista já ordenada, ou apontar erros em uma lista supostamente alfabética.\n\n## 9. Armadilhas de prova\n\n- Achar que \"ch\", \"lh\", \"nh\" formam uma letra própria com posição especial no alfabeto — não formam; cada letra do dígrafo conta isoladamente.\n- Esquecer que k, w e y integram oficialmente o alfabeto desde o acordo vigente, usados em nomes próprios, símbolos e estrangeirismos.\n- Ordenar considerando o acento como se alterasse a posição da letra — não altera; \"álibi\" é ordenada pela letra \"a\" comum.\n- Confundir ordenação alfabética tradicional (que ignora caixa alta/baixa) com ordenação computacional ASCII (que diferencia maiúsculas de minúsculas por padrão de codificação).\n- Esquecer a regra do prefixo: quando uma palavra é o início exato de outra (\"mar\" e \"mares\"), a mais curta vem primeiro na ordem alfabética.\n\n## 10. Referências\n\n- Academia Brasileira de Letras. Vocabulário Ortográfico da Língua Portuguesa (VOLP), 6ª edição.\n- Decreto nº 6.583, de 29 de setembro de 2008 — Acordo Ortográfico da Língua Portuguesa, vigente no Brasil desde 1º de janeiro de 2016 (inclusão de k, w, y no alfabeto).\n- Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+          "topic_keys": [
+            "lp-03"
+          ],
+          "questions": [
+            {
+              "statement": "Um bibliotecário organiza fichas de catalogação e precisa confirmar quantas letras compõem oficialmente o alfabeto da língua portuguesa desde o Acordo Ortográfico vigente no Brasil, e se as letras k, w e y fazem parte dessa contagem oficial. Qual alternativa apresenta a informação correta?",
+              "explanation": "O alfabeto da língua portuguesa tem 26 letras desde o acordo ortográfico vigente desde 2016, que incluiu oficialmente k, w e y, usadas em nomes próprios estrangeiros, símbolos de unidades de medida (km, kg, W) e palavras estrangeiras adotadas pela língua (byte, watt).\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-03"
+              ],
+              "options": [
+                {
+                  "body": "O alfabeto tem 26 letras, incluindo k, w e y, que passaram a integrar oficialmente o alfabeto desde o acordo ortográfico vigente, usadas em nomes próprios estrangeiros, símbolos de unidades de medida e palavras adotadas de outras línguas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "O alfabeto tem 26 letras, mas k, w e y só podem ser usadas em siglas de instituições públicas, sendo seu uso vedado em nomes próprios, símbolos de medida ou palavras estrangeiras adotadas pela língua.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O alfabeto tem 26 letras, mas k, w e y seriam usadas apenas em outros países de língua portuguesa, como Portugal e Angola, nunca em textos produzidos e publicados no Brasil.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O alfabeto tem apenas 23 letras, e k, w e y continuam fora da contagem oficial, sendo usadas apenas informalmente em anotações pessoais e nunca em documentos ou publicações formais no Brasil.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O alfabeto tem 29 letras, contando separadamente os dígrafos 'ch', 'lh' e 'nh' como letras próprias, seguindo convenção adotada pela língua portuguesa desde o acordo ortográfico vigente.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Ao organizar uma lista de sobrenomes em ordem alfabética, um funcionário encontra as palavras 'Chaves', 'Cardoso' e 'Cunha' e precisa decidir a ordem correta de aparição na lista. Considerando que todas começam pela letra 'C', qual critério determina a posição correta dessas três palavras?",
+              "explanation": "Quando palavras começam pela mesma letra, compara-se a próxima posição: em 'Cardoso', 'Chaves' e 'Cunha', a segunda letra é a, h e u, respectivamente. Como a < h < u na ordem alfabética, a sequência correta é Cardoso, Chaves, Cunha — o dígrafo 'ch' não forma letra própria, contando apenas pela posição do 'c' e, na comparação seguinte, do 'h'.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-03"
+              ],
+              "options": [
+                {
+                  "body": "A ordem correta seria Cunha, Cardoso, Chaves, comparando a segunda letra de cada palavra em ordem decrescente, do final do alfabeto para o início, e não em ordem crescente como usualmente se aplica.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A ordem deveria seguir o número de letras de cada palavra, da mais curta para a mais longa, resultando em Cunha, Chaves, Cardoso, já que o critério alfabético dependeria do tamanho total da palavra.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Como todas começam pela mesma letra, a ordem alfabética não poderia ser determinada por esse critério, sendo necessário recorrer à ordem de importância histórica ou social de cada sobrenome apresentado.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Compara-se letra a letra a partir da segunda posição: 'Cardoso' (a) vem antes de 'Chaves' (h) e 'Cunha' (u), pois 'a' antecede 'h' e 'u' na ordem alfabética; a ordem correta é Cardoso, Chaves, Cunha.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "Como o dígrafo 'ch' de 'Chaves' formaria uma letra própria posicionada logo após o 'c' simples no alfabeto da língua portuguesa, a ordem correta seria Chaves, Cardoso, Cunha, com o dígrafo prevalecendo.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um índice remissivo de um livro, as palavras 'ambito', 'âmbito' e 'ambulância' precisam ser posicionadas em ordem alfabética. Um estagiário sugere que a palavra com acento circunflexo deveria vir em posição diferente das demais, por conta do sinal gráfico sobre a vogal. Por que essa sugestão está incorreta?",
+              "explanation": "Acentos gráficos e o til não alteram a posição da letra na ordenação alfabética: 'âmbito' é ordenada como 'ambito', considerando apenas a letra-base (a, e, i, o, u), independentemente do sinal gráfico presente sobre a vogal.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-03"
+              ],
+              "options": [
+                {
+                  "body": "A ordenação alfabética de palavras acentuadas dependeria do contexto semântico de cada palavra, e não de um critério gráfico fixo aplicável a qualquer texto ou lista organizada alfabeticamente.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Para fins de ordenação alfabética, acentos gráficos não alteram a posição da letra: 'âmbito' é ordenada como se fosse 'ambito', considerando apenas a letra-base, sem relação com a presença ou ausência do acento.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "Palavras acentuadas nunca deveriam ser incluídas em listas organizadas em ordem alfabética, sendo necessário criar uma seção separada específica para esse tipo de palavra em qualquer índice remissivo.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A sugestão estaria parcialmente correta apenas para o acento circunflexo, que ocuparia posição alfabética diferenciada, ao contrário do acento agudo, que seguiria a regra de ignorar o sinal gráfico na ordenação.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A sugestão estaria correta, pois toda vogal acentuada ocuparia posição alfabética posterior à mesma vogal sem acento, sendo esse o critério padrão adotado por dicionários e índices remissivos em língua portuguesa.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Uma professora pede aos alunos que ordenem alfabeticamente as palavras 'mar', 'mares' e 'maresia', todas iniciadas pela mesma sequência de letras 'mar'. Um aluno afirma que, como as três palavras compartilham as mesmas três primeiras letras, seria impossível determinar a ordem correta. Por que essa afirmação está incorreta?",
+              "explanation": "A regra do prefixo determina que, quando uma palavra é o início exato de outra, a mais curta antecede a mais longa: mar, mares e maresia formam uma cadeia de prefixos, e a ordem correta segue do menor para o maior número de letras.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-03"
+              ],
+              "options": [
+                {
+                  "body": "Como as três palavras têm a mesma raiz, elas deveriam ser tratadas como uma única entrada no índice, sem necessidade de estabelecer qualquer ordem interna entre suas formas derivadas apresentadas na lista.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A afirmação estaria correta, pois a ordenação alfabética não teria como comparar palavras que compartilham a mesma sequência inicial de letras, exigindo critério alternativo baseado no significado de cada palavra.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A ordem correta seria maresia, mares, mar, do maior para o menor número de letras, já que palavras mais longas teriam prioridade sobre palavras mais curtas na ordenação alfabética tradicional.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A ordem deveria ser determinada pela frequência de uso de cada palavra na língua portuguesa contemporânea, e não por um critério estritamente alfabético baseado na sequência de letras que compõem cada termo.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Quando uma palavra é o início exato de outra, a mais curta vem primeiro na ordem alfabética; por isso a sequência correta é mar, mares, maresia, já que cada uma é prefixo da seguinte.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre o alfabeto e a ordenação alfabética na língua portuguesa, analise as proposições.\n\nI. O alfabeto tem 26 letras desde o acordo ortográfico vigente, incluindo k, w e y.\nII. Dígrafos como 'ch', 'lh' e 'nh' formam letras próprias, com posição especial no alfabeto, diferente das letras que os compõem isoladamente.\nIII. Para fins de ordenação, acentos gráficos e til não alteram a posição da letra-base na sequência alfabética.\nIV. Quando uma palavra é prefixo de outra, a mais curta vem primeiro na ordem alfabética.\n\nAssinale a combinação correta.",
+              "explanation": "O alfabeto tem 26 letras incluindo k, w, y; dígrafos não formam letras próprias, cada letra conta isoladamente na ordenação; acentos e til não alteram a posição da letra-base; palavra prefixo de outra vem primeiro na ordem alfabética.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-03"
+              ],
+              "options": [
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um editor organiza um glossário técnico e encontra as palavras 'guerra', 'quilo' e 'queijo', todas iniciadas por dígrafos formados com a letra 'u' muda (gu, qu). Um assistente sugere tratar 'gu' e 'qu' como letras próprias e posicioná-las após a letra 'g' e a letra 'q' simples, respectivamente, criando uma seção separada. Por que essa sugestão está incorreta?",
+              "explanation": "Dígrafos, incluindo 'gu' e 'qu' com u mudo, não formam letras próprias no alfabeto português. Para ordenação, cada letra conta isoladamente: 'guerra' é ordenada pela letra 'g', junto com as demais palavras iniciadas por essa letra, e 'quilo'/'queijo' pela letra 'q'.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-03"
+              ],
+              "options": [
+                {
+                  "body": "Nenhuma das duas palavras poderia ser incluída em um glossário organizado alfabeticamente, sendo necessário adotar critério temático de agrupamento por área de conhecimento, e não por ordem de letras.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A sugestão estaria parcialmente correta apenas para 'qu', que teria posição especial reconhecida pela norma culta, diferente de 'gu', que seguiria a regra padrão de ordenação letra por letra.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Dígrafos como 'gu' e 'qu' não formam letras próprias com posição especial no alfabeto; para fins de ordenação, cada letra do dígrafo é tratada isoladamente, de modo que 'guerra' é ordenada pela letra 'g' e 'quilo'/'queijo' pela letra 'q', junto com as demais palavras iniciadas por essas letras.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "A sugestão estaria correta, pois o alfabeto da língua portuguesa reconheceria oficialmente 'gu' e 'qu' como letras compostas próprias, com posição fixa e específica logo após as letras simples correspondentes.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A ordenação correta exigiria separar completamente 'guerra' das demais palavras iniciadas por 'g', criando uma seção exclusiva para palavras com dígrafo, isolada do restante do glossário organizado alfabeticamente.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Uma lista telefônica organizada alfabeticamente apresenta as entradas 'São Paulo Transportes', 'sao paulo turismo' e 'São Pedro Hotel', misturando maiúsculas e minúsculas de forma inconsistente. Um revisor pergunta se essa inconsistência de caixa afeta a ordenação alfabética tradicional adotada em dicionários e listas impressas. Qual é a resposta correta?",
+              "explanation": "Para ordenação alfabética tradicional (dicionários, listas impressas, índices), a distinção entre maiúsculas e minúsculas normalmente não altera a posição da palavra, que é ordenada pela sequência de letras-base — diferente da ordenação computacional ASCII, que por padrão diferencia caixa alta de caixa baixa.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-03"
+              ],
+              "options": [
+                {
+                  "body": "Não afeta: para fins de ordenação alfabética tradicional, a distinção entre maiúsculas e minúsculas normalmente não altera a posição da palavra, que é ordenada pela sequência de letras-base, independentemente da caixa utilizada na grafia.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "Afeta significativamente, pois toda palavra grafada em maiúsculas deveria ocupar posição alfabética anterior à mesma palavra grafada em minúsculas, segundo o critério tradicional adotado por dicionários impressos em língua portuguesa. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A ordenação alfabética tradicional seria impossível de aplicar em listas com grafia inconsistente de maiúsculas e minúsculas, exigindo padronização prévia de toda a lista antes de qualquer tentativa de ordenação.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Afeta apenas em sistemas de ordenação computacional, e a resposta correta seria que listas telefônicas impressas seguem exatamente o mesmo critério ASCII usado por sistemas de computador, diferenciando maiúsculas de minúsculas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Afeta apenas quando a palavra é um nome próprio, caso em que a maiúscula inicial obrigatoriamente deslocaria a entrada para uma seção separada, distinta das palavras comuns grafadas em minúsculas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma prova de concurso, pede-se que o candidato ordene alfabeticamente as palavras 'chave', 'cinza' e 'churrasco'. Um candidato responde 'churrasco, chave, cinza', afirmando que todas as palavras com dígrafo 'ch' deveriam vir antes das palavras com 'c' seguido de vogal simples. Por que essa resposta está incorreta?",
+              "explanation": "O dígrafo 'ch' não tem posição privilegiada: compara-se letra a letra. Chave e churrasco têm 'h' na segunda posição (empate), exigindo comparar a terceira letra (a < u); cinza tem 'i' na segunda posição, comparado com 'h'. Como h < i, a ordem correta é chave, churrasco, cinza.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-03"
+              ],
+              "options": [
+                {
+                  "body": "Como as três palavras começam pela letra 'c', seria impossível estabelecer qualquer ordem alfabética entre elas, sendo necessário recorrer a critério alfabético inverso, do fim do alfabeto para o início.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O dígrafo 'ch' não tem posição privilegiada no alfabeto; a comparação deve seguir letra a letra a partir da segunda posição de cada palavra: 'chave' (h) e 'churrasco' (h) têm a mesma segunda letra, exigindo comparação da terceira letra (a e u, respectivamente), enquanto 'cinza' (i) é comparada diretamente com o 'h' das outras duas, resultando em chave, churrasco, cinza.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "A resposta estaria correta, pois o dígrafo 'ch' formaria um grupo consonantal com prioridade alfabética sobre qualquer outra combinação de 'c' seguido de vogal, segundo convenção reconhecida pela norma culta vigente. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A ordem correta seria cinza, chave, churrasco, pois a letra 'i' de 'cinza' viria sempre antes de qualquer dígrafo iniciado por 'c', independentemente da segunda letra das demais palavras comparadas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A ordem correta seria churrasco, cinza, chave, comparando apenas o número total de letras de cada palavra, da mais longa para a mais curta, e não a sequência de letras que compõem cada termo.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre a ordenação alfabética de palavras com dígrafos e cedilha, analise as proposições.\n\nI. 'Chuva' é ordenada pela posição da letra 'c' no alfabeto, entre palavras iniciadas por essa letra, sem tratamento especial para o dígrafo.\nII. A cedilha em palavras como 'moça' altera a posição alfabética do 'ç', deslocando-o para depois da letra 'd' no alfabeto.\nIII. 'Filho' é ordenada considerando as letras 'f', 'i', 'l', 'h', 'o' isoladamente, sem tratamento especial para o dígrafo 'lh'.\nIV. Dígrafos como 'rr' e 'ss', em palavras como 'carro' e 'passo', são tratados letra a letra na ordenação, sem posição própria no alfabeto.\n\nAssinale a combinação correta.",
+              "explanation": "Chuva é ordenada pela letra c; a cedilha não altera a posição do c na ordenação alfabética (não desloca para depois de d); filho é ordenada letra a letra sem tratamento especial para lh; rr e ss também são tratados letra a letra, sem posição própria no alfabeto.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-03"
+              ],
+              "options": [
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um dicionário apresenta a sequência 'amora', 'amoroso' e 'amortecedor' em ordem alfabética. Um estudante contesta a posição de 'amortecedor', afirmando que ele deveria vir antes de 'amoroso' porque, segundo sua análise, a letra 't' de 'amortecedor' viria antes da letra 's' de 'amoroso' em algum ponto da comparação. Qual é o erro no raciocínio do estudante?",
+              "explanation": "A comparação alfabética exige posição a posição, começando do início de cada palavra. Amora, amoroso e amortecedor compartilham 'amor'; na quinta posição, amoroso tem 'o' (igual à continuação natural após 'amor') e amortecedor tem 't'. Como o < t, amoroso vem antes de amortecedor, e amora (mais curta, prefixo de ambas) vem antes de todas.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-03"
+              ],
+              "options": [
+                {
+                  "body": "O erro está em não comparar posição a posição desde o início: 'amora' é prefixo de ambas as outras palavras e vem primeiro; na quinta posição, 'amoroso' tem 'o' e 'amortecedor' tem 't', e como o < t na ordem alfabética, 'amoroso' vem antes de 'amortecedor', não depois.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "O erro estaria em considerar 'amora' como parte da comparação, já que a ordenação alfabética consideraria apenas pares de palavras por vez, nunca grupos de três ou mais termos simultaneamente organizados em uma mesma sequência de índice ou dicionário.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O estudante estaria correto, e a ordem adequada seria amora, amortecedor, amoroso, já que a letra 't' de 'amortecedor' realmente anteciparia sua posição em relação a 'amoroso' na comparação alfabética completa das duas palavras, invertendo a relação correta entre os elementos comparados. Essa leitura desconsidera o método correto de comparação letra a letra.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O erro estaria em comparar palavras de tamanhos diferentes, sendo impossível estabelecer ordem alfabética entre 'amoroso' e 'amortecedor' por terem número distinto de letras em sua composição total, o que contraria o próprio critério de comparação posição a posição que fundamenta a ordenação alfabética. Essa leitura ignora que palavras de tamanhos diferentes são comparadas normalmente, posição a posição, até a primeira divergência.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O erro estaria em usar o critério de letras, quando a ordenação correta desse tipo de lista deveria seguir o número de sílabas de cada palavra, do menor para o maior número de sílabas identificadas em cada um dos três termos comparados.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Uma editora prepara um índice remissivo bilíngue e decide manter o critério de ordenação alfabética tradicional da língua portuguesa mesmo para entradas com nomes próprios estrangeiros grafados com k, w e y, como 'Kant', 'Wagner' e 'Yasmin'. Um revisor questiona se essas letras deveriam ser tratadas separadamente, fora da sequência alfabética regular. Qual é a resposta tecnicamente correta?",
+              "explanation": "Desde a inclusão oficial de k, w e y no alfabeto português pelo acordo ortográfico vigente desde 2016, essas letras têm posição própria e definida na sequência alfabética regular (k entre j e l; w entre v e x; y entre x e z), sendo ordenadas normalmente, sem necessidade de tratamento separado.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-03"
+              ],
+              "options": [
+                {
+                  "body": "Deveriam ser tratadas separadamente, pois embora k, w e y integrem o alfabeto, sua posição alfabética permaneceria indefinida pela norma vigente, exigindo convenção própria e arbitrária de cada editora para cada publicação.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Deveriam ser tratadas separadamente apenas em publicações de uso escolar, sendo permitida a integração dessas letras à sequência regular apenas em obras de referência acadêmica ou técnica destinadas a público especializado.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Não deveriam constar do índice de forma alguma, já que nomes próprios estrangeiros grafados com k, w e y não seriam reconhecidos pela ortografia oficial da língua portuguesa vigente desde o acordo de 2008.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Não devem ser tratadas separadamente: desde a inclusão oficial de k, w e y no alfabeto da língua portuguesa pelo acordo ortográfico vigente, essas letras ocupam posição própria na sequência alfabética regular (entre j-l, v-x e x-z, respectivamente), sendo ordenadas normalmente junto às demais entradas do índice.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "Deveriam ser tratadas separadamente, já que k, w e y, mesmo fazendo parte do alfabeto oficial desde o acordo ortográfico vigente, permaneceriam reservadas exclusivamente a apêndices específicos para nomes de origem estrangeira em qualquer publicação. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre casos avançados de ordenação alfabética, analise as proposições.\n\nI. Em uma lista de nomes de pessoas, quando o enunciado não especifica o critério, a convenção mais comum em português é ordenar pelo primeiro nome completo, e não pelo sobrenome, diferente do costume predominante em países de língua inglesa.\nII. A regra do prefixo (palavra mais curta antes da mais longa, quando uma é início da outra) só se aplica a substantivos, nunca a verbos ou outras classes gramaticais.\nIII. Itens de uma lista iniciados por números ou símbolos não têm regra única e universal de ordenação, devendo seguir o critério indicado na introdução da obra ou no enunciado da questão.\nIV. Quando duas palavras diferem apenas pela presença de acento gráfico em uma delas, a ordenação alfabética tradicional as trata como equivalentes na posição da letra acentuada.\n\nAssinale a combinação correta.",
+              "explanation": "Em português, a convenção comum ordena pelo primeiro nome completo; a regra do prefixo aplica-se a qualquer palavra, não só substantivos; números/símbolos não têm regra universal, seguindo critério da obra; acento gráfico não altera a posição da letra-base na ordenação tradicional.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-03"
+              ],
+              "options": [
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II e IV, apenas.",
                   "is_correct": false,
                   "position": 5
                 }
