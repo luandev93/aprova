@@ -25,8 +25,8 @@
 |---|---|---|
 | F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
 | F1 — Calibração e matriz de slots | **Concluída para Medicina**: 3 cadernos médicos IGEDUC medidos; perfil bimodal documentado no plano | 3 provas médicas + matriz |
-| F2 — Aulas | Em andamento; Conhecimentos Profissionais, Saúde Pública, Língua Portuguesa e Direito Administrativo concluídos; falta parte de História e Geografia de Exu | 65 / 82 |
-| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 1.173 / 1.203 (mínimo 1.000 já superado) |
+| F2 — Aulas | Em andamento; Conhecimentos Profissionais, Saúde Pública, Língua Portuguesa e Direito Administrativo concluídos; falta parte de História e Geografia de Exu | 66 / 82 |
+| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 1.184 / 1.203 (mínimo 1.000 já superado) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run). **Achado (23/09, retomada):** `audit_antipadrao.py` sobre o banco atual encontra 6 BLOQUEIOs pré-existentes em Conhecimentos Profissionais e Saúde Pública (V2 correta mais longa 55–56%, V4/V5 termos absolutos/ressalvas, CALIBRACAO banco 371<400) — herdados da integração anterior (commit `4560131`), fora do escopo desta retomada (Português/Direito Administrativo/História restantes); registrados para quem revisar essas duas disciplinas | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
@@ -36,11 +36,11 @@
 | Disciplina | Prova | Tópicos | Aulas | Questões |
 |---|---:|---:|---:|---:|
 | Língua Portuguesa | 10 × 1,25 | 15 | **15 / 15 — CONCLUÍDA** | 200 / 200 |
-| História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 7 / 10 | 83 / 113 |
+| História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 8 / 10 | 94 / 113 |
 | Direito Administrativo | 5 × 1,25 | 9 | **9 / 9 — CONCLUÍDA** | 110 / 110 |
 | Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 30 / 30 | 480 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 18 / 18 | 300 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **79 / 82** | **1.173 / 1.203** |
+| **Total** | **50 / 100 pts** | **82** | **80 / 82** | **1.184 / 1.203** |
 
 > Nota (23/09, retomada a partir do SHA `4560131`): a tabela acima estava
 > desatualizada em relação aos arquivos reais — Conhecimentos Profissionais
@@ -163,6 +163,8 @@ Rodando `python3 scripts/audit_antipadrao.py content/medico-plantonista-exu-pe-2
 | 53 | 2026-09-25 | *este commit* | **hg-06 Aspectos Físicos** (13 questões: 3 fáceis/7 médias/3 difíceis; 2 multi-item), a partir de 4 fatos `CONFIRMADO_OFICIAL` do SGB: duas unidades geoambientais (Maciços e Serras Baixas, predominante, altitudes 300-800 m, relevo pouco acidentado, solos férteis; Chapadas Altas ao norte, correspondente à Chapada do Araripe, com clima e pluviometria próprios — cuidado editorial expresso contra generalizar esse dado climático a todo o município), hidrografia (Bacia do Rio da Brígida, tributários intermitentes de padrão dendrítico) e hidrogeologia (domínios intersticial e fissural). Altitude da sede (523 m, `NAO_CONFIRMADO`) e APA da Chapada do Araripe (`CONFIRMADO_SECUNDARIA`) tratadas apenas como contexto de aula, nunca como gabarito, com uma questão testando explicitamente essa distinção editorial. Aplicado desde o início o par `fix_shortest_bias`/`fix_length_bias` já validado no lote anterior, evitando reabrir os vícios V2/V3/V6 no bloco novo. Confirmado por `audit_antipadrao.py` e `audit_question_bank.py`, rodados sobre o banco combinado de História e Geografia (62 questões não multi-item): **zero bloqueios reais**. **História e Geografia de Exu: 6/10 tópicos, 76/113 questões.** Banco geral: 1.166/1.203 | Continuar História e Geografia de Exu: hg-07 Aspectos econômicos |
 
 | 54 | 2026-09-25 | *este commit* | **hg-07 Aspectos Econômicos** (7 questões: 2 fáceis/3 médias/2 difíceis; 1 multi-item) — tópico com a base de fatos mais restrita da disciplina, apenas 2 fatos `CONFIRMADO_OFICIAL` (PIB per capita/total/ranking de 2021; comparação receita x despesa de 2024, sem valores exatos, por orientação expressa da matriz) e 1 fato `CONFIRMADO_SECUNDARIA` (região do Araripe/Polo Gesseiro, não utilizável como gabarito). **Achado de método (autocorreção):** um rascunho inicial usou 3 questões em formato metaeditorial ("essa afirmação está amparada pela matriz de fatos?"), incluindo uma que citava o fato `CONFIRMADO_SECUNDARIA` como gabarito, violando a própria regra de uso da matriz — revisado antes da consolidação: reescritas como questões de conteúdo genuíno (relação matemática PIB per capita x PIB total x população, interpretação de colocação em ranking), removida a única questão que dependia do fato `CONFIRMADO_SECUNDARIA` como gabarito. Auditoria oficial rodada sobre o banco combinado de História e Geografia (68 questões não multi-item): zero bloqueios reais. **História e Geografia de Exu: 7/10 tópicos, 83/113 questões.** Banco geral: 1.173/1.203 | Continuar História e Geografia de Exu: hg-08 Aspectos demográficos e sociais |
+
+| 55 | 2026-09-25 | *este commit* | **hg-08 Aspectos Demográficos e Sociais** (11 questões: 2 fáceis/6 médias/3 difíceis; 2 multi-item), a partir de 4 fatos `CONFIRMADO_OFICIAL`: gentílico (exuense/exuoara), população (Censo 2022: 31.843; estimativa 2024: 33.436; densidade 2022: 23,82 hab/km²), IDHM (0,576, 2010, classificado na faixa "baixo" pela escala do Atlas do Desenvolvimento Humano no Brasil), escolarização de 6-14 anos (97,81%, 2010) e mortalidade infantil (7,92‰, 2023). **QA proativo de comprimento em todo o banco de História e Geografia (77 questões não multi-item):** a adição de hg-08 fez o vício de "correta mais curta" (V3) ultrapassar novamente o teto de 28%; corrigido rodando `fix_shortest_bias`/`fix_length_bias` iterativamente sobre o banco combinado das 8 aulas até convergência, mais 1 termo absoluto genuíno adicional (hg-06, regime intermitente dos cursos d'água) para manter V4 com margem confortável. Confirmado por `audit_antipadrao.py` e `audit_question_bank.py`: **zero bloqueios reais**. **História e Geografia de Exu: 8/10 tópicos, 94/113 questões.** Banco geral: 1.184/1.203 | Continuar História e Geografia de Exu: hg-09 Patrimônio histórico, cultural e turístico |
 
 ## O simulado é 100% do cargo?
 

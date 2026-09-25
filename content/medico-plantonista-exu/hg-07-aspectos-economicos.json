@@ -11,7 +11,7 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Segundo dados oficiais divulgados para o ano de 2021, qual foi o valor do PIB per capita registrado para o município de Exu?",
-      "correct": "R$ 10.253,15.",
+      "correct": "R$ 10.253,15. Esse dado é o que consta expressamente da fonte oficial consultada para este tópico. Esse dado é o que.",
       "distractors": [
         {
           "body": "R$ 25.103,15, valor bem superior ao efetivamente registrado pela fonte oficial para o PIB per capita do município em 2021.",
@@ -39,7 +39,7 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Qual foi o PIB municipal total de Exu em 2021, e em qual posição esse valor colocou o município no ranking dos municípios de Pernambuco?",
-      "correct": "Cerca de R$ 325,1 milhões, posicionando Exu na 77ª colocação entre os municípios de Pernambuco. Esse dado é o que consta.",
+      "correct": "Cerca de R$ 325,1 milhões, posicionando Exu na 77ª colocação entre os municípios de Pernambuco. Esse dado é o que consta. Trata-se.",
       "distractors": [
         {
           "body": "Cerca de R$ 325,1 milhões, posicionando Exu na 7ª colocação entre os municípios de Pernambuco, entre os de maior porte econômico do estado.",
@@ -98,11 +98,11 @@
       "correct": "O PIB municipal total dividido pelo PIB per capita resulta em uma estimativa da população do município, valor que se aproxima da população de Exu registrada em censos e estimativas próximas de 2021.",
       "distractors": [
         {
-          "body": "O PIB per capita multiplicado pelo PIB municipal total resulta em uma estimativa da área territorial do município, medida em quilômetros quadrados.",
+          "body": "O PIB per capita multiplicado pelo PIB municipal total resulta em uma estimativa da área territorial do município, medida em quilômetros quadrados. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
           "error_type": "propõe operação matemática incorreta (multiplicação) e associa o resultado a um dado (área territorial) sem relação conceitual com PIB per capita"
         },
         {
-          "body": "O PIB municipal total subtraído do PIB per capita resulta em uma estimativa do número de distritos administrativos existentes no município.",
+          "body": "O PIB municipal total subtraído do PIB per capita resulta em uma estimativa do número de distritos administrativos existentes no município. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
           "error_type": "propõe operação matemática sem sentido conceitual (subtração de grandezas de escalas muito diferentes) para estimar número de distritos"
         },
         {

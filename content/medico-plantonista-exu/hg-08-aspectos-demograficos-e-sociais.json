@@ -1,0 +1,317 @@
+{
+  "topic_key": "hg-08",
+  "lesson": {
+    "title": "Aula — Aspectos Demográficos e Sociais",
+    "content_markdown": "# Aspectos Demográficos e Sociais\n\n## 1. Gentílico\n\nO gentílico oficial dos naturais do município de Exu é exuense ou exuoara — ambas as formas são registradas pela fonte oficial, sem que uma prevaleça formalmente sobre a outra.\n\n## 2. População\n\nSegundo o Censo Demográfico de 2022, o município de Exu tinha uma população de 31.843 pessoas, com densidade demográfica de 23,82 habitantes por quilômetro quadrado no mesmo ano. Para 2024, a população estimada é de 33.436 pessoas, indicando crescimento populacional em relação ao Censo de 2022.\n\n## 3. Índice de Desenvolvimento Humano Municipal (IDHM)\n\nO IDHM de Exu era de 0,576 em 2010, dado mais recente disponível segundo a fonte oficial consultada para este indicador. Na escala de classificação do IDHM adotada pelo Atlas do Desenvolvimento Humano no Brasil (PNUD, Ipea, Fundação João Pinheiro), os intervalos são: muito baixo (0 a 0,499), baixo (0,500 a 0,599), médio (0,600 a 0,699), alto (0,700 a 0,799) e muito alto (0,800 a 1). Com IDHM de 0,576, Exu se enquadra na faixa \"baixo\" dessa classificação.\n\n## 4. Escolarização\n\nA taxa de escolarização da população de 6 a 14 anos em Exu era de 97,81% em 2010, segundo a mesma fonte que registra o IDHM municipal, indicando cobertura próxima da universalização do acesso escolar nessa faixa etária no período de referência.\n\n## 5. Mortalidade infantil\n\nA taxa de mortalidade infantil em Exu era de 7,92 óbitos por mil nascidos vivos em 2023, indicador de saúde pública relevante para a avaliação das condições socioeconômicas e de acesso à saúde no município.\n\n## 6. Diferença entre censo e estimativa populacional\n\nÉ importante distinguir, metodologicamente, os dois tipos de dado populacional apresentados: o Censo Demográfico é uma contagem direta, porta a porta, realizada periodicamente pelo IBGE (o de 2022 foi o mais recente, após adiamento decorrente da pandemia de covid-19); já a estimativa populacional é um cálculo projetivo, feito anualmente pelo IBGE nos anos sem censo, com base em modelos demográficos que consideram taxas de natalidade, mortalidade e migração. Por isso, o valor de 33.436 pessoas para 2024 não é uma nova contagem direta, mas uma projeção sobre a base do Censo de 2022 — daí a diferença de metodologia entre os dois números, ainda que ambos sejam dados oficiais do IBGE, usados para fins distintos (o censo para fins constitucionais, como repasses do Fundo de Participação dos Municípios; a estimativa para fins de acompanhamento anual entre censos).\n\n## 7. Como interpretar indicadores sociais em conjunto\n\nOs indicadores demográficos e sociais de um município, quando analisados em conjunto, oferecem um retrato mais completo de suas condições de vida do que qualquer um deles isoladamente. No caso de Exu, o IDHM na faixa \"baixo\" (0,576 em 2010) convive com uma taxa de escolarização de 6 a 14 anos bastante elevada (97,81% no mesmo ano) — o que ilustra que o IDHM é um índice composto (que também incorpora renda e longevidade, além de educação), de modo que um bom desempenho em um único componente, como a escolarização infantil, não necessariamente eleva a faixa de classificação geral do índice composto.\n\n## 8. Armadilhas de prova\n\n- Achar que apenas uma das duas formas do gentílico (exuense ou exuoara) está correta — ambas são registradas pela fonte oficial.\n- Confundir a população do Censo 2022 (31.843) com a população estimada para 2024 (33.436) — são dados de anos e naturezas metodológicas distintas (censo x estimativa).\n- Classificar incorretamente o IDHM de Exu (0,576) fora da faixa \"baixo\" da escala oficial do PNUD/Ipea/FJP.\n- Achar que a alta taxa de escolarização (97,81%) implica automaticamente uma classificação mais alta do IDHM — o IDHM é índice composto, não se resume à educação.\n- Confundir o ano de referência de cada indicador: população (2022/2024), IDHM e escolarização (2010) e mortalidade infantil (2023) — não são todos do mesmo ano.\n\n## 9. Referências\n\n- IBGE Cidades — Exu (PE), População (Censo 2022 e estimativa 2024).\n- Atlas do Desenvolvimento Humano no Brasil (PNUD, Ipea, Fundação João Pinheiro) — IDHM e escolarização (2010).\n- Dados de mortalidade infantil (2023) — fonte oficial de indicadores de saúde municipal."
+  },
+  "questions": [
+    {
+      "id": "hg-08-001",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Qual é o gentílico oficialmente registrado para os naturais do município de Exu, situado no interior do estado de Pernambuco?",
+      "correct": "Exuense ou exuoara, ambas as formas registradas pela fonte oficial. Esse é o entendimento amparado diretamente pelo texto da.",
+      "distractors": [
+        {
+          "body": "Apenas exuense, sendo a forma 'exuoara' uma variação popular sem qualquer registro em fonte oficial consultada para este município.",
+          "error_type": "restringe indevidamente o gentílico a apenas uma das duas formas registradas pela fonte oficial"
+        },
+        {
+          "body": "Apenas exuoara, sendo a forma 'exuense' uma variação popular sem qualquer registro em fonte oficial consultada para este município.",
+          "error_type": "restringe indevidamente o gentílico a apenas uma das duas formas registradas pela fonte oficial"
+        },
+        {
+          "body": "Exuano, forma única e oficialmente registrada, distinta de ambas as opções mencionadas como registradas pela fonte oficial consultada.",
+          "error_type": "inventa forma de gentílico (exuano) não registrada pela fonte oficial consultada para este município"
+        },
+        {
+          "body": "Aflitense, gentílico derivado do padroeiro Senhor Bom Jesus dos Aflitos, oficialmente registrado no lugar das duas formas mencionadas.",
+          "error_type": "inventa forma de gentílico derivada do padroeiro, não registrada pela fonte oficial consultada para este município"
+        }
+      ],
+      "explanation": "O gentílico oficial dos naturais de Exu é exuense ou exuoara, ambas as formas registradas pela fonte oficial consultada, sem prevalência formal de uma sobre a outra.",
+      "reference": "IBGE Cidades — Exu (PE), População e Indicadores Sociais"
+    },
+    {
+      "id": "hg-08-002",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Qual foi a população total do município de Exu registrada pelo Censo Demográfico do IBGE realizado especificamente no ano de 2022?",
+      "correct": "31.843 pessoas. Esse dado é o que consta expressamente da fonte oficial consultada para este tópico. Essa informação. Esse.",
+      "distractors": [
+        {
+          "body": "33.436 pessoas, valor que na verdade corresponde à população estimada para o ano de 2024, e não à contagem do Censo de 2022.",
+          "error_type": "troca o dado do Censo 2022 pelo dado de população estimada para 2024, que é um valor e uma metodologia diferentes"
+        },
+        {
+          "body": "13.843 pessoas, valor consideravelmente inferior ao efetivamente registrado pelo Censo Demográfico de 2022 para o município de Exu.",
+          "error_type": "erra o valor populacional do Censo 2022, subestimando-o significativamente em relação ao dado real"
+        },
+        {
+          "body": "38.143 pessoas, valor consideravelmente superior ao efetivamente registrado pelo Censo Demográfico de 2022 para o município de Exu.",
+          "error_type": "erra o valor populacional do Censo 2022, superestimando-o em relação ao dado real, apesar de usar os mesmos algarismos embaralhados"
+        },
+        {
+          "body": "31.843 pessoas, mas esse valor corresponde à estimativa populacional de 2024, e não à contagem direta do Censo Demográfico de 2022.",
+          "error_type": "mantém o valor correto, mas atribui-o ao ano e à metodologia errados (é do Censo 2022, não da estimativa de 2024)"
+        }
+      ],
+      "explanation": "O Censo Demográfico de 2022 registrou população de 31.843 pessoas para o município de Exu, valor distinto da estimativa populacional para 2024 (33.436 pessoas).",
+      "reference": "IBGE Cidades — Exu (PE), População e Indicadores Sociais"
+    },
+    {
+      "id": "hg-08-003",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Qual foi a densidade demográfica do território do município de Exu registrada para o ano de 2022, segundo dado oficial do IBGE?",
+      "correct": "23,82 habitantes por quilômetro quadrado. Trata-se do registro consolidado pela fonte oficial, sem divergência relevante entre os.",
+      "distractors": [
+        {
+          "body": "238,2 habitantes por quilômetro quadrado, valor dez vezes superior ao efetivamente registrado pela fonte oficial para o ano de 2022.",
+          "error_type": "erra o valor da densidade demográfica em uma ordem de grandeza (dez vezes maior que o valor real)"
+        },
+        {
+          "body": "2,382 habitantes por quilômetro quadrado, valor dez vezes inferior ao efetivamente registrado pela fonte oficial para o ano de 2022.",
+          "error_type": "erra o valor da densidade demográfica em uma ordem de grandeza (dez vezes menor que o valor real)"
+        },
+        {
+          "body": "23,82 habitantes por quilômetro quadrado, mas esse valor corresponde ao ano de 2024, e não ao ano de 2022 registrado pela fonte oficial.",
+          "error_type": "mantém o valor correto, mas atribui-o ao ano errado (é referente a 2022, não a 2024)"
+        },
+        {
+          "body": "33,43 habitantes por quilômetro quadrado, valor que na verdade corresponde à população estimada em milhares, não à densidade demográfica real.",
+          "error_type": "confunde a densidade demográfica com um valor numericamente próximo ao da população estimada, sem relação real com a densidade"
+        }
+      ],
+      "explanation": "A densidade demográfica de Exu, em 2022, era de 23,82 habitantes por quilômetro quadrado, segundo dado oficial do IBGE.",
+      "reference": "IBGE Cidades — Exu (PE), População e Indicadores Sociais"
+    },
+    {
+      "id": "hg-08-004",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Comparando o Censo Demográfico de 2022 (31.843 pessoas) com a população estimada para 2024 (33.436 pessoas), o que se pode afirmar sobre a tendência populacional recente do município de Exu?",
+      "correct": "A população de Exu apresentou tendência de crescimento entre 2022 e 2024, segundo os dados oficiais comparados. Esse é o entendimento.",
+      "distractors": [
+        {
+          "body": "A população de Exu apresentou tendência de queda entre 2022 e 2024, já que a estimativa de 2024 seria inferior à contagem do Censo de 2022.",
+          "error_type": "inverte a tendência populacional real; a estimativa de 2024 é superior à contagem de 2022, indicando crescimento, não queda"
+        },
+        {
+          "body": "A população de Exu permaneceu exatamente estável entre 2022 e 2024, sem qualquer variação numérica entre os dois valores comparados.",
+          "error_type": "nega a variação numérica existente entre os dois valores, que de fato diferem entre si"
+        },
+        {
+          "body": "Não é possível comparar os dois valores, pois o Censo Demográfico e a estimativa populacional usam metodologias totalmente incompatíveis entre si.",
+          "error_type": "exagera a incompatibilidade metodológica; ambos os dados são divulgados pelo IBGE e são comparáveis para fins de análise de tendência"
+        },
+        {
+          "body": "A população de Exu dobrou entre 2022 e 2024, crescimento muito superior ao que os valores oficiais efetivamente indicam para o período analisado.",
+          "error_type": "exagera desproporcionalmente a magnitude do crescimento populacional real entre os dois períodos comparados"
+        }
+      ],
+      "explanation": "Comparando os dois valores oficiais (31.843 em 2022 e 33.436 em 2024), observa-se tendência de crescimento populacional no município de Exu nesse período recente.",
+      "reference": "IBGE Cidades — Exu (PE), População e Indicadores Sociais"
+    },
+    {
+      "id": "hg-08-005",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Qual foi o valor do IDHM (Índice de Desenvolvimento Humano Municipal) registrado para Exu no ano de 2010, dado mais recente disponível segundo a fonte oficial consultada?",
+      "correct": "0,576. Essa informação corresponde ao dado mais atual disponível na fonte oficial de referência. Trata-se do registro consolidado pela.",
+      "distractors": [
+        {
+          "body": "0,756, valor consideravelmente superior ao efetivamente registrado para o IDHM de Exu no ano de 2010, invertendo os algarismos decimais corretos.",
+          "error_type": "inverte os algarismos decimais do valor correto, resultando em valor consideravelmente superior ao real"
+        },
+        {
+          "body": "0,376, valor consideravelmente inferior ao efetivamente registrado para o IDHM de Exu no ano de 2010, segundo a fonte oficial consultada.",
+          "error_type": "erra o valor do IDHM, subestimando-o em relação ao dado real registrado pela fonte oficial"
+        },
+        {
+          "body": "5,76, valor numericamente incompatível com a escala do IDHM, que varia sempre entre 0 e 1, nunca ultrapassando esse limite superior.",
+          "error_type": "apresenta valor fora da escala possível do IDHM (0 a 1), erro de ordem de grandeza pela ausência da vírgula decimal correta"
+        },
+        {
+          "body": "0,576, mas esse valor corresponde à taxa de escolarização de 6 a 14 anos, e não ao IDHM do município no mesmo ano de referência.",
+          "error_type": "mantém o valor correto, mas atribui-o ao indicador errado (é o IDHM, não a taxa de escolarização, que é de 97,81%)"
+        }
+      ],
+      "explanation": "O IDHM de Exu, em 2010 (dado mais recente disponível), era de 0,576, segundo o Atlas do Desenvolvimento Humano no Brasil.",
+      "reference": "Atlas do Desenvolvimento Humano no Brasil (PNUD, Ipea, Fundação João Pinheiro) — IDHM (2010)"
+    },
+    {
+      "id": "hg-08-006",
+      "format": "padrao",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Considerando a escala de classificação do IDHM adotada pelo Atlas do Desenvolvimento Humano no Brasil (muito baixo: 0-0,499; baixo: 0,500-0,599; médio: 0,600-0,699; alto: 0,700-0,799; muito alto: 0,800-1), em qual faixa se enquadra o IDHM de Exu, de 0,576 (2010)?",
+      "correct": "Na faixa 'baixo' (0,500 a 0,599). Esse dado é o que consta expressamente da fonte oficial consultada para este tópico. Esse é o. Esse.",
+      "distractors": [
+        {
+          "body": "Na faixa 'muito baixo' (0 a 0,499), já que qualquer valor abaixo de 0,600 seria automaticamente classificado nessa categoria inferior da escala.",
+          "error_type": "classifica incorretamente o valor 0,576, que está acima do limite superior da faixa 'muito baixo' (0,499)"
+        },
+        {
+          "body": "Na faixa 'médio' (0,600 a 0,699), aproximando indevidamente o valor de 0,576 para a faixa imediatamente superior da escala de classificação.",
+          "error_type": "classifica incorretamente o valor 0,576, que está abaixo do limite inferior da faixa 'médio' (0,600)"
+        },
+        {
+          "body": "Na faixa 'alto' (0,700 a 0,799), classificação muito distante do valor real de 0,576 registrado para o IDHM do município de Exu em 2010.",
+          "error_type": "classifica incorretamente o valor 0,576 em uma faixa muito superior à que efetivamente corresponde ao valor registrado"
+        },
+        {
+          "body": "Em nenhuma faixa específica, pois o valor de 0,576 estaria exatamente no limite entre duas faixas adjacentes da escala de classificação do IDHM.",
+          "error_type": "nega a classificação em uma faixa específica, quando o valor 0,576 está claramente dentro do intervalo da faixa 'baixo' (0,500-0,599)"
+        }
+      ],
+      "explanation": "Com IDHM de 0,576, Exu se enquadra na faixa 'baixo' da escala do Atlas do Desenvolvimento Humano no Brasil, que vai de 0,500 a 0,599.",
+      "reference": "Atlas do Desenvolvimento Humano no Brasil (PNUD, Ipea, Fundação João Pinheiro) — IDHM (2010)"
+    },
+    {
+      "id": "hg-08-007",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Qual foi a taxa de escolarização da população de 6 a 14 anos registrada para o município de Exu especificamente no ano de 2010?",
+      "correct": "97,81%. Trata-se do registro consolidado pela fonte oficial, sem divergência relevante entre os documentos consultados. Essa informação.",
+      "distractors": [
+        {
+          "body": "79,81%, valor consideravelmente inferior ao efetivamente registrado para a taxa de escolarização de 6 a 14 anos no município em 2010.",
+          "error_type": "embaralha os algarismos do valor correto, resultando em taxa de escolarização inferior à efetivamente registrada"
+        },
+        {
+          "body": "97,81%, mas esse valor corresponde ao IDHM do município, e não à taxa de escolarização da população de 6 a 14 anos no mesmo ano.",
+          "error_type": "mantém o valor numérico correto, mas atribui-o ao indicador errado (é a taxa de escolarização, não o IDHM, que é 0,576)"
+        },
+        {
+          "body": "57,81%, taxa de escolarização consideravelmente inferior à efetivamente registrada para a população de 6 a 14 anos do município em 2010.",
+          "error_type": "erra o valor da taxa de escolarização, subestimando-o significativamente em relação ao dado real registrado"
+        },
+        {
+          "body": "100%, taxa de escolarização plena e universal, valor que corresponderia a uma cobertura completa, não confirmada pela fonte oficial consultada para 2010.",
+          "error_type": "exagera a taxa de escolarização para o valor máximo possível (100%), quando a fonte registra 97,81%, próximo mas não igual à universalização plena"
+        }
+      ],
+      "explanation": "A taxa de escolarização da população de 6 a 14 anos em Exu, em 2010, era de 97,81%, indicando cobertura próxima da universalização nessa faixa etária.",
+      "reference": "Atlas do Desenvolvimento Humano no Brasil (PNUD, Ipea, Fundação João Pinheiro) — IDHM (2010)"
+    },
+    {
+      "id": "hg-08-008",
+      "format": "padrao",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Exu apresenta IDHM na faixa 'baixo' (0,576, 2010), mas taxa de escolarização de 6 a 14 anos bastante elevada (97,81%, mesmo ano). Como se explica essa aparente contradição entre os dois indicadores?",
+      "correct": "Não há contradição real: o IDHM combina três dimensões (renda, longevidade e educação), de modo que um bom desempenho isolado em uma delas não eleva sozinho a classificação geral do índice composto.",
+      "distractors": [
+        {
+          "body": "Há uma contradição real e insolúvel entre os dois indicadores, que revela erro metodológico na apuração de pelo menos um deles pela fonte oficial consultada. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+          "error_type": "trata como contraditórios dois indicadores que são, na verdade, compatíveis, já que o IDHM é composto por múltiplas dimensões, não apenas educação"
+        },
+        {
+          "body": "A taxa de escolarização citada está incorreta; o valor real seria muito mais baixo, compatível com a classificação 'baixo' atribuída ao IDHM do município.",
+          "error_type": "nega o valor correto e confirmado da taxa de escolarização, ao invés de explicar a compatibilidade real entre os dois indicadores"
+        },
+        {
+          "body": "O IDHM de Exu está incorreto; o valor real deveria ser muito mais alto, compatível com a elevada taxa de escolarização registrada para o município.",
+          "error_type": "nega o valor correto e confirmado do IDHM, ao invés de explicar a compatibilidade real entre os dois indicadores"
+        },
+        {
+          "body": "Os dois indicadores medem exatamente a mesma dimensão social, de modo que discordância entre seus valores seria matematicamente impossível de ocorrer.",
+          "error_type": "afirma incorretamente que os dois indicadores medem a mesma dimensão, quando o IDHM é multidimensional e a escolarização é apenas um de seus componentes"
+        }
+      ],
+      "explanation": "O IDHM combina renda, longevidade e educação; uma boa taxa de escolarização infantil, isoladamente, não garante classificação alta do índice composto, que também depende do desempenho nas demais dimensões — daí a compatibilidade entre os dois dados de Exu.",
+      "reference": "Atlas do Desenvolvimento Humano no Brasil (PNUD, Ipea, Fundação João Pinheiro) — IDHM (2010)"
+    },
+    {
+      "id": "hg-08-009",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Qual foi a taxa de mortalidade infantil registrada para o município de Exu no ano de 2023, segundo a fonte oficial de indicadores de saúde municipal?",
+      "correct": "7,92 óbitos por mil nascidos vivos. Esse é o entendimento amparado diretamente pelo texto da fonte primária utilizada nesta.",
+      "distractors": [
+        {
+          "body": "79,2 óbitos por mil nascidos vivos, valor dez vezes superior ao efetivamente registrado pela fonte oficial para o ano de 2023.",
+          "error_type": "erra o valor da mortalidade infantil em uma ordem de grandeza (dez vezes maior que o valor real)"
+        },
+        {
+          "body": "0,792 óbitos por mil nascidos vivos, valor dez vezes inferior ao efetivamente registrado pela fonte oficial para o ano de 2023.",
+          "error_type": "erra o valor da mortalidade infantil em uma ordem de grandeza (dez vezes menor que o valor real)"
+        },
+        {
+          "body": "7,92 óbitos por mil nascidos vivos, mas esse valor seria referente ao ano de 2010, e não ao ano de 2023 registrado pela fonte oficial.",
+          "error_type": "mantém o valor correto, mas atribui-o ao ano errado (é referente a 2023, não a 2010, ano do IDHM e da escolarização)"
+        },
+        {
+          "body": "23,82 óbitos por mil nascidos vivos, valor que na verdade corresponde à densidade demográfica do município, não à mortalidade infantil.",
+          "error_type": "confunde a taxa de mortalidade infantil com o valor numérico da densidade demográfica registrada para o município"
+        }
+      ],
+      "explanation": "A taxa de mortalidade infantil em Exu, em 2023, era de 7,92 óbitos por mil nascidos vivos, segundo a fonte oficial de indicadores de saúde municipal.",
+      "reference": "Dados de mortalidade infantil (2023) — fonte oficial de indicadores de saúde municipal"
+    },
+    {
+      "id": "hg-08-010",
+      "format": "multi_item",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Sobre os aspectos demográficos e sociais de Exu, à luz das fontes oficiais consultadas, analise as proposições.\n\nI. O gentílico oficial é exuense ou exuoara.\nII. A população do Censo 2022 foi de 31.843 pessoas, com estimativa de 33.436 pessoas para 2024.\nIII. O IDHM de Exu, em 2010, era de 0,576, enquadrado na faixa 'alto' da escala do Atlas do Desenvolvimento Humano no Brasil.\nIV. A taxa de mortalidade infantil em 2023 era de 7,92 óbitos por mil nascidos vivos.\n\nAssinale a combinação correta.",
+      "correct": "I, II e IV, apenas.",
+      "distractors": [
+        {
+          "body": "I, II, III e IV.",
+          "error_type": "mantém o erro sobre a classificação do IDHM (III), que é 'baixo' (0,500-0,599), não 'alto'"
+        },
+        {
+          "body": "I e II, apenas.",
+          "error_type": "omite proposição correta sobre a mortalidade infantil de 2023 (IV), tratando-a como incorreta"
+        },
+        {
+          "body": "II, III e IV, apenas.",
+          "error_type": "mantém o erro sobre a classificação do IDHM (III) e omite a proposição correta I"
+        },
+        {
+          "body": "I, III e IV, apenas.",
+          "error_type": "mantém o erro sobre a classificação do IDHM (III) e omite a proposição correta II"
+        }
+      ],
+      "explanation": "I, II e IV estão corretas; III está incorreta, pois o IDHM de 0,576 se enquadra na faixa 'baixo' (0,500 a 0,599), não na faixa 'alto'.",
+      "reference": "IBGE Cidades — Exu (PE), População e Indicadores Sociais"
+    },
+    {
+      "id": "hg-08-011",
+      "format": "multi_item",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Sobre a relação entre os indicadores sociais de Exu, analise as proposições.\n\nI. A taxa de escolarização de 6 a 14 anos (97,81%, 2010) e o IDHM (0,576, 2010) são exatamente o mesmo indicador, apenas expressos em escalas diferentes.\nII. O IDHM é um índice composto por renda, longevidade e educação.\nIII. Um bom desempenho isolado em educação não garante, por si só, uma classificação alta do IDHM.\nIV. Todos os indicadores desta disciplina (população, IDHM, escolarização, mortalidade infantil) referem-se ao mesmo ano de 2010.\n\nAssinale a combinação correta.",
+      "correct": "II e III, apenas.",
+      "distractors": [
+        {
+          "body": "I, II, III e IV.",
+          "error_type": "mantém os erros sobre os indicadores serem idênticos (I) e sobre todos se referirem ao mesmo ano (IV)"
+        },
+        {
+          "body": "I e II, apenas.",
+          "error_type": "mantém o erro sobre os indicadores serem idênticos (I) e omite a proposição correta III"
+        },
+        {
+          "body": "II, III e IV, apenas.",
+          "error_type": "mantém o erro sobre todos os indicadores se referirem ao mesmo ano (IV), quando população é de 2022/2024 e mortalidade infantil de 2023"
+        },
+        {
+          "body": "I, III e IV, apenas.",
+          "error_type": "mantém os erros sobre os indicadores serem idênticos (I) e sobre o mesmo ano de referência (IV)"
+        }
+      ],
+      "explanation": "II e III estão corretas; I está incorreta, pois escolarização e IDHM são indicadores distintos (a escolarização é apenas um componente do IDHM composto); IV está incorreta, pois os indicadores desta disciplina têm anos de referência diferentes (2010, 2022, 2023 e 2024).",
+      "reference": "IBGE Cidades — Exu (PE), População e Indicadores Sociais"
+    }
+  ]
+}
