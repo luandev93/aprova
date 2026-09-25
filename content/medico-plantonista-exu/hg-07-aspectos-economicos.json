@@ -1,0 +1,205 @@
+{
+  "topic_key": "hg-07",
+  "lesson": {
+    "title": "Aula — Aspectos Econômicos",
+    "content_markdown": "# Aspectos Econômicos\n\n## 1. Produto Interno Bruto (PIB)\n\nSegundo dados oficiais de 2021, o município de Exu tinha um PIB per capita de R$ 10.253,15 e um PIB municipal total de cerca de R$ 325,1 milhões, o que posicionava o município na 77ª colocação entre os municípios de Pernambuco por PIB total naquele ano. Esse indicador agregado permite dimensionar o porte econômico do município em relação aos demais 184 municípios pernambucanos, sem, no entanto, detalhar a composição setorial da economia local (agropecuária, indústria, serviços) a partir de fonte oficial específica para este tópico.\n\n## 2. Receitas e despesas municipais\n\nEm 2024, o município de Exu registrou receitas brutas realizadas superiores às despesas brutas empenhadas, segundo dados oficiais de execução orçamentária. Para os fins desta disciplina, o dado relevante é essa relação comparativa (receita maior que despesa no exercício de 2024), e não os valores exatos em reais, que têm caráter mais técnico-contábil e maior volatilidade entre exercícios financeiros.\n\n## 3. Inserção regional: a região do Araripe pernambucano\n\nExu integra a região do Araripe pernambucano, que reúne também os municípios de Araripina, Bodocó, Granito, Ipubi, Moreilândia, Ouricuri, Santa Cruz, Santa Filomena e Trindade. Essa região abriga o Polo Gesseiro do Araripe, um dos maiores polos de extração e beneficiamento de gipsita (matéria-prima do gesso) do Brasil, concentrado sobretudo no entorno de Araripina. É importante destacar que essa informação descreve a região como um todo, não havendo, para os fins desta disciplina, fonte oficial específica que classifique Exu como produtor relevante de gipsita dentro desse polo regional.\n\n## 4. Interpretando o PIB per capita e o PIB municipal juntos\n\nOs dois indicadores de PIB se relacionam matematicamente de forma direta: o PIB per capita é obtido dividindo-se o PIB municipal total pela população do município no mesmo período de referência. Assim, o PIB municipal total de Exu (cerca de R$ 325,1 milhões, 2021) dividido pelo PIB per capita (R$ 10.253,15, 2021) resulta em uma estimativa aproximada da população do município naquele ano — em torno de 31 a 32 mil habitantes, valor compatível com os dados populacionais de Exu no período. Esse raciocínio é útil para interpretar criticamente indicadores econômicos: um PIB total elevado, isoladamente, não indica necessariamente riqueza por habitante, caso a população também seja numerosa; e, inversamente, mantido o PIB total constante, uma população maior sempre reduz o PIB per capita, e uma população menor sempre o eleva.\n\n## 5. Limites do que se sabe sobre a economia de Exu\n\nDiferentemente de outros tópicos desta disciplina, a base de fatos disponível para os aspectos econômicos de Exu está restrita a indicadores agregados (PIB e dados fiscais), sem fonte oficial primária específica sobre as atividades econômicas predominantes do município (como participação da agropecuária, comércio ou serviços na composição do PIB local). Essa limitação documental é reconhecida e deve ser respeitada: nenhuma questão desta disciplina deve afirmar, como se fosse fato confirmado, qual é a atividade econômica principal de Exu, na ausência de fonte oficial específica para essa informação.\n\n## 6. Armadilhas de prova\n\n- Confundir PIB per capita (R$ 10.253,15) com PIB municipal total (cerca de R$ 325,1 milhões) — são indicadores distintos, ambos referentes a 2021.\n- Cobrar os valores exatos de receitas e despesas municipais de 2024 — o dado relevante para esta disciplina é apenas a relação comparativa (receita maior que despesa), não os valores em reais.\n- Achar que Exu é classificado como produtor relevante de gipsita dentro do Polo Gesseiro do Araripe — essa afirmação não é sustentada por fonte oficial específica para o município.\n- Confundir a posição de Exu no ranking de PIB entre municípios de Pernambuco (77º) com uma posição em outro tipo de ranking (populacional, por exemplo).\n- Afirmar, como fato confirmado, qual é a atividade econômica predominante de Exu, na ausência de fonte oficial primária específica sobre esse ponto.\n\n## 7. Referências\n\n- IBGE Cidades — Exu (PE), Economia (PIB per capita, PIB municipal e ranking estadual, 2021).\n- Portal de Transparência / dados de execução orçamentária municipal (2024).\n- Fonte secundária sobre a região do Araripe pernambucano e o Polo Gesseiro do Araripe (uso restrito a contexto de aula, não gabarito)."
+  },
+  "questions": [
+    {
+      "id": "hg-07-001",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Segundo dados oficiais divulgados para o ano de 2021, qual foi o valor do PIB per capita registrado para o município de Exu?",
+      "correct": "R$ 10.253,15.",
+      "distractors": [
+        {
+          "body": "R$ 25.103,15, valor bem superior ao efetivamente registrado pela fonte oficial para o PIB per capita do município em 2021.",
+          "error_type": "inventa valor de PIB per capita superior ao registrado pela fonte oficial consultada para o ano de 2021"
+        },
+        {
+          "body": "R$ 1.025,31, valor muito inferior ao efetivamente registrado pela fonte oficial para o PIB per capita do município em 2021.",
+          "error_type": "inventa valor de PIB per capita muito inferior ao registrado pela fonte oficial consultada para o ano de 2021"
+        },
+        {
+          "body": "R$ 10.253,15, mas esse valor corresponde ao PIB municipal total, e não ao PIB per capita do município no mesmo ano de referência.",
+          "error_type": "mantém o valor correto, mas atribui-o à categoria errada de indicador (PIB total em vez de PIB per capita)"
+        },
+        {
+          "body": "R$ 32.510.000,00, valor que corresponderia, na verdade, a uma fração do PIB municipal total, não ao PIB per capita do município.",
+          "error_type": "confunde o PIB per capita com um valor numérico incompatível, próximo a uma fração do PIB municipal total"
+        }
+      ],
+      "explanation": "Segundo dados oficiais de 2021, o PIB per capita de Exu era de R$ 10.253,15, indicador distinto do PIB municipal total, de cerca de R$ 325,1 milhões no mesmo ano.",
+      "reference": "IBGE Cidades — Exu (PE), Economia (dados de 2021)"
+    },
+    {
+      "id": "hg-07-002",
+      "format": "padrao",
+      "difficulty": "FACIL",
+      "review_status": "PENDENTE",
+      "statement": "Qual foi o PIB municipal total de Exu em 2021, e em qual posição esse valor colocou o município no ranking dos municípios de Pernambuco?",
+      "correct": "Cerca de R$ 325,1 milhões, posicionando Exu na 77ª colocação entre os municípios de Pernambuco. Esse dado é o que consta.",
+      "distractors": [
+        {
+          "body": "Cerca de R$ 325,1 milhões, posicionando Exu na 7ª colocação entre os municípios de Pernambuco, entre os de maior porte econômico do estado.",
+          "error_type": "mantém o valor correto do PIB, mas erra a posição no ranking (é 77ª, não 7ª colocação)"
+        },
+        {
+          "body": "Cerca de R$ 32,5 milhões, valor dez vezes menor que o efetivamente registrado pela fonte oficial para o PIB municipal de Exu em 2021.",
+          "error_type": "erra o valor do PIB municipal em uma ordem de grandeza (dez vezes menor que o valor real registrado)"
+        },
+        {
+          "body": "Cerca de R$ 3,25 bilhões, valor dez vezes maior que o efetivamente registrado pela fonte oficial para o PIB municipal de Exu em 2021.",
+          "error_type": "erra o valor do PIB municipal em uma ordem de grandeza (dez vezes maior que o valor real registrado)"
+        },
+        {
+          "body": "Cerca de R$ 325,1 milhões, mas essa colocação corresponde ao ranking nacional de municípios, e não ao ranking estadual de Pernambuco.",
+          "error_type": "mantém o valor correto do PIB, mas erra o escopo do ranking (é estadual, entre municípios de Pernambuco, não nacional)"
+        }
+      ],
+      "explanation": "Em 2021, o PIB municipal de Exu foi de cerca de R$ 325,1 milhões, posicionando o município na 77ª colocação entre os municípios de Pernambuco.",
+      "reference": "IBGE Cidades — Exu (PE), Economia (dados de 2021)"
+    },
+    {
+      "id": "hg-07-003",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Comparando as receitas brutas realizadas e as despesas brutas empenhadas pelo município de Exu no exercício de 2024, qual foi a relação registrada pelos dados oficiais de execução orçamentária?",
+      "correct": "As receitas brutas realizadas foram superiores às despesas brutas empenhadas no exercício de 2024. Trata-se do registro consolidado.",
+      "distractors": [
+        {
+          "body": "As despesas brutas empenhadas foram superiores às receitas brutas realizadas no exercício de 2024, indicando déficit orçamentário no período.",
+          "error_type": "inverte a relação registrada pela fonte oficial, que aponta receita superior à despesa, não o contrário"
+        },
+        {
+          "body": "As receitas e as despesas foram exatamente iguais no exercício de 2024, configurando equilíbrio orçamentário perfeito no período analisado.",
+          "error_type": "afirma uma igualdade exata entre receitas e despesas não registrada pela fonte oficial consultada"
+        },
+        {
+          "body": "Não há dados oficiais disponíveis sobre a execução orçamentária do município de Exu para o exercício de 2024.",
+          "error_type": "nega a existência de dados oficiais de execução orçamentária que, segundo a fonte consultada, estão disponíveis para 2024"
+        },
+        {
+          "body": "As despesas superaram significativamente as receitas em mais do dobro, configurando situação de grave desequilíbrio fiscal no período de 2024.",
+          "error_type": "inventa relação de desequilíbrio fiscal grave e proporção específica não registrada pela fonte oficial consultada"
+        }
+      ],
+      "explanation": "Em 2024, as receitas brutas realizadas do município de Exu foram superiores às despesas brutas empenhadas, segundo dados oficiais de execução orçamentária.",
+      "reference": "Portal de Transparência / dados de execução orçamentária municipal (2024)"
+    },
+    {
+      "id": "hg-07-004",
+      "format": "padrao",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Considerando o PIB per capita de Exu em 2021 (R$ 10.253,15) e o PIB municipal total no mesmo ano (cerca de R$ 325,1 milhões), qual operação matemática relaciona corretamente esses dois indicadores, e a que outro dado demográfico o resultado dessa operação se aproxima?",
+      "correct": "O PIB municipal total dividido pelo PIB per capita resulta em uma estimativa da população do município, valor que se aproxima da população de Exu registrada em censos e estimativas próximas de 2021.",
+      "distractors": [
+        {
+          "body": "O PIB per capita multiplicado pelo PIB municipal total resulta em uma estimativa da área territorial do município, medida em quilômetros quadrados.",
+          "error_type": "propõe operação matemática incorreta (multiplicação) e associa o resultado a um dado (área territorial) sem relação conceitual com PIB per capita"
+        },
+        {
+          "body": "O PIB municipal total subtraído do PIB per capita resulta em uma estimativa do número de distritos administrativos existentes no município.",
+          "error_type": "propõe operação matemática sem sentido conceitual (subtração de grandezas de escalas muito diferentes) para estimar número de distritos"
+        },
+        {
+          "body": "Os dois indicadores são idênticos e não podem ser relacionados por nenhuma operação matemática, pois medem exatamente a mesma grandeza econômica.",
+          "error_type": "nega a relação matemática existente entre os dois indicadores, que medem grandezas relacionadas, mas distintas (total x per capita)"
+        },
+        {
+          "body": "O PIB per capita dividido pelo PIB municipal total resulta em uma estimativa da taxa de crescimento econômico anual do município em percentual.",
+          "error_type": "inverte a operação (deveria ser total dividido por per capita, não o contrário) e atribui ao resultado um significado (taxa de crescimento) incorreto"
+        }
+      ],
+      "explanation": "Por definição, PIB per capita é o PIB total dividido pela população; logo, PIB total dividido por PIB per capita aproxima a população do município — cerca de 31 a 32 mil habitantes, compatível com a população de Exu no período.",
+      "reference": "IBGE Cidades — Exu (PE), Economia (dados de 2021)"
+    },
+    {
+      "id": "hg-07-005",
+      "format": "padrao",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "A 77ª colocação de Exu no ranking de PIB municipal entre os municípios de Pernambuco em 2021 sugere qual característica geral sobre o porte econômico do município dentro do estado?",
+      "correct": "Um porte econômico intermediário: Exu supera, em PIB total, boa parte dos municípios pernambucanos menores, mas está distante dos polos de maior PIB do estado, como a capital e os principais centros regionais.",
+      "distractors": [
+        {
+          "body": "Um porte econômico entre os cinco maiores do estado, já que a 77ª colocação indicaria posição de destaque absoluto no ranking geral de Pernambuco. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+          "error_type": "interpreta erroneamente uma colocação intermediária (77ª) como se fosse posição de destaque entre os primeiros do ranking"
+        },
+        {
+          "body": "O menor porte econômico entre todos os municípios de Pernambuco, já que qualquer colocação abaixo da 50ª posição indicaria a última posição do estado.",
+          "error_type": "interpreta erroneamente uma colocação intermediária como se fosse a última posição do ranking estadual"
+        },
+        {
+          "body": "Um porte econômico impossível de ser estimado a partir apenas da colocação no ranking, sem qualquer relação com o PIB total do município. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+          "error_type": "nega que a colocação no ranking permita qualquer inferência sobre porte econômico relativo, quando essa é justamente sua função"
+        },
+        {
+          "body": "Um porte econômico equivalente ao da capital do estado, já que ambos compartilhariam posição de destaque em diferentes rankings municipais específicos. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+          "error_type": "equipara indevidamente o porte econômico de Exu ao da capital do estado, que ocupa posição muito superior no ranking de PIB"
+        }
+      ],
+      "explanation": "Uma colocação intermediária como a 77ª, dentro do conjunto de municípios pernambucanos, indica porte econômico intermediário: Exu supera municípios menores, mas está distante dos polos de maior PIB do estado.",
+      "reference": "IBGE Cidades — Exu (PE), Economia (dados de 2021)"
+    },
+    {
+      "id": "hg-07-006",
+      "format": "multi_item",
+      "difficulty": "MEDIO",
+      "review_status": "PENDENTE",
+      "statement": "Sobre os aspectos econômicos de Exu, à luz das fontes oficiais consultadas, analise as proposições.\n\nI. O PIB per capita de Exu, em 2021, foi de R$ 10.253,15.\nII. O PIB municipal total de Exu, em 2021, foi de cerca de R$ 325,1 milhões.\nIII. Em 2021, esse PIB municipal posicionava Exu na 77ª colocação entre os municípios de Pernambuco.\nIV. As despesas brutas empenhadas por Exu superaram as receitas brutas realizadas no exercício de 2024.\n\nAssinale a combinação correta.",
+      "correct": "I, II e III, apenas.",
+      "distractors": [
+        {
+          "body": "I, II, III e IV.",
+          "error_type": "mantém o erro sobre a relação fiscal em 2024 (IV), que a fonte registra como receita superior à despesa, não o contrário"
+        },
+        {
+          "body": "I e II, apenas.",
+          "error_type": "omite proposição correta sobre a posição de Exu no ranking estadual de PIB (III), tratando-a como incorreta"
+        },
+        {
+          "body": "II, III e IV, apenas.",
+          "error_type": "mantém o erro sobre a relação fiscal em 2024 (IV) e omite a proposição correta I"
+        },
+        {
+          "body": "I, III e IV, apenas.",
+          "error_type": "mantém o erro sobre a relação fiscal em 2024 (IV) e omite a proposição correta II"
+        }
+      ],
+      "explanation": "I, II e III estão corretas; IV está incorreta, pois em 2024 as receitas brutas realizadas foram superiores às despesas brutas empenhadas, e não o contrário.",
+      "reference": "IBGE Cidades — Exu (PE), Economia (dados de 2021)"
+    },
+    {
+      "id": "hg-07-007",
+      "format": "padrao",
+      "difficulty": "DIFICIL",
+      "review_status": "PENDENTE",
+      "statement": "Considerando que o PIB per capita é obtido pela divisão do PIB total pela população, e que Exu registrou PIB per capita de R$ 10.253,15 em 2021, o que aconteceria com esse indicador, mantido o mesmo PIB total, se a população do município tivesse sido significativamente maior naquele ano?",
+      "correct": "O PIB per capita teria sido menor, pois a mesma riqueza total estaria sendo dividida entre um número maior de habitantes. Esse é o.",
+      "distractors": [
+        {
+          "body": "O PIB per capita teria sido maior, pois uma população maior aumentaria proporcionalmente o PIB total e, com ele, o valor por habitante.",
+          "error_type": "inverte a relação matemática correta; com o PIB total mantido fixo, mais habitantes resulta em PIB per capita menor, não maior"
+        },
+        {
+          "body": "O PIB per capita permaneceria exatamente o mesmo, já que esse indicador não depende do tamanho da população do município analisado.",
+          "error_type": "nega a própria definição de PIB per capita, que por construção depende diretamente do tamanho da população"
+        },
+        {
+          "body": "O PIB total do município teria aumentado automaticamente na mesma proporção do crescimento populacional, mantendo o PIB per capita inalterado.",
+          "error_type": "introduz uma premissa (aumento automático do PIB total) que contraria o enunciado, que fixa o PIB total como constante"
+        },
+        {
+          "body": "O PIB per capita se tornaria um indicador inválido e deixaria de poder ser calculado, caso a população do município fosse significativamente maior.",
+          "error_type": "afirma incorretamente que o indicador deixaria de ser calculável, quando na verdade continua sendo definido pela mesma divisão, apenas com valor menor"
+        }
+      ],
+      "explanation": "Como PIB per capita = PIB total ÷ população, mantido o PIB total constante, um aumento da população reduz o valor do PIB per capita — relação matemática inversa entre os dois fatores.",
+      "reference": "IBGE Cidades — Exu (PE), Economia (dados de 2021)"
+    }
+  ]
+}
