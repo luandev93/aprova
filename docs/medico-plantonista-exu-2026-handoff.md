@@ -25,8 +25,8 @@
 |---|---|---|
 | F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
 | F1 — Calibração e matriz de slots | **Concluída para Medicina**: 3 cadernos médicos IGEDUC medidos; perfil bimodal documentado no plano | 3 provas médicas + matriz |
-| F2 — Aulas | Em andamento; Conhecimentos Profissionais, Saúde Pública e Língua Portuguesa concluídos; Direito Administrativo em andamento; parte de História e Geografia pendente | 58 / 82 |
-| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 1.096 / 1.203 (mínimo 1.000 já superado) |
+| F2 — Aulas | Em andamento; Conhecimentos Profissionais, Saúde Pública, Língua Portuguesa e Direito Administrativo concluídos; falta apenas História e Geografia de Exu | 59 / 82 |
+| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 1.108 / 1.203 (mínimo 1.000 já superado) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run). **Achado (23/09, retomada):** `audit_antipadrao.py` sobre o banco atual encontra 6 BLOQUEIOs pré-existentes em Conhecimentos Profissionais e Saúde Pública (V2 correta mais longa 55–56%, V4/V5 termos absolutos/ressalvas, CALIBRACAO banco 371<400) — herdados da integração anterior (commit `4560131`), fora do escopo desta retomada (Português/Direito Administrativo/História restantes); registrados para quem revisar essas duas disciplinas | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
@@ -37,10 +37,10 @@
 |---|---:|---:|---:|---:|
 | Língua Portuguesa | 10 × 1,25 | 15 | **15 / 15 — CONCLUÍDA** | 200 / 200 |
 | História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 1 / 10 | 18 / 113 |
-| Direito Administrativo | 5 × 1,25 | 9 | 8 / 9 | 98 / 110 |
+| Direito Administrativo | 5 × 1,25 | 9 | **9 / 9 — CONCLUÍDA** | 110 / 110 |
 | Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 30 / 30 | 480 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 18 / 18 | 300 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **72 / 82** | **1.096 / 1.203** |
+| **Total** | **50 / 100 pts** | **82** | **73 / 82** | **1.108 / 1.203** |
 
 > Nota (23/09, retomada a partir do SHA `4560131`): a tabela acima estava
 > desatualizada em relação aos arquivos reais — Conhecimentos Profissionais
@@ -149,6 +149,8 @@ Rodando `python3 scripts/audit_antipadrao.py content/medico-plantonista-exu-pe-2
 | 46 | 2026-09-25 | *este commit* | **da-07 Processo Administrativo** (12 questões: 3 fáceis/6 médias/3 difíceis; 2 multi-item), cobrindo a Lei nº 9.784/1999: princípios expressos do art. 2º, direitos/deveres do administrado (arts. 3º/4º), impedimento x suspeição (arts. 18/20), prazo de decisão de 30 dias prorrogável (art. 49), decadência de 5 anos para anular atos favoráveis salvo má-fé (art. 54), recurso administrativo (prazo de 10 dias para interpor, 3 instâncias, arts. 56/57/59) e a vedação condicionada à reformatio in pejus (art. 64, parágrafo único — corrigido de uma citação inicial equivocada ao art. 59, §2º, após verificação factual dedicada). Fatos jurídicos verificados por pesquisa antes da consolidação do lote. Auditoria oficial: zero bloqueios reais em Direito Administrativo nas duas auditorias; ajustado 1 termo absoluto adicional (da-07-005) para manter V4 dentro do piso com o banco maior (66 questões não multi-item). **Direito Administrativo: 7/9 tópicos, 86/110 questões.** Banco geral: 1.084/1.203 | Continuar Direito Administrativo: da-08 Responsabilidade Civil do Estado |
 
 | 47 | 2026-09-25 | *este commit* | **da-08 Responsabilidade Civil do Estado** (12 questões: 3 fáceis/6 médias/3 difíceis; 2 multi-item), cobrindo responsabilidade objetiva do art. 37, §6º (teoria do risco administrativo, com excludentes, x risco integral, exceção sem excludentes, como no dano nuclear da Lei nº 6.453/1977), a distinção entre omissão genérica (subjetiva, culpa do serviço) e omissão específica (objetiva, STF Tema 592/RE 841.526, dever individualizado como a custódia de preso), a extensão da responsabilidade objetiva a terceiros não usuários de serviço público concedido (STF Tema 130/RE 591.874), o direito de regresso subjetivo contra o agente e a prescrição quinquenal contra a Fazenda Pública (Decreto nº 20.910/1932). Fatos jurídicos verificados por pesquisa dedicada antes da consolidação do lote; identificada e corrigida uma imprecisão didática inicial sobre omissão do Estado (generalização indevida de "toda omissão é subjetiva"), refinada para a distinção genérica/específica. Auditoria oficial: zero bloqueios reais em Direito Administrativo (reforçados 2 termos absolutos genuínos para manter V4 dentro do piso com o banco maior, 76 questões não multi-item). **Direito Administrativo: 8/9 tópicos, 98/110 questões.** Banco geral: 1.096/1.203 | Continuar Direito Administrativo: da-09 Serviços Públicos (última do tópico) |
+
+| 48 | 2026-09-25 | *este commit* | **da-09 Serviços Públicos** (12 questões: 3 fáceis/7 médias/2 difíceis; 2 multi-item) — **conclui a disciplina Direito Administrativo (9/9 tópicos, 110/110 questões)**. Cobre concessão x permissão x autorização (art. 175 CF/88, art. 2º e 40 da Lei nº 8.987/1995, incluindo a modalidade diálogo competitivo acrescentada pela Lei nº 14.133/2021), princípios do serviço adequado (art. 6º), corte por inadimplemento do usuário (STJ Tema 699 — lícito para débito do período corrente com aviso prévio, distinto de débito pretérito), reversão de bens (art. 36) e extinção da concessão (art. 35: encampação x caducidade, arts. 37/38). Fatos jurídicos verificados por pesquisa dedicada antes da consolidação do lote; identificada e corrigida uma ambiguidade factual no cenário inicial da questão sobre corte por inadimplemento (STJ distingue débito do período corrente, que autoriza corte, de débito pretérito, que não autoriza), reformulada para eliminar a ambiguidade. Auditoria oficial: zero bloqueios reais em Direito Administrativo nas duas auditorias. **Direito Administrativo CONCLUÍDA: 9/9 tópicos, 110/110 questões.** Banco geral: 1.108/1.203 | Iniciar História e Geografia de Exu restante (9 tópicos: hg-01, hg-02, hg-04 a hg-10) a partir da matriz de fatos verificada em `content/medico-plantonista-exu/fontes/historia-geografia-exu-fatos.json` |
 
 ## O simulado é 100% do cargo?
 
