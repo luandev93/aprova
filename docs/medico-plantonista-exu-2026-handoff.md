@@ -25,8 +25,8 @@
 |---|---|---|
 | F0 — Edital confirmado | **Concluída** | 5 disciplinas, 82 tópicos transcritos e conferidos |
 | F1 — Calibração e matriz de slots | **Concluída para Medicina**: 3 cadernos médicos IGEDUC medidos; perfil bimodal documentado no plano | 3 provas médicas + matriz |
-| F2 — Aulas | Em andamento; Conhecimentos Profissionais, Saúde Pública, Língua Portuguesa e Direito Administrativo concluídos; falta parte de História e Geografia de Exu | 61 / 82 |
-| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 1.131 / 1.203 (mínimo 1.000 já superado) |
+| F2 — Aulas | Em andamento; Conhecimentos Profissionais, Saúde Pública, Língua Portuguesa e Direito Administrativo concluídos; falta parte de História e Geografia de Exu | 62 / 82 |
+| F2 — Questões | Em andamento; todas `PENDENTE` até testes cegos e revisão médica | 1.142 / 1.203 (mínimo 1.000 já superado) |
 | F3 — Plataforma (módulo, pontuação) | Não iniciada; aguarda integração das branches abertas (plano §9.2) | 0 / 2 migrations |
 | F4 — Ferramentas antipadrão | **Concluída**: auditoria + builder, com testes; manifesto aceito pelo importador Go (dry-run). **Achado (23/09, retomada):** `audit_antipadrao.py` sobre o banco atual encontra 6 BLOQUEIOs pré-existentes em Conhecimentos Profissionais e Saúde Pública (V2 correta mais longa 55–56%, V4/V5 termos absolutos/ressalvas, CALIBRACAO banco 371<400) — herdados da integração anterior (commit `4560131`), fora do escopo desta retomada (Português/Direito Administrativo/História restantes); registrados para quem revisar essas duas disciplinas | 2 / 2 |
 | F5 — Import e publicação | Não iniciada | — |
@@ -36,11 +36,11 @@
 | Disciplina | Prova | Tópicos | Aulas | Questões |
 |---|---:|---:|---:|---:|
 | Língua Portuguesa | 10 × 1,25 | 15 | **15 / 15 — CONCLUÍDA** | 200 / 200 |
-| História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 3 / 10 | 41 / 113 |
+| História e Geografia de Exu (PE) | 5 × 1,25 | 10 | 4 / 10 | 52 / 113 |
 | Direito Administrativo | 5 × 1,25 | 9 | **9 / 9 — CONCLUÍDA** | 110 / 110 |
 | Conhecimentos Profissionais — Médico Plantonista | 15 × 2,5 | 30 | 30 / 30 | 480 / 480 |
 | Saúde Pública | 15 × 2,5 | 18 | 18 / 18 | 300 / 300 |
-| **Total** | **50 / 100 pts** | **82** | **75 / 82** | **1.131 / 1.203** |
+| **Total** | **50 / 100 pts** | **82** | **76 / 82** | **1.142 / 1.203** |
 
 > Nota (23/09, retomada a partir do SHA `4560131`): a tabela acima estava
 > desatualizada em relação aos arquivos reais — Conhecimentos Profissionais
@@ -155,6 +155,8 @@ Rodando `python3 scripts/audit_antipadrao.py content/medico-plantonista-exu-pe-2
 | 49 | 2026-09-25 | *este commit* | **hg-01 História de Exu** (12 questões: 4 fáceis/5 médias/3 difíceis; 2 multi-item), a partir da matriz de fatos verificada: origem do topônimo (duas versões oficiais concorrentes, sem prevalência definida), freguesia de 1734, biografias de Luiz Gonzaga, Bárbara Pereira de Alencar (Lei nº 13.056/2014) e Raimundo Geraldo de Carvalho ('Seu Mundim', patrono da Câmara Municipal). Usados apenas fatos `CONFIRMADO_OFICIAL`; dados exclusivamente `CONFIRMADO_SECUNDARIA` do Barão de Exu tratados apenas na aula, nunca como gabarito, conforme regra de uso da matriz. **Achado de método:** o apelido histórico 'Seu Mundim' aciona falso positivo do checador P3 (nome próprio de paciente, pensado para casos clínicos), por combinar o pronome de tratamento 'Seu' com nome próprio maiúsculo; contornado substituindo o apelido por 'Raimundo Geraldo de Carvalho' no enunciado/explicação/alternativas das questões (mantido apenas na aula, texto não verificado por esse checador). Auditoria oficial: zero bloqueios reais em História e Geografia de Exu nas duas auditorias (`audit_question_bank.py` inclusive resolveu o artefato de N pequeno de hg-03 com o crescimento da disciplina). **História e Geografia de Exu: 2/10 tópicos, 30/113 questões.** Banco geral: 1.120/1.203 | Continuar História e Geografia de Exu: hg-02 Formação e ocupação do município |
 
 | 50 | 2026-09-25 | *este commit* | **hg-02 Formação e ocupação do município** (11 questões: 3 fáceis/5 médias/3 difíceis; 2 multi-item), a partir de apenas 4 fatos `CONFIRMADO_OFICIAL` da matriz (contato da tribo Ançu com a Fazenda da Torre, papel dos vaqueiros na descoberta das terras, passagem dos jesuítas e origem do padroeiro, liderança de Joaquim Pereira de Alencar na penetração portuguesa): questões exploram múltiplos ângulos do mesmo conjunto restrito de fatos (ordem cronológica, relações causais, distinção de papéis entre vaqueiros/fazendeiros/jesuítas) para atingir a cota sem extrapolar fatos não confirmados. Uma questão testa explicitamente a diferença entre a liderança confirmada (Joaquim Pereira de Alencar) e um nome de fonte secundária não confirmada (Leonel de Alencar Rego), reforçando o cuidado editorial já documentado na matriz. Auditoria oficial: zero bloqueios reais em História e Geografia de Exu nas duas auditorias. **História e Geografia de Exu: 3/10 tópicos, 41/113 questões.** Banco geral: 1.131/1.203 | Continuar História e Geografia de Exu: hg-04 Geografia de Exu |
+
+| 51 | 2026-09-25 | *este commit* | **hg-05 Localização e limites territoriais** (11 questões: 3 fáceis/5 médias/3 difíceis; 2 multi-item), a partir dos fatos `CONFIRMADO_OFICIAL`: cinco distritos vigentes desde 1960 (Exu-sede, Tabocas, Timorante, Viração, Zé Gomes), mesorregião do Sertão Pernambucano/microrregião de Araripina, limites (Ceará ao norte; Granito ao sul; Moreilândia a leste; Bodocó a oeste) e área territorial atualizada pelo IBGE em 2024 (1.336,786 km², substituindo o valor antigo de ~1.494 km²). Questões exploram a distinção entre limite territorial direto e mera pertença à mesma microrregião (ex.: Araripina não faz limite direto com Exu, apesar de ser sede da microrregião). Auditoria oficial: zero bloqueios reais em História e Geografia de Exu; disciplina cruza N=52 questões (>=50 ativa os gates estatísticos por completo), com um aviso estatístico (V3, correta mais curta em 42,9%) já sinalizado para correção no próximo lote, antes de a disciplina fechar. **História e Geografia de Exu: 4/10 tópicos, 52/113 questões.** Banco geral: 1.142/1.203 | Continuar História e Geografia de Exu: hg-04 Geografia de Exu |
 
 ## O simulado é 100% do cargo?
 
