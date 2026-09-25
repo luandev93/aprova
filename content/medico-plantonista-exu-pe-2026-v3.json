@@ -1393,27 +1393,27 @@
               ],
               "options": [
                 {
-                  "body": "Como as três palavras começam pela letra 'c', seria impossível estabelecer qualquer ordem alfabética entre elas, sendo necessário recorrer a critério alfabético inverso, do fim do alfabeto para o início.",
+                  "body": "Como as três palavras começam pela letra 'c', seria impossível estabelecer qualquer ordem alfabética entre elas, sendo necessário recorrer a critério alfabético inverso, do fim do alfabeto para o início da sequência regular.",
                   "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "O dígrafo 'ch' não tem posição privilegiada no alfabeto; a comparação deve seguir letra a letra a partir da segunda posição de cada palavra: 'chave' (h) e 'churrasco' (h) têm a mesma segunda letra, exigindo comparação da terceira letra (a e u, respectivamente), enquanto 'cinza' (i) é comparada diretamente com o 'h' das outras duas, resultando em chave, churrasco, cinza.",
+                  "body": "O dígrafo 'ch' não tem posição privilegiada: compara-se letra a letra a partir da segunda posição. 'Chave' e 'churrasco' têm 'h' na segunda posição (empate), decidindo a terceira letra (a < u); 'cinza' tem 'i', comparado com 'h'. Ordem: chave, churrasco, cinza.",
                   "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "A resposta estaria correta, pois o dígrafo 'ch' formaria um grupo consonantal com prioridade alfabética sobre qualquer outra combinação de 'c' seguido de vogal, segundo convenção reconhecida pela norma culta vigente. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "body": "A resposta estaria correta, pois o dígrafo 'ch' formaria um grupo consonantal com prioridade alfabética sobre qualquer outra combinação de 'c' seguido de vogal, segundo convenção reconhecida pela norma culta vigente na língua portuguesa contemporânea.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "A ordem correta seria cinza, chave, churrasco, pois a letra 'i' de 'cinza' viria sempre antes de qualquer dígrafo iniciado por 'c', independentemente da segunda letra das demais palavras comparadas.",
+                  "body": "A ordem correta seria cinza, chave, churrasco, pois a letra 'i' de 'cinza' viria sempre antes de qualquer dígrafo iniciado por 'c', independentemente da segunda letra das demais palavras comparadas nessa lista de três termos.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "A ordem correta seria churrasco, cinza, chave, comparando apenas o número total de letras de cada palavra, da mais longa para a mais curta, e não a sequência de letras que compõem cada termo.",
+                  "body": "A ordem correta seria churrasco, cinza, chave, comparando apenas o número total de letras de cada palavra, da mais longa para a mais curta, e não a sequência de letras que compõem cada termo analisado na questão.",
                   "is_correct": false,
                   "position": 5
                 }
@@ -3661,13 +3661,13 @@
                   "position": 1
                 },
                 {
-                  "body": "I, III e IV, apenas.",
-                  "is_correct": true,
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -3700,13 +3700,13 @@
                   "position": 1
                 },
                 {
-                  "body": "Na primeira frase, a oração adjetiva é explicativa (com vírgulas): todos os funcionários chegaram atrasados e todos foram advertidos. Na segunda, a oração é restritiva (sem vírgulas): apenas os funcionários que chegaram atrasados foram advertidos, havendo outros que não chegaram atrasados e não foram advertidos.",
-                  "is_correct": true,
+                  "body": "Na primeira frase, a oração entre vírgulas seria um aposto explicativo referente à empresa, e não uma oração adjetiva relacionada aos funcionários, alterando completamente a análise sintática da construção apresentada. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "Na primeira frase, a oração entre vírgulas seria um aposto explicativo referente à empresa, e não uma oração adjetiva relacionada aos funcionários, alterando completamente a análise sintática da construção apresentada. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
-                  "is_correct": false,
+                  "body": "Na primeira frase, a oração adjetiva é explicativa (com vírgulas): todos os funcionários chegaram atrasados e todos foram advertidos. Na segunda, a oração é restritiva (sem vírgulas): apenas os funcionários que chegaram atrasados foram advertidos, havendo outros que não chegaram atrasados e não foram advertidos.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -4227,13 +4227,13 @@
                   "position": 3
                 },
                 {
-                  "body": "I, III e IV, apenas.",
-                  "is_correct": true,
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "I e II, apenas.",
-                  "is_correct": false,
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -4490,13 +4490,13 @@
                   "position": 1
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -5402,27 +5402,27 @@
               ],
               "options": [
                 {
-                  "body": "A estabilidade da tonicidade se aplicaria apenas a monossílabos, variando livremente em todas as palavras de duas ou mais sílabas conforme fatores de entonação regional ou social do falante que pronuncia a palavra.",
+                  "body": "A estabilidade da tonicidade se aplicaria apenas a monossílabos, variando livremente em todas as palavras de duas ou mais sílabas conforme fatores de entonação regional ou social do falante que a pronuncia em qualquer contexto comunicativo.",
                   "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "A tonicidade de uma palavra, fixada sua forma e classe gramatical, é estável e não varia conforme o contexto sintático da frase; o que pode variar é a classe gramatical de uma mesma sequência gráfica (como em homógrafas heterotônicas), alterando a tonicidade associada a cada uso específico, mas isso não significa que a tonicidade de uma palavra fixa seja instável dentro de seu próprio uso.",
+                  "body": "A tonicidade de uma palavra fixa é estável, não variando pelo contexto sintático; o que varia é a classe gramatical de uma mesma sequência gráfica (homógrafas heterotônicas), alterando a tonicidade associada a cada uso específico.",
                   "is_correct": true,
                   "position": 2
                 },
                 {
-                  "body": "A tonicidade dependeria exclusivamente da entonação afetiva do falante em cada situação comunicativa específica, podendo a mesma palavra, na mesma classe gramatical, alternar livremente sua sílaba tônica conforme a emoção expressa. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "body": "A tonicidade dependeria exclusivamente da entonação afetiva do falante em cada situação comunicativa específica, podendo a mesma palavra, na mesma classe gramatical, alternar livremente sua sílaba tônica conforme a emoção do momento expressa.",
                   "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "A tonicidade variaria livremente conforme o contexto sintático em que a palavra fosse empregada, mesmo mantendo a mesma classe gramatical e a mesma forma escrita em todas as ocorrências analisadas na frase.",
+                  "body": "A tonicidade variaria livremente conforme o contexto sintático em que a palavra fosse empregada, mesmo mantendo a mesma classe gramatical e a mesma forma escrita em todas as ocorrências analisadas ao longo de qualquer frase ou período do texto.",
                   "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Homógrafas heterotônicas não existiriam na língua portuguesa, sendo esse fenômeno exclusivo do espanhol, língua na qual a tonicidade dependeria inteiramente do contexto sintático em que cada palavra aparecesse.",
+                  "body": "Homógrafas heterotônicas não existiriam na língua portuguesa, sendo esse fenômeno exclusivo do espanhol, língua na qual a tonicidade dependeria inteiramente do contexto sintático em que cada palavra apareceria dentro de uma frase qualquer.",
                   "is_correct": false,
                   "position": 5
                 }
@@ -5544,13 +5544,13 @@
                   "position": 3
                 },
                 {
-                  "body": "'Fantasma' é substantivo concreto, pois nomeia um ser concebido com existência própria e autônoma na imaginação (independentemente de existir de fato no mundo real); 'beleza' é abstrato, pois nomeia uma qualidade que depende de outro ser para existir, não tendo autonomia própria.",
-                  "is_correct": true,
+                  "body": "A classificação estaria correta, já que substantivos concretos exigiriam comprovação científica da existência real do ser nomeado, critério que 'fantasma' não atenderia por se tratar de entidade imaginária e sobrenatural.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "A classificação estaria correta, já que substantivos concretos exigiriam comprovação científica da existência real do ser nomeado, critério que 'fantasma' não atenderia por se tratar de entidade imaginária e sobrenatural.",
-                  "is_correct": false,
+                  "body": "'Fantasma' é substantivo concreto, pois nomeia um ser concebido com existência própria e autônoma na imaginação (independentemente de existir de fato no mundo real); 'beleza' é abstrato, pois nomeia uma qualidade que depende de outro ser para existir, não tendo autonomia própria.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -6007,13 +6007,13 @@
               ],
               "options": [
                 {
-                  "body": "A frase original precisa de crase: como o teste de substituição produz 'ao' (a + o), isso indica que, no feminino, deve ocorrer a fusão da preposição 'a' com o artigo 'a', resultando em 'Fui à escola pela manhã'.",
-                  "is_correct": true,
+                  "body": "O teste de substituição seria inconclusivo nesse caso, sendo necessário aplicar outro critério, como a análise do sentido genérico ou determinado da palavra 'escola', para decidir sobre a necessidade de crase.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "O teste de substituição seria inconclusivo nesse caso, sendo necessário aplicar outro critério, como a análise do sentido genérico ou determinado da palavra 'escola', para decidir sobre a necessidade de crase.",
-                  "is_correct": false,
+                  "body": "A frase original precisa de crase: como o teste de substituição produz 'ao' (a + o), isso indica que, no feminino, deve ocorrer a fusão da preposição 'a' com o artigo 'a', resultando em 'Fui à escola pela manhã'.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -6085,13 +6085,13 @@
               ],
               "options": [
                 {
-                  "body": "Não há crase porque 'pessoas desonestas' está em sentido genérico e indeterminado, sem artigo definido; a crase não ocorre diante de substantivo feminino em sentido genérico, mesmo quando o verbo exige a preposição 'a'.",
-                  "is_correct": true,
+                  "body": "Não há crase porque a palavra 'pessoas' estaria no plural, e substantivos femininos no plural nunca admitiriam crase, ao contrário do que ocorreria com a mesma palavra empregada no singular em outro contexto.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "Não há crase porque a palavra 'pessoas' estaria no plural, e substantivos femininos no plural nunca admitiriam crase, ao contrário do que ocorreria com a mesma palavra empregada no singular em outro contexto.",
-                  "is_correct": false,
+                  "body": "Não há crase porque 'pessoas desonestas' está em sentido genérico e indeterminado, sem artigo definido; a crase não ocorre diante de substantivo feminino em sentido genérico, mesmo quando o verbo exige a preposição 'a'.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -6212,13 +6212,13 @@
                   "position": 2
                 },
                 {
-                  "body": "Não haveria crase: o teste 'voltar de' resultando em 'de Portugal' (sem 'da') indica que o nome do lugar não admite artigo em uso corrente, e por isso, mesmo que o verbo exigisse a preposição 'a', a construção seria apenas 'a Portugal', sem acento grave.",
-                  "is_correct": true,
+                  "body": "O teste de substituição por 'voltar de' seria inconclusivo para nomes de países, sendo necessário aplicar exclusivamente o teste de substituição por palavra masculina equivalente para decidir sobre a crase nesse caso. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "O teste de substituição por 'voltar de' seria inconclusivo para nomes de países, sendo necessário aplicar exclusivamente o teste de substituição por palavra masculina equivalente para decidir sobre a crase nesse caso. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
-                  "is_correct": false,
+                  "body": "Não haveria crase: o teste 'voltar de' resultando em 'de Portugal' (sem 'da') indica que o nome do lugar não admite artigo em uso corrente, e por isso, mesmo que o verbo exigisse a preposição 'a', a construção seria apenas 'a Portugal', sem acento grave.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -6280,13 +6280,13 @@
               ],
               "options": [
                 {
-                  "body": "'Às pressas' é locução adverbial feminina consagrada pelo uso, categoria que recebe crase por convenção gramatical, independentemente de haver um verbo específico exigindo a preposição 'a' antes da expressão isoladamente considerada.",
-                  "is_correct": true,
+                  "body": "A crase ocorreria apenas porque 'pressas' estaria no plural, sendo a forma no singular, 'a pressa', a única que dispensaria o acento grave nessa mesma locução adverbial empregada no bilhete analisado pelo estudante.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "A crase ocorreria apenas porque 'pressas' estaria no plural, sendo a forma no singular, 'a pressa', a única que dispensaria o acento grave nessa mesma locução adverbial empregada no bilhete analisado pelo estudante.",
-                  "is_correct": false,
+                  "body": "'Às pressas' é locução adverbial feminina consagrada pelo uso, categoria que recebe crase por convenção gramatical, independentemente de haver um verbo específico exigindo a preposição 'a' antes da expressão isoladamente considerada.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -6368,13 +6368,13 @@
                   "position": 2
                 },
                 {
-                  "body": "Ambas estão corretas, mas por razões diferentes: 'à sede' tem crase porque 'sede' é substantivo feminino determinado (por 'da instituição'), regido por verbo que exige a preposição 'a' ('comparecer a'); 'às 9 horas' tem crase pela convenção de expressões de horário determinado, com artigo definido plural.",
-                  "is_correct": true,
+                  "body": "Nenhuma das duas ocorrências estaria correta, sendo necessário reescrever o edital substituindo ambas as expressões por construções equivalentes sem a preposição 'a', eliminando qualquer necessidade de decidir sobre a crase. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "Nenhuma das duas ocorrências estaria correta, sendo necessário reescrever o edital substituindo ambas as expressões por construções equivalentes sem a preposição 'a', eliminando qualquer necessidade de decidir sobre a crase. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
-                  "is_correct": false,
+                  "body": "Ambas estão corretas, mas por razões diferentes: 'à sede' tem crase porque 'sede' é substantivo feminino determinado (por 'da instituição'), regido por verbo que exige a preposição 'a' ('comparecer a'); 'às 9 horas' tem crase pela convenção de expressões de horário determinado, com artigo definido plural.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -6514,18 +6514,18 @@
               ],
               "options": [
                 {
-                  "body": "Não deveria receber crase: 'a quantia devida' funciona como objeto direto do verbo 'pagar' (pagar algo), sem preposição exigida por regência nessa posição; apenas 'à parte contrária' recebe crase, pois 'pagar a alguém' exige a preposição 'a' (objeto indireto), combinada com o artigo feminino determinando 'parte'.",
-                  "is_correct": true,
-                  "position": 1
-                },
-                {
                   "body": "Nenhuma das duas ocorrências deveria receber crase, sendo 'à parte contrária' um erro da petição, já que 'parte' estaria em sentido genérico, não admitindo artigo definido nessa construção jurídica específica.",
                   "is_correct": false,
-                  "position": 2
+                  "position": 1
                 },
                 {
                   "body": "A primeira ocorrência deveria receber crase, e a segunda não, invertendo a análise correta sobre qual das duas palavras exerce função de objeto direto e qual exerce função de objeto indireto na estrutura da frase.",
                   "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Não deveria receber crase: 'a quantia devida' funciona como objeto direto do verbo 'pagar' (pagar algo), sem preposição exigida por regência nessa posição; apenas 'à parte contrária' recebe crase, pois 'pagar a alguém' exige a preposição 'a' (objeto indireto), combinada com o artigo feminino determinando 'parte'.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -6536,6 +6536,1518 @@
                 {
                   "body": "Ambas as ocorrências deveriam receber crase, já que 'pagar' exigiria a preposição 'a' tanto para o valor pago quanto para o destinatário do pagamento, aplicando-se a mesma regra de regência às duas posições da frase.",
                   "is_correct": false,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aula — Uso de Letras (S, SS, C, Ç, Z, X)",
+          "position": 13,
+          "content_markdown": "# Uso de Letras (S, SS, C, Ç, Z, X)\n\n## 1. O problema geral: letras com o mesmo som\n\nEm português, mais de uma letra ou combinação de letras pode representar o mesmo fonema. O som de \"s\" surdo (como em \"sapo\") pode ser grafado com s, ss, c, ç ou x, dependendo da palavra e da posição. O som de \"z\" (sonoro) pode ser grafado com s, z ou x. Não há regra fonética que resolva todos os casos; muitos dependem da origem etimológica da palavra e devem ser aprendidos pela prática de leitura e consulta ao dicionário.\n\n## 2. Uso do S\n\nUsa-se \"s\" (não \"z\" nem \"ss\"): após ditongo, em geral (\"coisa\", \"pausa\"); em sufixos formadores de adjetivo pátrio e de qualidade: \"-ês/-esa\" (português, francesa), \"-oso/-osa\" (gostoso, cuidadosa); em formas do verbo \"pôr\" e seus derivados (pus, pôs, quis); depois de consoante em alguns radicais (\"pensar\", \"curso\"); em substantivos derivados de verbos terminados em -der, -dir, -ter, -tir (expandir → expansão, mas repetir → repetição, atenção à exceção quando muda para ç).\n\n## 3. Uso do SS\n\nUsa-se \"ss\" entre vogais para representar o som de \"s\" surdo, quando a palavra deriva de uma forma que já tinha \"ss\" no radical ou por convenção consolidada: passar, assunto, professor, interesse. Contrasta com \"s\" simples entre vogais, que representa o som de \"z\": casa, camisa, asa.\n\n## 4. Uso do Ç\n\nUsa-se \"ç\" apenas antes de a, o, u (nunca antes de e, i) para representar o som de \"s\" surdo: laço, moço, açúcar. Antes de e/i, o mesmo som é grafado com \"c\": cera, cidade. O \"ç\" costuma aparecer em substantivos derivados de verbos terminados em -ter (deter → detenção seria exceção; conter → contenção), mas o padrão mais confiável é: verbos terminados em -ceder, -ceber, -cutir, -mitir, entre outros, geram substantivos em -ção com ç ou c conforme o radical de origem (nem todo caso segue regra fechada, exigindo conhecimento da palavra específica).\n\n## 5. Uso do Z\n\nUsa-se \"z\" em palavras derivadas com sufixos -ez, -eza (formadores de substantivos abstratos a partir de adjetivos: rico → riqueza, macio → maciez), -izar (verbos formados a partir de adjetivo ou substantivo: civilizar, realizar) e -uzir (verbos como reduzir, produzir, traduzir). Também se usa \"z\" quando a palavra primitiva já tem \"z\" (razão → razoável).\n\n## 6. Uso do X\n\nUsa-se \"x\" (com som de \"ch\") em geral depois de ditongo (caixa, frouxo), depois da sílaba inicial \"en-\" (enxada, enxame — exceto quando a palavra primitiva já tem \"ch\": encher, de cheio), depois da sílaba inicial \"me-\" (mexer, mexerico) e em palavras de origem indígena ou africana incorporadas ao português (xingar, xará). O \"x\" também pode ter valor de \"z\" (exame, exílio) ou de \"cs\" (fixo, táxi, sexo).\n\n## 7. Palavras homófonas com grafias diferentes\n\nMuitos erros ortográficos decorrem de palavras homófonas (mesmo som, grafia diferente, sentidos distintos): \"cessão\" (ato de ceder) e \"sessão\" (reunião) e \"seção\"/\"secção\" (divisão, parte de um todo); \"concerto\" (apresentação musical) e \"conserto\" (reparo); \"cela\" (compartimento de prisão) e \"sela\" (arreio de cavalo); \"censo\" (recenseamento) e \"senso\" (juízo, percepção).\n\n## 8. Armadilhas de prova\n\n- Confundir palavras homófonas de grafia diferente e sentido distinto (cessão/sessão/seção, concerto/conserto).\n- Usar \"ç\" antes de e/i, quando a regra exige \"c\" nessa posição (o \"ç\" só ocorre antes de a, o, u).\n- Errar a grafia de substantivos abstratos derivados de adjetivo com sufixo -ez/-eza, trocando por -es/-esa (regra de gentílico/qualidade, não de abstração).\n- Confundir o som de \"s\" surdo entre vogais (grafado \"ss\") com o som de \"z\" (grafado \"s\" simples) na mesma posição.\n- Não reconhecer que \"x\" pode ter quatro valores fonéticos diferentes (ch, z, cs, s), exigindo atenção à palavra específica, não a uma regra fonética única.\n\n## 9. Referências\n\n- Academia Brasileira de Letras. Vocabulário Ortográfico da Língua Portuguesa (VOLP), 6ª edição.\n- Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.\n- Cegalla, Domingos Paschoal. Novíssima Gramática da Língua Portuguesa.",
+          "topic_keys": [
+            "lp-13"
+          ],
+          "questions": [
+            {
+              "statement": "Em uma ata de reunião, lê-se: 'A próxima cessão será realizada na sala principal, conforme cronograma aprovado'. Um revisor aponta um erro ortográfico nessa frase, relacionado a uma palavra homófona empregada incorretamente. Qual é o erro e a correção adequada?",
+              "explanation": "'Cessão' (ato de ceder) foi empregada indevidamente no lugar de 'sessão' (reunião, encontro) — palavras homófonas (mesmo som) com grafias e sentidos diferentes. A forma correta é 'A próxima sessão será realizada...'.\n\nReferência: Academia Brasileira de Letras, VOLP, 6ª edição; Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-13"
+              ],
+              "options": [
+                {
+                  "body": "O erro estaria em 'sala principal', expressão que deveria ser substituída por 'sala principau', grafia que representaria corretamente a pronúncia da palavra segundo convenção ortográfica regional específica.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O erro estaria em 'próxima', que deveria ser substituída por 'próxsima', grafia correta segundo a norma culta para esse tipo de adjetivo empregado antes de substantivos relacionados a eventos e reuniões formais.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Não haveria erro ortográfico na frase, sendo 'cessão' e 'sessão' formas intercambiáveis e sinônimas na língua portuguesa, ambas adequadas para designar um encontro ou reunião formal como o mencionado na ata.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O erro está em 'cessão' (ato de ceder), empregada indevidamente no lugar de 'sessão' (reunião, encontro); a forma correta é 'A próxima sessão será realizada na sala principal'.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "O erro estaria em 'realizada', que deveria ser substituída por 'realisada', com 's' no lugar do 'z', já que essa seria a grafia correta para o particípio desse verbo segundo a norma ortográfica vigente na língua.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um estudante escreve 'A senhora foi convidada para o consêrto de piano no teatro municipal' e um professor aponta um erro ortográfico. Qual é o erro e sua correção?",
+              "explanation": "'Consêrto' está incorreto: a palavra para apresentação musical é 'concerto' (sem circunflexo, 'c' inicial). 'Conserto', com 's', significa reparo — são palavras homófonas com grafias e sentidos diferentes.\n\nReferência: Academia Brasileira de Letras, VOLP, 6ª edição; Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-13"
+              ],
+              "options": [
+                {
+                  "body": "O erro estaria em 'teatro municipal', expressão que deveria ser substituída por 'teatro munisipal', grafia que representaria corretamente a pronúncia dessa expressão segundo convenção ortográfica da língua portuguesa.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O erro estaria em 'senhora', que deveria ser grafada 'senhóra', com acento agudo na segunda sílaba, forma exigida pela norma culta para esse substantivo quando empregado em contextos formais de convite.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O erro estaria apenas na ausência de acento agudo na primeira sílaba da palavra, devendo ser grafada 'cónserto', forma que representaria corretamente a pronúncia da palavra segundo a norma ortográfica vigente.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Não haveria erro na frase, sendo 'consêrto' grafia alternativa aceita pela norma culta para designar apresentação musical, equivalente a 'concerto', ambas as formas reconhecidas pelos principais dicionários da língua.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O erro está em 'consêrto', com 'ê' e sentido de reparo; a palavra correta para designar apresentação musical é 'concerto', sem circunflexo e com 'c' inicial; 'conserto', com 's', é que significa reparo.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um documento oficial, lê-se: 'O censo demográfico revelou dados importantes sobre a população local'. Um estudante pergunta se 'censo' poderia ser substituído por 'senso' sem alteração de sentido. Qual é a resposta correta?",
+              "explanation": "'Censo' designa o recenseamento oficial da população; 'senso' designa juízo, percepção. São palavras homófonas (mesmo som) com sentidos completamente diferentes, não intercambiáveis, apesar da grafia semelhante.\n\nReferência: Academia Brasileira de Letras, VOLP, 6ª edição; Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-13"
+              ],
+              "options": [
+                {
+                  "body": "Não poderia, mas pelo motivo invertido: 'senso' designaria o recenseamento oficial, e 'censo' designaria juízo ou percepção, invertendo a relação correta de sentido entre as duas palavras homófonas mencionadas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Poderia ser substituído apenas em textos informais, sendo 'censo' a única forma aceita em documentos oficiais, distinção que dependeria do registro do texto, e não do sentido diferente das duas palavras analisadas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A substituição seria irrelevante para o sentido do documento, já que ambas as palavras se relacionariam igualmente a dados estatísticos e demográficos, tema central do texto oficial mencionado no enunciado da questão.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Poderia ser substituído livremente, já que 'censo' e 'senso' seriam grafias alternativas da mesma palavra, ambas aceitas pela norma culta para designar o recenseamento oficial da população mencionado no documento.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Não poderia: 'censo' designa o recenseamento oficial da população, enquanto 'senso' designa juízo, percepção ou capacidade de julgamento; são palavras homófonas com sentidos completamente diferentes, não intercambiáveis.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um estudante escreve as palavras 'laço', 'moço' e 'açúcar', todas com a letra 'ç', e pergunta por que não poderia usar 'c' simples no lugar do 'ç' nessas palavras, já que ambas as letras podem representar o som de 's' surdo. Qual é a explicação correta?",
+              "explanation": "'Ç' só é usado antes de a, o, u (nunca antes de e, i); 'c' simples, com o mesmo som de 's' surdo, é usado antes de e, i. Como 'laço', 'moço' e 'açúcar' têm 'ç' seguido de a, o, u, a grafia está correta e não admite substituição por 'c'.\n\nReferência: Academia Brasileira de Letras, VOLP, 6ª edição; Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-13"
+              ],
+              "options": [
+                {
+                  "body": "A escolha entre 'c' e 'ç' dependeria exclusivamente da origem etimológica de cada palavra, sendo irrelevante a vogal seguinte, critério que não se aplicaria à análise das três palavras mencionadas pelo estudante.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Poderia usar 'c' simples em qualquer uma das três palavras, já que 'c' e 'ç' seriam letras completamente intercambiáveis em português, representando o mesmo som de 's' surdo em qualquer posição da palavra.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "As três palavras deveriam ser grafadas com 's' simples, e não com 'ç' nem com 'c', já que essa seria a forma mais simples e direta de representar o som de 's' surdo em qualquer contexto da língua portuguesa.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "'Ç' é usado sempre antes de a, o, u, nunca antes de e, i, para representar o som de 's' surdo; 'c' simples, com esse mesmo som, é usado antes de e, i; como as três palavras têm 'ç' seguido de a, o e u, respectivamente, a grafia com cedilha está correta.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "A regra correta seria o oposto: 'ç' seria usado antes de e, i, e 'c' simples seria usado antes de a, o, u, invertendo a distribuição correta apresentada na explicação sobre as três palavras analisadas pelo estudante.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre o uso de letras com som semelhante no português, analise as proposições.\n\nI. 'Ç' é usado apenas antes de a, o, u, nunca antes de e, i.\nII. 'Ss' entre vogais representa o som de 's' surdo, contrastando com 's' simples entre vogais, que representa o som de 'z'.\nIII. Palavras homófonas têm sempre a mesma grafia, apenas sentidos diferentes conforme o contexto.\nIV. 'X' pode ter valor fonético de 'ch', 'z', 'cs' ou 's', dependendo da palavra específica.\n\nAssinale a combinação correta.",
+              "explanation": "'Ç' só antes de a/o/u; 'ss' entre vogais tem som de 's' surdo, diferente de 's' simples (som de 'z'); homófonas têm o MESMO SOM mas GRAFIAS DIFERENTES (o oposto do afirmado na proposição III); 'x' pode ter quatro valores fonéticos distintos.\n\nReferência: Academia Brasileira de Letras, VOLP, 6ª edição; Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-13"
+              ],
+              "options": [
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um texto, aparecem as palavras 'riqueza' e 'maciez', ambas derivadas de adjetivos ('rico' e 'macio') por meio de sufixo formador de substantivo abstrato. Um estudante pergunta por que ambas usam 'z', e não 's', nesse tipo de derivação. Qual é a explicação correta?",
+              "explanation": "Os sufixos '-eza' e '-ez', formadores de substantivos abstratos a partir de adjetivos, são grafados com 'z' por convenção consolidada — regra relativamente confiável para esse padrão, diferente de outros casos que dependem mais da etimologia individual de cada palavra.\n\nReferência: Academia Brasileira de Letras, VOLP, 6ª edição; Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-13"
+              ],
+              "options": [
+                {
+                  "body": "A grafia com 'z' ocorreria apenas em 'riqueza', sendo 'maciez' uma exceção que deveria ser grafada com 's', invertendo a análise apresentada sobre a regra de formação desses dois substantivos abstratos específicos. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A grafia com 'z' se aplicaria apenas a adjetivos terminados em vogal, como 'rico' e 'macio', sendo obrigatória a grafia com 's' para substantivos abstratos derivados de adjetivos terminados em consoante.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Os sufixos '-eza' e '-ez' seriam grafados com 's', e não com 'z', sendo 'riqueza' e 'maciez' grafias incorretas que deveriam ser substituídas por 'riquesa' e 'macies' segundo a norma culta vigente na língua.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A escolha entre 's' e 'z' nesses sufixos dependeria exclusivamente do número de sílabas da palavra primitiva, sendo 'z' reservado a adjetivos dissílabos e 's' reservado a adjetivos com três ou mais sílabas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Os sufixos '-eza' e '-ez', usados para formar substantivos abstratos a partir de adjetivos, são grafados com 'z' por convenção consolidada da língua; essa é uma regra relativamente confiável para esse padrão específico de derivação, diferente de outros casos em que a grafia depende mais da etimologia individual da palavra.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um texto, aparece a palavra 'enxada' e um estudante pergunta por que ela é grafada com 'x', e não com 'ch', já que ambas as letras podem representar o mesmo som nessa posição da palavra. Qual é a explicação correta?",
+              "explanation": "Usa-se 'x' depois da sílaba inicial 'en-' (enxada, enxame), regra relativamente consistente, exceto quando a palavra primitiva já tem 'ch', como 'encher' (de 'cheio'), que mantém 'ch' mesmo após o prefixo 'en-'.\n\nReferência: Academia Brasileira de Letras, VOLP, 6ª edição; Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-13"
+              ],
+              "options": [
+                {
+                  "body": "Usa-se 'x' (não 'ch') depois da sílaba inicial 'en-', como em 'enxada' e 'enxame'; essa é uma regra relativamente consistente, com exceção de palavras cuja forma primitiva já tem 'ch', como 'encher' (de 'cheio'), que mantém o 'ch' mesmo após o prefixo 'en-'.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A regra seria válida apenas para substantivos, sendo obrigatória a grafia com 'ch' quando a palavra formada com o prefixo 'en-' funcionasse como verbo, distinção que não se aplicaria ao caso de 'enxada' analisado.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A escolha entre 'x' e 'ch' depois de 'en-' seria completamente arbitrária e sem qualquer regra reconhecida pela norma culta, dependendo exclusivamente da preferência estilística de cada autor ao grafar a palavra.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A palavra deveria ser grafada com 'ch', e não com 'x', sendo 'enchada' a forma correta segundo a norma culta vigente, já que toda palavra iniciada por 'en-' exigiria obrigatoriamente essa grafia com dígrafo consonantal. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A palavra 'enxada' seria exceção rara e isolada dentro da língua portuguesa, não representando padrão algum aplicável a outras palavras iniciadas pela mesma sílaba 'en-' seguida do som de 'ch' na pronúncia corrente.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um relatório, lê-se: 'Foi necessário fazer um novo cálculo de expanção do orçamento'. Um revisor aponta um erro ortográfico em 'expanção'. Qual é a correção adequada e sua justificativa?",
+              "explanation": "A forma correta é 'expansão', com 's': deriva de 'expandir', e substantivos derivados de verbos terminados em '-dir' costumam manter 's' na forma nominal, diferente de outros padrões que resultam em 'ção' com 'ç' (como 'deter' → 'detenção').\n\nReferência: Academia Brasileira de Letras, VOLP, 6ª edição; Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-13"
+              ],
+              "options": [
+                {
+                  "body": "A forma correta é 'expansão', com 's', e não 'ç': o substantivo deriva do verbo 'expandir', e substantivos derivados de verbos terminados em -dir costumam manter 's' na forma nominal correspondente, diferente de outros padrões de derivação que resultam em 'ção' com 'ç'.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A forma correta seria 'expansam', substituindo toda a terminação '-ção' por '-sam', grafia que representaria mais fielmente a pronúncia da palavra segundo convenção ortográfica específica desse tipo de substantivo.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O erro estaria em 'cálculo', que deveria ser grafado 'calculo', sem acento gráfico, e não em 'expanção', palavra que estaria corretamente grafada segundo a norma ortográfica vigente para esse tipo de substantivo.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A forma 'expanção' estaria correta, sendo 'expansão' a grafia incorreta, já que substantivos derivados de verbos terminados em '-dir' exigiriam sempre a grafia com 'ç', e nunca com 's', segundo a norma culta vigente. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Ambas as formas estariam corretas e seriam aceitas como variantes ortográficas equivalentes pela norma culta da língua portuguesa, cabendo ao autor do relatório escolher livremente entre as duas grafias apresentadas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre o uso de s, ss, c, ç, z e x em contextos específicos, analise as proposições.\n\nI. 'Cela' (compartimento de prisão) e 'sela' (arreio de cavalo) são palavras homófonas com sentidos diferentes.\nII. O sufixo '-izar', usado para formar verbos a partir de adjetivo ou substantivo (civilizar, realizar), é grafado com 'z'.\nIII. Verbos como 'reduzir', 'produzir' e 'traduzir', com o sufixo '-uzir', são grafados com 's', e não com 'z'.\nIV. 'S' entre vogais pode representar o som de 'z', diferente de 'ss' entre vogais, que representa o som de 's' surdo.\n\nAssinale a combinação correta.",
+              "explanation": "Cela/sela são homófonas com sentidos diferentes; '-izar' é grafado com z; verbos com sufixo '-uzir' (reduzir, produzir, traduzir) são grafados com Z, não com s (o oposto do afirmado na proposição III); 's' entre vogais soa como 'z', diferente de 'ss', que soa como 's' surdo.\n\nReferência: Academia Brasileira de Letras, VOLP, 6ª edição; Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-13"
+              ],
+              "options": [
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um editor revisa um texto jurídico que contém a frase 'A seção de recursos humanos aprovou a secção do departamento em duas unidades menores, mediante cessão de responsabilidades entre os gestores'. Considerando que 'seção', 'secção' e 'cessão' aparecem no mesmo período, com sentidos relacionados mas distintos, qual análise está correta?",
+              "explanation": "'Seção' e 'secção' são variantes aceitas para o mesmo sentido (divisão, parte de um todo); 'cessão' (ato de ceder, transferir) tem sentido diferente. A frase emprega corretamente as três formas, cada uma com seu sentido apropriado no contexto.\n\nReferência: Academia Brasileira de Letras, VOLP, 6ª edição; Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-13"
+              ],
+              "options": [
+                {
+                  "body": "'Secção' estaria grafada incorretamente, sendo 'cessão' a única forma aceita para indicar divisão em unidades menores, e 'seção' reservada exclusivamente para o sentido de transferência de responsabilidades entre os gestores.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "As três palavras seriam sinônimas perfeitas e completamente intercambiáveis entre si, podendo qualquer uma substituir as demais no texto sem qualquer alteração de sentido ou adequação à norma culta vigente na língua portuguesa.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "'Cessão' estaria empregada incorretamente no texto, devendo ser substituída por 'secção', já que ambas as palavras teriam exatamente o mesmo sentido de divisão administrativa dentro de uma mesma organização ou departamento. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "'Seção' e 'secção' são variantes gráficas aceitas para o mesmo sentido (divisão, parte de um todo — a segunda forma preserva o 'c' etimológico, mais comum em Portugal), enquanto 'cessão' (ato de ceder) tem sentido diferente; a frase emprega corretamente 'seção' (departamento) e 'secção' (divisão em unidades) como variantes do mesmo conceito, e 'cessão' com sentido de transferência de responsabilidades.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "O texto conteria erro ortográfico grave em todas as três ocorrências, sendo a forma correta para as três situações apenas 'ceção', grafia unificada que substituiria as demais variantes mencionadas no período analisado pelo editor.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um professor apresenta as palavras 'exame', 'fixo' e 'trouxe', todas com 'x', e pede aos alunos que identifiquem o valor fonético do 'x' em cada uma. Um aluno afirma que o 'x' sempre representa o mesmo som nas três palavras, já que a letra é idêntica nos três casos. Por que essa afirmação está incorreta?",
+              "explanation": "O 'x' tem até quatro valores fonéticos diferentes conforme a palavra: 'z' (exame), 'cs' (fixo), 'ch' (trouxe), além de 's' em alguns casos (próximo). A mesma letra representa sons distintos, exigindo conhecimento da palavra específica, não uma regra fonética única e mecânica.\n\nReferência: Academia Brasileira de Letras, VOLP, 6ª edição; Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-13"
+              ],
+              "options": [
+                {
+                  "body": "O 'x' tem valores fonéticos diferentes conforme a palavra: em 'exame', soa como 'z'; em 'fixo', soa como 'cs' (/ks/); em 'trouxe' (do verbo trazer), soa como 'ch'; a mesma letra representa até quatro sons distintos na língua portuguesa, exigindo conhecimento da palavra específica, não uma regra fonética única.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A afirmação do aluno estaria correta, já que o 'x' representaria sempre o mesmo som em qualquer palavra da língua portuguesa, sendo esse padrão uma das características mais regulares da ortografia do português.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O valor fonético do 'x' dependeria exclusivamente da posição da letra na palavra (início, meio ou fim), e não da palavra específica em si, critério que explicaria de forma mais simples a variação observada nos três exemplos. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A variação de som do 'x' ocorreria apenas em palavras de origem estrangeira incorporadas ao português, não se aplicando a palavras de formação vernácula como as três apresentadas pelo professor na atividade.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O 'x' teria dois valores fonéticos possíveis, e não quatro, sendo 'ch' e 'z' os únicos sons que essa letra poderia representar, excluindo a possibilidade do som de 'cs' presente em palavras como 'fixo' e 'táxi'.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre casos avançados de grafia envolvendo s, ss, c, ç, z e x, analise as proposições.\n\nI. Não existe regra fonética única que resolva todos os casos de grafia entre s/ss/c/ç/z/x; muitos dependem da etimologia da palavra.\nII. 'Deter' gera o substantivo 'detenção', com 'ç', seguindo exatamente o mesmo padrão de derivação de 'expandir' (que gera 'expansão', com 's').\nIII. O 'x' pode ter valor de 's' em algumas palavras, como 'próximo', além dos valores de 'ch', 'z' e 'cs'.\nIV. Toda palavra com som de 's' surdo entre vogais é obrigatoriamente grafada com 'ss', nunca com 'ç' ou 'c'.\n\nAssinale a combinação correta.",
+              "explanation": "Não há regra fonética única, dependendo de etimologia; 'deter' gera 'detenção' com padrão DIFERENTE de 'expandir'/'expansão' (não é o mesmo padrão, como afirma a proposição II); 'x' pode soar como 's' em 'próximo'; nem todo som de 's' surdo entre vogais é 'ss' — pode ser 'ç' ou 'c' dependendo da palavra (ex.: 'nação').\n\nReferência: Academia Brasileira de Letras, VOLP, 6ª edição; Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-13"
+              ],
+              "options": [
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "II e IV, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I e III, apenas.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aula — Uso do Hífen",
+          "position": 14,
+          "content_markdown": "# Uso do Hífen\n\n## 1. Contexto: o Acordo Ortográfico simplificou, mas não eliminou o hífen\n\nO Acordo Ortográfico vigente desde 2016 simplificou consideravelmente as regras de hífen, especialmente em palavras compostas com prefixos, mas o hífen continua a existir na língua portuguesa em diversos contextos: palavras compostas por justaposição consolidada, alguns prefixos, e na ligação de pronomes átonos ao verbo (ênclise e mesóclise).\n\n## 2. Regra geral dos prefixos: última letra do prefixo e primeira do segundo elemento\n\nA regra central do acordo vigente para prefixos (como \"auto-\", \"extra-\", \"infra-\", \"ultra-\", \"semi-\", \"super-\", \"hiper-\", \"inter-\", \"co-\", \"re-\", \"pre-\", entre outros) é: usa-se hífen quando a última letra do prefixo é igual à primeira letra do segundo elemento (\"auto-observação\", \"anti-inflamatório\", \"micro-ondas\"); não se usa hífen quando as letras são diferentes, unindo-se as palavras (\"autoescola\", \"extraescolar\", \"infraestrutura\"), exceto diante de h, quando os prefixos \"co-\" e \"re-\" perdem o h do elemento seguinte e se aglutinam sem hífen (\"coabitar\", \"reabilitar\"), enquanto outros prefixos mantêm o hífen diante de h (\"anti-higiênico\", \"super-homem\").\n\n## 3. Hífen obrigatório diante de vogal em certos prefixos\n\nPrefixos terminados em vogal seguidos de elemento iniciado pela mesma vogal levam hífen (\"anti-inflamatório\", \"micro-ondas\", \"semi-interno\"). Prefixos terminados em consoante (como \"hiper-\", \"inter-\", \"super-\") levam hífen quando o segundo elemento começa com a mesma consoante ou com \"h\" ou \"r\"/\"s\" que exigiriam duplicação de letra sem o hífen (\"hiper-requintado\", \"inter-regional\", \"super-revista\").\n\n## 4. Prefixos \"sub-\" e \"ad-\" (terminados em consoante) diante de h ou consoante igual\n\nO prefixo \"sub-\" leva hífen diante de palavra iniciada por \"b\" ou \"r\" (sub-bibliotecário, sub-reitor) e diante de \"h\" (sub-hepático), unindo-se sem hífen nos demais casos (subalimentar, subdelegado).\n\n## 5. Palavras compostas sem prefixo: quando usar hífen\n\nCompostos formados por justaposição de duas palavras que mantêm autonomia fonética e formam um novo sentido unitário continuam a usar hífen, especialmente quando consolidados pelo uso: \"guarda-chuva\", \"beija-flor\", \"segunda-feira\", \"arco-íris\". Não há regra fonética simples para prever todos os casos; a forma consolidada deve ser verificada em vocabulário ortográfico ou dicionário.\n\n## 6. Hífen em compostos com elementos de ligação (com preposição)\n\nCompostos que incluem uma preposição ou outro elemento de ligação entre os dois substantivos, mas que se consolidaram como unidade lexical, mantêm hífen: \"mão-de-obra\" (grafia com hífen consolidada em muitos vocabulários, embora \"mão de obra\" sem hífen também circule) — recomenda-se, em caso de dúvida na prova, seguir a forma mais consolidada no Vocabulário Ortográfico. Já expressões livres com preposição, sem lexicalização como composto único, não levam hífen: \"sala de estar\", \"máquina de lavar\".\n\n## 7. Hífen na colocação pronominal\n\nO hífen é obrigatório para ligar pronome átono ao verbo em ênclise (\"amá-lo\", \"disseram-me\", \"fazer-se\") e em mesóclise (\"far-se-á\", \"dir-lhe-ei\"). Essa função do hífen não foi alterada pelo acordo ortográfico vigente.\n\n## 8. Elementos \"não\" e \"quase\" como prefixos\n\nDesde o acordo vigente, \"não\" e \"quase\" usados como elementos de formação de substantivos compostos (não muito frequente, mas crescente em uso jornalístico e técnico: \"o não alinhamento\", \"a quase certeza\") são geralmente grafados com hífen quando formam substantivo composto consolidado: \"não-agressão\" (em certos usos consolidados), embora o próprio acordo trate esses casos com menos rigidez, permitindo variação conforme a obra de referência consultada.\n\n## 9. Armadilhas de prova\n\n- Aplicar hífen em prefixo terminado em vogal seguido de elemento com vogal diferente (a regra exige mesma vogal para hífen, senão aglutina-se).\n- Esquecer a exceção de \"co-\" e \"re-\" diante de \"h\", que aglutinam sem hífen (coabitar, reabilitar), diferente de outros prefixos que mantêm hífen diante de \"h\" (anti-higiênico).\n- Confundir compostos consolidados com hífen (guarda-chuva) com expressões livres sem lexicalização como composto (sala de estar), que não levam hífen.\n- Esquecer o hífen obrigatório na ênclise e na mesóclise, ligando pronome átono ao verbo.\n- Não verificar a forma consolidada de compostos com elemento de ligação, que pode variar conforme a obra de referência.\n\n## 10. Referências\n\n- Decreto nº 6.583, de 29 de setembro de 2008 — Acordo Ortográfico da Língua Portuguesa, vigente no Brasil desde 1º de janeiro de 2016.\n- Academia Brasileira de Letras. Vocabulário Ortográfico da Língua Portuguesa (VOLP), 6ª edição.\n- Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.",
+          "topic_keys": [
+            "lp-14"
+          ],
+          "questions": [
+            {
+              "statement": "Um estudante escreve 'auto-escola' e 'micro-ondas' da mesma forma, com hífen em ambas, e um professor aponta que apenas uma das duas grafias está correta segundo o acordo ortográfico vigente. Qual está correta e por quê?",
+              "explanation": "A regra central: hífen quando a última letra do prefixo é igual à primeira do elemento seguinte. 'Micro-ondas' (o+o): hífen. 'Auto-escola' (o+e, letras diferentes): sem hífen, aglutina-se em 'autoescola'.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-14"
+              ],
+              "options": [
+                {
+                  "body": "'Auto-escola' está correto, e 'micro-ondas' está incorreto, devendo ser grafado 'microondas', sem hífen, invertendo a análise correta apresentada sobre as duas palavras compostas com prefixo mencionadas pelo professor.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Ambas as grafias estão corretas, já que o acordo ortográfico vigente teria mantido o hífen obrigatório em todo prefixo seguido de substantivo, independentemente da letra final do prefixo e da letra inicial do elemento seguinte.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Nenhuma das duas grafias está correta, sendo as formas adequadas 'autoescola' e 'microondas', ambas sem hífen, já que o acordo ortográfico vigente teria eliminado completamente essa marca gráfica em compostos com prefixo.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A escolha entre usar ou não o hífen dependeria exclusivamente do registro do texto, sendo obrigatório em textos formais e facultativo em textos informais, independentemente das letras envolvidas em cada prefixo.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "'Micro-ondas' está correto, pois o prefixo 'micro-' termina na mesma vogal ('o') com que começa o elemento seguinte ('ondas'), exigindo hífen; já 'auto-escola' está incorreto, pois o prefixo 'auto-' termina em vogal diferente da inicial do elemento seguinte ('escola', com 'e'), devendo aglutinar-se sem hífen: 'autoescola'.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um redator escreve 'reabilitar' e 'anti-higiênico', mantendo o segundo com hífen antes de 'h' e o primeiro sem hífen, também antes de uma forma que começaria com 'h' na palavra primitiva ('habilitar'). Um colega questiona essa diferença de tratamento. Qual é a explicação correta?",
+              "explanation": "'Co-' e 're-' perdem o 'h' do elemento seguinte e aglutinam-se sem hífen (reabilitar, de 're-' + 'habilitar'); outros prefixos, como 'anti-', mantêm hífen diante de 'h' (anti-higiênico), sem perder a letra — são exceções específicas desses dois prefixos.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-14"
+              ],
+              "options": [
+                {
+                  "body": "Os prefixos 'co-' e 're-' perdem o 'h' do elemento seguinte e se aglutinam sem hífen diante dessa letra (reabilitar, de 're-' + 'habilitar', sem hífen e sem 'h'); outros prefixos, como 'anti-', mantêm o hífen diante de 'h' (anti-higiênico), sem perder a letra do elemento seguinte.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A diferença de tratamento estaria incorreta, sendo obrigatório o hífen em ambos os casos, já que todo prefixo seguido de palavra iniciada por 'h' exigiria essa marca gráfica segundo a norma vigente na língua portuguesa.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "'Reabilitar' estaria grafado incorretamente, sendo necessário manter tanto o hífen quanto o 'h', resultando em 're-habilitar', forma que a norma vigente exigiria para preservar a integridade da palavra primitiva 'habilitar'.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A diferença de tratamento dependeria exclusivamente do número de sílabas de cada prefixo, sendo 're-' (uma sílaba) sempre aglutinado e 'anti-' (duas sílabas) sempre hifenizado diante de qualquer letra inicial subsequente.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A regra correta seria o oposto: 're-' manteria o hífen e o 'h' da palavra seguinte, resultando em 're-habilitar', e 'anti-' se aglutinaria sem hífen, resultando em 'antihigiênico', invertendo a análise apresentada.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma frase, lê-se: 'Prometeram entregar o relatório amanhã, mas ainda não sei se conseguirão fazê-lo a tempo'. Um estudante pergunta por que há hífen em 'fazê-lo', já que não há prefixo envolvido nessa palavra. Qual é a explicação correta?",
+              "explanation": "O hífen liga o pronome átono 'lo' ao verbo 'fazer' em ênclise (pronome depois do verbo). Essa função do hífen na colocação pronominal é distinta da função de ligação de prefixos e não foi alterada pelo acordo ortográfico vigente desde 2016.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-14"
+              ],
+              "options": [
+                {
+                  "body": "O hífen, nesse caso, liga o pronome átono 'lo' ao verbo 'fazer' em construção de ênclise; o hífen é sempre obrigatório nessa função de colocação pronominal, diferente da função de ligação de prefixos, e não foi alterado pelo acordo ortográfico vigente.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A palavra estaria grafada incorretamente, devendo ser escrita sem hífen como 'fazerlo', forma que representaria mais adequadamente a fusão entre o verbo e o pronome átono nessa construção de ênclise específica.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O hífen ligaria duas palavras compostas por justaposição consolidada pelo uso, seguindo a mesma regra aplicável a substantivos como 'guarda-chuva' e 'beija-flor', mencionados como exemplos de compostos lexicalizados.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O hífen indicaria a presença de um prefixo oculto na palavra 'fazê-lo', equivalente aos prefixos analisados em outras palavras compostas, mesmo não havendo elemento prefixal aparente na estrutura dessa construção verbal. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O hífen seria facultativo nessa construção, podendo ser omitido sem qualquer alteração de sentido ou correção gramatical, já que 'fazê-lo' e 'fazêlo' seriam formas igualmente aceitas pela norma culta vigente.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um convite, lê-se: 'O evento será realizado na próxima segunda-feira, com início às 19 horas'. Um estudante pergunta por que 'segunda-feira' mantém o hífen, já que não há prefixo nem pronome átono envolvido nessa palavra composta. Qual é a explicação correta?",
+              "explanation": "'Segunda-feira' é composto por justaposição consolidada pelo uso, mantendo autonomia fonética dos dois elementos e sentido unitário. Esse tipo de composto continua a usar hífen, independentemente de prefixo ou pronome átono — é regra distinta da dos prefixos.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-14"
+              ],
+              "options": [
+                {
+                  "body": "O hífen estaria incorreto nesse caso, devendo a palavra ser grafada 'segundafeira', sem hífen, já que o acordo ortográfico vigente teria eliminado completamente essa marca gráfica em qualquer palavra composta da língua.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O hífen indicaria a presença de um prefixo oculto em 'segunda', elemento que se comportaria de forma semelhante aos prefixos 'auto-' e 'micro-' analisados em outras palavras compostas com esse tipo de elemento prefixal.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A palavra deveria ser escrita como duas palavras separadas, sem hífen, 'segunda feira', já que essa seria a forma mais simples e direta de representar a combinação entre os dois elementos que compõem essa expressão temporal.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "'Segunda-feira' é composto formado por justaposição de duas palavras que mantêm autonomia fonética e formam sentido unitário consolidado pelo uso; esse tipo de composto continua a usar hífen, independentemente da existência de prefixo ou de pronome átono na construção.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "O hífen seria facultativo nesse composto específico, podendo ser omitido em textos informais e mantido apenas em documentos formais como convites oficiais, distinção que dependeria exclusivamente do registro do texto analisado. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre o uso do hífen na língua portuguesa, analise as proposições.\n\nI. Usa-se hífen em prefixo quando a última letra do prefixo é igual à primeira letra do elemento seguinte.\nII. O acordo ortográfico vigente eliminou completamente o uso do hífen na língua portuguesa.\nIII. O hífen é obrigatório para ligar pronome átono ao verbo em ênclise e mesóclise.\nIV. Compostos consolidados pelo uso, como 'guarda-chuva' e 'beija-flor', continuam a usar hífen.\n\nAssinale a combinação correta.",
+              "explanation": "Hífen quando a última letra do prefixo é igual à primeira do elemento seguinte; o acordo vigente SIMPLIFICOU, mas não eliminou o hífen; é obrigatório na ênclise/mesóclise; compostos consolidados como guarda-chuva continuam com hífen.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-14"
+              ],
+              "options": [
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um texto técnico, aparecem as palavras 'hiper-requintado' e 'inter-regional', ambas com hífen antes de palavra iniciada por 'r'. Um estudante pergunta por que essas palavras não seguem a regra geral de aglutinação para prefixos terminados em consoante seguidos de letra diferente. Qual é a explicação correta?",
+              "explanation": "Prefixos terminados em consoante levam hífen diante de 'r' (ou 's'), evitando duplicação de letra que a aglutinação exigiria (hiperrequintado, interregional, com 'rr'). O hífen é exceção específica prevista para esses casos, aplicável a ambos os prefixos mencionados.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-14"
+              ],
+              "options": [
+                {
+                  "body": "O hífen nesses casos seria facultativo, podendo ser omitido sem qualquer prejuízo à correção gramatical das duas palavras, já que ambas as formas, com ou sem hífen, seriam igualmente aceitas pela norma vigente na língua.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A presença do hífen decorreria exclusivamente do número de sílabas de cada palavra, sendo obrigatório apenas em palavras com mais de quatro sílabas, critério que não teria relação com a letra inicial do segundo elemento.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Prefixos terminados em consoante levam hífen quando o segundo elemento começa com 'r' (ou 's'), já que a aglutinação sem hífen exigiria duplicar essa letra para preservar o som (hiperrequintado, interregional, com 'rr'); o hífen evita essa duplicação, sendo exceção específica prevista para esses casos.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "A regra se aplicaria apenas a 'hiper-', e não a 'inter-', sendo 'inter-regional' grafia incorreta que deveria ser substituída por 'interregional', com duplicação da consoante 'r', diferente do tratamento dado ao primeiro prefixo.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "As palavras estariam grafadas incorretamente, devendo ser aglutinadas sem hífen mesmo diante de 'r', resultando em 'hiperrequintado' e 'interregional', com duplicação da consoante, forma que a norma vigente exigiria nesses casos. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um relatório médico, aparece a palavra 'sub-hepático', com hífen antes de 'h'. Um estudante pergunta se essa grafia segue a mesma regra de 'subalimentar' e 'subdelegado', que se aglutinam sem hífen. Qual é a resposta correta?",
+              "explanation": "'Sub-' leva hífen diante de 'h' (sub-hepático), 'b' ou 'r' (sub-bibliotecário, sub-reitor), unindo-se sem hífen nos demais casos (subalimentar, subdelegado) — são exceções específicas desse prefixo, diferentes da regra geral de letra igual.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-14"
+              ],
+              "options": [
+                {
+                  "body": "Não segue a mesma regra: o prefixo 'sub-' leva hífen diante de palavra iniciada por 'h' (sub-hepático) e diante de 'b' ou 'r' (sub-bibliotecário, sub-reitor), unindo-se sem hífen nos demais casos, como diante de vogal ou de consoante diferente (subalimentar, subdelegado).",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A regra correta seria o oposto: 'sub-' levaria hífen diante de vogal e se aglutinaria diante de 'h', 'b' e 'r', invertendo completamente a distribuição apresentada na explicação sobre esse prefixo específico da língua.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "'Sub-hepático' estaria incorreto por outro motivo: a forma correta seria 'subehepático', mantendo uma vogal de ligação entre o prefixo e a palavra seguinte, ao invés do hífen empregado na grafia original do relatório médico. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Segue exatamente a mesma regra, sendo 'sub-hepático' uma grafia incorreta que deveria ser substituída por 'subhepático', sem hífen, já que o prefixo 'sub-' se aglutinaria sempre diante de qualquer letra inicial subsequente.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A presença do hífen dependeria exclusivamente do campo semântico da palavra formada, sendo obrigatória em termos médicos e técnicos, e facultativa em palavras de uso cotidiano formadas com o mesmo prefixo 'sub-'.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um texto, aparecem as expressões 'sala de estar' e 'guarda-roupa', ambas formadas por mais de uma palavra, mas apenas uma delas leva hífen. Um estudante pergunta qual é o critério que diferencia as duas construções. Qual é a explicação correta?",
+              "explanation": "'Guarda-roupa' é composto lexicalizado, consolidado como unidade de sentido único, levando hífen. 'Sala de estar' é expressão livre, sem lexicalização como composto único, não levando hífen — o critério é o grau de consolidação como unidade lexical, verificável em dicionário.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-14"
+              ],
+              "options": [
+                {
+                  "body": "A diferença estaria apenas no número de palavras que compõem cada expressão, sendo obrigatório o hífen em construções de duas palavras e dispensado em construções de três ou mais palavras, independentemente do grau de lexicalização.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A presença do hífen dependeria exclusivamente da classe gramatical do primeiro elemento de cada expressão, sendo obrigatória quando esse elemento fosse substantivo e dispensada quando fosse verbo, independentemente do grau de lexicalização. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "'Guarda-roupa' é composto lexicalizado, consolidado pelo uso como unidade de sentido único (um móvel específico), por isso leva hífen; 'sala de estar' é expressão livre, formada por substantivo + preposição + verbo substantivado, sem lexicalização como composto único, por isso não leva hífen.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "'Guarda-roupa' não deveria levar hífen, sendo grafada 'guarda roupa', separadamente, já que ambos os elementos manteriam sentido independente um do outro, sem formar unidade lexical consolidada pelo uso corrente da língua.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "'Sala de estar' deveria também levar hífen, sendo grafada 'sala-de-estar', já que toda expressão que designa um cômodo ou espaço específico de uma residência exigiria essa marca gráfica segundo a norma vigente na língua.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre regras específicas de hífen com prefixos, analise as proposições.\n\nI. 'Anti-inflamatório' leva hífen porque o prefixo termina na mesma vogal com que começa o elemento seguinte.\nII. 'Extraescolar' não leva hífen porque as letras final do prefixo e inicial do elemento seguinte são diferentes.\nIII. O prefixo 'co-' mantém o hífen diante de 'h', ao contrário do prefixo 're-', que também mantém.\nIV. 'Semi-interno' leva hífen pela mesma razão de 'anti-inflamatório': letra final do prefixo igual à inicial do elemento seguinte.\n\nAssinale a combinação correta.",
+              "explanation": "Anti-inflamatório: hífen por letra igual (i+i); extraescolar: sem hífen por letras diferentes; 'co-' e 're-' PERDEM o h e aglutinam SEM hífen diante dessa letra (o oposto do afirmado na proposição III); semi-interno: hífen por letra igual (i+i).\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-14"
+              ],
+              "options": [
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um editor revisa um manuscrito e encontra as formas 'contar-lhe-ei' e 'contarlheei', ambas empregadas em diferentes trechos do mesmo texto para a mesma construção verbal no futuro do pretérito com pronome mesoclítico. Qual é a forma correta e por que a mesóclise exige esse tratamento gráfico específico?",
+              "explanation": "A forma correta é 'contar-lhe-ei', com dois hífens. Na mesóclise, o pronome átono se insere no meio da forma verbal do futuro; o hífen marca essa inserção tanto entre radical e pronome quanto entre pronome e terminação verbal — regra não alterada pelo acordo ortográfico vigente.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-14"
+              ],
+              "options": [
+                {
+                  "body": "A forma correta é 'contar-lhe-ei', com dois hífens: a mesóclise, construção em que o pronome átono se insere no meio da forma verbal do futuro do presente ou do pretérito, exige hífen tanto entre o radical verbal e o pronome quanto entre o pronome e a terminação verbal, marcando graficamente essa inserção.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A forma correta seria 'contarlheei', sem qualquer hífen, já que o acordo ortográfico vigente teria eliminado o uso de hífen em construções de mesóclise, unificando completamente a grafia dessas formas verbais na língua portuguesa. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Ambas as formas estariam corretas e seriam aceitas como variantes gráficas equivalentes pela norma culta vigente, cabendo ao autor do manuscrito escolher livremente entre as duas opções apresentadas no texto revisado.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A forma correta seria 'contar-lheei', com apenas um hífen entre o radical e o pronome, dispensando o segundo hífen entre o pronome e a terminação verbal nessa construção específica de futuro do pretérito.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A forma correta seria 'contar-lhe-ei', mas apenas em textos jurídicos e formais, sendo 'contarlheei' aceitável em textos informais ou de comunicação cotidiana entre falantes da língua portuguesa contemporânea.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um linguista analisa a expressão 'mão de obra', encontrada em um documento ora grafada com hífen ('mão-de-obra'), ora sem hífen ('mão de obra'), e explica que essa variação reflete uma característica particular de certos compostos com elemento de ligação. Qual é a explicação mais precisa para essa variação?",
+              "explanation": "Compostos com elemento de ligação, quando consolidados como unidade lexical, tendem a manter hífen, mas essa consolidação pode variar entre obras de referência. Não há regra fonética simples para todos os casos; recomenda-se seguir a forma mais consolidada no Vocabulário Ortográfico em caso de dúvida.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-14"
+              ],
+              "options": [
+                {
+                  "body": "A variação ocorreria porque 'mão-de-obra' seria uma grafia já abolida pelo acordo ortográfico vigente, restando apenas a forma sem hífen como opção válida para qualquer documento produzido a partir de 2016.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Compostos com elemento de ligação (preposição) entre dois substantivos, quando consolidados como unidade lexical, tendem a manter hífen, mas a consolidação pode variar entre obras de referência; em caso de dúvida, recomenda-se seguir a forma mais consolidada no Vocabulário Ortográfico, já que não há regra fonética simples que resolva automaticamente todos esses casos.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "A forma sem hífen seria sempre a única correta para compostos com elemento de ligação, sendo 'mão-de-obra' um erro grave que nunca deveria aparecer em nenhum documento, técnico ou não, independentemente do contexto.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A variação seria sempre um erro, existindo apenas uma forma correta e definitiva para qualquer composto com elemento de ligação, sem qualquer margem de variação reconhecida pelas obras de referência da língua portuguesa.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A variação decorreria exclusivamente do registro do documento, sendo a forma com hífen obrigatória em textos jurídicos e a forma sem hífen obrigatória em textos técnicos, distinção sem relação com a consolidação lexical do composto. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre casos avançados de hífen envolvendo prefixos, mesóclise e compostos, analise as proposições.\n\nI. 'Sub-reitor' leva hífen porque o prefixo 'sub-' exige essa marca diante de palavra iniciada por 'r'.\nII. Na mesóclise, o hífen aparece apenas uma vez, entre o radical verbal e o pronome, nunca entre o pronome e a terminação verbal.\nIII. A consolidação de compostos com elemento de ligação como unidade lexical pode variar entre obras de referência, exigindo consulta ao Vocabulário Ortográfico em caso de dúvida.\nIV. O acordo ortográfico vigente simplificou consideravelmente as regras de hífen com prefixos, mas não eliminou o hífen da língua portuguesa como um todo.\n\nAssinale a combinação correta.",
+              "explanation": "Sub-reitor leva hífen diante de 'r'; a mesóclise usa hífen DUAS vezes (radical-pronome-terminação), não apenas uma (o oposto do afirmado na proposição II); a consolidação de compostos com elemento de ligação pode variar entre obras; o acordo simplificou, mas não eliminou o hífen.\n\nReferência: Decreto nº 6.583/2008 (Acordo Ortográfico, vigente desde 2016); Academia Brasileira de Letras, VOLP, 6ª edição.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-14"
+              ],
+              "options": [
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aula — Verbos",
+          "position": 15,
+          "content_markdown": "# Verbos\n\n## 1. Definição e flexões\n\nVerbo é a classe de palavras que exprime ação, estado, fenômeno ou processo, flexionando-se em pessoa, número, modo, tempo, voz e, para algumas formas, gênero (nas formas nominais). É a classe gramatical com maior número de flexões possíveis no português, o que a torna fonte frequente de questões de prova, tanto sobre conjugação quanto sobre uso adequado de tempo e modo.\n\n## 2. Modos verbais\n\nO indicativo expressa certeza, fato real ou tido como certo pelo falante (\"Ele estuda todos os dias\"). O subjuntivo expressa dúvida, desejo, possibilidade, hipótese ou dependência de outra oração (\"Espero que ele estude\"; \"Se ele estudasse, passaria\"). O imperativo expressa ordem, pedido, conselho ou proibição, tendo forma afirmativa (derivada do subjuntivo, exceto na 2ª pessoa) e negativa (inteiramente do subjuntivo).\n\n## 3. Tempos do indicativo e seus usos\n\nPresente: fato atual, habitual ou verdade permanente. Pretérito perfeito: ação concluída no passado. Pretérito imperfeito: ação habitual ou contínua no passado, ou fato incompleto. Pretérito mais-que-perfeito: ação anterior a outra ação passada (raramente usado na forma simples na fala corrente, mais comum a forma composta \"tinha/havia + particípio\"). Futuro do presente: ação vindoura. Futuro do pretérito: ação hipotética, condicional, ou uso de cortesia (\"Eu gostaria de um café\").\n\n## 4. Verbos regulares, irregulares, defectivos e abundantes\n\nRegulares seguem o paradigma normal de conjugação sem alteração de radical. Irregulares sofrem alteração no radical ou nas terminações em relação ao paradigma regular (fazer → faço, fiz; ir → vou, fui). Defectivos não têm conjugação completa, faltando algumas formas (falir não tem 1ª pessoa do presente do indicativo; reaver não tem certas formas do presente). Abundantes têm mais de uma forma para o mesmo tempo, geralmente no particípio, com uma forma regular (usada com ter/haver) e outra irregular (usada com ser/estar), como visto na aula de adjetivos.\n\n## 5. Verbos de ligação e verbos significativos\n\nVerbos de ligação (ser, estar, parecer, ficar, permanecer, continuar, tornar-se) não indicam ação, mas ligam o sujeito a um predicativo, exprimindo estado, qualidade ou mudança de estado: \"Ele está cansado\" (estado). Verbos significativos (a maioria) indicam ação ou processo, exercendo a função de núcleo do predicado verbal.\n\n## 6. Vozes verbais\n\nVoz ativa: sujeito pratica a ação (\"O médico examinou o paciente\"). Voz passiva analítica: sujeito sofre a ação, expressa por \"ser/estar\" + particípio, com agente da passiva opcional introduzido por \"por\" ou \"de\" (\"O paciente foi examinado pelo médico\"). Voz passiva sintética (ou pronominal): construída com verbo transitivo direto + pronome apassivador \"se\" (\"Vendem-se casas\" = \"Casas são vendidas\"). Voz reflexiva: sujeito pratica e sofre a ação simultaneamente (\"Ele se machucou\").\n\n## 7. Regência verbal (introdução)\n\nRegência verbal trata da relação entre o verbo e seus complementos, definindo se o verbo é transitivo direto (sem preposição: \"Comprei um livro\"), transitivo indireto (com preposição exigida: \"Gosto de música\"), transitivo direto e indireto (dois complementos: \"Emprestei o livro ao colega\") ou intransitivo (sem complemento obrigatório: \"O sol nasceu\"). Muitos erros de prova envolvem o uso ou a omissão indevida da preposição exigida por determinado verbo.\n\n## 8. Concordância entre tempos (correlação verbal)\n\nHá correlação esperada entre tempos verbais em períodos compostos, especialmente em orações condicionais: pretérito imperfeito do subjuntivo (protase) com futuro do pretérito (apódose): \"Se eu estudasse, passaria\"; presente do subjuntivo com futuro do presente: \"Se eu estudar, passarei\". Combinações fora desse padrão (como pretérito imperfeito do subjuntivo com futuro do presente) são consideradas desvios da norma culta em contextos formais.\n\n## 9. Armadilhas de prova\n\n- Confundir verbo de ligação com verbo significativo, atribuindo função de predicativo a um complemento que, na verdade, é objeto de verbo significativo.\n- Errar a correlação de tempos em períodos condicionais, misturando tempos verbais incompatíveis entre a oração condicional e a principal.\n- Não reconhecer voz passiva sintética (com \"se\"), tratando-a como voz ativa com sujeito indeterminado.\n- Usar forma regular do particípio quando a norma culta preferiria a irregular (com \"ser\"/\"estar\"), ou vice-versa.\n- Confundir verbo defectivo (sem algumas formas) com verbo irregular (todas as formas existem, mas com alteração de radical).\n\n## 10. Referências\n\n- Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo.\n- Bechara, Evanildo. Moderna Gramática Portuguesa.\n- Cegalla, Domingos Paschoal. Novíssima Gramática da Língua Portuguesa.",
+          "topic_keys": [
+            "lp-15"
+          ],
+          "questions": [
+            {
+              "statement": "Em duas frases, lê-se: 'Ele estuda todos os dias para o concurso' e 'Espero que ele estude bastante nas próximas semanas'. Um estudante pergunta por que o verbo 'estudar' aparece em modos diferentes nas duas frases. Qual é a explicação correta?",
+              "explanation": "'Estuda' está no indicativo, expressando fato tido como certo (hábito real). 'Estude' está no subjuntivo, expressando desejo e dependência de 'espero que' — não é fato certo, mas algo esperado/desejado pelo falante.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "Ambas as frases empregariam o mesmo modo verbal, o indicativo, já que 'estude' seria apenas uma variação estilística de 'estuda', sem qualquer diferença de modo entre as duas formas verbais apresentadas nas frases.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Na primeira frase, o verbo está no indicativo, expressando fato tido como certo pelo falante (hábito real de estudar); na segunda, está no subjuntivo, expressando desejo e dependência da oração principal ('espero que'), e não um fato certo.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "A diferença entre as duas formas verbais decorreria exclusivamente do tempo verbal empregado, e não do modo, sendo ambas pertencentes ao mesmo modo indicativo, apenas em tempos diferentes dentro desse mesmo modo verbal.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "'Estude', na segunda frase, seria forma do imperativo, e não do subjuntivo, empregada para expressar uma ordem direta dirigida a terceira pessoa, uso que explicaria a estrutura da oração com 'espero que' antes do verbo.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A primeira frase estaria no subjuntivo, e a segunda no indicativo, invertendo a relação correta entre as duas formas verbais e os modos que cada uma delas efetivamente representa nas frases analisadas pelo estudante.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma frase, lê-se: 'O paciente parecia calmo durante a consulta médica'. Um estudante pergunta se 'parecia' é verbo significativo, indicando uma ação realizada pelo paciente, ou se exerce outra função na oração. Qual é a resposta correta?",
+              "explanation": "'Parecer' é verbo de ligação: não indica ação, liga o sujeito ao predicativo, que expressa estado ou qualidade. 'Parecia' liga 'o paciente' a 'calmo' (predicativo do sujeito), não exercendo função de núcleo de predicado verbal com ação própria.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "'Parecia' seria verbo transitivo indireto, exigindo a preposição 'a' antes do predicativo 'calmo', apesar de essa preposição não aparecer explicitamente na frase apresentada para análise do estudante.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "'Parecia' é verbo de ligação, categoria que nunca indica ação, mas liga o sujeito ('o paciente') ao predicativo ('calmo'), que expressa o estado ou a qualidade atribuída ao sujeito no momento descrito pela frase.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "'Calmo' seria advérbio de modo modificando o verbo 'parecia', e não predicativo do sujeito, uso que explicaria a ausência de flexão de gênero e número entre essa palavra e o substantivo 'paciente' mencionado antes dela.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "'Parecia' seria verbo impessoal, sem sujeito, semelhante ao verbo 'haver' no sentido de existir, empregado nessa frase para descrever uma condição geral do ambiente da consulta médica mencionada no enunciado.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "'Parecia' seria verbo significativo, indicando uma ação de aparência realizada ativamente pelo paciente durante a consulta, com 'calmo' funcionando como objeto direto dessa ação verbal específica na oração analisada.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma placa de loja, lê-se: 'Vendem-se apartamentos de dois quartos nesta região'. Um estudante pergunta se essa construção está na voz ativa, com sujeito indeterminado, ou em outra voz verbal. Qual é a resposta correta?",
+              "explanation": "É voz passiva sintética (pronominal): 'apartamentos' é sujeito paciente, e 'se' é partícula apassivadora, equivalente a 'apartamentos são vendidos' (voz passiva analítica). Diferente de sujeito indeterminado (voz ativa), em que o verbo fica na 3ª pessoa do singular com 'se' e sem sujeito identificável.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "'Apartamentos' seria objeto direto do verbo 'vender', e não sujeito da oração, com o pronome 'se' exercendo função de sujeito indeterminado equivalente a 'alguém', numa estrutura de voz ativa impessoal específica.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A construção estaria na voz reflexiva, já que os apartamentos praticariam e sofreriam a ação de vender simultaneamente, uso que explicaria a presença do pronome 'se' antes do verbo empregado na placa da loja.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A construção estaria na voz ativa com sujeito indeterminado, já que o pronome 'se' indicaria apenas que o sujeito da ação de vender não foi explicitamente mencionado na estrutura da frase apresentada na placa.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A construção está na voz passiva sintética (ou pronominal): 'apartamentos' é sujeito paciente da oração (quem sofre a ação de ser vendido), e o pronome 'se' funciona como partícula apassivadora, equivalendo a 'apartamentos são vendidos'.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "A construção estaria na voz passiva analítica, formada por 'ser' mais particípio, sendo 'vendem-se' uma variação estilística e informal dessa estrutura mais formal, empregada com o mesmo sentido passivo na placa.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um estudante afirma que 'falir' é verbo irregular, já que não apresenta todas as formas de conjugação, faltando, por exemplo, a primeira pessoa do presente do indicativo ('eu falo' não existe com esse sentido). Um professor corrige essa classificação. Qual é a classificação correta e por quê?",
+              "explanation": "'Falir' é defectivo: falta-lhe conjugação completa (como a 1ª pessoa do presente do indicativo). Irregulares têm todas as formas, mas com alteração de radical/terminação. Abundantes têm mais de uma forma para o mesmo tempo (geralmente no particípio) — as três classificações são distintas.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "A ausência de certas formas em 'falir' ocorreria apenas na linguagem informal, existindo essas formas plenamente na norma culta escrita, sendo 'defectivo' uma classificação aplicável exclusivamente ao registro coloquial de fala.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "'Falir' seria verbo regular, e não irregular nem defectivo, já que a ausência de determinadas formas de conjugação não afetaria sua classificação quanto à regularidade do radical e das terminações verbais empregadas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "'Falir' é verbo defectivo, não irregular: defectivos nunca têm conjugação completa, faltando algumas formas específicas (como a 1ª pessoa do presente do indicativo de 'falir'); irregulares têm todas as formas, mas com alteração de radical ou terminação.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "A classificação do estudante estaria correta, sendo 'irregular' e 'defectivo' termos sinônimos na gramática normativa, ambos aplicáveis a verbos que apresentam qualquer tipo de alteração em relação ao paradigma de conjugação regular. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "'Falir' seria verbo abundante, categoria que se caracterizaria justamente pela ausência de certas formas de conjugação em determinados tempos e modos verbais, sendo compensada por outras formas alternativas disponíveis.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre os modos e vozes verbais, analise as proposições.\n\nI. O indicativo expressa certeza ou fato tido como real pelo falante.\nII. O subjuntivo expressa dúvida, desejo, possibilidade ou dependência de outra oração.\nIII. Na voz passiva analítica, o sujeito pratica a ação, formada por verbo significativo seguido de complemento direto.\nIV. Na voz passiva sintética, o pronome 'se' funciona como partícula apassivadora.\n\nAssinale a combinação correta.",
+              "explanation": "Indicativo expressa certeza; subjuntivo expressa dúvida/desejo/dependência; na voz passiva (analítica ou sintética) o sujeito SOFRE a ação, não a pratica — a descrição da proposição III está invertida (é a voz ativa que tem sujeito praticante); 'se' é partícula apassivadora na passiva sintética.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma frase condicional, um estudante escreve: 'Se eu estudasse mais, passarei no concurso'. Um professor aponta um problema de correlação entre os tempos verbais empregados. Qual é o problema e como corrigi-lo?",
+              "explanation": "A correlação esperada é pretérito imperfeito do subjuntivo com futuro do pretérito: 'Se eu estudasse mais, passaria no concurso'. A combinação com futuro do presente ('passarei') é desvio da norma culta em contextos formais — a forma alternativa correta seria presente do subjuntivo + futuro do presente ('Se eu estudar, passarei').\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "O problema estaria no uso do pronome 'eu', que deveria ser omitido na oração condicional, mantendo apenas a forma verbal 'estudasse' sem qualquer sujeito explícito expresso na primeira parte do período analisado.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O problema estaria na primeira oração, e não na segunda, devendo 'estudasse' ser substituído por 'estudar', no presente do subjuntivo, mantendo 'passarei' inalterado no futuro do presente do indicativo.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A frase estaria correta como está, já que a correlação entre pretérito imperfeito do subjuntivo e futuro do presente seria a combinação padrão esperada pela norma culta em qualquer oração condicional da língua portuguesa.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Não haveria problema de correlação verbal, apenas uma preferência estilística do autor da frase, sendo ambas as formas — futuro do presente e futuro do pretérito — igualmente adequadas nessa situação condicional específico. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O problema é a correlação inadequada entre pretérito imperfeito do subjuntivo ('estudasse') e futuro do presente ('passarei'); a norma culta espera pretérito imperfeito do subjuntivo com futuro do pretérito: 'Se eu estudasse mais, passaria no concurso'.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma frase, lê-se: 'O professor emprestou o livro ao aluno interessado na pesquisa'. Um estudante pergunta como classificar o verbo 'emprestar' quanto à regência, já que a frase tem dois complementos ('o livro' e 'ao aluno'). Qual é a classificação correta?",
+              "explanation": "'Emprestar' é transitivo direto e indireto: 'o livro' é objeto direto (sem preposição) e 'ao aluno' é objeto indireto (com preposição 'a' exigida pela regência), ambos complementos obrigatórios do mesmo verbo na oração.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "'Emprestar' seria verbo de ligação, unindo o sujeito 'o professor' ao predicativo 'interessado na pesquisa', com 'o livro' e 'ao aluno' funcionando como elementos acessórios sem relação direta com a regência verbal.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "'Emprestar' é verbo transitivo direto e indireto: tem dois complementos, um sem preposição ('o livro', objeto direto) e outro com preposição exigida pela regência ('ao aluno', objeto indireto), ambos complementando o sentido do verbo na mesma oração.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "'Emprestar' seria verbo transitivo direto apenas, com 'ao aluno' funcionando como adjunto adverbial de lugar, e não como complemento verbal, elemento dispensável para a compreensão do sentido central da frase analisada.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "'Emprestar' seria verbo intransitivo, já que o sentido de empréstimo se completaria sem necessidade de qualquer complemento verbal, sendo 'o livro' e 'ao aluno' elementos meramente acessórios da estrutura da frase.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "'Emprestar' seria verbo transitivo indireto apenas, com 'o livro' funcionando como sujeito posposto da oração, e 'ao aluno' como único complemento verbal exigido pela regência desse verbo específico da língua portuguesa. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em um texto técnico, lê-se: 'O documento tinha sido entregue antes do prazo estipulado pela comissão avaliadora'. Um estudante pergunta que tempo verbal composto está sendo empregado e qual seu valor de sentido em relação a outras ações do texto. Qual é a resposta correta?",
+              "explanation": "É pretérito mais-que-perfeito composto ('tinha sido entregue'), indicando ação anterior a outra ação passada. Na fala corrente, a forma composta (auxiliar no pretérito imperfeito + particípio) é mais usada do que a forma simples ('entregara'), rara fora de textos literários.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "É apenas uma locução verbal sem classificação temporal específica, empregada livremente para dar ênfase estilística à ação de entregar o documento, sem qualquer relação com anterioridade entre eventos passados do texto.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "É o pretérito mais-que-perfeito composto ('tinha sido entregue'), indicando ação anterior a outra ação passada; na fala corrente, essa forma composta (auxiliar no pretérito imperfeito + particípio) é mais comum do que a forma simples do mais-que-perfeito ('entregara').",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "É o futuro do pretérito composto, indicando ação hipotética que ocorreria em determinadas condições, uso que não corresponderia ao sentido de anterioridade em relação a outra ação passada expresso na frase do documento.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "É o pretérito perfeito composto, indicando ação concluída recentemente em relação ao momento da fala, sem qualquer relação de anterioridade em relação a outra ação passada mencionada no restante do texto técnico analisado. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "É o presente do subjuntivo composto, empregado para expressar dúvida ou possibilidade em relação à entrega do documento mencionado na frase, sem qualquer relação com ordenação temporal entre ações passadas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre a classificação de verbos e regência verbal, analise as proposições.\n\nI. Verbos transitivos diretos não exigem preposição antes do complemento.\nII. Verbos transitivos indiretos exigem preposição específica antes do complemento, definida pela regência de cada verbo.\nIII. Todo verbo de ligação é também classificado como transitivo direto, já que liga o sujeito a um complemento obrigatório.\nIV. Verbos intransitivos não exigem complemento obrigatório para completar seu sentido na oração.\n\nAssinale a combinação correta.",
+              "explanation": "Transitivos diretos não exigem preposição; transitivos indiretos exigem preposição específica; verbo de ligação NÃO é transitivo direto — é categoria própria, ligando sujeito a predicativo, não a objeto (a proposição III está errada); intransitivos não exigem complemento obrigatório.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um professor apresenta a frase 'Aceito a proposta apresentada pela comissão' e, em outro contexto, 'A proposta foi aceita pela comissão após longa discussão'. Um estudante pergunta se 'aceito' e 'aceita', nos dois casos, são formas do mesmo verbo empregadas de maneira equivalente. Qual é a análise tecnicamente correta?",
+              "explanation": "'Aceito' (1ª frase) é presente do indicativo, verbo significativo. 'Aceita' (2ª frase) é particípio, forma nominal na voz passiva analítica com 'foi' — exemplo de duplo particípio, em que a forma irregular ('aceito/aceita' como particípio) acompanha 'ser', diferente do uso como forma finita do presente.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "'Aceito', na primeira frase, seria particípio, e 'aceita', na segunda, seria presente do indicativo, invertendo a análise correta apresentada sobre a função gramatical de cada uma das duas formas verbais mencionadas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Não são equivalentes: na primeira frase, 'aceito' é forma do presente do indicativo (1ª pessoa, verbo significativo); na segunda, 'aceita' é particípio (forma nominal) empregado na voz passiva analítica com o verbo auxiliar 'foi', exemplo de verbo com duplo particípio, em que a forma irregular acompanha 'ser'.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "A diferença entre as duas formas dependeria exclusivamente do registro do texto, sendo 'aceito' apropriado a contextos informais e 'aceita' apropriado a contextos formais, independentemente da estrutura sintática de cada frase. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Seriam formas equivalentes, ambas representando o mesmo tempo e modo verbal, apenas com variação de pessoa gramatical entre a primeira frase, na primeira pessoa, e a segunda, na terceira pessoa do singular do mesmo tempo.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "As duas formas pertenceriam ao subjuntivo, empregadas para expressar possibilidade em relação à proposta mencionada nos dois contextos apresentados pelo professor durante a atividade de análise gramatical em sala de aula.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma frase de um manual técnico, lê-se: 'Recomenda-se que os usuários leiam atentamente as instruções antes de operar o equipamento'. Um estudante identifica 'recomenda-se' como voz passiva sintética, mas tem dúvida sobre se a oração seguinte, com 'leiam' no subjuntivo, é compatível com essa análise. Qual é a explicação correta sobre a estrutura completa?",
+              "explanation": "'Recomenda-se' é voz passiva sintética (= 'é recomendado'). A oração subordinada substantiva ('que os usuários leiam...') emprega subjuntivo por depender de oração principal que expressa recomendação, não certeza — combinação normal e esperada entre voz passiva sintética e subjuntivo na subordinada.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "'Recomenda-se' e 'leiam' pertenceriam a estruturas sintáticas incompatíveis entre si, sendo necessário reescrever toda a frase para eliminar essa suposta incompatibilidade entre a oração principal e a subordinada apresentada.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A oração subordinada deveria estar no indicativo, e não no subjuntivo, já que 'recomenda-se' expressaria certeza sobre a ação dos usuários, tornando 'leiam' uma forma verbal incompatível com o sentido da oração principal.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A análise está correta: 'recomenda-se' é voz passiva sintética (equivalente a 'é recomendado'), e a subordinada seguinte ('que os usuários leiam...') emprega subjuntivo por depender de oração principal que expressa recomendação, não certeza.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "A análise estaria incorreta, pois 'recomenda-se' não poderia ser voz passiva sintética quando seguida de oração subordinada, sendo obrigatoriamente voz ativa com sujeito indeterminado nesse tipo específico de construção sintática. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A oração subordinada estaria no modo correto, mas 'recomenda-se' seria erro de voz verbal, devendo ser substituído por 'recomendam', no plural, para concordar com 'os usuários', sujeito da oração subordinada seguinte.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um linguista analisa a frase 'Reouve a calma depois do susto, mas ainda tremia levemente' e observa que o verbo 'reouve' (de 'reaver') é frequentemente evitado por falantes cultos, que preferem reformular a frase. Qual é a explicação mais precisa para esse comportamento linguístico?",
+              "explanation": "'Reaver' é defectivo, conjugado apenas nas formas em que o radical mantém 'e' (reaver, reouve), faltando formas como a 1ª pessoa do presente ('eu reavo' não existe). Por isso, falantes costumam evitar certas conjugações ausentes, optando por sinônimos como 'recuperar'.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "A evitação do verbo 'reaver' pelos falantes cultos decorreria de seu significado ser considerado arcaico ou obsoleto, e não de qualquer lacuna real em sua conjugação, sendo esse verbo plenamente conjugável em todas as pessoas e tempos verbais. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "'Reouve' estaria gramaticalmente incorreto em qualquer contexto, sendo a única forma aceita pela norma culta 'reavi', regularizada seguindo o mesmo padrão de verbos regulares terminados em '-ar' na primeira conjugação verbal.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "'Reaver' é verbo defectivo, conjugado apenas nas formas em que o radical apresenta a vogal 'e' (como 'reaver', infinitivo, e formas derivadas do pretérito perfeito, como 'reouve'), faltando-lhe formas como a 1ª pessoa do presente do indicativo ('eu reavo' não existe); por isso falantes costumam evitar certas conjugações, optando por sinônimos como 'recuperar' nessas formas ausentes.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "'Reaver' seria verbo plenamente regular e completo em todas as suas formas, e a preferência dos falantes cultos por reformulações decorreria exclusivamente de uma questão estilística, sem qualquer relação com lacunas reais de conjugação.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O verbo 'reaver' seria abundante, e não defectivo, possuindo duas formas completas e alternativas de conjugação para todas as pessoas e tempos verbais, o que explicaria a preferência estilística de alguns falantes por uma das duas formas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre casos avançados envolvendo modo, voz e correlação verbal, analise as proposições.\n\nI. A correlação padrão em período condicional é pretérito imperfeito do subjuntivo (prótase) com futuro do pretérito (apódose).\nII. Verbos defectivos e verbos abundantes são a mesma categoria gramatical, aplicável a qualquer verbo com alguma irregularidade de conjugação.\nIII. A voz passiva sintética pode ocorrer em oração principal seguida de subordinada substantiva no subjuntivo, quando o sentido da principal expressa recomendação ou desejo.\nIV. O pretérito mais-que-perfeito composto (tinha/havia + particípio) é mais comum na fala corrente do que a forma simples do mesmo tempo verbal.\n\nAssinale a combinação correta.",
+              "explanation": "Correlação padrão: imperfeito do subjuntivo + futuro do pretérito; defectivos (formas faltantes) e abundantes (formas duplicadas) são categorias DIFERENTES, não a mesma (o erro está na proposição II); voz passiva sintética pode preceder subordinada no subjuntivo; mais-que-perfeito composto é mais comum na fala do que a forma simples.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Em uma placa afixada em um estacionamento, lê-se: 'Não estacione neste local' e, em outro contexto, 'Estacione com cuidado nas vagas demarcadas'. Um estudante pergunta se as duas formas verbais pertencem ao mesmo modo verbal, já que ambas expressam ordem. Qual é a resposta correta?",
+              "explanation": "Ambas são formas do modo imperativo: o afirmativo ('estacione', 3ª pessoa) e o negativo ('não estacione') derivam do presente do subjuntivo nessa pessoa gramatical — a coincidência ocorre porque, exceto na 2ª pessoa, o imperativo afirmativo já deriva inteiramente do subjuntivo.\n\nReferência: Cunha, Celso; Cintra, Lindley. Nova Gramática do Português Contemporâneo; Bechara, Evanildo. Moderna Gramática Portuguesa.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "lp-15"
+              ],
+              "options": [
+                {
+                  "body": "Apenas 'não estacione' pertenceria ao modo imperativo, sendo 'estacione', sem negação, uma forma do indicativo empregada para descrever uma ação habitual esperada dos motoristas que utilizam o estacionamento mencionado.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A diferença entre as duas formas dependeria exclusivamente do tom de voz empregado na leitura da placa, e não de qualquer distinção morfológica real entre as estruturas verbais utilizadas nos dois contextos apresentados.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "As duas formas pertenceriam ao modo subjuntivo, e não ao imperativo, já que ambas expressariam possibilidade de estacionar ou não estacionar, e não uma ordem direta dirigida aos motoristas que leem a placa.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "As duas formas pertenceriam a modos diferentes, sendo 'estacione' do indicativo e 'não estacione' do subjuntivo, distinção que explicaria a presença da negação antes da segunda forma verbal empregada na placa do estacionamento. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Não pertencem exatamente ao mesmo modo em termos de origem morfológica: o imperativo afirmativo ('estacione', para 'você') deriva do presente do subjuntivo, enquanto o imperativo negativo ('não estacione') é inteiramente formado a partir do presente do subjuntivo; ambas são, portanto, formas do modo imperativo, mas com origens morfológicas que coincidem nesse caso específico da 3ª pessoa.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]

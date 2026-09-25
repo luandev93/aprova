@@ -95,7 +95,7 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Um estudante escreve as palavras 'laço', 'moço' e 'açúcar', todas com a letra 'ç', e pergunta por que não poderia usar 'c' simples no lugar do 'ç' nessas palavras, já que ambas as letras podem representar o som de 's' surdo. Qual é a explicação correta?",
-      "correct": "'Ç' só é usado antes de a, o, u para representar o som de 's' surdo; 'c' simples, com esse mesmo som, é usado antes de e, i; como as três palavras têm 'ç' seguido de a, o e u, respectivamente, a grafia com cedilha está correta e não poderia ser substituída por 'c' simples nessa posição.",
+      "correct": "'Ç' é usado sempre antes de a, o, u, nunca antes de e, i, para representar o som de 's' surdo; 'c' simples, com esse mesmo som, é usado antes de e, i; como as três palavras têm 'ç' seguido de a, o e u, respectivamente, a grafia com cedilha está correta.",
       "distractors": [
         {
           "body": "Poderia usar 'c' simples em qualquer uma das três palavras, já que 'c' e 'ç' seriam letras completamente intercambiáveis em português, representando o mesmo som de 's' surdo em qualquer posição da palavra.",
@@ -250,8 +250,8 @@
           "error_type": "mantém erro sobre -uzir"
         },
         {
-          "body": "I, II e IV, apenas.",
-          "error_type": "mantém erro sobre -uzir"
+          "body": "I, III e IV, apenas.",
+          "error_type": "mantém erro sobre -uzir e omite item II sobre -izar"
         }
       ],
       "explanation": "Cela/sela são homófonas com sentidos diferentes; '-izar' é grafado com z; verbos com sufixo '-uzir' (reduzir, produzir, traduzir) são grafados com Z, não com s (o oposto do afirmado na proposição III); 's' entre vogais soa como 'z', diferente de 'ss', que soa como 's' surdo.",
@@ -266,11 +266,11 @@
       "correct": "'Seção' e 'secção' são variantes gráficas aceitas para o mesmo sentido (divisão, parte de um todo — a segunda forma preserva o 'c' etimológico, mais comum em Portugal), enquanto 'cessão' (ato de ceder) tem sentido diferente; a frase emprega corretamente 'seção' (departamento) e 'secção' (divisão em unidades) como variantes do mesmo conceito, e 'cessão' com sentido de transferência de responsabilidades.",
       "distractors": [
         {
-          "body": "As três palavras seriam sinônimas perfeitas e completamente intercambiáveis entre si, podendo qualquer uma substituir as demais no texto sem qualquer alteração de sentido ou adequação à norma culta vigente.",
+          "body": "As três palavras seriam sinônimas perfeitas e completamente intercambiáveis entre si, podendo qualquer uma substituir as demais no texto sem qualquer alteração de sentido ou adequação à norma culta vigente na língua portuguesa.",
           "error_type": "trata as três palavras como sinônimas perfeitas, ignorando a distinção de cessão"
         },
         {
-          "body": "'Secção' estaria grafada incorretamente, sendo 'cessão' a única forma aceita para indicar divisão em unidades menores, e 'seção' reservada exclusivamente para o sentido de transferência de responsabilidades entre gestores.",
+          "body": "'Secção' estaria grafada incorretamente, sendo 'cessão' a única forma aceita para indicar divisão em unidades menores, e 'seção' reservada exclusivamente para o sentido de transferência de responsabilidades entre os gestores.",
           "error_type": "atribui sentidos trocados a cessão e seção"
         },
         {
@@ -278,7 +278,7 @@
           "error_type": "nega o sentido distinto de cessão, tratando-a como sinônima de secção"
         },
         {
-          "body": "O texto conteria erro ortográfico grave em todas as três ocorrências, sendo a forma correta para as três situações apenas 'ceção', grafia unificada que substituiria as demais variantes mencionadas no período analisado.",
+          "body": "O texto conteria erro ortográfico grave em todas as três ocorrências, sendo a forma correta para as três situações apenas 'ceção', grafia unificada que substituiria as demais variantes mencionadas no período analisado pelo editor.",
           "error_type": "propõe grafia inexistente unificada para as três palavras"
         }
       ],

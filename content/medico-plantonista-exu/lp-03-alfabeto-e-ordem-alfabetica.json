@@ -207,22 +207,22 @@
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
       "statement": "Em uma prova de concurso, pede-se que o candidato ordene alfabeticamente as palavras 'chave', 'cinza' e 'churrasco'. Um candidato responde 'churrasco, chave, cinza', afirmando que todas as palavras com dígrafo 'ch' deveriam vir antes das palavras com 'c' seguido de vogal simples. Por que essa resposta está incorreta?",
-      "correct": "O dígrafo 'ch' não tem posição privilegiada no alfabeto; a comparação deve seguir letra a letra a partir da segunda posição de cada palavra: 'chave' (h) e 'churrasco' (h) têm a mesma segunda letra, exigindo comparação da terceira letra (a e u, respectivamente), enquanto 'cinza' (i) é comparada diretamente com o 'h' das outras duas, resultando em chave, churrasco, cinza.",
+      "correct": "O dígrafo 'ch' não tem posição privilegiada: compara-se letra a letra a partir da segunda posição. 'Chave' e 'churrasco' têm 'h' na segunda posição (empate), decidindo a terceira letra (a < u); 'cinza' tem 'i', comparado com 'h'. Ordem: chave, churrasco, cinza.",
       "distractors": [
         {
-          "body": "A resposta estaria correta, pois o dígrafo 'ch' formaria um grupo consonantal com prioridade alfabética sobre qualquer outra combinação de 'c' seguido de vogal, segundo convenção reconhecida pela norma culta vigente. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+          "body": "A resposta estaria correta, pois o dígrafo 'ch' formaria um grupo consonantal com prioridade alfabética sobre qualquer outra combinação de 'c' seguido de vogal, segundo convenção reconhecida pela norma culta vigente na língua portuguesa contemporânea.",
           "error_type": "confirma indevidamente prioridade do dígrafo ch"
         },
         {
-          "body": "A ordem correta seria cinza, chave, churrasco, pois a letra 'i' de 'cinza' viria sempre antes de qualquer dígrafo iniciado por 'c', independentemente da segunda letra das demais palavras comparadas.",
+          "body": "A ordem correta seria cinza, chave, churrasco, pois a letra 'i' de 'cinza' viria sempre antes de qualquer dígrafo iniciado por 'c', independentemente da segunda letra das demais palavras comparadas nessa lista de três termos.",
           "error_type": "generaliza prioridade de i sobre h sem comparar corretamente"
         },
         {
-          "body": "Como as três palavras começam pela letra 'c', seria impossível estabelecer qualquer ordem alfabética entre elas, sendo necessário recorrer a critério alfabético inverso, do fim do alfabeto para o início.",
+          "body": "Como as três palavras começam pela letra 'c', seria impossível estabelecer qualquer ordem alfabética entre elas, sendo necessário recorrer a critério alfabético inverso, do fim do alfabeto para o início da sequência regular.",
           "error_type": "nega possibilidade de desempate por letras subsequentes"
         },
         {
-          "body": "A ordem correta seria churrasco, cinza, chave, comparando apenas o número total de letras de cada palavra, da mais longa para a mais curta, e não a sequência de letras que compõem cada termo.",
+          "body": "A ordem correta seria churrasco, cinza, chave, comparando apenas o número total de letras de cada palavra, da mais longa para a mais curta, e não a sequência de letras que compõem cada termo analisado na questão.",
           "error_type": "usa comprimento da palavra como critério de ordenação"
         }
       ],

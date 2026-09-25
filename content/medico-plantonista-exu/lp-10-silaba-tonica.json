@@ -263,22 +263,22 @@
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
       "statement": "Um linguista explica que a classificação tônica de uma palavra (oxítona, paroxítona, proparoxítona) é sempre a mesma, independentemente do contexto em que a palavra aparece na frase, salvo raras homógrafas heterotônicas. Um estudante questiona se isso significa que a tonicidade nunca varia dentro de uma mesma classe gramatical fixa. Qual é a resposta tecnicamente mais precisa?",
-      "correct": "A tonicidade de uma palavra, fixada sua forma e classe gramatical, é estável e não varia conforme o contexto sintático da frase; o que pode variar é a classe gramatical de uma mesma sequência gráfica (como em homógrafas heterotônicas), alterando a tonicidade associada a cada uso específico, mas isso não significa que a tonicidade de uma palavra fixa seja instável dentro de seu próprio uso.",
+      "correct": "A tonicidade de uma palavra fixa é estável, não variando pelo contexto sintático; o que varia é a classe gramatical de uma mesma sequência gráfica (homógrafas heterotônicas), alterando a tonicidade associada a cada uso específico.",
       "distractors": [
         {
-          "body": "A tonicidade variaria livremente conforme o contexto sintático em que a palavra fosse empregada, mesmo mantendo a mesma classe gramatical e a mesma forma escrita em todas as ocorrências analisadas na frase.",
+          "body": "A tonicidade variaria livremente conforme o contexto sintático em que a palavra fosse empregada, mesmo mantendo a mesma classe gramatical e a mesma forma escrita em todas as ocorrências analisadas ao longo de qualquer frase ou período do texto.",
           "error_type": "nega estabilidade da tonicidade dentro da mesma classe gramatical"
         },
         {
-          "body": "Homógrafas heterotônicas não existiriam na língua portuguesa, sendo esse fenômeno exclusivo do espanhol, língua na qual a tonicidade dependeria inteiramente do contexto sintático em que cada palavra aparecesse.",
+          "body": "Homógrafas heterotônicas não existiriam na língua portuguesa, sendo esse fenômeno exclusivo do espanhol, língua na qual a tonicidade dependeria inteiramente do contexto sintático em que cada palavra apareceria dentro de uma frase qualquer.",
           "error_type": "nega existência de homógrafas heterotônicas no português"
         },
         {
-          "body": "A tonicidade dependeria exclusivamente da entonação afetiva do falante em cada situação comunicativa específica, podendo a mesma palavra, na mesma classe gramatical, alternar livremente sua sílaba tônica conforme a emoção expressa. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+          "body": "A tonicidade dependeria exclusivamente da entonação afetiva do falante em cada situação comunicativa específica, podendo a mesma palavra, na mesma classe gramatical, alternar livremente sua sílaba tônica conforme a emoção do momento expressa.",
           "error_type": "atribui a tonicidade a fator afetivo/entoacional irrelevante"
         },
         {
-          "body": "A estabilidade da tonicidade se aplicaria apenas a monossílabos, variando livremente em todas as palavras de duas ou mais sílabas conforme fatores de entonação regional ou social do falante que pronuncia a palavra.",
+          "body": "A estabilidade da tonicidade se aplicaria apenas a monossílabos, variando livremente em todas as palavras de duas ou mais sílabas conforme fatores de entonação regional ou social do falante que a pronuncia em qualquer contexto comunicativo.",
           "error_type": "restringe indevidamente a estabilidade tônica a monossílabos"
         }
       ],
