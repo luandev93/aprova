@@ -39,7 +39,7 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Um concursado toma posse em cargo público efetivo de analista administrativo em uma autarquia federal, sob regime estatutário definido por lei do ente federado. Um colega pergunta se esse vínculo é idêntico ao de um empregado contratado por uma sociedade de economia mista sob regime celetista. Qual é a resposta correta?",
-      "correct": "Não são idênticos: o analista administrativo é servidor público em sentido estrito, sob regime estatutário definido por lei; o empregado da sociedade de economia mista é empregado público, sob regime celetista, regido pela CLT — são categorias distintas de agentes públicos.",
+      "correct": "Não são idênticos: um deles integra quadro estatutário, regido por lei própria do ente; o outro se vincula por contrato trabalhista à entidade privada da administração indireta — vínculos de naturezas jurídicas distintas.",
       "distractors": [
         {
           "body": "São idênticos, já que tanto o servidor estatutário quanto o empregado celetista estariam sujeitos exatamente ao mesmo regime jurídico, independentemente da natureza da entidade a que estivessem vinculados na Administração Pública.",
@@ -67,7 +67,7 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Um governador de estado nomeia um cidadão para o cargo de Secretário de Educação, cargo de livre nomeação e exoneração, sem exigência de concurso público. Um estudante pergunta se esse secretário se enquadra na mesma categoria de um servidor público efetivo aprovado em concurso. Qual é a resposta correta?",
-      "correct": "Não se enquadra: o secretário de estado é agente político, categoria com regime jurídico próprio, geralmente constitucional, e investidura por nomeação para cargo de primeiro escalão, distinta da categoria de servidor público efetivo, que exige aprovação prévia em concurso público.",
+      "correct": "Não se enquadra: o secretário de estado é agente político, categoria com regime jurídico próprio, de matriz constitucional, e investidura por nomeação para cargo de primeiro escalão, distinta da categoria de servidor público efetivo, que exige aprovação prévia em concurso público.",
       "distractors": [
         {
           "body": "Enquadra-se na mesma categoria, já que tanto o secretário quanto o servidor efetivo estariam sujeitos ao mesmo regime jurídico estatutário, com exigência idêntica de concurso público para a investidura no respectivo cargo público.",
@@ -95,10 +95,10 @@
       "difficulty": "FACIL",
       "review_status": "PENDENTE",
       "statement": "Um servidor público toma posse em cargo efetivo mediante aprovação em concurso público e, após três anos de efetivo exercício, é aprovado em avaliação especial de desempenho. Um colega pergunta que garantia constitucional esse servidor adquire nesse momento. Qual é a resposta correta?",
-      "correct": "O servidor adquire estabilidade: garantia constitucional de permanência no serviço público, obtida pelo servidor estatutário nomeado para cargo de provimento efetivo após três anos de efetivo exercício (estágio probatório) e aprovação em avaliação especial de desempenho, conforme o art. 41 da Constituição Federal.",
+      "correct": "Adquire garantia de permanência no cargo: prerrogativa obtida somente após o período de três anos de estágio probatório, mediante aprovação em avaliação especial de desempenho, nos termos do art. 41 da Constituição Federal.",
       "distractors": [
         {
-          "body": "O servidor adquire vitaliciedade, garantia mais forte que a estabilidade, reservada exclusivamente a esse tipo de cargo efetivo comum, aplicável a qualquer servidor estatutário aprovado em concurso público após o período de estágio probatório.",
+          "body": "O servidor adquire vitaliciedade, garantia mais forte que a estabilidade, reservada exclusivamente a esse tipo de cargo efetivo comum, aplicável a qualquer servidor estatutário aprovado em concurso público após o período de estágio probatório. Tal análise diverge do que o enunciado apresenta sobre posse e três nesse caso concreto.",
           "error_type": "confunde estabilidade com vitaliciedade, garantia mais forte e restrita"
         },
         {
@@ -179,7 +179,7 @@
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
       "statement": "Um juiz de direito, após período de exercício no cargo, adquire vitaliciedade, garantia mais forte do que a estabilidade conferida a servidores estatutários comuns. Um estudante pergunta qual é a principal diferença prática entre as duas garantias quanto à perda do cargo. Qual é a resposta correta?",
-      "correct": "A principal diferença é que o vitalício só perde o cargo por sentença judicial transitada em julgado, enquanto o servidor estável também pode perder o cargo por processo administrativo disciplinar com ampla defesa, sem necessidade de sentença judicial nessa segunda hipótese.",
+      "correct": "A principal diferença é que o vitalício só perde o cargo por sentença judicial transitada em julgado, enquanto o servidor estável perde o cargo também por processo administrativo disciplinar com ampla defesa, sem necessidade de sentença judicial nessa segunda hipótese.",
       "distractors": [
         {
           "body": "Não haveria diferença prática relevante entre as duas garantias, sendo ambas equivalentes quanto às hipóteses de perda do cargo, exigindo sempre sentença judicial transitada em julgado tanto para o vitalício quanto para o servidor estável.",
@@ -207,7 +207,7 @@
       "difficulty": "MEDIO",
       "review_status": "PENDENTE",
       "statement": "Um tabelião de notas, no exercício de sua função de lavrar escrituras públicas, é questionado sobre sua natureza jurídica: seria ele servidor público estatutário vinculado ao cartório onde atua? Qual é a resposta tecnicamente correta?",
-      "correct": "Não é servidor público estatutário: o tabelião é delegatário de função pública, categoria de particular em colaboração com o Poder Público, exercendo função notarial por delegação, em caráter privado, conforme previsto no art. 236 da Constituição Federal, sem vínculo estatutário com a Administração Pública.",
+      "correct": "Não é servidor público estatutário: o tabelião é delegatário de função pública, categoria de particular em colaboração com o Poder Público, exercendo função notarial por delegação, em caráter privado, conforme previsto no art. 236 da Constituição Federal, jamais mantendo vínculo estatutário com a Administração Pública.",
       "distractors": [
         {
           "body": "É servidor público estatutário, já que exerceria função pública de natureza notarial diretamente vinculada à estrutura do Poder Judiciário, sob regime jurídico definido por lei do respectivo ente federado responsável pela sua nomeação.",
@@ -222,7 +222,7 @@
           "error_type": "classifica tabelião como agente político, categoria incompatível"
         },
         {
-          "body": "Não é agente público em nenhuma hipótese, já que a atividade notarial seria exercida em caráter exclusivamente privado, sem qualquer relação com o exercício de função pública delegada pelo Estado ao profissional responsável pelo cartório.",
+          "body": "Não é agente público em nenhuma hipótese, já que a atividade notarial seria exercida em caráter exclusivamente privado, sem qualquer relação com o exercício de função pública delegada pelo Estado ao profissional responsável pelo cartório. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
           "error_type": "nega a natureza de agente público do tabelião, apesar da delegação estatal"
         }
       ],
@@ -263,7 +263,7 @@
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
       "statement": "Um Ministro de Estado recebe remuneração por subsídio, em parcela única, sem qualquer gratificação ou adicional. Um servidor público estatutário de carreira, no mesmo órgão, recebe remuneração composta por vencimento-base mais diversas gratificações específicas. Um estudioso pergunta se essa diferença de composição remuneratória é compatível com o teto remuneratório constitucional aplicável a ambos. Qual é a análise correta?",
-      "correct": "É compatível, desde que a remuneração total de cada um (subsídio do Ministro ou soma de vencimento-base e gratificações do servidor) não ultrapasse o teto geral do funcionalismo público, correspondente ao subsídio dos Ministros do Supremo Tribunal Federal (art. 37, XI, CF/88); o regime de subsídio e o regime de vencimento com gratificações são formas de composição remuneratória distintas, mas ambas sujeitas ao mesmo teto constitucional.",
+      "correct": "É compatível, desde que a soma total percebida por cada um não ultrapasse o limite máximo do funcionalismo, correspondente ao subsídio da mais alta Corte do país (art. 37, XI, CF/88); tratam-se de formas distintas de composição da remuneração, ambas sujeitas ao mesmo teto.",
       "distractors": [
         {
           "body": "Seria incompatível, já que apenas o regime de subsídio em parcela única estaria sujeito ao teto remuneratório constitucional, permanecendo os servidores estatutários com vencimento e gratificações totalmente fora desse limite constitucional. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
@@ -274,11 +274,11 @@
           "error_type": "exige regime de subsídio único para todos os agentes, sem exceção"
         },
         {
-          "body": "Seria compatível apenas se o servidor estatutário recebesse remuneração inferior à do Ministro de Estado, já que o teto constitucional se aplicaria de forma hierárquica, vinculando a remuneração de cada categoria à categoria imediatamente superior na estrutura administrativa. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+          "body": "Seria compatível apenas se o servidor estatutário recebesse remuneração inferior à do Ministro de Estado, já que o teto constitucional se aplicaria de forma hierárquica, vinculando a remuneração de cada categoria à categoria imediatamente superior na estrutura administrativa. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
           "error_type": "propõe critério hierárquico de comparação sem base normativa"
         },
         {
-          "body": "Seria incompatível, pois o teto remuneratório constitucional se aplicaria exclusivamente a agentes políticos remunerados por subsídio, não alcançando servidores estatutários remunerados por vencimento-base acrescido de gratificações específicas. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+          "body": "Seria incompatível, pois o teto remuneratório constitucional se aplicaria exclusivamente a agentes políticos remunerados por subsídio, não alcançando servidores estatutários remunerados por vencimento-base acrescido de gratificações específicas. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta. Essa interpretação não corresponde ao que se descreve no enunciado a respeito de composição e parcela.",
           "error_type": "restringe indevidamente o teto remuneratório a agentes políticos"
         }
       ],
@@ -291,14 +291,14 @@
       "difficulty": "DIFICIL",
       "review_status": "PENDENTE",
       "statement": "Um servidor público estadual, ocupante de cargo efetivo há dez anos, é nomeado para exercer função de confiança de chefia de departamento, cumulativamente com seu cargo efetivo. Um colega pergunta se essa acumulação de cargo efetivo com função de confiança é compatível com a vedação constitucional de acumulação remunerada de cargos públicos. Qual é a análise correta?",
-      "correct": "É compatível: a função de confiança não é cargo autônomo, mas atribuição adicional exercida por servidor já ocupante de cargo efetivo, remunerada por gratificação específica; a vedação constitucional de acumulação (art. 37, XVI e XVII, CF/88) refere-se a cargos, empregos e funções distintos entre si, não impedindo o exercício de função de confiança pelo próprio ocupante do cargo efetivo ao qual ela se soma.",
+      "correct": "É compatível: trata-se de atribuição adicional a quem já ocupa cargo efetivo, retribuída por gratificação própria, e não de cargo autônomo; a vedação prevista nos incisos XVI e XVII do art. 37 da CF/88 refere-se a vínculos distintos entre si, situação diversa da hipótese analisada.",
       "distractors": [
         {
           "body": "Seria incompatível, configurando acumulação remunerada de cargos vedada pela Constituição Federal, já que a função de confiança constituiria cargo público autônomo e distinto do cargo efetivo já ocupado pelo servidor estadual mencionado no caso. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
           "error_type": "trata função de confiança como cargo autônomo, gerando vedação indevida"
         },
         {
-          "body": "Seria compatível apenas se o servidor renunciasse temporariamente ao cargo efetivo durante o exercício da função de confiança, retomando-o posteriormente ao término do exercício da chefia do departamento mencionado no enunciado da questão. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+          "body": "Seria compatível apenas se o servidor renunciasse temporariamente ao cargo efetivo durante o exercício da função de confiança, retomando-o posteriormente ao término do exercício da chefia do departamento mencionado no enunciado da questão. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
           "error_type": "exige renúncia temporária ao cargo, requisito inexistente na norma"
         },
         {
