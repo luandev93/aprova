@@ -9166,13 +9166,13 @@
                   "position": 3
                 },
                 {
-                  "body": "Fundamenta-se no princípio da autotutela: a Administração Pública detém o poder-dever de rever seus próprios atos, anulando os ilegais e revogando os inconvenientes ou inoportunos, independentemente de provocação judicial, conforme reconhecido pelas Súmulas 346 e 473 do Supremo Tribunal Federal.",
-                  "is_correct": true,
+                  "body": "A afirmação estaria incorreta, sendo necessária sempre a provocação do Poder Judiciário para anular qualquer ato administrativo, ainda que praticado pela própria administração e mesmo diante de vício de legalidade evidente e comprovado.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "A afirmação estaria incorreta, sendo necessária sempre a provocação do Poder Judiciário para anular qualquer ato administrativo, ainda que praticado pela própria administração e mesmo diante de vício de legalidade evidente e comprovado.",
-                  "is_correct": false,
+                  "body": "Fundamenta-se no princípio da autotutela: a Administração Pública detém o poder-dever de rever seus próprios atos, anulando os ilegais e revogando os inconvenientes ou inoportunos, independentemente de provocação judicial, conforme reconhecido pelas Súmulas 346 e 473 do Supremo Tribunal Federal.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -10439,13 +10439,13 @@
                   "position": 2
                 },
                 {
-                  "body": "Não julga definitivamente: as contas do Chefe do Poder Executivo (contas de governo) recebem somente parecer prévio do Tribunal de Contas, cabendo o julgamento final ao Poder Legislativo correspondente; já as contas de outros administradores (contas de gestão) são julgadas diretamente pelo Tribunal de Contas.",
-                  "is_correct": true,
+                  "body": "O julgamento definitivo das contas do governador seria feito pelo Poder Judiciário estadual, e não pelo Poder Legislativo, distinção que inverteria a competência constitucional correta para o julgamento desse tipo específico de contas públicas.",
+                  "is_correct": false,
                   "position": 3
                 },
                 {
-                  "body": "O julgamento definitivo das contas do governador seria feito pelo Poder Judiciário estadual, e não pelo Poder Legislativo, distinção que inverteria a competência constitucional correta para o julgamento desse tipo específico de contas públicas.",
-                  "is_correct": false,
+                  "body": "Não julga definitivamente: as contas do Chefe do Poder Executivo (contas de governo) recebem somente parecer prévio do Tribunal de Contas, cabendo o julgamento final ao Poder Legislativo correspondente; já as contas de outros administradores (contas de gestão) são julgadas diretamente pelo Tribunal de Contas.",
+                  "is_correct": true,
                   "position": 4
                 },
                 {
@@ -11697,13 +11697,13 @@
               ],
               "options": [
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
                   "position": 1
                 },
                 {
-                  "body": "II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 2
                 },
                 {
@@ -11751,13 +11751,13 @@
                   "position": 3
                 },
                 {
-                  "body": "Classifica-se como decreto autônomo, categoria distinta do poder regulamentar comum (que apenas explicita lei preexistente): o decreto autônomo, previsto no art. 84, VI, da CF/88, é admitido em hipóteses restritas — organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos, e extinção de cargos públicos vagos — dispensando lei prévia específica para a matéria tratada.",
-                  "is_correct": true,
+                  "body": "Classifica-se como poder regulamentar comum, já que qualquer decreto expedido pelo Presidente da República, independentemente do fundamento constitucional invocado, sempre dependeria de lei prévia específica que o decreto se destinaria a regulamentar. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "Classifica-se como poder regulamentar comum, já que qualquer decreto expedido pelo Presidente da República, independentemente do fundamento constitucional invocado, sempre dependeria de lei prévia específica que o decreto se destinaria a regulamentar. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
-                  "is_correct": false,
+                  "body": "Classifica-se como decreto autônomo, categoria distinta do poder regulamentar comum (que apenas explicita lei preexistente): o decreto autônomo, previsto no art. 84, VI, da CF/88, é admitido em hipóteses restritas — organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos, e extinção de cargos públicos vagos — dispensando lei prévia específica para a matéria tratada.",
+                  "is_correct": true,
                   "position": 5
                 }
               ]
@@ -11814,13 +11814,13 @@
               ],
               "options": [
                 {
-                  "body": "I, II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 1
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
@@ -11835,6 +11835,484 @@
                 },
                 {
                   "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aula — Processo Administrativo",
+          "position": 7,
+          "content_markdown": "# Processo Administrativo\n\n## 1. Regência legal e âmbito de aplicação\n\nO processo administrativo no âmbito federal é regido pela Lei nº 9.784, de 29 de janeiro de 1999, que se aplica à Administração Pública Federal direta e indireta, tendo por finalidade proteger os direitos dos administrados e assegurar o melhor cumprimento dos fins da Administração. A lei tem aplicação subsidiária aos processos administrativos específicos regidos por lei própria (como o disciplinar e o licitatório), preenchendo lacunas destes.\n\n## 2. Princípios expressos (art. 2º, caput e parágrafo único)\n\nO art. 2º determina que a Administração obedecerá, entre outros, aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência. O parágrafo único detalha critérios como: atuação conforme a lei e o Direito; atendimento a fins de interesse geral, vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei; objetividade no atendimento do interesse público, vedada a promoção pessoal de agentes; proibição de cobrança de despesas processuais, salvo exigências legais; interpretação da norma administrativa da forma que melhor garanta o atendimento do fim público a que se dirige.\n\n## 3. Direitos e deveres do administrado\n\nSão direitos do administrado (art. 3º): ser tratado com respeito pelas autoridades; ter ciência da tramitação dos processos em que tenha a condição de interessado; ter vista dos autos, obter cópias e conhecer as decisões proferidas; formular alegações e apresentar documentos antes da decisão, que serão objeto de consideração pelo órgão competente; fazer-se assistir por advogado, salvo quando obrigatória a representação, por força de lei. São deveres do administrado (art. 4º): expor os fatos conforme a verdade; proceder com lealdade, urbanidade e boa-fé; não agir de modo temerário; prestar informações quando solicitadas.\n\n## 4. Impedimento e suspeição\n\nO agente público que atuar em processo administrativo deve declarar-se impedido quando tiver interesse direto ou indireto na matéria, quando tiver participado ou venha a participar como perito, testemunha ou representante, ou se tais situações ocorrerem quanto ao cônjuge, companheiro ou parente até o terceiro grau, ou quando estiver litigando judicial ou administrativamente com o interessado ou respectivo cônjuge/companheiro. É motivo de suspeição a amizade íntima ou inimizade notória do agente com algum dos interessados ou com seus cônjuges, companheiros, parentes e afins até o terceiro grau. A não declaração de impedimento constitui falta grave, mas o descumprimento do dever de comunicar suspeição não anula automaticamente o processo, podendo ensejar apenas responsabilidade funcional.\n\n## 5. Início, instrução e prazos\n\nO processo pode iniciar-se de ofício ou a pedido de interessado. A instrução observa o contraditório e a ampla defesa; os atos do processo devem realizar-se preferencialmente na sede do órgão, em dias e horários normais de funcionamento. Salvo disposição específica, os prazos processuais começam a correr a partir da data da cientificação oficial, excluindo-se o dia do começo e incluindo-se o do vencimento.\n\n## 6. Decisão\n\nConcluída a instrução, o órgão competente deve proferir decisão no prazo máximo de 30 (trinta) dias, salvo prorrogação por igual período expressamente motivada (art. 49). O prazo é uma norma de organização administrativa; seu descumprimento não anula automaticamente o processo, mas pode gerar responsabilidade funcional e, em certas hipóteses, viabilizar medidas judiciais do interessado contra a omissão.\n\n## 7. Anulação, revogação e convalidação\n\nA Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos (art. 53). O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em 5 (cinco) anos, contados da data em que foram praticados, salvo comprovada má-fé (art. 54) — nessa hipótese excepcional, o direito de anular não se sujeita ao prazo decadencial.\n\n## 8. Recurso administrativo\n\nDas decisões administrativas cabe recurso, em face de razões de legalidade e de mérito (art. 56), o qual, salvo disposição legal diversa, tramita por no máximo três instâncias administrativas. O recurso será dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar no prazo de 5 dias, o encaminhará à autoridade superior. O prazo para interpor recurso é de 10 (dez) dias, salvo disposição legal diversa (art. 59), e o prazo para a decisão do recurso é de 30 (trinta) dias, salvo disposição legal diversa, podendo esse prazo ser prorrogado por igual período, mediante justificativa explícita (art. 59, §1º).\n\n## 9. Vedação condicionada à reformatio in pejus\n\nO art. 64, parágrafo único, estabelece que, se da decisão do recurso puder decorrer gravame à situação do recorrente, este deverá ser previamente cientificado para formular suas alegações antes da decisão. Isso significa que a reformatio in pejus não é absolutamente proibida: é admitida desde que o recorrente seja previamente cientificado para poder apresentar suas alegações antes da decisão que agrave sua situação — trata-se de vedação condicional, não de proibição absoluta.\n\n## 10. Armadilhas de prova\n\n- Achar que o descumprimento do prazo de 30 dias para decidir (art. 49) anula automaticamente o processo — não anula; é prazo impróprio, cujo descumprimento gera apenas responsabilidade funcional.\n- Confundir impedimento (hipóteses objetivas, declaração obrigatória) com suspeição (hipóteses subjetivas, como amizade íntima ou inimizade notória).\n- Achar que a reformatio in pejus é absolutamente proibida — é permitida, desde que haja prévia ciência ao recorrente para alegações.\n- Esquecer a exceção de má-fé no prazo decadencial de 5 anos do art. 54 — comprovada má-fé, o direito de anular não decai.\n- Confundir o prazo de recurso (10 dias) com o prazo de decisão do recurso (30 dias, prorrogável por igual período).\n\n## 11. Referências\n\n- Lei nº 9.784, de 29 de janeiro de 1999 (regula o processo administrativo no âmbito da Administração Pública Federal), arts. 1º a 4º, 18 a 21, 24, 49, 53, 54, 56 a 59 e 64.\n- Di Pietro, Maria Sylvia Zanella. Direito Administrativo.",
+          "topic_keys": [
+            "da-07"
+          ],
+          "questions": [
+            {
+              "statement": "Um servidor público federal precisa saber qual norma disciplina, de forma geral, o processo administrativo no âmbito da Administração Pública Federal direta e indireta. Qual é essa norma?",
+              "explanation": "A Lei nº 9.784/1999 é a norma geral do processo administrativo federal, com aplicação subsidiária aos processos regidos por lei própria (como o disciplinar, disciplinado principalmente pela Lei nº 8.112/1990).\n\nReferência: Lei nº 9.784/1999",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-07"
+              ],
+              "options": [
+                {
+                  "body": "A Lei nº 9.784, de 29 de janeiro de 1999, que regula o processo administrativo no âmbito da Administração Pública Federal, com aplicação subsidiária aos processos administrativos regidos por lei própria.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "A Constituição Federal de 1988, que disciplina em detalhe todas as etapas, prazos e recursos do processo administrativo federal.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A Lei nº 8.112/1990, que trata do regime jurídico dos servidores públicos civis da União e de suas autarquias e fundações federais.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O Código de Processo Civil, aplicado diretamente e sem qualquer adaptação a todo processo administrativo federal, inclusive aos disciplinares e licitatórios.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A Lei nº 8.666/1993, que trata exclusivamente de licitações e contratos administrativos no âmbito de toda a Administração Pública Federal.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Durante a tramitação de um processo administrativo, o interessado pergunta se possui o direito de acompanhar a tramitação e obter cópia dos autos. Qual é a resposta correta, à luz da Lei nº 9.784/1999?",
+              "explanation": "O art. 3º da Lei nº 9.784/1999 assegura ao administrado, entre outros direitos, ter ciência da tramitação, vista dos autos, obtenção de cópias e conhecimento das decisões proferidas.\n\nReferência: Lei nº 9.784/1999",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-07"
+              ],
+              "options": [
+                {
+                  "body": "Apenas parcialmente: o interessado pode ter ciência da tramitação, mas não tem direito de obter cópias de documentos do processo em curso.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Não: apenas o advogado constituído pode ter vista dos autos e obter cópias, nunca o próprio interessado diretamente, mesmo sem advogado.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Não: o acesso aos autos de qualquer processo administrativo depende sempre de autorização judicial prévia, mesmo para o próprio interessado direto.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Sim, mas apenas após o encerramento definitivo do processo administrativo, nunca durante o curso de sua tramitação regular.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Sim: o administrado tem direito a ter ciência da tramitação dos processos em que tenha a condição de interessado, ter vista dos autos, obter cópias de documentos e conhecer as decisões proferidas.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um servidor responsável por decidir um processo administrativo é tio de um dos interessados (parente colateral de terceiro grau). Diante dessa situação, qual é o instituto aplicável e a consequência correta?",
+              "explanation": "Tio é parente colateral de terceiro grau, dentro do limite fixado pelo art. 18 da Lei nº 9.784/1999 para impedimento; o servidor deve declarar-se impedido de atuar no processo, sob pena de falta grave.\n\nReferência: Lei nº 9.784/1999",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-07"
+              ],
+              "options": [
+                {
+                  "body": "Trata-se de impedimento apenas se o parentesco for em linha reta (pais e filhos); parentesco colateral, como tio e sobrinho, está fora do alcance da lei.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Trata-se de hipótese de suspeição, cuja não declaração pelo servidor anula automaticamente qualquer decisão proferida no processo.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Trata-se de suspeição, e sua ocorrência exige apenas comunicação verbal informal à chefia, sem necessidade de registro formal no processo.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Trata-se de hipótese de impedimento (parentesco até o terceiro grau com o interessado), devendo o servidor declarar-se impedido de atuar no processo, sob pena de falta grave.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "Não há óbice legal: parentesco entre servidor decisor e interessado é irrelevante para a Lei nº 9.784/1999, desde que o servidor afirme sua imparcialidade. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um agente público não tem qualquer vínculo familiar ou interesse direto no processo, mas mantém amizade íntima, publicamente conhecida, com um dos interessados. Qual é a classificação correta dessa situação e sua consequência?",
+              "explanation": "Amizade íntima ou inimizade notória com interessado é motivo de suspeição (art. 20), distinta do impedimento (hipóteses objetivas do art. 18); a suspeição deve ser comunicada, cabendo à autoridade competente decidir sobre ela.\n\nReferência: Lei nº 9.784/1999",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-07"
+              ],
+              "options": [
+                {
+                  "body": "Trata-se de motivo de suspeição, devendo o agente comunicar o fato à autoridade competente, que decidirá sobre a alegação.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "Trata-se de motivo de impedimento, com declaração obrigatória e automática exclusão do agente do processo, sem necessidade de decisão de autoridade.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Trata-se de suspeição, mas sua alegação somente pode ser formulada pelo próprio agente, nunca pelo interessado adverso.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Não configura nenhum instituto relevante para a Lei nº 9.784/1999, pois apenas o parentesco formal é considerado pela norma.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Trata-se de impedimento, pois amizade íntima equivale, para fins legais, a vínculo de parentesco até o terceiro grau.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Concluída a instrução de um processo administrativo federal, o órgão competente ainda não proferiu decisão após 40 dias, sem qualquer prorrogação motivada. Sobre essa situação, qual é a análise tecnicamente correta?",
+              "explanation": "O art. 49 fixa prazo de 30 dias para decisão, prorrogável por igual período mediante motivação expressa; é prazo impróprio, cujo descumprimento não anula o processo, mas pode gerar responsabilidade funcional do agente omisso.\n\nReferência: Lei nº 9.784/1999",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-07"
+              ],
+              "options": [
+                {
+                  "body": "O prazo correto seria de 60 dias, de modo que a situação descrita ainda está dentro da normalidade legal. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Não há qualquer prazo legal para a decisão do processo administrativo federal, cabendo à Administração decidir quando entender conveniente. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O descumprimento do prazo transforma automaticamente o silêncio em deferimento tácito do pedido do interessado. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Houve descumprimento do prazo de 30 dias do art. 49 da Lei nº 9.784/1999, mas esse prazo tem natureza de organização administrativa, de modo que seu descumprimento jamais anula automaticamente o processo, embora possa gerar responsabilidade funcional.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "O processo está automaticamente extinto e todos os seus atos são nulos de pleno direito, por força do decurso do prazo do art. 49. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Uma autoridade administrativa concede, em 2015, um benefício individual a um cidadão, com base em interpretação equivocada, porém de boa-fé, da legislação aplicável. Somente em 2023 a Administração identifica o vício de legalidade. Qual é a consequência jurídica correta?",
+              "explanation": "O art. 54 fixa em 5 anos, contados da prática do ato, o prazo decadencial para a Administração anular atos favoráveis ao destinatário, salvo comprovada má-fé — hipótese em que o direito de anular não se sujeita a esse prazo.\n\nReferência: Lei nº 9.784/1999",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-07"
+              ],
+              "options": [
+                {
+                  "body": "A anulação depende de autorização judicial prévia, já que decorridos mais de 5 anos da prática do ato administrativo favorável. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O prazo para anulação é de 10 anos, de modo que a Administração ainda está dentro do prazo legal para anular o ato em 2023. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O prazo decadencial de 5 anos só se aplica a atos desfavoráveis ao administrado, não a atos que lhe sejam favoráveis. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Decaiu o direito de anular o ato: passados mais de 5 anos da prática do ato favorável, sem comprovação de má-fé do beneficiário, a Administração não pode mais anulá-lo, nos termos do art. 54 da Lei nº 9.784/1999.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "A Administração pode anular o ato a qualquer tempo, pois atos administrativos ilegais nunca se convalidam pelo simples decurso do tempo. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Fica comprovado que o beneficiário de determinado ato administrativo obteve a vantagem mediante fraude deliberada, ocultando informação essencial da autoridade decisora, há 8 anos. Sobre a possibilidade de anulação, qual é a análise tecnicamente correta?",
+              "explanation": "O art. 54 excepciona expressamente a hipótese de má-fé comprovada do beneficiário: nesse caso, o prazo decadencial de 5 anos não se aplica, permanecendo íntegro o poder-dever da Administração de anular o ato a qualquer tempo.\n\nReferência: Lei nº 9.784/1999",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-07"
+              ],
+              "options": [
+                {
+                  "body": "A Administração não pode mais anular o ato, pois o prazo de 5 anos do art. 54 é absoluto e corre mesmo em caso de má-fé comprovada do beneficiário.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A anulação depende de ação judicial específica, já que a Administração perde a competência de anular unilateralmente após qualquer decurso de tempo, mesmo com má-fé. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A Administração ainda pode anular o ato: comprovada a má-fé do beneficiário, o prazo decadencial de 5 anos do art. 54 da Lei nº 9.784/1999 não se aplica, de modo que o decurso do tempo não impede a anulação.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "A anulação só seria possível se a fraude tivesse sido descoberta em até 5 anos da prática do ato, independentemente de haver má-fé. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O prazo decadencial de má-fé é de 10 anos, de modo que a Administração já perdeu o direito de anular o ato após esse período. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um administrado, inconformado com decisão administrativa desfavorável, deseja interpor recurso. Quanto ao prazo geral e ao fundamento do recurso administrativo previstos na Lei nº 9.784/1999, qual é a afirmação correta?",
+              "explanation": "O art. 59 fixa em 10 dias, salvo disposição legal diversa, o prazo para interposição de recurso administrativo; o art. 56 admite o recurso tanto por razões de legalidade quanto de mérito da decisão.\n\nReferência: Lei nº 9.784/1999",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-07"
+              ],
+              "options": [
+                {
+                  "body": "Não há prazo legal para interposição de recurso administrativo, podendo o interessado recorrer a qualquer tempo enquanto o processo estiver ativo. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O prazo para interpor recurso administrativo é de 10 dias, salvo disposição legal diversa, cabendo o recurso tanto por razões de legalidade quanto de mérito.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "O prazo é de 10 dias, mas o recurso cabe exclusivamente por razões de mérito, sendo vedada a alegação de razões de legalidade.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O prazo para interpor recurso é de 15 dias, cabendo o recurso apenas quando houver vício formal insanável no processo.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O prazo para interpor recurso administrativo é de 30 dias, cabendo o recurso apenas por razões de legalidade, nunca de mérito.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "No julgamento de um recurso administrativo, a autoridade competente pretende agravar a situação do recorrente, em relação à decisão original. Qual é a exigência legal para que isso seja possível, segundo a Lei nº 9.784/1999?",
+              "explanation": "O art. 64, parágrafo único, condiciona o agravamento da situação do recorrente (reformatio in pejus) à prévia ciência a ele, para que possa se manifestar antes da decisão — não se trata de vedação absoluta.\n\nReferência: Lei nº 9.784/1999",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-07"
+              ],
+              "options": [
+                {
+                  "body": "O agravamento é sempre permitido, independentemente de qualquer comunicação prévia ao recorrente sobre essa possibilidade. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O agravamento é permitido apenas quando o recorrente for representado por advogado no processo administrativo. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "É necessário que o recorrente seja previamente cientificado da possibilidade de agravamento de sua situação, para que possa formular alegações antes da decisão — a reformatio in pejus não é absolutamente vedada, mas condicionada a essa ciência prévia.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "O agravamento somente é possível mediante autorização judicial prévia, específica para cada caso de recurso administrativo. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "É absolutamente vedado agravar a situação do recorrente em qualquer hipótese, não havendo exceção prevista na Lei nº 9.784/1999. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um cidadão inicia processo administrativo perante órgão federal para requerer determinado benefício. Sobre a forma de instauração do processo administrativo, segundo a Lei nº 9.784/1999, qual é a afirmação correta?",
+              "explanation": "O processo administrativo pode iniciar-se de ofício ou a pedido de interessado, conforme previsto na Lei nº 9.784/1999.\n\nReferência: Lei nº 9.784/1999",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-07"
+              ],
+              "options": [
+                {
+                  "body": "A instauração do processo administrativo depende sempre de prévia autorização do Ministério Público, seja de ofício, seja a pedido do interessado. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A instauração de processo a pedido do interessado exige necessariamente representação por advogado, sob pena de nulidade. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O processo administrativo pode iniciar-se de ofício, por iniciativa do próprio órgão competente, ou a pedido de interessado, como no caso do cidadão que requer o benefício.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "O processo administrativo federal somente pode ser iniciado a pedido do interessado, nunca de ofício pela Administração. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O processo administrativo federal somente pode ser iniciado de ofício, pela própria Administração, nunca a pedido do interessado.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre direitos e deveres do administrado no processo administrativo federal, analise as proposições.\n\nI. O administrado tem direito a ter ciência da tramitação dos processos em que seja interessado.\nII. O administrado tem o dever de expor os fatos conforme a verdade.\nIII. O administrado tem direito a fazer-se assistir por advogado, salvo quando obrigatória a representação por força de lei.\nIV. O administrado tem o dever de proceder com lealdade, urbanidade e boa-fé.\n\nAssinale a combinação correta.",
+              "explanation": "Todas as proposições estão corretas: I e III são direitos do administrado (art. 3º); II e IV são deveres do administrado (art. 4º) previstos na Lei nº 9.784/1999.\n\nReferência: Lei nº 9.784/1999",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-07"
+              ],
+              "options": [
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "I e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "II e IV, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre casos avançados envolvendo o processo administrativo federal, analise as proposições.\n\nI. O descumprimento do prazo de 30 dias para decisão (art. 49) gera nulidade automática do processo.\nII. O prazo decadencial de 5 anos para anular atos favoráveis não se aplica em caso de má-fé comprovada do beneficiário.\nIII. A reformatio in pejus é absolutamente vedada em qualquer hipótese de recurso administrativo.\nIV. O recurso administrativo, salvo disposição legal diversa, tramita por no máximo três instâncias administrativas.\n\nAssinale a combinação correta.",
+              "explanation": "O descumprimento do prazo de decisão não anula automaticamente o processo (I incorreta); a má-fé afasta o prazo decadencial de 5 anos (II correta); a reformatio in pejus é permitida mediante prévia ciência ao recorrente, não é absolutamente vedada (III incorreta); o recurso tramita por até três instâncias, salvo disposição legal diversa (IV correta).\n\nReferência: Lei nº 9.784/1999",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-07"
+              ],
+              "options": [
+                {
+                  "body": "I e III, apenas.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "II, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, II e IV, apenas.",
                   "is_correct": false,
                   "position": 5
                 }
