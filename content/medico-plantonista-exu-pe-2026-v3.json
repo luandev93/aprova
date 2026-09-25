@@ -9078,13 +9078,13 @@
                   "position": 1
                 },
                 {
-                  "body": "I, II e IV, apenas.",
-                  "is_correct": true,
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "II e III, apenas.",
-                  "is_correct": false,
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -9751,13 +9751,13 @@
                   "position": 1
                 },
                 {
-                  "body": "É compatível, desde que a remuneração total de cada um (subsídio do Ministro ou soma de vencimento-base e gratificações do servidor) não ultrapasse o teto geral do funcionalismo público, correspondente ao subsídio dos Ministros do Supremo Tribunal Federal (art. 37, XI, CF/88); o regime de subsídio e o regime de vencimento com gratificações são formas de composição remuneratória distintas, mas ambas sujeitas ao mesmo teto constitucional.",
-                  "is_correct": true,
+                  "body": "Seria compatível apenas se o servidor estatutário recebesse remuneração inferior à do Ministro de Estado, já que o teto constitucional se aplicaria de forma hierárquica, vinculando a remuneração de cada categoria à categoria imediatamente superior na estrutura administrativa. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
                   "position": 2
                 },
                 {
-                  "body": "Seria compatível apenas se o servidor estatutário recebesse remuneração inferior à do Ministro de Estado, já que o teto constitucional se aplicaria de forma hierárquica, vinculando a remuneração de cada categoria à categoria imediatamente superior na estrutura administrativa. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
-                  "is_correct": false,
+                  "body": "É compatível, desde que a remuneração total de cada um (subsídio do Ministro ou soma de vencimento-base e gratificações do servidor) não ultrapasse o teto geral do funcionalismo público, correspondente ao subsídio dos Ministros do Supremo Tribunal Federal (art. 37, XI, CF/88); o regime de subsídio e o regime de vencimento com gratificações são formas de composição remuneratória distintas, mas ambas sujeitas ao mesmo teto constitucional.",
+                  "is_correct": true,
                   "position": 3
                 },
                 {
@@ -9824,6 +9824,367 @@
               ],
               "options": [
                 {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aula — Ato Administrativo",
+          "position": 3,
+          "content_markdown": "# Ato Administrativo\n\n## 1. Conceito\n\nAto administrativo é a manifestação unilateral de vontade da Administração Pública, no exercício de função administrativa, que produz efeitos jurídicos imediatos, com observância da lei, sob regime de direito público, sujeita a controle de legalidade pelo Poder Judiciário. Distingue-se do fato administrativo (mera atuação material, sem manifestação de vontade, como uma obra pública) e do contrato administrativo (ato bilateral, com acordo de vontades entre Administração e particular).\n\n## 2. Atributos do ato administrativo\n\n**Presunção de legitimidade (ou de veracidade):** todo ato administrativo se presume praticado em conformidade com a lei até prova em contrário, cabendo ao particular o ônus de demonstrar eventual ilegalidade. **Autoexecutoriedade:** a Administração pode executar diretamente suas decisões, sem necessidade de prévia intervenção do Poder Judiciário, quando a lei expressamente autoriza ou quando a situação é urgente (nem todo ato tem autoexecutoriedade, especialmente os que restringem direitos sem previsão legal expressa). **Imperatividade (ou coercibilidade):** o ato administrativo se impõe a terceiros independentemente de sua concordância, quando a Administração exerce poder de império (não se aplica a atos que apenas outorgam direitos ou vantagens, como uma licença simples).\n\n## 3. Elementos (ou requisitos) do ato administrativo\n\nSão cinco os elementos clássicos, cuja ausência ou vício pode acarretar nulidade: **competência** (o agente deve ter atribuição legal para praticar o ato), **finalidade** (o ato deve atender ao interesse público previsto na norma; desvio de finalidade é vício), **forma** (a exteriorização do ato deve observar a forma prescrita em lei, em regra escrita), **motivo** (os pressupostos de fato e de direito que justificam a prática do ato) e **objeto** (o efeito jurídico imediato que o ato produz, o conteúdo da manifestação de vontade).\n\n## 4. Vinculação e discricionariedade\n\nAto vinculado é aquele em que a lei estabelece todos os elementos de forma objetiva, sem margem de escolha para o administrador, que deve praticá-lo tal como previsto quando presentes os pressupostos legais (exemplo: concessão de aposentadoria compulsória ao completar a idade limite). Ato discricionário é aquele em que a lei confere ao administrador certa margem de liberdade para decidir sobre a conveniência e oportunidade da prática do ato (o mérito administrativo), dentro dos limites legais — a discricionariedade nunca alcança todos os elementos do ato: competência, finalidade e forma são sempre vinculados; apenas motivo e objeto podem comportar discricionariedade.\n\n## 5. Classificação quanto ao conteúdo\n\nAtos normativos (regulamentam a lei, com efeitos gerais e abstratos, como decretos regulamentares), atos ordinatórios (disciplinam o funcionamento interno da Administração e a conduta de seus agentes, como portarias e circulares, sem alcançar terceiros estranhos à Administração), atos negociais (declaram a vontade da Administração coincidente com o interesse do particular solicitante, como licenças, autorizações e permissões), atos enunciativos (atestam ou certificam situação de fato ou de direito, sem criar, modificar ou extinguir direitos, como certidões e pareceres) e atos punitivos (aplicam sanções, no exercício do poder disciplinar ou de polícia).\n\n## 6. Extinção do ato administrativo: anulação e revogação\n\n**Anulação** é a extinção do ato por vício de legalidade, com efeitos retroativos (ex tunc), podendo ser feita pela própria Administração (autotutela) ou pelo Poder Judiciário. **Revogação** é a extinção do ato válido e legal, por razões de conveniência e oportunidade (mérito administrativo), com efeitos apenas para o futuro (ex nunc), sendo prerrogativa exclusiva da Administração (o Judiciário não revoga atos administrativos, apenas anula os ilegais). Nem todo ato administrativo é revogável: atos que já exauriram seus efeitos, atos vinculados, direitos adquiridos e atos que a lei declara irrevogáveis não admitem revogação.\n\n## 7. Convalidação\n\nConvalidação é o saneamento de vício sanável do ato administrativo, com efeitos retroativos, preservando os efeitos já produzidos. Admite-se convalidação quando o vício recai sobre competência (desde que não exclusiva) ou forma (quando não essencial), mas não quando o vício recai sobre finalidade, motivo ou objeto — vícios nesses elementos, em regra, não são sanáveis, exigindo anulação.\n\n## 8. Armadilhas de prova\n\n- Confundir anulação (vício de legalidade, efeito retroativo) com revogação (conveniência e oportunidade, efeito prospectivo).\n- Achar que todo ato administrativo é discricionário — competência, finalidade e forma são sempre vinculados, independentemente do tipo de ato.\n- Confundir autoexecutoriedade com imperatividade — são atributos distintos, e nem todo ato tem autoexecutoriedade, mesmo tendo imperatividade.\n- Achar que qualquer vício pode ser convalidado — vícios de finalidade, motivo e objeto, em regra, não são sanáveis.\n- Não perceber que o desvio de finalidade é vício de legalidade que acarreta nulidade (não simples revogabilidade), mesmo quando o ato aparenta estar formalmente correto.\n\n## 9. Referências\n\n- Di Pietro, Maria Sylvia Zanella. Direito Administrativo.\n- Carvalho Filho, José dos Santos. Manual de Direito Administrativo.\n- Lei nº 4.717, de 29 de junho de 1965 (Lei da Ação Popular — hipóteses de nulidade de atos administrativos).",
+          "topic_keys": [
+            "da-03"
+          ],
+          "questions": [
+            {
+              "statement": "Um fiscal municipal lavra um auto de infração contra um estabelecimento comercial por descumprimento de norma sanitária, sem que o proprietário tenha sido previamente ouvido sobre os fatos. Um advogado do estabelecimento alega que o auto de infração seria inválido até que a Administração comprovasse sua legalidade perante o Poder Judiciário. Por que esse argumento está incorreto?",
+              "explanation": "Pela presunção de legitimidade, todo ato administrativo se presume praticado em conformidade com a lei até prova em contrário. O ônus de demonstrar eventual ilegalidade é do particular, e não da Administração, que não precisa de confirmação judicial prévia para que o ato produza efeitos.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
+                  "body": "O argumento estaria correto porque a ausência de oitiva prévia do proprietário caracterizaria vício insanável de motivo, tornando o auto de infração absolutamente nulo, independentemente de qualquer presunção de legitimidade aplicável ao caso.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O argumento estaria parcialmente correto, aplicável apenas a atos punitivos como o auto de infração, sendo a presunção de legitimidade reservada exclusivamente a atos negociais que outorgam direitos ou vantagens ao particular interessado.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "O argumento estaria correto porque todo ato administrativo que imponha sanção exigiria, obrigatoriamente, confirmação judicial prévia antes de produzir qualquer efeito sobre a esfera jurídica do particular autuado pela fiscalização municipal.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Está incorreto porque, em razão da presunção de legitimidade, todo ato administrativo se presume praticado em conformidade com a lei até prova em contrário, cabendo ao particular (e não à Administração) o ônus de demonstrar eventual ilegalidade do auto de infração perante o Judiciário.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "O argumento estaria correto, já que a Administração Pública teria sempre o ônus de comprovar previamente a legalidade de qualquer ato administrativo perante o Poder Judiciário, antes de produzir qualquer efeito sobre o particular.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Uma prefeitura interdita, por conta própria e sem prévia autorização judicial, um imóvel que apresenta risco iminente de desabamento, colocando em risco a segurança de seus ocupantes. Um morador questiona a legalidade dessa interdição sem intervenção judicial prévia. Qual atributo do ato administrativo justifica essa atuação direta da Administração?",
+              "explanation": "A autoexecutoriedade permite à Administração executar diretamente suas decisões, sem necessidade de prévia intervenção judicial, quando a lei autoriza ou a situação é urgente — como no caso de risco iminente de desabamento, que justifica interdição imediata do imóvel.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
+                  "body": "A presunção de legitimidade justificaria essa atuação, atributo que permitiria à Administração presumir a urgência de qualquer situação, dispensando análise concreta dos fatos antes de executar diretamente a interdição do imóvel mencionado.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A tipicidade justificaria essa atuação, atributo que exigiria a existência de previsão legal específica e detalhada para cada situação de risco, sem qualquer relação com a possibilidade de execução direta pela Administração Pública municipal.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A autoexecutoriedade justifica essa atuação: a Administração pode executar diretamente suas decisões, sem necessidade de prévia intervenção do Poder Judiciário, quando a lei expressamente autoriza ou quando a situação é urgente, como no caso de risco iminente à segurança dos ocupantes do imóvel.",
+                  "is_correct": true,
+                  "position": 3
+                },
+                {
+                  "body": "Nenhum atributo do ato administrativo justificaria essa atuação direta, sendo sempre necessária prévia autorização judicial para a interdição de qualquer imóvel, independentemente do risco iminente alegado pela prefeitura no caso apresentado.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A imperatividade justificaria essa atuação, atributo que permitiria à Administração impor diretamente sua decisão a terceiros, sem qualquer relação com a possibilidade de execução material direta da interdição do imóvel em risco.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um servidor sem atribuição legal para tanto assina, em nome do órgão público, um documento de autorização que deveria ser exclusivamente do titular da secretaria. Um procurador aponta vício em um dos elementos do ato administrativo. Qual elemento foi violado?",
+              "explanation": "Foi violado o elemento competência: o agente deve ter atribuição legal para praticar o ato. O servidor sem essa atribuição, ao assinar documento reservado ao titular da secretaria, pratica ato com vício de competência.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
+                  "body": "Foi violado o elemento finalidade, já que a ausência de atribuição legal do servidor indicaria necessariamente um desvio do interesse público pretendido pela norma que rege a prática desse tipo específico de ato administrativo.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Foi violado o elemento competência: o agente deve ter atribuição legal para praticar o ato, e a ausência dessa atribuição, como no caso do servidor que assina documento reservado ao titular da secretaria, configura vício de competência.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "Foi violado o elemento motivo, já que a ausência de atribuição legal do servidor indicaria a inexistência dos pressupostos de fato e de direito que justificariam a prática do ato administrativo pela secretaria mencionada no caso.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Foi violado o elemento forma, já que a assinatura do documento por pessoa sem atribuição legal representaria apenas um problema de exteriorização do ato, e não de definição de quem poderia legalmente praticá-lo.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "Foi violado o elemento objeto, já que o conteúdo da autorização assinada pelo servidor sem atribuição legal seria, por si só, inválido, independentemente de quem tivesse efetivamente praticado o ato administrativo em questão.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um órgão público concede aposentadoria compulsória a um servidor que completou a idade limite prevista em lei, sem qualquer margem de escolha sobre conceder ou não o benefício. Um estudante pergunta se esse é um exemplo de ato vinculado ou discricionário. Qual é a resposta correta?",
+              "explanation": "É ato vinculado: a lei estabelece todos os elementos objetivamente, sem margem de escolha para o administrador, que deve praticá-lo tal como previsto quando presentes os pressupostos legais — no caso, a idade limite atingida pelo servidor.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
+                  "body": "A classificação dependeria exclusivamente do órgão público responsável pela concessão do benefício, podendo ser vinculada em alguns entes federados e discricionária em outros, conforme a legislação específica de cada esfera de governo.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "É ato discricionário, já que o administrador poderia avaliar a conveniência e oportunidade de conceder ou não a aposentadoria compulsória, mesmo diante do preenchimento do requisito etário previsto na legislação aplicável ao caso.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "É ato punitivo, já que a aposentadoria compulsória representaria uma forma de sanção aplicada ao servidor que atingiu a idade limite, no exercício do poder disciplinar da Administração Pública sobre seus agentes públicos.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "É ato negocial, categoria que declararia a vontade da Administração coincidente com o interesse do servidor beneficiado, sem qualquer relação com a distinção entre atos vinculados e atos discricionários mencionada na pergunta do estudante.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "É ato vinculado: a lei estabelece todos os elementos de forma objetiva, sem margem de escolha para o administrador, que deve conceder a aposentadoria compulsória tal como previsto em lei quando presentes os pressupostos (idade limite atingida).",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre os atributos e elementos do ato administrativo, analise as proposições.\n\nI. A presunção de legitimidade transfere ao particular o ônus de demonstrar eventual ilegalidade do ato administrativo.\nII. A autoexecutoriedade está presente em todo e qualquer ato administrativo, sem exceção.\nIII. Competência, finalidade e forma são elementos sempre vinculados, independentemente do tipo de ato.\nIV. Motivo e objeto podem comportar discricionariedade, dentro dos limites legais.\n\nAssinale a combinação correta.",
+              "explanation": "Presunção de legitimidade transfere o ônus da prova ao particular; a autoexecutoriedade NÃO está presente em todo ato — depende de previsão legal ou urgência (o erro está na proposição II); competência, finalidade e forma são sempre vinculados; motivo e objeto podem comportar discricionariedade.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "FACIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
+                  "body": "I, III e IV, apenas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um órgão público concede uma licença de funcionamento a um estabelecimento comercial, mas, posteriormente, descobre-se que a licença foi concedida com o real objetivo de favorecer politicamente o proprietário, e não por atender aos requisitos técnicos exigidos pela norma. Um procurador aponta vício grave nesse ato. Qual é a classificação correta desse vício e sua consequência?",
+              "explanation": "É desvio de finalidade: o ato foi praticado com objetivo diverso do interesse público previsto na norma. É vício de legalidade (elemento finalidade) que acarreta nulidade do ato — não mera inconveniência sujeita a simples revogação.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
+                  "body": "É vício de competência, já que apenas autoridade superior poderia conceder licenças de funcionamento por motivação política, sendo essa a real razão da invalidade apontada pelo procurador em relação ao ato administrativo praticado.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "É vício de objeto, já que o conteúdo da licença concedida seria, por si só, inválido, independentemente da motivação política que teria orientado a autoridade responsável pela concessão do benefício ao estabelecimento comercial mencionado.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Não seria vício algum, mas apenas ato inconveniente, passível de revogação por razões de conveniência e oportunidade, já que a licença teria sido formalmente concedida em conformidade com os requisitos legais exigidos pela norma técnica.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "É vício de forma, já que a licença de funcionamento teria sido concedida sem observância da forma prescrita em lei, sendo esse o único elemento efetivamente comprometido pela situação descrita no caso apresentado pelo procurador.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "É vício de desvio de finalidade: o ato, embora formalmente correto, foi praticado com objetivo diverso do interesse público previsto na norma (favorecimento político em vez de atendimento a requisitos técnicos), configurando vício de legalidade que acarreta nulidade do ato, e não mera revogabilidade.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Uma autoridade administrativa revoga uma autorização de uso de bem público concedida a um particular, alegando que a autorização se tornou inconveniente diante de mudança nas prioridades de uso do espaço público. O particular questiona se essa revogação produz efeitos desde a data da autorização original ou apenas a partir da revogação. Qual é a resposta correta?",
+              "explanation": "A revogação produz efeitos apenas para o futuro (ex nunc), diferente da anulação (vício de legalidade), que tem efeitos retroativos (ex tunc). A revogação extingue ato válido e legal por conveniência e oportunidade, preservando os efeitos já produzidos.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
+                  "body": "A revogação produz efeitos retroativos, desde a data da autorização original, da mesma forma que ocorreria com a anulação por vício de legalidade, não havendo qualquer distinção relevante entre os efeitos temporais dos dois institutos.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A revogação não produziria qualquer efeito jurídico até que o Poder Judiciário confirmasse sua validade, já que apenas o Judiciário teria competência para extinguir atos administrativos válidos por razões de conveniência e oportunidade.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "Os efeitos temporais da revogação dependeriam exclusivamente do tipo de bem público envolvido, sendo retroativos para bens de uso comum do povo e prospectivos para bens de uso especial, distinção sem relação com a natureza do instituto.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A revogação produziria efeitos retroativos apenas parcialmente, alcançando os últimos seis meses anteriores à decisão, prazo que seria fixado uniformemente pela legislação administrativa aplicável a esse tipo específico de ato.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A revogação produz efeitos apenas para o futuro (ex nunc): diferente da anulação, que tem efeitos retroativos (ex tunc) por se tratar de vício de legalidade, a revogação extingue ato válido e legal por conveniência e oportunidade, preservando os efeitos já produzidos até a data da revogação.",
+                  "is_correct": true,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um órgão público identifica que um ato administrativo foi praticado por agente incompetente, mas que a competência não era exclusiva de outra autoridade específica, sendo possível a ratificação pela autoridade competente. Um procurador sugere a convalidação do ato, em vez de sua anulação. Em que hipóteses essa convalidação é juridicamente admitida?",
+              "explanation": "A convalidação é admitida quando o vício recai sobre competência (não exclusiva) ou forma (não essencial), com efeitos retroativos. Não é admitida quando o vício recai sobre finalidade, motivo ou objeto — hipóteses que exigem anulação, por serem vícios não sanáveis.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
+                  "body": "A convalidação seria admitida em qualquer hipótese de vício, incluindo finalidade, motivo e objeto, bastando que a autoridade competente ratificasse posteriormente o ato administrativo praticado originalmente por agente incompetente.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A convalidação nunca seria admitida quando o vício recaísse sobre competência, sendo essa hipótese sempre insanável, exigindo obrigatoriamente a anulação do ato, independentemente de a competência ser exclusiva ou não de outra autoridade.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "A convalidação produziria efeitos apenas para o futuro, e não retroativos, diferenciando-se da anulação exclusivamente quanto ao momento em que o ato passaria a produzir efeitos válidos perante terceiros interessados no resultado do ato.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A convalidação é admitida quando o vício recai sobre competência (desde que não exclusiva de outra autoridade) ou sobre forma (quando não essencial), com efeitos retroativos, preservando os efeitos já produzidos; não é admitida quando o vício recai sobre finalidade, motivo ou objeto, hipóteses que exigem anulação.",
+                  "is_correct": true,
+                  "position": 4
+                },
+                {
+                  "body": "A convalidação seria admitida apenas quando o vício recaísse sobre o elemento objeto do ato administrativo, sendo essa a única hipótese reconhecida pela doutrina de direito administrativo para o saneamento de atos praticados com irregularidade.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre a classificação dos atos administrativos quanto ao conteúdo, analise as proposições.\n\nI. Atos normativos regulamentam a lei, com efeitos gerais e abstratos, como decretos regulamentares.\nII. Atos ordinatórios disciplinam o funcionamento interno da Administração, sem alcançar terceiros estranhos a ela.\nIII. Atos enunciativos criam, modificam ou extinguem direitos, sendo equivalentes aos atos negociais quanto aos seus efeitos jurídicos.\nIV. Atos punitivos aplicam sanções, no exercício do poder disciplinar ou de polícia.\n\nAssinale a combinação correta.",
+              "explanation": "Atos normativos regulamentam a lei; atos ordinatórios disciplinam o funcionamento interno, sem alcançar terceiros; atos enunciativos APENAS atestam ou certificam situação de fato/direito, SEM criar, modificar ou extinguir direitos (o erro está na proposição III); atos punitivos aplicam sanções.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "MEDIO",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
                   "body": "II e III, apenas.",
                   "is_correct": false,
                   "position": 1
@@ -9835,16 +10196,172 @@
                 },
                 {
                   "body": "I, II e III, apenas.",
-                  "is_correct": true,
+                  "is_correct": false,
                   "position": 3
+                },
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 4
                 },
                 {
                   "body": "I, II, III e IV.",
                   "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um administrador público pratica um ato de concessão de licença ambiental, avaliando a conveniência de conceder o benefício diante das circunstâncias técnicas apresentadas pelo requerente, dentro dos limites estabelecidos pela legislação ambiental aplicável. Um estudioso pergunta se essa margem de avaliação alcança também a definição de quem tem competência para conceder a licença e da forma exigida para sua concessão. Qual é a análise tecnicamente correta?",
+              "explanation": "A discricionariedade recai sobre motivo e, eventualmente, objeto — nunca sobre competência e forma, que permanecem sempre vinculados à lei, independentemente do grau de discricionariedade presente nos demais elementos do mesmo ato administrativo.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
+                  "body": "A discricionariedade dependeria exclusivamente da complexidade técnica do caso analisado, podendo alcançar competência e forma em situações de maior complexidade ambiental, distinção sem relação com a teoria geral dos elementos do ato administrativo. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "Não alcança: a discricionariedade do administrador, nesse caso, recai sobre o motivo (avaliação das circunstâncias técnicas) e eventualmente sobre o objeto (condições da licença), mas os elementos competência (quem pode conceder) e forma (como deve ser exteriorizada a concessão) permanecem sempre vinculados à lei, independentemente do grau de discricionariedade presente nos demais elementos do mesmo ato.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "Alcança apenas a competência, e não a forma, sendo o administrador livre para definir qual autoridade poderia conceder a licença ambiental, mas obrigado a seguir estritamente a forma prescrita em lei para a concessão do benefício. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "Alcança apenas a forma, e não a competência, sendo o administrador livre para definir a forma de exteriorização da licença ambiental, mas obrigado a observar estritamente a competência legalmente atribuída para a concessão do benefício. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
                   "position": 4
                 },
                 {
-                  "body": "I, III e IV, apenas.",
+                  "body": "Alcança todos os elementos do ato, incluindo competência e forma, já que a discricionariedade administrativa, uma vez presente em qualquer elemento do ato, se estenderia automaticamente a todos os demais elementos que o compõem. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um órgão público pratica um ato administrativo vinculado, concedendo determinado benefício a um cidadão que preenche todos os requisitos legais objetivamente definidos pela norma. Anos depois, a Administração pretende revogar esse ato, alegando que ele se tornou inconveniente diante de mudanças na política pública do setor. Um procurador aponta um obstáculo jurídico a essa pretensão. Qual é o obstáculo e por quê?",
+              "explanation": "Atos vinculados, em regra, não admitem revogação: a lei já determinou objetivamente todos os elementos, sem margem de escolha para o administrador, logo não há juízo de conveniência e oportunidade a ser reavaliado — a revogação pressupõe justamente a discricionariedade ausente no ato vinculado.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
+                  "body": "Não haveria obstáculo jurídico algum, podendo a Administração revogar livremente qualquer ato administrativo, vinculado ou discricionário, sempre que identificasse mudança nas prioridades de política pública do setor correspondente ao benefício concedido. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "O obstáculo é que atos vinculados, em regra, não admitem revogação: como a lei já determinou objetivamente todos os elementos do ato, sem margem de escolha para o administrador, não há juízo de conveniência e oportunidade (mérito administrativo) a ser reavaliado posteriormente — a revogação pressupõe justamente essa margem de discricionariedade ausente no ato vinculado.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "O obstáculo seria a necessidade de indenização prévia ao beneficiário, sem a qual a revogação seria absolutamente vedada, mesmo diante de ato discricionário que comportasse juízo de conveniência e oportunidade por parte da Administração. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "O obstáculo seria a necessidade de autorização legislativa específica para qualquer revogação de ato administrativo, independentemente de o ato ser vinculado ou discricionário, exigência aplicável uniformemente a toda a Administração Pública. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "O obstáculo seria a ausência de vício de legalidade no ato original, que impediria sua anulação, mas não sua revogação, sendo essa distinção irrelevante para a análise da possibilidade de revogar o ato vinculado mencionado no caso. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Um particular obtém, junto a um órgão público, uma certidão que atesta sua situação de regularidade fiscal perante o município. Um estudioso pergunta se essa certidão, por si só, cria o direito à regularidade fiscal do particular ou apenas reconhece uma situação preexistente. Qual é a análise tecnicamente correta?",
+              "explanation": "A certidão é ato enunciativo: apenas atesta situação de fato ou de direito preexistente, sem criar, modificar ou extinguir direitos — diferente dos atos negociais, que declaram vontade da Administração coincidente com o interesse do particular ao conceder-lhe algo novo.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
+                  "body": "A certidão não produziria qualquer efeito jurídico relevante, tratando-se de mero documento informal sem relação com a classificação formal dos atos administrativos reconhecida pela doutrina de direito administrativo brasileiro. Essa afirmação não corresponde ao texto da norma vigente nem ao uso consagrado pelos principais manuais de referência da área.",
+                  "is_correct": false,
+                  "position": 1
+                },
+                {
+                  "body": "A certidão apenas reconhece e atesta uma situação de fato ou de direito preexistente (a regularidade fiscal já existente antes da emissão do documento); é ato enunciativo, que não cria, modifica ou extingue direitos, distinguindo-se dos atos negociais, que declaram vontade da Administração coincidente com o interesse do particular ao conceder-lhe um benefício novo.",
+                  "is_correct": true,
+                  "position": 2
+                },
+                {
+                  "body": "A certidão seria ato normativo, com efeitos gerais e abstratos sobre todos os contribuintes do município, e não um ato individual relacionado especificamente à situação fiscal do particular que a solicitou junto ao órgão público. Essa interpretação ignora o critério decisivo apresentado no comando da questão, generalizando indevidamente uma regra que tem aplicação mais restrita.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "A certidão seria ato punitivo, já que a regularidade fiscal atestada implicaria reconhecimento indireto de eventual irregularidade anterior do particular, sujeita a sanções no âmbito do poder de polícia tributária exercido pelo município. Essa leitura inverte a relação correta entre os elementos analisados, atribuindo a um deles uma característica que pertence ao outro.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "A certidão cria o direito à regularidade fiscal do particular, sendo esse o efeito jurídico principal desse tipo de ato administrativo, equivalente ao efeito produzido por uma licença ou autorização concedida pela Administração Pública municipal. Essa leitura desconsidera a regra específica aplicável ao caso analisado, tratando como geral uma exceção pontual da norma culta.",
+                  "is_correct": false,
+                  "position": 5
+                }
+              ]
+            },
+            {
+              "statement": "Sobre casos avançados envolvendo elementos, vícios e extinção do ato administrativo, analise as proposições.\n\nI. O desvio de finalidade é vício de legalidade que acarrega nulidade do ato, ainda que ele seja formalmente correto quanto aos demais elementos.\nII. A convalidação de vício de forma só é admitida quando a forma não for elemento essencial à validade do ato.\nIII. A revogação, ao contrário da anulação, pode ser feita tanto pela própria Administração quanto pelo Poder Judiciário, indistintamente.\nIV. Direitos adquiridos decorrentes de ato administrativo constituem limite à sua revogabilidade.\n\nAssinale a combinação correta.",
+              "explanation": "Desvio de finalidade é vício de legalidade que gera nulidade; convalidação de vício de forma só cabe quando a forma não é essencial; a revogação é prerrogativa EXCLUSIVA da Administração — o Judiciário apenas anula atos ilegais, nunca revoga por conveniência (o erro está na proposição III); direitos adquiridos limitam a revogabilidade.\n\nReferência: Di Pietro, Maria Sylvia Zanella. Direito Administrativo; Carvalho Filho, José dos Santos. Manual de Direito Administrativo.",
+              "source": {
+                "source_type": "INEDITA_APROVA_VALIDADA"
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "PENDENTE",
+              "topic_keys": [
+                "da-03"
+              ],
+              "options": [
+                {
+                  "body": "I, II e IV, apenas.",
+                  "is_correct": true,
+                  "position": 1
+                },
+                {
+                  "body": "I, II, III e IV.",
+                  "is_correct": false,
+                  "position": 2
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "is_correct": false,
+                  "position": 3
+                },
+                {
+                  "body": "I, II e III, apenas.",
+                  "is_correct": false,
+                  "position": 4
+                },
+                {
+                  "body": "II e III, apenas.",
                   "is_correct": false,
                   "position": 5
                 }
