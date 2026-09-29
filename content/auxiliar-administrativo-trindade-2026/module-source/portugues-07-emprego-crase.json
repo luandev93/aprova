@@ -121,40 +121,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
-        "statement": "Assinale a alternativa correta quanto ao emprego da crase antes de horas.",
+        "statement": "Um setor anuncia horários com as formas “de 8h a 12h” e “das 8h às 12h”. Por que a crase aparece apenas na segunda construção?",
         "options": [
           {
             "position": 1,
-            "body": "O atendimento começa às oito hora.",
+            "body": "Porque qualquer hora precedida de algarismo exige crase, salvo quando vem no início da frase.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O atendimento começa à oito horas e à dez horas.",
+            "body": "Porque a hora final sempre exige crase, independentemente da preposição que abre o intervalo.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "O atendimento começa às 8 horas.",
+            "body": "Porque “de... a...” não traz artigo, enquanto “das... às...” mantém a correlação com artigo.",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "O atendimento começa as 8 horas.",
+            "body": "Porque a preposição “de” impede toda referência a horário determinado no mesmo aviso.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "O atendimento começa à 8 horas.",
+            "body": "Porque “das... às...” é a única correlação admitida para indicar um intervalo de horas.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "Na indicação de hora determinada, ocorre crase: “às 8 horas”.",
+        "explanation": "As correlações são “de... a...” e “das... às...”. Na segunda, “às” resulta da preposição a com o artigo as; na primeira, o a final não vem acompanhado de artigo.",
         "topic_tags": [
           "Emprego da crase"
         ],
@@ -392,40 +392,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Considere a regência do verbo “obedecer”. Assinale a alternativa correta.",
+        "statement": "Compare “O servidor obedeceu à norma” e “O servidor obedeceu a esta norma”. Qual análise justifica a diferença no emprego da crase?",
         "options": [
           {
             "position": 1,
-            "body": "O servidor obedeceu à o regulamento interno.",
+            "body": "Na primeira, o verbo dispensa preposição; o acento decorre apenas da palavra feminina “norma”.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O servidor obedeceu à norma interna.",
+            "body": "O verbo pede preposição a; há artigo antes de “norma”, mas não antes do demonstrativo “esta”.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "O servidor obedeceu a norma interna.",
+            "body": "O demonstrativo “esta” exige crase, mas ela pode ser omitida em documentos administrativos.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "O servidor obedeceu às norma interna.",
+            "body": "A primeira locução contém somente artigo; a segunda contém preposição e artigo contraídos.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "O servidor obedeceu á norma interna.",
+            "body": "As duas construções exigem crase, pois “norma” é substantivo feminino em ambas.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Obedecer” rege preposição “a”; “norma” admite artigo “a”. A fusão resulta em “à norma”.",
+        "explanation": "Obedecer rege a preposição a. Em “à norma”, ela se funde ao artigo a; em “a esta norma”, o demonstrativo esta não recebe esse artigo antes de si, portanto não ocorre crase.",
         "topic_tags": [
           "Emprego da crase"
         ],
