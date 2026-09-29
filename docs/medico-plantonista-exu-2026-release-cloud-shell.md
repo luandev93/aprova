@@ -35,19 +35,23 @@ Módulo: `medico-plantonista-exu-pe-2026`.
    §7: teste cego, resolução cega, revisão médica humana com CRM ativo) **não foi
    executada** nesta frente.
 2. **F3 (pontuação oficial do simulado) não foi implementada.** Este import só
-   registra os pesos (`exam_weight_percent`, migration 000022) para composição
+   registra os pesos (`exam_weight_percent`, migration 000026) para composição
    proporcional de questões no simulado — **não** implementa corte de 70 pontos,
    pontos exatos (1,25/2,5 por questão) nem eliminação por disciplina zerada.
    Até essa etapa ser construída (`apps/api/internal/httpserver/mock_exams.go` +
    migration de colunas de pontuação + frontend, ver runbook §6), o simulado
    deste curso se comporta como qualquer outro: conta só acertos.
-3. **Migration 000022 não está reservada na produção.** Ver Bloco A, passo 2 —
-   confirme `schema_migrations` antes de aplicar; outras branches abertas também
-   reivindicam `000022`-`000025` para features não relacionadas.
+3. ~~Migration 000022 não está reservada na produção.~~ **Confirmado em
+   29/09/2026, `schema_migrations.version = 25`** antes deste release:
+   `000022_student_payment_status`, `000023_user_active_status`,
+   `000024_mock_exam_feedback_mode` e `000025_single_active_login` (branch
+   `audit/aaa-product-ux`) já foram aplicadas em produção — só tocam `users` e
+   `mock_exams`, sem sobreposição com `modules`/`courses`/`subjects`. A
+   migration deste curso foi renumerada para **`000026`**.
 
 ## Artefatos preparados
 
-- `apps/api/db/migrations/000022_medico_plantonista_exu_module.up.sql` / `.down.sql`
+- `apps/api/db/migrations/000026_medico_plantonista_exu_module.up.sql` / `.down.sql`
 - `content/medico-plantonista-exu-pe-2026-v3.json` (manifesto final, `is_published: false`)
 - `content/tools/build-medico-plantonista-exu-manifest.mjs`
 - `scripts/audit_antipadrao.py`, `scripts/audit_question_bank.py`
@@ -106,13 +110,14 @@ gcloud compute disks snapshot aprova-db \
   --snapshot-names=aprova-db-pre-medico-exu-import-$(date +%Y%m%d-%H%M%S) \
   --storage-location=us
 
-# 2. CONFIRA a versão atual antes de aplicar 000022 — se já houver uma
-#    migration 000022 diferente aplicada (outra branch chegou primeiro),
-#    renomeie os dois arquivos 000022_medico_plantonista_exu_module.*.sql
-#    para o próximo número livre ANTES de continuar.
+# 2. CONFIRA a versão atual antes de aplicar a migration deste curso — em
+#    29/09/2026 estava em 25 (000022-000025 de audit/aaa-product-ux, sem
+#    sobreposição com modules/courses/subjects), por isso a migration deste
+#    curso já está renumerada para 000026. Se vier diferente de 25 agora,
+#    pare e confira de novo antes de aplicar.
 psql "$DATABASE_URL" -c "SELECT version, dirty FROM schema_migrations;"
 
-# 3. Aplique a migration (ajuste o comando abaixo se você renumerou no passo 2)
+# 3. Aplique a migration
 cd apps/api
 migrate -path db/migrations -database "$DATABASE_URL" up
 cd ../..
@@ -159,7 +164,7 @@ GROUP BY c.slug, c.is_published;"
 Bloco B.
 
 ```bash
-# IMPORTANTE: a migration 000022 roda ANTES do curso existir (Bloco B), então
+# IMPORTANTE: a migration 000026 roda ANTES do curso existir (Bloco B), então
 # sua UPDATE de pesos é um no-op — testado localmente e confirmado (subjects
 # ficam com exam_weight_percent NULL após o import). Aplique os pesos de novo
 # agora, com o curso já existindo:
