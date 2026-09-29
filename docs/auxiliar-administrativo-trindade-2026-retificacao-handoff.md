@@ -179,3 +179,7 @@ Bens públicos (12/12): alternativas 001–011 revistas, 012 preservado; item 00
 ### Revisão AUX-DA-04 — 29/09/2026
 
 Controle da Administração (20/20): alternativas 001–019 revistas, 020 preservado; 015 reautorado para quórum de dois terços do art. 31, § 2º, da Constituição. Arts. 31 e 70–75, inclusive EC 139/2026, conferidos em fonte oficial. Razão média 2,459 → 1,091; >1,25: 18 → 0; <0,80: 0; estrutura 20/20. CP 480 + DA-01–04 75 = 555 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-05. Sem operações em produção.
+
+### Revisão AUX-DA-05 — 29/09/2026
+
+Fiscalização e gestão de contratos (20/20): alternativas 001–019 revistas, 020 preservado; arts. 117–121 e 140 da Lei 14.133/2021 conferidos. Razão média 2,785 → 1,125; >1,25: 19 → 0; <0,80: 0; estrutura 20/20. CP 480 + DA-01–05 95 = 575 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-06 (improbidade). Sem migration, importação ou publicação.
