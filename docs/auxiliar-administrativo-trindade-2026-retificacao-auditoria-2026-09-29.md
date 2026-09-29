@@ -254,3 +254,17 @@ A releitura dos 59 JSON tópicos (1.200 questões) confirmou IDs/alternativas es
 | Língua Portuguesa | 240 | 1,170 | 52 | 36 |
 
 A varredura identificou **17 corretas com razão <0,80 em CP**, sinal inverso concentrado nos itens CP-06/07/08/09/13/14. Todos os 17 foram revisados; nova conferência nesses seis arquivos apontou zero abaixo de 0,80 e zero acima de 1,25, com cinco alternativas distintas e uma correta. O indicador de comprimento continua exploratório, sem certificar a plausibilidade de distratores ou unicidade semântica. Próximos lotes CP-15–20 e DA, além de auditoria global do acervo e revisão independente. Nenhuma questão foi promovida a VALIDADA.
+
+## Revisão completa de alternativas — AUX-CP-15 (Solicitações internas e externas)
+
+Os 22 itens foram lidos. Alternativas 001–020 e 022 foram reescritas; 021 de assertivas foi preservado. Os itens 006, 009, 011–013 e 020 foram reautorados para diferenciar operações próximas às de outros tópicos: tempo real de recebimento versus lançamento, anexo complementar entre canais, saída sem confirmação de recebimento, ausência de prazo verificável, critério de prioridade e limitação do indicador. Posições dos gabaritos mantidas.
+
+| Métrica CP-15 | Antes | Depois |
+|---|---:|---:|
+| Questões | 22 | 22 |
+| Razão média de comprimento | 2,955 | 1,068 |
+| Razão >1,25 | 21 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 22/22 | 22/22 |
+
+CP-01–15 somam **360 itens revisados por tópico**, todos PENDENTE. A originalidade cognitiva e a unicidade de resposta exigem nova triagem global e revisão independente. Gate 0/1.000.
