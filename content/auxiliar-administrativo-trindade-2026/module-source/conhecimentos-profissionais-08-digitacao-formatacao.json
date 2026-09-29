@@ -48,25 +48,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir nomes por abreviações próprias.",
+            "body": "simplificar nomes e cargos segundo abreviações usuais do setor.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "remover datas consideradas desnecessárias.",
+            "body": "retirar datas repetidas sem consultar a versão aprovada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "inserir opinião pessoal.",
+            "body": "incluir esclarecimentos de mérito diretamente na minuta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar trechos para melhorar o sentido sem autorização.",
+            "body": "corrigir a argumentação por conta própria antes da emissão.",
             "is_correct": false
           },
           {
@@ -99,19 +99,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "transformar cada parágrafo em imagem.",
+            "body": "uniformizar pela fonte predominante, mesmo contrária ao modelo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "remover o texto.",
+            "body": "manter as diferenças se o conteúdo estiver compreensível.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "adicionar mais estilos.",
+            "body": "aplicar estilo distinto a cada seção para facilitar leitura.",
             "is_correct": false
           },
           {
@@ -123,7 +123,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "usar fonte aleatória em títulos.",
+            "body": "alterar apenas o título e deixar o corpo com fontes diversas.",
             "is_correct": false
           }
         ],
@@ -150,25 +150,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apenas o tamanho do arquivo.",
+            "body": "apenas metadados do arquivo e extensão usada.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "somente a cor da fonte.",
+            "body": "somente a aparência visual na primeira página.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "nada, se o texto foi digitado uma vez.",
+            "body": "somente conteúdo, deixando dados cadastrais para o destinatário.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "somente o nome do arquivo.",
+            "body": "nome do arquivo e tamanho, pois a minuta já foi aprovada.",
             "is_correct": false
           },
           {
@@ -201,7 +201,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "comentário.",
+            "body": "recuo de parágrafo aplicado apenas ao título.",
             "is_correct": false
           },
           {
@@ -213,19 +213,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "cabeçalho.",
+            "body": "posição do cabeçalho relativa à margem.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "zoom.",
+            "body": "aumento do zoom para ajuste na tela.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "margem superior.",
+            "body": "ajuste de margem esquerda e direita do documento.",
             "is_correct": false
           }
         ],
@@ -252,13 +252,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "histórico.",
+            "body": "recuo de primeira linha em cada parágrafo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "atalhos.",
+            "body": "alinhamento do texto à direita.",
             "is_correct": false
           },
           {
@@ -270,13 +270,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "área de transferência.",
+            "body": "espaçamento anterior e posterior de parágrafo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "comentários.",
+            "body": "orientação da página sem modificar as bordas.",
             "is_correct": false
           }
         ],
@@ -303,13 +303,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "impressão.",
+            "body": "espaçamento antes e depois do parágrafo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "comentário.",
+            "body": "quebra de linha ao fim de cada linha visual.",
             "is_correct": false
           },
           {
@@ -321,13 +321,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "quebra de página.",
+            "body": "quebra de página entre todos os parágrafos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "zoom.",
+            "body": "ajuste das margens superior e inferior.",
             "is_correct": false
           }
         ],
@@ -354,7 +354,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "formatar cada título de modo diferente.",
+            "body": "copiar a formatação visual de cada título manualmente.",
             "is_correct": false
           },
           {
@@ -366,19 +366,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "usar espaços para alinhar visualmente.",
+            "body": "usar tabulações para posicionar títulos em cada página.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o zoom.",
+            "body": "alterar somente o zoom para inspecionar os títulos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "copiar imagens dos títulos.",
+            "body": "converter cada título em imagem com a mesma fonte.",
             "is_correct": false
           }
         ],
@@ -405,19 +405,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "garantia de backup.",
+            "body": "garantia de que a versão mais recente será a aprovada.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "conversão automática em PDF.",
+            "body": "conversão automática do arquivo novo em versão oficial.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "nenhum.",
+            "body": "histórico unificado de edições em ambos os arquivos.",
             "is_correct": false
           },
           {
@@ -429,7 +429,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "aumento automático de segurança.",
+            "body": "proteção automática contra edições simultâneas.",
             "is_correct": false
           }
         ],
@@ -456,25 +456,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "reabrir o arquivo a cada alteração.",
+            "body": "buscar expressão por expressão e corrigir sem verificar o contexto.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar o documento.",
+            "body": "aplicar corretor ortográfico e aceitar todas as sugestões.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar cabeçalho.",
+            "body": "usar comentário para sinalizar as 25 ocorrências.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "converter para imagem.",
+            "body": "substituir todas sem inspecionar variações de contexto.",
             "is_correct": false
           },
           {
@@ -507,7 +507,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Margens.",
+            "body": "Controlar Alterações para aplicar a correção no corpo do texto.",
             "is_correct": false
           },
           {
@@ -519,19 +519,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Imprimir.",
+            "body": "Comparar Documentos após editar uma cópia separada.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Rodapé.",
+            "body": "Realce de texto sem registrar qual mudança foi sugerida.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Excluir.",
+            "body": "Substituir, alterando diretamente todas as ocorrências.",
             "is_correct": false
           }
         ],
@@ -564,25 +564,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "Quebra de Página.",
+            "body": "Comentários isolados, sem marcar as mudanças feitas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Compactação ZIP.",
+            "body": "comparação apenas da versão final com arquivo em PDF.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Somente Zoom.",
+            "body": "cópias independentes com nomes definidos por cada revisor.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Favoritos.",
+            "body": "histórico de impressão como registro das edições.",
             "is_correct": false
           }
         ],
@@ -615,25 +615,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "apagar o `.docx`.",
+            "body": "salvar sobre o arquivo original em PDF, sem guardar o editável.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "renomear `.docx` para `.pdf`.",
+            "body": "renomear a extensão do editável para .pdf antes do envio.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "imprimir e digitalizar obrigatoriamente.",
+            "body": "imprimir e digitalizar o texto para produzir a cópia de leitura.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar Cco.",
+            "body": "enviar o .docx como versão de leitura protegida por assunto.",
             "is_correct": false
           }
         ],
@@ -660,13 +660,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "comentários.",
+            "body": "quebras de linha distintas para cada coluna de informação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "margens.",
+            "body": "ajuste manual da largura das margens em cada linha.",
             "is_correct": false
           },
           {
@@ -678,13 +678,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "cabeçalhos.",
+            "body": "recuos diferentes em cada dado para simular colunas.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "estilos.",
+            "body": "estilos de título aplicados aos dados de cada coluna.",
             "is_correct": false
           }
         ],
@@ -711,19 +711,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar o arquivo original.",
+            "body": "salvar sobre o original em formato antigo sem conferir resultado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o conteúdo para texto sem formatação.",
+            "body": "copiar todo o conteúdo para texto simples como única versão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "enviar captura de tela como única solução.",
+            "body": "enviar capturas de tela e omitir o arquivo original.",
             "is_correct": false
           },
           {
@@ -735,7 +735,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "apenas renomear a extensão.",
+            "body": "trocar a extensão do arquivo e repetir o envio.",
             "is_correct": false
           }
         ],
@@ -762,7 +762,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "abreviações pessoais e opinião.",
+            "body": "clareza com abreviações próprias e variação de formato.",
             "is_correct": false
           },
           {
@@ -774,19 +774,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "jargões, informalidade e excesso de adjetivos.",
+            "body": "concisão com retirada de referências indispensáveis.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "variação visual sem padrão.",
+            "body": "impessoalidade com jargões internos sem explicação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "subjetividade, ornamentação e ambiguidade.",
+            "body": "padronização gráfica sem conferência da precisão dos dados.",
             "is_correct": false
           }
         ],
@@ -813,13 +813,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar o número.",
+            "body": "remover o número do cabeçalho e manter o texto sem conferir.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "manter ambos.",
+            "body": "manter os dois números até o destinatário informar o correto.",
             "is_correct": false
           },
           {
@@ -831,13 +831,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "enviar e corrigir depois.",
+            "body": "emitir o ofício com nota de que o cabeçalho será revisto.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "escolher qualquer um.",
+            "body": "usar a referência mais recente sem consultar a fonte.",
             "is_correct": false
           }
         ],
@@ -870,25 +870,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "ajustar margens.",
+            "body": "ajustar margens conforme o modelo institucional.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "uniformizar espaçamento.",
+            "body": "uniformizar espaçamento entre linhas e parágrafos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "padronizar fonte.",
+            "body": "padronizar a fonte indicada pelo órgão.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "corrigir alinhamento.",
+            "body": "corrigir o alinhamento do título conforme o modelo.",
             "is_correct": false
           }
         ],
@@ -915,19 +915,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Comentários para editar tudo e renomear extensão.",
+            "body": "usar Comentários para todas as edições e salvar cópia renomeada.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "editar cópias isoladas sem comparação.",
+            "body": "reunir cópias isoladas sem comparar os trechos modificados.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar apenas zoom.",
+            "body": "usar apenas marcas visuais sem aceitar as edições da minuta.",
             "is_correct": false
           },
           {
@@ -939,7 +939,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "imprimir cada versão.",
+            "body": "imprimir cada versão e digitalizar a que pareça final.",
             "is_correct": false
           }
         ],
@@ -966,13 +966,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar um arquivo por página.",
+            "body": "editar os cabeçalhos em cada página sem verificar se são vinculados.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "converter tudo em imagem.",
+            "body": "exportar primeiro e corrigir somente o PDF resultante.",
             "is_correct": false
           },
           {
@@ -984,7 +984,7 @@
           {
             "position": 4,
             "label": "D",
-            "body": "inserir espaços até alinhar.",
+            "body": "inserir espaços para alinhar os cabeçalhos divergentes.",
             "is_correct": false
           },
           {
