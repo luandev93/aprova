@@ -257,3 +257,7 @@ Formatação de documentos (12/12): alternativas 001, 002, 004–006, 009–010 
 ### Revisão AUX-INF-08 — 29/09/2026
 
 Internet e navegadores (10/10): alternativas 001, 002 e 004–010 revistas, 003 preservado; suporte Edge conferido. Razão média 1,834 → 1,101; >1,25: 8 → 0; <0,80: 1 → 0; estrutura 10/10. CP 480 + DA 300 + INF-01–08 94 = 874 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-09. Sem ações em produção.
+
+### Revisão AUX-INF-09 — 29/09/2026
+
+Segurança da informação (14/14): alternativas 001, 003–008 e 012–014 revistas; demais preservadas. Referências NIST/CISA conferidas. Razão média 1,445 → 1,053; >1,25: 10 → 0; <0,80: 0; estrutura 14/14. CP 480 + DA 300 + INF-01–09 108 = 888 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-10. Sem ações em produção.
