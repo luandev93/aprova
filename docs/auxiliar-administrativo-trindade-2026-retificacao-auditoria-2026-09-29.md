@@ -213,3 +213,17 @@ Os 20 itens foram lidos. Alternativas 001–018 foram reescritas; 019 foi reauto
 | Cinco opções distintas e uma correta | 20/20 | 20/20 |
 
 CP-01–12 somam **296 itens revisados por tópico**, ainda PENDENTE. A revisão independente e a comparação semântica global continuam necessárias; gate 0/1.000.
+
+## Revisão completa de alternativas — AUX-CP-13 (Materiais e documentos)
+
+Os 18 itens foram lidos; alternativas 001–016 e 018 foram reescritas, com 017 de assertivas preservado. Os casos 002, 012 e 015 passaram por segunda revisão. O tópico cobre saldo, identificação, versão de formulário, validade, reposição e registro por lote. Posições dos gabaritos mantidas.
+
+| Métrica CP-13 | Antes | Depois |
+|---|---:|---:|
+| Questões | 18 | 18 |
+| Razão média de comprimento | 3,065 | 1,057 |
+| Razão >1,25 | 16 | 0 |
+| Razão >1,50 | 16 | 0 |
+| Cinco opções distintas e uma correta | 18/18 | 18/18 |
+
+CP-01–13 somam **314 itens revisados por tópico**, todos PENDENTE. A revisão editorial independente e a triagem global de reuso continuam pendentes. Gate 0/1.000.
