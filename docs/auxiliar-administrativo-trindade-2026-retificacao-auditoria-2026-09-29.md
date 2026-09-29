@@ -548,3 +548,5 @@ Os 20 itens foram lidos; alternativas 001–019 revistas, 020 de assertivas pres
 | Cinco opções distintas e uma correta | 20/20 | 20/20 |
 
 **Primeira passagem por DA-01–15 concluída: 300/300 questões.** CP 480 + DA 300 = **780 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Faltam Informática (180) e Português (240), revisão semântica e jurídica independente, baseline real e ensaio isolado. A contagem de alternativas e razão de comprimento não certificam qualidade substantiva.
+
+Nova leitura dos 15 JSON de Direito Administrativo confirmou **300 itens PENDENTE**, razão média agregada **1,094**, zero corretas >1,25, zero <0,80, cinco opções distintas e uma correta em todos. Essa verificação é estrutural e de comprimento; não resolve os sinais de reuso anotados nem valida os fundamentos.
