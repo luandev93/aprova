@@ -549,25 +549,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "entrega informal sem registro.",
+            "body": "comprovante informal de entrega, sem atualizar o protocolo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "uso de mensagem pessoal como único controle.",
+            "body": "registro da saída somente após a análise da unidade de destino.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "retirada dos anexos.",
+            "body": "registro da entrada na origem e encerramento do fluxo de remessa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "troca do número do processo.",
+            "body": "controle da unidade de destino apenas no documento físico.",
             "is_correct": false
           }
         ],
@@ -593,25 +593,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "retirar o processo do sistema.",
+            "body": "antecipar a data de entrada para organizar a fila prioritária.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "mudar a data de entrada.",
+            "body": "atribuir prioridade também aos processos recebidos no mesmo dia.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar a prioridade se a fila já começou.",
+            "body": "manter a ordem original da fila sem identificar a prioridade.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar prioridade para todos os processos.",
+            "body": "separar o processo do histórico para acelerar o tratamento.",
             "is_correct": false
           },
           {
@@ -649,25 +649,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "considerar recebimento integral.",
+            "body": "registrar recebimento dos três volumes e solicitar depois os faltantes.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar cópias fictícias.",
+            "body": "substituir os volumes ausentes por referência genérica no protocolo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "encerrar o processo.",
+            "body": "encerrar a movimentação e reiniciar o registro quando chegarem todos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o número total de volumes.",
+            "body": "alterar o cadastro para indicar que o processo tem apenas um volume.",
             "is_correct": false
           }
         ],
@@ -693,13 +693,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar as movimentações anteriores.",
+            "body": "substituir a remessa anterior por uma nova entrada na origem.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o interessado.",
+            "body": "alterar a unidade autora para a que solicitou a complementação.",
             "is_correct": false
           },
           {
@@ -711,13 +711,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "marcar como arquivado.",
+            "body": "arquivar o processo até a unidade de origem responder.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar processo desvinculado.",
+            "body": "abrir protocolo independente para a mesma complementação.",
             "is_correct": false
           }
         ],
@@ -743,7 +743,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "deixar o status anterior.",
+            "body": "manter o processo atribuído ao setor interno até o retorno externo.",
             "is_correct": false
           },
           {
@@ -755,19 +755,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "trocar o assunto.",
+            "body": "registrar apenas mudança de assunto para indicar remessa externa.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "dispensar comprovante quando previsto.",
+            "body": "lançar a data de envio sem identificar o destinatário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar o processo.",
+            "body": "encerrar o registro interno antes de documentar a saída.",
             "is_correct": false
           }
         ],
@@ -793,19 +793,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar o encerramento.",
+            "body": "substituir a data do encerramento pela data de reabertura.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar a data inicial.",
+            "body": "corrigir a data de autuação para coincidir com a nova análise.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar outro sem vínculo.",
+            "body": "abrir processo sem referência ao encerrado para evitar duplicidade.",
             "is_correct": false
           },
           {
@@ -817,7 +817,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "duplicar todos os documentos.",
+            "body": "repetir as peças iniciais e marcar o encerramento como pendente.",
             "is_correct": false
           }
         ],
@@ -843,13 +843,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "fonte do documento.",
+            "body": "assunto e nome do interessado, sem unidade atual.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "tamanho do arquivo.",
+            "body": "prazo final e quantidade de anexos, sem identificação única.",
             "is_correct": false
           },
           {
@@ -861,13 +861,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "cor da pasta apenas.",
+            "body": "número de volumes e classificação, sem registro de movimentação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apelido do servidor.",
+            "body": "tipo de documento e ano de autuação, sem localização atual.",
             "is_correct": false
           }
         ],
@@ -893,25 +893,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "status atualizado.",
+            "body": "processo com status atualizado após remessa documentada.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registro de pendência.",
+            "body": "pendência registrada com unidade responsável e prazo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "processo com histórico completo.",
+            "body": "processo com histórico completo, ainda em análise.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "prazo monitorado.",
+            "body": "prazo vencido sinalizado para acompanhamento.",
             "is_correct": false
           },
           {
@@ -943,19 +943,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar o número.",
+            "body": "registrar somente a data prevista de devolução, sem destinatário.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "considerar o processo perdido.",
+            "body": "tratar a consulta como tramitação concluída no setor de origem.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "encerrar o processo.",
+            "body": "anotar o motivo técnico, mas manter a localização anterior.",
             "is_correct": false
           },
           {
@@ -967,7 +967,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "apagar o destino anterior.",
+            "body": "trocar a unidade de origem pela unidade consultora no cadastro.",
             "is_correct": false
           }
         ],
@@ -993,13 +993,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "memória dos servidores.",
+            "body": "relato da unidade inicial sobre a primeira remessa.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "nome do arquivo digital.",
+            "body": "nome do arquivo encaminhado na segunda etapa.",
             "is_correct": false
           },
           {
@@ -1011,13 +1011,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "cor das capas.",
+            "body": "prazo final associado ao processo na última unidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "quantidade de páginas.",
+            "body": "relação de anexos existentes em cada um dos setores.",
             "is_correct": false
           }
         ],
