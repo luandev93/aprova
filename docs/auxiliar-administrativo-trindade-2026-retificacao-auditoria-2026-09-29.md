@@ -59,3 +59,17 @@ As 30 questões do tópico foram lidas. Vinte e oito conjuntos de alternativas f
 | Estrutura (cinco opções distintas / uma correta) | 30/30 | 30/30 |
 
 Essas métricas não substituem revisão independente de plausibilidade, dificuldade e unicidade da resposta. `review_status` continua PENDENTE para as 30 questões; gate global permanece 0/1.000. Nenhuma escrita em produção.
+
+## Revisão completa de alternativas — AUX-CP-02 (Recebimento de documentos)
+
+Foram revisados os 28 itens do tópico e reescritas as alternativas de 001–027, com gabaritos e posições preservados. Os erros passaram a refletir confusões plausíveis de fluxo, versões, metadados, anexos, autenticidade, temporalidade e controle de acesso. O item 028, de assertivas, já apresentava alternativas comparáveis. A revisão não afirma validação de todas as premissas legais ou ausência de ambiguidade sem leitura independente.
+
+| Métrica CP-02 | Antes | Depois |
+|---|---:|---:|
+| Questões | 28 | 28 |
+| Razão média de comprimento | 2,228 | 1,007 |
+| Razão >1,25 | 27 | 0 |
+| Razão >1,50 | 26 | 0 |
+| Cinco opções distintas e uma correta | 28/28 | 28/28 |
+
+CP-01 e CP-02 somam 58 itens revisados por tópico, todos ainda PENDENTE. A meta global permanece 0/1.000 até auditoria semântica contra produção e revisão final.
