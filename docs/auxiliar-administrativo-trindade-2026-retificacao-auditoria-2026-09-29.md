@@ -620,3 +620,17 @@ Os dez itens foram lidos; alternativas 001–003, 005, 006 e 008–010 revistas,
 | Cinco opções distintas e uma correta | 10/10 | 10/10 |
 
 CP 480 + DA 300 + INF-01–05 54 = **834 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+## Primeira revisão de Informática — AUX-INF-06 (Planilhas eletrônicas)
+
+Os 18 itens foram lidos; alternativas 004–007, 009, 011, 014 e 017 revistas; demais preservadas. Referências absolutas e mistas, SE, SOMASE, CONT.SES, filtro e classificação conferidos no suporte Microsoft. Em 007, os distratores agora são fórmulas SE sintaticamente comparáveis que erram a comparação ou a ordem das saídas.
+
+| Métrica INF-06 | Antes | Depois |
+|---|---:|---:|
+| Questões | 18 | 18 |
+| Razão média de comprimento | 1,323 | 1,049 |
+| Razão >1,25 | 8 | 1 |
+| Razão <0,80 | 1 | 0 |
+| Cinco opções distintas e uma correta | 18/18 | 18/18 |
+
+O único sinal de comprimento restante é **003** (razão 1,333): a referência absoluta literal `$A$1` tem quatro caracteres, contra alternativas de dois ou três caracteres. Preservar as formas de referência corretas tem prioridade sobre alongar artificialmente os tokens. CP 480 + DA 300 + INF-01–06 72 = **852 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
