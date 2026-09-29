@@ -743,31 +743,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "observar classificação/restrição de acesso e encaminhamento apenas a destinatários autorizados.",
+            "body": "observar restrição de acesso e encaminhar apenas a destinatários autorizados.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ser publicada integralmente para transparência.",
+            "body": "distribuir para todas as unidades, desde que o assunto seja oficial.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser encaminhada a todos os setores por precaução.",
+            "body": "remeter a setores relacionados antes de verificar autorização.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "dispensar identificação do destinatário.",
+            "body": "omitir o destinatário e usar o assunto para identificar o acesso.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar e-mail pessoal para facilitar.",
+            "body": "enviar por conta pessoal caso a caixa institucional esteja indisponível.",
             "is_correct": false
           }
         ],
@@ -793,7 +793,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ser substituída por imagem copiada de outro documento.",
+            "body": "usar a imagem da assinatura anterior do mesmo responsável.",
             "is_correct": false
           },
           {
@@ -805,19 +805,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "ser dispensada sempre que o texto estiver correto.",
+            "body": "ser dispensada se a referência do processo estiver correta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar nome de quem digitou, ainda que não seja responsável pelo ato.",
+            "body": "trazer o nome do redator mesmo sem competência para assinar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser inserida por qualquer servidor sem autorização.",
+            "body": "ser inserida por quem preparou a minuta em nome da chefia.",
             "is_correct": false
           }
         ],
@@ -843,13 +843,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar data anterior para cumprir prazo.",
+            "body": "usar a data da minuta para contar o prazo da emissão.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "manter sempre a data da primeira minuta.",
+            "body": "manter a data inicial se o texto aprovado não foi alterado.",
             "is_correct": false
           },
           {
@@ -861,13 +861,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "escolher a data mais conveniente.",
+            "body": "usar a data do protocolo de entrada, independentemente da assinatura.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "omitir a data em qualquer documento.",
+            "body": "omitir data sempre que houver assinatura eletrônica.",
             "is_correct": false
           }
         ],
@@ -893,19 +893,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "escolher uma forma aleatoriamente.",
+            "body": "adotar a grafia mais recente sem consultar o cadastro.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar apenas as iniciais sem autorização.",
+            "body": "usar iniciais no campo de destinatário para evitar divergência.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar a identificação do destinatário.",
+            "body": "remover o nome e manter apenas o cargo em todos os casos.",
             "is_correct": false
           },
           {
@@ -917,7 +917,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "manter ambas para não alterar a minuta.",
+            "body": "manter as duas grafias e pedir conferência ao destinatário.",
             "is_correct": false
           }
         ],
@@ -943,25 +943,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "permanecer com nome genérico igual às minutas.",
+            "body": "usar o mesmo nome da minuta e distinguir apenas pela data.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ser sobrescrita por qualquer usuário.",
+            "body": "permitir substituição por qualquer editor depois da emissão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser mantida apenas em dispositivo pessoal.",
+            "body": "guardar a versão final no dispositivo do redator até solicitação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ter histórico apagado para reduzir espaço.",
+            "body": "retirar todas as informações de versão do expediente aprovado.",
             "is_correct": false
           },
           {
@@ -993,31 +993,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o assunto identifica a finalidade.",
+            "body": "assunto e finalidade explicitados no início do texto.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o texto usa pronome ou referência cujo antecedente pode ser interpretado de duas maneiras.",
+            "body": "pronome ou referência cujo antecedente admite duas leituras.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o prazo é expresso por data definida.",
+            "body": "prazo indicado por data e condição de cumprimento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "o destinatário está identificado.",
+            "body": "destinatário identificado pelo nome e pela unidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o texto usa frase direta.",
+            "body": "frase direta que explicita responsável e providência.",
             "is_correct": false
           }
         ],
@@ -1043,25 +1043,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "a declaração é sempre proibida no serviço público.",
+            "body": "a declaração só serve para comunicação externa, em qualquer órgão.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "toda comunicação interna deve ser verbal.",
+            "body": "a comunicação interna deve ser verbal para não gerar duplicidade.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "qualquer modelo serve se houver assinatura.",
+            "body": "a assinatura torna equivalentes modelos documentais diferentes.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "documentos administrativos não precisam de finalidade definida.",
+            "body": "o texto basta para identificar o instrumento independentemente do modelo.",
             "is_correct": false
           },
           {
@@ -1093,31 +1093,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "trocar apenas o nome do arquivo.",
+            "body": "renomear o arquivo assinado e avisar verbalmente o destinatário.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar a versão assinada.",
+            "body": "substituir o documento assinado sem relacionar a versão anterior.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar o PDF sem registro.",
+            "body": "editar o PDF e manter a mesma referência sem anotação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "deixar o erro mesmo sendo crítico.",
+            "body": "anotar o erro na cópia interna e deixar a versão externa vigente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "seguir o procedimento institucional de correção ou reemissão, preservando rastreabilidade, em vez de editar silenciosamente o documento assinado.",
+            "body": "seguir o procedimento de correção ou reemissão, preservando o vínculo com a versão assinada.",
             "is_correct": true
           }
         ],
@@ -1143,7 +1143,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "enviar duas cópias com números diferentes.",
+            "body": "remeter ambas as identificações e pedir escolha ao destinatário.",
             "is_correct": false
           },
           {
@@ -1155,19 +1155,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "escolher qualquer número.",
+            "body": "usar o número indicado no nome do arquivo sem verificar o corpo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "remover o anexo.",
+            "body": "retirar o anexo e manter a indicação do corpo para envio posterior.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o conteúdo do anexo para combinar com o nome.",
+            "body": "alterar o conteúdo do anexo para coincidir com a numeração do texto.",
             "is_correct": false
           }
         ],
@@ -1193,19 +1193,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar frases desconectadas para reduzir tamanho.",
+            "body": "abreviar os parágrafos e eliminar conexões entre as etapas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "misturar assuntos sem transição.",
+            "body": "agrupar assuntos distintos num parágrafo para reduzir o texto.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir conectivos por abreviações pessoais.",
+            "body": "usar referências implícitas para evitar repetição dos termos.",
             "is_correct": false
           },
           {
@@ -1217,7 +1217,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "repetir integralmente cada informação em todos os parágrafos.",
+            "body": "repetir integralmente cada fundamento em todos os parágrafos.",
             "is_correct": false
           }
         ],
@@ -1243,31 +1243,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o documento não deve ser emitido antes de corrigir destinatário e referência, pois erros de identificação comprometem o ato comunicacional.",
+            "body": "corrigir destinatário e referência antes da emissão, pois identificam o expediente.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "basta corrigir o nome do arquivo.",
+            "body": "ajustar só o arquivo, já que o texto e a assinatura estão corretos.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o destinatário pode descobrir o processo correto.",
+            "body": "enviar ao setor indicado e pedir que localize o processo adequado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "a assinatura elimina os demais erros.",
+            "body": "manter a assinatura e corrigir os dados em nota informal posterior.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "pode ser enviado porque o texto principal está correto.",
+            "body": "enviar com ressalva de que o número pertence a outro interessado.",
             "is_correct": false
           }
         ],
