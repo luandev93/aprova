@@ -221,6 +221,8 @@ for (const filename of moduleFiles) {
       sequence: [],
       difficulty: { FACIL: 0, MEDIO: 0, DIFICIL: 0 },
       answers: { A: 0, B: 0, C: 0, D: 0, E: 0 },
+      correct_length_ratios: [],
+      length_flags: [],
     });
   }
   const subject = bySubject.get(curriculum.discipline);
@@ -243,6 +245,11 @@ for (const filename of moduleFiles) {
     subject.sequence.push(correctIndex);
     subject.difficulty[question.difficulty] += 1;
     subject.answers[LETTERS[correctIndex]] += 1;
+    const correctLength = opts[correctIndex].body.length;
+    const wrongMean = opts.reduce((sum, option, index) => sum + (index === correctIndex ? 0 : option.body.length), 0) / 4;
+    const lengthRatio = correctLength / (wrongMean || 1);
+    subject.correct_length_ratios.push(lengthRatio);
+    if (lengthRatio > 1.25) subject.length_flags.push({ id: question.id, ratio: Number(lengthRatio.toFixed(3)) });
 
     topical.push({
       ...question,
@@ -267,6 +274,12 @@ for (const [subjectName, data] of bySubject.entries()) {
     difficulty: data.difficulty,
     answers: data.answers,
     sequence: auditSequence(data.sequence, subjectName),
+    correct_length: {
+      mean_ratio: Number((data.correct_length_ratios.reduce((sum, ratio) => sum + ratio, 0) / data.questions.length).toFixed(3)),
+      over_125_count: data.length_flags.length,
+      over_150_count: data.correct_length_ratios.filter((ratio) => ratio > 1.5).length,
+      flagged_items: data.length_flags,
+    },
   };
 }
 
@@ -363,7 +376,7 @@ for (const current of topical) {
 }
 
 console.log(JSON.stringify({
-  status: exactCollisions.length ? "FAIL" : lexicalCandidates.length ? "REVIEW" : "PASS",
+  status: exactCollisions.length ? "FAIL" : lexicalCandidates.length || Object.values(subjectReport).some((subject) => subject.correct_length.over_125_count / subject.questions > 0.5) ? "REVIEW" : "PASS",
   topic_files: moduleFiles.length,
   topical_questions: topical.length,
   calibration_questions: calibrationCount,
