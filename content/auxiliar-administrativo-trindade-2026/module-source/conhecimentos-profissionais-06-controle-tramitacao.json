@@ -1099,25 +1099,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "marcar como concluído.",
+            "body": "registrar a solicitação e suspender todo controle de prazo até a resposta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar a data-limite.",
+            "body": "encaminhar o processo à outra unidade sem registrar a dependência.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "interromper todas as demais atividades.",
+            "body": "manter apenas o prazo original, sem acompanhamento da resposta solicitada.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ficar aguardando sem registro.",
+            "body": "concluir as demais etapas e arquivar provisoriamente a pendência.",
             "is_correct": false
           }
         ],
@@ -1143,19 +1143,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "informar conclusão ao usuário.",
+            "body": "informar a conclusão ao usuário e aguardar eventual contestação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar novo processo.",
+            "body": "abrir novo processo para continuar a análise da mesma demanda.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "manter o erro para preservar estatística.",
+            "body": "preservar o status de concluído e corrigir apenas o indicador.",
             "is_correct": false
           },
           {
@@ -1167,7 +1167,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "apagar o histórico.",
+            "body": "registrar a análise pendente sem alterar a situação incorreta.",
             "is_correct": false
           }
         ],
@@ -1193,25 +1193,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "nenhum efeito.",
+            "body": "manutenção do cálculo, desde que o número do processo esteja correto.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "maior segurança.",
+            "body": "redução uniforme do tempo médio, sem afetar os casos individuais.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminação do prazo.",
+            "body": "perda apenas do campo de unidade, com prazos ainda confiáveis.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "melhora do indicador.",
+            "body": "melhora aparente do indicador, mesmo quando todos os lançamentos atrasam.",
             "is_correct": false
           },
           {
@@ -1293,19 +1293,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar o assunto para manter no setor.",
+            "body": "alterar a unidade responsável no cadastro sem registrar a remessa efetiva.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "esperar até o prazo vencer.",
+            "body": "solicitar o documento externo e manter o processo na unidade errada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "encerrar por erro de destino.",
+            "body": "devolver à origem e encerrar o acompanhamento do prazo corrente.",
             "is_correct": false
           },
           {
@@ -1317,7 +1317,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "criar novo número e apagar o anterior.",
+            "body": "abrir outro processo para o setor competente e desvincular o original.",
             "is_correct": false
           }
         ],
