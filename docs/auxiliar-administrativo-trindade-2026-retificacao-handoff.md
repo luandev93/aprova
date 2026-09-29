@@ -155,3 +155,7 @@ Relatórios e levantamentos (24/24): alternativas 001–021, 023 e 024 revistas;
 ### Revisão AUX-CP-18 — 29/09/2026
 
 Localização e disponibilização de documentos (20/20): alternativas 001–018 e 020 revistas, 019 preservado; 015 reautorado para contenção de envio restrito. Razão média 3,392 → 1,070; >1,25: 19 → 0; <0,80: 0; estrutura 20/20. CP-01–18 somam 428 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo tópico CP-19. Sem ações em produção.
+
+### Revisão AUX-CP-19 — 29/09/2026
+
+Prazos e demandas (26/26): alternativas 001–023 e 025–026 revistas; 024 preservado. Reautorados 003, 008, 014, 018 e 026. Razão média 3,307 → 1,084; >1,25: 25 → 0; <0,80: 0; estrutura 26/26. CP-01–19 somam 454 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo CP-20, último tópico da disciplina nesta primeira passagem. Sem ações em produção.
