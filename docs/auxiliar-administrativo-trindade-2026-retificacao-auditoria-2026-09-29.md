@@ -436,3 +436,17 @@ Os 35 itens foram lidos; alternativas 001–034 revistas, 035 de assertivas pres
 | Cinco opções distintas e uma correta | 35/35 | 35/35 |
 
 CP 480 + DA-01–07 150 somam **630 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. As verificações quantitativas não substituem revisão jurídica independente e verificação de unicidade, reuso e dificuldade.
+
+## Revisão completa de alternativas — AUX-DA-08 (Poder de polícia)
+
+Os 18 itens foram lidos; alternativas 001–017 revistas, 018 de assertivas preservado. A definição e os requisitos de exercício regular do poder de polícia nos arts. 77–78 do CTN foram conferidos em texto oficial. Posições dos gabaritos mantidas.
+
+| Métrica DA-08 | Antes | Depois |
+|---|---:|---:|
+| Questões | 18 | 18 |
+| Razão média de comprimento | 3,055 | 1,089 |
+| Razão >1,25 | 17 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 18/18 | 18/18 |
+
+CP 480 + DA-01–08 168 somam **648 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. A primeira passagem de Direito Administrativo está concluída; revisão jurídica independente, unicidade, reuso e dificuldade permanecem pendentes.
