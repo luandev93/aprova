@@ -662,3 +662,17 @@ Os dez itens foram lidos; alternativas 001, 002 e 004–010 revistas, 003 preser
 | Cinco opções distintas e uma correta | 10/10 | 10/10 |
 
 CP 480 + DA 300 + INF-01–08 94 = **874 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+## Primeira revisão de Informática — AUX-INF-09 (Segurança da informação)
+
+Os 14 itens foram lidos; alternativas 001, 003–008 e 012–014 revistas; demais preservadas. Confidencialidade, integridade, menor privilégio, senha única, MFA, phishing e atualização de software conferidos em referências técnicas NIST/CISA. Posições dos gabaritos mantidas.
+
+| Métrica INF-09 | Antes | Depois |
+|---|---:|---:|
+| Questões | 14 | 14 |
+| Razão média de comprimento | 1,445 | 1,053 |
+| Razão >1,25 | 10 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 14/14 | 14/14 |
+
+CP 480 + DA 300 + INF-01–09 108 = **888 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
