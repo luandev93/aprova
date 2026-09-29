@@ -175,3 +175,7 @@ Atos administrativos (25/25): alternativas 001–024 reescritas, 025 preservado.
 ### Revisão AUX-DA-03 — 29/09/2026
 
 Bens públicos (12/12): alternativas 001–011 revistas, 012 preservado; item 005 reautorado em cenário praça/terreno dominical. Código Civil, arts. 98–103, conferido em fonte oficial. Razão média 1,796 → 1,079; >1,25: 8 → 0; <0,80: 2 → 0; estrutura 12/12. CP 480 + DA-01–03 55 = 535 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-04. Sem ações em produção.
+
+### Revisão AUX-DA-04 — 29/09/2026
+
+Controle da Administração (20/20): alternativas 001–019 revistas, 020 preservado; 015 reautorado para quórum de dois terços do art. 31, § 2º, da Constituição. Arts. 31 e 70–75, inclusive EC 139/2026, conferidos em fonte oficial. Razão média 2,459 → 1,091; >1,25: 18 → 0; <0,80: 0; estrutura 20/20. CP 480 + DA-01–04 75 = 555 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-05. Sem operações em produção.
