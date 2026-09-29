@@ -324,3 +324,17 @@ Os 26 itens foram lidos. Alternativas 001–023 e 025–026 foram revistas; 024 
 | Cinco opções distintas e uma correta | 26/26 | 26/26 |
 
 CP-01–19 somam **454 itens revisados por tópico**, todos PENDENTE. Gate 0/1.000; revisão semântica independente e triagem global de reuso ainda abertas.
+
+## Revisão completa de alternativas — AUX-CP-20 (Rotinas de apoio)
+
+Os 26 itens foram lidos. Alternativas 001–024 e 026 foram revistas; 025 de assertivas preservado. Os itens 006, 007, 009 e 013 foram reautorados para distinguir versão vigente em dois suportes, evidência de conclusão, trabalho independente de uma etapa bloqueada e uso da capacidade disponível. O caso integrado 026 teve distratores revistos em segunda passagem. Posições dos gabaritos mantidas.
+
+| Métrica CP-20 | Antes | Depois |
+|---|---:|---:|
+| Questões | 26 | 26 |
+| Razão média de comprimento | 3,134 | 1,097 |
+| Razão >1,25 | 25 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 26/26 | 26/26 |
+
+**Primeira passagem pelos 20 tópicos de Conhecimentos Profissionais concluída: 480/480 itens.** Nova leitura dos 20 arquivos confirmou razão média 1,054, zero corretas >1,25 e zero <0,80, cinco alternativas distintas e uma correta em cada item; todos os itens continuam PENDENTE. Isso resolve o sinal agregado de comprimento nessa disciplina, mas **não valida** originalidade semântica, unicidade de resposta, dificuldade nem fundamentos. É necessária revisão editorial independente, triagem do acervo versionado e baseline de produção. Gate global 0/1.000.
