@@ -5,6 +5,9 @@ Branch: `content/auxiliar-administrativo-trindade-2026`.
 Curso: `auxiliar-administrativo-trindade-pe-2026`.  
 Módulo: `auxiliar-administrativo`.
 
+
+> **BLOQUEIO DE RETIFICAÇÃO (29/09/2026):** a migration `000026_medico_plantonista_exu_module` já ocupa a versão 26 em produção. As instruções abaixo que esperam `25|f`, aplicam `000026` ou publicam automaticamente estão desatualizadas. Não executar os Blocos F–I. Reconciliar o histórico, renumerar a migration deste curso para o próximo número livre e revisar todos os gates e comandos antes de solicitar autorização expressa para migration, importação e publicação. O Bloco B é somente leitura, mas depende antes da auditoria local completa e da revisão editorial.
+
 ## Estado entregue
 
 - produção bruta: **1.200 questões tópicas / 59 aulas / 59 tópicos**;
