@@ -211,3 +211,7 @@ Prescrição e decadência (17/17): alternativas 001–015 e 017 revistas, 016 p
 ### Revisão AUX-DA-12 — 29/09/2026
 
 Responsabilidade civil do Estado (18/18): alternativas 001–015 e 017–018 revistas, 016 preservado; 012 reautorado com terceiro não usuário de concessionária (CF art. 37, § 6º, Tema 130 STF). Razão média 2,167 → 1,056; >1,25: 15 → 0; <0,80: 0; estrutura 18/18. CP 480 + DA-01–12 249 = 729 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Sinalizar reuso sobre regresso em 003/010/015/017. Próximo DA-13. Sem ações em produção.
+
+### Revisão AUX-DA-13 — 29/09/2026
+
+Sanções e processo sancionador (17/17): alternativas 001–015 e 017 revistas, 016 preservado; Lei 14.133/2021 arts. 156–158 conferida. Razão média 2,804 → 1,105; >1,25: 16 → 0; <0,80: 0; estrutura 17/17. CP 480 + DA-01–13 266 = 746 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-14. Sem ações em produção.
