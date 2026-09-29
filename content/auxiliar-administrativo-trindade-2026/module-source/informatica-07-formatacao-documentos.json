@@ -63,31 +63,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Quebra de página.",
+            "body": "Quebra de página no início da linha do título.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Alinhamento à esquerda.",
+            "body": "Alinhar o parágrafo à margem esquerda.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Alinhamento centralizado.",
+            "body": "Alinhamento centralizado do parágrafo.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Recuo de primeira linha.",
+            "body": "Recuo apenas da primeira linha do título.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Justificação.",
+            "body": "Alinhamento justificado entre as margens.",
             "is_correct": false
           }
         ],
@@ -114,31 +114,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Localizar.",
+            "body": "Ajuste da busca do documento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Contagem de Palavras.",
+            "body": "Contagem de palavras da página.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Margens.",
+            "body": "Margens externas da página.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Área de Transferência.",
+            "body": "Área de transferência do Word.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Comentários.",
+            "body": "Comentários laterais da revisão.",
             "is_correct": false
           }
         ],
@@ -216,31 +216,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Alterar o espaçamento entre linhas do parágrafo.",
+            "body": "ajustar espaçamento entre as linhas do parágrafo.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Adicionar comentários entre as linhas.",
+            "body": "inserir comentários para separar as linhas do texto.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Converter o texto em imagem.",
+            "body": "transformar o conteúdo escrito em uma imagem.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Inserir uma quebra de página após cada linha.",
+            "body": "criar uma quebra de página após cada linha escrita.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Aumentar o zoom de exibição.",
+            "body": "alterar somente o zoom usado na exibição do arquivo.",
             "is_correct": false
           }
         ],
@@ -267,31 +267,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar Localizar e Substituir para inserir espaços em todas as palavras.",
+            "body": "inserir espaços extras entre palavras com Substituir.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "aumentar o zoom.",
+            "body": "aumentar apenas o zoom de leitura do documento.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "inserir comentários vazios.",
+            "body": "adicionar comentários vazios entre parágrafos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "duplicar as linhas vazias manualmente.",
+            "body": "duplicar linhas vazias manualmente com Enter.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o espaçamento Antes/Depois do parágrafo.",
+            "body": "ajustar espaçamento Antes/Depois de cada parágrafo.",
             "is_correct": true
           }
         ],
@@ -318,31 +318,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Aplicar um Estilo aos títulos e modificar a definição desse Estilo.",
+            "body": "aplicar Estilo aos títulos e alterar sua definição.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Transformar os títulos em comentários.",
+            "body": "transformar títulos em comentários de revisão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Usar somente zoom.",
+            "body": "ampliar zoom para examinar cada título isolado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Editar manualmente cada título e confiar em inspeção visual.",
+            "body": "editar manualmente e comparar todos visualmente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Salvar cada título em um arquivo separado.",
+            "body": "salvar os títulos em arquivos separados do relatório.",
             "is_correct": false
           }
         ],
@@ -471,31 +471,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Ocultar o texto com cor branca.",
+            "body": "ocultar manualmente o texto do cabeçalho com cor branca.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Primeira Página Diferente nas opções de cabeçalho/rodapé.",
+            "body": "ativar Primeira Página Diferente no cabeçalho/rodapé.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Transformar a capa em comentário.",
+            "body": "transformar a capa em comentário no arquivo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Salvar a capa como planilha.",
+            "body": "salvar a capa como planilha e vincular ao relatório.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Apagar manualmente o cabeçalho da capa após cada edição.",
+            "body": "apagar o cabeçalho da capa a cada nova edição.",
             "is_correct": false
           }
         ],
@@ -522,31 +522,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Comentários + Localizar + Zoom.",
+            "body": "Comentários de revisão, busca no texto e zoom da tela.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Filtro + Classificação + Cabeçalho.",
+            "body": "Filtro, classificação de linhas e cabeçalho.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Marca d’água + Anexo + Cco.",
+            "body": "Marca d'água, arquivo anexo e cópia oculta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Área de Transferência + Quebra de Página + Histórico.",
+            "body": "Área de Transferência, quebra e histórico.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Margens de página + Estilos + Espaçamento entre linhas.",
+            "body": "Margens da página, Estilos e espaçamento entre linhas.",
             "is_correct": true
           }
         ],
@@ -621,40 +621,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "coerência de formatação",
-        "statement": "Em um documento longo, títulos visualmente idênticos foram formatados manualmente, um a um. O problema é que pequenas diferenças surgiram entre eles. Qual medida melhora a consistência e a manutenção futura?",
+        "statement": "Um relatório longo usa estilos de Título 1 e Título 2. O setor alterou a ordem de seções e a paginação. Qual ação atualiza o sumário sem redigitar as entradas?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "Usar apenas espaços e tabulações para igualar a aparência.",
+            "body": "Conferir o sumário manual e corrigir cada linha digitada.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Aplicar comentários nos títulos divergentes.",
+            "body": "Inserir comentários nos títulos cuja posição foi alterada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Manter a edição manual e aumentar o zoom para comparar.",
+            "body": "Aplicar apenas zoom para inspecionar a paginação do arquivo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Substituir os títulos por imagens.",
+            "body": "Transformar o sumário em imagem antes da impressão.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Associar os títulos a um mesmo Estilo e ajustar o estilo quando necessário.",
+            "body": "Atualizar o sumário automático baseado nos estilos de título.",
             "is_correct": true
           }
         ],
-        "explanation": "Estilos reduzem variações acidentais e permitem manutenção centralizada. Espaços/tabulações e formatação manual tendem a aumentar inconsistências.",
+        "explanation": "O sumário automático usa os títulos formatados com estilos e pode atualizar números de página e entradas após alterações na estrutura do documento.",
         "topic_tags": [
           "Formatação de documentos"
         ],
