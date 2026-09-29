@@ -128,31 +128,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Controle de Alterações.",
+            "body": "Controlar Alterações para registrar edição visível no trecho.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Comentários.",
+            "body": "Comentário vinculado ao trecho, sem mudar o texto principal.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Localizar e Substituir.",
+            "body": "Localizar e Substituir para alterar o termo no documento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Salvar Como.",
+            "body": "Salvar Como para produzir outra cópia integral do arquivo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Mala Direta.",
+            "body": "Mala Direta para repetir a frase em diversos documentos.",
             "is_correct": false
           }
         ],
@@ -179,31 +179,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Contagem de Palavras.",
+            "body": "Contagem de Palavras após selecionar todo o documento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Controlar Alterações.",
+            "body": "Controlar Alterações para documentar cada revisão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Inserir Tabela.",
+            "body": "Inserir Tabela com uma linha para cada ocorrência.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Comentários.",
+            "body": "Comentários associados a cada expressão localizada.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Localizar e Substituir.",
+            "body": "Localizar e Substituir em todas as ocorrências.",
             "is_correct": true
           }
         ],
@@ -733,31 +733,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Ativar Controlar Alterações e salvar no mesmo arquivo.",
+            "body": "Controlar Alterações e salvar a versão no mesmo formato.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Copiar o documento para a Área de Transferência e enviá-la por e-mail.",
+            "body": "Copiar o documento para a Área de Transferência do Office.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Trocar manualmente a extensão do arquivo, sem alterar o formato interno.",
+            "body": "Trocar a extensão manualmente sem converter o conteúdo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Usar Salvar Como/Salvar uma Cópia e escolher um formato compatível disponível, como RTF quando apropriado.",
+            "body": "Salvar uma cópia em formato compatível, como RTF se cabível.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Converter o documento em comentário e exportar o comentário.",
+            "body": "Registrar o documento em comentário e exportar o comentário.",
             "is_correct": false
           }
         ],
@@ -784,31 +784,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "O Word altera obrigatoriamente o PDF original assim que o arquivo é aberto.",
+            "body": "Word modifica o PDF original imediatamente ao abrir o arquivo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "A conversão preserva sempre, sem exceção, todas as quebras de linha e página do PDF original.",
+            "body": "a conversão mantém todas as quebras e tabelas sem qualquer alteração.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "O Word pode criar uma cópia convertida para edição, mas a correspondência de layout com o PDF original pode não ser perfeita.",
+            "body": "Word converte para edição, mas o layout pode sofrer diferenças.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Somente PDFs compostos exclusivamente por imagens podem ser convertidos pelo Word.",
+            "body": "somente PDF composto de imagem pode ser convertido para edição.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Ao abrir o PDF, o Word desativa permanentemente a possibilidade de salvá-lo novamente como PDF.",
+            "body": "abrir PDF impede para sempre salvar novamente uma cópia em PDF.",
             "is_correct": false
           }
         ],
@@ -834,31 +834,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Salvar Como para rastrear cada alteração → Área de Transferência para comentários → excluir o `.docx`.",
+            "body": "Salvar cópia para cada edição; colar observações no corpo; apagar o original.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Comentários para registrar todas as edições → Localizar para aprová-las → renomear `.docx` para `.pdf`.",
+            "body": "Usar Comentários para edições; Localizar para aprovar; renomear para PDF.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Controlar Alterações para as edições → Comentários para observações → revisar/aceitar ou rejeitar mudanças → exportar uma cópia em PDF.",
+            "body": "Controlar Alterações; comentar observações; revisar; exportar PDF.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Exportar primeiro para PDF → editar somente o PDF → usar Comentários para reconstruir o `.docx`.",
+            "body": "Exportar PDF antes; editar apenas o PDF; reconstruir o documento depois.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Localizar e Substituir para rastrear autores → Controlar Alterações para converter em PDF → apagar comentários.",
+            "body": "Localizar autores; Controlar Alterações para converter PDF; excluir comentários.",
             "is_correct": false
           }
         ],
