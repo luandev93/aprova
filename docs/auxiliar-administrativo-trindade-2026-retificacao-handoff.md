@@ -79,3 +79,7 @@ Não pule para o Bloco B sem resolver os itens 1–4: rodar o baseline de produ�
 ### Continuação editorial no mesmo dia
 
 Foram reautorados quatro itens de reuso cognitivo (ORT-028, RED-002, CV-005/006) e reforçados seis itens com distratores desequilibrados (ATD-027, PROT-013, TRAM-021, BEM-004, PRES-004/006). A auditoria estrutural por leitura dos 59 JSON confirmou 1.200 itens com IDs únicos, cinco alternativas distintas e uma correta, sem enunciados idênticos. Comparação com 8.869 itens versionados: 0 colisões normalizadas; 136 pares lexicais >=0,55 em 38 itens. O gate de comprimento permanece aberto: CP 448/480 e DA 261/300 acima de 1,25. Script auditado com `node --check`; execução completa no checkout e baseline PostgreSQL de produção seguem pendentes. Ver relatório de 29/09. Status global ainda 0/1.000; sem migration/importação/publicação/deploy.
+
+### Revisão AUX-CP-01 — 29/09/2026
+
+O tópico Atendimento ao público (30/30) recebeu revisão completa das alternativas. Razão média de comprimento da correta caiu 1,968 → 1,039; itens >1,25 caíram 28 → 0. Cinco alternativas distintas e uma correta permanecem 30/30. A Lei 13.460/2017 foi conferida em fonte primária. Revisão independente e baseline real continuam pendentes; os 30 seguem PENDENTE e o gate global 0/1.000. Próximo lote: AUX-CP-02 e demais CP/DA, mantendo relatórios por tópico.
