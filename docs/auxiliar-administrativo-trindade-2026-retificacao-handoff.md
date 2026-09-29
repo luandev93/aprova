@@ -67,3 +67,11 @@ Uma análise anterior (fora desta sessão de código) caracterizou parte do cont
 5. Só depois disso seguir o runbook já escrito em `docs/auxiliar-administrativo-trindade-2026-release-cloud-shell.md` a partir do Bloco B (baseline real de produção), que é o bloqueio que a própria branch já havia identificado como pendente.
 
 Não pule para o Bloco B sem resolver os itens 1–4: rodar o baseline de produção sobre conteúdo com bug de auditoria não resolvido pode aprovar ou reprovar itens pelo motivo errado.
+
+## 6. Continuidade em 29/09/2026 — retificação executada
+
+- Comparação estrita de alternativas e enunciados no gate corrigida para preservar acento, crase, pontuação e caixa; a normalização ampla continua para triagem lexical. A inspeção dos 1.200 tópicos encontrou um par de comandos idênticos, retificado; nenhum par de alternativas duplicadas sob a igualdade estrita.
+- Comparação local contra 8.869 questões versionadas encontrou inicialmente quatro colisões de comandos genéricos, retificados, e 147 pares lexicais >=0,55 envolvendo 43 questões, pendentes de decisão editorial. O item POR-CR-013 tinha instrução incompatível com a resposta defensável e foi corrigido.
+- Viés de comprimento confirmado: corretas >1,25 vez a média das erradas em 452/480 itens de Conhecimentos Profissionais e 264/300 de Direito Administrativo. Amostra manual de 18 itens confirmou distratores muitas vezes caricaturais. O gate agora emite razões e IDs e sinaliza REVIEW quando mais da metade de uma disciplina excede 1,25. Relatório: `docs/auxiliar-administrativo-trindade-2026-retificacao-auditoria-2026-09-29.md`.
+- Histórico de migrations reconciliado na branch: 000026 de Médico Plantonista copiada da linha integrada; Auxiliar renumerada para 000027. Runbook revisado; nenhuma migration aplicada.
+- **Ainda bloqueado:** reexecutar o script completo no checkout autenticado, revisar os 43 itens lexicais e o viés em CP/DA sem correção mecânica, auditar calibração e fundamentos, obter baseline real read-only de produção e rodar ensaio PostgreSQL isolado. Nenhuma questão foi elevada a VALIDADA (0/1.000). Sem importação, publicação ou deploy.
