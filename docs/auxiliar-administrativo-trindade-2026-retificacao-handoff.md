@@ -83,3 +83,7 @@ Foram reautorados quatro itens de reuso cognitivo (ORT-028, RED-002, CV-005/006)
 ### Revisão AUX-CP-01 — 29/09/2026
 
 O tópico Atendimento ao público (30/30) recebeu revisão completa das alternativas. Razão média de comprimento da correta caiu 1,968 → 1,039; itens >1,25 caíram 28 → 0. Cinco alternativas distintas e uma correta permanecem 30/30. A Lei 13.460/2017 foi conferida em fonte primária. Revisão independente e baseline real continuam pendentes; os 30 seguem PENDENTE e o gate global 0/1.000. Próximo lote: AUX-CP-02 e demais CP/DA, mantendo relatórios por tópico.
+
+### Revisão AUX-CP-02 — 29/09/2026
+
+Recebimento de documentos (28/28): alternativas de 001–027 revistas, 028 estruturalmente preservada. Razão média da correta caiu 2,228 → 1,007; itens >1,25 caíram 27 → 0. CP-01 + CP-02 perfazem 58 questões revistas por tópico. Seguem PENDENTE, sem promoção global; próxima prioridade CP-03 e demais CP/DA. Nenhuma operação de produção.
