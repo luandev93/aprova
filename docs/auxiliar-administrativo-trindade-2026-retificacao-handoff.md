@@ -183,3 +183,7 @@ Controle da Administração (20/20): alternativas 001–019 revistas, 020 preser
 ### Revisão AUX-DA-05 — 29/09/2026
 
 Fiscalização e gestão de contratos (20/20): alternativas 001–019 revistas, 020 preservado; arts. 117–121 e 140 da Lei 14.133/2021 conferidos. Razão média 2,785 → 1,125; >1,25: 19 → 0; <0,80: 0; estrutura 20/20. CP 480 + DA-01–05 95 = 575 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-06 (improbidade). Sem migration, importação ou publicação.
+
+### Revisão AUX-DA-06 — 29/09/2026
+
+Improbidade administrativa (20/20): alternativas 001–019 revistas, 020 preservado; Lei 8.429/1992 atualizada conferida em fonte oficial. Razão média 2,780 → 1,143; >1,25: 19 → 0; <0,80: 0; estrutura 20/20. CP 480 + DA-01–06 115 = 595 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-07. Sem migration, importação ou publicação.
