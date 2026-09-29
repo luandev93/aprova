@@ -143,3 +143,17 @@ As 24 questões foram lidas. Alternativas de 001–022 e 024 foram reescritas; 0
 | Cinco opções distintas e uma correta | 24/24 | 24/24 |
 
 CP-01–07 somam **190 itens revisados por tópico**, ainda PENDENTE. A métrica não comprova dificuldade, aderência normativa ou unicidade de interpretação. Gate global 0/1.000; sem ações em produção.
+
+## Revisão completa de alternativas — AUX-CP-08 (Digitação e formatação)
+
+Os 20 itens foram lidos. Alternativas de 001–019 foram reescritas; 020 de assertivas foi preservado. A revisão concentrou escolhas de formatação, estilos, versões, conferência de dados, comentários, controle de alterações e exportação, mantendo as posições dos gabaritos. Uma segunda passagem ajustou 014, 015 e 017–019.
+
+| Métrica CP-08 | Antes | Depois |
+|---|---:|---:|
+| Questões | 20 | 20 |
+| Razão média de comprimento | 2,102 | 0,811 |
+| Razão >1,25 | 17 | 0 |
+| Razão >1,50 | 14 | 0 |
+| Cinco opções distintas e uma correta | 20/20 | 20/20 |
+
+CP-01–08 somam **210 itens revisados por tópico**, todos PENDENTE. A razão abaixo de 1,25 não comprova a qualidade do item; verificar também se a correta passa a ser sistematicamente curta, além de revisar unicidade, dificuldade e fundamentos na auditoria independente. Gate global 0/1.000.
