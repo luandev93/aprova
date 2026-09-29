@@ -207,3 +207,7 @@ Princípios da Administração (24/24): alternativas 001–022 e 024 revistas, 0
 ### Revisão AUX-DA-11 — 29/09/2026
 
 Prescrição e decadência (17/17): alternativas 001–015 e 017 revistas, 016 preservado. Leis 9.784/1999 e 9.873/1999 conferidas. Razão média 2,243 → 1,060; >1,25: 13 → 0; <0,80: 0; estrutura 17/17. CP 480 + DA-01–11 231 = 711 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Sinalizar 006/017 por sobreposição cognitiva. Próximo DA-12. Sem ações em produção.
+
+### Revisão AUX-DA-12 — 29/09/2026
+
+Responsabilidade civil do Estado (18/18): alternativas 001–015 e 017–018 revistas, 016 preservado; 012 reautorado com terceiro não usuário de concessionária (CF art. 37, § 6º, Tema 130 STF). Razão média 2,167 → 1,056; >1,25: 15 → 0; <0,80: 0; estrutura 18/18. CP 480 + DA-01–12 249 = 729 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Sinalizar reuso sobre regresso em 003/010/015/017. Próximo DA-13. Sem ações em produção.
