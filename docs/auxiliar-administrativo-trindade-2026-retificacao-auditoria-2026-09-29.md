@@ -115,3 +115,17 @@ As 30 questões foram lidas e tiveram alternativas reescritas, com posição do 
 | Cinco opções distintas e uma correta | 30/30 | 30/30 |
 
 CP-01–05 somam **140 itens revisados por tópico**. Todos permanecem PENDENTE: equilíbrio de comprimento e integridade estrutural não certificam plausibilidade, unicidade semântica ou aderência normativa. Gate global 0/1.000; baseline real e ensaio isolado pendentes.
+
+## Revisão completa de alternativas — AUX-CP-06 (Controle de tramitação)
+
+Os 26 itens foram lidos. Alternativas de 001–020, 022–024 e 026 foram reescritas; 021 já tinha opções comparáveis e 025 é de assertivas. A revisão tratou remessa, recebimento, unidade responsável, prioridade, pendência, reabertura e correção de registros. Posições dos gabaritos preservadas. Cinco casos com razão ainda elevada na primeira passagem (009, 018, 020, 023 e 026) receberam segunda revisão.
+
+| Métrica CP-06 | Antes | Depois |
+|---|---:|---:|
+| Questões | 26 | 26 |
+| Razão média de comprimento | 2,470 | 0,981 |
+| Razão >1,25 | 22 | 0 |
+| Razão >1,50 | 22 | 0 |
+| Cinco opções distintas e uma correta | 26/26 | 26/26 |
+
+CP-01–06 somam **166 itens revisados por tópico**, ainda PENDENTE. O gate global permanece 0/1.000; a revisão independente de unicidade e dificuldade, a triagem contra produção e o ensaio isolado não foram concluídos.
