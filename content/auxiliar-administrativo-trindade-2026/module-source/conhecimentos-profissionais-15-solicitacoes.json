@@ -609,31 +609,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "divulgar informação restrita.",
+            "body": "repassar detalhes de documento restrito para explicar a demora.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "prometer resultado.",
+            "body": "informar resultado provável como se fosse decisão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "encerrar o protocolo.",
+            "body": "encerrar o protocolo durante a análise sem resposta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "inventar data de conclusão.",
+            "body": "indicar data exata de conclusão sem previsão oficial.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "informar o status confirmado e o canal/prazo de acompanhamento quando houver.",
+            "body": "informar status confirmado e canal ou prazo disponível.",
             "is_correct": true
           }
         ],
@@ -660,31 +660,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aplicar a prioridade prevista, mantendo registro e rastreabilidade.",
+            "body": "aplicar a prioridade prevista sem perder registro e histórico.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar data de entrada.",
+            "body": "antecipar a data de entrada para aparecer antes na fila.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar solicitações anteriores.",
+            "body": "retirar pedidos anteriores do sistema até concluir o urgente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar todo o fluxo.",
+            "body": "dispensar registro de remessa entre unidades por urgência.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar canal pessoal.",
+            "body": "usar canal pessoal para acelerar comunicação interna.",
             "is_correct": false
           }
         ],
@@ -711,31 +711,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "corrigir o encaminhamento conforme o fluxo e manter registro do redirecionamento.",
+            "body": "corrigir destino pelo fluxo e documentar o redirecionamento.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "encerrar sem resposta.",
+            "body": "encerrar como sem competência e aguardar novo pedido.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "devolver ao usuário sem orientação.",
+            "body": "devolver ao usuário sem indicar a unidade responsável.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar nova solicitação sem vínculo.",
+            "body": "abrir protocolo novo desvinculado do pedido original.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar o histórico.",
+            "body": "substituir o histórico pela unidade competente nova.",
             "is_correct": false
           }
         ],
@@ -762,31 +762,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "anotar apenas em papel pessoal.",
+            "body": "anotar o pedido em caderno particular como registro suficiente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar a pessoa.",
+            "body": "recusar orientação até que o cidadão escreva o pedido.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "orientar e realizar/viabilizar o registro no canal previsto.",
+            "body": "orientar ou viabilizar o registro no canal previsto.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "inventar número de protocolo.",
+            "body": "gerar número verbal e registrá-lo em momento posterior.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "tratar a fala como protocolo definitivo.",
+            "body": "considerar a ligação como protocolo mesmo sem registro.",
             "is_correct": false
           }
         ],
@@ -813,31 +813,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "encaminhar ambos como corretos.",
+            "body": "enviar com as duas referências para a unidade escolher.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registrar a inconsistência e confirmar a referência correta.",
+            "body": "registrar divergência e confirmar o número correto.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar terceiro número.",
+            "body": "criar terceiro número para distinguir texto e anexo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o anexo.",
+            "body": "corrigir o anexo sem verificar sua origem ou autoria.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "escolher o primeiro.",
+            "body": "adotar o número do texto por aparecer primeiro.",
             "is_correct": false
           }
         ],
@@ -864,31 +864,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar dois pedidos.",
+            "body": "encaminhar apenas o pedido mais urgente entre os três.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar três versões com conteúdos diferentes.",
+            "body": "abrir três versões divergentes sem guardar a mensagem.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "encaminhar tudo a uma unidade aleatória.",
+            "body": "remeter tudo à primeira unidade citada sem verificar assunto.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar a mensagem original.",
+            "body": "apagar a mensagem original após criar registros separados.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "aplicar o procedimento institucional para desmembrar/relacionar as demandas ou coordenar os encaminhamentos, preservando a origem comum.",
+            "body": "separar ou coordenar pedidos pelo fluxo, vinculando sua origem.",
             "is_correct": true
           }
         ],
@@ -915,31 +915,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "esperar sem ação.",
+            "body": "aguardar resposta externa e avisar apenas após vencer.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar a data de entrada.",
+            "body": "alterar a data de entrada para refletir a dependência.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "marcar como concluída.",
+            "body": "marcar concluído enquanto o outro setor não responder.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "registrar/acompanhá-la, cobrar a dependência pelo fluxo e sinalizar o risco de prazo ao responsável.",
+            "body": "registrar e cobrar dependência e sinalizar risco de prazo.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "encerrar a demanda.",
+            "body": "encerrar o pedido e abrir outro quando chegar a informação.",
             "is_correct": false
           }
         ],
@@ -966,31 +966,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar porque já ocorreu.",
+            "body": "manter o envio e aguardar relato de uso indevido dos dados.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "reenviar ao mesmo grupo.",
+            "body": "reenviar em grupo para esclarecer o destinatário pretendido.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "seguir o procedimento de incidente/controle de acesso, limitar nova exposição e corrigir o fluxo.",
+            "body": "limitar exposição e acionar o fluxo de incidente aplicável.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar todos os registros sem comunicar.",
+            "body": "apagar registros de remessa antes de comunicar responsáveis.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "publicar o conteúdo.",
+            "body": "publicar aviso com os dados para corrigir o contexto.",
             "is_correct": false
           }
         ],
@@ -1017,7 +1017,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "continua exato.",
+            "body": "permanece exato se o número de pedidos está correto.",
             "is_correct": false
           },
           {
@@ -1029,19 +1029,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "torna o prazo irrelevante.",
+            "body": "torna prazo irrelevante apenas nos pedidos incompletos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "dispensa auditoria.",
+            "body": "pode ser substituído por contagem de pedidos sem datas.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "melhora automaticamente.",
+            "body": "melhora se houver menos lançamentos no período.",
             "is_correct": false
           }
         ],
@@ -1119,31 +1119,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar o conteúdo do pedido.",
+            "body": "alterar o conteúdo do pedido para reunir canais e anexos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar o histórico.",
+            "body": "apagar histórico e recomeçar com único registro novo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar terceiro protocolo.",
+            "body": "criar protocolo adicional para documentar a divergência.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "confirmar a duplicidade, registrar a pendência do anexo e corrigir o encaminhamento preservando a referência principal.",
+            "body": "confirmar duplicidade, anexo pendente e destino com vínculo.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "encerrar todos os registros.",
+            "body": "encerrar as cópias e solicitar tudo novamente ao usuário.",
             "is_correct": false
           }
         ],
