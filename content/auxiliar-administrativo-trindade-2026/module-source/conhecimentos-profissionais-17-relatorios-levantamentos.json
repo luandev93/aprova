@@ -613,31 +613,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "mesclar os totais.",
+            "body": "somar os totais de ambos para compensar divergência.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "enviar ambos sem explicação.",
+            "body": "enviar as duas versões sem informar a diferença.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "escolher o maior arquivo.",
+            "body": "selecionar o arquivo maior pela quantidade de páginas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "identificar a versão válida e conferir a origem das diferenças.",
+            "body": "identificar versão vigente e origem da diferença.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar o mais antigo sempre.",
+            "body": "usar a primeira versão por ser mais antiga.",
             "is_correct": false
           }
         ],
@@ -709,31 +709,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "contar todos os pedidos.",
+            "body": "contar todos os registros, independentemente de status.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar ordem de chegada.",
+            "body": "ordenar por data de entrada e dividir por unidade.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "definir o critério de pendência, filtrar o status correto e agrupar por setor.",
+            "body": "definir pendência, filtrar status e agrupar por setor.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "considerar apenas o setor maior.",
+            "body": "considerar apenas o setor com maior quantidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "contar documentos anexos.",
+            "body": "contar anexos dos pedidos ainda em tramitação.",
             "is_correct": false
           }
         ],
@@ -757,31 +757,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aumentar o número de páginas.",
+            "body": "aumentar o relatório para parecer mais completo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "dispensar identificação do relatório.",
+            "body": "dispensar título, fonte e recorte em relatórios internos.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir todos os dados.",
+            "body": "substituir tabelas e resultados numéricos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "evitar revisão.",
+            "body": "evitar revisão de dados pelo leitor.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "explicar origem, período, filtros e regras usadas no cálculo.",
+            "body": "explicar fonte, período, filtros e regras de cálculo.",
             "is_correct": true
           }
         ],
@@ -805,31 +805,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "a única falha é estética.",
+            "body": "afetar apenas a aparência visual da taxa no texto.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "a taxa é necessariamente correta.",
+            "body": "confirmar 90% pela exclusão de demandas incompletas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o denominador pode estar inadequado ou incompleto, comprometendo a interpretação da taxa.",
+            "body": "alterar denominador e prejudicar interpretação da taxa.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "percentuais não precisam de base.",
+            "body": "dispensar informar o universo quando há percentual.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "excluir dados sempre melhora o indicador.",
+            "body": "melhorar a taxa por eliminar todos os casos problemáticos.",
             "is_correct": false
           }
         ],
@@ -853,31 +853,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "dividir o total por dois sempre.",
+            "body": "dividir o total por dois sem identificar as ocorrências.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "identificar e tratar a duplicidade conforme o critério do levantamento.",
+            "body": "identificar e tratar duplicatas pelo critério do levantamento.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar apenas as duplicatas.",
+            "body": "contar apenas linhas duplicadas para estimar perdas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar registros aleatoriamente.",
+            "body": "apagar aleatoriamente registros com assunto semelhante.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "contar tudo porque está no sistema.",
+            "body": "contar todas as linhas porque constam do sistema.",
             "is_correct": false
           }
         ],
@@ -901,31 +901,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "taxas sempre são comparáveis.",
+            "body": "taxas são comparáveis sempre que usam percentuais.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "as definições operacionais não são equivalentes e precisam ser harmonizadas ou explicitadas.",
+            "body": "definições diferentes exigem harmonização ou ressalva.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o tamanho do setor corrige o problema.",
+            "body": "tamanho do setor elimina diferenças conceituais.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "basta usar cores iguais.",
+            "body": "cores iguais nos gráficos permitem comparação válida.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "diferenças de definição não afetam indicadores.",
+            "body": "critérios divergentes não mudam a interpretação dos totais.",
             "is_correct": false
           }
         ],
@@ -1141,31 +1141,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substitui qualquer evidência.",
+            "body": "substitui a evidência quando o gestor precisa de rapidez.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "omite limitações.",
+            "body": "pode omitir limitações se o corpo principal as menciona.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usa linguagem vaga para evitar números.",
+            "body": "evita números para tornar leitura mais acessível.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "resume resultados e pontos críticos sem substituir os dados e critérios que sustentam o relatório.",
+            "body": "resume resultados e limites sem substituir dados e critérios.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apresenta apenas opinião.",
+            "body": "apresenta apenas a opinião dos autores do levantamento.",
             "is_correct": false
           }
         ],
