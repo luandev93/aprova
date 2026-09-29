@@ -507,31 +507,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "repetir o mesmo lançamento indefinidamente.",
+            "body": "repetir o envio com os mesmos valores até o sistema aceitar.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ler a mensagem, revisar os dados e corrigir a causa legítima em vez de tentar burlar a validação.",
+            "body": "ler a mensagem, revisar os dados e corrigir a causa legítima.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "desativar validações.",
+            "body": "alterar o formato de validação para liberar o campo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar outro usuário.",
+            "body": "pedir que outro usuário informe os mesmos dados.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "preencher dados fictícios.",
+            "body": "usar valor genérico para passar da validação.",
             "is_correct": false
           }
         ],
@@ -558,31 +558,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar conta de colega.",
+            "body": "usar conta de colega se o titular já autorizou verbalmente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "consultar por curiosidade.",
+            "body": "consultar por curiosidade e evitar compartilhar o resultado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "tirar captura da tela.",
+            "body": "tirar captura de tela para consultar depois sem novo acesso.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "não realizar consulta sem finalidade e autorização compatíveis com as regras de acesso.",
+            "body": "não consultar sem finalidade e autorização compatíveis com as regras.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "consultar se o terceiro for conhecido.",
+            "body": "consultar se conhecer o terceiro e não houver divulgação.",
             "is_correct": false
           }
         ],
@@ -660,31 +660,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar o relatório para coincidir.",
+            "body": "alterar o total do relatório até coincidir com a amostra.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar apenas o maior valor.",
+            "body": "considerar apenas o maior total como valor conservador.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar a diferença.",
+            "body": "atribuir a diferença a arredondamento antes de conferir.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "investigar filtros, período, critérios e fonte dos dados antes de concluir que o relatório está errado.",
+            "body": "verificar filtros, período, critérios e fonte antes de concluir.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "mudar os registros manualmente.",
+            "body": "corrigir os registros da amostra sem verificar o conjunto.",
             "is_correct": false
           }
         ],
@@ -711,31 +711,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar porque horário não importa.",
+            "body": "usar a data automática, mesmo se divergente do relógio oficial.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar registros antigos em massa.",
+            "body": "editar em massa as ocorrências anteriores antes de reportar.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "digitar data fictícia em observação.",
+            "body": "registrar horário alternativo sem explicar a divergência.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "reportar a inconsistência e seguir o procedimento para correção, sem manipular datas para compensar informalmente.",
+            "body": "reportar a inconsistência e seguir o procedimento de correção.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "aceitar sempre, mesmo causando erro.",
+            "body": "compensar o fuso alterando manualmente todas as datas novas.",
             "is_correct": false
           }
         ],
@@ -762,31 +762,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "repetir tudo imediatamente.",
+            "body": "repetir toda a operação para completar a segunda etapa.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar manualmente o banco.",
+            "body": "ajustar o banco manualmente para coincidir com o financeiro.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "tratar a falha conforme o procedimento de inconsistência, evitando repetir a operação inteira sem verificar o que já foi gravado.",
+            "body": "apurar o que foi gravado e tratar a falha conforme o fluxo.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar qualquer evidência.",
+            "body": "excluir o registro de baixa para reiniciar sem evidência.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar novos registros até os totais coincidirem.",
+            "body": "fazer nova baixa até obter lançamento financeiro correspondente.",
             "is_correct": false
           }
         ],
@@ -813,31 +813,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "porque substituem todos os documentos.",
+            "body": "substituem o documento que deu origem ao lançamento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "porque devem ser apagados diariamente.",
+            "body": "devem ser excluídos após conferência diária.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "porque permitem acesso irrestrito.",
+            "body": "permitem livre consulta por qualquer setor interessado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "porque ajudam a reconstruir eventos, acessos e alterações quando corretamente configurados e protegidos.",
+            "body": "ajudam a reconstituir eventos, acessos e alterações sob proteção.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "porque dispensam autenticação.",
+            "body": "dispensam autenticação ao identificar o dispositivo.",
             "is_correct": false
           }
         ],
@@ -915,31 +915,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "revisar as alterações e usar o mecanismo de resolução previsto, evitando sobrescrever dados sem análise.",
+            "body": "revisar as duas edições e resolver o conflito pelo mecanismo previsto.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar a versão mais longa.",
+            "body": "escolher a versão que contém mais caracteres.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar o registro.",
+            "body": "excluir o registro e lançar novamente as informações.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "forçar gravação sempre.",
+            "body": "forçar a gravação da última edição sem comparar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "desativar o aviso.",
+            "body": "desabilitar o alerta e conservar somente a edição local.",
             "is_correct": false
           }
         ],
@@ -1017,31 +1017,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar todos os homônimos.",
+            "body": "excluir todos os cadastros com nomes parecidos para refazer.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "interromper novos lançamentos, identificar os registros corretos e corrigir o erro pelo fluxo autorizado, registrando a ocorrência quando exigido.",
+            "body": "identificar os registros e corrigir pelo fluxo com registro do erro.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar os nomes para ficarem diferentes.",
+            "body": "alterar nomes dos homônimos para evitar novos lançamentos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar novo usuário para refazer.",
+            "body": "abrir novo usuário para repetir o lançamento no cadastro correto.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar porque o valor era pequeno.",
+            "body": "deixar o valor se pequeno e lançar o correto em outro cadastro.",
             "is_correct": false
           }
         ],
