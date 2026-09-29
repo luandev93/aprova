@@ -366,3 +366,17 @@ Os 25 itens foram lidos; alternativas 001–024 foram reescritas, 025 de asserti
 | Cinco opções distintas e uma correta | 25/25 | 25/25 |
 
 CP 480 + DA-01/02 43 somam **523 itens revisados por tópico**, todos PENDENTE. Revisão jurídica independente e triagem de reuso seguem pendentes. Gate 0/1.000.
+
+## Revisão completa de alternativas — AUX-DA-03 (Bens públicos)
+
+Os 12 itens foram lidos; alternativas 001–011 revistas, 012 de assertivas preservado. A questão 005 passou a aplicar os arts. 100 e 101 do Código Civil a praça em uso e terreno dominical, em lugar de apenas reproduzir a regra geral. Os arts. 98–103 foram conferidos na versão compilada do Código Civil. Posições dos gabaritos mantidas.
+
+| Métrica DA-03 | Antes | Depois |
+|---|---:|---:|
+| Questões | 12 | 12 |
+| Razão média de comprimento | 1,796 | 1,079 |
+| Razão >1,25 | 8 | 0 |
+| Razão <0,80 | 2 | 0 |
+| Cinco opções distintas e uma correta | 12/12 | 12/12 |
+
+CP 480 + DA-01–03 55 somam **535 itens revisados por tópico**, todos PENDENTE; gate global 0/1.000. A revisão jurídica independente e a verificação de reuso continuam pendentes.
