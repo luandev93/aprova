@@ -37,31 +37,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ser marcada como concluída no recebimento.",
+            "body": "marcar como concluída para iniciar contagem de prazo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ter a data de entrada e a data-limite registradas no mecanismo de controle do setor.",
+            "body": "registrar entrada e limite no controle do setor.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser lembrada apenas de memória.",
+            "body": "confiar em lembrete pessoal do servidor.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ficar sem responsável.",
+            "body": "atribuir prazo sem responsável pelo atendimento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser controlada apenas por e-mail pessoal.",
+            "body": "usar e-mail pessoal como controle principal.",
             "is_correct": false
           }
         ],
@@ -85,31 +85,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apenas a cor do protocolo.",
+            "body": "registrar apenas o número do processo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "somente o assunto.",
+            "body": "anotar assunto e solicitante, sem unidade de destino.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "quantidade de anexos sem contexto.",
+            "body": "contar os anexos para estimar responsabilidade.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "nome do computador.",
+            "body": "identificar quem abriu o sistema pela última vez.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "quem é o responsável ou unidade encarregada da próxima ação.",
+            "body": "indicar a unidade da próxima ação no controle.",
             "is_correct": true
           }
         ],
@@ -128,40 +128,40 @@
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
         "style": "status",
-        "statement": "O campo de situação deve:",
+        "statement": "A demanda recebeu resposta do setor técnico, mas ainda aguarda conferência pela unidade de origem. Qual situação evita conclusão prematura?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "usar termos diferentes para cada usuário.",
+            "body": "concluída, pois houve resposta técnica.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "substituir o prazo.",
+            "body": "sem prazo, pois falta apenas conferência.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser sempre “em andamento”.",
+            "body": "em andamento, sem discriminar a etapa.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ser alterado apenas no fim do mês.",
+            "body": "arquivada, com conferência fora do controle.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "refletir o estado real da demanda, como pendente, em andamento ou concluída, conforme o fluxo.",
+            "body": "pendente de conferência, conforme o fluxo registrado.",
             "is_correct": true
           }
         ],
-        "explanation": "Status confiável é essencial para priorização e acompanhamento.",
+        "explanation": "Resposta técnica e conferência final são etapas distintas; o status deve indicar a pendência efetiva.",
         "topic_tags": [
           "Controle de prazos e acompanhamento das demandas administrativas do setor"
         ],
@@ -181,31 +181,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "sinalizar a urgência ao responsável e adotar o tratamento previsto, sem ocultar o atraso/risco.",
+            "body": "alertar responsável e agir pelo fluxo sem ocultar o risco.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "esperar nova cobrança.",
+            "body": "aguardar cobrança para confirmar urgência.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "marcar como concluída.",
+            "body": "registrar conclusão para não mostrar vencimento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar da lista.",
+            "body": "retirar da lista e tratar por mensagem privada.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "mudar a data de entrada.",
+            "body": "mudar a data de entrada para o dia seguinte.",
             "is_correct": false
           }
         ],
@@ -229,31 +229,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o prazo estiver próximo.",
+            "body": "o prazo entrar na última semana do controle.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "for encaminhada a outro setor.",
+            "body": "ser enviada a outro setor para executar a etapa.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "a ação prevista tiver sido efetivamente realizada e registrada conforme o fluxo.",
+            "body": "a ação exigida estiver realizada e registrada.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "o usuário deixar de cobrar.",
+            "body": "o solicitante deixar de perguntar pelo pedido.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o responsável começar a trabalhar.",
+            "body": "o servidor iniciar a análise da demanda.",
             "is_correct": false
           }
         ],
@@ -277,31 +277,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "quem reclamou mais.",
+            "body": "intensidade das cobranças recebidas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "preferência pessoal.",
+            "body": "preferência do servidor responsável.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ordem alfabética apenas.",
+            "body": "ordem alfabética do nome do interessado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "tamanho do arquivo.",
+            "body": "quantidade de anexos por demanda.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "critérios objetivos como prazo, prioridade e impacto, conforme regras institucionais.",
+            "body": "prazo, prioridade e impacto por critérios objetivos.",
             "is_correct": true
           }
         ],
@@ -325,31 +325,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "reduzem a chance de esquecimento e permitem ação antes do vencimento.",
+            "body": "lembram a equipe e permitem agir antes do vencimento.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "substituem o próprio prazo.",
+            "body": "substituem a data-limite definida no processo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "dispensam registro.",
+            "body": "dispensam registro de status ou unidade.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "eliminam necessidade de responsável.",
+            "body": "eliminam a necessidade de atribuir responsável.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "garantem conclusão automática.",
+            "body": "asseguram conclusão da tarefa sem revisão.",
             "is_correct": false
           }
         ],
@@ -368,40 +368,40 @@
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
         "style": "dependência",
-        "statement": "Uma demanda depende de resposta de outro setor. O controle deve:",
+        "statement": "A informação de outro setor chegou, mas o processo não avançou porque falta validação interna. O registro da demanda deve:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "parar de contar o prazo automaticamente sem regra.",
+            "body": "manter a pendência externa, mesmo já atendida.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar até a resposta chegar.",
+            "body": "apagar todo o histórico da dependência anterior.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar a dependência e acompanhar a solicitação ao outro setor.",
+            "body": "encerrar a dependência externa e indicar a validação pendente.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "marcar como concluída.",
+            "body": "marcar concluída porque a resposta foi recebida.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar o responsável original.",
+            "body": "transferir a responsabilidade integral ao setor externo.",
             "is_correct": false
           }
         ],
-        "explanation": "Dependência externa precisa ser visível para evitar esquecimento.",
+        "explanation": "O controle distingue dependência já resolvida de nova etapa pendente.",
         "topic_tags": [
           "Controle de prazos e acompanhamento das demandas administrativas do setor"
         ],
@@ -421,31 +421,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "encerrar automaticamente as mais antigas.",
+            "body": "encerrar as demandas antigas sem examinar causas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "avaliar tempo em aberto, prazo, responsável e motivo da pendência para priorizar tratamento.",
+            "body": "analisar idade, prazo, responsável e causa das pendências.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar demandas sem movimentação.",
+            "body": "apagar casos sem movimentação recente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "tratar apenas as mais novas.",
+            "body": "tratar primeiro as mais novas por terem dados atuais.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar datas para o mês atual.",
+            "body": "atualizar datas de entrada para o período corrente.",
             "is_correct": false
           }
         ],
@@ -469,31 +469,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "escolher a mais fácil.",
+            "body": "executar a tarefa mais curta e avisar a outra depois.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar uma delas.",
+            "body": "ignorar uma tarefa até liberar capacidade.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "manter ambas sem ajuste.",
+            "body": "manter as duas atribuições sem comunicar conflito.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar os prazos sem autorização.",
+            "body": "alterar prazos no controle sem autorização.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "reavaliar prioridade, capacidade e possibilidade de redistribuição/delegação, comunicando riscos.",
+            "body": "avaliar prioridade, capacidade e delegação, comunicando risco.",
             "is_correct": true
           }
         ],
@@ -517,31 +517,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar a solicitação.",
+            "body": "excluir a cobrança anterior e aguardar resposta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "fazer follow-up pelo canal institucional, registrar a cobrança e escalar o risco quando previsto.",
+            "body": "cobrar pelo canal oficial, registrar e escalar se previsto.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "marcar a demanda como concluída.",
+            "body": "marcar concluída para evitar indicador de atraso.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "enviar por conta pessoal sem registro.",
+            "body": "enviar mensagem particular sem vínculo ao processo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "esperar passivamente.",
+            "body": "aguardar sem contato até o prazo vencer.",
             "is_correct": false
           }
         ],
@@ -565,31 +565,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "quantidade de e-mails enviados sem contexto.",
+            "body": "quantidade de mensagens enviadas em cada dia.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "tamanho dos arquivos.",
+            "body": "tamanho dos arquivos anexados às demandas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "quantidade de demandas abertas por faixa de tempo e situação.",
+            "body": "abertas por faixa de idade e situação.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "cor média das planilhas.",
+            "body": "cor usada para indicar urgência na agenda.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "número de usuários do sistema.",
+            "body": "número de usuários que acessam o sistema.",
             "is_correct": false
           }
         ],
@@ -613,31 +613,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "mudar silenciosamente.",
+            "body": "alterar a data-limite sem registrar o motivo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "deixar os dois prazos sem identificação.",
+            "body": "conservar dois prazos ativos sem indicar qual prevalece.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar data fictícia.",
+            "body": "substituir prazo anterior por data fictícia.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "registrar a nova data e a justificativa/autorização conforme o procedimento, sem apagar o prazo original quando o histórico for relevante.",
+            "body": "registrar novo prazo e justificativa/autorização, preservando histórico.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar o registro anterior.",
+            "body": "apagar o prazo inicial para reduzir confusão.",
             "is_correct": false
           }
         ],
@@ -656,40 +656,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "prioridade legal",
-        "statement": "Uma demanda possui prioridade legal e outra chegou antes. A conduta é:",
+        "statement": "Um pedido com prioridade legal foi recebido depois de outro cujo prazo vence hoje. Qual análise deve anteceder a reorganização da fila?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "seguir sempre apenas a ordem de chegada.",
+            "body": "aplicar apenas ordem de chegada a ambos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar a prioridade.",
+            "body": "ignorar o prazo do primeiro por haver prioridade legal.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "marcar ambas como urgentes.",
+            "body": "dar prioridade máxima a ambos sem avaliar capacidade.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "aplicar a prioridade prevista, mantendo registro e tratamento adequado das demais.",
+            "body": "conciliar prioridade prevista e vencimento, com encaminhamento registrado.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "deixar usuários decidirem.",
+            "body": "transferir ao usuário a escolha da ordem.",
             "is_correct": false
           }
         ],
-        "explanation": "Prioridade legal é critério objetivo que pode alterar a ordem.",
+        "explanation": "Prioridade legal e vencimento de outra demanda exigem gestão conjunta de prazo, capacidade e registro.",
         "topic_tags": [
           "Controle de prazos e acompanhamento das demandas administrativas do setor"
         ],
@@ -848,40 +848,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "indicador distorcido",
-        "statement": "Para melhorar indicador, um servidor marca como concluídas demandas ainda pendentes de entrega ao usuário. O efeito é:",
+        "statement": "Um relatório marca oito demandas como concluídas, mas três aguardam confirmação de entrega. Ao recalcular a taxa de conclusão, deve-se:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "redução real do prazo.",
+            "body": "manter as oito, pois o trabalho interno terminou.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "aumento de rastreabilidade.",
+            "body": "considerar as três como concluídas retroativamente.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "nenhum efeito.",
+            "body": "retirar todas as oito da base até confirmar entrega.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "distorção do controle e perda de confiabilidade dos indicadores.",
+            "body": "conferir o critério e excluir as três do numerador se não concluídas.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "melhoria legítima de produtividade.",
+            "body": "somar três novas demandas ao denominador para compensar.",
             "is_correct": false
           }
         ],
-        "explanation": "Indicador só é útil se refletir eventos reais.",
+        "explanation": "A taxa deve seguir o critério real de conclusão; registros pendentes de entrega não podem inflar o numerador.",
         "topic_tags": [
           "Controle de prazos e acompanhamento das demandas administrativas do setor"
         ],
@@ -1232,40 +1232,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "controle de rotina",
-        "statement": "Qual afirmação resume melhor o acompanhamento profissional?",
+        "statement": "Uma atividade A leva dois dias; B depende de A e leva três; C é independente e leva quatro. Com um único servidor e prazo de cinco dias, qual cuidado inicial é essencial?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "somente a chefia precisa acompanhar.",
+            "body": "executar C primeiro e deixar A e B para o fim.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "prazo só importa depois que vence.",
+            "body": "ignorar dependência e iniciar B antes de A.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "controle de prazo exige registro confiável, responsável definido, status real, tratamento de dependências e ação antes do vencimento.",
+            "body": "mapear sequência A–B e capacidade, sinalizando conflito com C.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "basta ter uma lista de demandas.",
+            "body": "registrar apenas o prazo final sem plano intermediário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "demandas antigas devem ser apagadas.",
+            "body": "dividir a duração de B para que todas caibam.",
             "is_correct": false
           }
         ],
-        "explanation": "Acompanhamento é processo contínuo, não simples listagem.",
+        "explanation": "A sequência A–B consome cinco dias e C concorre pela mesma capacidade; o conflito precisa ser identificado e escalado ou redistribuído.",
         "topic_tags": [
           "Controle de prazos e acompanhamento das demandas administrativas do setor"
         ],
