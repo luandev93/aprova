@@ -966,31 +966,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aplicar acesso conforme necessidade e regras institucionais, evitando exposição desnecessária.",
+            "body": "limitar a consulta a quem dela necessita, conforme as regras institucionais de acesso.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "deixá-los disponíveis a qualquer servidor independentemente da função.",
+            "body": "compartilhar o acervo com toda a unidade, desde que não seja divulgado fora do órgão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "dispensar registro de acesso em qualquer situação.",
+            "body": "usar conta coletiva para facilitar localização, mantendo a senha só entre servidores.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar conta compartilhada sem controle.",
+            "body": "deixar cópias em pasta comum e pedir discrição a quem tiver acesso ao computador.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "publicar lista de dados para facilitar busca.",
+            "body": "registrar apenas o número de páginas, dispensando controles sobre quem consultou.",
             "is_correct": false
           }
         ],
@@ -1017,31 +1017,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "escolher o número que aparece primeiro.",
+            "body": "usar o CPF do formulário, pois é o dado digitado mais recentemente pelo interessado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar ambos os números no mesmo campo.",
+            "body": "manter os dois CPFs no mesmo campo para que a unidade final escolha o correto.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar a inconsistência e solicitar esclarecimento/correção antes de consolidar o cadastro.",
+            "body": "registrar a divergência e esclarecer o dado antes de consolidar o cadastro.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o documento de identidade.",
+            "body": "usar o CPF do documento de identidade sem sinalizar a diferença no requerimento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar porque o nome coincide.",
+            "body": "substituir a identificação do formulário por número de protocolo sem conferência.",
             "is_correct": false
           }
         ],
@@ -1068,31 +1068,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aceitar automaticamente porque toda rasura é irrelevante.",
+            "body": "aceitar a rasura se o documento tiver assinatura, independentemente do dado afetado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "corrigir a rasura com caneta.",
+            "body": "transcrever o dado anterior à rasura com base na aparência do traço visível.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "avaliar a validade segundo o tipo documental e o procedimento, registrando a ocorrência e buscando regularização quando necessária.",
+            "body": "avaliar a exigência aplicável, registrar a ocorrência e pedir regularização se necessária.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar digitalmente a rasura.",
+            "body": "corrigir o dado no documento durante o recebimento para evitar devolução posterior.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "substituir pelo dado de outro documento sem registro.",
+            "body": "suprir a rasura com informação de outro processo sem registrar a origem da decisão.",
             "is_correct": false
           }
         ],
@@ -1119,31 +1119,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar data fictícia anterior.",
+            "body": "considerar o horário da mensagem pessoal como protocolo, mesmo sem entrada no sistema.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar o arquivo e não responder.",
+            "body": "anexar a conversa pessoal à pasta do servidor como único comprovante do recebimento.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "considerar automaticamente protocolado.",
+            "body": "atribuir número de protocolo retroativo sem receber o arquivo no canal instituído.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar a mensagem pessoal como único registro institucional.",
+            "body": "encaminhar informalmente ao analista e deixar a formalização para depois da decisão.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "orientar o envio/registro pelo canal oficial e não confundir recebimento informal com protocolo válido.",
+            "body": "orientar o protocolo pelo canal obrigatório, distinguindo a mensagem informal do registro.",
             "is_correct": true
           }
         ],
@@ -1170,31 +1170,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "a digitalização sempre autoriza eliminação imediata.",
+            "body": "eliminar o original porque a imagem em PDF permite visualização no computador.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "a destinação do original depende de regras de gestão documental e temporalidade; digitalizar, por si só, não autoriza descarte.",
+            "body": "verificar temporalidade e destinação aplicáveis; digitalizar não autoriza descarte por si.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "basta o arquivo estar em PDF.",
+            "body": "guardar o original para sempre, sem consultar classificação ou tabela de temporalidade.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "todo original deve ser guardado para sempre.",
+            "body": "delegar a decisão de eliminação ao servidor que operou o equipamento de digitalização.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o servidor que digitalizou decide sozinho.",
+            "body": "tratar o nome do arquivo digital como prova suficiente para autorizar a eliminação.",
             "is_correct": false
           }
         ],
@@ -1221,31 +1221,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar identificadores estáveis do processo/documento e critérios padronizados de classificação.",
+            "body": "classificar por identificador do processo e critérios padronizados, além do nome.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "misturar os documentos e localizar visualmente depois.",
+            "body": "usar apenas o primeiro nome porque a pesquisa do sistema permite filtrar por assunto.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ordenar apenas por tamanho do arquivo.",
+            "body": "ordenar somente pelo tamanho dos arquivos para evitar coincidência de sobrenomes.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "renomear todos como `documento.pdf`.",
+            "body": "agrupar pelo dia de recebimento sem conferir a referência processual de cada peça.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "arquivar apenas pelo primeiro nome.",
+            "body": "renomear documentos com apelidos locais escolhidos por quem fez a digitalização.",
             "is_correct": false
           }
         ],
@@ -1272,31 +1272,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar a ausência e providenciar regularização/solicitação do anexo segundo o fluxo.",
+            "body": "registrar a ausência do Anexo II e buscar sua regularização pelo fluxo previsto.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "considerar o conjunto completo.",
+            "body": "renumerar o Anexo III como II, mantendo o texto do ofício principal sem alteração.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "retirar a referência ao Anexo II do ofício.",
+            "body": "juntar folha em branco como Anexo II para que a sequência do processo fique completa.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar folha em branco como Anexo II.",
+            "body": "encaminhar como conjunto completo, pois o Anexo I e o III foram apresentados.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "renumerar o III como II sem autorização.",
+            "body": "retirar do ofício a menção ao Anexo II antes de enviá-lo para a próxima unidade.",
             "is_correct": false
           }
         ],
@@ -1323,31 +1323,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "pode ser substituída por assinatura do próprio agente no original.",
+            "body": "dispensar sempre a dúvida porque a comparação visual de cópia e original basta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "pode ser cabível quando houver dúvida de autenticidade, conforme a regra aplicável.",
+            "body": "admitir conferência adicional cabível diante de dúvida objetiva de autenticidade.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "depende apenas da preferência do usuário.",
+            "body": "exigir reconhecimento de firma para toda cópia recebida, ainda que não haja dúvida.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "é sempre proibida, mesmo com dúvida.",
+            "body": "deixar ao usuário a escolha do nível de conferência necessário à Administração.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "é obrigatória para todo documento.",
+            "body": "suprir a dúvida alterando o original com assinatura do agente que recebeu a cópia.",
             "is_correct": false
           }
         ],
@@ -1374,31 +1374,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "invalidade automática da assinatura.",
+            "body": "invalidade necessária da assinatura, embora ela conste do documento apresentado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "perda de rastreabilidade/localização, exigindo correção da organização sem alterar o conteúdo.",
+            "body": "dificuldade de localizar e rastrear a peça, que requer correção da organização.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "necessidade de refazer todos os anexos.",
+            "body": "obrigação de recolher todos os anexos novamente, mesmo quando estão completos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "nenhum, pois o conteúdo está correto.",
+            "body": "nenhum risco porque legibilidade e assinatura substituem o controle de localização.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "obrigação de excluir o documento.",
+            "body": "necessidade de alterar o conteúdo do arquivo para incluir o nome da pasta correta.",
             "is_correct": false
           }
         ],
