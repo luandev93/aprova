@@ -171,3 +171,17 @@ Os 26 itens foram lidos. CP-09-001 repetia a operação de CP-08-015 (reconhecer
 | Cinco opções distintas e uma correta | 26/26 | 26/26 |
 
 CP-01–09 somam **236 itens revisados por tópico**, todos PENDENTE. O item reautorado e as demais alternativas precisam de revisão editorial independente e comparação semântica com o acervo; gate global 0/1.000.
+
+## Revisão completa de alternativas — AUX-CP-10 (Atualização de cadastros)
+
+Os 20 itens foram lidos. Alternativas de 001–018 e 020 foram reescritas; 019 de assertivas foi preservado. O item 017 foi confrontado com o art. 6º, V, da LGPD quanto a exatidão, clareza, relevância e atualização de dados segundo a finalidade. Posições de gabarito preservadas; 014, 015 e 017 receberam segunda revisão de comprimento.
+
+| Métrica CP-10 | Antes | Depois |
+|---|---:|---:|
+| Questões | 20 | 20 |
+| Razão média de comprimento | 2,653 | 1,079 |
+| Razão >1,25 | 19 | 0 |
+| Razão >1,50 | 18 | 0 |
+| Cinco opções distintas e uma correta | 20/20 | 20/20 |
+
+CP-01–10 somam **256 itens revisados por tópico**, todos PENDENTE. A revisão independente de dificuldade, plausibilidade e unicidade, a triagem global de reuso, o baseline de produção e o ensaio isolado continuam pendentes. Gate global 0/1.000.
