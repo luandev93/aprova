@@ -76,13 +76,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "Explorador de Arquivos.",
+            "body": "Explorador local.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Windows Defender Firewall.",
+            "body": "Firewall do Windows.",
             "is_correct": false
           }
         ],
@@ -108,31 +108,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Favoritos/indicadores.",
+            "body": "Favoritos para guardar o endereço do portal.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Cache obrigatório.",
+            "body": "Cache para guardar obrigatoriamente a página.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Histórico de downloads.",
+            "body": "Histórico de downloads do navegador.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Janela InPrivate.",
+            "body": "Janela InPrivate para abrir o portal sempre.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Impressão.",
+            "body": "Impressão da página inicial do portal.",
             "is_correct": false
           }
         ],
@@ -208,31 +208,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "É o protocolo usado para enviar e-mail.",
+            "body": "protocolo de transferência de mensagens de e-mail.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "É um antivírus embutido que remove malware de qualquer arquivo baixado.",
+            "body": "antivírus que elimina malware de qualquer arquivo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "É uma lista de favoritos obrigatoriamente sincronizada na nuvem.",
+            "body": "lista de favoritos guardada obrigatoriamente na nuvem.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "É uma senha temporária criada para cada site.",
+            "body": "senha temporária criada pelo site a cada sessão.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Armazena cópias temporárias de conteúdo para acelerar carregamentos futuros, podendo ser limpo quando necessário.",
+            "body": "cópias temporárias que aceleram o carregamento de páginas.",
             "is_correct": true
           }
         ],
@@ -258,31 +258,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "atalhos que substituem URLs.",
+            "body": "atalhos locais que substituem endereços de sites.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "cópias completas do sistema operacional.",
+            "body": "cópias completas do sistema operacional do usuário.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "drivers necessários para abrir páginas.",
+            "body": "drivers instalados para permitir abrir páginas da Web.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "dados que sites podem armazenar no dispositivo para manter preferências, sessões e outras informações.",
+            "body": "dados locais para sessões, preferências e outras finalidades.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "arquivos executáveis obrigatoriamente maliciosos.",
+            "body": "arquivos executáveis que são necessariamente maliciosos.",
             "is_correct": false
           }
         ],
@@ -308,31 +308,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Ele reduz registros locais da sessão após o fechamento, mas não torna o usuário invisível para sites, organização ou provedor de internet.",
+            "body": "limita dados locais, sem anonimato perante sites ou provedores.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Ele apaga os arquivos baixados ao encerrar a janela.",
+            "body": "apaga todos os arquivos que foram baixados na sessão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Ele garante anonimato absoluto na internet.",
+            "body": "garante anonimato completo perante sites e provedores.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Ele criptografa automaticamente todos os arquivos do computador.",
+            "body": "criptografa automaticamente todos os arquivos locais.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Ele impede tecnicamente qualquer site de identificar o endereço IP do usuário.",
+            "body": "impede que qualquer site veja o endereço IP do acesso.",
             "is_correct": false
           }
         ],
@@ -358,31 +358,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Eles são necessariamente apagados do disco.",
+            "body": "os arquivos são eliminados do disco após limpar a lista.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Todos são enviados para a nuvem.",
+            "body": "os arquivos passam automaticamente a uma pasta na nuvem.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Em regra, a lista de downloads é removida, mas os arquivos baixados permanecem no dispositivo.",
+            "body": "a lista é apagada; os arquivos baixados permanecem.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Eles são convertidos em favoritos.",
+            "body": "os downloads são convertidos em páginas favoritas.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Eles se tornam inacessíveis até reiniciar o navegador.",
+            "body": "os arquivos ficam bloqueados até reiniciar o navegador.",
             "is_correct": false
           }
         ],
@@ -408,31 +408,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Favorito e PDF são apagados obrigatoriamente junto com o histórico.",
+            "body": "o favorito e o PDF são removidos com o histórico da sessão.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "O PDF permanece, mas qualquer Favorito criado é sempre apagado.",
+            "body": "o arquivo permanece, mas o favorito é sempre eliminado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Favorito e arquivo baixado podem permanecer, embora dados de navegação da sessão privada sejam limpos conforme as regras do modo.",
+            "body": "favorito e PDF permanecem; dados da sessão privada são limpos.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Nenhum dado pode persistir em hipótese alguma.",
+            "body": "nenhum elemento da navegação pode persistir após fechar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "O Favorito permanece, mas todo download é destruído.",
+            "body": "o favorito fica salvo, mas o arquivo baixado é apagado.",
             "is_correct": false
           }
         ],
@@ -458,31 +458,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "O navegador converte todos os Favoritos em histórico.",
+            "body": "todos os favoritos se convertem em registros do histórico.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Os Favoritos deixam de existir localmente e passam a funcionar apenas offline.",
+            "body": "os favoritos locais desaparecem e funcionam só offline.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "A sincronização só afeta arquivos baixados, nunca Favoritos.",
+            "body": "a sincronização alcança downloads, jamais os favoritos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Cada dispositivo apaga os Favoritos do outro.",
+            "body": "cada computador apaga os favoritos salvos no outro.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Os Favoritos podem ser disponibilizados nos dispositivos vinculados à mesma conta conforme as configurações de sincronização.",
+            "body": "favoritos podem aparecer nos dispositivos da conta sincronizada.",
             "is_correct": true
           }
         ],
@@ -508,31 +508,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Downloads para guardar portal; InPrivate para histórico; Cache para privacidade.",
+            "body": "Downloads guardam portal; InPrivate consulta histórico; Cache dá privacidade.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Histórico para guardar portal; Cache para páginas visitadas; Favoritos para privacidade.",
+            "body": "Histórico guarda portal; Cache mostra visitas; Favoritos dão privacidade.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Favoritos para guardar portal; Downloads para histórico; Sincronização para privacidade.",
+            "body": "Favoritos guardam portal; Downloads mostram visitas; Sync dá privacidade.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Favoritos para guardar portal; Histórico para páginas visitadas; InPrivate para reduzir registros locais da sessão.",
+            "body": "Favoritos guardam portal; Histórico mostra visitas; InPrivate reduz rastros locais.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Cache para guardar portal; Favoritos para histórico; Downloads para privacidade.",
+            "body": "Cache guarda portal; Favoritos mostram visitas; Downloads dão privacidade.",
             "is_correct": false
           }
         ],
