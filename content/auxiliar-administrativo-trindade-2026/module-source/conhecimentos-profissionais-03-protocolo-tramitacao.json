@@ -1063,31 +1063,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "a tramitação pode perder rastreabilidade oficial e controle de prazo/localização.",
+            "body": "o envio isolado do PDF não documenta a tramitação oficial nem sustenta prazo e localização.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o PDF fica maior.",
+            "body": "o e-mail cancela automaticamente o número atribuído na primeira entrada do processo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o número do processo é automaticamente cancelado.",
+            "body": "a cópia digital perde validade material porque não foi transportada fisicamente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "o arquivo vira cópia física.",
+            "body": "o arquivo passa a ser novo processo sempre que enviado para outra unidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o e-mail sempre invalida o conteúdo.",
+            "body": "o setor destinatário não pode abrir documentos recebidos por correio eletrônico.",
             "is_correct": false
           }
         ],
@@ -1114,31 +1114,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar novo processo.",
+            "body": "seguir o último registro do sistema sem investigar por que o volume físico está no setor B.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registrar a divergência, verificar a movimentação real e corrigir o controle conforme o procedimento, preservando rastreabilidade.",
+            "body": "registrar a divergência, apurar a entrega real e corrigir o controle sem apagar o histórico.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar silenciosamente o histórico.",
+            "body": "tratar o local físico como prova suficiente e remover do sistema as movimentações anteriores.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "considerar correto o sistema e ignorar o processo físico.",
+            "body": "criar protocolo substituto no setor B para evitar correção das etapas já registradas.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "considerar correto o local físico e apagar o sistema.",
+            "body": "pedir ao usuário que escolha qual localização deve ser considerada na consulta.",
             "is_correct": false
           }
         ],
@@ -1165,31 +1165,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o número só existe após decisão final.",
+            "body": "o número é atribuído apenas depois de decisão favorável sobre o mérito do pedido.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "todo protocolo gera direito automático.",
+            "body": "a existência de protocolo dispensa a análise documental feita pela unidade competente.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o protocolo dispensa análise.",
+            "body": "o comprovante obriga a Administração a deferir pedido apresentado com anexos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "o número comprova deferimento.",
+            "body": "o número indica que o processo ficou definitivamente concluído no recebimento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o protocolo identifica/registre o recebimento e tramitação, mas não substitui a decisão de mérito.",
+            "body": "o protocolo comprova entrada e identificação, enquanto o mérito depende de decisão.",
             "is_correct": true
           }
         ],
@@ -1216,31 +1216,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "erro de formatação do documento.",
+            "body": "o documento foi formatado em padrão incompatível com o sistema de consultas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "perda de rastreabilidade da movimentação.",
+            "body": "a entrega ocorreu sem registro da saída, ocultando a movimentação no sistema.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "falha de impressão.",
+            "body": "o setor de destino recebeu uma cópia a mais, provocando duplicidade de assinatura.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "excesso de informação.",
+            "body": "a unidade receptora não tinha competência para decidir o assunto do processo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "duplicidade de assinatura.",
+            "body": "a data de criação do ofício foi mantida apesar de o documento já ter tramitado.",
             "is_correct": false
           }
         ],
@@ -1267,31 +1267,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "manter identificação e vínculo claros entre a representação digital e o processo original, conforme o sistema de gestão.",
+            "body": "relacionar a cópia digital ao identificador original e distinguir consulta de tramitação.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "encaminhar cópias sem referência.",
+            "body": "atribuir número independente à imagem, pois todo arquivo digital constitui processo novo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar nomes aleatórios para cada arquivo.",
+            "body": "apagar o identificador físico do arquivo para evitar mistura com documentos digitais.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "tratar qualquer cópia digital como novo processo.",
+            "body": "distribuir cópias sem referência, deixando a unidade destinatária escolher o vínculo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar o número do original.",
+            "body": "tratar a imagem como substituta definitiva do original sem regra de destinação.",
             "is_correct": false
           }
         ],
@@ -1318,31 +1318,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apenas o número final de páginas.",
+            "body": "a relação final de páginas e a data em que o processo foi aberto no protocolo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o nome do interessado apenas.",
+            "body": "o nome do interessado e o título do assunto, sem informação de unidades.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "somente a data de abertura.",
+            "body": "a última localização física e a cor da capa usada na entrega entre setores.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "sequência de movimentações com datas, unidades de origem/destino e responsáveis/eventos conforme o sistema.",
+            "body": "eventos sucessivos com datas, unidades de origem e destino e registro pertinente.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "uma anotação sem data.",
+            "body": "o número inicial e a decisão final, dispensando as remessas intermediárias.",
             "is_correct": false
           }
         ],
@@ -1369,31 +1369,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o número de protocolo deixa de existir.",
+            "body": "o número do protocolo é cancelado automaticamente pela divergência do status.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "informação incorreta ao usuário e indicadores/prazos distorcidos, exigindo atualização conforme o fluxo.",
+            "body": "usuário e indicadores podem receber informação errada até o registro ser atualizado.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "nenhum, porque o documento existe.",
+            "body": "o documento perde a validade por permanecer com informação antiga no painel.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "o processo se torna inválido automaticamente.",
+            "body": "a unidade não poderá guardar o processo depois de concluir a decisão de mérito.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o arquivo é apagado.",
+            "body": "não há consequência administrativa porque a conclusão existe fora do sistema.",
             "is_correct": false
           }
         ],
@@ -1471,31 +1471,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar o assunto do documento para combinar com o setor errado.",
+            "body": "alterar o assunto para compatibilizar o processo com a unidade que o recebeu por engano.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar novo processo e descartar o anterior.",
+            "body": "criar outro identificador no destino correto e abandonar o histórico do primeiro.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "esperar o setor errado devolver sem registrar nada.",
+            "body": "aguardar devolução informal pela unidade errada antes de lançar nova movimentação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar toda a movimentação e fingir que não ocorreu.",
+            "body": "apagar a remessa equivocada e apresentar apenas o destino corrigido ao usuário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "corrigir o destino pelo procedimento, registrar o redirecionamento e preservar o número/histórico aplicável.",
+            "body": "redirecionar pelo procedimento, registrando a correção e mantendo número e histórico.",
             "is_correct": true
           }
         ],
@@ -1522,31 +1522,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "dispensar qualquer prazo.",
+            "body": "dispensar o controle de prazo sempre que o interessado guardar o comprovante.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "localizar o processo, informar etapas confirmadas e identificar atrasos ou desvios de tramitação.",
+            "body": "localizar o processo e informar etapas confirmadas, atrasos e desvios de destino.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar documentos sem registro.",
+            "body": "corrigir o teor de documentos antigos sem lançar novo evento de movimentação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ocultar movimentações internas.",
+            "body": "atribuir resultado provável ao pedido antes da decisão formal da unidade competente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "prometer resultado antes da análise.",
+            "body": "ocultar remessas internas para mostrar ao usuário somente o setor de origem.",
             "is_correct": false
           }
         ],
