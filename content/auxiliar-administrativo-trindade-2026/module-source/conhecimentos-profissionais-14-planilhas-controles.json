@@ -58,19 +58,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "qualquer informação sem padrão.",
+            "body": "assunto livre e observação sem identificador.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "somente observações livres.",
+            "body": "somente a unidade, sem prazo ou situação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apenas nome do arquivo.",
+            "body": "nome do arquivo e data da última edição.",
             "is_correct": false
           },
           {
@@ -82,7 +82,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "somente cor da linha.",
+            "body": "cor da linha como indicador da responsabilidade.",
             "is_correct": false
           }
         ],
@@ -112,31 +112,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "atualizar a situação quando houver mudança, preservando o histórico necessário.",
+            "body": "atualizar status quando mudar e guardar histórico necessário.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar apenas no fim do ano.",
+            "body": "fechar o controle mensal e não atualizar até o próximo ano.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir dados por cores sem legenda.",
+            "body": "trocar o status por cor sem legenda compartilhada.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar todas as concluídas imediatamente.",
+            "body": "apagar todas as concluídas antes de medir desempenho.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "duplicar cada linha a cada atualização.",
+            "body": "duplicar cada linha para registrar toda mudança de situação.",
             "is_correct": false
           }
         ],
@@ -166,13 +166,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "gráfico de pizza.",
+            "body": "gráfico de contagem das situações existentes.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "exclusão manual.",
+            "body": "exclusão temporária das demais linhas.",
             "is_correct": false
           },
           {
@@ -184,13 +184,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "classificação aleatória.",
+            "body": "ordenação alfabética sem selecionar situação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "mesclagem de células.",
+            "body": "mesclagem das células marcadas Pendentes.",
             "is_correct": false
           }
         ],
@@ -220,31 +220,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "classificar pela coluna de data em ordem crescente.",
+            "body": "ordenar a coluna de data em ordem crescente.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "converter a planilha em imagem.",
+            "body": "converter datas em texto e agrupar por mês.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar as datas.",
+            "body": "apagar prazos já vencidos antes da ordem.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ordenar pela cor da fonte.",
+            "body": "ordenar pela cor atribuída manualmente ao prazo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar apenas filtro de texto.",
+            "body": "aplicar filtro de texto apenas nos campos de data.",
             "is_correct": false
           }
         ],
@@ -274,31 +274,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ordenação alfabética.",
+            "body": "classificar os valores em ordem decrescente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "média no lugar do total.",
+            "body": "usar média e multiplicar pela quantidade sem conferir vazios.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "comentários.",
+            "body": "anotar o último valor em campo de comentário.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "contagem de linhas apenas.",
+            "body": "contar linhas e tratar o resultado como despesa total.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "uma fórmula de soma no intervalo correto.",
+            "body": "somar o intervalo correto de valores.",
             "is_correct": true
           }
         ],
@@ -328,31 +328,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "eliminar necessidade de fonte.",
+            "body": "substituir a documentação da fonte de cada dado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "tornar qualquer valor correto.",
+            "body": "corrigir automaticamente valores inválidos.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir os dados.",
+            "body": "indicar apenas a aparência visual da tabela.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "identificar o significado de cada coluna e reduzir erros de lançamento.",
+            "body": "esclarecer o significado das colunas e orientar o lançamento.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "dispensar validação.",
+            "body": "dispensar validação por tornar o campo legível.",
             "is_correct": false
           }
         ],
@@ -382,31 +382,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir o responsável.",
+            "body": "identificar o responsável por todos os registros automaticamente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "dispensar revisão.",
+            "body": "dispensar revisão dos valores que mudam com o tempo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminar versões.",
+            "body": "eliminar a necessidade de guardar versões anteriores.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "garantir que os dados nunca envelheçam.",
+            "body": "garantir que cada dado continue atual no futuro.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "avaliar a atualidade das informações e orientar conferências.",
+            "body": "indicar atualidade e necessidade de conferência.",
             "is_correct": true
           }
         ],
@@ -436,31 +436,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "permitir texto livre sem regra.",
+            "body": "permitir grafias livres e corrigir apenas nos relatórios.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar coluna nova para cada variação.",
+            "body": "criar coluna para cada abreviação usada no setor.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar cores sem valores.",
+            "body": "pintar a célula segundo o estado sem texto.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar o cabeçalho.",
+            "body": "retirar o cabeçalho para não repetir opções.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar lista/validação padronizada de valores quando disponível.",
+            "body": "usar lista de valores e validação padronizada.",
             "is_correct": true
           }
         ],
@@ -490,31 +490,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o cálculo passar a usar células erradas nas linhas copiadas.",
+            "body": "fórmulas copiadas podem apontar células indevidas.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "a planilha virar PDF.",
+            "body": "as referências fixas podem transformar o arquivo em PDF.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o arquivo ser excluído.",
+            "body": "a planilha pode ser excluída por erro de referência.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "os filtros desaparecerem sempre.",
+            "body": "os filtros somem de todas as abas do arquivo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "a data do sistema mudar.",
+            "body": "a data do computador substitui a fórmula copiada.",
             "is_correct": false
           }
         ],
@@ -544,31 +544,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar um gráfico.",
+            "body": "criar gráficos separados para cada setor.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar classificação com múltiplos níveis.",
+            "body": "usar ordenação por setor e depois por prazo.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar a coluna setor.",
+            "body": "retirar a coluna setor depois de agrupar visualmente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "filtrar somente uma linha.",
+            "body": "filtrar uma demanda de cada setor para comparar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "mesclar todos os setores.",
+            "body": "mesclar as células com mesmo nome de setor.",
             "is_correct": false
           }
         ],
@@ -598,31 +598,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "manter critérios de atraso definidos e calcular/contar com base em dados consistentes.",
+            "body": "definir critério de atraso e contar com dados consistentes.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar cor aleatória como única fonte.",
+            "body": "usar cor manual como definição única de atraso.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar datas para reduzir atrasos.",
+            "body": "alterar datas para refletir o valor esperado do indicador.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "excluir linhas atrasadas.",
+            "body": "excluir demandas vencidas antes de calcular a fração.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "contar visualmente sem critério.",
+            "body": "contar apenas os registros visíveis sem conferir filtros.",
             "is_correct": false
           }
         ],
@@ -652,31 +652,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "assumir que o gráfico está correto.",
+            "body": "manter o gráfico e mudar a legenda para reduzir diferença.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "converter para imagem.",
+            "body": "exportar o gráfico como imagem antes de examinar.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "verificar os dados e o intervalo de origem.",
+            "body": "conferir dados e intervalo que alimentam o gráfico.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "trocar todas as cores.",
+            "body": "trocar a paleta de cores e comparar a leitura.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar linhas divergentes.",
+            "body": "retirar linhas que destoam sem conferir a origem.",
             "is_correct": false
           }
         ],
@@ -706,31 +706,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aumento automático de precisão.",
+            "body": "precisão maior por haver duas fontes independentes.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "divergência de versões e consolidação incorreta.",
+            "body": "versões divergentes e consolidação incorreta.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminação de duplicidade.",
+            "body": "eliminação automática de linhas duplicadas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "sincronização automática em qualquer ambiente.",
+            "body": "sincronização garantida de todas as cópias locais.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "garantia de backup perfeito.",
+            "body": "histórico único disponível nas duas cópias.",
             "is_correct": false
           }
         ],
@@ -760,31 +760,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "permitir edição total.",
+            "body": "liberar todas as células e revisar apenas no encerramento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ocultar a fórmula em cor branca.",
+            "body": "usar cor de fundo para dificultar edição da fórmula.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "remover a fórmula.",
+            "body": "remover a fórmula e digitar totais calculados à parte.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "copiar valores manualmente.",
+            "body": "copiar valores calculados sobre a coluna de fórmula.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "proteger células/fórmulas conforme o recurso e a política do arquivo, mantendo editáveis apenas os campos necessários.",
+            "body": "proteger fórmulas e liberar apenas campos de entrada.",
             "is_correct": true
           }
         ],
@@ -809,40 +809,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "reconciliação",
-        "statement": "O total da planilha difere do relatório do sistema. A melhor conduta é:",
+        "statement": "A planilha soma despesas visíveis após um filtro, mas o relatório exige o total de todos os lançamentos. Antes de comparar valores, o servidor deve:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar a diferença.",
+            "body": "trocar o relatório por captura da área filtrada.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "forçar o total da planilha a coincidir.",
+            "body": "somar somente as linhas visíveis e chamar de total geral.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar a média dos dois.",
+            "body": "usar a média das linhas ocultas para completar o valor.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "comparar período, filtros, critérios e registros antes de ajustar qualquer valor.",
+            "body": "remover ou considerar o filtro e conferir o intervalo da soma.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o sistema.",
+            "body": "alterar os valores ocultos para igualar o total exibido.",
             "is_correct": false
           }
         ],
-        "explanation": "Diferenças devem ser explicadas, não mascaradas.",
+        "explanation": "Filtro e tipo de agregação podem mudar o universo somado; o total geral exige conferência de todas as linhas pertinentes.",
         "topic_tags": [
           "Elaboração e atualização de planilhas e controles administrativos"
         ],
@@ -868,31 +868,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "somar os protocolos.",
+            "body": "somar protocolos com zeros para preservar o prefixo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "definir o campo como texto ou formato adequado, conforme a natureza do identificador.",
+            "body": "usar texto ou formato que preserve o identificador.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar zeros.",
+            "body": "retirar zeros antes de importar no sistema.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "converter em data.",
+            "body": "converter o protocolo em data quando for numérico.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar formato percentual.",
+            "body": "exibir como percentual sem mudar valor interno.",
             "is_correct": false
           }
         ],
@@ -922,31 +922,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "a classificação somou valores.",
+            "body": "ordenação mudou a fórmula para somar somente linhas visíveis.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o cabeçalho foi renomeado.",
+            "body": "cabeçalho impediu inclusão automática de novas linhas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o intervalo da fórmula não acompanhou o crescimento dos dados.",
+            "body": "intervalo de soma parou em B100 e excluiu novos dados.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "o Excel apagou linhas.",
+            "body": "edição do arquivo removeu as linhas após B100.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o filtro alterou os valores.",
+            "body": "filtro substituiu valores das linhas inseridas.",
             "is_correct": false
           }
         ],
@@ -976,31 +976,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "desativar o filtro depois da impressão e assumir que todos entenderão.",
+            "body": "desativar o filtro só depois de distribuir as cópias.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o total geral sem explicar.",
+            "body": "mudar o total geral para corresponder aos visíveis.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "deixar claro que a visualização está filtrada e não representa todos os registros.",
+            "body": "indicar que o recorte filtrado não contém todos os registros.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar os registros ocultos.",
+            "body": "apagar as linhas ocultas para evitar interpretação errada.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "remover o cabeçalho.",
+            "body": "retirar o cabeçalho de situação antes da impressão.",
             "is_correct": false
           }
         ],
@@ -1030,31 +1030,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar prazo em dias corridos por padrão.",
+            "body": "contar dez dias corridos sem examinar calendário aplicável.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar feriados sempre.",
+            "body": "desconsiderar feriados, ainda que a regra os inclua.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "definir regra de contagem de prazo e usar datas válidas conforme o calendário aplicável.",
+            "body": "aplicar contagem de dias úteis e conferir calendário e datas.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "subtrair datas sem considerar a regra.",
+            "body": "subtrair datas diretamente, sem regra de prazo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar apenas cor da célula.",
+            "body": "usar a cor da célula como indicador definitivo de atraso.",
             "is_correct": false
           }
         ],
@@ -1084,31 +1084,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "interromper o uso do resultado, corrigir a lógica, recalcular e verificar impactos antes de republicar.",
+            "body": "suspender o resultado, corrigir fórmula e avaliar impactos.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "corrigir somente a primeira linha.",
+            "body": "corrigir a primeira linha e confiar que as demais atualizarão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar manualmente alguns valores.",
+            "body": "editar uma amostra de valores sem revisar a fórmula copiada.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "manter resultados já enviados.",
+            "body": "manter o resultado anterior até o próximo fechamento mensal.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar a planilha.",
+            "body": "retirar as fórmulas e preservar apenas números já calculados.",
             "is_correct": false
           }
         ],
@@ -1138,31 +1138,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aplicar filtros.",
+            "body": "aplicar filtro temporário e indicar o recorte do relatório.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "documentar critérios.",
+            "body": "documentar critérios e responsáveis por dados críticos.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar datas.",
+            "body": "registrar datas de entrada e de alteração.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "permitir alteração de fórmulas e dados críticos sem controle, validação ou histórico.",
+            "body": "editar fórmulas e dados críticos sem controle ou histórico.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar cabeçalhos claros.",
+            "body": "usar cabeçalhos claros em todas as colunas.",
             "is_correct": false
           }
         ],
@@ -1246,31 +1246,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar mais cores sem legenda.",
+            "body": "colorir cada situação sem limitar o texto digitado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "remover fórmulas.",
+            "body": "retirar as fórmulas críticas e preencher valores manuais.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar mais cópias.",
+            "body": "criar uma cópia por setor para evitar edição simultânea.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "padronizar status, centralizar/controlar a versão e proteger a lógica de cálculo conforme a necessidade.",
+            "body": "padronizar status, controlar versão e proteger os cálculos.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar demandas antigas.",
+            "body": "apagar demandas antigas para reduzir o tamanho do arquivo.",
             "is_correct": false
           }
         ],
@@ -1295,40 +1295,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "controle administrativo",
-        "statement": "Qual afirmação sintetiza melhor o uso profissional de planilhas administrativas?",
+        "statement": "Uma planilha apresenta total correto hoje, mas não informa a origem dos dados nem quem pode alterar fórmulas. Para reutilizá-la em relatórios mensais, deve-se:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "cores substituem dados.",
+            "body": "copiar a planilha mensalmente sem alterar seu controle.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "planilhas devem ter estrutura, critérios, validações e responsabilidade definidos, e seus resultados precisam ser conferidos.",
+            "body": "documentar a fonte e os critérios, definir responsáveis e proteger os cálculos.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "qualquer fórmula está correta se não gerar erro de sintaxe.",
+            "body": "trocar as fórmulas por números fixos para evitar erro.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "planilha é apenas ferramenta visual.",
+            "body": "manter apenas versão local para cada usuário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "uma cópia local de cada usuário é a melhor forma de colaboração.",
+            "body": "usar cores diferentes nos totais sem identificar a origem.",
             "is_correct": false
           }
         ],
-        "explanation": "A qualidade do controle depende tanto da ferramenta quanto da governança dos dados.",
+        "explanation": "Reuso confiável requer origem e critérios documentados, responsabilidades e proteção dos cálculos.",
         "topic_tags": [
           "Elaboração e atualização de planilhas e controles administrativos"
         ],
