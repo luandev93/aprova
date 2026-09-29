@@ -135,3 +135,7 @@ Controle de materiais e documentos (18/18): alternativas 001–016 e 018 revista
 ### Revisão AUX-CP-14 — 29/09/2026
 
 Planilhas e controles (24/24): 015 e 024 reautorados para afastar reuso cognitivo; alternativas 001–021 e 023 revistas; 022 de assertivas preservado. Razão média 2,620 → 1,005; >1,25: 22 → 0; estrutura 24/24. CP-01–14 somam 338 itens revisados por tópico, todos PENDENTE; gate 0/1.000. Próximo tópico CP-15. Sem migration, importação ou publicação.
+
+### Varredura transversal de comprimento — 29/09/2026
+
+Leitura dos 59 arquivos / 1.200 tópicos: estrutura íntegra (cinco alternativas distintas e uma correta). CP 136/480, DA 261/300, Informática 107/180 e Português 52/240 ainda acima de 1,25; médias respectivas 1,628 / 2,562 / 1,493 / 1,170. Após CP-01–14 foram encontrados 17 itens de CP com correta <0,80 da média das erradas; revisados em CP-06, 07, 08, 09, 13 e 14. Esses seis arquivos agora têm zero itens fora de 0,80–1,25. É métrica de triagem, não validação editorial. Priorizar CP-15–20 e DA, reexecutar comparação global de reuso e ensaio isolado quando houver checkout. Gate 0/1.000; sem ações em produção.
