@@ -249,3 +249,7 @@ Correio eletrônico (10/10): alternativas 001–003, 005, 006 e 008–010 revist
 ### Revisão AUX-INF-06 — 29/09/2026
 
 Planilhas eletrônicas (18/18): alternativas 004–007, 009, 011, 014 e 017 revistas; demais preservadas. Fórmulas e recursos conferidos no suporte Microsoft. Razão média 1,323 → 1,049; >1,25: 8 → 1 (003, diferença inevitável entre tokens curtos `$A$1` e referências relativas/mistas); <0,80: 1 → 0; estrutura 18/18. CP 480 + DA 300 + INF-01–06 72 = 852 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-07. Sem ações em produção.
+
+### Revisão AUX-INF-07 — 29/09/2026
+
+Formatação de documentos (12/12): alternativas 001, 002, 004–006, 009–010 e 012 revistas; 012 reautorado para atualização de sumário automático. Suporte Microsoft conferido. Razão média 1,215 → 1,005; >1,25: 7 → 0; <0,80: 1 → 0; estrutura 12/12. CP 480 + DA 300 + INF-01–07 84 = 864 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-08. Sem ações em produção.
