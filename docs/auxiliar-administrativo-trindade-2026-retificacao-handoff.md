@@ -191,3 +191,7 @@ Improbidade administrativa (20/20): alternativas 001–019 revistas, 020 preserv
 ### Revisão AUX-DA-07 — 29/09/2026
 
 Licitações e contratos (35/35): alternativas 001–034 revistas, 035 preservado; Lei 14.133/2021 conferida em fonte oficial. Razão média 2,440 → 1,091; >1,25: 27 → 0; <0,80: 4 → 0; estrutura 35/35. CP 480 + DA-01–07 150 = 630 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-08. Sem migration, importação ou publicação.
+
+### Revisão AUX-DA-08 e fechamento da primeira passagem DA — 29/09/2026
+
+Poder de polícia (18/18): alternativas 001–017 revistas, 018 preservado; CTN, arts. 77–78, conferido. Razão média 3,055 → 1,089; >1,25: 17 → 0; <0,80: 0; estrutura 18/18. **DA-01–08: 168/168 itens revisados por tópico**; CP 480 + DA 168 = 648, todos PENDENTE, gate 0/1.000. Próximos blocos: Informática e Português; depois triagem global de reuso e revisão independente. Sem migration, importação ou publicação.
