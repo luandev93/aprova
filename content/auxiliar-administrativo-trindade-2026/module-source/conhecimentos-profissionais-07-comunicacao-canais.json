@@ -660,25 +660,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "de alterar a data.",
+            "body": "da data de abertura do pedido, sem considerar horário do serviço.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "de ignorar definitivamente.",
+            "body": "do canal utilizado, com atendimento imediato para qualquer e-mail.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "de encaminhar para conta pessoal.",
+            "body": "da disponibilidade pessoal do servidor fora do expediente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "de responder imediatamente sempre.",
+            "body": "de resposta automática prometendo análise na mesma noite.",
             "is_correct": false
           },
           {
@@ -711,19 +711,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "remover informações essenciais.",
+            "body": "remover as siglas e também as etapas técnicas necessárias.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar frases mais longas e ambíguas.",
+            "body": "substituir as siglas por códigos sem glossário ou contexto.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir por mais jargões.",
+            "body": "manter as siglas e acrescentar apenas o número do processo.",
             "is_correct": false
           },
           {
@@ -735,7 +735,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "manter todas sem explicação.",
+            "body": "encurtar a resposta retirando os próximos passos do cidadão.",
             "is_correct": false
           }
         ],
@@ -768,25 +768,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar toda urgência.",
+            "body": "classificar como urgente pelo relato, sem verificar regra aplicável.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar o protocolo.",
+            "body": "manter fila comum, mesmo se surgir prioridade prevista em norma.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "transferir para chefia sempre.",
+            "body": "transferir à chefia toda demanda declarada urgente pelo usuário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar prioridade automática.",
+            "body": "alterar a data do protocolo para antecipar a análise.",
             "is_correct": false
           }
         ],
@@ -813,7 +813,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "enviar a lista como anexo público.",
+            "body": "enviar o arquivo de endereços como anexo para conferência.",
             "is_correct": false
           },
           {
@@ -825,19 +825,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "listar e-mails no corpo.",
+            "body": "incluir os destinatários no corpo e ocultar os campos de envio.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "colocar todos em Cc.",
+            "body": "usar Cc para permitir que todos confirmem o recebimento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "colocar todos em Para.",
+            "body": "usar Para para garantir transparência dos contatos entre usuários.",
             "is_correct": false
           }
         ],
@@ -864,13 +864,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar a mensagem.",
+            "body": "devolver sem registro, pedindo ao usuário que procure a unidade.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "mudar o conteúdo.",
+            "body": "editar o pedido para ajustar sua competência antes de encaminhar.",
             "is_correct": false
           },
           {
@@ -882,13 +882,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "responder com setor aleatório.",
+            "body": "enviar ao setor mais próximo sem indicar origem ou destinatário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "publicar a mensagem.",
+            "body": "encaminhar a mensagem a grupos informais para localizar o setor.",
             "is_correct": false
           }
         ],
@@ -915,7 +915,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "excesso de formalidade.",
+            "body": "ausência de data completa, embora o retorno esteja definido.",
             "is_correct": false
           },
           {
@@ -927,19 +927,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "presença de palavra urgente.",
+            "body": "uso da palavra urgente sem explicar o mérito da demanda.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ausência de e-mail.",
+            "body": "ausência de e-mail, mesmo se a ligação tiver identificação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "uso de canal telefônico.",
+            "body": "uso do telefone como canal inicial em vez de formulário.",
             "is_correct": false
           }
         ],
@@ -966,7 +966,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "responder apenas pelo canal pessoal.",
+            "body": "responder por telefone e encerrar os outros canais sem conciliação.",
             "is_correct": false
           },
           {
@@ -978,19 +978,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar os três contatos.",
+            "body": "manter três solicitações paralelas e conferir somente no encerramento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar os registros.",
+            "body": "apagar o registro telefônico e usar a data do último formulário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar três processos automaticamente sem verificar.",
+            "body": "abrir três processos distintos para preservar todos os contatos.",
             "is_correct": false
           }
         ],
@@ -1023,25 +1023,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "responder com a planilha sem anexos.",
+            "body": "responder ao remetente solicitando justificativa e anexar a planilha.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "encaminhar a colegas para testar.",
+            "body": "enviar a planilha apenas à equipe interna indicada no e-mail suspeito.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "desativar controles de segurança.",
+            "body": "confirmar o nome exibido como chefia e cumprir a ordem rapidamente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "enviar para evitar atraso.",
+            "body": "compartilhar uma parte dos dados para confirmar a identidade do remetente.",
             "is_correct": false
           }
         ],
@@ -1068,7 +1068,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar documento em nome da chefia sem autorização.",
+            "body": "redigir confirmação em nome da chefia sem ciência ou autorização.",
             "is_correct": false
           },
           {
@@ -1080,19 +1080,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "publicar a ligação.",
+            "body": "executar imediatamente e registrar apenas o resultado após a decisão.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar a chefia.",
+            "body": "aguardar a formalização sem informar a demanda ou o prazo à chefia.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "executar e apagar qualquer registro.",
+            "body": "usar mensagem pessoal como única prova da decisão administrativa.",
             "is_correct": false
           }
         ],
@@ -1125,25 +1125,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "redução garantida de contatos.",
+            "body": "redução de contatos porque a decisão de mérito já foi comunicada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminação de dúvidas.",
+            "body": "eliminação de dúvidas pelo registro escrito, mesmo incompleto.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "nenhum efeito.",
+            "body": "ausência de efeito se a unidade puder responder depois por telefone.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "invalidação automática do processo.",
+            "body": "invalidação automática da decisão administrativa comunicada.",
             "is_correct": false
           }
         ],
@@ -1221,13 +1221,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar três solicitações independentes.",
+            "body": "abrir solicitações distintas para cada canal e reuni-las ao final.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar somente conta pessoal.",
+            "body": "registrar a confirmação apenas no telefone usado pelo servidor.",
             "is_correct": false
           },
           {
@@ -1239,13 +1239,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "usar cada canal sem qualquer registro.",
+            "body": "responder ao e-mail original sem anotar a informação confirmada.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar o e-mail após a ligação.",
+            "body": "considerar a ligação suficiente e encerrar a demanda sem resposta formal.",
             "is_correct": false
           }
         ],
