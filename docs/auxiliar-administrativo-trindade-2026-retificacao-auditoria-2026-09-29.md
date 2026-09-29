@@ -520,3 +520,17 @@ Os 17 itens foram lidos; alternativas 001–015 e 017 revistas, 016 de assertiva
 | Cinco opções distintas e uma correta | 17/17 | 17/17 |
 
 CP 480 + DA-01–13 266 somam **746 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Revisão jurídica independente e triagem global ainda necessárias.
+
+## Revisão completa de alternativas — AUX-DA-14 (Tribunais de Contas)
+
+Os 14 itens foram lidos; alternativas 001–012 e 014 revistas, 013 de assertivas preservado. Arts. 31 e 70–75 da Constituição compilada, inclusive a EC 139/2026, foram conferidos. Posições dos gabaritos mantidas. A sobreposição com DA-04 em controle externo e contas municipais deve ser examinada na triagem semântica.
+
+| Métrica DA-14 | Antes | Depois |
+|---|---:|---:|
+| Questões | 14 | 14 |
+| Razão média de comprimento | 3,196 | 1,139 |
+| Razão >1,25 | 13 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 14/14 | 14/14 |
+
+CP 480 + DA-01–14 280 somam **760 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
