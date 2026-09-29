@@ -245,3 +245,7 @@ Hardware e software (10/10): alternativas 002, 004–007, 009 e 010 revistas; de
 ### Revisão AUX-INF-05 — 29/09/2026
 
 Correio eletrônico (10/10): alternativas 001–003, 005, 006 e 008–010 revistas; 004/007 preservadas. Outlook e protocolos conferidos em fontes Microsoft. Razão média 1,653 → 1,048; >1,25: 8 → 0; <0,80: 0; estrutura 10/10. CP 480 + DA 300 + INF-01–05 54 = 834 itens revisados por tópico, todos PENDENTE, gate 0/1.000. O item 009 foi depois reautorado para o risco de Responder a Todos por destinatário em Cco; explicação atualizada. Triagem global ainda pendente. Próximo INF-06. Sem ações em produção.
+
+### Revisão AUX-INF-06 — 29/09/2026
+
+Planilhas eletrônicas (18/18): alternativas 004–007, 009, 011, 014 e 017 revistas; demais preservadas. Fórmulas e recursos conferidos no suporte Microsoft. Razão média 1,323 → 1,049; >1,25: 8 → 1 (003, diferença inevitável entre tokens curtos `$A$1` e referências relativas/mistas); <0,80: 1 → 0; estrutura 18/18. CP 480 + DA 300 + INF-01–06 72 = 852 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-07. Sem ações em produção.
