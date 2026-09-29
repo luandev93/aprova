@@ -199,3 +199,17 @@ Os 20 itens foram lidos. Os itens 003, 006, 009, 012 e 017 foram reautorados par
 | Cinco opções distintas e uma correta | 20/20 | 20/20 |
 
 CP-01–11 somam **276 itens revisados por tópico**, todos PENDENTE. Reexecutar comparação lexical global após os itens reautorados e submeter a revisão independente de unicidade, dificuldade e fundamento. Gate global 0/1.000; nenhuma ação de produção.
+
+## Revisão completa de alternativas — AUX-CP-12 (Agendas e reuniões)
+
+Os 20 itens foram lidos. Alternativas 001–018 foram reescritas; 019 foi reautorado para resolver divergência entre ata e planilha, evitando repetir a operação de registrar decisões, responsáveis e prazos já cobrada em 011; 020 de assertivas foi preservado. Posições dos gabaritos mantidas.
+
+| Métrica CP-12 | Antes | Depois |
+|---|---:|---:|
+| Questões | 20 | 20 |
+| Razão média de comprimento | 2,757 | 1,119 |
+| Razão >1,25 | 19 | 0 |
+| Razão >1,50 | 19 | 0 |
+| Cinco opções distintas e uma correta | 20/20 | 20/20 |
+
+CP-01–12 somam **296 itens revisados por tópico**, ainda PENDENTE. A revisão independente e a comparação semântica global continuam necessárias; gate 0/1.000.
