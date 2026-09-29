@@ -625,31 +625,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar a primeira data.",
+            "body": "adotar a data que aparece primeiro no documento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "tratar a divergência antes de executar qualquer ação dependente do prazo.",
+            "body": "resolver a divergência antes de atuar com base no prazo.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar a segunda data.",
+            "body": "adotar a última data por supor correção posterior.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "calcular média entre as datas.",
+            "body": "usar a média entre as datas para não prejudicar o setor.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar porque ambas estão no documento.",
+            "body": "considerar ambas válidas até confirmação externa.",
             "is_correct": false
           }
         ],
@@ -674,31 +674,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar a versão assinada silenciosamente.",
+            "body": "editar o documento assinado para igualar a minuta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escolher o menor.",
+            "body": "executar pelo menor valor enquanto se apura.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "identificar qual documento é a versão válida/emitida e verificar se a diferença está autorizada.",
+            "body": "identificar a versão válida e verificar autorização da diferença.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar a minuta por ser mais antiga.",
+            "body": "usar a minuta por conter a primeira aprovação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "somar os valores.",
+            "body": "somar valores para abranger as duas versões.",
             "is_correct": false
           }
         ],
@@ -723,31 +723,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "olhar qualquer registro sem critério.",
+            "body": "selecionar registros convenientes em qualquer quantidade.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar a amostra após ver o resultado.",
+            "body": "trocar a amostra quando aparecer erro na primeira coleta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "dispensar toda conferência.",
+            "body": "dispensar conferência dos itens que ficaram fora.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "escolher apenas registros perfeitos.",
+            "body": "escolher apenas registros com documentos completos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "aplicar o método e tamanho de amostra definidos, registrando os resultados conforme o controle.",
+            "body": "aplicar método de amostra previsto e registrar resultados.",
             "is_correct": true
           }
         ],
@@ -772,31 +772,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "a fonte oficial ou documento válido definido pelo procedimento.",
+            "body": "fonte oficial ou documento válido definido pelo fluxo.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registro de terceiro não relacionado.",
+            "body": "registro de outro titular com nome semelhante.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "comentário informal de colega.",
+            "body": "comentário de colega que conhece o cadastro.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "mensagem sem identificação.",
+            "body": "mensagem sem identificação formal da origem.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "memória do servidor.",
+            "body": "lembrança do servidor que fez o atendimento.",
             "is_correct": false
           }
         ],
@@ -870,31 +870,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o período é irrelevante.",
+            "body": "usar o relatório porque os cálculos internos estão corretos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "os dados podem ser usados sem ressalva.",
+            "body": "usar com ressalva, sem refazer o recorte solicitado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "está correto porque os cálculos fecham.",
+            "body": "considerar o período irrelevante para o total final.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "basta mudar o título.",
+            "body": "trocar apenas o título pelo período pedido.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o relatório não atende ao recorte solicitado, apesar de os cálculos internos estarem corretos.",
+            "body": "refazer o recorte: cálculo correto não atende ao período.",
             "is_correct": true
           }
         ],
@@ -919,31 +919,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "considerar autêntico pela formatação.",
+            "body": "aceitar a aparência regular como prova de autenticidade.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "não presumir autenticidade apenas pela aparência e verificar pelo procedimento competente.",
+            "body": "não presumir autenticidade e acionar verificação competente.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar impressão como prova suficiente.",
+            "body": "considerar a impressão suficiente quando há assinatura visível.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o código.",
+            "body": "trocar o código pelo número do processo indicado no texto.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar a falha.",
+            "body": "ignorar a falha se os dados conferirem com o cadastro.",
             "is_correct": false
           }
         ],
@@ -968,31 +968,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "a assinatura corrigir o dado.",
+            "body": "assinatura posterior corrigir automaticamente o cadastro.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o erro desaparecer automaticamente.",
+            "body": "o erro desaparecer na próxima atualização periódica.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "somente o relatório ser afetado.",
+            "body": "somente o relatório final sofrer divergência.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "a inconsistência se propagar entre documentos e sistemas, exigindo correção coordenada na origem e nos derivados quando aplicável.",
+            "body": "o erro se propagar, exigindo correção da origem e derivados.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "nenhum, porque os documentos concordam entre si.",
+            "body": "não haver risco porque os documentos reproduzem o mesmo valor.",
             "is_correct": false
           }
         ],
@@ -1066,31 +1066,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "encaminhar como completo.",
+            "body": "encaminhar o documento e corrigir quando houver exigência.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "corrigir tudo por conta própria.",
+            "body": "corrigir nome, anexo e total sem autorização da origem.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar apenas o nome correto.",
+            "body": "usar apenas o nome conferido e manter os outros campos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar o cálculo.",
+            "body": "considerar o erro de cálculo irrelevante até pagamento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar as inconsistências e interromper o uso decisório dos dados afetados até regularização conforme o fluxo.",
+            "body": "registrar inconsistências e suspender uso dos dados afetados.",
             "is_correct": true
           }
         ],
@@ -1164,31 +1164,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "preencher a data e assinar pelo interessado.",
+            "body": "preencher a data e assinar em nome do interessado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escolher o CPF do texto e ignorar o resto.",
+            "body": "usar o CPF do texto e considerar a assinatura dispensável.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar novo requerimento sem vínculo.",
+            "body": "abrir requerimento novo sem relacionar o anterior.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "considerar o texto suficiente.",
+            "body": "aceitar o texto sem conferir a peça anexa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "identificar e registrar cada pendência, confirmar o CPF, corrigir a data pelo responsável e obter a assinatura conforme o procedimento antes de concluir.",
+            "body": "registrar pendências, confirmar CPF e regularizar data e assinatura.",
             "is_correct": true
           }
         ],
