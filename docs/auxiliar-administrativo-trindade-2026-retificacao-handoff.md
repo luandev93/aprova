@@ -261,3 +261,7 @@ Internet e navegadores (10/10): alternativas 001, 002 e 004–010 revistas, 003 
 ### Revisão AUX-INF-09 — 29/09/2026
 
 Segurança da informação (14/14): alternativas 001, 003–008 e 012–014 revistas; demais preservadas. Referências NIST/CISA conferidas. Razão média 1,445 → 1,053; >1,25: 10 → 0; <0,80: 0; estrutura 14/14. CP 480 + DA 300 + INF-01–09 108 = 888 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-10. Sem ações em produção.
+
+### Revisão AUX-INF-10 — 29/09/2026
+
+Windows (18/18): alternativas 001, 002, 006, 008, 010–013 e 016–017 revistas; 017 reautorado para alternar usuário. Suporte Microsoft conferido. Razão média 1,487 → 1,044; >1,25: 10 → 0; <0,80: 0; estrutura 18/18. CP 480 + DA 300 + INF-01–10 126 = 906 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-11. Sem ações em produção.
