@@ -706,7 +706,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ajudar a verificar a confiabilidade e explicar a alteração posteriormente.",
+            "body": "verificar a fonte e justificar a alteração mais tarde.",
             "is_correct": true
           },
           {
@@ -763,7 +763,7 @@
           {
             "position": 2,
             "label": "B",
-            "body": "investigar possível duplicidade e consolidar pelo fluxo, preservando histórico.",
+            "body": "investigar duplicidade e consolidar pelo fluxo com histórico.",
             "is_correct": true
           },
           {
@@ -859,13 +859,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "manter o dado como foi coletado para preservar a origem.",
+            "body": "manter o dado como coletado, ainda que se torne inexato ou desatualizado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "coletar mais campos do que o necessário para evitar lacunas.",
+            "body": "coletar todos os campos disponíveis, mesmo sem relação com a finalidade.",
             "is_correct": false
           },
           {
@@ -877,13 +877,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "manter o dado sem prazo e sem verificar sua relevância.",
+            "body": "manter o dado sem conferir sua relevância para a finalidade do cadastro.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "dispensar correções se o cadastro estiver vinculado a processo.",
+            "body": "dispensar pedidos de correção quando vinculados a processo administrativo.",
             "is_correct": false
           }
         ],
