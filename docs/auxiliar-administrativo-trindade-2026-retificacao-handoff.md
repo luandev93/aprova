@@ -229,3 +229,7 @@ Verificação agregada após DA-15: 15 JSON, 300 itens PENDENTE, razão média 1
 ### Revisão AUX-INF-01 — 29/09/2026
 
 Edição de texto (16/16): alternativas 002, 003, 014–016 revistas; demais preservadas. Recursos Word conferidos no suporte Microsoft. Razão média 1,139 → 1,040; >1,25: 4 → 0; <0,80: 1 → 0; estrutura 16/16. CP 480 + DA 300 + INF-01 16 = 796 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-02. Sem ações em produção.
+
+### Revisão AUX-INF-02 — 29/09/2026
+
+Armazenamento em nuvem (8/8): alternativas 001, 002, 004, 006 e 008 revistas; demais preservadas. OneDrive conferido no suporte Microsoft. Razão média 1,424 → 1,067; >1,25: 5 → 0; <0,80: 0; estrutura 8/8. CP 480 + DA 300 + INF-01/02 24 = 804 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-03. Sem ações em produção.
