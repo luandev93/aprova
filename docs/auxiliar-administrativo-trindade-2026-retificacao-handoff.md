@@ -269,3 +269,7 @@ Windows (18/18): alternativas 001, 002, 006, 008, 010–013 e 016–017 revistas
 ### Revisão AUX-INF-11 — 29/09/2026
 
 Software de apresentação (8/8): alternativas 001, 004–006 revistas; demais preservadas. Suporte PowerPoint conferido. Razão média 1,061 → 1,061; >1,25: 2 → 0; <0,80: 2 → 0; estrutura 8/8. CP 480 + DA 300 + INF-01–11 134 = 914 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-12. Sem ações em produção.
+
+### Revisão AUX-INF-12 — 29/09/2026
+
+Teclas de atalho (12/12): 006–008 e 010–012 reautorados para atalhos diferentes dos já cobrados em INF-10; suporte Microsoft conferido. Razão média 1,081 → 1,043; >1,25: 3 → 0; <0,80: 0; estrutura 12/12. CP 480 + DA 300 + INF-01–12 146 = 926 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-13. Sem ações em produção.
