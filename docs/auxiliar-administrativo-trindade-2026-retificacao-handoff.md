@@ -159,3 +159,7 @@ Localização e disponibilização de documentos (20/20): alternativas 001–018
 ### Revisão AUX-CP-19 — 29/09/2026
 
 Prazos e demandas (26/26): alternativas 001–023 e 025–026 revistas; 024 preservado. Reautorados 003, 008, 014, 018 e 026. Razão média 3,307 → 1,084; >1,25: 25 → 0; <0,80: 0; estrutura 26/26. CP-01–19 somam 454 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo CP-20, último tópico da disciplina nesta primeira passagem. Sem ações em produção.
+
+### Revisão AUX-CP-20 e fechamento da primeira passagem de CP — 29/09/2026
+
+Rotinas de apoio (26/26): alternativas 001–024 e 026 revistas; 025 preservado; 006, 007, 009 e 013 reautorados. Razão média 3,134 → 1,097; >1,25: 25 → 0; <0,80: 0; estrutura 26/26. **CP-01–20 somam 480/480 questões revisadas por tópico.** Nova varredura dos 20 JSON: média 1,054; zero >1,25, zero <0,80, cinco opções distintas e uma correta em todas; 480 PENDENTE, gate global 0/1.000. Próxima prioridade: Direito Administrativo (300 itens, 261 >1,25 na última leitura), seguida de Informática/Português; depois auditoria global de reuso, revisão independente, baseline real e ensaio isolado. Nenhuma migration, importação ou publicação.
