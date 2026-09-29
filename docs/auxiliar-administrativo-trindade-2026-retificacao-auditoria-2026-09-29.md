@@ -101,3 +101,17 @@ Os 22 itens foram lidos, com alternativas 001–021 reescritas. O item 022 de as
 | Cinco opções distintas e uma correta | 22/22 | 22/22 |
 
 CP-01–04 somam **110 itens revisados por tópico**. Todos permanecem PENDENTE; faltam revisão independente, auditoria semântica contra produção e ensaio isolado.
+
+## Revisão completa de alternativas — AUX-CP-05 (Arquivamento físico e digital)
+
+As 30 questões foram lidas e tiveram alternativas reescritas, com posição do gabarito preservada. A revisão trabalhou classificação, metadados, versões, empréstimo, preservação, acesso e destinação. A distinção entre digitalização e eliminação do original foi conferida com orientações institucionais de arquivo; os itens 008 e 024 exigem procedimento de avaliação e destinação aplicável.
+
+| Métrica CP-05 | Antes | Depois |
+|---|---:|---:|
+| Questões | 30 | 30 |
+| Razão média de comprimento | 2,235 | 1,033 |
+| Razão >1,25 | 28 | 0 |
+| Razão >1,50 | 26 | 0 |
+| Cinco opções distintas e uma correta | 30/30 | 30/30 |
+
+CP-01–05 somam **140 itens revisados por tópico**. Todos permanecem PENDENTE: equilíbrio de comprimento e integridade estrutural não certificam plausibilidade, unicidade semântica ou aderência normativa. Gate global 0/1.000; baseline real e ensaio isolado pendentes.
