@@ -45,3 +45,17 @@ Na amostra lida de 18 questões (três primeiras de cada um dos três primeiros 
 - CR-003 passou de identificação isolada de `às 8 horas` para comparação entre `de 8h a 12h` e `das 8h às 12h`; CR-009 agora exige distinguir `à norma` e `a esta norma`. Ambos conservam a posição original do gabarito.
 - ORT-022 deixou de repetir o trio `sessão/seção/cessão` presente em outro curso; agora aplica `censo/senso` em contexto administrativo, mantendo a posição do gabarito. Os distratores foram revisados para remover erro ortográfico caricatural.
 - Última triagem lexical dos 1.200 tópicos contra 8.869 itens versionados: **0 colisões normalizadas; 127 pares >=0,55 em 35 itens**. Alertas por comando genérico ainda necessitam decisão editorial registrada. Nenhum item promovido a VALIDADA.
+
+## Revisão completa de alternativas — AUX-CP-01 (Atendimento ao público)
+
+As 30 questões do tópico foram lidas. Vinte e oito conjuntos de alternativas foram reescritos ao longo dos lotes de retificação (os itens 027 e 030 já tinham proporção aceitável ou foram tratados antes); o objetivo foi retirar erros caricaturais e aproximar a informação contida nos distratores daquela contida na correta, preservando a posição do gabarito e os fundamentos. A Lei 13.460/2017, especialmente atendimento, prioridades, linguagem e Carta de Serviços, foi reconferida em fonte primária. Correções de posição em 008/009 foram feitas imediatamente antes de fechar o lote.
+
+| Métrica CP-01 | Antes da revisão | Depois |
+|---|---:|---:|
+| Questões | 30 | 30 |
+| Razão média de comprimento correta / média das erradas | 1,968 | 1,039 |
+| Razão >1,25 | 28 | 0 |
+| Razão >1,50 | 26 | 0 |
+| Estrutura (cinco opções distintas / uma correta) | 30/30 | 30/30 |
+
+Essas métricas não substituem revisão independente de plausibilidade, dificuldade e unicidade da resposta. `review_status` continua PENDENTE para as 30 questões; gate global permanece 0/1.000. Nenhuma escrita em produção.
