@@ -215,3 +215,7 @@ Responsabilidade civil do Estado (18/18): alternativas 001–015 e 017–018 rev
 ### Revisão AUX-DA-13 — 29/09/2026
 
 Sanções e processo sancionador (17/17): alternativas 001–015 e 017 revistas, 016 preservado; Lei 14.133/2021 arts. 156–158 conferida. Razão média 2,804 → 1,105; >1,25: 16 → 0; <0,80: 0; estrutura 17/17. CP 480 + DA-01–13 266 = 746 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-14. Sem ações em produção.
+
+### Revisão AUX-DA-14 — 29/09/2026
+
+Tribunais de Contas (14/14): alternativas 001–012 e 014 revistas, 013 preservado; CF arts. 31 e 70–75, EC 139/2026, conferidos. Razão média 3,196 → 1,139; >1,25: 13 → 0; <0,80: 0; estrutura 14/14. CP 480 + DA-01–14 280 = 760 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Verificar sobreposição com DA-04. Próximo DA-15, último da disciplina. Sem ações em produção.
