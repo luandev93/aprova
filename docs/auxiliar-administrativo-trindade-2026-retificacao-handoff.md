@@ -95,3 +95,7 @@ Protocolo e tramitação (30/30): alternativas reescritas em 28 itens; 013 já h
 ### Revisão AUX-CP-04 — 29/09/2026
 
 Formulários e requerimentos (22/22): alternativas 001–021 reescritas; 022 de assertivas preservada. Razão média 2,490 → 1,011; itens >1,25: 21 → 0. CP-01–04 agora somam 110 questões revisadas por tópico, todas PENDENTE. Próximo lote: AUX-CP-05; gate global 0/1.000; nenhuma operação em produção.
+
+### Revisão AUX-CP-05 — 29/09/2026
+
+Arquivamento físico e digital (30/30): alternativas reescritas com foco em classificação, recuperação, controle de acesso, preservação e destinação. Razão média 2,235 → 1,033; itens >1,25: 28 → 0. CP-01–05 somam 140 questões revisadas por tópico. Todos os itens seguem PENDENTE, gate global 0/1.000. Próximo tópico: AUX-CP-06; sem migration, importação ou publicação.
