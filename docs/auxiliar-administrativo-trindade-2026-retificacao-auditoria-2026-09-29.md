@@ -578,3 +578,17 @@ Os oito itens foram lidos; alternativas 001, 002, 004, 006 e 008 revistas; demai
 | Cinco opções distintas e uma correta | 8/8 | 8/8 |
 
 CP 480 + DA 300 + INF-01/02 24 = **804 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+## Primeira revisão de Informática — AUX-INF-03 (Backup)
+
+Os dez itens foram lidos; alternativas 001, 002, 005, 006, 009 e 010 revistas; demais preservadas. Cadeias de restauração full/incremental/diferencial conferidas na documentação Microsoft, e cópia isolada e teste de restauração em orientação CISA. Posições dos gabaritos mantidas.
+
+| Métrica INF-03 | Antes | Depois |
+|---|---:|---:|
+| Questões | 10 | 10 |
+| Razão média de comprimento | 1,406 | 1,124 |
+| Razão >1,25 | 6 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 10/10 | 10/10 |
+
+CP 480 + DA 300 + INF-01–03 34 = **814 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
