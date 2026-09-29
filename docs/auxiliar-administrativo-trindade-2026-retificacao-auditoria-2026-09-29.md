@@ -310,3 +310,17 @@ Os 20 itens foram lidos. Alternativas 001–018 e 020 foram revistas; 019 de ass
 | Cinco opções distintas e uma correta | 20/20 | 20/20 |
 
 CP-01–18 somam **428 itens revisados por tópico**, todos PENDENTE. O equilíbrio de comprimento e a estrutura não certificam validade semântica ou autorização de acesso em situações reais. Gate 0/1.000.
+
+## Revisão completa de alternativas — AUX-CP-19 (Prazos e demandas)
+
+Os 26 itens foram lidos. Alternativas 001–023 e 025–026 foram revistas; 024 de assertivas preservado. Os itens 003, 008, 014, 018 e 026 foram reautorados para cobrar etapa pendente após resposta técnica, transição de dependência externa para validação interna, conciliação de prioridade legal com vencimento, numerador de taxa de conclusão e sequência A–B com capacidade concorrente. Posições dos gabaritos mantidas.
+
+| Métrica CP-19 | Antes | Depois |
+|---|---:|---:|
+| Questões | 26 | 26 |
+| Razão média de comprimento | 3,307 | 1,084 |
+| Razão >1,25 | 25 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 26/26 | 26/26 |
+
+CP-01–19 somam **454 itens revisados por tópico**, todos PENDENTE. Gate 0/1.000; revisão semântica independente e triagem global de reuso ainda abertas.
