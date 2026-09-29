@@ -298,40 +298,40 @@
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
         "style": "data",
-        "statement": "Registrar a data de recebimento ajuda a:",
+        "statement": "Duas solicitações chegaram no mesmo dia, uma pela manhã e outra à tarde, mas a primeira só foi registrada no sistema no dia seguinte. Para apurar a ordem real de recebimento, deve-se:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "acompanhar prazo e ordem de tratamento a partir do recebimento.",
+            "body": "conferir a evidência de entrada de cada canal antes de ordenar.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "fixar automaticamente o mérito na data da entrada.",
+            "body": "usar apenas o horário de criação no sistema para ambas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir critérios de prioridade pelo horário de chegada.",
+            "body": "dar prioridade à solicitação registrada primeiro.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "dispensar identificação do responsável pela movimentação.",
+            "body": "considerar iguais as duas entradas por terem o mesmo dia.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "considerar a data como número suficiente de protocolo.",
+            "body": "alterar o registro mais antigo para coincidir com o sistema.",
             "is_correct": false
           }
         ],
-        "explanation": "Data é marco para acompanhamento.",
+        "explanation": "O momento do recebimento e o do lançamento podem ser distintos; a ordem deve considerar evidências da entrada real.",
         "topic_tags": [
           "Recebimento, registro e encaminhamento de solicitações internas e externas"
         ],
@@ -451,40 +451,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "duplicidade",
-        "statement": "O mesmo pedido chega por formulário e e-mail no mesmo dia. Antes de gerar dois registros, o servidor deve:",
+        "statement": "Um pedido chega por formulário e o e-mail posterior traz o mesmo identificador, mas inclui o anexo que faltava. Antes de abrir outro protocolo, deve-se:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "distribuir e-mail e formulário a unidades diferentes.",
+            "body": "encaminhar o e-mail como nova demanda sem comparar anexos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar dois protocolos e conciliá-los no encerramento.",
+            "body": "criar segundo processo porque o conjunto de peças mudou.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar os dois contatos e pedir nova apresentação.",
+            "body": "descartar o formulário e usar apenas o e-mail mais completo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "verificar identidade da demanda e tratar duplicidade pelo fluxo.",
+            "body": "vincular o complemento ao pedido existente pelo procedimento.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o assunto de um canal para separar registros.",
+            "body": "alterar o assunto do e-mail para gerar outra solicitação.",
             "is_correct": false
           }
         ],
-        "explanation": "Múltiplos canais podem gerar registros redundantes.",
+        "explanation": "O e-mail pode complementar o mesmo pedido; é preciso vincular o anexo ao registro correspondente, conforme o fluxo.",
         "topic_tags": [
           "Recebimento, registro e encaminhamento de solicitações internas e externas"
         ],
@@ -553,40 +553,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "status",
-        "statement": "Uma solicitação foi encaminhada ao setor responsável. O registro deve:",
+        "statement": "A origem registrou a remessa ao setor competente, mas o destino ainda não confirmou o recebimento. Qual status é mais fiel ao controle?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "apagar a data inicial após a remessa à unidade.",
+            "body": "apagar a data de remessa até a confirmação do destino.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "manter o status de aguardando recebimento na origem.",
+            "body": "marcar como recebido no destino com base apenas na saída.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar remessa e status correspondente no controle.",
+            "body": "indicar remessa pendente de recebimento, conforme o sistema.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "marcar concluído após confirmação de envio.",
+            "body": "marcar como concluída por ter deixado a origem.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "retirar o protocolo da fila sem deixar histórico.",
+            "body": "retirar o protocolo da fila e aguardar ligação do destino.",
             "is_correct": false
           }
         ],
-        "explanation": "Status deve acompanhar a tramitação real.",
+        "explanation": "Registro de saída e confirmação de recebimento são eventos distintos; o status não deve presumir o segundo.",
         "topic_tags": [
           "Recebimento, registro e encaminhamento de solicitações internas e externas"
         ],
@@ -604,40 +604,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "retorno ao solicitante",
-        "statement": "O pedido ainda depende de análise. Ao responder consulta, o auxiliar deve:",
+        "statement": "O cidadão apresenta comprovante de protocolo e pede previsão de conclusão, mas o sistema mostra somente “em análise”, sem prazo disponível. A resposta deve:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "repassar detalhes de documento restrito para explicar a demora.",
+            "body": "revelar documentos internos para justificar a ausência de prazo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "informar resultado provável como se fosse decisão.",
+            "body": "inferir uma data a partir da média de outros pedidos.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "encerrar o protocolo durante a análise sem resposta.",
+            "body": "encerrar o protocolo para evitar cobrança reiterada.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "indicar data exata de conclusão sem previsão oficial.",
+            "body": "informar que a conclusão ocorrerá em prazo certo estimado.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "informar status confirmado e canal ou prazo disponível.",
+            "body": "comunicar o status verificado e o canal de acompanhamento.",
             "is_correct": true
           }
         ],
-        "explanation": "Comunicação deve refletir a situação real.",
+        "explanation": "Sem prazo confirmado, o servidor informa o status verificável e como acompanhar, sem criar promessa.",
         "topic_tags": [
           "Recebimento, registro e encaminhamento de solicitações internas e externas"
         ],
@@ -655,40 +655,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "solicitação urgente",
-        "statement": "Uma demanda é classificada como urgente segundo critério institucional. O tratamento correto é:",
+        "statement": "Dois pedidos pedem urgência, mas apenas um contém fundamento de prioridade previsto no procedimento. O setor deve:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "aplicar a prioridade prevista sem perder registro e histórico.",
+            "body": "verificar o critério e aplicar a prioridade cabível com registro.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "antecipar a data de entrada para aparecer antes na fila.",
+            "body": "antecipar a data do outro para igualar as solicitações.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "retirar pedidos anteriores do sistema até concluir o urgente.",
+            "body": "suspender os demais pedidos até concluir ambos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "dispensar registro de remessa entre unidades por urgência.",
+            "body": "tratar como prioritário todo pedido que declare urgência.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar canal pessoal para acelerar comunicação interna.",
+            "body": "remeter ambos a canal pessoal para comparação informal.",
             "is_correct": false
           }
         ],
-        "explanation": "Urgência altera prioridade, não elimina controles.",
+        "explanation": "A prioridade decorre de critério aplicável, não apenas do uso da palavra urgência; o controle deve registrar a decisão.",
         "topic_tags": [
           "Recebimento, registro e encaminhamento de solicitações internas e externas"
         ],
@@ -1012,40 +1012,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "indicador de atendimento",
-        "statement": "Um setor mede tempo entre recebimento e primeiro encaminhamento. Se registros de data forem incompletos, o indicador:",
+        "statement": "O setor quer medir o tempo entre recebimento e primeiro encaminhamento, mas várias solicitações só têm data de abertura no sistema, posterior ao recebimento. Antes de publicar o indicador, deve-se:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "permanece exato se o número de pedidos está correto.",
+            "body": "usar a abertura como recebimento sem ressalva para todos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "fica pouco confiável e pode distorcer a avaliação do fluxo.",
+            "body": "reconstituir a entrada quando possível e explicitar a limitação dos dados.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "torna prazo irrelevante apenas nos pedidos incompletos.",
+            "body": "desconsiderar prazo e informar apenas número total de pedidos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "pode ser substituído por contagem de pedidos sem datas.",
+            "body": "preencher datas antigas com a média dos registros completos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "melhora se houver menos lançamentos no período.",
+            "body": "excluir casos atrasados para estabilizar o indicador.",
             "is_correct": false
           }
         ],
-        "explanation": "Indicadores dependem da qualidade dos registros.",
+        "explanation": "O marco inicial incompleto ou tardio compromete a medida; a base deve ser conferida e a limitação declarada.",
         "topic_tags": [
           "Recebimento, registro e encaminhamento de solicitações internas e externas"
         ],
