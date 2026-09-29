@@ -147,3 +147,7 @@ Solicitações internas e externas (22/22): alternativas 001–020 e 022 revista
 ### Revisão AUX-CP-16 — 29/09/2026
 
 Conferência de dados (24/24): alternativas 001–020 e 022–024 revistas; 021 preservado; 009, 017 e 023 reautorados para afastar reuso. Razão média 2,948 → 1,068; >1,25: 23 → 0; <0,80: 0; estrutura 24/24. CP-01–16 somam 384 questões revisadas por tópico, todas PENDENTE, gate 0/1.000. Próximo tópico CP-17. Sem ações em produção.
+
+### Revisão AUX-CP-17 — 29/09/2026
+
+Relatórios e levantamentos (24/24): alternativas 001–021, 023 e 024 revistas; 022 preservado; 014, 020, 021 e 023 reautorados. Razão média 2,685 → 1,059; >1,25: 23 → 0; <0,80: 0; estrutura 24/24. CP-01–17 somam 408 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo tópico CP-18. Sem ações em produção.
