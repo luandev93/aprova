@@ -408,3 +408,17 @@ Os 20 itens foram lidos; alternativas 001–019 revistas, 020 de assertivas pres
 | Cinco opções distintas e uma correta | 20/20 | 20/20 |
 
 CP 480 + DA-01–05 95 somam **575 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Revisão jurídica independente, unicidade e triagem semântica global ainda necessárias.
+
+## Revisão completa de alternativas — AUX-DA-06 (Improbidade administrativa)
+
+Os 20 itens foram lidos; alternativas 001–019 revistas, 020 de assertivas preservado. Os arts. 1º–3º, 8º–12 da Lei 8.429/1992 atualizada foram confrontados com o texto oficial, em especial dolo, tipificação, dano efetivo e responsabilidade de terceiros. Posições dos gabaritos mantidas.
+
+| Métrica DA-06 | Antes | Depois |
+|---|---:|---:|
+| Questões | 20 | 20 |
+| Razão média de comprimento | 2,780 | 1,143 |
+| Razão >1,25 | 19 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 20/20 | 20/20 |
+
+CP 480 + DA-01–06 115 somam **595 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Ainda faltam revisão jurídica independente, unicidade, triagem semântica global e baseline real.
