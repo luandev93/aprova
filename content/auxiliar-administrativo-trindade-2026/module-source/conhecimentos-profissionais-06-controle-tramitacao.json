@@ -443,31 +443,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar o setor de origem para B sem examinar as remessas.",
+            "body": "substituir a localização A por B sem verificar o histórico de remessas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "verificar a movimentação real e corrigir o controle conforme o procedimento, preservando histórico.",
+            "body": "conciliar a localização real e o sistema, preservando o histórico.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "considerar A como localização válida até a próxima remessa formal.",
+            "body": "manter a localização A no sistema e solicitar retorno físico a A.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "considerar B como destino definitivo sem conciliar o registro.",
+            "body": "considerar a localização B como definitiva sem apurar a divergência.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "abrir outro processo para B e manter o original em A.",
+            "body": "abrir novo processo para B e manter o original registrado em A.",
             "is_correct": false
           }
         ],
@@ -893,31 +893,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "processo com status atualizado após remessa documentada.",
+            "body": "status atualizado após remessa documentada entre as duas unidades.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "pendência registrada com unidade responsável e prazo.",
+            "body": "pendência registrada com unidade responsável e prazo de retorno.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "processo com histórico completo, ainda em análise.",
+            "body": "processo com histórico completo, ainda que não tenha sido concluído.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "prazo vencido sinalizado para acompanhamento.",
+            "body": "prazo vencido sinalizado para acompanhamento pela unidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "processo entregue ao setor seguinte sem qualquer registro da movimentação.",
+            "body": "entrega ao setor seguinte sem registro da movimentação.",
             "is_correct": true
           }
         ],
@@ -993,19 +993,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "relato da unidade inicial sobre a primeira remessa.",
+            "body": "relato verbal da unidade inicial acerca da primeira remessa.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "nome do arquivo encaminhado na segunda etapa.",
+            "body": "nome do arquivo encaminhado ao último setor envolvido.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "histórico de movimentações com datas, unidades e eventos/responsáveis registrados.",
+            "body": "histórico com datas, unidades e responsáveis pelas movimentações.",
             "is_correct": true
           },
           {
@@ -1017,7 +1017,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "relação de anexos existentes em cada um dos setores.",
+            "body": "relação dos anexos disponíveis em cada setor envolvido.",
             "is_correct": false
           }
         ],
@@ -1143,31 +1143,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "informar a conclusão ao usuário e aguardar eventual contestação.",
+            "body": "informar conclusão ao usuário e aguardar eventual contestação formal.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "abrir novo processo para continuar a análise da mesma demanda.",
+            "body": "abrir novo processo para prosseguir na análise da mesma demanda.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "preservar o status de concluído e corrigir apenas o indicador.",
+            "body": "manter concluído e corrigir apenas a estatística de desempenho.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "corrigir o status conforme permissões e procedimento, registrando o ajuste quando aplicável.",
+            "body": "corrigir o status pelo procedimento e registrar o ajuste.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar a análise pendente sem alterar a situação incorreta.",
+            "body": "registrar a análise pendente sem alterar a situação exibida.",
             "is_correct": false
           }
         ],
@@ -1293,31 +1293,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar a unidade responsável no cadastro sem registrar a remessa efetiva.",
+            "body": "alterar a unidade no cadastro sem registrar a remessa efetiva e a data.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "solicitar o documento externo e manter o processo na unidade errada.",
+            "body": "solicitar o documento faltante e manter o processo na unidade errada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "devolver à origem e encerrar o acompanhamento do prazo corrente.",
+            "body": "devolver o processo à origem e encerrar o controle do prazo corrente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "registrar o redirecionamento ao setor competente e acionar/documentar a dependência necessária, acompanhando o prazo.",
+            "body": "registrar redirecionamento, dependência e prazo de acompanhamento.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "abrir outro processo para o setor competente e desvincular o original.",
+            "body": "abrir outro processo no setor competente, desvinculando o original.",
             "is_correct": false
           }
         ],
