@@ -233,3 +233,7 @@ Edição de texto (16/16): alternativas 002, 003, 014–016 revistas; demais pre
 ### Revisão AUX-INF-02 — 29/09/2026
 
 Armazenamento em nuvem (8/8): alternativas 001, 002, 004, 006 e 008 revistas; demais preservadas. OneDrive conferido no suporte Microsoft. Razão média 1,424 → 1,067; >1,25: 5 → 0; <0,80: 0; estrutura 8/8. CP 480 + DA 300 + INF-01/02 24 = 804 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-03. Sem ações em produção.
+
+### Revisão AUX-INF-03 — 29/09/2026
+
+Backup (10/10): alternativas 001, 002, 005, 006, 009 e 010 revistas; demais preservadas. Referências Microsoft/CISA conferidas. Razão média 1,406 → 1,124; >1,25: 6 → 0; <0,80: 0; estrutura 10/10. CP 480 + DA 300 + INF-01–03 34 = 814 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-04. Sem ações em produção.
