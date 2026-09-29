@@ -48,31 +48,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar apenas a memória.",
+            "body": "usar a informação da última consulta sem verificar atualização.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o cadastro antes de consultar.",
+            "body": "atualizar o cadastro antes de identificar o processo consultado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "informar uma etapa provável.",
+            "body": "informar a fase mais provável com base em pedidos semelhantes.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "consultar registro de outro interessado.",
+            "body": "consultar o registro de nome parecido sem conferir o identificador.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "consultar o registro correspondente e confirmar as informações disponíveis no sistema.",
+            "body": "consultar o processo correspondente e confirmar os dados disponíveis.",
             "is_correct": true
           }
         ],
@@ -99,31 +99,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar a quantidade efetivamente conferida e documentada.",
+            "body": "registrar a quantidade conferida e documentada.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "lançar quantidade contratada mesmo que a entrega seja menor.",
+            "body": "lançar a quantidade prevista no pedido, mesmo com entrega parcial.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "copiar valor de entrada anterior.",
+            "body": "repetir a quantidade recebida no último fornecimento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar quantidade estimada.",
+            "body": "usar a quantidade declarada sem conferência física.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "arredondar sem regra.",
+            "body": "arredondar a quantidade para fechar a ordem de compra.",
             "is_correct": false
           }
         ],
@@ -145,40 +145,40 @@
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
         "style": "campo obrigatório",
-        "statement": "Se um campo obrigatório não possui informação válida, o auxiliar deve:",
+        "statement": "Um formulário rejeita o envio e destaca três campos. Dois estão corretos, mas a data foi digitada em formato não aceito. Qual ação resolve o erro sem alterar o conteúdo informado?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "alterar a regra do sistema.",
+            "body": "desabilitar a validação do formulário e tentar novamente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "tratar a pendência segundo o fluxo, sem inventar dado para concluir o lançamento.",
+            "body": "adequar o formato da data ao padrão indicado e conferir o valor.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "copiar dado de outro registro.",
+            "body": "substituir a data por um valor de outro registro já aceito.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "preencher com “0” sempre.",
+            "body": "preencher os três campos novamente com valores aproximados.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar qualquer data.",
+            "body": "informar a data em campo livre e deixar o obrigatório vazio.",
             "is_correct": false
           }
         ],
-        "explanation": "Validações não devem ser contornadas com informação fictícia.",
+        "explanation": "Uma falha de formato pede adequação ao padrão do sistema, preservando o valor real informado.",
         "topic_tags": [
           "Consulta e lançamento de informações em sistemas administrativos"
         ],
@@ -201,31 +201,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apenas o primeiro nome.",
+            "body": "primeiro nome e setor informado verbalmente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "data de acesso ao sistema.",
+            "body": "horário do último acesso à plataforma.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "cor do formulário.",
+            "body": "unidade de atendimento e assunto mais recente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "nome do computador.",
+            "body": "nome do computador usado para a consulta.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "identificador único ou combinação confiável de dados prevista pelo sistema.",
+            "body": "identificador único ou combinação confiável prevista pelo sistema.",
             "is_correct": true
           }
         ],
@@ -252,31 +252,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar outro registro.",
+            "body": "alterar registro semelhante para comparar resultado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "fechar a tela sem conferir.",
+            "body": "fechar a tela se a mensagem indicar operação em andamento.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "confirmar se o sistema registrou a operação e se os dados ficaram corretos.",
+            "body": "confirmar gravação e correção dos dados no registro salvo.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar o protocolo.",
+            "body": "remover o número do protocolo após salvar a operação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "repetir o lançamento várias vezes.",
+            "body": "repetir o envio para obter confirmação adicional.",
             "is_correct": false
           }
         ],
@@ -298,36 +298,36 @@
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
         "style": "perfil de acesso",
-        "statement": "Um usuário sem permissão para determinado módulo deve:",
+        "statement": "Uma tarefa requer consulta em módulo ao qual o auxiliar não tem acesso, e o prazo termina hoje. Qual encaminhamento preserva o controle de acesso e a continuidade da demanda?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "usar credencial compartilhada.",
+            "body": "usar credencial compartilhada para concluir a consulta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "tentar contornar o controle.",
+            "body": "pedir que o titular deixe a sessão aberta para a consulta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "solicitar acesso pelo procedimento institucional ou encaminhar a tarefa a perfil autorizado.",
+            "body": "solicitar acesso pelo fluxo ou encaminhar a perfil autorizado, informando o prazo.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "pedir senha de colega.",
+            "body": "usar a senha de colega e registrar depois a consulta.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "manter sessão de outro usuário aberta.",
+            "body": "solicitar impressão da tela a um usuário sem verificar sua função.",
             "is_correct": false
           }
         ],
@@ -354,31 +354,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar o registro diretamente no banco.",
+            "body": "editar diretamente a tabela para trocar o valor gravado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar porque já foi salvo.",
+            "body": "manter 150 e ajustar a próxima entrada para compensar.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar outro lançamento contrário sem referência.",
+            "body": "lançar -135 sem relacionar à entrada original.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o documento físico para combinar.",
+            "body": "trocar o valor do documento conferido para 150.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "corrigir pelo mecanismo autorizado, preservando histórico quando o sistema exigir.",
+            "body": "corrigir pelo mecanismo autorizado e preservar o histórico exigido.",
             "is_correct": true
           }
         ],
@@ -405,31 +405,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "combinar os filtros correspondentes e validar o resultado antes de agir.",
+            "body": "combinar período, unidade e situação e conferir os resultados.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar apenas ordenação pelo nome.",
+            "body": "ordenar por nome e verificar manualmente todas as demandas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar os registros para ficarem visíveis.",
+            "body": "mudar temporariamente a situação para destacar os vencidos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "consultar aleatoriamente.",
+            "body": "usar apenas o período, sem conferir unidade ou situação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "exportar tudo sem critério.",
+            "body": "exportar a base inteira e filtrar por cor de linha.",
             "is_correct": false
           }
         ],
@@ -451,36 +451,36 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "lançamento duplicado",
-        "statement": "O usuário clica duas vezes e o sistema aparenta ter criado dois registros. Antes de excluir um deles, deve:",
+        "statement": "Um sistema indica duas solicitações com mesmo interessado, assunto e data, mas uma contém anexo adicional. Antes de excluir uma delas, deve-se:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "alterar um valor para diferenciá-los.",
+            "body": "alterar o assunto de uma delas para distinguir as duas solicitações.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "verificar identificadores, data/hora e conteúdo para confirmar duplicidade e seguir o procedimento de correção.",
+            "body": "verificar identificadores, anexos e eventos para decidir o tratamento formal.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar o segundo automaticamente.",
+            "body": "eliminar a mais recente e transferir seu anexo para a anterior.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "manter ambos sem análise.",
+            "body": "manter ambas como demandas independentes sem examinar vínculo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar o primeiro automaticamente.",
+            "body": "excluir a mais antiga por apresentar menos documentos.",
             "is_correct": false
           }
         ],
@@ -604,40 +604,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "importação de dados",
-        "statement": "Antes de importar planilha com centenas de registros para sistema administrativo, é adequado:",
+        "statement": "Uma planilha para importação contém identificadores repetidos com valores divergentes. Antes da carga, é adequado:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "importar sem teste.",
+            "body": "importar todas as linhas e corrigir as duplicidades no sistema.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "duplicar todas as linhas para segurança.",
+            "body": "manter a última linha de cada identificador sem verificar origem.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "validar formato, campos, amostra e regras de duplicidade antes da carga.",
+            "body": "confrontar as divergências e aplicar a regra de consolidação antes da importação.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "remover cabeçalhos aleatoriamente.",
+            "body": "retirar a coluna identificadora para permitir a importação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "desativar logs.",
+            "body": "desabilitar alertas de duplicidade durante a carga.",
             "is_correct": false
           }
         ],
-        "explanation": "Erros em massa têm grande impacto; validação prévia reduz risco.",
+        "explanation": "Duplicidade com valores divergentes exige verificação da fonte e regra de consolidação antes da carga.",
         "topic_tags": [
           "Consulta e lançamento de informações em sistemas administrativos"
         ],
@@ -859,36 +859,36 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "consulta com resultado vazio",
-        "statement": "Uma busca retorna “nenhum registro”. Qual conclusão é mais prudente?",
+        "statement": "Uma busca por número de processo retorna vazio, embora haja comprovante com esse número. Antes de abrir outro processo, o auxiliar deve:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "deve-se criar novo registro imediatamente.",
+            "body": "abrir novo registro e mencionar o comprovante em observações.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o sistema está necessariamente corrompido.",
+            "body": "considerar o sistema indisponível sem verificar parâmetros de busca.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o usuário forneceu informação falsa.",
+            "body": "solicitar novo comprovante e descartar o anterior.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "o registro certamente nunca existiu.",
+            "body": "afirmar que o processo não existe e encerrar o atendimento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "verificar filtros, grafia, identificador e escopo antes de afirmar que o cadastro não existe.",
+            "body": "rever filtros, unidade e formato do identificador, conferindo o comprovante.",
             "is_correct": true
           }
         ],
