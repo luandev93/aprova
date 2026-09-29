@@ -73,3 +73,17 @@ Foram revisados os 28 itens do tópico e reescritas as alternativas de 001–027
 | Cinco opções distintas e uma correta | 28/28 | 28/28 |
 
 CP-01 e CP-02 somam 58 itens revisados por tópico, todos ainda PENDENTE. A meta global permanece 0/1.000 até auditoria semântica contra produção e revisão final.
+
+## Revisão completa de alternativas — AUX-CP-03 (Protocolo e tramitação)
+
+Os 30 itens foram lidos e as alternativas de 001–012 e 014–027, 029–030 foram reescritas (013 havia sido retificado em lote anterior; 028 é de assertivas). O foco foi aproximar os distratores de erros reais em registro de entrada, remessa, status, histórico e prazos. O item 005 teve a posição da correta reconferida e corrigida durante o lote. Conferência posterior mostrou as 30 corretas nos campos `is_correct` previstos.
+
+| Métrica CP-03 | Antes | Depois |
+|---|---:|---:|
+| Questões | 30 | 30 |
+| Razão média de comprimento | 2,321 | 1,037 |
+| Razão >1,25 | 28 | 0 |
+| Razão >1,50 | 26 | 0 |
+| Cinco opções distintas e uma correta | 30/30 | 30/30 |
+
+Os três tópicos CP-01–03 somam **88 itens revisados**; todos continuam PENDENTE. O equilíbrio de comprimento é apenas um indicador, sem certificação de dificuldade ou de unicidade semântica.
