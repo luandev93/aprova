@@ -296,3 +296,17 @@ Os 24 itens foram lidos. Alternativas 001–021, 023 e 024 foram reescritas; 022
 | Cinco opções distintas e uma correta | 24/24 | 24/24 |
 
 CP-01–17 somam **408 itens revisados por tópico**, todos PENDENTE. É preciso revisar a semântica dos itens reautorados e a eventual sobreposição no acervo versionado. Gate 0/1.000.
+
+## Revisão completa de alternativas — AUX-CP-18 (Localização e disponibilização)
+
+Os 20 itens foram lidos. Alternativas 001–018 e 020 foram revistas; 019 de assertivas preservado. O item 015 foi reautorado para testar contenção imediata de envio restrito à unidade errada, distinguindo-o do caso geral de incidente em CP-15-019. Posições dos gabaritos mantidas.
+
+| Métrica CP-18 | Antes | Depois |
+|---|---:|---:|
+| Questões | 20 | 20 |
+| Razão média de comprimento | 3,392 | 1,070 |
+| Razão >1,25 | 19 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 20/20 | 20/20 |
+
+CP-01–18 somam **428 itens revisados por tópico**, todos PENDENTE. O equilíbrio de comprimento e a estrutura não certificam validade semântica ou autorização de acesso em situações reais. Gate 0/1.000.
