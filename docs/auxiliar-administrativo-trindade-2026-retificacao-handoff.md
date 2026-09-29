@@ -171,3 +171,7 @@ Agentes públicos (18/18): alternativas revistas; item 008 atualizado para EC 13
 ### Revisão AUX-DA-02 — 29/09/2026
 
 Atos administrativos (25/25): alternativas 001–024 reescritas, 025 preservado. Leis 9.784/1999 e 4.717/1965 conferidas em fonte oficial. Razão média 2,110 → 1,088; >1,25: 21 → 0; <0,80: 0; estrutura 25/25. CP 480 + DA-01/02 43 = 523 itens revisados por tópico, todos PENDENTE; gate 0/1.000. Próximo DA-03; não houve migration, importação ou publicação.
+
+### Revisão AUX-DA-03 — 29/09/2026
+
+Bens públicos (12/12): alternativas 001–011 revistas, 012 preservado; item 005 reautorado em cenário praça/terreno dominical. Código Civil, arts. 98–103, conferido em fonte oficial. Razão média 1,796 → 1,079; >1,25: 8 → 0; <0,80: 2 → 0; estrutura 12/12. CP 480 + DA-01–03 55 = 535 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-04. Sem ações em produção.
