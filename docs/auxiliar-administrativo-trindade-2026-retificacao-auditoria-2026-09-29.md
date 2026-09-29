@@ -690,3 +690,17 @@ Os 18 itens foram lidos; alternativas 001, 002, 006, 008, 010–013 e 016–017 
 | Cinco opções distintas e uma correta | 18/18 | 18/18 |
 
 CP 480 + DA 300 + INF-01–10 126 = **906 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+## Primeira revisão de Informática — AUX-INF-11 (Software de apresentação)
+
+Os oito itens foram lidos; alternativas 001, 004–006 revistas, demais preservadas. Layout, tema, transições, animações e Modo de Exibição do Apresentador conferidos no suporte Microsoft. Em 006, distratores foram aproximados a recursos reais de apresentação.
+
+| Métrica INF-11 | Antes | Depois |
+|---|---:|---:|
+| Questões | 8 | 8 |
+| Razão média de comprimento | 1,061 | 1,061 |
+| Razão >1,25 | 2 | 0 |
+| Razão <0,80 | 2 | 0 |
+| Cinco opções distintas e uma correta | 8/8 | 8/8 |
+
+CP 480 + DA 300 + INF-01–11 134 = **914 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
