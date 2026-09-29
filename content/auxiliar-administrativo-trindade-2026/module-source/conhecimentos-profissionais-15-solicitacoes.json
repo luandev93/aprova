@@ -48,31 +48,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "identificar a demanda e verificar os elementos necessários para registrá-la corretamente.",
+            "body": "identificar objeto e elementos para o registro antes de encaminhar.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "atribuir responsável aleatório.",
+            "body": "atribuir logo a unidade mais próxima, conferindo documentos depois.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "encaminhar sem ler.",
+            "body": "registrar só o interessado e completar o assunto após remessa.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "arquivar como concluída.",
+            "body": "marcar como em análise sem identificar a providência pedida.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o pedido.",
+            "body": "usar o assunto informado sem conferir seus anexos necessários.",
             "is_correct": false
           }
         ],
@@ -99,31 +99,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ocultar o setor responsável.",
+            "body": "guardar a identificação apenas no anexo original.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "identificar interessado/origem, data, assunto e referência de acompanhamento quando prevista.",
+            "body": "identificar origem, data, assunto e referência de acompanhamento.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir o conteúdo do pedido.",
+            "body": "registrar o setor de destino, omitindo a data de entrada.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "dispensar qualquer data.",
+            "body": "resumir o pedido em uma contagem mensal sem referência individual.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apenas contar quantas solicitações existem.",
+            "body": "usar apenas o canal de entrada como identificador do interessado.",
             "is_correct": false
           }
         ],
@@ -150,31 +150,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "a qualquer servidor disponível.",
+            "body": "à unidade disponível, com correção posterior se necessário.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "sempre à chefia máxima.",
+            "body": "à chefia máxima para redistribuir todos os pedidos.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ao próprio solicitante.",
+            "body": "ao interessado para indicar a unidade de sua preferência.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ao setor com menor fila.",
+            "body": "à unidade com menor fila, independentemente do assunto.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ao setor ou responsável competente segundo o fluxo.",
+            "body": "à unidade competente conforme o fluxo institucional.",
             "is_correct": true
           }
         ],
@@ -201,31 +201,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar por ser interna.",
+            "body": "tratar como informação informal por ser demanda entre unidades.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "considerar atendida sem confirmação.",
+            "body": "considerar atendida após o e-mail acusar recebimento.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar/encaminhar conforme o procedimento interno aplicável.",
+            "body": "registrar e encaminhar pelo procedimento interno aplicável.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "tratar como pedido pessoal.",
+            "body": "usar protocolo externo mesmo se a rotina prevê fluxo interno.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar canal particular.",
+            "body": "transferir para conta pessoal do servidor de destino.",
             "is_correct": false
           }
         ],
@@ -252,31 +252,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "descartar.",
+            "body": "devolver a mensagem à origem sem indicar canal ou destino.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "redirecionar pelo fluxo adequado e orientar o solicitante quando necessário.",
+            "body": "redirecionar pelo fluxo e orientar o solicitante, se necessário.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar o conteúdo.",
+            "body": "alterar o pedido para corresponder à competência do setor.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "encerrar sem resposta.",
+            "body": "encerrar a demanda na unidade errada após acusar recebimento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "devolver sem qualquer orientação.",
+            "body": "reenviar ao setor que respondeu primeiro, sem conferir competência.",
             "is_correct": false
           }
         ],
@@ -303,31 +303,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "controlar prazo e ordem de tratamento.",
+            "body": "acompanhar prazo e ordem de tratamento a partir do recebimento.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "definir automaticamente o mérito.",
+            "body": "fixar automaticamente o mérito na data da entrada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminar prioridades legais.",
+            "body": "substituir critérios de prioridade pelo horário de chegada.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "dispensar responsável.",
+            "body": "dispensar identificação do responsável pela movimentação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "substituir o protocolo.",
+            "body": "considerar a data como número suficiente de protocolo.",
             "is_correct": false
           }
         ],
@@ -354,31 +354,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir anexos.",
+            "body": "identificar apenas a unidade de origem do anexo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "identificar a solicitação e permitir acompanhamento.",
+            "body": "identificar o pedido e permitir acompanhar sua tramitação.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminar análise.",
+            "body": "comprovar que o mérito foi analisado pelo setor.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "garantir deferimento.",
+            "body": "garantir resposta favorável após recebimento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "autorizar alteração livre do pedido.",
+            "body": "autorizar alterações do objeto sem histórico.",
             "is_correct": false
           }
         ],
@@ -405,31 +405,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "recusar sem explicação.",
+            "body": "recusar o pedido sem explicar qual peça falta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "preencher o documento por conta própria.",
+            "body": "completar o documento em nome do interessado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "considerar completa.",
+            "body": "dar andamento como completo e pedir peça depois.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "registrar a pendência e orientar a complementação conforme o fluxo.",
+            "body": "registrar a pendência e orientar complementação pelo fluxo.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar anexo fictício.",
+            "body": "anexar modelo em branco como se fosse documento apresentado.",
             "is_correct": false
           }
         ],
@@ -456,31 +456,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "encaminhar a setores diferentes.",
+            "body": "distribuir e-mail e formulário a unidades diferentes.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registrar sempre duas vezes.",
+            "body": "criar dois protocolos e conciliá-los no encerramento.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar ambos.",
+            "body": "apagar os dois contatos e pedir nova apresentação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "verificar se é a mesma demanda e tratar a duplicidade conforme o procedimento.",
+            "body": "verificar identidade da demanda e tratar duplicidade pelo fluxo.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o assunto de um.",
+            "body": "alterar o assunto de um canal para separar registros.",
             "is_correct": false
           }
         ],
@@ -507,31 +507,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "deixar parada.",
+            "body": "reter ambos os assuntos sem definir responsável por etapa.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "enviar a todos sem critério.",
+            "body": "distribuir integralmente a todas as unidades consultadas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar versões divergentes sem vínculo.",
+            "body": "abrir cópias sem vínculo para cada etapa de análise.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "pedir ao usuário que escolha o setor técnico.",
+            "body": "pedir ao usuário que escolha a unidade competente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "identificar o fluxo e, quando previsto, encaminhar ou distribuir responsabilidades mantendo uma referência comum.",
+            "body": "definir fluxo e responsabilidades com referência comum.",
             "is_correct": true
           }
         ],
@@ -558,31 +558,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ter a data removida.",
+            "body": "apagar a data inicial após a remessa à unidade.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "continuar como “não recebida”.",
+            "body": "manter o status de aguardando recebimento na origem.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "refletir a movimentação e o novo status conforme o sistema.",
+            "body": "registrar remessa e status correspondente no controle.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "marcar como concluída automaticamente.",
+            "body": "marcar concluído após confirmação de envio.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser apagado.",
+            "body": "retirar o protocolo da fila sem deixar histórico.",
             "is_correct": false
           }
         ],
