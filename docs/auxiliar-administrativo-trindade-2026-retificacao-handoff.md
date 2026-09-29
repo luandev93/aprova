@@ -273,3 +273,7 @@ Software de apresentação (8/8): alternativas 001, 004–006 revistas; demais p
 ### Revisão AUX-INF-12 — 29/09/2026
 
 Teclas de atalho (12/12): 006–008 e 010–012 reautorados para atalhos diferentes dos já cobrados em INF-10; suporte Microsoft conferido. Razão média 1,081 → 1,043; >1,25: 3 → 0; <0,80: 0; estrutura 12/12. CP 480 + DA 300 + INF-01–12 146 = 926 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-13. Sem ações em produção.
+
+### Revisão AUX-INF-13 — 29/09/2026
+
+Periféricos (8/8): alternativas 002–007 revistas; scanner/OCR e fila de impressão conferidos em fontes Microsoft/HP. Razão média 1,906 → 1,109; >1,25: 6 → 0; <0,80: 0; estrutura 8/8. CP 480 + DA 300 + INF-01–13 154 = 934 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-14. Sem ações em produção.
