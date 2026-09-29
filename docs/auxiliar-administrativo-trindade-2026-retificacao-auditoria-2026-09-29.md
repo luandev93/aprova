@@ -422,3 +422,17 @@ Os 20 itens foram lidos; alternativas 001–019 revistas, 020 de assertivas pres
 | Cinco opções distintas e uma correta | 20/20 | 20/20 |
 
 CP 480 + DA-01–06 115 somam **595 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Ainda faltam revisão jurídica independente, unicidade, triagem semântica global e baseline real.
+
+## Revisão completa de alternativas — AUX-DA-07 (Licitações e contratos)
+
+Os 35 itens foram lidos; alternativas 001–034 revistas, 035 de assertivas preservado. A Lei 14.133/2021 foi reconferida em texto oficial para princípios, fases, modalidades, critérios, contratação direta, procedimentos auxiliares e PNCP. Posições dos gabaritos mantidas.
+
+| Métrica DA-07 | Antes | Depois |
+|---|---:|---:|
+| Questões | 35 | 35 |
+| Razão média de comprimento | 2,440 | 1,091 |
+| Razão >1,25 | 27 | 0 |
+| Razão <0,80 | 4 | 0 |
+| Cinco opções distintas e uma correta | 35/35 | 35/35 |
+
+CP 480 + DA-01–07 150 somam **630 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. As verificações quantitativas não substituem revisão jurídica independente e verificação de unicidade, reuso e dificuldade.
