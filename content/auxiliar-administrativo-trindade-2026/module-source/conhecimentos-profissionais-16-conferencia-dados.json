@@ -37,31 +37,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar a divergência e confirmar o dado correto antes de consolidar o registro.",
+            "body": "registrar a divergência e confirmar o nome antes de lançar.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escolher a grafia mais curta.",
+            "body": "preferir a grafia mais curta no cadastro provisório.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar ambas as formas no mesmo campo.",
+            "body": "guardar as duas formas em um campo sem indicação da fonte.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o documento de identidade.",
+            "body": "editar o documento de identificação para coincidir.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar a diferença.",
+            "body": "considerar a diferença irrelevante se o CPF corresponder.",
             "is_correct": false
           }
         ],
@@ -86,31 +86,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "considerar correto se tiver mesma quantidade de dígitos.",
+            "body": "comparar só a quantidade de dígitos do número citado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "copiar número de documento anterior.",
+            "body": "reaproveitar referência de um ofício sobre o mesmo assunto.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "conferir se o número do processo corresponde ao assunto e ao interessado corretos.",
+            "body": "conferir número com o processo, assunto e interessado.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "retirar a referência.",
+            "body": "omitir a referência mesmo quando exigida pelo modelo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar qualquer número existente.",
+            "body": "usar outro processo ativo da mesma unidade.",
             "is_correct": false
           }
         ],
@@ -135,19 +135,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "data acompanhada de assinatura.",
+            "body": "data com assinatura válida conforme o fluxo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "data confirmada no sistema.",
+            "body": "data confirmada em dois campos concordantes.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "data legível e coerente.",
+            "body": "data legível e compatível com o evento.",
             "is_correct": false
           },
           {
@@ -159,7 +159,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "data em formato institucional.",
+            "body": "data em formato adotado pelo órgão.",
             "is_correct": false
           }
         ],
@@ -184,31 +184,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar a referência.",
+            "body": "retirar referência ao anexo ausente sem verificar conteúdo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registrar a ausência e providenciar a regularização conforme o fluxo.",
+            "body": "registrar falta e regularizar anexo pelo fluxo.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "considerar completo.",
+            "body": "considerar completo se o corpo mencionar quatro anexos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar anexo vazio.",
+            "body": "criar arquivo vazio para ocupar a quarta posição.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "renumerar os anexos sem autorização.",
+            "body": "renumerar os três recebidos sem confirmar a relação.",
             "is_correct": false
           }
         ],
@@ -233,31 +233,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "quantidade de parágrafos.",
+            "body": "número de parágrafos e padrão de recuo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "nome do computador usado.",
+            "body": "versão do editor e nome do dispositivo usado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "se destinatário e unidade correspondem à finalidade do documento.",
+            "body": "destinatário e unidade coerentes com a finalidade.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "somente o tamanho do arquivo.",
+            "body": "tamanho do arquivo e quantidade de páginas.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apenas a cor do papel.",
+            "body": "cor de fundo e fonte do cabeçalho.",
             "is_correct": false
           }
         ],
@@ -282,31 +282,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o documento sempre permanece válido.",
+            "body": "aceitar texto sem assinatura se houver identificação digitada.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o auxiliar pode assinar pelo responsável.",
+            "body": "assinar em nome do responsável para não atrasar.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "basta carimbar como conferido.",
+            "body": "carimbar como conferido e prosseguir com emissão.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "a ausência deve ser tratada como pendência conforme o procedimento.",
+            "body": "registrar pendência e seguir procedimento de assinatura.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "a assinatura pode ser copiada de outro documento.",
+            "body": "reutilizar assinatura digitalizada de expediente anterior.",
             "is_correct": false
           }
         ],
@@ -331,31 +331,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar o campo.",
+            "body": "usar o campo ilegível se outros dados coincidirem.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "obter cópia ou digitalização legível antes de usar a informação.",
+            "body": "obter cópia legível antes de usar o dado essencial.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "preencher com valor provável.",
+            "body": "estimar o valor com base no cadastro existente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "recortar a área ilegível.",
+            "body": "recortar o campo e encaminhar apenas a parte legível.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "adivinhar o conteúdo.",
+            "body": "interpretar pela forma provável dos caracteres.",
             "is_correct": false
           }
         ],
@@ -380,31 +380,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "confirmar qual informação é válida e registrar/solicitar correção conforme o fluxo.",
+            "body": "confirmar a fonte válida e tratar divergência pelo fluxo.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar ambos simultaneamente.",
+            "body": "registrar ambos como endereços atuais sem distinção.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar o comprovante.",
+            "body": "editar o comprovante para refletir o formulário.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar porque o nome coincide.",
+            "body": "considerar nome idêntico suficiente para validar endereço.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "escolher o endereço mais recente sem prova.",
+            "body": "usar data mais recente sem conferir o que ela comprova.",
             "is_correct": false
           }
         ],
@@ -424,40 +424,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "quantidade e documento fiscal",
-        "statement": "Um documento registra entrega de 100 itens, mas a conferência física mostra 96. O sistema ainda não foi atualizado. O auxiliar deve:",
+        "statement": "No recebimento, a nota indica 100 unidades em quatro caixas de 25, mas uma caixa lacrada contém apenas 21. Qual conferência permite localizar a divergência?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar diferença pequena.",
+            "body": "ajustar apenas o total, sem vincular a caixa divergente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "duplicar quatro itens no sistema.",
+            "body": "registrar entrada de 100 e inspecionar na distribuição.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar a quantidade efetivamente conferida e a divergência conforme o procedimento.",
+            "body": "conferir por caixa e documentar as quatro unidades faltantes.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "lançar 100 para coincidir com o documento.",
+            "body": "considerar 25 por caixa, pois a embalagem estava lacrada.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar a quantidade física.",
+            "body": "alterar a nota para 96 antes de registrar a ocorrência.",
             "is_correct": false
           }
         ],
-        "explanation": "Registro deve refletir a realidade verificada e a divergência deve ser tratada.",
+        "explanation": "A conferência por volume identifica a caixa e a quantidade faltante, permitindo tratar a ocorrência conforme o fluxo.",
         "topic_tags": [
           "Conferência de dados e informações constantes em documentos administrativos"
         ],
@@ -478,31 +478,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar cálculo.",
+            "body": "usar o total preenchido, se a planilha tiver assinatura.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar a média.",
+            "body": "calcular média das parcelas e aceitar o total informado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "aceitar o total porque está preenchido.",
+            "body": "considerar o valor final válido por constar do documento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "sinalizar a inconsistência matemática antes de usar o total.",
+            "body": "sinalizar divergência matemática antes de usar o total.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar uma parcela sem autorização.",
+            "body": "ajustar uma parcela para fechar R$1.100 sem autorização.",
             "is_correct": false
           }
         ],
@@ -527,31 +527,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "remover toda numeração.",
+            "body": "remover toda a numeração para evitar referência inconsistente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o título.",
+            "body": "alterar o título, mantendo a menção a item 4.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "manter o erro.",
+            "body": "aceitar a referência e corrigir em versão posterior.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "verificar a referência e corrigir a inconsistência antes da emissão.",
+            "body": "conferir a referência e corrigir antes da emissão.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar item 4 vazio.",
+            "body": "criar item 4 vazio para conservar a sequência.",
             "is_correct": false
           }
         ],
@@ -576,31 +576,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar o registro.",
+            "body": "apagar o registro e abrir cadastro novo com número provável.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "trocar apenas o último dígito por conveniência.",
+            "body": "ajustar o último dígito sem fonte por parecer erro simples.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "confirmar o identificador em fonte/documento confiável e aplicar a correção autorizada.",
+            "body": "conferir fonte confiável e corrigir pelo mecanismo autorizado.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar identificador de outro cadastro.",
+            "body": "copiar o identificador de outro cadastro semelhante.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "testar números até o sistema aceitar.",
+            "body": "testar dígitos até a validação aceitar o registro.",
             "is_correct": false
           }
         ],
@@ -816,40 +816,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "erro material",
-        "statement": "Após emissão, percebe-se erro de um dígito no número do processo. Qual resposta é mais adequada?",
+        "statement": "O destinatário aponta erro de um dígito na referência de um documento já recebido. Antes de expedir retificação, o setor deve:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "seguir o procedimento de correção/reemissão e preservar rastreabilidade, em vez de editar silenciosamente a versão emitida.",
+            "body": "confrontar a referência com o processo de origem e identificar os destinatários afetados.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ignorar o erro.",
+            "body": "enviar outro arquivo com o mesmo número sem relacionar o anterior.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar o PDF sem registro.",
+            "body": "pedir ao destinatário que corrija manualmente sua cópia.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "trocar apenas o nome do documento.",
+            "body": "substituir o arquivo interno e assumir que o externo foi atualizado.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar todos os arquivos.",
+            "body": "apagar as cópias anteriores para preservar apenas a nova.",
             "is_correct": false
           }
         ],
-        "explanation": "Documento emitido exige correção controlada.",
+        "explanation": "A retificação depende da identificação da referência correta e do alcance da comunicação já expedida.",
         "topic_tags": [
           "Conferência de dados e informações constantes em documentos administrativos"
         ],
@@ -1110,40 +1110,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "conferência documental",
-        "statement": "Qual prática caracteriza conferência profissional?",
+        "statement": "Uma planilha compara CPF de requerimentos com anexos, mas remove zeros à esquerda ao importar a coluna. Antes de marcar divergências, deve-se:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "confiar na aparência.",
+            "body": "comparar os números convertidos e ignorar zeros iniciais.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "aceitar qualquer informação repetida.",
+            "body": "preencher com zeros até todos os valores terem o mesmo tamanho.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "verificar apenas ortografia.",
+            "body": "usar apenas nome e data sem conferir o identificador.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "corrigir documentos alheios sem autorização.",
+            "body": "considerar todos os registros importados como inválidos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "comparar dados críticos com fontes adequadas, verificar coerência interna e registrar divergências sem alterar conteúdo arbitrariamente.",
+            "body": "preservar o formato do identificador e refazer a comparação com a fonte.",
             "is_correct": true
           }
         ],
-        "explanation": "Conferência é análise sistemática, não mera leitura superficial.",
+        "explanation": "A importação não pode mudar a identidade textual de um identificador; a comparação exige dados íntegros.",
         "topic_tags": [
           "Conferência de dados e informações constantes em documentos administrativos"
         ],
