@@ -111,3 +111,7 @@ Atendimento telefônico, e-mail e canais institucionais (24/24): alternativas 00
 ### Revisão AUX-CP-08 — 29/09/2026
 
 Digitação e formatação (20/20): alternativas 001–019 reescritas, 020 de assertivas preservado. Razão média 2,102 → 0,811; >1,25: 17 → 0; estrutura 20/20. CP-01–08 somam 210 questões revisadas por tópico, todas PENDENTE, gate 0/1.000. A razão média baixa também deve ser inspecionada na revisão independente para não criar pista inversa. Próximo tópico CP-09; nenhuma operação de produção.
+
+### Revisão AUX-CP-09 — 29/09/2026
+
+Redação administrativa (26/26): CP-09-001 reautorado para evitar repetição da lista de CP-08-015; alternativas 003–025 reescritas, 002 já revisado e 026 preservado. Razão média 2,206 → 1,049; itens >1,25: 24 → 0. Estrutura 26/26; CP-01–09 somam 236 questões revisadas por tópico, todas PENDENTE, gate 0/1.000. Próximo tópico CP-10. Reexecutar triagem lexical global e revisão semântica independente. Sem ações em produção.
