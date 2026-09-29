@@ -123,3 +123,7 @@ Atualização de cadastros (20/20): alternativas 001–018 e 020 reescritas, 019
 ### Revisão AUX-CP-11 — 29/09/2026
 
 Consulta e lançamento em sistemas (20/20): reautorados 003, 006, 009, 012 e 017 para afastar reuso cognitivo de CP-10; alternativas 001–018 e 020 revisadas, 019 de assertivas preservado. Razão média 3,056 → 1,086; >1,25: 19 → 0; estrutura 20/20. CP-01–11 somam 276 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo tópico CP-12; triagem lexical e revisão semântica independente ainda pendentes. Sem operações em produção.
+
+### Revisão AUX-CP-12 — 29/09/2026
+
+Agendas e reuniões (20/20): alternativas 001–018 reescritas; 019 reautorado para conciliação de ata e planilha em vez de repetir 011; 020 preservado. Razão média 2,757 → 1,119; >1,25: 19 → 0; estrutura 20/20. CP-01–12 somam 296 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo tópico CP-13. Sem operações de produção.
