@@ -709,31 +709,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "mudar de assunto.",
+            "body": "alterar o assunto sem atribuição definida.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "duplicar o prazo.",
+            "body": "duplicar o prazo em outro controle.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar o interessado.",
+            "body": "trocar o interessado para a chefia.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ficar sem ação até o vencimento, mesmo estando visível no sistema.",
+            "body": "ficar visível, mas sem ação até vencer.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser concluída automaticamente.",
+            "body": "ser encerrada automaticamente pelo sistema.",
             "is_correct": false
           }
         ],
@@ -757,31 +757,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ficar sem status.",
+            "body": "deixar sem status enquanto decisão externa não chega.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ser apagada.",
+            "body": "apagar para retirar da fila interna.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser concluída.",
+            "body": "registrar conclusão por não haver tarefa interna.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "indicar o bloqueio/dependência e permitir acompanhamento, sem tratá-la como concluída.",
+            "body": "indicar bloqueio e permitir acompanhamento da dependência.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser movida para arquivo definitivo.",
+            "body": "arquivar definitivamente até nova solicitação.",
             "is_correct": false
           }
         ],
@@ -805,31 +805,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "priorizar por prazo, criticidade e dependências, redistribuir capacidade quando possível e registrar o risco das restantes.",
+            "body": "priorizar por prazo e criticidade e registrar riscos restantes.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escolher aleatoriamente.",
+            "body": "escolher aleatoriamente oito para evitar parcialidade.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar datas das duas restantes.",
+            "body": "mudar datas das duas que não couberem hoje.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "marcar todas como concluídas.",
+            "body": "marcar todas como concluídas com ressalva posterior.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "concluir as oito mais fáceis.",
+            "body": "realizar as oito mais simples, ignorando impacto.",
             "is_correct": false
           }
         ],
@@ -901,31 +901,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "eliminar o registro das dependências.",
+            "body": "retirar dependências do controle para simplificar.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "estimar o tempo de cada etapa, iniciar dependências críticas cedo e acompanhar marcos intermediários.",
+            "body": "planejar duração e marcos das etapas dependentes.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "esperar a primeira etapa vencer.",
+            "body": "esperar o fim da primeira etapa para planejar a segunda.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "executar etapas fora de ordem mesmo quando dependentes.",
+            "body": "inverter etapas ainda que a segunda dependa da primeira.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "controlar apenas a data final.",
+            "body": "controlar só vencimento final sem marcos intermediários.",
             "is_correct": false
           }
         ],
@@ -949,31 +949,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ocultar o problema.",
+            "body": "guardar a pendência para informar apenas após vencimento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escalar o risco ao responsável/chefia conforme o fluxo, apresentando fatos e alternativas disponíveis.",
+            "body": "escalar risco com fatos e alternativas pelo fluxo.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "encerrar a demanda.",
+            "body": "encerrar a demanda por falta de competência do auxiliar.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "prometer conclusão impossível.",
+            "body": "prometer conclusão sem confirmar capacidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar dados.",
+            "body": "alterar o status para reduzir alerta.",
             "is_correct": false
           }
         ],
@@ -997,31 +997,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar margem de gestão e detectar atrasos antes do vencimento final.",
+            "body": "criar margem para identificar atrasos antes do prazo final.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "permitir encerrar sem análise.",
+            "body": "permitir arquivamento após primeira análise incompleta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "reduzir transparência.",
+            "body": "reduzir visibilidade do prazo legal ao interessado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "eliminar necessidade de prioridade.",
+            "body": "dispensar avaliação de prioridade entre pedidos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "substituir automaticamente o prazo legal.",
+            "body": "substituir o vencimento legal pelo prazo interno.",
             "is_correct": false
           }
         ],
@@ -1045,31 +1045,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "reiniciar sempre.",
+            "body": "reiniciar o prazo automaticamente na data do retorno.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar a data original.",
+            "body": "apagar a data inicial antes de receber complemento.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar a devolução/complementação e aplicar a regra de prazo prevista, sem presumir suspensão ou reinício.",
+            "body": "registrar a complementação e aplicar regra de prazo prevista.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "suspender sempre.",
+            "body": "suspender todo prazo desde a devolução, sem regra.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "manter sempre sem qualquer ajuste.",
+            "body": "manter contagem sem examinar efeito da complementação.",
             "is_correct": false
           }
         ],
@@ -1093,31 +1093,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "cor e tamanho do documento.",
+            "body": "cor, número de páginas e tamanho do documento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "nome do usuário que abriu o sistema.",
+            "body": "usuário que entrou no sistema no último turno.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "somente assunto.",
+            "body": "assunto sem identificador nem referência de prazo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apenas prioridade.",
+            "body": "somente grau de prioridade informado pelo usuário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "identificador, entrada, prazo, responsável, status, dependências e última movimentação.",
+            "body": "ID, entrada, prazo, responsável, status e dependências.",
             "is_correct": true
           }
         ],
@@ -1189,31 +1189,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aguardar o outro setor espontaneamente.",
+            "body": "aguardar o outro setor sem atribuir responsável interno.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "marcar como concluída.",
+            "body": "marcar concluída por depender de resposta externa.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar nova demanda.",
+            "body": "criar outra demanda para evitar prazo curto.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o prazo.",
+            "body": "alterar a data-limite sem justificativa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "definir responsável, acionar a dependência, registrar o risco e escalar conforme o fluxo se necessário.",
+            "body": "atribuir responsável, cobrar dependência e escalar risco.",
             "is_correct": true
           }
         ],
