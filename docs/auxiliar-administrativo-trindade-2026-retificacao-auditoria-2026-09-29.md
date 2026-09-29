@@ -564,3 +564,17 @@ Os 16 itens foram lidos; alternativas 002, 003, 014–016 revistas, demais prese
 | Cinco opções distintas e uma correta | 16/16 | 16/16 |
 
 CP 480 + DA 300 + INF-01 16 = **796 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+## Primeira revisão de Informática — AUX-INF-02 (Armazenamento em nuvem)
+
+Os oito itens foram lidos; alternativas 001, 002, 004, 006 e 008 revistas; demais preservadas. Sincronização, Arquivos Sob Demanda, disponibilidade offline, compartilhamento específico e histórico de versões conferidos no suporte oficial da Microsoft. Posições dos gabaritos mantidas.
+
+| Métrica INF-02 | Antes | Depois |
+|---|---:|---:|
+| Questões | 8 | 8 |
+| Razão média de comprimento | 1,424 | 1,067 |
+| Razão >1,25 | 5 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 8/8 | 8/8 |
+
+CP 480 + DA 300 + INF-01/02 24 = **804 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
