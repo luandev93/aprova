@@ -6,7 +6,7 @@ Curso: `auxiliar-administrativo-trindade-pe-2026`.
 Módulo: `auxiliar-administrativo`.
 
 
-> **BLOQUEIO DE RETIFICAÇÃO (29/09/2026):** a migration `000026_medico_plantonista_exu_module` já ocupa a versão 26 em produção. As instruções abaixo que esperam `25|f`, aplicam `000026` ou publicam automaticamente estão desatualizadas. Não executar os Blocos F–I. Reconciliar o histórico, renumerar a migration deste curso para o próximo número livre e revisar todos os gates e comandos antes de solicitar autorização expressa para migration, importação e publicação. O Bloco B é somente leitura, mas depende antes da auditoria local completa e da revisão editorial.
+> **BLOQUEIO DE RETIFICAÇÃO (29/09/2026):** a migration `000026_medico_plantonista_exu_module` já ocupa a versão 26 em produção. A branch agora contém a 000026 de Médico Plantonista e a 000027 de Auxiliar. Não executar os Blocos F–I antes de concluir auditoria editorial, baseline real, ensaio isolado e obter autorização expressa para migration, importação e publicação. Confirmar em leitura que o histórico real permanece em `26|f`; se houver avanço, reconciliar novamente. O Bloco B é somente leitura, mas depende antes da auditoria local completa e da revisão editorial.
 
 ## Estado entregue
 
@@ -26,7 +26,7 @@ Módulo: `auxiliar-administrativo`.
 - `content/tools/audit-auxiliar-production-baseline.mjs`
 - `content/tools/build-auxiliar-administrativo-manifest.mjs`
 - `content/tools/test-auxiliar-release-isolated.sh`
-- migration `000026_auxiliar_administrativo_module`
+- migration `000027_auxiliar_administrativo_module`
 - importador v3 com `subjects.exam_weight_percent`
 - pesos do simulado no manifesto: **20/20/30/30**.
 
@@ -166,13 +166,13 @@ unset RAW_DATABASE_URL
 docker run --rm --network host postgres:16   psql "$DATABASE_URL_TUNNEL" -X -Atc   "SELECT version || '|' || dirty FROM schema_migrations;"
 ```
 
-**Gate:** antes desta branch, o esperado é `25|f`. Se aparecer qualquer outro valor, **parar e reconciliar o histórico de migrations antes de escrever**. Nunca usar `force` para mascarar estado desconhecido.
+**Gate:** antes desta branch, o esperado, após o release Médico Plantonista, é `26|f`. Se aparecer qualquer outro valor, **parar e reconciliar o histórico de migrations antes de escrever**. Nunca usar `force` para mascarar estado desconhecido.
 
 ---
 
-# BLOCO F — aplicar somente a migration 000026
+# BLOCO F — aplicar somente a migration 000027
 
-Se e somente se o banco estiver em `25|f`:
+Se e somente se o banco estiver em `26|f` e a pasta contiver a 000026 de Médico Plantonista e a 000027 de Auxiliar, ambas conferidas contra o histórico aplicado:
 
 ```bash
 docker run --rm --network host   -v "$PWD/apps/api/db/migrations:/migrations:ro"   migrate/migrate:v4.18.3   -path=/migrations   -database "$DATABASE_URL_TUNNEL"   up 1
@@ -185,7 +185,7 @@ docker run --rm --network host postgres:16   psql "$DATABASE_URL_TUNNEL" -X -Atc
 ```
 
 Esperado:
-- migration: `26|f`;
+- migration: `27|f`;
 - módulo: `auxiliar-administrativo`;
 - curso antes da importação: `0`.
 
@@ -347,7 +347,7 @@ O release só está concluído quando:
 2. baseline real de produção = PASS;
 3. teste PostgreSQL isolado = PASS;
 4. backup pré-release existe;
-5. migration = 26 / dirty=false;
+5. migration = 27 / dirty=false;
 6. import = 1.200 questões / 59 aulas / 4 disciplinas / 6.000 alternativas;
 7. pesos = 20/20/30/30;
 8. curso foi conferido ainda não publicado;
