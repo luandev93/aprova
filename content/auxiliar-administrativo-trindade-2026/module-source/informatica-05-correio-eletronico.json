@@ -58,31 +58,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "recurso usado apenas para conversas em tempo real por vídeo.",
+            "body": "recurso exclusivo para conversa com vídeo em tempo real.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "tipo de armazenamento local que não utiliza rede.",
+            "body": "armazenamento local que dispensa qualquer rede.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "aplicativo destinado apenas a editar documentos de texto.",
+            "body": "aplicativo voltado apenas a editar documentos de texto.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "serviço dos Correios destinado exclusivamente a encomendas sem atendimento presencial.",
+            "body": "serviço postal restrito a encomendas físicas.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "serviço digital para envio e recebimento de mensagens e arquivos por redes de computadores.",
+            "body": "serviço digital de troca de mensagens e arquivos em rede.",
             "is_correct": true
           }
         ],
@@ -108,31 +108,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ocultar todos os destinatários.",
+            "body": "ocultar endereços dos destinatários da mensagem.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "especificar o servidor SMTP.",
+            "body": "especificar o servidor SMTP para a conta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "definir a senha da conta.",
+            "body": "armazenar a senha usada para abrir a caixa.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "resumir o tema ou propósito da mensagem.",
+            "body": "resumir o tema principal da mensagem enviada.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "armazenar o anexo enviado.",
+            "body": "guardar o arquivo anexado ao corpo da mensagem.",
             "is_correct": false
           }
         ],
@@ -158,31 +158,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Assunto.",
+            "body": "Assunto, que resume o tema para cada destinatário.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Cc.",
+            "body": "Cc, que informa outros destinatários visíveis.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Para.",
+            "body": "Para, que expõe a lista principal da mensagem.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Anexo.",
+            "body": "Anexo, que transporta os endereços em arquivo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Cco/Bcc.",
+            "body": "Cco/Bcc, que oculta os endereços dos demais.",
             "is_correct": true
           }
         ],
@@ -258,31 +258,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Encaminhar para si mesmo.",
+            "body": "Encaminhar a resposta apenas para sua própria conta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Salvar a mensagem como rascunho.",
+            "body": "Salvar como rascunho para que o grupo seja avisado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Responder somente ao remetente.",
+            "body": "Responder só ao remetente da mensagem original.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Usar Responder a Todos, verificando antes se todos realmente precisam receber a resposta.",
+            "body": "Responder a Todos após verificar a necessidade do grupo.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Apagar os destinatários e criar uma nova mensagem sem referência.",
+            "body": "Criar nova mensagem sem referência aos participantes.",
             "is_correct": false
           }
         ],
@@ -308,31 +308,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Colocar o arquivo no campo Cc.",
+            "body": "Inserir o PDF como texto dentro do campo Cc.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Anexar o arquivo à mensagem e descrevê-lo no corpo, verificando se o anexo foi incluído antes do envio.",
+            "body": "Anexar o PDF, identificá-lo no corpo e conferir o envio.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Colocar o caminho local `C:\\Documentos\\arquivo.pdf` no corpo e assumir que o destinatário terá acesso ao computador do remetente.",
+            "body": "Enviar somente o caminho local do arquivo do remetente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Inserir o endereço do destinatário no nome do arquivo e enviar a mensagem vazia.",
+            "body": "Inserir o e-mail do destinatário no nome do arquivo PDF.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Renomear o PDF para `.txt` e colá-lo no campo Assunto.",
+            "body": "Renomear o documento como texto e pô-lo no Assunto.",
             "is_correct": false
           }
         ],
@@ -410,31 +410,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "IMAP mantém uma visão sincronizada das mensagens no servidor entre clientes; POP3 é orientado à recuperação/download de mensagens e pode operar de forma mais local, conforme configuração.",
+            "body": "IMAP sincroniza no servidor; POP3 baixa mensagens conforme configuração.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "IMAP é usado apenas para enviar mensagens, enquanto POP3 é usado apenas para criptografá-las.",
+            "body": "IMAP envia e-mail entre servidores; POP3 somente criptografa mensagens.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "POP3 substitui o SMTP no envio entre servidores.",
+            "body": "POP3 substitui SMTP ao transmitir mensagem entre servidores de e-mail.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "IMAP e POP3 são nomes diferentes do mesmo protocolo.",
+            "body": "IMAP e POP3 designam o mesmo protocolo, apenas com nomes comerciais.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "IMAP funciona apenas sem internet, enquanto POP3 exige conexão permanente.",
+            "body": "IMAP só funciona sem internet; POP3 exige conexão contínua com servidor.",
             "is_correct": false
           }
         ],
@@ -462,31 +462,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Enviar a lista como anexo e usar Para para todos.",
+            "body": "Anexar a lista de cidadãos e preencher Para com todos os nomes.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Usar Cco/Bcc para os destinatários, evitando exposição da lista entre eles.",
+            "body": "Usar Cco/Bcc, ocultando endereços entre destinatários.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Colocar todos em Para.",
+            "body": "Preencher o campo Para com todos os endereços recebidos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Usar o campo Assunto para inserir os endereços.",
+            "body": "Digitar os endereços no campo Assunto da mensagem.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Colocar todos em Cc.",
+            "body": "Inserir todos os endereços no campo Cc, sem exceção.",
             "is_correct": false
           }
         ],
@@ -512,31 +512,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Gestor em Para; outro setor em Cc; assunto descritivo; relatório anexado; corpo identificando o documento.",
+            "body": "Gestor em Para; setor em Cc; assunto e anexo identificados.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Gestor em Cco; outro setor em Assunto; relatório no campo Para.",
+            "body": "Gestor em Cco; setor em Assunto; arquivo no campo Para.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Gestor em Cc; outro setor em Anexo; relatório convertido em endereço de e-mail.",
+            "body": "Gestor em Cc; setor em Anexo; arquivo como endereço.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Gestor e setor em Cco apenas, porque Cco é obrigatório para qualquer mensagem institucional.",
+            "body": "Gestor e setor em Cco, obrigatório para aviso interno.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Gestor no corpo da mensagem e outro setor fora de qualquer campo de destinatário.",
+            "body": "Gestor somente no corpo; setor fora dos destinatários.",
             "is_correct": false
           }
         ],
