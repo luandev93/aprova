@@ -704,3 +704,17 @@ Os oito itens foram lidos; alternativas 001, 004–006 revistas, demais preserva
 | Cinco opções distintas e uma correta | 8/8 | 8/8 |
 
 CP 480 + DA 300 + INF-01–11 134 = **914 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+## Primeira revisão de Informática — AUX-INF-12 (Teclas de atalho)
+
+Os 12 itens foram lidos; 006–008 e 010–012 reautorados para captura de região (Windows+Shift+S), Gerenciador de Tarefas (Ctrl+Shift+Esc), histórico de cópias (Windows+V) e sequência captura/colar/desfazer. Isso reduz repetição literal e cognitiva com INF-10; 001–005 e 009 preservados. Atalhos conferidos no suporte Microsoft, inclusive a necessidade de ativar histórico da área de transferência.
+
+| Métrica INF-12 | Antes | Depois |
+|---|---:|---:|
+| Questões | 12 | 12 |
+| Razão média de comprimento | 1,081 | 1,043 |
+| Razão >1,25 | 3 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 12/12 | 12/12 |
+
+CP 480 + DA 300 + INF-01–12 146 = **926 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
