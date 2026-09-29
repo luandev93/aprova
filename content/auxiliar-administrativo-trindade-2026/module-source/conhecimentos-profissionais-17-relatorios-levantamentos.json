@@ -37,31 +37,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aleatória.",
+            "body": "com impressões pessoais separadas apenas por cor.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "baseada em opinião pessoal.",
+            "body": "com totais sem origem, mas visualmente ordenados.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "sem fonte de dados.",
+            "body": "com dados exaustivos, sem finalidade definida.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "sem identificação de período.",
+            "body": "com período implícito, se a tabela tiver datas.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "organizada, verificável e adequada à finalidade do levantamento.",
+            "body": "organizada, verificável e adequada ao objetivo.",
             "is_correct": true
           }
         ],
@@ -85,31 +85,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "misturar meses sem aviso.",
+            "body": "misturar meses com volumes semelhantes sem aviso.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar sempre o ano inteiro.",
+            "body": "usar o ano inteiro para compensar sazonalidade.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar período implícito.",
+            "body": "deixar o período para dedução pelos registros.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "indicar claramente o período a que os dados se referem.",
+            "body": "indicar explicitamente o período dos atendimentos.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "omitir datas.",
+            "body": "omitir datas se o total mensal parecer plausível.",
             "is_correct": false
           }
         ],
@@ -133,31 +133,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar memória do servidor.",
+            "body": "referir apenas quem operou o sistema.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "copiar números sem conferir.",
+            "body": "copiar números da tela sem registrar recorte.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ocultar a origem.",
+            "body": "citar o sistema, mas omitir período e filtro.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "registrar a fonte ou origem dos dados utilizados no levantamento.",
+            "body": "identificar a fonte ou origem dos dados usados.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar valores para ajustar expectativa.",
+            "body": "ajustar valores para coincidir com metas previstas.",
             "is_correct": false
           }
         ],
@@ -181,31 +181,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "conferir se o cálculo e o conjunto de dados correspondem ao escopo.",
+            "body": "conferir cálculo e conjunto de dados contra o escopo.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar o maior valor encontrado.",
+            "body": "selecionar o maior total encontrado em versões distintas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar filtros ativos.",
+            "body": "manter filtros ativos sem indicar o recorte.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o total manualmente.",
+            "body": "editar manualmente o total para o valor esperado.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "somar linhas ocultas sem saber o motivo.",
+            "body": "somar linhas ocultas sem saber por que foram filtradas.",
             "is_correct": false
           }
         ],
@@ -229,31 +229,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "não possui títulos.",
+            "body": "conter apenas linhas, sem explicar os campos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "mistura unidades sem indicação.",
+            "body": "usar unidades diferentes na mesma coluna sem rótulo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usa colunas sem significado.",
+            "body": "agrupar valores em colunas sem significado expresso.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "substitui qualquer explicação.",
+            "body": "substituir interpretação necessária dos resultados.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "organiza dados comparáveis em linhas e colunas com cabeçalhos claros.",
+            "body": "organizar dados comparáveis com cabeçalhos claros.",
             "is_correct": true
           }
         ],
@@ -277,31 +277,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "representar fielmente os dados de origem e usar tipo adequado à informação.",
+            "body": "representar a fonte fielmente em tipo adequado.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "dispensar legenda quando necessária.",
+            "body": "omitir legenda quando a série precisar de identificação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser escolhido apenas pela aparência.",
+            "body": "priorizar efeito visual mesmo se distorcer a escala.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ocultar valores inconvenientes.",
+            "body": "retirar valores que contrariem a conclusão pretendida.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "corrigir automaticamente dados errados.",
+            "body": "corrigir automaticamente erros da planilha de origem.",
             "is_correct": false
           }
         ],
@@ -325,31 +325,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "nada, se foi gerado por sistema.",
+            "body": "confiar na geração automática sem conferir a fonte.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "somente o nome do arquivo.",
+            "body": "verificar apenas nome, extensão e tamanho do arquivo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "números, período, fontes, títulos e conclusões apresentadas.",
+            "body": "revisar números, período, fontes, títulos e conclusões.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "somente a capa.",
+            "body": "conferir capa e assinatura, deixando dados ao sistema.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apenas a fonte tipográfica.",
+            "body": "ajustar só tipografia e cores antes da distribuição.",
             "is_correct": false
           }
         ],
@@ -373,31 +373,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "deixar claro que os períodos não são equivalentes ou comparar recortes equivalentes.",
+            "body": "explicitar períodos distintos ou usar recortes equivalentes.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "comparar totais anuais diretamente.",
+            "body": "comparar os dois totais como se ambos fossem anuais.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "omitir a diferença de período.",
+            "body": "omitir que 2026 encerra em junho no conjunto disponível.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "projetar valores sem informar.",
+            "body": "projetar segundo semestre sem identificar a estimativa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "duplicar os meses faltantes.",
+            "body": "duplicar os meses conhecidos para preencher os faltantes.",
             "is_correct": false
           }
         ],
@@ -421,31 +421,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "arredondar para 50%.",
+            "body": "arredondar a taxa para destacá-la sem apresentar base.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar apenas gráfico.",
+            "body": "usar gráfico sem informar valores de origem.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "retirar qualquer número.",
+            "body": "retirar o percentual e descrever apenas tendência.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "substituir o percentual por adjetivo.",
+            "body": "substituir o dado por adjetivo de intensidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apresentar os valores de referência e o método de cálculo quando relevante.",
+            "body": "mostrar valores de base e cálculo quando relevante.",
             "is_correct": true
           }
         ],
@@ -469,31 +469,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "distinguir dados observados de interpretações ou conclusões.",
+            "body": "separar dados medidos das interpretações do autor.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "omitir dados que contrariem a hipótese.",
+            "body": "suprimir registros contrários à hipótese do relatório.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "misturar estimativa e realizado sem marcação.",
+            "body": "agrupar estimado e realizado no mesmo total sem legenda.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apresentar opinião como fato.",
+            "body": "apresentar a opinião como resultado obtido na fonte.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar linguagem emocional.",
+            "body": "usar linguagem emocional para destacar o problema.",
             "is_correct": false
           }
         ],
@@ -517,31 +517,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ocultar a quantidade analisada.",
+            "body": "informar apenas total da amostra, sem seleção.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "informar o critério de seleção/amostragem quando isso afetar a interpretação.",
+            "body": "explicar a amostragem quando afeta a interpretação.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "afirmar precisão absoluta.",
+            "body": "considerar qualquer amostra representação exata do todo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "tratar a amostra como universo total.",
+            "body": "tratar casos analisados como universo integral.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar os registros selecionados.",
+            "body": "trocar os registros escolhidos até obter taxa esperada.",
             "is_correct": false
           }
         ],
@@ -565,31 +565,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "excluir sem informar.",
+            "body": "excluir os 15 casos e não mencionar ausência.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "atribuir todos ao maior setor.",
+            "body": "atribuir os 15 casos ao maior setor para fechar total.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "inventar valores.",
+            "body": "preencher setor por suposição com base no interessado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "identificar a ausência e tratá-la de modo explícito, sem atribuir setor por suposição.",
+            "body": "identificar ausência sem atribuir setor por suposição.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "distribuir aleatoriamente.",
+            "body": "distribuir igualmente entre setores para manter simetria.",
             "is_correct": false
           }
         ],
@@ -656,40 +656,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "indicador",
-        "statement": "Um indicador de prazo médio depende de datas de entrada e conclusão. Se parte das datas está errada, o indicador:",
+        "statement": "A média de prazo usa 100 casos, mas dez foram concluídos no mesmo dia e receberam data de conclusão anterior à entrada por erro de importação. Antes de calcular, deve-se:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "pode ser ajustado manualmente sem critério.",
+            "body": "substituir os dez prazos negativos por zero sem conferir.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "permanece exato.",
+            "body": "manter a média, pois os demais casos compensam o erro.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "melhora com mais linhas.",
+            "body": "excluir todos os casos de conclusão no mesmo dia.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "dispensa revisão.",
+            "body": "usar a data do relatório como conclusão dos dez casos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "pode ficar distorcido e deve ser revisto após correção dos dados.",
+            "body": "investigar e corrigir as datas inconsistentes antes de recalcular.",
             "is_correct": true
           }
         ],
-        "explanation": "Indicadores herdam a qualidade dos dados de origem.",
+        "explanation": "Prazo negativo por erro de data exige verificar os registros de origem antes de compor a média.",
         "topic_tags": [
           "Apoio na elaboração de relatórios e levantamentos administrativos"
         ],
@@ -944,40 +944,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "erro encontrado após envio",
-        "statement": "Após enviar relatório, o setor identifica erro material que altera o total. A conduta adequada é:",
+        "statement": "Uma versão retificada muda o total do relatório já enviado. Para evitar que leitores usem a versão anterior, o setor deve:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "editar silenciosamente a cópia local.",
+            "body": "atualizar apenas a cópia local, sem novo envio.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar o e-mail enviado.",
+            "body": "substituir o anexo em pasta sem comunicar a mudança.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar se ninguém percebeu.",
+            "body": "manter ambos sem identificar qual versão prevalece.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar outro relatório sem referência.",
+            "body": "enviar novo relatório com título idêntico, sem explicação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "comunicar a correção e emitir versão retificada conforme o procedimento, preservando rastreabilidade.",
+            "body": "identificar a versão retificada, explicar a mudança e comunicar destinatários pelo fluxo.",
             "is_correct": true
           }
         ],
-        "explanation": "Erro relevante precisa de correção transparente.",
+        "explanation": "A comunicação da retificação e a identificação da versão vigente evitam uso do total anterior.",
         "topic_tags": [
           "Apoio na elaboração de relatórios e levantamentos administrativos"
         ],
@@ -992,40 +992,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "caso integrado",
-        "statement": "Um relatório usa período errado, contém duplicatas e gráfico coerente com os dados incorretos. Qual avaliação é correta?",
+        "statement": "Um gráfico usa escala vertical iniciada em 95, e duas taxas de 96% e 98% parecem ter diferença enorme. A avaliação adequada é:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "basta mudar o título.",
+            "body": "a escala confirma que a diferença real é de 50 pontos percentuais.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o gráfico pode estar tecnicamente correto, mas o relatório continua inválido para a finalidade porque a base está errada.",
+            "body": "a escolha de escala pode exagerar visualmente diferença de 2 pontos percentuais.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "duplicatas não afetam total.",
+            "body": "taxas próximas devem sempre ser representadas em gráfico de pizza.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "período não importa.",
+            "body": "o gráfico dispensa indicar eixo, pois os percentuais estão no texto.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o gráfico valida todo o relatório.",
+            "body": "qualquer escala é equivalente quando os dados de origem estão corretos.",
             "is_correct": false
           }
         ],
-        "explanation": "Visualização correta de dados incorretos continua produzindo resultado inadequado.",
+        "explanation": "Os valores diferem em dois pontos percentuais; a escala truncada pode ampliar a percepção visual, e deve ser apresentada com clareza.",
         "topic_tags": [
           "Apoio na elaboração de relatórios e levantamentos administrativos"
         ],
@@ -1088,40 +1088,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "reprodutibilidade",
-        "statement": "Qual característica torna um levantamento mais auditável?",
+        "statement": "Outro servidor precisa reproduzir um total mensal, mas a planilha usa filtro de unidade e exclui cancelamentos sem documentar a regra. O relatório deve registrar:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "usar apenas conhecimento tácito.",
+            "body": "somente o total final, por se tratar de dado interno.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar filtros sem registro.",
+            "body": "apenas a data da última edição da planilha.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar filtros, critérios e fonte de modo que outra pessoa autorizada possa reproduzir o resultado.",
+            "body": "período, unidade, status excluídos e fonte para reprodução.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "substituir números por impressões.",
+            "body": "a interpretação do autor sem expor critérios.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "manter fórmulas ocultas sem documentação.",
+            "body": "a cor aplicada às linhas que ficaram visíveis.",
             "is_correct": false
           }
         ],
-        "explanation": "Reprodutibilidade facilita validação.",
+        "explanation": "A reprodução depende de período, filtro de unidade, exclusões e fonte, além do resultado.",
         "topic_tags": [
           "Apoio na elaboração de relatórios e levantamentos administrativos"
         ],
