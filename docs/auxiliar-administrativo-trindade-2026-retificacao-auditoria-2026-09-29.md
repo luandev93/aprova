@@ -449,4 +449,4 @@ Os 18 itens foram lidos; alternativas 001–017 revistas, 018 de assertivas pres
 | Razão <0,80 | 0 | 0 |
 | Cinco opções distintas e uma correta | 18/18 | 18/18 |
 
-CP 480 + DA-01–08 168 somam **648 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. A primeira passagem de Direito Administrativo está concluída; revisão jurídica independente, unicidade, reuso e dificuldade permanecem pendentes.
+CP 480 + DA-01–08 168 somam **648 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. A primeira passagem de DA-01–08 está concluída; DA-09 e demais tópicos da disciplina, além de revisão jurídica independente, unicidade, reuso e dificuldade, permanecem pendentes.
