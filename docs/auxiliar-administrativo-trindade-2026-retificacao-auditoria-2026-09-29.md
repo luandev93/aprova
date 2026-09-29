@@ -157,3 +157,17 @@ Os 20 itens foram lidos. Alternativas de 001–019 foram reescritas; 020 de asse
 | Cinco opções distintas e uma correta | 20/20 | 20/20 |
 
 CP-01–08 somam **210 itens revisados por tópico**, todos PENDENTE. A razão abaixo de 1,25 não comprova a qualidade do item; verificar também se a correta passa a ser sistematicamente curta, além de revisar unicidade, dificuldade e fundamentos na auditoria independente. Gate global 0/1.000.
+
+## Revisão completa de alternativas — AUX-CP-09 (Redação administrativa)
+
+Os 26 itens foram lidos. CP-09-001 repetia a operação de CP-08-015 (reconhecer a mesma enumeração de atributos); foi reautorado como revisão de frase subjetiva com prazo definido. As alternativas de 003–025 foram reescritas, mantendo o gabarito; 002 já havia sido tratado e 026 é de assertivas. Uma segunda passagem ajustou respostas longas sem mudar a decisão principal.
+
+| Métrica CP-09 | Antes | Depois |
+|---|---:|---:|
+| Questões | 26 | 26 |
+| Razão média de comprimento | 2,206 | 1,049 |
+| Razão >1,25 | 24 | 0 |
+| Razão >1,50 | 22 | 0 |
+| Cinco opções distintas e uma correta | 26/26 | 26/26 |
+
+CP-01–09 somam **236 itens revisados por tópico**, todos PENDENTE. O item reautorado e as demais alternativas precisam de revisão editorial independente e comparação semântica com o acervo; gate global 0/1.000.
