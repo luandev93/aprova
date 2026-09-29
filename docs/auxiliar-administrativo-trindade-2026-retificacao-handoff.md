@@ -219,3 +219,7 @@ Sanções e processo sancionador (17/17): alternativas 001–015 e 017 revistas,
 ### Revisão AUX-DA-14 — 29/09/2026
 
 Tribunais de Contas (14/14): alternativas 001–012 e 014 revistas, 013 preservado; CF arts. 31 e 70–75, EC 139/2026, conferidos. Razão média 3,196 → 1,139; >1,25: 13 → 0; <0,80: 0; estrutura 14/14. CP 480 + DA-01–14 280 = 760 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Verificar sobreposição com DA-04. Próximo DA-15, último da disciplina. Sem ações em produção.
+
+### Revisão AUX-DA-15 e primeira passagem de Direito Administrativo — 29/09/2026
+
+Processo administrativo (20/20): alternativas 001–019 revistas, 020 preservado; Lei 9.784/1999 conferida. Razão média 3,109 → 1,102; >1,25: 17 → 0; <0,80: 0; estrutura 20/20. **DA-01–15: 300/300 questões revisadas por tópico. CP 480 + DA 300 = 780 itens**, todos PENDENTE, gate 0/1.000. Próxima disciplina Informática (180), depois Português (240), triagem global de reuso, revisão independente, baseline e ensaio isolado. Sem migration, importação ou publicação.
