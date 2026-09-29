@@ -394,3 +394,17 @@ Os 20 itens foram lidos; alternativas 001–019 reescritas, 020 de assertivas pr
 | Cinco opções distintas e uma correta | 20/20 | 20/20 |
 
 CP 480 + DA-01–04 75 somam **555 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Revisão jurídica independente e triagem semântica global ainda necessárias.
+
+## Revisão completa de alternativas — AUX-DA-05 (Fiscalização e gestão de contratos)
+
+Os 20 itens foram lidos; alternativas 001–019 revistas, 020 de assertivas preservado. Os arts. 117–121 e 140 da Lei 14.133/2021 foram conferidos em texto oficial para fiscalização, preposto, reparação, responsabilidade e recebimento. Posições dos gabaritos mantidas.
+
+| Métrica DA-05 | Antes | Depois |
+|---|---:|---:|
+| Questões | 20 | 20 |
+| Razão média de comprimento | 2,785 | 1,125 |
+| Razão >1,25 | 19 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 20/20 | 20/20 |
+
+CP 480 + DA-01–05 95 somam **575 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Revisão jurídica independente, unicidade e triagem semântica global ainda necessárias.
