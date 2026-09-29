@@ -163,3 +163,7 @@ Prazos e demandas (26/26): alternativas 001–023 e 025–026 revistas; 024 pres
 ### Revisão AUX-CP-20 e fechamento da primeira passagem de CP — 29/09/2026
 
 Rotinas de apoio (26/26): alternativas 001–024 e 026 revistas; 025 preservado; 006, 007, 009 e 013 reautorados. Razão média 3,134 → 1,097; >1,25: 25 → 0; <0,80: 0; estrutura 26/26. **CP-01–20 somam 480/480 questões revisadas por tópico.** Nova varredura dos 20 JSON: média 1,054; zero >1,25, zero <0,80, cinco opções distintas e uma correta em todas; 480 PENDENTE, gate global 0/1.000. Próxima prioridade: Direito Administrativo (300 itens, 261 >1,25 na última leitura), seguida de Informática/Português; depois auditoria global de reuso, revisão independente, baseline real e ensaio isolado. Nenhuma migration, importação ou publicação.
+
+### Revisão AUX-DA-01 — 29/09/2026
+
+Agentes públicos (18/18): alternativas revistas; item 008 atualizado para EC 138/2025 (art. 37, XVI, b, acumulação de professor com outro cargo de qualquer natureza sob condições constitucionais). Razão média 2,248 → 1,062; >1,25: 16 → 0; <0,80: 2 → 0; estrutura 18/18. CP 480 + DA-01 18 = 498 itens revisados por tópico, todos PENDENTE; gate 0/1.000. Próxima DA-02, com revisão jurídica independente indispensável. Sem ações em produção.
