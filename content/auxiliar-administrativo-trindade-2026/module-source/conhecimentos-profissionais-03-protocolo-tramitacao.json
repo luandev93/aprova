@@ -655,31 +655,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "mesclar números informalmente.",
+            "body": "unificar os números por anotação simples, preservando apenas o cadastro mais antigo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "cancelar o mais antigo automaticamente.",
+            "body": "cancelar o protocolo anterior, pois o registro de data mais recente sempre prevalece.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar ambos.",
+            "body": "manter ambos sem verificar anexos e movimentações, aguardando pedido do interessado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "cancelar o mais novo sem conferir.",
+            "body": "cancelar o protocolo mais novo com base apenas no nome coincidente do requerente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "confirmar se são realmente duplicados, verificar anexos, datas e movimentações e seguir o procedimento de tratamento da duplicidade.",
+            "body": "comparar documentos, anexos e movimentações antes de tratar a eventual duplicidade pelo fluxo.",
             "is_correct": true
           }
         ],
