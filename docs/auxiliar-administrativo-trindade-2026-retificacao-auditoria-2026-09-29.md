@@ -534,3 +534,17 @@ Os 14 itens foram lidos; alternativas 001–012 e 014 revistas, 013 de assertiva
 | Cinco opções distintas e uma correta | 14/14 | 14/14 |
 
 CP 480 + DA-01–14 280 somam **760 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+## Revisão completa de alternativas — AUX-DA-15 (Processo administrativo)
+
+Os 20 itens foram lidos; alternativas 001–019 revistas, 020 de assertivas preservado. A Lei 9.784/1999 foi conferida em fonte oficial quanto a início, requerimento, competência, instrução, motivação, decisão, anulação, revogação e recurso. A alternativa correta de 003 manteve a exigência de domicílio para comunicações; posições dos gabaritos preservadas.
+
+| Métrica DA-15 | Antes | Depois |
+|---|---:|---:|
+| Questões | 20 | 20 |
+| Razão média de comprimento | 3,109 | 1,102 |
+| Razão >1,25 | 17 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 20/20 | 20/20 |
+
+**Primeira passagem por DA-01–15 concluída: 300/300 questões.** CP 480 + DA 300 = **780 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Faltam Informática (180) e Português (240), revisão semântica e jurídica independente, baseline real e ensaio isolado. A contagem de alternativas e razão de comprimento não certificam qualidade substantiva.
