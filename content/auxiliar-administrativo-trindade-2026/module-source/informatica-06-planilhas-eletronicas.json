@@ -233,7 +233,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Validação de impressão.",
+            "body": "Validação de Dados.",
             "is_correct": false
           },
           {
@@ -245,7 +245,7 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Filtro.",
+            "body": "Filtro de dados.",
             "is_correct": true
           },
           {
@@ -283,31 +283,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir todas as fórmulas por texto.",
+            "body": "substituir fórmulas por textos antes de construir o gráfico.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "converter cada célula em comentário.",
+            "body": "converter células em comentários para indicar os dados.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ordenar obrigatoriamente do maior para o menor antes de qualquer gráfico.",
+            "body": "ordenar sempre os valores antes de criar qualquer gráfico.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar os cabeçalhos e salvar como PDF.",
+            "body": "remover todos os cabeçalhos e exportar para PDF.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "selecionar os dados e inserir um tipo de gráfico apropriado.",
+            "body": "selecionar os dados e inserir um gráfico adequado à análise.",
             "is_correct": true
           }
         ],
@@ -333,31 +333,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Congelar a primeira linha.",
+            "body": "congelar a primeira linha para manter os títulos visíveis.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Converter a tabela em gráfico.",
+            "body": "converter os registros em gráfico de barras por setor.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Filtro somente na coluna Protocolo.",
+            "body": "filtrar Protocolo, sem classificar os registros.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Classificação personalizada com Setor como primeiro nível e Data como segundo.",
+            "body": "classificar por Setor e depois por Data crescente.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Mesclar as células de cada setor.",
+            "body": "mesclar todas as células pertencentes a cada setor.",
             "is_correct": false
           }
         ],
@@ -383,25 +383,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "=D2+E2=\"OK\"",
+            "body": "=SE(D2>E2;\"OK\";\"Pendente\")",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "=MÉDIA(D2:E2)",
+            "body": "=SE(D2<=E2;\"OK\";\"Pendente\")",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "=SOMA(D2:E2)",
+            "body": "=SE(D2>=E2;\"Pendente\";\"OK\")",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "=CONT.SE(D2:E2)",
+            "body": "=SE(D2=E2;\"OK\";\"Pendente\")",
             "is_correct": false
           },
           {
@@ -489,25 +489,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "MÉDIA",
+            "body": "CONT.SE",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "MÁXIMO",
+            "body": "SOMASES",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "SOMA",
+            "body": "MÉDIASE",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "SE",
+            "body": "CONT.VALORES",
             "is_correct": false
           }
         ],
@@ -583,31 +583,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Filtro oculta temporariamente linhas que não atendem ao critério; classificação reorganiza a ordem dos registros.",
+            "body": "filtrar oculta linhas que não atendem; classificar reorganiza registros.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Filtro converte os dados em gráfico; classificação converte em tabela.",
+            "body": "filtrar cria gráfico; classificar converte o intervalo em tabela.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Filtro altera permanentemente a ordem; classificação apaga linhas.",
+            "body": "filtrar altera a ordem definitiva; classificar apaga linhas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Filtro e classificação são exatamente o mesmo recurso.",
+            "body": "filtrar e classificar são apenas nomes do mesmo comando.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Classificação só funciona com números, e filtro só com texto.",
+            "body": "classificar só aceita números; filtrar só aceita textos.",
             "is_correct": false
           }
         ],
@@ -734,31 +734,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Converter a tabela em imagem e ordenar a imagem.",
+            "body": "Converter os dados em imagem e ordenar os pixels pela data.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Classificar por Data e apagar manualmente os concluídos.",
+            "body": "Classificar por Data e excluir manualmente os registros concluídos.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Usar SOMA na coluna Situação e ocultar a coluna Data.",
+            "body": "Somar valores da Situação e ocultar a coluna de Data.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Aplicar filtro para “Pendente” e depois classificar a coluna Data em ordem crescente.",
+            "body": "Filtrar Pendentes e classificar por Data em ordem crescente.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Excluir os concluídos e usar Mesclar Células.",
+            "body": "Excluir os concluídos e mesclar células de mesma data.",
             "is_correct": false
           }
         ],
@@ -885,31 +885,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "a soma dos valores de B nas linhas em que A corresponde a Compras.",
+            "body": "soma os valores de B nas linhas de Compras.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "a quantidade de células vazias em A2:A100.",
+            "body": "conta as células vazias da coluna A no intervalo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "a contagem de ocorrências da palavra Compras.",
+            "body": "conta as ocorrências de Compras, sem somar B.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "a soma de todos os valores de B, sem considerar A.",
+            "body": "soma todos os valores de B, qualquer que seja A.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "a média dos valores de B quando o setor for Compras.",
+            "body": "calcula a média de B nas linhas de Compras.",
             "is_correct": false
           }
         ],
