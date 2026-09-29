@@ -32,3 +32,10 @@ Na amostra lida de 18 questões (três primeiras de cada um dos três primeiros 
 - Bloqueios: revisão dos 43 itens lexicais, viés sistemático sobretudo nos 780 itens CP/DA, auditoria semântica e normativa, baseline real de produção sem PII, teste isolado e relatório de execução do script após as correções.
 - Migration: copiar a 000026 de Médico Plantonista aplicada na linha de produção e reservar 000027 para Auxiliar; conferir `schema_migrations` em leitura antes de qualquer aplicação. **Nenhuma migration executada.**
 - Sem manifesto final, importação, publicação ou deploy.
+
+## Continuação da revisão editorial — 29/09/2026
+
+- Reuso cognitivo confirmado em ORT-028 (combinação de grafias quase igual à de Técnico de Enfermagem), RED-002 (mesma decisão sobre campo Assunto de Enfermeiro), CV-005 e CV-006 (mesma aplicação simples de haver/fazer de outros cursos). Os quatro itens foram reautorados com operação diferente; a grafia de `coautor` e `reedição` foi confrontada com o Manual de Comunicação do Senado. Posições do gabarito preservadas.
+- Distratores de ATD-027, PROT-013, TRAM-021, BEM-004, PRES-004 e PRES-006 foram reescritos com alternativas comparáveis e erros plausíveis. Os prazos de PRES-004/006 foram conferidos contra o art. 1º e § 1º da Lei 9.873/1999. Todos seguem PENDENTE de revisão editorial independente.
+- Nova inspeção estrutural dos 59 arquivos / 1.200 itens: IDs únicos, cinco alternativas distintas, uma correta, nenhum enunciado estritamente repetido. Na comparação com 8.869 questões versionadas: **zero colisões normalizadas e 136 pares lexicais >=0,55 em 38 itens**. A triagem ainda exige leitura semântica; não equivale a aprovação.
+- Métrica de comprimento atualizada: CP 448/480 >1,25 (razão média 2,633); DA 261/300 >1,25 (2,562); Informática 107/180 (1,493); Português 52/240 (1,169). O trabalho pontual comprovou o método de revisão, mas o volume remanescente é grande. Nenhum item foi promovido a VALIDADA.
