@@ -478,3 +478,17 @@ Os 24 itens foram lidos; alternativas 001–022 e 024 revistas, 023 de assertiva
 | Cinco opções distintas e uma correta | 24/24 | 24/24 |
 
 CP 480 + DA-01–10 214 somam **694 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Ainda faltam DA-11–15, Informática, Português, revisão independente e verificações globais.
+
+## Revisão completa de alternativas — AUX-DA-11 (Prescrição e decadência)
+
+Os 17 itens foram lidos; alternativas 001–015 e 017 revistas, 016 de assertivas preservado. Art. 54 da Lei 9.784/1999 e arts. 1º–2º da Lei 9.873/1999 foram conferidos em texto oficial, preservando a distinção entre decadência de anulação, ação punitiva federal e prescrição intercorrente. Posições dos gabaritos mantidas. Itens 006 e 017 têm sobreposição cognitiva a resolver na triagem semântica.
+
+| Métrica DA-11 | Antes | Depois |
+|---|---:|---:|
+| Questões | 17 | 17 |
+| Razão média de comprimento | 2,243 | 1,060 |
+| Razão >1,25 | 13 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 17/17 | 17/17 |
+
+CP 480 + DA-01–11 231 somam **711 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Revisão independente e triagem global permanecem necessárias.
