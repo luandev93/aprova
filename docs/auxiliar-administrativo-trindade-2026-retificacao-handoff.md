@@ -223,3 +223,5 @@ Tribunais de Contas (14/14): alternativas 001–012 e 014 revistas, 013 preserva
 ### Revisão AUX-DA-15 e primeira passagem de Direito Administrativo — 29/09/2026
 
 Processo administrativo (20/20): alternativas 001–019 revistas, 020 preservado; Lei 9.784/1999 conferida. Razão média 3,109 → 1,102; >1,25: 17 → 0; <0,80: 0; estrutura 20/20. **DA-01–15: 300/300 questões revisadas por tópico. CP 480 + DA 300 = 780 itens**, todos PENDENTE, gate 0/1.000. Próxima disciplina Informática (180), depois Português (240), triagem global de reuso, revisão independente, baseline e ensaio isolado. Sem migration, importação ou publicação.
+
+Verificação agregada após DA-15: 15 JSON, 300 itens PENDENTE, razão média 1,094, nenhum fora de 0,80–1,25, cinco opções distintas e uma correta em todos. A auditoria global executável ainda depende de checkout/ambiente; não houve validação semântica independente.
