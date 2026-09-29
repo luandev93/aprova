@@ -75,7 +75,7 @@ export type CourseModule = {
   module_name: string | null;
 };
 
-export type PaymentStatus = "pending" | "partial" | "paid";
+export type PaymentStatus = "pending" | "partial" | "paid" | "test";
 
 export type AdminStudentSummary = {
   id: string;

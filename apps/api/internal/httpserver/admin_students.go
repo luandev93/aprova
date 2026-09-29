@@ -83,7 +83,7 @@ func positiveInt(raw string, fallback, maximum int) int {
 
 func validPaymentStatus(status string) bool {
 	switch status {
-	case "pending", "partial", "paid":
+	case "pending", "partial", "paid", "test":
 		return true
 	default:
 		return false
@@ -168,6 +168,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 				LEFT JOIN study s ON s.user_id = u.id
 				LEFT JOIN activity a ON a.user_id = u.id
 				WHERE u.role = 'student'
+					AND u.is_active
 					AND LOWER(u.email) <> LOWER($4)
 					AND ($1 = '' OR u.email ILIKE '%' || $1 || '%' OR u.display_name ILIKE '%' || $1 || '%')
 			)
@@ -214,7 +215,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 			SELECT u.id, u.email, u.display_name, u.created_at, COALESCE(u.payment_status, 'pending') AS payment_status,
 				(SELECT COUNT(*)::int FROM user_modules um WHERE um.user_id = u.id),
 				COALESCE((SELECT MAX(updated_at) >= now() - INTERVAL '90 seconds' FROM user_study_time WHERE user_id = u.id), false)
-			FROM users u WHERE u.id = $1 AND u.role = 'student' AND LOWER(u.email) <> LOWER($2)`, userID, adminEmail).Scan(
+			FROM users u WHERE u.id = $1 AND u.role = 'student' AND u.is_active AND LOWER(u.email) <> LOWER($2)`, userID, adminEmail).Scan(
 			&out.Student.ID, &out.Student.Email, &out.Student.DisplayName, &out.Student.CreatedAt, &out.Student.PaymentStatus, &out.Student.ModuleCount, &out.Student.IsOnline)
 		if err != nil {
 			if err == pgx.ErrNoRows {

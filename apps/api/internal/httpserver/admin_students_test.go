@@ -35,7 +35,7 @@ func TestPositiveInt(t *testing.T) {
 }
 
 func TestValidPaymentStatus(t *testing.T) {
-	for _, status := range []string{"pending", "partial", "paid"} {
+	for _, status := range []string{"pending", "partial", "paid", "test"} {
 		if !validPaymentStatus(status) {
 			t.Fatalf("expected %q to be valid", status)
 		}

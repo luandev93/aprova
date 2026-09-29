@@ -3,11 +3,14 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
-import { ChevronLeftIcon, ChevronRightIcon, TimerIcon, UserIcon } from "@/components/icons";
+import { ConfirmDialog } from "@/components/confirm-dialog";
+import { ChevronLeftIcon, ChevronRightIcon, TimerIcon, TrashIcon, UserIcon } from "@/components/icons";
 import {
   listAdminStudents,
+  setAccessUserStatus,
   setAdminStudentPaymentStatus,
   type AdminStudentList,
+  type AdminStudentSummary,
   type PaymentStatus,
 } from "@/lib/admin-api";
 import { toUserMessage } from "@/lib/errors";
@@ -18,6 +21,7 @@ const PAYMENT_OPTIONS: { value: PaymentStatus; label: string }[] = [
   { value: "paid", label: "Efetuado" },
   { value: "pending", label: "Pendente" },
   { value: "partial", label: "Parcial" },
+  { value: "test", label: "Teste" },
 ];
 
 function formatDuration(seconds: number) {
@@ -41,6 +45,9 @@ export default function AdminStudentsPage() {
   const [error, setError] = useState("");
   const [paymentSaving, setPaymentSaving] = useState("");
   const [paymentError, setPaymentError] = useState("");
+  const [removeTarget, setRemoveTarget] = useState<AdminStudentSummary | null>(null);
+  const [removeBusy, setRemoveBusy] = useState(false);
+  const [removeError, setRemoveError] = useState("");
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -108,6 +115,25 @@ export default function AdminStudentsPage() {
     }
   }
 
+  async function confirmRemove() {
+    if (!removeTarget) return;
+    setRemoveBusy(true);
+    setRemoveError("");
+    try {
+      await setAccessUserStatus(removeTarget.id, false);
+      setData((current) => current ? {
+        ...current,
+        students: current.students.filter((student) => student.id !== removeTarget.id),
+        total: Math.max(0, current.total - 1),
+      } : current);
+      setRemoveTarget(null);
+    } catch (caught) {
+      setRemoveError(toUserMessage(caught));
+    } finally {
+      setRemoveBusy(false);
+    }
+  }
+
   function submitSearch(event: React.FormEvent) {
     event.preventDefault();
     setPage(1);
@@ -153,6 +179,7 @@ export default function AdminStudentsPage() {
       </form>
 
       {paymentError && <div className="notice admin-payment-error" role="alert">{paymentError}</div>}
+      {removeError && <div className="notice admin-payment-error" role="alert">{removeError}</div>}
 
       {error ? (
         <section className="admin-state panel" role="alert">
@@ -181,6 +208,7 @@ export default function AdminStudentsPage() {
                   <th>Total</th>
                   <th>Última atividade</th>
                   <th><span className="sr-only">Abrir detalhes</span></th>
+                  <th><span className="sr-only">Remover</span></th>
                 </tr>
               </thead>
               <tbody>
@@ -224,6 +252,17 @@ export default function AdminStudentsPage() {
                         Ver detalhes <ChevronRightIcon size={15} />
                       </Link>
                     </td>
+                    <td>
+                      <button
+                        type="button"
+                        className="admin-student-remove"
+                        onClick={() => setRemoveTarget(student)}
+                        aria-label={`Remover ${student.display_name || student.email} da lista`}
+                        title="Desativar e remover da lista"
+                      >
+                        <TrashIcon size={15} />
+                      </button>
+                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -245,6 +284,17 @@ export default function AdminStudentsPage() {
       )}
 
       <p className="admin-tracking-note"><TimerIcon size={14} /> O tempo conta somente com a página visível e interação recente do aluno.</p>
+
+      <ConfirmDialog
+        open={removeTarget !== null}
+        title="Remover da lista de acompanhamento?"
+        description={`${removeTarget?.display_name || removeTarget?.email || ""} será desativado e deixará de aparecer aqui. Cadastro, pagamento e histórico serão preservados; reative em Controle de acesso quando quiser.`}
+        confirmLabel={removeBusy ? "Removendo..." : "Remover da lista"}
+        intent="warning"
+        busy={removeBusy}
+        onConfirm={() => void confirmRemove()}
+        onCancel={() => setRemoveTarget(null)}
+      />
     </div>
   );
 }
