@@ -99,3 +99,7 @@ Formulários e requerimentos (22/22): alternativas 001–021 reescritas; 022 de 
 ### Revisão AUX-CP-05 — 29/09/2026
 
 Arquivamento físico e digital (30/30): alternativas reescritas com foco em classificação, recuperação, controle de acesso, preservação e destinação. Razão média 2,235 → 1,033; itens >1,25: 28 → 0. CP-01–05 somam 140 questões revisadas por tópico. Todos os itens seguem PENDENTE, gate global 0/1.000. Próximo tópico: AUX-CP-06; sem migration, importação ou publicação.
+
+### Revisão AUX-CP-06 — 29/09/2026
+
+Controle de entrada, saída e tramitação (26/26): reescritas alternativas dos itens 001–020, 022–024 e 026; 021 e 025 preservados. Razão média 2,470 → 0,981; itens >1,25: 22 → 0. Cinco opções distintas e uma correta em 26/26. CP-01–06 totalizam 166 itens revisados por tópico, todos PENDENTE; gate global 0/1.000. Prosseguir para CP-07, revisão independente e baseline real conforme o runbook. Nenhuma operação de produção.
