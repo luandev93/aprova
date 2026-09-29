@@ -185,3 +185,17 @@ Os 20 itens foram lidos. Alternativas de 001–018 e 020 foram reescritas; 019 d
 | Cinco opções distintas e uma correta | 20/20 | 20/20 |
 
 CP-01–10 somam **256 itens revisados por tópico**, todos PENDENTE. A revisão independente de dificuldade, plausibilidade e unicidade, a triagem global de reuso, o baseline de produção e o ensaio isolado continuam pendentes. Gate global 0/1.000.
+
+## Revisão completa de alternativas — AUX-CP-11 (Consulta e lançamento em sistemas)
+
+Os 20 itens foram lidos. Os itens 003, 006, 009, 012 e 017 foram reautorados para reduzir reuso cognitivo próximo a CP-10, agora focando erro de formato, acesso com prazo, anexos divergentes, consolidação antes da importação e busca com comprovante. Alternativas de 001–018 e 020 foram revisadas; 019 de assertivas preservado. Posições dos gabaritos mantidas.
+
+| Métrica CP-11 | Antes | Depois |
+|---|---:|---:|
+| Questões | 20 | 20 |
+| Razão média de comprimento | 3,056 | 1,086 |
+| Razão >1,25 | 19 | 0 |
+| Razão >1,50 | 19 | 0 |
+| Cinco opções distintas e uma correta | 20/20 | 20/20 |
+
+CP-01–11 somam **276 itens revisados por tópico**, todos PENDENTE. Reexecutar comparação lexical global após os itens reautorados e submeter a revisão independente de unicidade, dificuldade e fundamento. Gate global 0/1.000; nenhuma ação de produção.
