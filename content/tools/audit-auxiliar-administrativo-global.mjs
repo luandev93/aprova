@@ -61,7 +61,7 @@ function normalize(text) {
 
 // Igualdade estrita para bloquear somente duplicatas que preservam acento e pontuação.
 function exactText(text) {
-  return String(text ?? "").normalize("NFC").toLocaleLowerCase("pt-BR").trim().replace(/\s+/g, " ");
+  return String(text ?? "").normalize("NFC").trim().replace(/\s+/g, " ");
 }
 
 function tokenSet(text) {
