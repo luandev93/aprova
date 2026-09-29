@@ -199,3 +199,7 @@ Poder de polícia (18/18): alternativas 001–017 revistas, 018 preservado; CTN,
 ### Revisão AUX-DA-09 — 29/09/2026
 
 Poderes administrativos (22/22): alternativas 001–019 e 021–022 revistas, 020 preservado. Itens 004, 011, 013, 014, 018 e 019 ganharam cenários ou novo foco para reduzir sobreposição com DA-08; CTN art. 78 conferido. Razão média 2,727 → 1,111; >1,25: 21 → 0; <0,80: 0; estrutura 22/22. CP 480 + DA-01–09 190 = 670 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-10. Sem migration, importação ou publicação.
+
+### Revisão AUX-DA-10 — 29/09/2026
+
+Princípios da Administração (24/24): alternativas 001–022 e 024 revistas, 023 preservado; CF art. 37 e Lei 9.784/1999 art. 2º conferidos. Razão média 2,554 → 1,074; >1,25: 21 → 0; <0,80: 0; estrutura 24/24. CP 480 + DA-01–10 214 = 694 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Atenção ao reuso semântico de publicidade/promoção pessoal em 003/007/020. Próximo DA-11. Sem ações em produção.
