@@ -91,3 +91,7 @@ Recebimento de documentos (28/28): alternativas de 001–027 revistas, 028 estru
 ### Revisão AUX-CP-03 — 29/09/2026
 
 Protocolo e tramitação (30/30): alternativas reescritas em 28 itens; 013 já havia sido retificado e 028 permanece de assertivas. Razão média 2,321 → 1,037; >1,25: 28 → 0. CP-01–03 somam 88 itens revisados por tópico. Todos continuam PENDENTE e sujeitos à revisão independente; o gate global segue 0/1.000. Próximo tópico: AUX-CP-04. Sem operações no banco.
+
+### Revisão AUX-CP-04 — 29/09/2026
+
+Formulários e requerimentos (22/22): alternativas 001–021 reescritas; 022 de assertivas preservada. Razão média 2,490 → 1,011; itens >1,25: 21 → 0. CP-01–04 agora somam 110 questões revisadas por tópico, todas PENDENTE. Próximo lote: AUX-CP-05; gate global 0/1.000; nenhuma operação em produção.
