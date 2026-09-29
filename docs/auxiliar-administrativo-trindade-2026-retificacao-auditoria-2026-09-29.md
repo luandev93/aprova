@@ -550,3 +550,17 @@ Os 20 itens foram lidos; alternativas 001–019 revistas, 020 de assertivas pres
 **Primeira passagem por DA-01–15 concluída: 300/300 questões.** CP 480 + DA 300 = **780 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Faltam Informática (180) e Português (240), revisão semântica e jurídica independente, baseline real e ensaio isolado. A contagem de alternativas e razão de comprimento não certificam qualidade substantiva.
 
 Nova leitura dos 15 JSON de Direito Administrativo confirmou **300 itens PENDENTE**, razão média agregada **1,094**, zero corretas >1,25, zero <0,80, cinco opções distintas e uma correta em todos. Essa verificação é estrutural e de comprimento; não resolve os sinais de reuso anotados nem valida os fundamentos.
+
+## Primeira revisão de Informática — AUX-INF-01 (Edição de texto)
+
+Os 16 itens foram lidos; alternativas 002, 003, 014–016 revistas, demais preservadas. Funções de comentários, controle de alterações, conversão de texto em tabela, Área de Transferência e abertura de PDF foram confrontadas com suporte oficial da Microsoft. Posições dos gabaritos mantidas.
+
+| Métrica INF-01 | Antes | Depois |
+|---|---:|---:|
+| Questões | 16 | 16 |
+| Razão média de comprimento | 1,139 | 1,040 |
+| Razão >1,25 | 4 | 0 |
+| Razão <0,80 | 1 | 0 |
+| Cinco opções distintas e uma correta | 16/16 | 16/16 |
+
+CP 480 + DA 300 + INF-01 16 = **796 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
