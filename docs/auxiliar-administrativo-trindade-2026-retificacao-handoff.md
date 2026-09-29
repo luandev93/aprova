@@ -237,3 +237,7 @@ Armazenamento em nuvem (8/8): alternativas 001, 002, 004, 006 e 008 revistas; de
 ### Revisão AUX-INF-03 — 29/09/2026
 
 Backup (10/10): alternativas 001, 002, 005, 006, 009 e 010 revistas; demais preservadas. Referências Microsoft/CISA conferidas. Razão média 1,406 → 1,124; >1,25: 6 → 0; <0,80: 0; estrutura 10/10. CP 480 + DA 300 + INF-01–03 34 = 814 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-04. Sem ações em produção.
+
+### Revisão AUX-INF-04 — 29/09/2026
+
+Hardware e software (10/10): alternativas 002, 004–007, 009 e 010 revistas; demais preservadas. Erro tipográfico em 006 corrigido; conceitos IBM/Microsoft conferidos. Razão média 1,725 → 1,132; >1,25: 7 → 0; <0,80: 0; estrutura 10/10. CP 480 + DA 300 + INF-01–04 44 = 824 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-05. Sem ações em produção.
