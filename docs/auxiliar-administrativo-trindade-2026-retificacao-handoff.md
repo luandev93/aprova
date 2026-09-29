@@ -151,3 +151,7 @@ Conferência de dados (24/24): alternativas 001–020 e 022–024 revistas; 021 
 ### Revisão AUX-CP-17 — 29/09/2026
 
 Relatórios e levantamentos (24/24): alternativas 001–021, 023 e 024 revistas; 022 preservado; 014, 020, 021 e 023 reautorados. Razão média 2,685 → 1,059; >1,25: 23 → 0; <0,80: 0; estrutura 24/24. CP-01–17 somam 408 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo tópico CP-18. Sem ações em produção.
+
+### Revisão AUX-CP-18 — 29/09/2026
+
+Localização e disponibilização de documentos (20/20): alternativas 001–018 e 020 revistas, 019 preservado; 015 reautorado para contenção de envio restrito. Razão média 3,392 → 1,070; >1,25: 19 → 0; <0,80: 0; estrutura 20/20. CP-01–18 somam 428 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo tópico CP-19. Sem ações em produção.
