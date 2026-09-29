@@ -63,31 +63,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Ela compacta automaticamente todos os arquivos antes de qualquer uso local.",
+            "body": "compacta todos os arquivos antes de permitir o uso local.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Ela mantém correspondência entre arquivos do dispositivo e da nuvem, propagando alterações conforme a sincronização.",
+            "body": "reflete alterações entre dispositivo e nuvem durante a sincronização.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Ela converte qualquer arquivo para PDF antes do envio à nuvem.",
+            "body": "converte automaticamente todo documento enviado em PDF.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Ela cria obrigatoriamente uma cópia offline imutável de cada arquivo.",
+            "body": "cria cópia offline imutável de cada arquivo da pasta.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Ela impede que arquivos sejam acessados por outros dispositivos do mesmo usuário.",
+            "body": "impede acesso aos arquivos pelo mesmo usuário em outro dispositivo.",
             "is_correct": false
           }
         ],
@@ -113,31 +113,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Ocupa o mesmo espaço local que um arquivo sempre disponível.",
+            "body": "consome todo o espaço local exigido pelo arquivo completo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Fica permanentemente bloqueado para edição.",
+            "body": "bloqueia permanentemente qualquer edição do conteúdo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "É automaticamente excluído da nuvem após o primeiro acesso.",
+            "body": "desaparece da nuvem assim que é aberto no computador.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Só pode ser visualizado pelo administrador do sistema.",
+            "body": "só fica visível ao administrador da conta de armazenamento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Pode aparecer no Explorador de Arquivos sem ocupar espaço local até ser aberto ou baixado.",
+            "body": "aparece no Explorador sem baixar o conteúdo até ser acessado.",
             "is_correct": true
           }
         ],
@@ -213,31 +213,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Está incorreto: sincronização pode propagar alterações e exclusões, enquanto backup é orientado à recuperação e deve ser planejado com essa finalidade.",
+            "body": "não: sincronização replica exclusões; backup planeja recuperação.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Está correto desde que o arquivo esteja em formato `.docx`.",
+            "body": "sim, desde que todos os arquivos da pasta estejam em formato `.docx`.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Está correto, porque todo arquivo sincronizado é necessariamente uma cópia imutável e independente.",
+            "body": "sim, pois a sincronização cria cópia independente e imutável.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Está correto, porque qualquer exclusão local jamais pode alcançar a nuvem.",
+            "body": "sim, porque nenhuma exclusão local pode chegar à nuvem.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Está incorreto apenas porque backup exige obrigatoriamente mídia física.",
+            "body": "não, porque backup sempre exige mídia física desconectada.",
             "is_correct": false
           }
         ],
@@ -314,31 +314,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Compartilhar consigo mesmo por link, pois links garantem abertura offline.",
+            "body": "compartilhar consigo por link, que garante leitura offline.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Excluir a pasta local para forçar o OneDrive a conservar uma cópia offline.",
+            "body": "apagar pasta local para forçar a criação de cópia offline.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Marcar os arquivos/pastas como sempre disponíveis neste dispositivo antes de ficar offline.",
+            "body": "marcar os itens como sempre disponíveis antes de sair da rede.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Marcar os arquivos como somente online e depois desligar a rede.",
+            "body": "marcar os itens como somente online e desligar a rede.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Desativar a conta do OneDrive e confiar no cache do navegador.",
+            "body": "desvincular a conta e depender apenas do cache do navegador.",
             "is_correct": false
           }
         ],
@@ -416,31 +416,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Somente online + link público + exclusão do histórico.",
+            "body": "Somente online + link público + remoção das versões antigas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Sincronização desativada + compartilhamento anônimo + Lixeira vazia.",
+            "body": "Sincronização desativada + link anônimo + Lixeira vazia.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Documentos sempre disponíveis no dispositivo + compartilhamento com pessoas específicas e edição + Histórico de versões.",
+            "body": "Disponibilidade offline + acesso específico para edição + versões.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Arquivo local fora do OneDrive + link público + compactação ZIP.",
+            "body": "Arquivo fora do OneDrive + link público + arquivo ZIP.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Marcar como somente online + remover permissões + salvar apenas em PDF.",
+            "body": "Somente online + nenhuma permissão + exportação em PDF.",
             "is_correct": false
           }
         ],
