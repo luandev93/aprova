@@ -48,31 +48,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar dados de cadastro de outra pessoa.",
+            "body": "completar dados ausentes pelo cadastro de pessoa com nome parecido, anotando a origem.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "abreviar o nome civil por iniciativa própria.",
+            "body": "abreviar o nome apresentado para ajustar o espaço, sem consultar regra de identificação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "completar por estimativa campos não comprovados.",
+            "body": "substituir data ilegível pela mais provável e deixar a conferência para etapa posterior.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar datas para evitar pendência.",
+            "body": "copiar apenas os campos já conhecidos do setor e dispensar os demais sem justificativa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "transcrever fielmente os dados e conferir os campos obrigatórios.",
+            "body": "transcrever os dados comprovados e conferir os campos exigidos antes de finalizar.",
             "is_correct": true
           }
         ],
@@ -99,31 +99,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "enviar assim mesmo porque o sistema aceitou.",
+            "body": "enviar o formulário incompleto, pois a permissão técnica de salvar equivale à validação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "verificar a informação necessária e completar/regularizar o campo conforme o procedimento.",
+            "body": "apurar o dado obrigatório e regularizar o campo conforme o procedimento do serviço.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "preencher com qualquer valor temporário.",
+            "body": "usar um valor provisório e pedir correção só se o setor final identificar a ausência.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ocultar o erro na observação.",
+            "body": "replicar o conteúdo do campo anterior, mesmo se tratar de informação diferente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "copiar o valor do campo anterior.",
+            "body": "incluir nota pessoal sobre a falta e marcar o pedido como integralmente preenchido.",
             "is_correct": false
           }
         ],
@@ -150,31 +150,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "rasurar e deixar ilegível.",
+            "body": "cobrir o dado errado com corretivo e reescrever por cima sem indicar a alteração.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar com corretivo sem qualquer registro.",
+            "body": "produzir nova informação estimada para substituir o campo de difícil leitura.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir o dado por estimativa.",
+            "body": "solicitar assinatura de qualquer terceiro para validar a rasura já feita no formulário.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "seguir a orientação institucional para correção, evitando adulteração informal do conteúdo.",
+            "body": "seguir a regra de correção do órgão sem adulterar informalmente o dado original.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "pedir a terceiro que assine a correção sem relação com o documento.",
+            "body": "apagar a folha do processo e manter apenas uma foto anterior sem relação registrada.",
             "is_correct": false
           }
         ],
@@ -201,31 +201,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "qualquer informação irrelevante para aumentar o texto.",
+            "body": "o histórico completo de atendimentos, mesmo quando não tem relação com o pedido.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apenas a cor do papel.",
+            "body": "a preferência do servidor de destino, sem necessidade de objeto identificado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o interessado, o pedido e elementos necessários à análise conforme o serviço.",
+            "body": "quem requer, o que se requer e os elementos exigidos para a análise do serviço.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "somente o nome do servidor que receberá.",
+            "body": "apenas o número de protocolo, pois ele substitui a descrição do objeto.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apenas a assinatura, sem pedido.",
+            "body": "somente os documentos anexos, sem relação com requerente ou providência pedida.",
             "is_correct": false
           }
         ],
@@ -252,31 +252,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "empregar o máximo de jargões.",
+            "body": "incluir a terminologia interna em todos os campos, ainda que o usuário não a conheça.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar frases claras e linguagem compreensível.",
+            "body": "escrever instruções claras, compreensíveis e compatíveis com as etapas reais.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar siglas internas sem explicação.",
+            "body": "resumir o procedimento em siglas sem legenda para caber em uma única página.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "escrever instruções contraditórias.",
+            "body": "retirar exemplos de campos complexos mesmo quando ajudam a evitar erros de preenchimento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "omitir exemplos quando forem necessários.",
+            "body": "misturar orientações de versões diferentes para cobrir mais situações em um modelo.",
             "is_correct": false
           }
         ],
@@ -303,31 +303,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar o requisito.",
+            "body": "aceitar o formulário como completo se o nome estiver digitado de forma legível.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o formulário para retirar o campo.",
+            "body": "copiar assinatura de documento anterior do mesmo usuário, guardando nota interna.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar/orientar a pendência conforme o fluxo.",
+            "body": "registrar a falta e orientar a assinatura conforme o fluxo do requerimento.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "copiar assinatura de outro documento.",
+            "body": "retirar o campo obrigatório da via recebida para permitir o encaminhamento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "assinar pelo usuário.",
+            "body": "pedir ao servidor do balcão que assine em lugar do interessado sem procuração.",
             "is_correct": false
           }
         ],
@@ -354,31 +354,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "restritos a linguagem técnica.",
+            "body": "exclusivamente técnicos e padronizados, para impedir relatos em linguagem comum.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "simplificados e de fácil compreensão, facultada sua utilização.",
+            "body": "simplificados e compreensíveis, sendo facultativo ao usuário utilizá-los.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "sem identificação do serviço.",
+            "body": "obrigatórios para toda manifestação, ainda que o usuário escolha outro canal.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "somente manuscritos.",
+            "body": "reservados a reclamações, com exclusão de sugestões e solicitações de providência.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "complexos e de uso obrigatório em qualquer caso.",
+            "body": "disponíveis apenas após a identificação presencial do usuário na unidade.",
             "is_correct": false
           }
         ],
@@ -405,31 +405,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar a inconsistência e buscar confirmação/correção antes de consolidar a informação.",
+            "body": "anotar a divergência e pedir confirmação antes de consolidar o endereço no registro.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o comprovante.",
+            "body": "usar o endereço do anexo sem registrar que ele diverge do campo principal.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar o anexo.",
+            "body": "manter ambos no mesmo campo, sem indicar qual será utilizado na comunicação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar os dois no mesmo campo.",
+            "body": "substituir no comprovante o endereço pela informação lançada no formulário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "escolher o endereço mais curto.",
+            "body": "escolher o endereço mais recente pela aparência do documento apresentado.",
             "is_correct": false
           }
         ],
@@ -456,31 +456,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "solicitar esclarecimento/complementação para identificar precisamente o pedido.",
+            "body": "pedir complementação para identificar a providência concretamente solicitada.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "completar o objeto por conta própria.",
+            "body": "atribuir ao texto o objeto mais frequente no setor e registrar a suposição como pedido.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "trocar o requerente.",
+            "body": "encaminhar para qualquer unidade e deixar que ela escolha a providência necessária.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "deferir qualquer pedido possível.",
+            "body": "considerar deferido o requerimento porque não há objeto específico a negar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "arquivar como resolvido.",
+            "body": "arquivar como resolvido sem solicitar esclarecimento ao interessado.",
             "is_correct": false
           }
         ],
@@ -507,31 +507,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir o formulário por mensagem verbal.",
+            "body": "escolher a versão com mais campos e impor seu uso sem conferir as regras vigentes.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "permitir alterações individuais em cada cópia.",
+            "body": "permitir que cada setor retire campos incompatíveis e mantenha seu próprio modelo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "manter ambos indefinidamente sem revisão.",
+            "body": "alternar modelos por dia de atendimento até verificar qual é mais rápido.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "remover todos os campos obrigatórios.",
+            "body": "substituir o formulário por orientação oral sem registrar os dados essenciais.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "adotar versão padronizada e controlada, com identificação da versão vigente.",
+            "body": "definir modelo vigente, padronizar os campos e controlar a versão distribuída.",
             "is_correct": true
           }
         ],
@@ -558,31 +558,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ausência de identificação.",
+            "body": "opiniões pessoais do redator, para aproximar o documento da linguagem cotidiana.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "subjetividade, opiniões pessoais e linguagem rebuscada.",
+            "body": "texto longo e genérico, para abranger todos os pedidos sem adaptação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "clareza, precisão, objetividade, impessoalidade e padronização conforme o modelo aplicável.",
+            "body": "clareza, precisão, impessoalidade e uso do modelo institucional aplicável.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "frases ambíguas para permitir múltiplas interpretações.",
+            "body": "abreviações criadas pela unidade, dispensando padronização entre setores.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "abreviações particulares e informalidade.",
+            "body": "construções ambíguas que permitam mais de uma interpretação pelo destinatário.",
             "is_correct": false
           }
         ],
