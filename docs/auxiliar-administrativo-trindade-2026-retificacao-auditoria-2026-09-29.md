@@ -634,3 +634,17 @@ Os 18 itens foram lidos; alternativas 004–007, 009, 011, 014 e 017 revistas; d
 | Cinco opções distintas e uma correta | 18/18 | 18/18 |
 
 O único sinal de comprimento restante é **003** (razão 1,333): a referência absoluta literal `$A$1` tem quatro caracteres, contra alternativas de dois ou três caracteres. Preservar as formas de referência corretas tem prioridade sobre alongar artificialmente os tokens. CP 480 + DA 300 + INF-01–06 72 = **852 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+## Primeira revisão de Informática — AUX-INF-07 (Formatação de documentos)
+
+Os 12 itens foram lidos; alternativas 001, 002, 004–006, 009–010 e 012 revistas. O item 012 foi reautorado para atualização de sumário automático após mudança de títulos e paginação, distinguindo-o do 006 sobre manutenção de Estilos. Funções de estilos, espaçamento, primeira página diferente e sumário conferidas no suporte Microsoft; posições dos gabaritos mantidas.
+
+| Métrica INF-07 | Antes | Depois |
+|---|---:|---:|
+| Questões | 12 | 12 |
+| Razão média de comprimento | 1,215 | 1,005 |
+| Razão >1,25 | 7 | 0 |
+| Razão <0,80 | 1 | 0 |
+| Cinco opções distintas e uma correta | 12/12 | 12/12 |
+
+CP 480 + DA 300 + INF-01–07 84 = **864 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
