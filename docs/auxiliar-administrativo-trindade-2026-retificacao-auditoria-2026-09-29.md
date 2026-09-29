@@ -87,3 +87,17 @@ Os 30 itens foram lidos e as alternativas de 001–012 e 014–027, 029–030 fo
 | Cinco opções distintas e uma correta | 30/30 | 30/30 |
 
 Os três tópicos CP-01–03 somam **88 itens revisados**; todos continuam PENDENTE. O equilíbrio de comprimento é apenas um indicador, sem certificação de dificuldade ou de unicidade semântica.
+
+## Revisão completa de alternativas — AUX-CP-04 (Formulários e requerimentos)
+
+Os 22 itens foram lidos, com alternativas 001–021 reescritas. O item 022 de assertivas manteve suas opções. Em 018, o texto correto e a explicação foram ajustados para explicitar pedido, processo e anexos, e substituir distratores caricaturais por pedidos insuficientemente definidos. A Lei 13.460/2017 (art. 10, § 6º, formulários simplificados e uso facultativo) e o eMAG para acessibilidade de formulários foram consultados em fontes institucionais.
+
+| Métrica CP-04 | Antes | Depois |
+|---|---:|---:|
+| Questões | 22 | 22 |
+| Razão média de comprimento | 2,490 | 1,011 |
+| Razão >1,25 | 21 | 0 |
+| Razão >1,50 | 20 | 0 |
+| Cinco opções distintas e uma correta | 22/22 | 22/22 |
+
+CP-01–04 somam **110 itens revisados por tópico**. Todos permanecem PENDENTE; faltam revisão independente, auditoria semântica contra produção e ensaio isolado.
