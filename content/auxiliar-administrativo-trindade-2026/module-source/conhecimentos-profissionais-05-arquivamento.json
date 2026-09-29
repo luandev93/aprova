@@ -543,31 +543,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "marca do armário.",
+            "body": "registrar apenas a sala de onde saiu, sem identificar quem ficará com a pasta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "quantidade de clipes.",
+            "body": "anotar somente o título da pasta, pois o local pode ser presumido pelo assunto.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "cor da pasta.",
+            "body": "usar um comprovante genérico sem data para qualquer empréstimo interno.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "nome do documento apenas.",
+            "body": "alterar a posição da pasta no índice como se já tivesse sido devolvida.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "data da retirada, responsável e previsão/local de devolução.",
+            "body": "registrar data, responsável e local ou previsão de devolução conforme o fluxo.",
             "is_correct": true
           }
         ],
@@ -593,31 +593,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituem o conteúdo do documento.",
+            "body": "dispensam a leitura do documento, já que descrevem seu conteúdo integralmente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ajudam na identificação, contexto e recuperação.",
+            "body": "ajudam a identificar contexto, origem e critérios de recuperação da peça.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "dispensam política de acesso.",
+            "body": "substituem o controle de acesso, pois basta conhecer o assunto para consultar.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "eliminam necessidade de backup.",
+            "body": "autorizam alterar o documento sem registrar versão ou responsável pela edição.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "autorizam alteração livre do arquivo.",
+            "body": "eliminam a necessidade de cópia de segurança do repositório institucional.",
             "is_correct": false
           }
         ],
@@ -643,31 +643,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "obrigatória todo semestre.",
+            "body": "adequada se a equipe concordar verbalmente que as peças não são consultadas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "adequada para qualquer cópia.",
+            "body": "suficiente quando há pouco espaço, mesmo sem avaliação de temporalidade.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "adequada se houver pouco espaço.",
+            "body": "permitida se uma imagem estiver em pasta digital, ainda que sem destinação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "inadequada; eliminação depende de avaliação e regras de temporalidade/destinação.",
+            "body": "indevida sem avaliação e procedimento de temporalidade e destinação aplicáveis.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "suficiente se os documentos estiverem digitalizados.",
+            "body": "obrigatória a cada semestre para reduzir volume do arquivo corrente.",
             "is_correct": false
           }
         ],
@@ -693,31 +693,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "garantir backup externo.",
+            "body": "formar backup externo confiável porque as cinco cópias estão na mesma pasta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "aumentar clareza.",
+            "body": "garantir autenticidade, já que uma versão confirma automaticamente as outras.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "melhorar autenticidade automaticamente.",
+            "body": "dispensar metadados porque o conteúdo idêntico é suficiente para localizar.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "gerar confusão sobre qual cópia é válida e elevar redundância desnecessária.",
+            "body": "confundir a versão de referência e manter redundância sem controle de cópias.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "eliminar necessidade de metadados.",
+            "body": "substituir o controle de acesso por uma distribuição maior de arquivos.",
             "is_correct": false
           }
         ],
@@ -743,31 +743,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "possuem uso administrativo frequente.",
+            "body": "são consultados frequentemente na execução das atividades administrativas.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "não possuem valor administrativo.",
+            "body": "têm guarda permanente definida apenas pelo fato de estarem no setor.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "não podem ser digitalizados.",
+            "body": "não possuem valor administrativo após sua primeira utilização.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "devem ser eliminados rapidamente.",
+            "body": "devem ser eliminados assim que a fase de análise terminar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "precisam ficar inacessíveis.",
+            "body": "precisam ficar fora do alcance dos servidores que executam o serviço.",
             "is_correct": false
           }
         ],
@@ -793,31 +793,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar acondicionamento adequado e ambiente protegido de agentes de deterioração.",
+            "body": "acondicionar adequadamente e proteger contra umidade, poeira e deterioração.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar clipes enferrujados como padrão.",
+            "body": "usar grampos oxidados para impedir que folhas se separem no transporte.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "deixar expostos à luz e poeira.",
+            "body": "dobrar peças grandes sem critério para caberem em qualquer caixa.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "dobrar documentos grandes aleatoriamente.",
+            "body": "manter o arquivo sob luz direta para facilitar inspeção durante o expediente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "armazenar em local sujeito a umidade.",
+            "body": "empilhar documentos úmidos e digitalizá-los apenas quando houver consulta.",
             "is_correct": false
           }
         ],
@@ -843,31 +843,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "cópias em dispositivos pessoais sem controle.",
+            "body": "manter cópia em dispositivo pessoal do servidor para agilizar trabalho remoto.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "acesso amplo para facilitar busca.",
+            "body": "usar senha única do setor, alterada somente quando alguém sair da equipe.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "senha compartilhada publicamente.",
+            "body": "conceder leitura irrestrita e restringir apenas a impressão dos arquivos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "permissões por necessidade funcional e registro conforme política.",
+            "body": "atribuir permissões por necessidade funcional e registrar acesso conforme a política.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "link público permanente.",
+            "body": "criar link público temporário para que a equipe encontre o processo facilmente.",
             "is_correct": false
           }
         ],
@@ -893,31 +893,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "é alterada diariamente.",
+            "body": "a estrutura é alterada diariamente para acompanhar o volume de cada servidor.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "substitui todo sistema de protocolo.",
+            "body": "ela substitui o identificador de protocolo em toda consulta ao processo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "os identificadores são removidos.",
+            "body": "os nomes dos processos são omitidos para reduzir o tamanho das pastas.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "cada usuário cria variações sem regra.",
+            "body": "cada usuário pode acrescentar sua própria camada sem regra de classificação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "corresponde ao padrão institucional e facilita recuperação.",
+            "body": "o arranjo segue padrão institucional e facilita localização e recuperação.",
             "is_correct": true
           }
         ],
@@ -943,31 +943,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "renomear cada cópia aleatoriamente.",
+            "body": "editar cópias em paralelo e escolher a que recebeu mais alterações por último.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar histórico.",
+            "body": "apagar o histórico anterior para que somente a versão final seja encontrada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar controle de versão/check-in ou procedimento institucional equivalente.",
+            "body": "usar check-in ou controle de versão institucional antes de disponibilizar a edição.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "editar cópias paralelas sem comunicação.",
+            "body": "salvar com nome aleatório a cada retorno para preservar todas as alternativas.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "compartilhar por contas pessoais.",
+            "body": "enviar o arquivo por conta pessoal e recolocá-lo quando a análise terminar.",
             "is_correct": false
           }
         ],
@@ -993,31 +993,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "arquivo só existe enquanto o processo tramita.",
+            "body": "o encerramento impede consulta e exige nova abertura para qualquer referência.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "consulta posterior invalida o encerramento.",
+            "body": "documento encerrado perde automaticamente toda função de prova do que ocorreu.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "documento encerrado não precisa de identificação.",
+            "body": "a nova consulta reabre o prazo de resposta original mesmo sem novo pedido.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "todo processo encerrado deve ser destruído.",
+            "body": "o processo deve ser eliminado sempre que sua tramitação atingir a etapa final.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "documentos podem manter valor administrativo/probatório mesmo após encerramento da tramitação.",
+            "body": "o valor administrativo ou probatório pode persistir após o encerramento da tramitação.",
             "is_correct": true
           }
         ],
