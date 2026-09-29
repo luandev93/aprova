@@ -88,40 +88,40 @@
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
         "style": "assunto",
-        "statement": "O campo “Assunto” de uma comunicação administrativa deve, preferencialmente:",
+        "statement": "Após enviar um ofício, o setor identifica que o número do processo citado no corpo do texto estava incorreto. Qual providência preserva a rastreabilidade da comunicação?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "usar expressão genérica como “Diversos” sempre que houver mais de um parágrafo.",
+            "body": "Substituir silenciosamente o arquivo enviado, mantendo o mesmo identificador e sem registrar a alteração.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ser deixado em branco em documentos formais.",
+            "body": "Pedir ao destinatário que ignore a referência equivocada, sem produzir novo registro no processo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "reproduzir integralmente o corpo do texto.",
+            "body": "Editar apenas a cópia interna do ofício, pois a divergência externa será resolvida na próxima resposta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "conter apenas o nome do remetente.",
+            "body": "Abrir novo processo para o mesmo assunto, sem relacioná-lo ao ofício e ao expediente anteriores.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "resumir de forma objetiva o conteúdo ou finalidade do documento.",
+            "body": "Enviar comunicação retificadora que identifique o ofício anterior e informe expressamente a referência correta.",
             "is_correct": true
           }
         ],
-        "explanation": "Um assunto descritivo facilita triagem, leitura e recuperação documental.",
+        "explanation": "A retificação deve permitir que destinatário e setor localizem o expediente original e compreendam exatamente o dado corrigido. Trocar arquivos sem registro ou criar expediente desconectado prejudica a rastreabilidade.",
         "topic_tags": [
           "Elaboração de ofícios, memorandos, declarações e comunicações internas"
         ],
