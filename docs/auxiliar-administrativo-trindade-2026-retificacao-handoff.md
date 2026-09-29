@@ -131,3 +131,7 @@ Agendas e reuniões (20/20): alternativas 001–018 reescritas; 019 reautorado p
 ### Revisão AUX-CP-13 — 29/09/2026
 
 Controle de materiais e documentos (18/18): alternativas 001–016 e 018 revistas, 017 de assertivas preservado. Razão média 3,065 → 1,057; >1,25: 16 → 0; estrutura 18/18. CP-01–13 somam 314 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo tópico CP-14; reexecutar auditoria global após lotes e manter revisão independente. Sem operações de produção.
+
+### Revisão AUX-CP-14 — 29/09/2026
+
+Planilhas e controles (24/24): 015 e 024 reautorados para afastar reuso cognitivo; alternativas 001–021 e 023 revistas; 022 de assertivas preservado. Razão média 2,620 → 1,005; >1,25: 22 → 0; estrutura 24/24. CP-01–14 somam 338 itens revisados por tópico, todos PENDENTE; gate 0/1.000. Próximo tópico CP-15. Sem migration, importação ou publicação.
