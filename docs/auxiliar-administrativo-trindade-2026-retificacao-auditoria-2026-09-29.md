@@ -648,3 +648,17 @@ Os 12 itens foram lidos; alternativas 001, 002, 004–006, 009–010 e 012 revis
 | Cinco opções distintas e uma correta | 12/12 | 12/12 |
 
 CP 480 + DA 300 + INF-01–07 84 = **864 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+## Primeira revisão de Informática — AUX-INF-08 (Internet e navegadores)
+
+Os dez itens foram lidos; alternativas 001, 002 e 004–010 revistas, 003 preservado. Cache, cookies, histórico de downloads, InPrivate e sincronização de Favoritos conferidos no suporte oficial do Microsoft Edge. Posições dos gabaritos mantidas.
+
+| Métrica INF-08 | Antes | Depois |
+|---|---:|---:|
+| Questões | 10 | 10 |
+| Razão média de comprimento | 1,834 | 1,101 |
+| Razão >1,25 | 8 | 0 |
+| Razão <0,80 | 1 | 0 |
+| Cinco opções distintas e uma correta | 10/10 | 10/10 |
+
+CP 480 + DA 300 + INF-01–08 94 = **874 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
