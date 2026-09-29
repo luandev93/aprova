@@ -49,25 +49,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "eliminar necessidade de destino.",
+            "body": "registrar o destino provável como unidade que recebeu o processo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "dispensar número de protocolo.",
+            "body": "registrar apenas o prazo final previsto para a demanda.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "substituir o conteúdo do processo.",
+            "body": "confirmar os anexos sem identificar a unidade de origem.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "garantir deferimento.",
+            "body": "indicar a decisão final mesmo antes da análise.",
             "is_correct": false
           }
         ],
@@ -93,25 +93,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o resultado final do processo.",
+            "body": "resultado da análise e data de ciência do interessado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apenas o nome do interessado.",
+            "body": "nome do interessado e quantidade de peças remetidas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "somente o número de páginas.",
+            "body": "unidade de origem e prazo final previsto, sem destino.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "somente a cor da capa.",
+            "body": "número de volumes e etapa de análise na origem.",
             "is_correct": false
           },
           {
@@ -143,7 +143,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ser alterado apenas pelo usuário externo.",
+            "body": "representar a próxima etapa prevista, mesmo antes da remessa.",
             "is_correct": false
           },
           {
@@ -155,19 +155,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "ser preenchido com previsão informal.",
+            "body": "reproduzir a situação informada verbalmente pelo interessado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ficar sempre como “em análise”.",
+            "body": "permanecer em análise enquanto houver qualquer pendência.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "substituir toda movimentação.",
+            "body": "substituir o histórico de remessas e recebimentos.",
             "is_correct": false
           }
         ],
@@ -193,13 +193,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ser encerrado automaticamente.",
+            "body": "ficar na unidade de origem até conclusão de todas as etapas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ser enviado a qualquer unidade disponível.",
+            "body": "ser remetido à unidade com menor fila, com anotação do prazo.",
             "is_correct": false
           },
           {
@@ -211,13 +211,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "receber novo número.",
+            "body": "ser autuado novamente na unidade responsável pela etapa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "permanecer no setor de origem.",
+            "body": "ter o status alterado sem registro de saída e recebimento.",
             "is_correct": false
           }
         ],
@@ -243,25 +243,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir a assinatura.",
+            "body": "comprovar por si só a ciência formal do interessado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "eliminar anexos.",
+            "body": "indicar que todos os anexos foram conferidos.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "definir o mérito.",
+            "body": "fixar automaticamente o mérito da decisão administrativa.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "impedir qualquer atraso.",
+            "body": "demonstrar que a demanda será concluída no prazo.",
             "is_correct": false
           },
           {
@@ -299,25 +299,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "sem critério para preservar neutralidade.",
+            "body": "pela data de autuação, ignorando prioridades específicas do fluxo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "sempre do mais novo para o mais antigo.",
+            "body": "pela data de recebimento no setor, sem verificar o prazo restante.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "somente pelo tamanho do processo.",
+            "body": "pela ordem de chegada física, ainda que o sistema aponte prioridade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "pela preferência pessoal do servidor.",
+            "body": "pelo volume de páginas, com os processos mais curtos primeiro.",
             "is_correct": false
           }
         ],
@@ -343,19 +343,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ser marcado como concluído.",
+            "body": "indicar conclusão da etapa, mantendo anotação da falta do documento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ser movido sem registro.",
+            "body": "indicar tramitação regular para a próxima unidade, sem pendência.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser duplicado.",
+            "body": "indicar suspensão definitiva apenas pela ausência da peça.",
             "is_correct": false
           },
           {
@@ -367,7 +367,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "ser apagado.",
+            "body": "indicar arquivo provisório, independentemente da etapa efetiva.",
             "is_correct": false
           }
         ],
@@ -393,7 +393,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "cor do papel.",
+            "body": "data de autuação e assunto, sem consultar remessas posteriores.",
             "is_correct": false
           },
           {
@@ -405,19 +405,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "fonte usada no requerimento.",
+            "body": "nome do interessado e unidade em que o pedido foi protocolado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "nome do computador do usuário.",
+            "body": "prazo final e unidade que realizou a primeira análise.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "quantidade de grampos.",
+            "body": "número de páginas e relação de anexos existentes.",
             "is_correct": false
           }
         ],
@@ -443,7 +443,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar registros anteriores.",
+            "body": "alterar o setor de origem para B sem examinar as remessas.",
             "is_correct": false
           },
           {
@@ -455,19 +455,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar o processo físico.",
+            "body": "considerar A como localização válida até a próxima remessa formal.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar o sistema.",
+            "body": "considerar B como destino definitivo sem conciliar o registro.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar novo processo.",
+            "body": "abrir outro processo para B e manter o original em A.",
             "is_correct": false
           }
         ],
@@ -499,25 +499,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "ocultar a data para não gerar indicador.",
+            "body": "registrar nova entrada na unidade para recalcular o prazo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "atribuir novo número.",
+            "body": "encaminhar o processo à origem sem investigar o motivo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar o processo.",
+            "body": "registrar conclusão administrativa com análise ainda pendente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "marcar automaticamente como concluído.",
+            "body": "alterar o prazo interno para refletir os 12 dias transcorridos.",
             "is_correct": false
           }
         ],
