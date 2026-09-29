@@ -352,3 +352,17 @@ Os 18 itens foram lidos e as alternativas reescritas para distinguir cargo, empr
 | Cinco opções distintas e uma correta | 18/18 | 18/18 |
 
 O tópico continua PENDENTE de revisão jurídica independente, sobretudo quanto à unicidade e ao alcance das formulações doutrinárias. CP 480 e DA-01 18 somam **498 itens revisados por tópico**; gate global 0/1.000.
+
+## Revisão completa de alternativas — AUX-DA-02 (Atos administrativos)
+
+Os 25 itens foram lidos; alternativas 001–024 foram reescritas, 025 de assertivas preservado. O texto legal dos arts. 53–55 da Lei 9.784/1999 e art. 2º da Lei 4.717/1965 foi reconferido em fontes oficiais para anulação, revogação, decadência, convalidação e vícios. Em 013, a resposta manteve expressamente defeito sanável e ausência de lesão ao interesse público ou prejuízo a terceiros. Posições dos gabaritos mantidas.
+
+| Métrica DA-02 | Antes | Depois |
+|---|---:|---:|
+| Questões | 25 | 25 |
+| Razão média de comprimento | 2,110 | 1,088 |
+| Razão >1,25 | 21 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 25/25 | 25/25 |
+
+CP 480 + DA-01/02 43 somam **523 itens revisados por tópico**, todos PENDENTE. Revisão jurídica independente e triagem de reuso seguem pendentes. Gate 0/1.000.
