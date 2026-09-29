@@ -609,31 +609,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "verificar a instrução e usar a forma prevista para indicar não aplicabilidade, quando necessário.",
+            "body": "consultar a instrução e assinalar não aplicabilidade da forma prevista, se necessário.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "preencher com informação inventada.",
+            "body": "preencher o campo com dado provável para que o sistema aceite a conclusão do formulário.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar a pergunta.",
+            "body": "copiar a resposta do campo anterior, sem verificar se trata da mesma condição.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "copiar conteúdo de outro campo.",
+            "body": "retirar do modelo a expressão “se aplicável” para evitar dúvida em pedidos futuros.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "excluir o formulário.",
+            "body": "deixar o campo sem qualquer indicação mesmo quando o roteiro exige registro da situação.",
             "is_correct": false
           }
         ],
@@ -660,31 +660,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar a pendência e orientar a juntada quando o documento for efetivamente exigido.",
+            "body": "registrar a falta e orientar juntada se o comprovante for exigido para o serviço.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "remover a referência do requerimento.",
+            "body": "retirar do requerimento a referência ao anexo ausente sem consultar o interessado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir por documento de terceiro.",
+            "body": "juntar documento de outro processo que contenha endereço semelhante ao declarado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "considerar completo.",
+            "body": "considerar o conjunto completo porque o documento principal menciona o Anexo I.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar um anexo vazio.",
+            "body": "numerar uma folha em branco como comprovante até que o usuário retorne ao setor.",
             "is_correct": false
           }
         ],
@@ -711,31 +711,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aceitar sem conferir.",
+            "body": "aceitar a data porque foi o usuário quem a declarou no campo do formulário.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "corrigir para a data que imaginar.",
+            "body": "substituir 31/02 pela última data válida do mês sem consultar a origem da informação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "excluir todo o pedido.",
+            "body": "ignorar o campo e encaminhar como preenchido para evitar atraso do processo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apontar a inconsistência e solicitar correção/confirmar o dado conforme o fluxo.",
+            "body": "apontar o erro e confirmar a data correta pelo procedimento antes de registrá-la.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o mês sem informar.",
+            "body": "excluir o requerimento inteiro, inclusive anexos válidos, por causa do erro material.",
             "is_correct": false
           }
         ],
@@ -762,31 +762,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "quanto mais dados, melhor, independentemente da finalidade.",
+            "body": "solicitar o máximo de dados pessoais, ainda que não sejam usados para decidir o serviço.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "campos devem ser pertinentes à finalidade do serviço e às regras aplicáveis, evitando coleta desnecessária.",
+            "body": "avaliar pertinência e finalidade do campo antes de coletar informação do usuário.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "todos os campos devem ser públicos.",
+            "body": "publicar os campos pessoais recebidos para facilitar conferência por outros usuários.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "todo dado pessoal deve ser exigido por padrão.",
+            "body": "impedir toda coleta de dado pessoal, mesmo quando necessário à prestação do serviço.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "informação pessoal nunca pode ser solicitada.",
+            "body": "repetir informação já documentada em todos os modelos para reforçar a autenticidade.",
             "is_correct": false
           }
         ],
@@ -813,31 +813,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar o protocolo.",
+            "body": "rejeitar toda versão anterior de imediato, independentemente de regra de transição.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o formulário antigo como se fosse o novo.",
+            "body": "alterar a via antiga para parecer modelo atual sem informar como foi recebida.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "verificar a versão vigente e a regra de transição, orientando regularização quando necessária sem inventar requisitos.",
+            "body": "conferir a versão vigente e eventual transição antes de orientar a regularização.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "aceitar sempre qualquer versão.",
+            "body": "aceitar qualquer modelo antigo porque o usuário preencheu seus campos corretamente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "rejeitar automaticamente sem verificar se há procedimento de transição.",
+            "body": "abrir novo protocolo e eliminar o registro inicial sem relacionar os documentos.",
             "is_correct": false
           }
         ],
@@ -864,31 +864,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "confirmar se são pedidos distintos, vias para finalidades diferentes ou duplicidade, evitando registro redundante indevido.",
+            "body": "comparar objeto e finalidade das vias para distinguir pedidos diferentes de duplicação.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "atribuir o mesmo número sem registro.",
+            "body": "atribuir o mesmo número às duas vias e registrar apenas uma como recebida.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "protocolar duplicado obrigatoriamente.",
+            "body": "descartar a segunda via por aparência semelhante, sem examinar anexos ou destino.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar o pedido em uma via.",
+            "body": "protocolar ambos como processos autônomos antes de identificar se são cópias.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "rasgar um deles.",
+            "body": "editar uma via para diferenciá-la, ainda que o interessado tenha apresentado textos iguais.",
             "is_correct": false
           }
         ],
@@ -915,35 +915,35 @@
           {
             "position": 1,
             "label": "A",
-            "body": "“Venho mui respeitosamente, com toda a humildade possível, suplicar talvez uma análise...”",
+            "body": "Solicito providências no processo Y, relativas ao assunto que este setor já conhece.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "“Talvez seja possível fazer alguma providência, se acharem bom.”",
+            "body": "Requeiro documento pertinente ao meu caso, deixando sua identificação para a análise.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "“Quero isso logo porque todo mundo já sabe do meu caso.”",
+            "body": "Peço que verifiquem o processo e emitam a peça que julgarem mais conveniente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "“Peço qualquer coisa que resolva o problema.”",
+            "body": "Solicito certidão ou outro documento do processo Y, conforme a escolha da unidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "“Requeiro a emissão da certidão X, referente ao processo nº Y, pelos fundamentos/documentos anexos.”",
+            "body": "Requeiro a emissão da certidão X referente ao processo Y, com os anexos pertinentes.",
             "is_correct": true
           }
         ],
-        "explanation": "A redação correta apresenta objeto definido, referência e linguagem objetiva, sem excesso de fórmulas rebuscadas ou informalidade.",
+        "explanation": "Um requerimento claro identifica a providência solicitada (certidão X), o processo de referência e os documentos pertinentes. Pedidos genéricos ou com objeto deixado à escolha do órgão dificultam a análise.",
         "topic_tags": [
           "Elaboração e preenchimento de formulários, requerimentos e documentos administrativos"
         ],
@@ -966,31 +966,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "equivalente a qualquer assinatura eletrônica.",
+            "body": "equivalente ao mecanismo institucional, desde que a imagem tenha boa resolução.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "obrigatória quando houver atraso.",
+            "body": "admissível quando o titular da assinatura autorizou verbalmente o colega do setor.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "adequada em documentos internos.",
+            "body": "válida apenas para documento interno que não será enviado a outro órgão.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "inadequada; autenticação/assinatura deve seguir o mecanismo autorizado e não pode ser simulada por terceiro.",
+            "body": "indevida: deve-se usar o mecanismo autorizado, sem simular assinatura de terceiro.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "adequada se a imagem tiver boa resolução.",
+            "body": "necessária quando houver atraso e o documento precisar sair no mesmo expediente.",
             "is_correct": false
           }
         ],
@@ -1017,31 +1017,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "o problema é apenas estético.",
+            "body": "apenas visual, porque os campos continuam disponíveis a quem utiliza mouse.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "pode haver barreira de acessibilidade; o desenho deve permitir uso por tecnologias assistivas conforme padrões aplicáveis.",
+            "body": "barreira de acesso: campos e navegação precisam funcionar com tecnologias assistivas.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o formulário fica automaticamente mais seguro.",
+            "body": "somente erro de desempenho, resolvido ao reduzir o tamanho dos arquivos anexados.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "nenhum, pois acessibilidade não se aplica a formulários.",
+            "body": "sem relevância se o órgão disponibiliza orientação escrita ao lado do computador.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "basta aumentar o tamanho do arquivo.",
+            "body": "problema restrito ao telefone, sem efeito sobre leitores de tela e uso de teclado.",
             "is_correct": false
           }
         ],
@@ -1068,31 +1068,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituído por taxa.",
+            "body": "substituído por declaração genérica, mesmo quando a documentação válida já prova o fato.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "incentivado para gerar redundância.",
+            "body": "mantido para todo usuário, pois exigir redundância impede erro no setor de análise.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "obrigatório em qualquer atendimento.",
+            "body": "convertido em cobrança de taxa para custear a nova conferência documental.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "decidido apenas pelo atendente.",
+            "body": "decidido pelo atendente sem examinar o documento ou a regra de atendimento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "revisto, pois a lei veda exigir nova prova sobre fato já comprovado por documentação válida, salvo hipótese aplicável.",
+            "body": "revisto: não se exige nova prova do fato já documentado validamente sem base aplicável.",
             "is_correct": true
           }
         ],
