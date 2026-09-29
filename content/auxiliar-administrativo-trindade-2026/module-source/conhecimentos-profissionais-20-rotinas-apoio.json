@@ -661,7 +661,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "substituir temporariamente por tarefas aptas e monitorar a dependência.",
+            "body": "substituir bloqueadas por aptas e acompanhar a dependência.",
             "is_correct": true
           }
         ],
@@ -687,7 +687,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "centralizar pedidos no canal previsto e reservar tempo para prioridades.",
+            "body": "centralizar pedidos e reservar blocos para prioridades.",
             "is_correct": true
           },
           {
@@ -1111,7 +1111,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "definir fonte principal e regra de atualização dos controles.",
+            "body": "definir fonte principal e sincronização dos controles.",
             "is_correct": true
           }
         ],
@@ -1287,31 +1287,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alongar todos os prazos antes de mapear causas.",
+            "body": "ampliar prazos e manter canais informais sem mapear as duplicidades.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "encerrar tarefas antigas para limpar o quadro.",
+            "body": "marcar pendências como concluídas e documentar exceções depois.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar controles paralelos em cada unidade.",
+            "body": "criar uma planilha por unidade para controlar o mesmo pedido.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "mapear fluxo, registrar pedidos e dependências e eliminar duplicidades pelo procedimento.",
+            "body": "mapear fluxo, registrar pedidos e dependências e tratar duplicidades.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "redistribuir sem definir responsáveis ou status.",
+            "body": "redistribuir tarefas entre servidores sem definir status nem origem.",
             "is_correct": false
           }
         ],
