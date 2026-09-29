@@ -43,31 +43,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir todo conteúdo do documento por um número.",
+            "body": "converter o documento em número e dispensar sua guarda conforme a classificação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registrar o recebimento e permitir identificação e acompanhamento de documentos/processos.",
+            "body": "registrar entrada e permitir identificação e acompanhamento da tramitação.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminar qualquer necessidade de arquivo.",
+            "body": "registrar somente a saída final, pois a entrada pode ser inferida pela data do documento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "dispensar encaminhamento ao setor competente.",
+            "body": "classificar o mérito do pedido antes de gerar qualquer identificação de entrada.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "permitir movimentação sem registro.",
+            "body": "concentrar anexos sem vínculo, desde que cada um tenha sido recebido no balcão.",
             "is_correct": false
           }
         ],
@@ -94,31 +94,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir o nome do interessado.",
+            "body": "substituir o nome do interessado por código, eliminando outros dados do registro.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "dispensar registro de movimentações posteriores.",
+            "body": "demonstrar que o pedido foi deferido quando o número é entregue ao usuário.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminar a data de recebimento.",
+            "body": "dispensar registro de movimentações futuras, já que a entrada ficou numerada.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "definir automaticamente o mérito do pedido.",
+            "body": "indicar automaticamente o setor que decidirá o mérito, sem examinar o assunto.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "identificar o documento/processo e apoiar o controle de sua tramitação.",
+            "body": "identificar o expediente para consulta e controle das etapas de tramitação.",
             "is_correct": true
           }
         ],
@@ -145,31 +145,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar o conteúdo para facilitar análise.",
+            "body": "remeter o documento à unidade provável e criar identificação quando houver resposta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "encaminhá-lo sem qualquer registro.",
+            "body": "guardar o arquivo no setor de origem até alguém perguntar por sua entrada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "deixá-lo sobre a mesa até alguém solicitar.",
+            "body": "corrigir o conteúdo antes de registrar, para evitar movimentação de peça incompleta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "registrar a entrada conforme o sistema/procedimento e gerar a identificação aplicável.",
+            "body": "registrar a entrada pelo sistema aplicável e gerar a identificação prevista.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "arquivar como concluído antes da análise.",
+            "body": "anotar a chegada apenas em agenda pessoal para posterior protocolo em lote.",
             "is_correct": false
           }
         ],
@@ -196,31 +196,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "sempre à chefia máxima.",
+            "body": "enviar à chefia do órgão todos os expedientes ainda que já exista setor competente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ao setor com menor fila, mesmo sem competência.",
+            "body": "escolher a unidade com menor fila, deixando a redistribuição para a etapa seguinte.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ao setor competente identificado pelo fluxo.",
+            "body": "seguir o fluxo e remeter o registro à unidade com competência para o assunto.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "a qualquer servidor conhecido.",
+            "body": "devolver todo documento genérico ao interessado sem tentar identificar sua finalidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ao próprio interessado.",
+            "body": "atribuir o destino por preferência do servidor que realizou a entrada.",
             "is_correct": false
           }
         ],
@@ -247,31 +247,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substitui o assunto do documento.",
+            "body": "comprovar que o conteúdo foi aprovado no dia em que se iniciou o procedimento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "serve apenas para decoração do comprovante.",
+            "body": "indicar quem redigiu o documento mesmo que a autoria não conste da peça.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apoia controle de prazos e reconstrução do percurso.",
+            "body": "eliminar a necessidade de identificar a unidade de destino em movimentações futuras.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "impede qualquer atraso futuro.",
+            "body": "tornar automático o cumprimento do prazo independentemente de análise.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "elimina necessidade de destino.",
+            "body": "permitir cálculo de prazo e reconstrução da sequência temporal de atos.",
             "is_correct": false
           }
         ],
@@ -298,31 +298,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "acompanhar a solicitação por referência identificável.",
+            "body": "fornecer referência pela qual o usuário possa acompanhar a solicitação registrada.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "substituir todos os anexos.",
+            "body": "servir como decisão favorável provisória enquanto o mérito é analisado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "dispensar análise.",
+            "body": "substituir anexos exigidos porque a existência do número comprova conteúdo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "garantir deferimento.",
+            "body": "autorizar alteração do pedido registrado sem novo evento de tramitação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o teor do pedido depois do registro sem controle.",
+            "body": "dispensar a indicação do setor de destino se o usuário guardar o comprovante.",
             "is_correct": false
           }
         ],
@@ -349,31 +349,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "trocar o número do processo.",
+            "body": "atribuir novo número quando o processo muda de unidade no mesmo órgão.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar o histórico do setor A.",
+            "body": "retirar do histórico a etapa no setor A após entrega ao setor B.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "retirar documentos para reduzir volume.",
+            "body": "entregar fisicamente sem lançar movimentação se houver confirmação por telefone.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "encaminhar sem registro por estar no mesmo prédio.",
+            "body": "registrar apenas o nome de quem transportou, sem identificar o destino.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar a movimentação e o destino conforme o sistema adotado.",
+            "body": "lançar a saída e o destino no sistema para conservar o percurso do processo.",
             "is_correct": true
           }
         ],
@@ -400,31 +400,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "há registro confiável de que o processo se encontra nessa etapa/unidade.",
+            "body": "usar o status quando a localização no setor X estiver confirmada em registro confiável.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "o usuário prefere esse status.",
+            "body": "assumir que o setor X recebeu o pedido porque costuma analisar esse tipo de assunto.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "o processo já foi concluído.",
+            "body": "manter o status anterior após o registro de conclusão, até que o usuário consulte.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "não existe informação sobre a localização.",
+            "body": "atribuir a etapa ao setor X com base no número final do protocolo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "o servidor imagina que provavelmente esteja lá.",
+            "body": "substituir a informação do sistema pela estimativa verbal de quem está no balcão.",
             "is_correct": false
           }
         ],
@@ -451,31 +451,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "corrigir o encaminhamento pelo fluxo competente, registrando a nova movimentação.",
+            "body": "corrigir o destino pelo fluxo e registrar o redirecionamento sem apagar o histórico.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar novo número e abandonar o antigo.",
+            "body": "criar novo número para a unidade correta e abandonar o registro de entrada anterior.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar o assunto do processo.",
+            "body": "alterar o assunto do processo para corresponder à competência do setor errado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar a movimentação equivocada sem deixar histórico.",
+            "body": "apagar a movimentação equivocada, deixando apenas o destino final visível.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "deixá-lo parado até o usuário reclamar.",
+            "body": "aguardar pedido do interessado antes de ajustar qualquer encaminhamento incorreto.",
             "is_correct": false
           }
         ],
@@ -502,31 +502,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar o sistema para indicar análise.",
+            "body": "indicar o analista que costuma receber processos de compras, ainda sem confirmação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "explicar o último registro confirmado e orientar/verificar o andamento pelo fluxo competente.",
+            "body": "relatar a última remessa confirmada e consultar o fluxo para verificar etapas posteriores.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "afirmar que foi concluído.",
+            "body": "marcar a tramitação como concluída para permitir emissão imediata de comprovante.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "recusar qualquer informação.",
+            "body": "recusar toda informação enquanto não surgir nova movimentação após a remessa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "informar que está com determinado analista sem confirmação.",
+            "body": "afirmar que o processo ainda está no protocolo porque a análise não aparece no sistema.",
             "is_correct": false
           }
         ],
