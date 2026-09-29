@@ -268,3 +268,17 @@ Os 22 itens foram lidos. Alternativas 001–020 e 022 foram reescritas; 021 de a
 | Cinco opções distintas e uma correta | 22/22 | 22/22 |
 
 CP-01–15 somam **360 itens revisados por tópico**, todos PENDENTE. A originalidade cognitiva e a unicidade de resposta exigem nova triagem global e revisão independente. Gate 0/1.000.
+
+## Revisão completa de alternativas — AUX-CP-16 (Conferência de dados)
+
+Os 24 itens foram lidos. Alternativas 001–020 e 022–024 foram revistas; 021 de assertivas foi preservado. Os itens 009, 017 e 023 foram reautorados para diferenciar operações já cobradas em outros tópicos: conferência por caixa, delimitação dos destinatários afetados por referência errada e preservação de zeros em identificadores importados. Posições dos gabaritos mantidas.
+
+| Métrica CP-16 | Antes | Depois |
+|---|---:|---:|
+| Questões | 24 | 24 |
+| Razão média de comprimento | 2,948 | 1,068 |
+| Razão >1,25 | 23 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 24/24 | 24/24 |
+
+CP-01–16 somam **384 itens revisados por tópico**, todos PENDENTE. Falta revisão independente de fundamento e unicidade, além da triagem semântica global. Gate 0/1.000.
