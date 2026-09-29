@@ -187,3 +187,7 @@ Fiscalização e gestão de contratos (20/20): alternativas 001–019 revistas, 
 ### Revisão AUX-DA-06 — 29/09/2026
 
 Improbidade administrativa (20/20): alternativas 001–019 revistas, 020 preservado; Lei 8.429/1992 atualizada conferida em fonte oficial. Razão média 2,780 → 1,143; >1,25: 19 → 0; <0,80: 0; estrutura 20/20. CP 480 + DA-01–06 115 = 595 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-07. Sem migration, importação ou publicação.
+
+### Revisão AUX-DA-07 — 29/09/2026
+
+Licitações e contratos (35/35): alternativas 001–034 revistas, 035 preservado; Lei 14.133/2021 conferida em fonte oficial. Razão média 2,440 → 1,091; >1,25: 27 → 0; <0,80: 4 → 0; estrutura 35/35. CP 480 + DA-01–07 150 = 630 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo DA-08. Sem migration, importação ou publicação.
