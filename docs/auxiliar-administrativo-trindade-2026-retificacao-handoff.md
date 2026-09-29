@@ -167,3 +167,7 @@ Rotinas de apoio (26/26): alternativas 001–024 e 026 revistas; 025 preservado;
 ### Revisão AUX-DA-01 — 29/09/2026
 
 Agentes públicos (18/18): alternativas revistas; item 008 atualizado para EC 138/2025 (art. 37, XVI, b, acumulação de professor com outro cargo de qualquer natureza sob condições constitucionais). Razão média 2,248 → 1,062; >1,25: 16 → 0; <0,80: 2 → 0; estrutura 18/18. CP 480 + DA-01 18 = 498 itens revisados por tópico, todos PENDENTE; gate 0/1.000. Próxima DA-02, com revisão jurídica independente indispensável. Sem ações em produção.
+
+### Revisão AUX-DA-02 — 29/09/2026
+
+Atos administrativos (25/25): alternativas 001–024 reescritas, 025 preservado. Leis 9.784/1999 e 4.717/1965 conferidas em fonte oficial. Razão média 2,110 → 1,088; >1,25: 21 → 0; <0,80: 0; estrutura 25/25. CP 480 + DA-01/02 43 = 523 itens revisados por tópico, todos PENDENTE; gate 0/1.000. Próximo DA-03; não houve migration, importação ou publicação.
