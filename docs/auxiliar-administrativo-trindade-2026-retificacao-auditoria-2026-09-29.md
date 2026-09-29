@@ -338,3 +338,17 @@ Os 26 itens foram lidos. Alternativas 001–024 e 026 foram revistas; 025 de ass
 | Cinco opções distintas e uma correta | 26/26 | 26/26 |
 
 **Primeira passagem pelos 20 tópicos de Conhecimentos Profissionais concluída: 480/480 itens.** Nova leitura dos 20 arquivos confirmou razão média 1,054, zero corretas >1,25 e zero <0,80, cinco alternativas distintas e uma correta em cada item; todos os itens continuam PENDENTE. Isso resolve o sinal agregado de comprimento nessa disciplina, mas **não valida** originalidade semântica, unicidade de resposta, dificuldade nem fundamentos. É necessária revisão editorial independente, triagem do acervo versionado e baseline de produção. Gate global 0/1.000.
+
+## Revisão completa de alternativas — AUX-DA-01 (Agentes públicos)
+
+Os 18 itens foram lidos e as alternativas reescritas para distinguir cargo, emprego, função de confiança, comissão, contratação temporária, estabilidade, acumulação e regresso. A questão 008 foi atualizada para a **EC 138/2025**, que modificou o art. 37, XVI, b, da Constituição: um cargo de professor com outro de qualquer natureza, com horários compatíveis e teto observado. Posição do gabarito preservada; redação conferida no texto constitucional compilado do Planalto e na emenda.
+
+| Métrica DA-01 | Antes | Depois |
+|---|---:|---:|
+| Questões | 18 | 18 |
+| Razão média de comprimento | 2,248 | 1,062 |
+| Razão >1,25 | 16 | 0 |
+| Razão <0,80 | 2 | 0 |
+| Cinco opções distintas e uma correta | 18/18 | 18/18 |
+
+O tópico continua PENDENTE de revisão jurídica independente, sobretudo quanto à unicidade e ao alcance das formulações doutrinárias. CP 480 e DA-01 18 somam **498 itens revisados por tópico**; gate global 0/1.000.
