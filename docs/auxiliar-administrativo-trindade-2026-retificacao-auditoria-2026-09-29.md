@@ -380,3 +380,17 @@ Os 12 itens foram lidos; alternativas 001–011 revistas, 012 de assertivas pres
 | Cinco opções distintas e uma correta | 12/12 | 12/12 |
 
 CP 480 + DA-01–03 55 somam **535 itens revisados por tópico**, todos PENDENTE; gate global 0/1.000. A revisão jurídica independente e a verificação de reuso continuam pendentes.
+
+## Revisão completa de alternativas — AUX-DA-04 (Controle da Administração)
+
+Os 20 itens foram lidos; alternativas 001–019 reescritas, 020 de assertivas preservado. O item 015 foi reautorado para aplicar o quórum de dois terços da Câmara Municipal para afastar o parecer prévio sobre contas anuais do prefeito (CF, art. 31, § 2º). Conferidos arts. 31 e 70–75 da Constituição, inclusive o texto atualizado pela EC 139/2026 quanto aos Tribunais de Contas. Posições dos gabaritos mantidas.
+
+| Métrica DA-04 | Antes | Depois |
+|---|---:|---:|
+| Questões | 20 | 20 |
+| Razão média de comprimento | 2,459 | 1,091 |
+| Razão >1,25 | 18 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 20/20 | 20/20 |
+
+CP 480 + DA-01–04 75 somam **555 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Revisão jurídica independente e triagem semântica global ainda necessárias.
