@@ -1,0 +1,69 @@
+# HANDOFF DE RETIFICAÇÃO — AUXILIAR ADMINISTRATIVO — TRINDADE/PE 2026
+
+**Criado em:** 29/09/2026.
+**Branch:** `content/auxiliar-administrativo-trindade-2026`.
+**Commit-base desta retificação:** `5a770bb` (HEAD da branch em 29/09/2026).
+**Curso:** `auxiliar-administrativo-trindade-pe-2026`. **Módulo:** `auxiliar-administrativo`.
+**Este documento não substitui** `docs/auxiliar-administrativo-trindade-2026-handoff.md`; leia os dois. Este aqui é um ponto de checagem intermediário, escrito depois de uma auditoria de leitura de código feita fora desta branch, para o próximo chat retomar sem reabrir investigação do zero.
+
+---
+
+## 1. Instrução para o novo chat
+
+Esta frente foi deliberadamente separada da frente de Médico Plantonista — Exu/PE 2026 (já publicada em produção) para não misturar escopo. Você tem autorização para trabalhar nesta branch com autonomia: investigar, corrigir, rodar auditorias, commitar. **Não tem** autorização para rodar migration, `content-import` contra produção, ou `is_published=true` sem confirmação explícita do usuário — mesma regra de segurança já documentada em `docs/auxiliar-administrativo-trindade-2026-handoff.md` §3.
+
+Leia antes de mexer em qualquer arquivo:
+
+1. `docs/auxiliar-administrativo-trindade-2026-handoff.md` (handoff original, histórico completo de fases);
+2. `docs/auxiliar-administrativo-trindade-2026-plano.md` (checklist fase a fase, muitos itens ainda `PENDENTE`);
+3. `docs/auxiliar-administrativo-trindade-2026-release-cloud-shell.md` (runbook de release já escrito, Blocos A–F);
+4. este documento.
+
+## 2. Estado real confirmado nesta retificação (lido do código e dos docs da própria branch, não de memória)
+
+- **1.250 questões autoradas** (1.200 tópicas + 50 de calibração), **todas com `review_status = PENDENTE`**, cobrindo os 59/59 tópicos oficiais do edital;
+- gate de aprovação global declarado pela própria branch: **0/1.000 questões globalmente validadas** — a meta de 1.000 é uma condição de saída, não o volume bruto produzido;
+- randomização de gabarito **já corrigida e auditada**: `content/tools/rebalance-answer-key.mjs` e `content/tools/audit-answer-key-balance.mjs` foram reescritos para Fisher-Yates com salvaguardas anti-ciclo, e os 900+ itens já produzidos foram reauditados (ver `docs/auxiliar-administrativo-trindade-2026-auditoria-gabarito-anti-padrao.md`) — **este item específico está resolvido, não precisa ser refeito**;
+- ferramental de release já existe e está documentado: auditoria global (`audit-auxiliar-administrativo-global.mjs`), baseline de produção somente-leitura (`export-production-content-baseline.sh` + `audit-auxiliar-production-baseline.mjs`), builder de manifesto (`build-auxiliar-administrativo-manifest.mjs`), teste isolado (`test-auxiliar-release-isolated.sh`), migration `000026_auxiliar_administrativo_module` com pesos de simulado 20/20/30/30;
+- **o próprio `docs/auxiliar-administrativo-trindade-2026-plano.md` (linha 558) já identifica o bloqueio real atual**: rodar `export-production-content-baseline.sh` num ambiente com acesso de leitura ao banco de produção (via túnel IAP, mesmo padrão usado no release de Médico Plantonista) para gerar o baseline real e então rodar a deduplicação semântica contra ele. Isso nunca foi executado — só testado em ambiente isolado.
+
+**Atenção à numeração de migration:** a migration desta frente está numerada `000026_auxiliar_administrativo_module`, mas a migration `000026_medico_plantonista_exu_module` **já foi aplicada em produção** (release concluído em 29/09/2026, `schema_migrations.version = 26`). Há colisão de número. Antes de qualquer aplicação, confirme `SELECT version, dirty FROM schema_migrations;` em produção e renumeie esta migration para o próximo número livre (`000027` ou o que estiver livre no momento), seguindo o mesmo processo usado para resolver a colisão do Médico Plantonista (comparar migrations intermediárias, copiar as que faltarem localmente para o `golang-migrate` conseguir percorrer o histórico, renomear com `git mv`).
+
+## 3. Bug concreto confirmado nesta retificação — precisa de correção antes de rodar a auditoria global de novo
+
+**Arquivo:** `content/tools/audit-auxiliar-administrativo-global.mjs`, função `normalize()` (linhas 52–59), usada em `assert` de alternativas repetidas (linha 111) e de enunciado duplicado (linha 228 em diante).
+
+```js
+function normalize(text) {
+  return String(text ?? "")
+    .normalize("NFD")
+    .replace(/\p{Diacritic}/gu, "")
+    .toLocaleLowerCase("pt-BR")
+    .replace(/[^\p{Letter}\p{Number}]+/gu, " ")
+    .trim()
+    .replace(/\s+/g, " ");
+}
+```
+
+Essa função remove **todos os diacríticos** e **toda pontuação/símbolo**. Isso é razoável para achar paráfrases duplicadas, mas quebra especificamente os tópicos onde o diacrítico ou a pontuação **são o próprio conteúdo testado**:
+
+- **Português-01 (acentuação gráfica):** duas alternativas como "próximo" e "proximo", ou "está" e "esta", normalizam para o mesmo texto → risco de falso positivo em "alternativas repetidas" (linha 111), ou pior, risco de alguém "corrigir" isso removendo/reescrevendo a alternativa certa achando que é erro de autoria;
+- **Português-07 (emprego da crase):** "Vou à escola" e "Vou a escola" normalizam igual (crase é diacrítico em "à");
+- **Português-09 (pontuação):** duas alternativas que diferem só por vírgula/ponto normalizam igual, já que todo símbolo é substituído por espaço;
+- risco simétrico inverso: como diacrítico e pontuação somem antes da comparação de duplicata de enunciado (linha 228+), dois enunciados genuinamente diferentes só na pontuação/acentuação podem ser tratados como idênticos e um deles descartado por engano.
+
+**Isso não foi confirmado como já tendo causado dano nos 1.200 itens existentes** — não rodei o script nem inspecionei as saídas desta vez, só li a lógica. O próximo passo é: rodar `node content/tools/audit-auxiliar-administrativo-global.mjs` sobre o conteúdo atual, olhar se algum item dos tópicos Português-01/07/09 foi rejeitado ou sinalizado por esse motivo, e então decidir a correção certa (provavelmente: aplicar a comparação normalizada só como sinal auxiliar de paráfrase — não como bloqueio automático — quando o tópico da questão for de acentuação/crase/pontuação, ou comparar também a versão não normalizada antes de assumir duplicata).
+
+## 4. Item reportado em sessão anterior, não reverificado nesta retificação
+
+Uma análise anterior (fora desta sessão de código) caracterizou parte do conteúdo de Conhecimentos Profissionais/Direito Administrativo como tendo indícios de **viés de comprimento no gabarito** (a alternativa correta sistematicamente mais longa que as erradas) e **enunciados genéricos/templados** em alguns lotes. Essa caracterização **não foi reconfirmada linha a linha nesta retificação** — não tenho números atuais para citar com segurança. Antes de agir sobre isso, rode uma auditoria estatística de comprimento (comparar `len(alternativa_correta)` vs. média das erradas, por tópico) e leia uma amostra manual de 15–20 itens dos lotes de Conhecimentos Profissionais para confirmar ou descartar.
+
+## 5. O que fazer, em ordem
+
+1. Investigar e corrigir o bug de `normalize()` (§3) — é o único problema concretamente localizado em código nesta retificação.
+2. Rodar `audit-auxiliar-administrativo-global.mjs` sobre os 1.250 itens e ler o relatório completo, não só o `status`.
+3. Reconfirmar ou descartar o viés de comprimento e os enunciados genéricos (§4) com números reais.
+4. Resolver a colisão de numeração da migration (§2) antes de qualquer aplicação em ambiente real.
+5. Só depois disso seguir o runbook já escrito em `docs/auxiliar-administrativo-trindade-2026-release-cloud-shell.md` a partir do Bloco B (baseline real de produção), que é o bloqueio que a própria branch já havia identificado como pendente.
+
+Não pule para o Bloco B sem resolver os itens 1–4: rodar o baseline de produção sobre conteúdo com bug de auditoria não resolvido pode aprovar ou reprovar itens pelo motivo errado.
