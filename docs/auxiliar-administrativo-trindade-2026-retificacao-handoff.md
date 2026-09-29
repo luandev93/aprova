@@ -87,3 +87,7 @@ O tópico Atendimento ao público (30/30) recebeu revisão completa das alternat
 ### Revisão AUX-CP-02 — 29/09/2026
 
 Recebimento de documentos (28/28): alternativas de 001–027 revistas, 028 estruturalmente preservada. Razão média da correta caiu 2,228 → 1,007; itens >1,25 caíram 27 → 0. CP-01 + CP-02 perfazem 58 questões revistas por tópico. Seguem PENDENTE, sem promoção global; próxima prioridade CP-03 e demais CP/DA. Nenhuma operação de produção.
+
+### Revisão AUX-CP-03 — 29/09/2026
+
+Protocolo e tramitação (30/30): alternativas reescritas em 28 itens; 013 já havia sido retificado e 028 permanece de assertivas. Razão média 2,321 → 1,037; >1,25: 28 → 0. CP-01–03 somam 88 itens revisados por tópico. Todos continuam PENDENTE e sujeitos à revisão independente; o gate global segue 0/1.000. Próximo tópico: AUX-CP-04. Sem operações no banco.
