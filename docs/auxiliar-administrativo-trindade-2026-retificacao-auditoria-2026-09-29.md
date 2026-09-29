@@ -506,3 +506,17 @@ Os 18 itens foram lidos; alternativas 001–015 e 017–018 revistas, 016 de ass
 | Cinco opções distintas e uma correta | 18/18 | 18/18 |
 
 CP 480 + DA-01–12 249 somam **729 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Revisão jurídica independente e triagem global ainda necessárias.
+
+## Revisão completa de alternativas — AUX-DA-13 (Sanções e processo sancionador)
+
+Os 17 itens foram lidos; alternativas 001–015 e 017 revistas, 016 de assertivas preservado. Os arts. 156–158 da Lei 14.133/2021 foram conferidos em fonte oficial para catálogo de sanções, defesa, provas, reparação e prescrição. Posições dos gabaritos mantidas.
+
+| Métrica DA-13 | Antes | Depois |
+|---|---:|---:|
+| Questões | 17 | 17 |
+| Razão média de comprimento | 2,804 | 1,105 |
+| Razão >1,25 | 16 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 17/17 | 17/17 |
+
+CP 480 + DA-01–13 266 somam **746 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Revisão jurídica independente e triagem global ainda necessárias.
