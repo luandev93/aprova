@@ -37,31 +37,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "organizar tarefas recorrentes, responsabilidades e sequência de execução.",
+            "body": "organizar sequência e responsáveis pelas tarefas repetidas.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "impedir qualquer melhoria futura.",
+            "body": "impedir toda melhoria que altere a ordem atual.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir toda decisão da chefia.",
+            "body": "substituir decisões de competência da chefia.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "permitir execução diferente a cada servidor.",
+            "body": "permitir que cada servidor escolha qualquer método.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "eliminar necessidade de registro.",
+            "body": "dispensar registro por haver rotina conhecida.",
             "is_correct": false
           }
         ],
@@ -87,31 +87,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "seguir sempre a ordem alfabética.",
+            "body": "usar ordem alfabética dos pedidos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escolher pela preferência pessoal.",
+            "body": "seguir preferência do servidor disponível.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "esperar cobrança.",
+            "body": "aguardar cobrança da tarefa mais urgente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "executar somente tarefas rápidas.",
+            "body": "executar todas as atividades curtas primeiro.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "organizar a execução considerando prazo, prioridade e dependências.",
+            "body": "ordenar por prazo, prioridade e dependências.",
             "is_correct": true
           }
         ],
@@ -137,31 +137,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar por não pertencer ao próprio setor.",
+            "body": "recusar por se tratar de outra unidade.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "executar sem entender o pedido.",
+            "body": "iniciar execução antes de esclarecer o pedido.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "compreender a demanda, combinar prazo/forma de entrega e executar pelo fluxo aplicável.",
+            "body": "definir escopo, prazo e entrega pelo fluxo aplicável.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "prometer prazo impossível.",
+            "body": "prometer a data solicitada sem confirmar capacidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar canal informal como único registro.",
+            "body": "usar mensagem privada como único registro de apoio.",
             "is_correct": false
           }
         ],
@@ -187,31 +187,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ajuda a lembrar etapas essenciais e reduzir omissões.",
+            "body": "reduzir omissões ao lembrar etapas essenciais.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "serve apenas para tarefas complexas.",
+            "body": "servir apenas em atividades inéditas ou complexas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substitui qualquer treinamento.",
+            "body": "substituir treinamento e supervisão por completo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "garante que nunca haverá erro.",
+            "body": "garantir ausência de erros sem qualquer conferência.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "elimina necessidade de conferência.",
+            "body": "eliminar registro de execução de cada etapa.",
             "is_correct": false
           }
         ],
@@ -237,31 +237,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar o prazo sem avisar.",
+            "body": "mudar o prazo sem informar o novo responsável.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "omitir problemas encontrados.",
+            "body": "omitir problema anterior para facilitar a transição.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apagar registros anteriores.",
+            "body": "apagar o histórico de quem tratou a tarefa.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "passar apenas o nome da tarefa.",
+            "body": "repassar apenas seu título e data de criação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "informar contexto, status, prazo e pendências relevantes.",
+            "body": "informar contexto, etapa, prazo e pendências.",
             "is_correct": true
           }
         ],
@@ -282,40 +282,40 @@
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
         "style": "organização",
-        "statement": "Documentos e materiais de rotina devem:",
+        "statement": "O setor localiza formulários rapidamente, mas funcionários novos confundem a versão em papel com a versão digital vigente. A melhoria mais útil é:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "ficar sem identificação.",
+            "body": "mudar os formulários de lugar toda semana.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "mudar de lugar frequentemente.",
+            "body": "deixar ambas as versões sem identificação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ficar organizados em locais definidos e conhecidos pelos usuários autorizados.",
+            "body": "indicar versão e fonte oficial nos pontos de acesso.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ser misturados sem critério.",
+            "body": "guardar apenas a versão em papel na mesa do setor.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser mantidos apenas em mesas pessoais.",
+            "body": "usar o nome informal dos arquivos para distinguir.",
             "is_correct": false
           }
         ],
-        "explanation": "Organização reduz tempo de procura e dependência de uma pessoa.",
+        "explanation": "A localização física, por si só, não garante o uso da versão vigente; a identificação deve ser clara em ambos os meios.",
         "topic_tags": [
           "Execução de rotinas administrativas e apoio às atividades dos demais setores do órgão"
         ],
@@ -332,40 +332,40 @@
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
         "style": "controle",
-        "statement": "Uma atividade recorrente foi concluída. O registro deve:",
+        "statement": "Uma rotina foi concluída, mas o comprovante de execução ainda não foi anexado ao controle. Para encerrar corretamente, deve-se:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "ter o prazo removido.",
+            "body": "remover o prazo e deixar o registro aberto.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ser atualizado conforme o mecanismo de controle para refletir a conclusão real.",
+            "body": "anexar evidência exigida e atualizar status pelo fluxo.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser marcado como concluído antes da execução.",
+            "body": "marcar concluído sem comprovação e anexar depois.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ser apagado.",
+            "body": "apagar o controle para evitar duplicidade documental.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "permanecer pendente.",
+            "body": "manter como pendente sem indicar que houve execução.",
             "is_correct": false
           }
         ],
-        "explanation": "Controle precisa acompanhar a execução efetiva.",
+        "explanation": "Conclusão da tarefa e evidência exigida devem constar do mecanismo de controle antes do encerramento.",
         "topic_tags": [
           "Execução de rotinas administrativas e apoio às atividades dos demais setores do órgão"
         ],
@@ -387,31 +387,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar a solicitação.",
+            "body": "ignorar até outro setor reformular o pedido.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "transferir a terceiros sem contexto.",
+            "body": "encaminhar sem contexto a terceiro disponível.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "fazer qualquer versão e enviar.",
+            "body": "entregar uma versão preliminar sem conferir objetivo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "adivinhar o objetivo.",
+            "body": "inferir finalidade pelos pedidos de meses anteriores.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "pedir esclarecimento antes de executar algo que possa estar errado.",
+            "body": "esclarecer a demanda antes de executar indevidamente.",
             "is_correct": true
           }
         ],
@@ -432,40 +432,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "sequência de atividades",
-        "statement": "Uma tarefa depende da conclusão de outra. Qual abordagem é adequada?",
+        "statement": "A etapa B depende da aprovação de A, mas a coleta de documentos para C é independente. Enquanto A aguarda decisão, a equipe deve:",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar a dependência.",
+            "body": "suspender também C até haver aprovação de A.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "marcar ambas como concluídas.",
+            "body": "considerar A e B concluídas para liberar o fluxo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar o processo.",
+            "body": "alterar o processo para retirar a dependência.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "identificar a dependência e planejar a sequência para evitar bloqueio desnecessário.",
+            "body": "adiantar C e acompanhar A antes de iniciar B.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "executar a etapa final primeiro.",
+            "body": "iniciar B sem aprovação e corrigir depois.",
             "is_correct": false
           }
         ],
-        "explanation": "Dependências definem ordem lógica.",
+        "explanation": "Uma dependência impede B, mas não bloqueia C; trabalho independente pode ser antecipado.",
         "topic_tags": [
           "Execução de rotinas administrativas e apoio às atividades dos demais setores do órgão"
         ],
@@ -487,31 +487,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "substituir qualquer regra do processo.",
+            "body": "substituir as regras do processo pelas colunas.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "visualizar o fluxo de trabalho e o acúmulo de tarefas, desde que os status sejam atualizados de forma confiável.",
+            "body": "mostrar fluxo e acúmulo com status atualizados.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "eliminar prazos.",
+            "body": "eliminar prazos em tarefas que passam de coluna.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "garantir produtividade por si só.",
+            "body": "assegurar produtividade só por haver quadro visível.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "dispensar responsáveis.",
+            "body": "dispensar atribuição de responsável por etapa.",
             "is_correct": false
           }
         ],
@@ -537,31 +537,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar prazo.",
+            "body": "registrar prazo e unidade no controle compartilhado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "confirmar dados.",
+            "body": "conferir dados relevantes antes da entrega.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "executar pedido ambíguo sem confirmar requisitos e entregar antes de revisar.",
+            "body": "executar pedido ambíguo sem confirmar e revisar.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "seguir versão vigente.",
+            "body": "usar modelo vigente disponível na unidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar checklist.",
+            "body": "aplicar checklist antes de concluir o serviço.",
             "is_correct": false
           }
         ],
@@ -587,31 +587,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "documentar e alinhar o procedimento padrão, definindo exceções autorizadas.",
+            "body": "alinhar e documentar padrão com exceções autorizadas.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escolher o resultado maior.",
+            "body": "adotar o maior resultado sem apurar divergência.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "manter cada método individual.",
+            "body": "conservar práticas individuais para comparar depois.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "trocar os responsáveis diariamente.",
+            "body": "trocar responsáveis a cada turno como padronização.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "eliminar registros.",
+            "body": "eliminar o controle para não expor inconsistência.",
             "is_correct": false
           }
         ],
@@ -632,40 +632,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "capacidade",
-        "statement": "O setor recebe mais demandas do que consegue concluir no dia. Qual conduta é mais adequada?",
+        "statement": "A equipe consegue atender só oito de dez pedidos hoje. Dois dos oito selecionados dependem de documento externo e não podem avançar. Qual ajuste melhora a utilização da capacidade?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "marcar todas como concluídas.",
+            "body": "registrar os dez como concluídos ao fim do dia.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "executar aleatoriamente.",
+            "body": "aguardar documento externo sem replanejar a fila.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar o excedente.",
+            "body": "manter os dois bloqueados como tarefas executáveis.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar prazos sem autorização.",
+            "body": "alterar o prazo dos dois para caber no turno.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "priorizar por critérios objetivos, distribuir capacidade e sinalizar riscos de prazo.",
+            "body": "substituir temporariamente por tarefas aptas e monitorar a dependência.",
             "is_correct": true
           }
         ],
-        "explanation": "Sobrecarga exige priorização e gestão transparente.",
+        "explanation": "A capacidade pode ser direcionada a tarefas executáveis enquanto a dependência é monitorada.",
         "topic_tags": [
           "Execução de rotinas administrativas e apoio às atividades dos demais setores do órgão"
         ],
