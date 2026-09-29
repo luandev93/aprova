@@ -265,3 +265,7 @@ Segurança da informação (14/14): alternativas 001, 003–008 e 012–014 revi
 ### Revisão AUX-INF-10 — 29/09/2026
 
 Windows (18/18): alternativas 001, 002, 006, 008, 010–013 e 016–017 revistas; 017 reautorado para alternar usuário. Suporte Microsoft conferido. Razão média 1,487 → 1,044; >1,25: 10 → 0; <0,80: 0; estrutura 18/18. CP 480 + DA 300 + INF-01–10 126 = 906 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-11. Sem ações em produção.
+
+### Revisão AUX-INF-11 — 29/09/2026
+
+Software de apresentação (8/8): alternativas 001, 004–006 revistas; demais preservadas. Suporte PowerPoint conferido. Razão média 1,061 → 1,061; >1,25: 2 → 0; <0,80: 2 → 0; estrutura 8/8. CP 480 + DA 300 + INF-01–11 134 = 914 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-12. Sem ações em produção.
