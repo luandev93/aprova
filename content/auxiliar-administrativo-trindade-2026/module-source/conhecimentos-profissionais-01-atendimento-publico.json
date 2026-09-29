@@ -643,31 +643,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "omitir campos obrigatórios.",
+            "body": "preencher por conta própria os campos que o usuário não entendeu, para evitar devolução.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "oferecer orientação acessível sobre campos e etapas, respeitando autonomia e regras do serviço.",
+            "body": "explicar campos e etapas de modo acessível, sem presumir dados ou retirar requisitos.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "preencher informações por suposição para acelerar.",
+            "body": "orientar somente o preenchimento das partes facultativas e deixar as demais sem resposta.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "recusar auxílio porque o formulário é responsabilidade exclusiva do usuário.",
+            "body": "trocar o formulário vigente por modelo de outro serviço que tenha menos campos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "mandar outro usuário preencher.",
+            "body": "encaminhar a pessoa à unidade final sem esclarecer o que precisa ser informado.",
             "is_correct": false
           }
         ],
@@ -743,31 +743,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "dispensar qualquer verificação de identidade.",
+            "body": "mudar a conversa para o canal público de avisos, preservando o atendimento no mesmo local.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "pedir ao usuário que publique os dados por escrito.",
+            "body": "repetir os dados em voz mais baixa, mesmo se ainda puderem ser ouvidos na fila.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "anunciar os dados para confirmar identidade.",
+            "body": "dispensar identificação e conferência para evitar pronunciar informações pessoais.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "reduzir exposição e adotar meio mais reservado quando a natureza da informação exigir.",
+            "body": "reduzir a exposição e usar espaço ou meio reservado conforme o tipo de dado tratado.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "continuar em voz alta porque o atendimento é público.",
+            "body": "pedir que outra pessoa da fila confirme os dados sem mencionar o nome do usuário.",
             "is_correct": false
           }
         ],
@@ -793,31 +793,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar o roteiro a cada atendimento.",
+            "body": "seguir o roteiro, mas deixar a anotação da demanda para eventual retorno do usuário.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "evitar confirmar o número do protocolo.",
+            "body": "entregar comprovante sem número verificável, porque o roteiro já descreve o serviço.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar anotações pessoais como único controle.",
+            "body": "guardar o pedido apenas nas anotações do atendente para evitar duplicidade no sistema.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "orientar oralmente sem registrar nada, mesmo quando o sistema prevê protocolo.",
+            "body": "explicar verbalmente a fase seguinte, dispensando o registro previsto no fluxo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar a demanda e fornecer ao usuário referência para acompanhamento quando prevista.",
+            "body": "registrar o pedido pelo procedimento e fornecer referência de acompanhamento prevista.",
             "is_correct": true
           }
         ],
@@ -843,31 +843,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar nova sigla mais curta.",
+            "body": "substituir o termo oficial por outro criado no balcão, mesmo se não identificar o serviço.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "substituir o nome oficial por apelido informal.",
+            "body": "usar a sigla interna e aguardar que o usuário peça a definição em visita posterior.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "informar o termo necessário e explicar seu significado em linguagem simples.",
+            "body": "manter o termo necessário e explicar seu sentido em linguagem compreensível.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "usar apenas a sigla, sem explicação.",
+            "body": "entregar somente cópia do regulamento que contém a nomenclatura técnica completa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "evitar qualquer explicação para não alongar o atendimento.",
+            "body": "evitar mencionar o termo oficial para simplificar, ainda que apareça no comprovante.",
             "is_correct": false
           }
         ],
@@ -893,31 +893,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "adequada apenas para pessoas idosas.",
+            "body": "adequada se o atendimento presencial costuma levar mais tempo que o eletrônico.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "inadequada; o atendimento deve observar os meios oficialmente oferecidos e as regras de cada serviço.",
+            "body": "inadequada: os canais oferecidos devem ser atendidos conforme as regras de cada serviço.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "obrigatória para qualquer município.",
+            "body": "adequada quando a equipe considera o e-mail mais fácil de registrar internamente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "irrelevante, pois canais não integram a prestação do serviço.",
+            "body": "irrelevante se o usuário puder repetir o pedido por outro canal depois da recusa.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "adequada, porque e-mail sempre substitui os demais canais.",
+            "body": "adequada apenas para pedidos simples, pois os demais exigem atendimento presencial.",
             "is_correct": false
           }
         ],
@@ -993,31 +993,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar indícios objetivos de fraude.",
+            "body": "aceitar dados contraditórios sem registro, pois questioná-los contraria a boa-fé.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "dispensar toda documentação prevista.",
+            "body": "dispensar documento exigido em norma sempre que o usuário afirmar que o possui.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir documentos obrigatórios por declaração verbal em qualquer hipótese.",
+            "body": "substituir conferências previstas por declaração oral sem avaliar o serviço solicitado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "partir da boa-fé sem deixar de aplicar controles e requisitos legais do serviço.",
+            "body": "presumir boa-fé sem afastar as verificações e requisitos legalmente aplicáveis.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "aceitar qualquer informação contraditória sem conferência.",
+            "body": "ignorar inconsistências objetivas até surgir prova definitiva de má-fé do usuário.",
             "is_correct": false
           }
         ],
@@ -1043,31 +1043,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "uso de linguagem simples.",
+            "body": "orientação confirmada com o setor responsável e entregue ao usuário em linguagem clara.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "registro correto do protocolo.",
+            "body": "registro de protocolo com referência que permite acompanhar o pedido no sistema.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "encaminhamento ao setor competente.",
+            "body": "encaminhamento identificado à unidade competente, com indicação do passo seguinte.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "orientação clara e confirmada.",
+            "body": "checagem de requisitos antes de informar o usuário sobre a documentação necessária.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "informação vaga, contraditória e sem confirmação do procedimento.",
+            "body": "informações vagas e contraditórias, sem confirmação da etapa ou do procedimento.",
             "is_correct": true
           }
         ],
@@ -1193,31 +1193,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "exigir justificativa sobre os motivos pessoais do cidadão.",
+            "body": "exigir que a reclamação cite artigo de lei antes de disponibilizar o formulário.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "receber apenas se houver autorização prévia da chefia.",
+            "body": "submeter toda manifestação à chefia para decidir se pode ser registrada pelo usuário.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "condicionar o recebimento ao pagamento de taxa.",
+            "body": "condicionar o recebimento ao relato prévio dos motivos pessoais da insatisfação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "orientar o uso do formulário simplificado, sem criar exigências que inviabilizem a manifestação.",
+            "body": "orientar o registro no canal previsto sem impor barreiras alheias ao procedimento.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "recusar a reclamação se o usuário não souber citar a norma violada.",
+            "body": "aceitar apenas manifestações com prova documental completa anexada no primeiro contato.",
             "is_correct": false
           }
         ],
@@ -1393,31 +1393,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "maior segurança do usuário.",
+            "body": "maior previsibilidade para o usuário, porque o servidor evitou detalhes técnicos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "redução automática do tempo de atendimento.",
+            "body": "redução comprovada de atendimentos repetidos, mesmo sem explicar o procedimento.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "dispensa de qualquer registro.",
+            "body": "dispensa de conferência posterior, pois a norma já era conhecida pelo atendente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "eliminação de retornos.",
+            "body": "melhor rastreabilidade do pedido, ainda que os dados não tenham sido confirmados.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "retrabalho, insegurança e repetição de atendimentos.",
+            "body": "novos contatos e insegurança, já que faltaram confirmação e próximos passos claros.",
             "is_correct": true
           }
         ],
