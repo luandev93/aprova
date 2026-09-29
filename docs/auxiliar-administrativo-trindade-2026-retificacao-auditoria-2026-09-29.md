@@ -450,3 +450,17 @@ Os 18 itens foram lidos; alternativas 001–017 revistas, 018 de assertivas pres
 | Cinco opções distintas e uma correta | 18/18 | 18/18 |
 
 CP 480 + DA-01–08 168 somam **648 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. A primeira passagem de DA-01–08 está concluída; DA-09 e demais tópicos da disciplina, além de revisão jurídica independente, unicidade, reuso e dificuldade, permanecem pendentes.
+
+## Revisão completa de alternativas — AUX-DA-09 (Poderes administrativos)
+
+Os 22 itens foram lidos; alternativas 001–019 e 021–022 revistas, 020 de assertivas preservado. Os itens 004, 011, 013, 014, 018 e 019 receberam cenários ou foco operacional para reduzir repetição cognitiva com DA-08. CTN, art. 78, e regras de competência e processo foram confrontados com a fonte oficial; posições dos gabaritos mantidas.
+
+| Métrica DA-09 | Antes | Depois |
+|---|---:|---:|
+| Questões | 22 | 22 |
+| Razão média de comprimento | 2,727 | 1,111 |
+| Razão >1,25 | 21 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 22/22 | 22/22 |
+
+CP 480 + DA-01–09 190 somam **670 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. A triagem semântica global e revisão jurídica independente ainda podem identificar reuso e ambiguidade.
