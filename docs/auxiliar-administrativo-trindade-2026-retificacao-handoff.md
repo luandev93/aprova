@@ -119,3 +119,7 @@ Redação administrativa (26/26): CP-09-001 reautorado para evitar repetição d
 ### Revisão AUX-CP-10 — 29/09/2026
 
 Atualização de cadastros (20/20): alternativas 001–018 e 020 reescritas, 019 de assertivas preservado; LGPD art. 6º, V, reconferido em fonte oficial para 017. Razão média 2,653 → 1,079; >1,25: 19 → 0; estrutura 20/20. CP-01–10 somam 256 itens revisados por tópico, ainda PENDENTE, gate 0/1.000. Próximo tópico CP-11. Não houve migration, importação ou publicação.
+
+### Revisão AUX-CP-11 — 29/09/2026
+
+Consulta e lançamento em sistemas (20/20): reautorados 003, 006, 009, 012 e 017 para afastar reuso cognitivo de CP-10; alternativas 001–018 e 020 revisadas, 019 de assertivas preservado. Razão média 3,056 → 1,086; >1,25: 19 → 0; estrutura 20/20. CP-01–11 somam 276 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo tópico CP-12; triagem lexical e revisão semântica independente ainda pendentes. Sem operações em produção.
