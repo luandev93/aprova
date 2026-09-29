@@ -59,6 +59,11 @@ function normalize(text) {
     .replace(/\s+/g, " ");
 }
 
+// Igualdade estrita para bloquear somente duplicatas que preservam acento e pontuação.
+function exactText(text) {
+  return String(text ?? "").normalize("NFC").toLocaleLowerCase("pt-BR").trim().replace(/\s+/g, " ");
+}
+
 function tokenSet(text) {
   return new Set(normalize(text).split(" ").filter((token) => token.length > 2));
 }
@@ -108,7 +113,7 @@ function validateQuestion(question, context) {
   const opts = [...question.options].sort((a, b) => a.position - b.position);
   assert(opts.map((option) => option.position).join(",") === "1,2,3,4,5", `${question.id}: posições inválidas`);
   assert(opts.filter((option) => option.is_correct).length === 1, `${question.id}: deve existir exatamente uma correta`);
-  assert(new Set(opts.map((option) => normalize(option.body))).size === 5, `${question.id}: alternativas repetidas`);
+  assert(new Set(opts.map((option) => exactText(option.body))).size === 5, `${question.id}: alternativas repetidas`);
 
   const text = [
     question.statement,
@@ -225,10 +230,11 @@ for (const filename of moduleFiles) {
     assert(!ids.has(question.id), `ID duplicado: ${question.id}`);
     ids.add(question.id);
 
+    const exactStatement = exactText(question.statement);
+    assert(!exactStatements.has(exactStatement),
+      `enunciado duplicado: ${question.id} = ${exactStatements.get(exactStatement)}`);
+    exactStatements.set(exactStatement, question.id);
     const normalized = normalize(question.statement);
-    assert(!exactStatements.has(normalized),
-      `enunciado duplicado: ${question.id} = ${exactStatements.get(normalized)}`);
-    exactStatements.set(normalized, question.id);
 
     const opts = [...question.options].sort((a, b) => a.position - b.position);
     const correctIndex = opts.findIndex((option) => option.is_correct);
