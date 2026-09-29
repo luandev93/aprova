@@ -718,3 +718,17 @@ Os 12 itens foram lidos; 006–008 e 010–012 reautorados para captura de regi�
 | Cinco opções distintas e uma correta | 12/12 | 12/12 |
 
 CP 480 + DA 300 + INF-01–12 146 = **926 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+## Primeira revisão de Informática — AUX-INF-13 (Periféricos)
+
+Os oito itens foram lidos; alternativas 002–007 revistas. Scanner/OCR e fila de impressão conferidos em documentação Microsoft/HP. A redação distingue captura de reconhecimento de texto e evita afirmação absoluta sobre custo dos tipos de impressora. Gabaritos mantidos.
+
+| Métrica INF-13 | Antes | Depois |
+|---|---:|---:|
+| Questões | 8 | 8 |
+| Razão média de comprimento | 1,906 | 1,109 |
+| Razão >1,25 | 6 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 8/8 | 8/8 |
+
+CP 480 + DA 300 + INF-01–13 154 = **934 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
