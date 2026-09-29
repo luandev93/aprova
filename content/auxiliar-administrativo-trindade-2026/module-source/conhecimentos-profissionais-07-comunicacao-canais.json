@@ -54,25 +54,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "usar apelido pessoal.",
+            "body": "solicitar o número do protocolo antes de identificar a unidade.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "responder apenas “alô”.",
+            "body": "informar apenas o nome do atendente e aguardar a demanda.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "pedir CPF antes de qualquer identificação.",
+            "body": "confirmar os dados pessoais antes de indicar o setor.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "manter silêncio até o usuário falar.",
+            "body": "informar o horário de atendimento sem identificar o órgão.",
             "is_correct": false
           }
         ],
@@ -99,19 +99,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "descartar o recado.",
+            "body": "anotar o assunto, mas deixar o retorno a cargo do usuário.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "inventar retorno.",
+            "body": "registrar apenas o número de origem exibido no aparelho.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "pedir que ligue indefinidamente.",
+            "body": "encaminhar a ligação sem registrar o recado solicitado.",
             "is_correct": false
           },
           {
@@ -123,7 +123,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "memorizar apenas o primeiro nome.",
+            "body": "registrar nome e horário, omitindo o contato para evitar exposição.",
             "is_correct": false
           }
         ],
@@ -150,25 +150,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "mensagem sem identificação.",
+            "body": "identificação do remetente sem assunto específico.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "texto em letras maiúsculas para impor urgência.",
+            "body": "assunto em caixa alta e corpo sem encaminhamento claro.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "assunto vazio e texto informal.",
+            "body": "assunto com código interno e corpo dirigido apenas ao setor.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "abreviações particulares sem explicação.",
+            "body": "corpo informal com abreviações sem explicação ao cidadão.",
             "is_correct": false
           },
           {
@@ -201,25 +201,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar novo canal individual.",
+            "body": "abrir protocolo particular para agilizar a solicitação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "encaminhar para rede social pessoal.",
+            "body": "aceitar a rede social como protocolo e depois orientar o canal.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "aceitar qualquer canal pessoal como protocolo oficial.",
+            "body": "registrar o pedido no e-mail pessoal e transferir ao setor.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar a solicitação.",
+            "body": "aguardar contato posterior antes de informar o canal adequado.",
             "is_correct": false
           },
           {
@@ -258,25 +258,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "pedir ao usuário que adivinhe o ramal.",
+            "body": "indicar o ramal do setor e transferir sem identificar a necessidade.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "transferir aleatoriamente.",
+            "body": "solicitar que o usuário ligue novamente ao número central.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "desligar sem aviso.",
+            "body": "transferir à primeira unidade disponível e registrar o horário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "fornecer dados internos desnecessários.",
+            "body": "detalhar os procedimentos internos antes de verificar o setor competente.",
             "is_correct": false
           }
         ],
@@ -303,19 +303,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar a informação para abreviar.",
+            "body": "resumir os dados recebidos sem conferir números ou nomes.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "evitar perguntas.",
+            "body": "registrar o contato apenas depois que houver decisão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "presumir que entendeu.",
+            "body": "repetir a informação para outro servidor sem confirmar com o usuário.",
             "is_correct": false
           },
           {
@@ -327,7 +327,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "não registrar nada.",
+            "body": "tomar a informação inicial como definitiva e seguir o atendimento.",
             "is_correct": false
           }
         ],
@@ -354,7 +354,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "divulgar a conversa.",
+            "body": "encaminhar imediatamente a gravação para todos os servidores.",
             "is_correct": false
           },
           {
@@ -366,19 +366,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "responder de forma igualmente agressiva.",
+            "body": "responder com firmeza equivalente antes de orientar o usuário.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "desligar imediatamente sem motivo.",
+            "body": "encerrar a ligação sem avaliar se ainda é possível atender.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "recusar qualquer orientação.",
+            "body": "remeter toda demanda ríspida à chefia sem orientação inicial.",
             "is_correct": false
           }
         ],
@@ -405,19 +405,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "expor documentos restritos.",
+            "body": "anexar todos os documentos internos para justificar a demora.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "inventar uma decisão.",
+            "body": "informar resultado provável como decisão já confirmada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "prometer aprovação.",
+            "body": "prometer deferimento condicionado à conclusão da análise.",
             "is_correct": false
           },
           {
@@ -429,7 +429,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "silenciar indefinidamente.",
+            "body": "aguardar a decisão sem acusar recebimento ou orientar consulta.",
             "is_correct": false
           }
         ],
@@ -456,13 +456,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "responsável em Anexo.",
+            "body": "responsável em Cc e setor em Para, invertendo a função principal.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "setor em Assunto.",
+            "body": "responsável no assunto e setor como único destinatário.",
             "is_correct": false
           },
           {
@@ -474,13 +474,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "todos em Cco obrigatoriamente.",
+            "body": "responsável e setor em Cco, sem destinatário principal.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ambos fora dos campos de destinatário.",
+            "body": "setor em Para e responsável no corpo da mensagem.",
             "is_correct": false
           }
         ],
@@ -507,19 +507,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "divulgar se o usuário souber o nome completo.",
+            "body": "confirmar o nome do terceiro e fornecer os dados solicitados.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "pedir apenas que prometa sigilo.",
+            "body": "pedir ao solicitante declaração verbal de que guardará sigilo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "enviar por conta pessoal.",
+            "body": "enviar apenas os dados que o servidor considere pouco sensíveis.",
             "is_correct": false
           },
           {
@@ -531,7 +531,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "informar parcialmente para ajudar.",
+            "body": "informar por telefone e registrar a consulta somente depois.",
             "is_correct": false
           }
         ],
@@ -558,25 +558,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar o processo.",
+            "body": "anotar a orientação em documento privado sem vincular ao processo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "não registrar por ser ligação.",
+            "body": "registrar apenas o horário da chamada, sem seu conteúdo relevante.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "salvar em celular pessoal.",
+            "body": "guardar os detalhes no celular até o processo ser concluído.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "confiar apenas na memória.",
+            "body": "informar a orientação em nova ligação sem registrar o contato.",
             "is_correct": false
           },
           {
@@ -609,13 +609,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "renomear extensão sem converter.",
+            "body": "confirmar o anexo e usar o assunto gerado automaticamente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar conta pessoal obrigatoriamente.",
+            "body": "verificar apenas o destinatário principal, deixando Cc e Cco como estão.",
             "is_correct": false
           },
           {
@@ -627,13 +627,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "colocar o arquivo no campo Cc.",
+            "body": "anexar a versão mais recente sem conferir sua correspondência ao texto.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "enviar primeiro e conferir depois.",
+            "body": "enviar mensagem preliminar e conferir o arquivo em resposta posterior.",
             "is_correct": false
           }
         ],
