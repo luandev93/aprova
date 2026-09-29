@@ -203,3 +203,7 @@ Poderes administrativos (22/22): alternativas 001–019 e 021–022 revistas, 02
 ### Revisão AUX-DA-10 — 29/09/2026
 
 Princípios da Administração (24/24): alternativas 001–022 e 024 revistas, 023 preservado; CF art. 37 e Lei 9.784/1999 art. 2º conferidos. Razão média 2,554 → 1,074; >1,25: 21 → 0; <0,80: 0; estrutura 24/24. CP 480 + DA-01–10 214 = 694 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Atenção ao reuso semântico de publicidade/promoção pessoal em 003/007/020. Próximo DA-11. Sem ações em produção.
+
+### Revisão AUX-DA-11 — 29/09/2026
+
+Prescrição e decadência (17/17): alternativas 001–015 e 017 revistas, 016 preservado. Leis 9.784/1999 e 9.873/1999 conferidas. Razão média 2,243 → 1,060; >1,25: 13 → 0; <0,80: 0; estrutura 17/17. CP 480 + DA-01–11 231 = 711 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Sinalizar 006/017 por sobreposição cognitiva. Próximo DA-12. Sem ações em produção.
