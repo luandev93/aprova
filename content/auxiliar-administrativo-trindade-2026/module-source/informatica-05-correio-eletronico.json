@@ -457,40 +457,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "caso de privacidade",
-        "statement": "Um setor enviará um aviso a 80 cidadãos sem relação entre si. O endereço eletrônico de cada cidadão não deve ser revelado aos demais. Qual configuração reduz diretamente esse risco?",
+        "statement": "Um gestor coloca colega em Cco para que acompanhe uma mensagem sensível enviada a terceiro. Qual risco operacional permanece?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "Anexar a lista de cidadãos e preencher Para com todos os nomes.",
+            "body": "O Cco torna o assunto automaticamente visível a todos os usuários do Outlook.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Usar Cco/Bcc, ocultando endereços entre destinatários.",
+            "body": "O colega pode usar Responder a Todos e revelar que recebeu a cópia oculta.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Preencher o campo Para com todos os endereços recebidos.",
+            "body": "O Cco transforma o anexo em link público no momento do envio.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Digitar os endereços no campo Assunto da mensagem.",
+            "body": "A mensagem deixa de aparecer na caixa do destinatário principal.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Inserir todos os endereços no campo Cc, sem exceção.",
+            "body": "O colega perde definitivamente a capacidade de responder ao remetente.",
             "is_correct": false
           }
         ],
-        "explanation": "Cco/Bcc oculta os endereços dos destinatários entre si. Para e Cc normalmente tornam os destinatários visíveis aos demais participantes.",
+        "explanation": "O Cco oculta o destinatário na mensagem original, mas uma resposta enviada a todos pelo destinatário oculto pode revelar sua participação. O uso de Cco não substitui avaliação do fluxo de respostas.",
         "topic_tags": [
           "Correio eletrônico (e-mail)"
         ],
