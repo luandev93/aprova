@@ -129,3 +129,17 @@ Os 26 itens foram lidos. Alternativas de 001–020, 022–024 e 026 foram reescr
 | Cinco opções distintas e uma correta | 26/26 | 26/26 |
 
 CP-01–06 somam **166 itens revisados por tópico**, ainda PENDENTE. O gate global permanece 0/1.000; a revisão independente de unicidade e dificuldade, a triagem contra produção e o ensaio isolado não foram concluídos.
+
+## Revisão completa de alternativas — AUX-CP-07 (Comunicação e canais institucionais)
+
+As 24 questões foram lidas. Alternativas de 001–022 e 024 foram reescritas; 023 é de assertivas e manteve as opções. A segunda passagem reduziu respostas corretas excessivamente longas nos itens 002, 005, 010, 011, 013, 015–017, 019–021 e 024. Foram preservadas as posições do gabarito; o conteúdo trata identificação no telefone, recados, destinatários, anexos, proteção de dados, duplicidade entre canais e formalização.
+
+| Métrica CP-07 | Antes | Depois |
+|---|---:|---:|
+| Questões | 24 | 24 |
+| Razão média de comprimento | 2,693 | 1,018 |
+| Razão >1,25 | 22 | 0 |
+| Razão >1,50 | 21 | 0 |
+| Cinco opções distintas e uma correta | 24/24 | 24/24 |
+
+CP-01–07 somam **190 itens revisados por tópico**, ainda PENDENTE. A métrica não comprova dificuldade, aderência normativa ou unicidade de interpretação. Gate global 0/1.000; sem ações em produção.
