@@ -39,3 +39,9 @@ Na amostra lida de 18 questões (três primeiras de cada um dos três primeiros 
 - Distratores de ATD-027, PROT-013, TRAM-021, BEM-004, PRES-004 e PRES-006 foram reescritos com alternativas comparáveis e erros plausíveis. Os prazos de PRES-004/006 foram conferidos contra o art. 1º e § 1º da Lei 9.873/1999. Todos seguem PENDENTE de revisão editorial independente.
 - Nova inspeção estrutural dos 59 arquivos / 1.200 itens: IDs únicos, cinco alternativas distintas, uma correta, nenhum enunciado estritamente repetido. Na comparação com 8.869 questões versionadas: **zero colisões normalizadas e 136 pares lexicais >=0,55 em 38 itens**. A triagem ainda exige leitura semântica; não equivale a aprovação.
 - Métrica de comprimento atualizada: CP 448/480 >1,25 (razão média 2,633); DA 261/300 >1,25 (2,562); Informática 107/180 (1,493); Português 52/240 (1,169). O trabalho pontual comprovou o método de revisão, mas o volume remanescente é grande. Nenhum item foi promovido a VALIDADA.
+
+## Segundo lote de continuidade
+
+- CR-003 passou de identificação isolada de `às 8 horas` para comparação entre `de 8h a 12h` e `das 8h às 12h`; CR-009 agora exige distinguir `à norma` e `a esta norma`. Ambos conservam a posição original do gabarito.
+- ORT-022 deixou de repetir o trio `sessão/seção/cessão` presente em outro curso; agora aplica `censo/senso` em contexto administrativo, mantendo a posição do gabarito. Os distratores foram revisados para remover erro ortográfico caricatural.
+- Última triagem lexical dos 1.200 tópicos contra 8.869 itens versionados: **0 colisões normalizadas; 127 pares >=0,55 em 35 itens**. Alertas por comando genérico ainda necessitam decisão editorial registrada. Nenhum item promovido a VALIDADA.
