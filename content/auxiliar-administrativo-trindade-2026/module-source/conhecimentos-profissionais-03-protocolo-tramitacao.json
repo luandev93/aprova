@@ -553,31 +553,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "somente uma marca na capa.",
+            "body": "registrar somente quem levou o volume, dispensando confirmação da unidade receptora.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apenas o nome informal de quem levou.",
+            "body": "alterar o identificador quando a entrega for feita fora do sistema eletrônico.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "data, origem, destino e registro de entrega/movimentação conforme procedimento.",
+            "body": "anotar data, origem, destino e confirmação da entrega pelo procedimento.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "troca do número do processo a cada setor.",
+            "body": "usar o comprovante antigo do protocolo como prova da nova transferência física.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "nenhum registro se os setores forem próximos.",
+            "body": "lançar apenas a saída, deixando o destino para ser informado no fim do dia.",
             "is_correct": false
           }
         ],
@@ -604,31 +604,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "deixar a unidade errada decidir.",
+            "body": "manter a remessa errada até que a unidade destinatária conclua análise de mérito.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar o processo inteiro.",
+            "body": "abrir processo novo para a unidade certa sem relacioná-lo ao protocolo anterior.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "corrigir/redirecionar a tramitação conforme permissões e registrar o evento de modo rastreável.",
+            "body": "redirecionar pelo fluxo permitido e registrar a correção sem apagar o evento.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar outro processo idêntico.",
+            "body": "alterar o assunto do documento para justificar a unidade registrada por engano.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar o conteúdo para justificar o destino.",
+            "body": "retirar a peça do sistema até que se decida quem deverá analisá-la.",
             "is_correct": false
           }
         ],
@@ -706,31 +706,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "enviar a todos os setores ao mesmo tempo.",
+            "body": "distribuir uma cópia a todos os setores e aguardar o primeiro que aceite analisar.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "devolver sem análise do destino.",
+            "body": "devolver de imediato ao remetente por não haver unidade nominal indicada no endereço.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "decidir o mérito do pedido.",
+            "body": "decidir o mérito no protocolo para definir a unidade que deverá executar o pedido.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "identificar o fluxo/competência e encaminhar à unidade responsável, preservando o registro.",
+            "body": "identificar a competência de compras e encaminhar sem perder o registro de entrada.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "arquivar imediatamente.",
+            "body": "arquivar o documento como informação geral porque foi dirigido à Prefeitura.",
             "is_correct": false
           }
         ],
@@ -757,31 +757,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "número/identificador, data, origem, destino e situação da movimentação.",
+            "body": "identificador, data, origem, destino e situação dos eventos de movimentação.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "cor do papel e tamanho do arquivo.",
+            "body": "apenas o nome do interessado, pois a unidade pode ser inferida do tipo de pedido.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "preferência do usuário.",
+            "body": "cor da pasta, quantidade de folhas e localização física do último atendente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "nome do computador usado apenas.",
+            "body": "data do documento e prazo estimado, sem indicação de remessas intermediárias.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "quantidade de páginas sem qualquer outro dado.",
+            "body": "identificador inicial e destino final, excluindo a sequência entre as unidades.",
             "is_correct": false
           }
         ],
@@ -808,31 +808,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "para evitar qualquer necessidade de prioridade.",
+            "body": "para substituir as datas de movimentação durante a análise do pedido.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "para substituir a assinatura.",
+            "body": "para definir a decisão de mérito que será dada ao final do prazo interno.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "para definir automaticamente a decisão.",
+            "body": "para dispensar registro de quem recebeu o processo na unidade competente.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "para permitir cálculo e acompanhamento do prazo.",
+            "body": "para contar e acompanhar o prazo a partir do marco de entrada aplicável.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "para dispensar análise.",
+            "body": "para impedir atrasos automaticamente, independentemente do fluxo posterior.",
             "is_correct": false
           }
         ],
@@ -859,31 +859,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar a falta.",
+            "body": "considerar o anexo dispensado se o processo tiver chegado ao destino.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar anexo substituto.",
+            "body": "juntar documento de outro expediente com título semelhante para preencher a falta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar a ocorrência, verificar o histórico e providenciar a regularização conforme fluxo.",
+            "body": "registrar a ausência, conferir o histórico e solicitar regularização pelo fluxo.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "abrir novo processo sem vínculo.",
+            "body": "retirar a referência ao anexo do protocolo inicial sem alterar o processo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar a referência ao anexo.",
+            "body": "abrir um novo número de protocolo e abandonar a remessa com anexo faltante.",
             "is_correct": false
           }
         ],
@@ -910,31 +910,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "apagar movimentações anteriores.",
+            "body": "criar novo identificador a cada retorno ao protocolo, preservando só a data final.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "atribuir novo número sem necessidade.",
+            "body": "eliminar registros de unidades anteriores para abreviar a consulta externa.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "remover documentos analisados.",
+            "body": "retirar da árvore documental as peças já analisadas antes da remessa.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "manter o mesmo histórico/identificador e registrar a nova movimentação, conforme o procedimento.",
+            "body": "preservar identificador e histórico, lançando a nova etapa de encaminhamento.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar apenas depois da entrega externa.",
+            "body": "registrar a saída apenas após receber confirmação de entrega ao destinatário.",
             "is_correct": false
           }
         ],
@@ -961,31 +961,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "omitir o registro para ganhar tempo.",
+            "body": "marcar urgência no documento sem lançar sua entrada para ganhar tempo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar urgência informal sem base.",
+            "body": "modificar a data de recebimento para colocá-lo antes dos demais no sistema.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar a prioridade e a movimentação segundo o fluxo, usando o tratamento previsto.",
+            "body": "registrar a prioridade prevista e a movimentação pelo procedimento aplicável.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "alterar a data de recebimento.",
+            "body": "atribuir prioridade máxima a qualquer peça cuja capa use a palavra urgente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar todos os demais procedimentos.",
+            "body": "dispensar controles de destino porque a norma interna prevê tratamento rápido.",
             "is_correct": false
           }
         ],
@@ -1012,31 +1012,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "divulgar dados restritos de terceiros.",
+            "body": "informar a conclusão presumida pela média de pedidos com o mesmo assunto.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "pedir novo requerimento para cada consulta.",
+            "body": "entregar dados de terceiros vinculados ao setor para demonstrar a movimentação.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar o status para “concluído”.",
+            "body": "exigir novo requerimento formal para cada consulta sobre o mesmo protocolo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "informar qualquer etapa provável.",
+            "body": "atualizar o status para a etapa mais provável antes de responder ao usuário.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "consultar o registro e informar o status disponível de forma clara, observadas restrições de acesso.",
+            "body": "consultar o registro e explicar a situação disponível respeitando limites de acesso.",
             "is_correct": true
           }
         ],
