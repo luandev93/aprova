@@ -288,40 +288,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "explorador",
-        "statement": "Ao usar atalhos no Windows para localizar arquivos, qual associação entre combinação de teclas e ação está correta?",
+        "statement": "Um servidor precisa capturar apenas uma área da tela para anexá-la a um relatório. Qual atalho do Windows inicia a seleção da região?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "Windows+E — bloquear computador.",
+            "body": "Windows+E — abre o Explorador de Arquivos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Windows+E — fechar aplicativo ativo.",
+            "body": "Windows+V — abre o histórico da área de transferência.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Windows+E — mostrar área de trabalho.",
+            "body": "Alt+Tab — alterna aplicativos abertos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Windows+E — abrir Configurações.",
+            "body": "Windows+I — abre as Configurações.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Windows+E — abrir o Explorador de Arquivos.",
+            "body": "Windows+Shift+S — seleção de região.",
             "is_correct": true
           }
         ],
-        "explanation": "Windows+E abre o Explorador de Arquivos.",
+        "explanation": "Windows+Shift+S inicia uma captura por seleção de região, que pode ser colada ou tratada na Ferramenta de Captura.",
         "topic_tags": [
           "Teclas de atalho"
         ],
@@ -338,40 +338,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "bloqueio",
-        "statement": "Um servidor vai se afastar da estação e quer bloquear imediatamente a sessão. Qual atalho é apropriado?",
+        "statement": "Um programa deixou de responder. Qual atalho abre diretamente o Gerenciador de Tarefas para inspecionar o processo?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "Ctrl+V.",
+            "body": "Ctrl+P, usado para imprimir no aplicativo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Windows+D.",
+            "body": "Windows+D, usado para mostrar a área de trabalho.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Windows+L.",
+            "body": "Ctrl+Shift+Esc, para abrir o Gerenciador de Tarefas.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Windows+I.",
+            "body": "Windows+I, usado para abrir Configurações.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "F2.",
+            "body": "F2, usado para renomear o item selecionado.",
             "is_correct": false
           }
         ],
-        "explanation": "Windows+L bloqueia o computador e exige autenticação para retorno.",
+        "explanation": "Ctrl+Shift+Esc abre diretamente o Gerenciador de Tarefas do Windows.",
         "topic_tags": [
           "Teclas de atalho"
         ],
@@ -388,40 +388,40 @@
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
         "style": "renomear",
-        "statement": "No Explorador de Arquivos, qual tecla renomeia o item selecionado?",
+        "statement": "O histórico da área de transferência foi ativado no Windows. Qual atalho abre esse painel para escolher um item já copiado?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "F1.",
+            "body": "F1, que abre ajuda em aplicativos compatíveis.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "F10.",
+            "body": "F10, que ativa comandos de menu em alguns programas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "F3.",
+            "body": "F3, que inicia a pesquisa no Explorador.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "F2.",
+            "body": "Windows+V — histórico de itens copiados.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "F5.",
+            "body": "F5, que atualiza o conteúdo da janela.",
             "is_correct": false
           }
         ],
-        "explanation": "F2 renomeia o item selecionado.",
+        "explanation": "Windows+V abre o histórico da área de transferência quando o recurso está ativado; na primeira utilização, o Windows pode oferecer sua ativação.",
         "topic_tags": [
           "Teclas de atalho"
         ],
@@ -488,40 +488,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "associações",
-        "statement": "Assinale a alternativa em que todas as associações estão corretas.",
+        "statement": "Assinale a alternativa em que todas as associações de atalhos do Windows estão corretas.",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "Windows+I — Configurações; Windows+E — Explorador; Windows+L — bloquear.",
+            "body": "Ctrl+Shift+Esc — Tarefas; Windows+V — histórico de cópias; Windows+Shift+S — captura de região.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Windows+I — Explorador; Windows+E — Configurações; Windows+L — área de trabalho.",
+            "body": "Ctrl+Shift+Esc — Configurações; Windows+V — bloqueio; Windows+Shift+S — Explorador.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Windows+D — bloquear; Alt+Tab — renomear; F2 — alternar aplicativos.",
+            "body": "Ctrl+Shift+Esc — histórico; Windows+V — captura; Windows+Shift+S — alternar aplicativos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "F5 — fechar aplicativo; Alt+F4 — atualizar; Ctrl+Z — colar.",
+            "body": "Ctrl+Shift+Esc — imprimir; Windows+V — renomear; Windows+Shift+S — atualizar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Ctrl+C — recortar; Ctrl+X — copiar; Ctrl+V — desfazer.",
+            "body": "Ctrl+Shift+Esc — área de trabalho; Windows+V — sair; Windows+Shift+S — colar.",
             "is_correct": false
           }
         ],
-        "explanation": "A resposta correta reúne três associações compatíveis com atalhos padrão do Windows.",
+        "explanation": "Ctrl+Shift+Esc abre o Gerenciador de Tarefas; Windows+V abre o histórico da área de transferência; Windows+Shift+S permite selecionar região para captura.",
         "topic_tags": [
           "Teclas de atalho"
         ],
@@ -538,12 +538,12 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "identificação de troca",
-        "statement": "Qual alternativa apresenta uma associação INCORRETA?",
+        "statement": "Qual associação entre atalho e função está INCORRETA no Windows?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "Ctrl+C — copiar.",
+            "body": "Ctrl+C — copiar o item selecionado.",
             "is_correct": false
           },
           {
@@ -555,23 +555,23 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Windows+D — abrir Configurações.",
+            "body": "Windows+V — bloquear imediatamente a sessão.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Ctrl+X — recortar.",
+            "body": "Ctrl+X — recortar o item selecionado.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Alt+Tab — alternar aplicativos.",
+            "body": "Alt+Tab — alternar entre aplicativos abertos.",
             "is_correct": false
           }
         ],
-        "explanation": "Windows+D mostra/oculta a área de trabalho. Quem abre Configurações é Windows+I.",
+        "explanation": "Windows+V abre o histórico da área de transferência; o bloqueio da sessão usa Windows+L.",
         "topic_tags": [
           "Teclas de atalho"
         ],
@@ -588,40 +588,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "caso integrado",
-        "statement": "Um usuário quer abrir o Explorador, renomear um arquivo selecionado, atualizar a janela e depois bloquear o computador. Qual sequência é compatível?",
+        "statement": "Um servidor quer capturar uma região da tela, colá-la em um documento e desfazer a colagem feita por engano. Qual sequência de atalhos corresponde?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "Ctrl+X → Ctrl+V → F3 → Alt+F4.",
+            "body": "Ctrl+X → Ctrl+V → Windows+Shift+S.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Windows+I → F3 → F2 → Windows+D.",
+            "body": "Windows+I → F3 → Ctrl+Shift+Esc.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Windows+L → F2 → F5 → Windows+E.",
+            "body": "Windows+L → F2 → Ctrl+V.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Alt+Tab → F5 → Ctrl+Z → Windows+E.",
+            "body": "Alt+Tab → F5 → Windows+E.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Windows+E → F2 → F5 → Windows+L.",
+            "body": "Windows+Shift+S → Ctrl+V → Ctrl+Z.",
             "is_correct": true
           }
         ],
-        "explanation": "Windows+E abre o Explorador; F2 renomeia; F5 atualiza; Windows+L bloqueia.",
+        "explanation": "Windows+Shift+S captura uma região para a área de transferência; Ctrl+V cola e Ctrl+Z desfaz a última ação, quando suportado pelo aplicativo.",
         "topic_tags": [
           "Teclas de atalho"
         ],
