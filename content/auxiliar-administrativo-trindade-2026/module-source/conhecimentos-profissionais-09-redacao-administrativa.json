@@ -38,40 +38,40 @@
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
         "style": "atributos da redação",
-        "statement": "Na elaboração de uma comunicação administrativa, qual conjunto de características é mais adequado?",
+        "statement": "Uma minuta traz a frase “A gente acha que os documentos devem chegar logo”. Qual revisão é mais adequada para um pedido administrativo com prazo definido?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "Linguagem subjetiva, humor e opiniões pessoais.",
+            "body": "Os documentos deveriam chegar rápido, conforme nossa impressão.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Clareza, precisão, objetividade, concisão, impessoalidade e padronização.",
+            "body": "Solicita-se o envio dos documentos até 30 de setembro para concluir a análise.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Jargões internos, abreviações próprias e frases ambíguas.",
+            "body": "Achamos necessário que vocês mandem os documentos com urgência.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Variação de formato a cada documento para demonstrar criatividade.",
+            "body": "É nossa opinião que o envio dos documentos não pode demorar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Excesso de adjetivos, informalidade e fórmulas rebuscadas.",
+            "body": "A gente espera os documentos logo para conseguir analisar.",
             "is_correct": false
           }
         ],
-        "explanation": "A redação oficial deve privilegiar clareza, precisão, objetividade, concisão, impessoalidade e padrão institucional.",
+        "explanation": "A formulação impessoal explicita a providência e o prazo sem opinião pessoal ou urgência indefinida.",
         "topic_tags": [
           "Elaboração de ofícios, memorandos, declarações e comunicações internas"
         ],
@@ -149,25 +149,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "“Eu acho que vocês poderiam mandar os dados logo.”",
+            "body": "“Entendo que os dados devam chegar até o fim deste mês para o relatório.”",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "“Espero que vocês façam isso porque estou precisando.”",
+            "body": "“Espero receber os dados logo, pois preciso fechar o relatório.”",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "“Na minha opinião, esse setor demorou demais.”",
+            "body": "“Considero que o atraso do setor prejudicou nosso relatório.”",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "“Seria ótimo se alguém resolvesse esse problema para mim.”",
+            "body": "“Seria bom se alguém encaminhasse os dados para meu relatório.”",
             "is_correct": false
           }
         ],
@@ -193,19 +193,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar um layout diferente para cada destinatário.",
+            "body": "adaptar o layout de cada expediente, mantendo apenas a assinatura.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar modelo pessoal salvo em dispositivo particular, mesmo desatualizado.",
+            "body": "usar o modelo salvo pelo redator, sem verificar atualização.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "retirar identificação do órgão para simplificar.",
+            "body": "omitir a unidade emitente se houver referência no processo.",
             "is_correct": false
           },
           {
@@ -217,7 +217,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "substituir o texto aprovado por resumo informal.",
+            "body": "enviar resumo do texto aprovado para reduzir o expediente.",
             "is_correct": false
           }
         ],
@@ -243,13 +243,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "propositalmente longa e rebuscada.",
+            "body": "formal e extensa, para registrar todos os passos internos.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "exclusivamente técnica, ainda que incompreensível.",
+            "body": "técnica e completa, mesmo que o leitor não conheça as siglas.",
             "is_correct": false
           },
           {
@@ -261,13 +261,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "ambígua para permitir várias interpretações.",
+            "body": "genérica, para permitir que o setor interprete cada pedido.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "coloquial e repleta de abreviações pessoais.",
+            "body": "coloquial e abreviada, para aproximar o cidadão do órgão.",
             "is_correct": false
           }
         ],
@@ -293,19 +293,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "dispensar assinatura.",
+            "body": "confirmar a unidade emissora, dispensando a conferência do destino.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "definir automaticamente o conteúdo do documento.",
+            "body": "determinar o mérito do pedido pela função do destinatário.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "tornar qualquer informação pública.",
+            "body": "autorizar a divulgação do expediente a qualquer interessado.",
             "is_correct": false
           },
           {
@@ -317,7 +317,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "substituir a revisão do texto.",
+            "body": "substituir a verificação de anexos e dados do texto.",
             "is_correct": false
           }
         ],
@@ -343,25 +343,25 @@
           {
             "position": 1,
             "label": "A",
-            "body": "retirar a menção sem confirmar com o responsável pelo conteúdo.",
+            "body": "retirar a referência ao terceiro anexo sem consultar o responsável.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "enviar assim mesmo e esperar que o destinatário perceba.",
+            "body": "remeter os dois anexos e informar depois se houver cobrança.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar arquivo vazio com o nome do anexo faltante.",
+            "body": "criar referência ao arquivo faltante com nome, sem conteúdo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "substituir o anexo por documento semelhante de outro processo.",
+            "body": "anexar documento semelhante de outro processo com o mesmo assunto.",
             "is_correct": false
           },
           {
@@ -393,13 +393,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "incluir opiniões pessoais sobre o interessado.",
+            "body": "acrescentar avaliação sobre a conduta do interessado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "omitir a identificação do órgão.",
+            "body": "emitir sem identificar a unidade que detém o registro.",
             "is_correct": false
           },
           {
@@ -411,13 +411,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "alterar datas para atender à conveniência do solicitante.",
+            "body": "ajustar datas para refletir a situação narrada pelo solicitante.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "acrescentar fatos não registrados para tornar o texto mais completo.",
+            "body": "completar lacunas do registro com informação verbal não confirmada.",
             "is_correct": false
           }
         ],
@@ -443,19 +443,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar o memorando para qualquer comunicação pessoal.",
+            "body": "usar o instrumento também para assuntos pessoais do servidor.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "substituir assinatura por apelido do redator.",
+            "body": "identificar o redator sem assinatura ou validação prevista.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "dispensar registro porque a comunicação é interna.",
+            "body": "dispensar o registro por circular apenas entre unidades.",
             "is_correct": false
           },
           {
@@ -467,7 +467,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "considerar que o documento pode ignorar padrões de linguagem por circular dentro do órgão.",
+            "body": "usar linguagem livre se não houver destinatário externo.",
             "is_correct": false
           }
         ],
@@ -499,25 +499,25 @@
           {
             "position": 2,
             "label": "B",
-            "body": "impedir qualquer adaptação prevista pelo órgão.",
+            "body": "fixar um único texto para ofícios de assuntos diferentes.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "substituir normas específicas de cada instituição.",
+            "body": "prevalecer sobre todos os modelos e regras próprios do órgão.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "tornar todas as comunicações idênticas em conteúdo.",
+            "body": "substituir conferência de dados por aplicação do layout.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "estimular estilos pessoais de redação.",
+            "body": "permitir que o redator escolha livremente o formato final.",
             "is_correct": false
           }
         ],
@@ -543,7 +543,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar apenas o primeiro nome do interessado.",
+            "body": "citar somente o nome do interessado, ainda que homônimo.",
             "is_correct": false
           },
           {
@@ -555,19 +555,19 @@
           {
             "position": 3,
             "label": "C",
-            "body": "omitir qualquer identificador para reduzir o texto.",
+            "body": "usar apenas a data do pedido sem verificar outros expedientes.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "criar novo número informal.",
+            "body": "criar uma referência local desvinculada da numeração oficial.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "referir-se ao caso como “aquele assunto”.",
+            "body": "indicar o assunto genericamente sem conectar ao processo.",
             "is_correct": false
           }
         ],
@@ -593,13 +593,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar abreviações pessoais para diminuir o número de caracteres.",
+            "body": "reduzir caracteres por siglas próprias sem legenda.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "remover fundamentos necessários.",
+            "body": "retirar os fundamentos que explicam a providência.",
             "is_correct": false
           },
           {
@@ -611,13 +611,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "reduzir o texto a ponto de torná-lo incompleto.",
+            "body": "omitir prazo e destinatário se constarem do processo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "substituir informações por expressões vagas.",
+            "body": "trocar termos precisos por expressões mais curtas e vagas.",
             "is_correct": false
           }
         ],
@@ -643,19 +643,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar novo contexto sem mencionar o pedido.",
+            "body": "responder ao tema sem referência ao expediente recebido.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o número do documento recebido.",
+            "body": "corrigir unilateralmente o número do documento de origem.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar conta pessoal do servidor como única referência.",
+            "body": "usar somente a data da resposta como vínculo documental.",
             "is_correct": false
           },
           {
@@ -667,7 +667,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "ignorar o assunto original.",
+            "body": "mencionar o remetente sem citar o assunto ou protocolo.",
             "is_correct": false
           }
         ],
@@ -693,13 +693,13 @@
           {
             "position": 1,
             "label": "A",
-            "body": "“Talvez seja bom enviar algum dado quando der.”",
+            "body": "“Solicita-se o envio dos dados pertinentes quando possível.”",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "“Conforme falamos outro dia, resolvam o negócio.”",
+            "body": "“Conforme conversado, solicita-se providência no levantamento.”",
             "is_correct": false
           },
           {
@@ -711,13 +711,13 @@
           {
             "position": 4,
             "label": "D",
-            "body": "“Quero todos os dados, sem prazo definido.”",
+            "body": "“Solicitam-se os dados do levantamento, sem definir prazo.”",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "“Mandem isso logo, porque precisamos.”",
+            "body": "“Enviar a planilha assim que puder para o levantamento.”",
             "is_correct": false
           }
         ],
