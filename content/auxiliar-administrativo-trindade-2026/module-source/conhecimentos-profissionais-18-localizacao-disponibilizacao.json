@@ -43,31 +43,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "nome informal do arquivo.",
+            "body": "nome usado informalmente pelo setor para o arquivo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "tamanho do documento.",
+            "body": "tamanho aproximado do documento procurado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apenas a cor da pasta.",
+            "body": "cor da pasta em que costuma ser guardado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "memória do servidor.",
+            "body": "lembrança de quem utilizou a peça por último.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "identificador, assunto, data ou metadados padronizados do sistema de arquivo.",
+            "body": "identificador e metadados do sistema de arquivo.",
             "is_correct": true
           }
         ],
@@ -93,31 +93,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar restrições de acesso.",
+            "body": "considerar acesso livre por vir de outro setor.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o conteúdo.",
+            "body": "modificar a cópia para ocultar o número.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar cópia de outro interessado.",
+            "body": "usar documento de interessado com nome semelhante.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "confirmar o identificador correto e a autorização/acesso aplicável.",
+            "body": "confirmar processo e autorização de acesso antes do envio.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "enviar qualquer processo com nome parecido.",
+            "body": "remeter o primeiro resultado encontrado na busca.",
             "is_correct": false
           }
         ],
@@ -143,31 +143,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "uma mistura das duas.",
+            "body": "combinar trechos da minuta e do documento assinado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "a primeira encontrada.",
+            "body": "usar a primeira versão que aparecer na pasta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "qualquer uma.",
+            "body": "enviar qualquer versão, pois o assunto é o mesmo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "a minuta mais longa.",
+            "body": "usar a minuta com texto mais extenso.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "a versão válida/emitida identificada pelo controle documental.",
+            "body": "fornecer a versão final identificada no controle.",
             "is_correct": true
           }
         ],
@@ -193,31 +193,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "enviar por conta pessoal.",
+            "body": "enviar por conta pessoal se o arquivo for grande.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar metadados essenciais.",
+            "body": "retirar metadados exigidos para caber no e-mail.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar o formato/canal previsto, preservando legibilidade e integridade.",
+            "body": "usar canal e formato previstos, com arquivo íntegro e legível.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "converter sempre em imagem.",
+            "body": "converter em imagem sem conferir acessibilidade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "renomear extensão sem conversão.",
+            "body": "trocar extensão para o formato pedido, sem exportar.",
             "is_correct": false
           }
         ],
@@ -243,31 +243,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "esperar cobrança.",
+            "body": "aguardar cobrança para controlar o prazo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar a data.",
+            "body": "mudar a data de entrada para caber na fila.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "considerar concluída antes da entrega.",
+            "body": "considerar entregue após remeter ao setor de arquivo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "registrar a solicitação e acompanhar o atendimento até a entrega.",
+            "body": "registrar pedido e acompanhar até a entrega.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar a demanda após encaminhar.",
+            "body": "eliminar o pedido após encaminhamento interno.",
             "is_correct": false
           }
         ],
@@ -293,31 +293,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ser publicado para facilitar busca.",
+            "body": "publicar índice e conteúdo para facilitar localização.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ficar em pasta aberta.",
+            "body": "guardar em pasta compartilhada sem controle de acesso.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser disponibilizado apenas conforme autorização e necessidade funcional.",
+            "body": "entregar apenas com autorização e necessidade funcional.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ser enviado a todo o órgão.",
+            "body": "distribuir a todas as unidades que possam ter interesse.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser entregue sem conferir solicitante.",
+            "body": "considerar nome do solicitante suficiente para liberar.",
             "is_correct": false
           }
         ],
@@ -343,31 +343,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "enviar ambos.",
+            "body": "enviar os dois processos e pedir escolha ao destino.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar apenas o primeiro nome.",
+            "body": "buscar só pelo primeiro nome do interessado.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "confirmar outros identificadores, como número do processo e documento do interessado.",
+            "body": "conferir número do processo e outro identificador.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "escolher o mais recente.",
+            "body": "escolher o registro atualizado mais recentemente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "considerar que são o mesmo caso.",
+            "body": "tratar homônimos como processo único sem verificar.",
             "is_correct": false
           }
         ],
@@ -393,31 +393,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "mandar todos os arquivos.",
+            "body": "enviar todos os relatórios mensais disponíveis.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "criar novo relatório.",
+            "body": "produzir novo relatório antes de pedir detalhes.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "enviar qualquer relatório.",
+            "body": "usar o primeiro arquivo com mês no título.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar o pedido.",
+            "body": "não responder até haver pedido formal novo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "solicitar esclarecimento suficiente para identificar o documento correto.",
+            "body": "pedir detalhes para localizar o relatório correto.",
             "is_correct": true
           }
         ],
@@ -443,31 +443,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "cor do arquivo.",
+            "body": "cor e tamanho do arquivo encaminhado.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apenas o nome do servidor.",
+            "body": "nome do servidor sem referência ao pedido.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "somente a data.",
+            "body": "somente horário, sem destinatário ou peça.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "o que foi entregue, a quem, quando e por qual referência/canal.",
+            "body": "peça, destinatário, data e canal da entrega.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "nenhuma informação.",
+            "body": "nenhum registro quando o pedido é interno.",
             "is_correct": false
           }
         ],
@@ -493,31 +493,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "verificar qual versão está vigente e evitar disponibilizar versão obsoleta sem contexto.",
+            "body": "confirmar versão vigente e contextualizar eventual cópia antiga.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "renomear ambas como final.",
+            "body": "renomear as versões como documento final e distribuir.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "sempre enviar a versão mais antiga.",
+            "body": "enviar somente a versão mais antiga para preservar histórico.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar o histórico.",
+            "body": "apagar versões anteriores antes de localizar a atual.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "enviar todas sem identificação.",
+            "body": "enviar todas as versões sem indicar qual prevalece.",
             "is_correct": false
           }
         ],
@@ -543,31 +543,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar o protocolo.",
+            "body": "trocar o número do protocolo antes de buscar de novo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "informar perda definitiva.",
+            "body": "informar perda definitiva após primeira busca sem retorno.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "criar outro documento.",
+            "body": "criar outro documento para substituir o não localizado.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "revisar identificador, classificação, localização, empréstimos e registros de tramitação.",
+            "body": "rever identificador, classe, empréstimo e tramitação.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar a solicitação.",
+            "body": "eliminar a solicitação por impossibilidade de busca.",
             "is_correct": false
           }
         ],
@@ -593,31 +593,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar conta pessoal.",
+            "body": "usar conta pessoal para enviar apenas a parte acessível.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "seguir a regra de acesso aplicável, fornecendo somente o que estiver autorizado e preservando o restante.",
+            "body": "aplicar regra de acesso e fornecer somente o autorizado.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "entregar tudo.",
+            "body": "entregar tudo porque parte do processo é acessível.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "negar tudo automaticamente.",
+            "body": "negar tudo sem avaliar separação de acesso.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "apagar a parte restrita.",
+            "body": "retirar a peça restrita do processo original.",
             "is_correct": false
           }
         ],
@@ -643,31 +643,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "criar cópia fictícia.",
+            "body": "gerar cópia sem conferir versão nem detentor do original.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "informar a situação, localizar o responsável pelo empréstimo e coordenar a disponibilização conforme o fluxo.",
+            "body": "localizar empréstimo e combinar disponibilização pelo fluxo.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar a solicitação.",
+            "body": "esperar devolução sem informar situação ao solicitante.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "afirmar que foi perdido.",
+            "body": "informar que o documento foi perdido por estar fora do arquivo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "retirar outro processo.",
+            "body": "oferecer processo de outro interessado com assunto semelhante.",
             "is_correct": false
           }
         ],
@@ -693,31 +693,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "refinar por período, unidade, identificador ou outro metadado relevante.",
+            "body": "refinar por data, unidade, número ou metadado pertinente.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar resultados antigos.",
+            "body": "apagar resultados antigos para reduzir volume de busca.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar somente tamanho.",
+            "body": "ordenar exclusivamente pelo tamanho dos arquivos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "abrir todos aleatoriamente.",
+            "body": "abrir resultados aleatórios até encontrar correspondência.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "renomear arquivos.",
+            "body": "renomear os arquivos antes de conferir o índice.",
             "is_correct": false
           }
         ],
@@ -738,40 +738,40 @@
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
         "style": "entrega errada",
-        "statement": "Um documento foi enviado ao setor errado e contém dado restrito. A primeira resposta deve incluir:",
+        "statement": "Documento restrito foi enviado ao setor errado. O destinatário confirma que ainda não abriu o anexo. Qual ação imediata reduz a exposição enquanto o incidente é tratado?",
         "options": [
           {
             "position": 1,
             "label": "A",
-            "body": "reenviar para mais pessoas.",
+            "body": "reenviar o anexo a mais destinatários para localizá-lo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "pedir ao destinatário errado para decidir.",
+            "body": "pedir ao destinatário que encaminhe à unidade correta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar porque foi interno.",
+            "body": "presumir que não houve incidente por não ter sido aberto.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar todos os registros.",
+            "body": "apagar o registro de envio antes de informar o responsável.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "acionar o procedimento de incidente/correção, limitar nova exposição e registrar o ocorrido conforme a política.",
+            "body": "pedir que não acesse/retransmita e acionar o fluxo de incidente.",
             "is_correct": true
           }
         ],
-        "explanation": "Erro de disponibilização restrita exige contenção e correção.",
+        "explanation": "A contenção imediata evita novo acesso ou encaminhamento enquanto o fato é registrado e tratado pelo fluxo institucional.",
         "topic_tags": [
           "Localização e disponibilização de documentos e informações para os setores solicitantes"
         ],
@@ -793,31 +793,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "porque torna qualquer usuário autorizado.",
+            "body": "permitem que qualquer usuário encontre documento restrito.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "porque fornece múltiplas pistas estruturadas para reconstruir onde o documento deveria estar e em qual contexto.",
+            "body": "oferecem pistas de contexto e de localização no fluxo.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "porque substitui o documento.",
+            "body": "substituem a necessidade de recuperar o próprio documento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "porque elimina necessidade de identificador.",
+            "body": "dispensam número de processo quando há classificação.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "porque dispensa arquivo.",
+            "body": "eliminam registro de remessa entre unidades.",
             "is_correct": false
           }
         ],
@@ -843,31 +843,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "definir escopo, período e critérios de busca com o solicitante e recuperar o conjunto de forma documentada.",
+            "body": "delimitar escopo e período e documentar o resultado da busca.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar apenas um nome aproximado.",
+            "body": "pesquisar apenas pelo nome abreviado do fornecedor.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar documentos digitais.",
+            "body": "ignorar repositórios digitais e consultar só o arquivo físico.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "selecionar somente arquivos recentes.",
+            "body": "escolher apenas arquivos recentes sem definir o período.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "enviar tudo sem filtro.",
+            "body": "enviar toda a base, inclusive documentos de terceiros.",
             "is_correct": false
           }
         ],
@@ -893,31 +893,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ignorar anexos.",
+            "body": "ignorar anexos quando o documento principal estiver presente.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "confiar no nome da pasta.",
+            "body": "confiar no nome da pasta como garantia do conjunto.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "comparar documentos/volumes esperados com o índice, registros e anexos previstos.",
+            "body": "conferir índice, volumes e anexos esperados.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "contar apenas arquivos.",
+            "body": "contar arquivos sem avaliar peças previstas.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar tamanho total do diretório.",
+            "body": "usar tamanho da pasta como indicador de completude.",
             "is_correct": false
           }
         ],
@@ -993,31 +993,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "confirmar a versão emitida, verificar autorização de acesso e disponibilizar pelo canal previsto com registro da entrega.",
+            "body": "confirmar versão, autorização e entrega pelo canal previsto.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "escolher a maior.",
+            "body": "selecionar a versão maior por parecer mais completa.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar a minuta mais recente.",
+            "body": "usar a minuta mais recente por conter as últimas edições.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "enviar as três.",
+            "body": "enviar todas as versões para o solicitante escolher.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "remover a restrição.",
+            "body": "retirar restrição do arquivo final para permitir o envio.",
             "is_correct": false
           }
         ],
