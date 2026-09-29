@@ -107,3 +107,7 @@ Controle de entrada, saída e tramitação (26/26): reescritas alternativas dos 
 ### Revisão AUX-CP-07 — 29/09/2026
 
 Atendimento telefônico, e-mail e canais institucionais (24/24): alternativas 001–022 e 024 reescritas; 023 de assertivas preservada. Razão média 2,693 → 1,018; itens >1,25: 22 → 0. Estrutura 24/24. CP-01–07 somam 190 questões revisadas por tópico, todas PENDENTE; gate global 0/1.000. Próximo tópico CP-08, mantendo revisão semântica independente e baseline real pendentes. Nenhuma migration, importação ou publicação.
+
+### Revisão AUX-CP-08 — 29/09/2026
+
+Digitação e formatação (20/20): alternativas 001–019 reescritas, 020 de assertivas preservado. Razão média 2,102 → 0,811; >1,25: 17 → 0; estrutura 20/20. CP-01–08 somam 210 questões revisadas por tópico, todas PENDENTE, gate 0/1.000. A razão média baixa também deve ser inspecionada na revisão independente para não criar pista inversa. Próximo tópico CP-09; nenhuma operação de produção.
