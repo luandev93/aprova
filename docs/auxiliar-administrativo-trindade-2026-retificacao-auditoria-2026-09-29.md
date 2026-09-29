@@ -282,3 +282,17 @@ Os 24 itens foram lidos. Alternativas 001–020 e 022–024 foram revistas; 021 
 | Cinco opções distintas e uma correta | 24/24 | 24/24 |
 
 CP-01–16 somam **384 itens revisados por tópico**, todos PENDENTE. Falta revisão independente de fundamento e unicidade, além da triagem semântica global. Gate 0/1.000.
+
+## Revisão completa de alternativas — AUX-CP-17 (Relatórios e levantamentos)
+
+Os 24 itens foram lidos. Alternativas 001–021, 023 e 024 foram reescritas; 022 de assertivas foi preservado. Os itens 014, 020, 021 e 023 foram reautorados para avaliar, respectivamente, datas negativas por erro de importação, comunicação da versão retificada, escala gráfica truncada e reprodutibilidade de total filtrado. Posições dos gabaritos mantidas.
+
+| Métrica CP-17 | Antes | Depois |
+|---|---:|---:|
+| Questões | 24 | 24 |
+| Razão média de comprimento | 2,685 | 1,059 |
+| Razão >1,25 | 23 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 24/24 | 24/24 |
+
+CP-01–17 somam **408 itens revisados por tópico**, todos PENDENTE. É preciso revisar a semântica dos itens reautorados e a eventual sobreposição no acervo versionado. Gate 0/1.000.
