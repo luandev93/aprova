@@ -143,3 +143,7 @@ Leitura dos 59 arquivos / 1.200 tópicos: estrutura íntegra (cinco alternativas
 ### Revisão AUX-CP-15 — 29/09/2026
 
 Solicitações internas e externas (22/22): alternativas 001–020 e 022 revistas; 021 preservado. Itens 006, 009, 011–013 e 020 reautorados para diminuir reuso cognitivo. Razão média 2,955 → 1,068; >1,25: 21 → 0; <0,80: 0; estrutura 22/22. CP-01–15 somam 360 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo tópico CP-16; sem migration, importação ou publicação.
+
+### Revisão AUX-CP-16 — 29/09/2026
+
+Conferência de dados (24/24): alternativas 001–020 e 022–024 revistas; 021 preservado; 009, 017 e 023 reautorados para afastar reuso. Razão média 2,948 → 1,068; >1,25: 23 → 0; <0,80: 0; estrutura 24/24. CP-01–16 somam 384 questões revisadas por tópico, todas PENDENTE, gate 0/1.000. Próximo tópico CP-17. Sem ações em produção.
