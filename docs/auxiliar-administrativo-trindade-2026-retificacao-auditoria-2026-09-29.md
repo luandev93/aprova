@@ -241,3 +241,16 @@ Os 24 itens foram lidos. Os itens 015 e 024 foram reautorados para distinguir o 
 | Cinco opções distintas e uma correta | 24/24 | 24/24 |
 
 CP-01–14 somam **338 itens revisados por tópico**, ainda PENDENTE; triagem lexical global e revisão independente seguem abertas. Gate 0/1.000.
+
+## Varredura transversal após CP-01–14
+
+A releitura dos 59 JSON tópicos (1.200 questões) confirmou IDs/alternativas estruturalmente íntegros: cinco opções distintas e exatamente uma correta em todos os itens. Métrica de comprimento agregada nesta versão, sem incluir as 50 questões de calibração:
+
+| Disciplina | Itens | Razão média | >1,25 | >1,50 |
+|---|---:|---:|---:|---:|
+| Conhecimentos Profissionais | 480 | 1,628 | 136 | 135 |
+| Direito Administrativo | 300 | 2,562 | 261 | 249 |
+| Informática | 180 | 1,493 | 107 | 70 |
+| Língua Portuguesa | 240 | 1,170 | 52 | 36 |
+
+A varredura identificou **17 corretas com razão <0,80 em CP**, sinal inverso concentrado nos itens CP-06/07/08/09/13/14. Todos os 17 foram revisados; nova conferência nesses seis arquivos apontou zero abaixo de 0,80 e zero acima de 1,25, com cinco alternativas distintas e uma correta. O indicador de comprimento continua exploratório, sem certificar a plausibilidade de distratores ou unicidade semântica. Próximos lotes CP-15–20 e DA, além de auditoria global do acervo e revisão independente. Nenhuma questão foi promovida a VALIDADA.
