@@ -227,3 +227,17 @@ Os 18 itens foram lidos; alternativas 001–016 e 018 foram reescritas, com 017 
 | Cinco opções distintas e uma correta | 18/18 | 18/18 |
 
 CP-01–13 somam **314 itens revisados por tópico**, todos PENDENTE. A revisão editorial independente e a triagem global de reuso continuam pendentes. Gate 0/1.000.
+
+## Revisão completa de alternativas — AUX-CP-14 (Planilhas e controles)
+
+Os 24 itens foram lidos. Os itens 015 e 024 foram reautorados para distinguir o efeito de filtro sobre total e a documentação/controle de fórmulas, em lugar de repetir, respectivamente, a reconciliação genérica de relatórios de CP-11-013 e a síntese de CP-14-023. Alternativas 001–021 e 023 foram reescritas; 022 de assertivas preservado. Posições dos gabaritos mantidas.
+
+| Métrica CP-14 | Antes | Depois |
+|---|---:|---:|
+| Questões | 24 | 24 |
+| Razão média de comprimento | 2,620 | 1,005 |
+| Razão >1,25 | 22 | 0 |
+| Razão >1,50 | 21 | 0 |
+| Cinco opções distintas e uma correta | 24/24 | 24/24 |
+
+CP-01–14 somam **338 itens revisados por tópico**, ainda PENDENTE; triagem lexical global e revisão independente seguem abertas. Gate 0/1.000.
