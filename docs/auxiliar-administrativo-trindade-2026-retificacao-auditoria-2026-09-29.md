@@ -676,3 +676,17 @@ Os 14 itens foram lidos; alternativas 001, 003–008 e 012–014 revistas; demai
 | Cinco opções distintas e uma correta | 14/14 | 14/14 |
 
 CP 480 + DA 300 + INF-01–09 108 = **888 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+## Primeira revisão de Informática — AUX-INF-10 (Windows)
+
+Os 18 itens foram lidos; alternativas 001, 002, 006, 008, 010–013 e 016–017 revistas. O item 017 foi reautorado para alternância de usuário com sessões distintas, reduzindo repetição com 008 sobre bloqueio da própria sessão. Atalhos, associação padrão de aplicativo e contas conferidos no suporte Microsoft; posições dos gabaritos mantidas.
+
+| Métrica INF-10 | Antes | Depois |
+|---|---:|---:|
+| Questões | 18 | 18 |
+| Razão média de comprimento | 1,487 | 1,044 |
+| Razão >1,25 | 10 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 18/18 | 18/18 |
+
+CP 480 + DA 300 + INF-01–10 126 = **906 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
