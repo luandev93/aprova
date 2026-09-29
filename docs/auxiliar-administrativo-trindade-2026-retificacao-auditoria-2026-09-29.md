@@ -464,3 +464,17 @@ Os 22 itens foram lidos; alternativas 001–019 e 021–022 revistas, 020 de ass
 | Cinco opções distintas e uma correta | 22/22 | 22/22 |
 
 CP 480 + DA-01–09 190 somam **670 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. A triagem semântica global e revisão jurídica independente ainda podem identificar reuso e ambiguidade.
+
+## Revisão completa de alternativas — AUX-DA-10 (Princípios da Administração)
+
+Os 24 itens foram lidos; alternativas 001–022 e 024 revistas, 023 de assertivas preservado. Art. 37 da Constituição e art. 2º da Lei 9.784/1999 foram conferidos em fontes oficiais. Posições dos gabaritos mantidas. Itens sobre promoção pessoal e publicidade (003, 007 e 020) devem receber atenção na triagem semântica posterior.
+
+| Métrica DA-10 | Antes | Depois |
+|---|---:|---:|
+| Questões | 24 | 24 |
+| Razão média de comprimento | 2,554 | 1,074 |
+| Razão >1,25 | 21 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 24/24 | 24/24 |
+
+CP 480 + DA-01–10 214 somam **694 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Ainda faltam DA-11–15, Informática, Português, revisão independente e verificações globais.
