@@ -606,3 +606,17 @@ Os dez itens foram lidos; alternativas 002, 004–007, 009 e 010 revistas; demai
 | Cinco opções distintas e uma correta | 10/10 | 10/10 |
 
 CP 480 + DA 300 + INF-01–04 44 = **824 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+## Primeira revisão de Informática — AUX-INF-05 (Correio eletrônico)
+
+Os dez itens foram lidos; alternativas 001–003, 005, 006 e 008–010 revistas, 004 e 007 preservadas. Campos Para/Cc/Cco, Responder a Todos e protocolos SMTP/IMAP/POP3 conferidos no suporte e documentação Microsoft. Posições dos gabaritos mantidas. Itens 003/009 repetem a decisão sobre Cco e exigem triagem de reuso.
+
+| Métrica INF-05 | Antes | Depois |
+|---|---:|---:|
+| Questões | 10 | 10 |
+| Razão média de comprimento | 1,653 | 1,048 |
+| Razão >1,25 | 8 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 10/10 | 10/10 |
+
+CP 480 + DA 300 + INF-01–05 54 = **834 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
