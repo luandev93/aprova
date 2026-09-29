@@ -609,7 +609,7 @@ CP 480 + DA 300 + INF-01–04 44 = **824 itens revisados por tópico**, todos PE
 
 ## Primeira revisão de Informática — AUX-INF-05 (Correio eletrônico)
 
-Os dez itens foram lidos; alternativas 001–003, 005, 006 e 008–010 revistas, 004 e 007 preservadas. Campos Para/Cc/Cco, Responder a Todos e protocolos SMTP/IMAP/POP3 conferidos no suporte e documentação Microsoft. Posições dos gabaritos mantidas. Itens 003/009 repetem a decisão sobre Cco e exigem triagem de reuso.
+Os dez itens foram lidos; alternativas 001–003, 005, 006 e 008–010 revistas, 004 e 007 preservadas. Campos Para/Cc/Cco, Responder a Todos e protocolos SMTP/IMAP/POP3 conferidos no suporte e documentação Microsoft. Posições dos gabaritos mantidas. Após esta anotação, o item 009 foi reautorado para o risco de um destinatário oculto revelar sua participação ao responder a todos, com explicação revista; 003 permanece sobre a escolha do campo Cco. Ainda requerem triagem semântica global.
 
 | Métrica INF-05 | Antes | Depois |
 |---|---:|---:|
