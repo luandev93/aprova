@@ -492,3 +492,17 @@ Os 17 itens foram lidos; alternativas 001–015 e 017 revistas, 016 de assertiva
 | Cinco opções distintas e uma correta | 17/17 | 17/17 |
 
 CP 480 + DA-01–11 231 somam **711 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Revisão independente e triagem global permanecem necessárias.
+
+## Revisão completa de alternativas — AUX-DA-12 (Responsabilidade civil do Estado)
+
+Os 18 itens foram lidos; alternativas 001–015 e 017–018 revistas, 016 de assertivas preservado. O item 012 passou a tratar de ciclista não usuário atingido por ônibus de concessionária, conforme art. 37, § 6º, da Constituição e Tema 130 do STF; explicação atualizada. Posições dos gabaritos mantidas. Itens 003, 010, 015 e 017 ainda exigem triagem de sobreposição sobre regresso.
+
+| Métrica DA-12 | Antes | Depois |
+|---|---:|---:|
+| Questões | 18 | 18 |
+| Razão média de comprimento | 2,167 | 1,056 |
+| Razão >1,25 | 15 | 0 |
+| Razão <0,80 | 0 | 0 |
+| Cinco opções distintas e uma correta | 18/18 | 18/18 |
+
+CP 480 + DA-01–12 249 somam **729 itens revisados por tópico**, todos PENDENTE, gate 0/1.000. Revisão jurídica independente e triagem global ainda necessárias.
