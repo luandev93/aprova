@@ -115,3 +115,7 @@ Digitação e formatação (20/20): alternativas 001–019 reescritas, 020 de as
 ### Revisão AUX-CP-09 — 29/09/2026
 
 Redação administrativa (26/26): CP-09-001 reautorado para evitar repetição da lista de CP-08-015; alternativas 003–025 reescritas, 002 já revisado e 026 preservado. Razão média 2,206 → 1,049; itens >1,25: 24 → 0. Estrutura 26/26; CP-01–09 somam 236 questões revisadas por tópico, todas PENDENTE, gate 0/1.000. Próximo tópico CP-10. Reexecutar triagem lexical global e revisão semântica independente. Sem ações em produção.
+
+### Revisão AUX-CP-10 — 29/09/2026
+
+Atualização de cadastros (20/20): alternativas 001–018 e 020 reescritas, 019 de assertivas preservado; LGPD art. 6º, V, reconferido em fonte oficial para 017. Razão média 2,653 → 1,079; >1,25: 19 → 0; estrutura 20/20. CP-01–10 somam 256 itens revisados por tópico, ainda PENDENTE, gate 0/1.000. Próximo tópico CP-11. Não houve migration, importação ou publicação.
