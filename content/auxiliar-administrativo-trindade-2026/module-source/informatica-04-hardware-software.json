@@ -91,31 +91,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Monitor.",
+            "body": "Monitor de vídeo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Impressora.",
+            "body": "Impressora conectada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "SSD.",
+            "body": "Unidade SSD.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Processador (CPU).",
+            "body": "Processador central.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Mouse.",
+            "body": "Mouse de entrada.",
             "is_correct": false
           }
         ],
@@ -187,31 +187,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "RAM e armazenamento são exatamente o mesmo recurso, apenas com nomes diferentes.",
+            "body": "RAM e armazenamento são nomes diferentes do mesmo recurso físico.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "A capacidade de armazenamento e a quantidade de RAM são recursos distintos; ambos podem afetar o uso, mas por razões diferentes.",
+            "body": "RAM e espaço em disco são distintos; ambos podem afetar o uso.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "A falta de espaço e a lentidão apontam necessariamente para defeito no monitor.",
+            "body": "ambos os sintomas comprovam defeito no monitor de vídeo.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "A troca do teclado resolverá ambos os sintomas.",
+            "body": "trocar o teclado recupera a memória e libera o disco.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "O problema é obrigatoriamente causado pela impressora padrão.",
+            "body": "a impressora padrão é causa necessária dos dois sintomas.",
             "is_correct": false
           }
         ],
@@ -235,7 +235,7 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Windows: sistema operacional; Word: aplicativo; SSD: hardware de armazenamento.",
+            "body": "Windows: sistema operacional; Word: aplicativo; SSD: armazenamento físico.",
             "is_correct": true
           },
           {
@@ -247,7 +247,7 @@
           {
             "position": 3,
             "label": "C",
-            "body": "Windows: navegador; Word: sistema operacional; SSD: memória volátil.",
+            "body": "Windows: navegador; Word: sistema operacional; SSD: RAM volátil.",
             "is_correct": false
           },
           {
@@ -283,31 +283,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Converter qualquer arquivo em PDF independentemente do aplicativo.",
+            "body": "converter todo arquivo em PDF sem recurso de outro aplicativo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Gerenciar recursos de hardware, executar aplicativos e fornecer serviços básicos ao usuário e aos programas.",
+            "body": "gerenciar hardware, aplicativos e serviços básicos do computador.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Substituir fisicamente a memória RAM quando ela se esgota.",
+            "body": "substituir fisicamente a RAM quando falta espaço disponível.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Funcion ar exclusivamente como editor de textos.",
+            "body": "funcionar apenas como programa para editar textos.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Aumentar fisicamente a capacidade do SSD por software.",
+            "body": "aumentar fisicamente a capacidade do SSD por configuração.",
             "is_correct": false
           }
         ],
@@ -331,31 +331,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "uma planilha.",
+            "body": "planilha usada para controlar os trabalhos de impressão.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "um cache de navegador.",
+            "body": "cache do navegador que conserva páginas visitadas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "um antivírus.",
+            "body": "antivírus encarregado da verificação de arquivos.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "um arquivo PDF.",
+            "body": "arquivo PDF que contém as páginas a imprimir.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "um driver de dispositivo.",
+            "body": "driver que permite a comunicação com o dispositivo.",
             "is_correct": true
           }
         ],
@@ -427,31 +427,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "A RAM deixou de ser volátil.",
+            "body": "a memória RAM perdeu sua característica de volatilidade.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "O defeito é necessariamente físico no processador.",
+            "body": "o processador necessariamente sofreu defeito físico permanente.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "O problema pode estar no próprio software, em dependências ou compatibilidade, sem que isso prove falha física do equipamento.",
+            "body": "falha de software ou compatibilidade, sem prova de defeito físico.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "O monitor está impedindo a execução do aplicativo.",
+            "body": "o monitor impede exclusivamente a execução desse aplicativo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "O SSD deixou obrigatoriamente de armazenar dados.",
+            "body": "a unidade SSD necessariamente deixou de armazenar arquivos.",
             "is_correct": false
           }
         ],
@@ -475,31 +475,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "A CPU executa instruções; a RAM mantém temporariamente dados em uso; SSD/HDD preservam arquivos e programas de forma não volátil.",
+            "body": "CPU executa instruções; RAM guarda dados em uso; SSD/HDD preservam arquivos.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "A CPU armazena permanentemente todos os arquivos; a RAM executa as instruções; o SSD apenas exibe resultados.",
+            "body": "CPU guarda arquivos permanentes; RAM executa instruções; SSD exibe resultados.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "A RAM substitui o sistema operacional; CPU e SSD são periféricos de saída.",
+            "body": "RAM substitui o sistema; CPU e SSD são periféricos de saída.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "O SSD é volátil, enquanto a RAM mantém dados após desligamento.",
+            "body": "SSD perde dados sem energia; RAM preserva os dados ao desligar.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "CPU, RAM e SSD são softwares de sistema.",
+            "body": "CPU, RAM e SSD são programas básicos do sistema operacional.",
             "is_correct": false
           }
         ],
