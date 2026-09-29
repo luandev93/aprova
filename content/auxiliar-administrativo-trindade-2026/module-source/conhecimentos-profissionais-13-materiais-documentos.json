@@ -37,31 +37,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar apenas compras.",
+            "body": "registrar compras e estimar saídas no fim do mês.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "apagar movimentações antigas.",
+            "body": "conservar entradas, mas substituir o saldo por contagem informal.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "registrar entradas e saídas e conferir periodicamente o saldo físico com o registrado.",
+            "body": "registrar movimentações e conferir saldo físico e registrado.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "anotar somente quando faltar material.",
+            "body": "contar apenas quando houver reclamação de falta.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar estimativas sem conferência.",
+            "body": "usar consumo médio sem reconciliação periódica.",
             "is_correct": false
           }
         ],
@@ -85,31 +85,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ficar todos na mesma caixa sem rótulo.",
+            "body": "guardar por cor da caixa, sem especificação no rótulo.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar o mesmo código.",
+            "body": "usar código único para tipos com aplicação diferente.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser diferenciados apenas pela memória dos servidores.",
+            "body": "distinguir por localização, sem atualizar o cadastro.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ter descrição genérica.",
+            "body": "registrar apenas a família genérica do material.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser identificados de forma clara para evitar troca no uso ou na reposição.",
+            "body": "identificar as especificações para evitar troca ou reposição errada.",
             "is_correct": true
           }
         ],
@@ -133,31 +133,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "em locais diferentes a cada semana.",
+            "body": "mudar a localização conforme a disponibilidade da semana.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "em área aberta ao público.",
+            "body": "deixar em área pública para agilizar solicitações internas.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "em mesas aleatórias.",
+            "body": "distribuir pelas mesas segundo a preferência de cada usuário.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "em local definido, acessível aos autorizados e organizado segundo critério conhecido pelo setor.",
+            "body": "guardar em local definido e organizado, acessível a autorizados.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "sem identificação.",
+            "body": "retirar etiquetas e confiar na ordem das prateleiras.",
             "is_correct": false
           }
         ],
@@ -181,19 +181,19 @@
           {
             "position": 1,
             "label": "A",
-            "body": "retirar sem registro se for pouca quantidade.",
+            "body": "dispensar registro abaixo de determinada quantidade informal.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "alterar o saldo diretamente sem movimentação.",
+            "body": "ajustar somente o saldo total após cada retirada.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar material de outro setor sem informar.",
+            "body": "usar material de outra unidade e acertar registros depois.",
             "is_correct": false
           },
           {
@@ -205,7 +205,7 @@
           {
             "position": 5,
             "label": "E",
-            "body": "anotar apenas no fim do ano.",
+            "body": "anotar todas as saídas apenas no inventário anual.",
             "is_correct": false
           }
         ],
@@ -229,31 +229,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ser usados apenas pela ordem de chegada, mesmo se outro vencer antes.",
+            "body": "seguir apenas a ordem de chegada, sem verificar vencimento.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ser descartados antes do vencimento sem necessidade.",
+            "body": "descartar itens próximos do prazo sem avaliar uso possível.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser misturados sem data.",
+            "body": "juntar lotes sem conservar informação de validade.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ter etiquetas removidas.",
+            "body": "tirar as etiquetas ao distribuir para os setores.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser acompanhados por data de validade e critério de uso que evite perdas, conforme o tipo de item.",
+            "body": "monitorar validade e usar critério apropriado para evitar perdas.",
             "is_correct": true
           }
         ],
@@ -277,31 +277,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "misturar versões antigas e novas.",
+            "body": "conservar versões antigas e novas na mesma pasta sem indicação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ser impressos em grande volume sem controle de versão.",
+            "body": "imprimir grande volume antes de confirmar o modelo vigente.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser alterados por qualquer servidor.",
+            "body": "permitir adaptações individuais sem identificar a versão.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ficar organizados e atualizados, com identificação da versão vigente.",
+            "body": "manter versões vigentes identificadas e organizadas.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser guardados sem nome.",
+            "body": "salvar modelos apenas pelo nome da unidade responsável.",
             "is_correct": false
           }
         ],
@@ -325,31 +325,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ocultar o consumo.",
+            "body": "ajustar o consumo informado para não sinalizar falta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "comprar quantidade aleatória.",
+            "body": "repor quantidade igual à última compra sem avaliar demanda.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "trocar o item sem autorização.",
+            "body": "substituir o item por outro de função próxima sem aprovação.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "aguardar zerar sempre.",
+            "body": "esperar acabar para confirmar que a previsão era correta.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "usar parâmetro de estoque mínimo/ponto de reposição definido pelo setor e iniciar reposição em tempo adequado.",
+            "body": "usar ponto de reposição do setor e iniciar pedido em tempo.",
             "is_correct": true
           }
         ],
@@ -373,31 +373,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "investigar movimentações, registrar a divergência e ajustar somente pelo procedimento autorizado.",
+            "body": "investigar saídas e ajustar divergência pelo fluxo autorizado.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ajustar o sistema sem investigar.",
+            "body": "alterar saldo para 21 sem conferir movimentações.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar diferença pequena.",
+            "body": "considerar as quatro unidades diferença tolerável sem registro.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar entradas antigas.",
+            "body": "remover a última entrada para aproximar o saldo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar a contagem física para 25.",
+            "body": "registrar contagem de 25 para coincidir com a planilha.",
             "is_correct": false
           }
         ],
@@ -421,31 +421,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "descartar sem registro.",
+            "body": "descartar toda a entrega sem documentar o defeito.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar os itens danificados primeiro.",
+            "body": "distribuir primeiro os danificados e reclamar depois.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "conferir quantidade e condição, separar a ocorrência e registrar apenas o que estiver conforme o fluxo.",
+            "body": "conferir lote, separar avarias e registrar pelo fluxo.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "considerar todo o lote utilizável.",
+            "body": "receber a quantidade total como disponível no estoque.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar a nota fiscal.",
+            "body": "alterar a nota de entrega para indicar lote íntegro.",
             "is_correct": false
           }
         ],
@@ -469,31 +469,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "definir responsáveis/permissões e usar mecanismo de histórico ou controle de versão.",
+            "body": "definir permissões e usar histórico ou controle de versão.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar arquivos pessoais.",
+            "body": "transferir a planilha a contas pessoais dos editores.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "permitir edição anônima.",
+            "body": "permitir edições simultâneas sem identificar autores.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "apagar o histórico.",
+            "body": "apagar versões anteriores após cada fechamento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "criar várias cópias sem coordenação.",
+            "body": "criar cópias locais e reuni-las no fim do mês.",
             "is_correct": false
           }
         ],
@@ -517,31 +517,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ser colocados fora do local definido.",
+            "body": "aproximar o item da saída, sem controlar acesso.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "ficar sempre no ponto mais distante.",
+            "body": "deixar o item distante para desencorajar consumo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ser posicionados de modo a facilitar acesso operacional, sem comprometer segurança e controle.",
+            "body": "facilitar acesso sem perder segurança e controle.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ser deixados sem identificação.",
+            "body": "retirar rótulos para simplificar a localização visual.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "ser misturados com itens raros.",
+            "body": "misturar itens frequentes com os de baixa saída.",
             "is_correct": false
           }
         ],
@@ -565,31 +565,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "zerar o controle.",
+            "body": "baixar todo o saldo e encerrar a solicitação de 50.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "entregar material diferente sem autorização.",
+            "body": "entregar outro material com saldo suficiente sem consulta.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "informar saldo fictício.",
+            "body": "indicar 50 disponíveis para iniciar reposição depois.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "registrar a disponibilidade real e seguir o fluxo de atendimento parcial/pendência ou reposição.",
+            "body": "informar saldo real e tratar entrega parcial ou pendência pelo fluxo.",
             "is_correct": true
           },
           {
             "position": 5,
             "label": "E",
-            "body": "registrar saída de 50 mesmo entregando 30.",
+            "body": "lançar saída de 50 e entregar 30 para preservar o pedido.",
             "is_correct": false
           }
         ],
@@ -613,31 +613,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "manter ambas sem identificação.",
+            "body": "guardar modelos antigos junto aos vigentes sem aviso.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "retirar de circulação a versão obsoleta conforme o procedimento e disponibilizar a versão vigente.",
+            "body": "retirar obsoletos pelo fluxo e disponibilizar o modelo vigente.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "usar a antiga até acabar o papel.",
+            "body": "usar impressos antigos até terminar o estoque de papel.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar o problema.",
+            "body": "orientar verbalmente os servidores sem atualizar o arquivo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar manualmente cada cópia.",
+            "body": "editar manualmente as cópias antigas sem validar a mudança.",
             "is_correct": false
           }
         ],
@@ -661,31 +661,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "sinalizar a variação e verificar registros, uso e possíveis erros antes de concluir por desperdício.",
+            "body": "verificar registros e uso antes de atribuir causa ao aumento.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "bloquear todo consumo automaticamente.",
+            "body": "bloquear a entrega do item até o consumo voltar à média.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar a variação.",
+            "body": "considerar a variação normal sem conferir movimentações.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "acusar responsável sem análise.",
+            "body": "responsabilizar quem registrou a maior retirada.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "alterar números para a média.",
+            "body": "alterar saídas do mês para igualar o valor histórico.",
             "is_correct": false
           }
         ],
@@ -709,31 +709,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "comprar quantidades iguais.",
+            "body": "repor quantidades iguais e comparar o consumo depois.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "priorizar a reposição considerando criticidade, saldo, consumo e lead time, sem abandonar o controle do outro item.",
+            "body": "priorizar por criticidade, saldo, consumo e prazo de reposição.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "comprar primeiro o item mais barato.",
+            "body": "comprar o item de menor preço e adiar o outro.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "esperar ambos zerarem.",
+            "body": "aguardar falta efetiva para definir a prioridade.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "seguir apenas ordem alfabética.",
+            "body": "decidir pela ordem de cadastro dos dois itens.",
             "is_correct": false
           }
         ],
@@ -757,31 +757,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "nome de quem criou a planilha.",
+            "body": "nome de quem criou o controle e o saldo final.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "lote, quantidade, data e destino de cada saída, quando o procedimento exigir.",
+            "body": "lote, quantidade, data e destino das saídas pelo fluxo.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "apenas o saldo final.",
+            "body": "saldo ao fim do mês sem discriminar setores.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "somente o nome do item.",
+            "body": "nome do material e quantidade total recebida.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "cor da embalagem.",
+            "body": "cor da embalagem e unidade de origem do lote.",
             "is_correct": false
           }
         ],
@@ -853,31 +853,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "separar os problemas, reconciliar o saldo, priorizar uso/gestão do item por validade e retirar o formulário obsoleto conforme o fluxo.",
+            "body": "conciliar saldo, gerir validade e retirar o formulário obsoleto.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "descartar tudo.",
+            "body": "descartar materiais e formulários até concluir inventário.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ignorar o formulário.",
+            "body": "corrigir somente o formulário e manter saldo e validade.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "comprar mais material antes de investigar.",
+            "body": "solicitar nova compra antes de examinar a divergência.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "corrigir apenas o saldo.",
+            "body": "corrigir o saldo e deixar os demais itens para revisão anual.",
             "is_correct": false
           }
         ],
