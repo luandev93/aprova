@@ -43,31 +43,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "Encaminhar o cidadão ao primeiro setor disponível, sem verificar a demanda.",
+            "body": "encaminhar ao setor que costuma receber mais pedidos, sem perguntar sobre a demanda concreta.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Informar que apenas solicitações perfeitamente formuladas podem ser atendidas.",
+            "body": "entregar a relação de unidades e pedir que o cidadão escolha por conta própria o destino.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "Ouvir a demanda, identificar o serviço procurado e orientar de forma clara o setor ou procedimento adequado.",
+            "body": "ouvir a demanda, identificar o serviço e orientar o setor ou procedimento correspondente.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "Recusar orientação porque o servidor não executa pessoalmente o serviço solicitado.",
+            "body": "registrar o pedido em qualquer serviço para decidir só depois qual unidade poderia analisá-lo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "Pedir que volte outro dia para evitar dúvidas no atendimento.",
+            "body": "orientar o retorno em outro dia, quando houver servidor de todos os setores no balcão.",
             "is_correct": false
           }
         ],
@@ -93,31 +93,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "usar siglas internas para demonstrar domínio técnico.",
+            "body": "ler a instrução normativa integralmente, mantendo termos técnicos sem verificar compreensão.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "usar jargões para reduzir o tempo de atendimento.",
+            "body": "resumir o procedimento somente em siglas usadas internamente pela unidade competente.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "adaptar a explicação para linguagem simples e compreensível, preservando a precisão.",
+            "body": "explicar as etapas em linguagem simples, sem perder os requisitos e prazos aplicáveis.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "repetir o texto normativo sem qualquer contextualização.",
+            "body": "substituir o nome formal das etapas por apelidos, ainda que deixem de identificar o serviço.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "evitar esclarecer etapas para não criar expectativa.",
+            "body": "entregar o formulário e reservar esclarecimentos para depois de seu preenchimento.",
             "is_correct": false
           }
         ],
@@ -143,31 +143,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "aplicar critérios objetivos e tratamento igual, observadas as prioridades legais.",
+            "body": "usar os mesmos critérios para ambos, ressalvadas prioridades legais objetivamente aplicáveis.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "atender primeiro quem insistir mais.",
+            "body": "priorizar quem chegou com documentação mais organizada, mesmo sem previsão no fluxo.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "alterar requisitos conforme a impressão subjetiva do atendente.",
+            "body": "atender primeiro quem já conhece a equipe, para reduzir o tempo médio de espera.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "priorizar aquele que possui relação pessoal com o servidor.",
+            "body": "alterar a exigência documental de um deles conforme impressão pessoal do atendente.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "oferecer procedimento mais simples apenas a usuários conhecidos.",
+            "body": "permitir que o servidor escolha a ordem conforme a facilidade presumida de cada caso.",
             "is_correct": false
           }
         ],
@@ -243,31 +243,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "exigir pedido de desculpas antes de prestar informação.",
+            "body": "encerrar a conversa ao primeiro sinal de irritação, ainda que o pedido continue sem informação.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "Responder no mesmo tom para impor autoridade.",
+            "body": "explicar que a demora não é responsabilidade do balcão e remeter o usuário à chefia.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "manter postura respeitosa, explicar o que pode ser verificado e orientar os próximos passos.",
+            "body": "acolher a reclamação com respeito, verificar o andamento disponível e orientar próximos passos.",
             "is_correct": true
           },
           {
             "position": 4,
             "label": "D",
-            "body": "ignorar a reclamação e continuar outro atendimento.",
+            "body": "prometer decisão imediata para reduzir tensão, mesmo sem acesso ao setor responsável.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "interromper o serviço automaticamente.",
+            "body": "discutir o tom usado pelo usuário antes de consultar a informação solicitada.",
             "is_correct": false
           }
         ],
@@ -343,31 +343,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "indicar requisitos e documentos conforme orientação institucional vigente, esclarecendo onde confirmar informações adicionais.",
+            "body": "consultar a orientação vigente e indicar os documentos pertinentes, com fonte para atualização.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "pedir todos os documentos que o servidor considerar úteis, mesmo sem previsão.",
+            "body": "entregar uma lista de serviço semelhante sem confirmar se os requisitos são os mesmos.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "mandar o usuário pesquisar por conta própria, sem qualquer indicação.",
+            "body": "solicitar documentos adicionais por cautela, deixando a análise de necessidade para depois.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "informar somente metade dos requisitos para agilizar a fila.",
+            "body": "indicar apenas os documentos mais comuns e pedir que o usuário retorne se faltar algum.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "exigir documento novo mesmo quando fato já foi comprovado por documentação válida.",
+            "body": "repassar a relação arquivada no setor mesmo quando a versão vigente ainda não foi conferida.",
             "is_correct": false
           }
         ],
@@ -393,31 +393,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "ouvir a solicitação, confirmar o entendimento e esclarecer pontos necessários antes do encaminhamento.",
+            "body": "ouvir apenas o início do relato e selecionar o serviço pelo primeiro termo familiar.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "evitar perguntas para encerrar rapidamente.",
+            "body": "entregar uma resposta padrão e pedir ao usuário que reformule se ela não servir.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "responder com informação padronizada sem relação com a pergunta.",
+            "body": "pressupor o pedido pelo documento que o usuário segura, sem confirmar a finalidade.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "presumir o pedido com base na aparência do usuário.",
+            "body": "evitar perguntas de esclarecimento para não prolongar a fila de atendimento.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "interromper o usuário assim que reconhecer uma palavra-chave.",
+            "body": "ouvir a demanda, confirmar seu entendimento e esclarecer dúvidas antes de encaminhar.",
             "is_correct": false
           }
         ],
@@ -443,31 +443,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "orientar o canal competente e, quando fizer parte do fluxo, registrar ou encaminhar a demanda.",
+            "body": "tratar a reclamação no próprio balcão mesmo quando a apuração cabe à ouvidoria.",
             "is_correct": true
           },
           {
             "position": 2,
             "label": "B",
-            "body": "decidir pessoalmente toda reclamação, mesmo sem competência.",
+            "body": "orientar o canal competente e registrar ou encaminhar conforme o fluxo do órgão.",
             "is_correct": false
           },
           {
             "position": 3,
             "label": "C",
-            "body": "ocultar a manifestação para preservar indicadores.",
+            "body": "receber apenas manifestação escrita, ainda que o órgão admita outros meios.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "recusar manifestação verbal em qualquer hipótese.",
+            "body": "pedir decisão prévia da chefia antes de informar ao cidadão como se manifesta.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "exigir que toda manifestação seja presencial.",
+            "body": "encerrar o contato com resposta informal sem indicar o meio institucional disponível.",
             "is_correct": false
           }
         ],
@@ -543,31 +543,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "registrar a exigência como regra pessoal.",
+            "body": "apresentar o documento extra como sugestão obrigatória em todo atendimento semelhante.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "verificar a base normativa/procedimental e não impor exigência sem previsão aplicável.",
+            "body": "conferir a regra do serviço e não impor requisito adicional sem fundamento aplicável.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "pedir o documento somente a usuários desconhecidos.",
+            "body": "exigir o documento somente de quem não apresenta comprovante de agendamento.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "exigir o documento, porque o atendente pode criar requisitos preventivos.",
+            "body": "adicionar a exigência ao roteiro local antes de confirmar a competência para alterá-lo.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "substituir o requisito por taxa informal.",
+            "body": "adiar a formalização da exigência para depois que o usuário trouxer o documento.",
             "is_correct": false
           }
         ],
@@ -593,31 +593,31 @@
           {
             "position": 1,
             "label": "A",
-            "body": "alterar a data de entrada para reduzir percepção de atraso.",
+            "body": "informar conclusão provável com base na média de casos, mesmo sem decisão registrada.",
             "is_correct": false
           },
           {
             "position": 2,
             "label": "B",
-            "body": "explicar o status efetivamente disponível, o setor responsável e eventual prazo/canal de acompanhamento.",
+            "body": "relatar a fase confirmada, a unidade responsável e o canal de acompanhamento disponível.",
             "is_correct": true
           },
           {
             "position": 3,
             "label": "C",
-            "body": "dizer que não existe qualquer informação enquanto não houver decisão.",
+            "body": "indicar que não há dados porque o processo ainda não recebeu decisão definitiva.",
             "is_correct": false
           },
           {
             "position": 4,
             "label": "D",
-            "body": "fornecer documento interno restrito para provar que houve movimentação.",
+            "body": "atribuir prazo de decisão ao analista sem consultar o prazo ou a comunicação oficial.",
             "is_correct": false
           },
           {
             "position": 5,
             "label": "E",
-            "body": "informar aprovação para evitar nova consulta.",
+            "body": "divulgar a íntegra de peças internas restritas para demonstrar que o pedido tramita.",
             "is_correct": false
           }
         ],
