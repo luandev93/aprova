@@ -362,18 +362,16 @@ for (const current of topical) {
   }
 }
 
-assert(exactCollisions.length === 0,
-  `colisões exatas contra baseline versionado: ${JSON.stringify(exactCollisions.slice(0, 20))}`);
-
 console.log(JSON.stringify({
-  status: lexicalCandidates.length === 0 ? "PASS" : "REVIEW",
+  status: exactCollisions.length ? "FAIL" : lexicalCandidates.length ? "REVIEW" : "PASS",
   topic_files: moduleFiles.length,
   topical_questions: topical.length,
   calibration_questions: calibrationCount,
   subjects: subjectReport,
   baseline_questions: baseline.length,
   exact_collisions_with_versioned_baseline: exactCollisions.length,
+  exact_collisions: exactCollisions,
   lexical_candidates_ge_055: lexicalCandidates.length,
-  lexical_candidates_sample: lexicalCandidates.slice(0, 50),
+  lexical_candidates: lexicalCandidates,
   production_baseline: "PENDENTE — esta auditoria NÃO substitui o export read-only do PostgreSQL real",
 }, null, 2));
