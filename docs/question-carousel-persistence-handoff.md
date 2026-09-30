@@ -78,3 +78,28 @@ Nenhuma migration, importação, publicação ou alteração de tráfego foi exe
    restaurar exatamente o split anterior do frontend; não executar rollback do banco.
 
 Status: correção preparada e testada, sem publicação em produção.
+
+## Continuidade do release — 30/09/2026
+
+O usuário autorizou aplicar a correção e está executando os comandos no Cloud Shell.
+Tráfego informado: `aprova-web-00095-rrp` com 100%; `00096-yaq` tem apenas a tag
+`aaa-web-07ca69f`, sem tráfego percentual. Imagem ativa:
+`us-central1-docker.pkg.dev/aprova-33/aprova/web@sha256:b2326f16d98fc8a2908694e1b9cda80604b8ad315964f56455df655a0f6268b1`.
+
+A tag identificou o build global `b672f2a0-96f5-4fc9-828c-b7dec323bcdc`, SUCCESS.
+O usuário baixou a fonte arquivada do build e a comparou com todos os arquivos
+versionados de `apps/web` do commit `422c653`: todos coincidiram, exceto `.gitignore`,
+ausente no upload. Portanto, a base do frontend foi confirmada por comparação de fonte.
+O checkout do usuário tem arquivos não versionados (`apps/api/api` e
+`scripts/__pycache__/`); não apagar nem alterar esse checkout durante o release.
+
+`scripts/prepare-carousel-web-build.py` gera uma configuração JSON a partir do
+build original salvo em `/tmp/aprova-carousel-original-build.json`. Preserva os
+valores reais de Firebase/API e sua validação, executa os testes/typecheck/lint
+dos arquivos alterados, constrói e envia somente a imagem web com tag BUILD_ID.
+Não altera a tag `latest`, não implanta API/web e não muda tráfego. A configuração
+gerada é gravada com permissão 0600 e não deve ser compartilhada.
+
+Próxima etapa: executar o build isolado no Cloud Shell, conferir SUCCESS e o digest,
+implantar canário web sem tráfego e validar antes da promoção. A API e o banco não
+foram alterados; o canário e a publicação continuam não executados nesta sessão.
