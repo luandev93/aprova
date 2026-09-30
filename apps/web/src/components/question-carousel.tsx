@@ -37,7 +37,10 @@ function isDeferredMockExamAnswer(
 function initialOutcomes(questions: StudyQuestion[], initialAnswers?: MockExamAnswer[]): Record<string, Outcome> {
   const out: Record<string, Outcome> = {};
   for (const question of questions) {
-    out[question.id] = { state: "NAO_RESPONDIDA", selectedPosition: null, result: null };
+    const answer = question.answer;
+    out[question.id] = answer
+      ? { state: answer.correct ? "CORRETA" : "ERRADA", selectedPosition: answer.selected_position, result: answer }
+      : { state: "NAO_RESPONDIDA", selectedPosition: null, result: null };
   }
   for (const a of initialAnswers ?? []) {
     if (!out[a.question_id]) continue;
@@ -99,6 +102,24 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
   const [announcement, setAnnouncement] = useState("");
   const [finished, setFinished] = useState(false);
 
+  // A request can finish after a lesson was closed and reopened. Hydrate the
+  // server-confirmed answer without discarding the current round or selection.
+  const [answerInputs, setAnswerInputs] = useState({ questions, initialAnswers });
+  if (answerInputs.questions !== questions || answerInputs.initialAnswers !== initialAnswers) {
+    setAnswerInputs({ questions, initialAnswers });
+    const saved = initialOutcomes(questions, initialAnswers);
+    setOutcomes((previous) => {
+      let next = previous;
+      for (const [id, outcome] of Object.entries(saved)) {
+        if (outcome.state !== "NAO_RESPONDIDA" && (!previous[id] || previous[id].state === "NAO_RESPONDIDA")) {
+          if (next === previous) next = { ...previous };
+          next[id] = outcome;
+        }
+      }
+      return next;
+    });
+  }
+
   // Reset the uncommitted selection when moving to a different question,
   // adjusted during render (React's documented pattern) instead of an
   // effect, so it lands in the same commit as the navigation. The same
@@ -137,14 +158,15 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
 
   async function confirm() {
     if (!pending || isLocked || submitting) return;
+    const position = pending;
     setSubmitting(true);
     setError("");
     try {
-      const result = await onAnswer(question, pending);
+      const result = await onAnswer(question, position);
       if (isDeferredMockExamAnswer(result)) {
         setOutcomes((prev) => ({
           ...prev,
-          [question.id]: { state: "RESPONDIDA", selectedPosition: pending, result: null },
+          [question.id]: { state: "RESPONDIDA", selectedPosition: position, result: null },
         }));
         setAnnouncement("Resposta registrada.");
       } else {
@@ -153,7 +175,7 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
           ...prev,
           [question.id]: {
             state: gradedResult.correct ? "CORRETA" : "ERRADA",
-            selectedPosition: pending,
+            selectedPosition: position,
             result: gradedResult,
           },
         }));
@@ -287,11 +309,11 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
         }}
       >
         <div style={{ display: "flex", gap: 8 }}>
-          <button type="button" className="btn-secondary" onClick={() => setIndex((i) => i - 1)} disabled={index === 0}>
+          <button type="button" className="btn-secondary" onClick={() => setIndex((i) => i - 1)} disabled={index === 0 || submitting}>
             <ChevronLeftIcon size={16} />
             Anterior
           </button>
-          <button type="button" className="btn-secondary" onClick={() => setIndex((i) => i + 1)} disabled={isLast}>
+          <button type="button" className="btn-secondary" onClick={() => setIndex((i) => i + 1)} disabled={isLast || submitting}>
             Próxima
             <ChevronRightIcon size={16} />
           </button>
@@ -303,7 +325,7 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
             </button>
           )}
           {isLast && (
-            <button type="button" className="btn-primary" onClick={onComplete ?? (() => setFinished(true))}>
+            <button type="button" className="btn-primary" onClick={onComplete ?? (() => setFinished(true))} disabled={submitting}>
               Concluir revisão
             </button>
           )}
