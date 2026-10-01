@@ -1,6 +1,6 @@
 {
   "snapshot_commit": "2375b9217c7b001a550419472f3081b76f057d47",
-  "changes": "Retificação INF-14, INF-15 e POR-01–07",
+  "changes": "Retificação INF-14, INF-15 e POR-01–08",
   "baseline_mode": "Projeção fiel de IDs/enunciados dos 14 blobs versionados; não é baseline PostgreSQL",
   "status": "REVIEW",
   "topic_files": 59,
@@ -154,7 +154,7 @@
         }
       },
       "correct_length": {
-        "mean_ratio": 1.022,
+        "mean_ratio": 1.026,
         "over_125_count": 6,
         "over_150_count": 2,
         "flagged_items": [
@@ -189,7 +189,7 @@
   "baseline_questions": 8869,
   "exact_collisions_with_versioned_baseline": 0,
   "exact_collisions": [],
-  "lexical_candidates_ge_055": 58,
+  "lexical_candidates_ge_055": 44,
   "lexical_candidates": [
     {
       "current": "APROVA-AUX-CP-CAD-002",
@@ -438,66 +438,6 @@
       "score": 1
     },
     {
-      "current": "APROVA-AUX-POR-ORT-007",
-      "source": "acs-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.6
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-007",
-      "source": "guarda-civil-municipal-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.6
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-009",
-      "source": "acs-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.571
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-009",
-      "source": "guarda-civil-municipal-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.571
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-011",
-      "source": "acs-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.714
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-011",
-      "source": "guarda-civil-municipal-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.714
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-012",
-      "source": "acs-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.6
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-012",
-      "source": "agente-endemias-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.6
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-012",
-      "source": "enfermeiro-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.6
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-012",
-      "source": "tecnico-enfermagem-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.6
-    },
-    {
       "current": "APROVA-AUX-POR-ORT-015",
       "source": "acs-trindade-pe-2026-v3.json",
       "source_id": null,
@@ -514,30 +454,6 @@
       "source": "guarda-civil-municipal-trindade-pe-2026-v3.json",
       "source_id": null,
       "score": 0.75
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-018",
-      "source": "acs-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.6
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-018",
-      "source": "agente-endemias-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.6
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-018",
-      "source": "enfermeiro-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.6
-    },
-    {
-      "current": "APROVA-AUX-POR-ORT-018",
-      "source": "tecnico-enfermagem-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.6
     }
   ],
   "production_baseline": "PENDENTE — esta auditoria NÃO substitui o export read-only do PostgreSQL real"
