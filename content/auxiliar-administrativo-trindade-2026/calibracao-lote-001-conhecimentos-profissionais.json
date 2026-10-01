@@ -56,7 +56,10 @@
           "is_correct": false
         }
       ],
-      "explanation": "Diante de informações conflitantes, o atendimento deve primeiro identificar a demanda e consultar a referência institucional aplicável. A resposta precisa ser clara e rastreável, sem improvisar exigências ou transferir a dúvida sem triagem."
+      "explanation": "Diante de informações conflitantes, o atendimento deve primeiro identificar a demanda e consultar a referência institucional aplicável. A resposta precisa ser clara e rastreável, sem improvisar exigências ou transferir a dúvida sem triagem.",
+      "source_basis": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+      ]
     },
     {
       "id": "AUX-CAL-CP-002",
@@ -107,7 +110,11 @@
           "is_correct": false
         }
       ],
-      "explanation": "A conferência de dados e anexos antes do encaminhamento reduz devoluções e permite registrar pendências de forma rastreável. O auxiliar não deve alterar conteúdo do interessado ou descartar documentos sem regra ou autorização."
+      "explanation": "A conferência de dados e anexos antes do encaminhamento reduz devoluções e permite registrar pendências de forma rastreável. O auxiliar não deve alterar conteúdo do interessado ou descartar documentos sem regra ou autorização.",
+      "source_basis": [
+        "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      ]
     },
     {
       "id": "AUX-CAL-CP-003",
@@ -158,7 +165,10 @@
           "is_correct": false
         }
       ],
-      "explanation": "O controle de tramitação exige registro da movimentação e do destino, com elementos que permitam localizar o processo e reconstruir seu percurso."
+      "explanation": "O controle de tramitação exige registro da movimentação e do destino, com elementos que permitam localizar o processo e reconstruir seu percurso.",
+      "source_basis": [
+        "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+      ]
     },
     {
       "id": "AUX-CAL-CP-004",
@@ -207,7 +217,10 @@
           "is_correct": false
         }
       ],
-      "explanation": "Registros administrativos devem refletir dados verificáveis. Inconsistências devem ser tratadas pelo fluxo adequado, não preenchidas por suposição."
+      "explanation": "Registros administrativos devem refletir dados verificáveis. Inconsistências devem ser tratadas pelo fluxo adequado, não preenchidas por suposição.",
+      "source_basis": [
+        "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
+      ]
     },
     {
       "id": "AUX-CAL-CP-005",
@@ -258,7 +271,10 @@
           "is_correct": false
         }
       ],
-      "explanation": "Classificação, identificação e controle de acesso ou retirada tornam a recuperação mais previsível e reduzem perdas ou extravios."
+      "explanation": "Classificação, identificação e controle de acesso ou retirada tornam a recuperação mais previsível e reduzem perdas ou extravios.",
+      "source_basis": [
+        "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+      ]
     },
     {
       "id": "AUX-CAL-CP-006",
@@ -309,7 +325,11 @@
           "is_correct": true
         }
       ],
-      "explanation": "I e III são verdadeiras. O destino atual não substitui a sequência histórica de movimentações: apagar os eventos anteriores perde a possibilidade de reconstruir o percurso, tornando II falsa. Vencimento e conclusão são situações distintas e devem continuar distinguíveis."
+      "explanation": "I e III são verdadeiras. O destino atual não substitui a sequência histórica de movimentações: apagar os eventos anteriores perde a possibilidade de reconstruir o percurso, tornando II falsa. Vencimento e conclusão são situações distintas e devem continuar distinguíveis.",
+      "source_basis": [
+        "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "https://suap.enap.gov.br/vitrine/curso/1561/"
+      ]
     },
     {
       "id": "AUX-CAL-CP-007",
@@ -358,7 +378,11 @@
           "is_correct": false
         }
       ],
-      "explanation": "A comunicação deve ser objetiva e fiel ao estado real da demanda. Não se deve antecipar decisão, expor informação restrita ou deixar de responder quando o fluxo prevê retorno."
+      "explanation": "A comunicação deve ser objetiva e fiel ao estado real da demanda. Não se deve antecipar decisão, expor informação restrita ou deixar de responder quando o fluxo prevê retorno.",
+      "source_basis": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+        "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
+      ]
     },
     {
       "id": "AUX-CAL-CP-008",
@@ -408,7 +432,10 @@
           "is_correct": false
         }
       ],
-      "explanation": "Agenda, pauta, participantes e recursos precisam ser coordenados antes da reunião. Mudanças devem ser comunicadas para reduzir conflito e atraso."
+      "explanation": "Agenda, pauta, participantes e recursos precisam ser coordenados antes da reunião. Mudanças devem ser comunicadas para reduzir conflito e atraso.",
+      "source_basis": [
+        "https://sistemasweb.agricultura.gov.br/sgc/paginas/manualusuario/MAPA-SGC-ManualDoUsuario.htm"
+      ]
     },
     {
       "id": "AUX-CAL-CP-009",
@@ -459,7 +486,12 @@
           "is_correct": false
         }
       ],
-      "explanation": "Registros tempestivos e conferência periódica ajudam a detectar divergências entre controle e realidade. Apagar histórico ou omitir saídas reduz a auditabilidade."
+      "explanation": "Registros tempestivos e conferência periódica ajudam a detectar divergências entre controle e realidade. Apagar histórico ou omitir saídas reduz a auditabilidade.",
+      "source_basis": [
+        "https://www.gov.br/gestao/pt-br/assuntos/almoxarifado-virtual-nacional",
+        "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+        "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel"
+      ]
     },
     {
       "id": "AUX-CAL-CP-010",
@@ -510,7 +542,12 @@
           "is_correct": false
         }
       ],
-      "explanation": "Executar B durante a espera usa o período em que A está bloqueada e preserva tempo para A se a previsão se confirmar. É necessário acompanhar a dependência externa; a previsão não garante o retorno nem autoriza concluir com dados provisórios. Se houver risco de atraso, ele deve ser comunicado pelo fluxo."
+      "explanation": "Executar B durante a espera usa o período em que A está bloqueada e preserva tempo para A se a previsão se confirmar. É necessário acompanhar a dependência externa; a previsão não garante o retorno nem autoriza concluir com dados provisórios. Se houver risco de atraso, ele deve ser comunicado pelo fluxo.",
+      "source_basis": [
+        "https://suap.enap.gov.br/vitrine/curso/1561/",
+        "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "https://www.gov.br/inpi/pt-br/governanca/gestao-da-qualidade/Gestao_de_Processos"
+      ]
     },
     {
       "id": "AUX-CAL-CP-011",
@@ -559,7 +596,10 @@
           "is_correct": false
         }
       ],
-      "explanation": "A formatação administrativa deve seguir o padrão institucional e preservar o conteúdo. Mudanças visuais não justificam alterar informações ou remover elementos essenciais."
+      "explanation": "A formatação administrativa deve seguir o padrão institucional e preservar o conteúdo. Mudanças visuais não justificam alterar informações ou remover elementos essenciais.",
+      "source_basis": [
+        "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
+      ]
     },
     {
       "id": "AUX-CAL-CP-012",
@@ -609,7 +649,10 @@
           "is_correct": false
         }
       ],
-      "explanation": "A comunicação interna deve usar o instrumento previsto pelo órgão e deixar claro quem solicita, o assunto e o que precisa ser providenciado. A nomenclatura do documento pode variar conforme a organização."
+      "explanation": "A comunicação interna deve usar o instrumento previsto pelo órgão e deixar claro quem solicita, o assunto e o que precisa ser providenciado. A nomenclatura do documento pode variar conforme a organização.",
+      "source_basis": [
+        "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
+      ]
     },
     {
       "id": "AUX-CAL-CP-013",
@@ -659,7 +702,11 @@
           "is_correct": false
         }
       ],
-      "explanation": "A divergência exige conferência e correção pelo fluxo autorizado. Duplicar cadastro ou alterar sem evidência compromete a integridade da informação."
+      "explanation": "A divergência exige conferência e correção pelo fluxo autorizado. Duplicar cadastro ou alterar sem evidência compromete a integridade da informação.",
+      "source_basis": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+        "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+      ]
     },
     {
       "id": "AUX-CAL-CP-014",
@@ -710,7 +757,12 @@
           "is_correct": true
         }
       ],
-      "explanation": "O total de solicitações é nove, não 12: a regra distingue mensagens de pedidos por ID. As situações de fechamento somam seis mais três, sem apagar as pendências. Preservar os registros vinculados permite conferir a consolidação e a origem das repetições."
+      "explanation": "O total de solicitações é nove, não 12: a regra distingue mensagens de pedidos por ID. As situações de fechamento somam seis mais três, sem apagar as pendências. Preservar os registros vinculados permite conferir a consolidação e a origem das repetições.",
+      "source_basis": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+        "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
+      ]
     },
     {
       "id": "AUX-CAL-CP-015",
@@ -760,7 +812,12 @@
           "is_correct": true
         }
       ],
-      "explanation": "As duas situações compõem o mesmo universo: 100 + 20 = 120. Não se soma o subconjunto de 20 ao total recebido nem se o transforma em conclusão. A apresentação mantém o recorte e a data de fechamento; percentual, se usado, deve informar sua base."
+      "explanation": "As duas situações compõem o mesmo universo: 100 + 20 = 120. Não se soma o subconjunto de 20 ao total recebido nem se o transforma em conclusão. A apresentação mantém o recorte e a data de fechamento; percentual, se usado, deve informar sua base.",
+      "source_basis": [
+        "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+        "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "https://www.gov.br/inpi/pt-br/governanca/gestao-da-qualidade/Gestao_de_Processos"
+      ]
     }
   ]
 }
