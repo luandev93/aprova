@@ -1,6 +1,6 @@
 {
   "snapshot_commit": "2375b9217c7b001a550419472f3081b76f057d47",
-  "changes": "Retificação INF-14, INF-15, POR-01, POR-02, POR-03 e POR-04",
+  "changes": "Retificação INF-14, INF-15 e POR-01–05",
   "baseline_mode": "Projeção fiel de IDs/enunciados dos 14 blobs versionados; não é baseline PostgreSQL",
   "status": "REVIEW",
   "topic_files": 59,
@@ -189,7 +189,7 @@
   "baseline_questions": 8869,
   "exact_collisions_with_versioned_baseline": 0,
   "exact_collisions": [],
-  "lexical_candidates_ge_055": 127,
+  "lexical_candidates_ge_055": 102,
   "lexical_candidates": [
     {
       "current": "APROVA-AUX-CP-CAD-002",
@@ -220,42 +220,6 @@
       "source": "tecnico-enfermagem-trindade-pe-2026-v3.json",
       "source_id": null,
       "score": 0.6
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-009",
-      "source": "acs-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.75
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-009",
-      "source": "acs-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.75
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-009",
-      "source": "acs-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.75
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-009",
-      "source": "enfermeiro-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.75
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-009",
-      "source": "enfermeiro-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.75
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-010",
-      "source": "farmaceutico-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.556
     },
     {
       "current": "APROVA-AUX-POR-CN-014",
@@ -334,120 +298,6 @@
       "source": "farmaceutico-trindade-pe-2026-v3.json",
       "source_id": null,
       "score": 0.714
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "acs-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.571
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "acs-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.625
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "agente-endemias-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.556
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "agente-endemias-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.857
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "agente-endemias-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.667
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "agente-endemias-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.625
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "enfermeiro-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.571
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "enfermeiro-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.625
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "farmaceutico-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.857
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "farmaceutico-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.714
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "farmaceutico-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.857
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "farmaceutico-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.625
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "guarda-civil-municipal-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.571
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "guarda-civil-municipal-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.625
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "tecnico-enfermagem-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.556
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "tecnico-enfermagem-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.857
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "tecnico-enfermagem-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.667
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-023",
-      "source": "tecnico-enfermagem-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.625
-    },
-    {
-      "current": "APROVA-AUX-POR-CN-024",
-      "source": "enfermeiro-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.778
     },
     {
       "current": "APROVA-AUX-POR-CV-007",
