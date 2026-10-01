@@ -1,0 +1,80 @@
+name: Validate Auxiliar Administrativo
+
+on:
+  push:
+    branches:
+      - content/auxiliar-administrativo-trindade-2026
+    paths:
+      - 'content/auxiliar-administrativo-trindade-2026/**'
+      - 'content/tools/audit-auxiliar-administrativo-*.mjs'
+      - 'content/tools/build-auxiliar-administrativo-manifest.mjs'
+      - 'content/tools/test-auxiliar-release-isolated.sh'
+      - '.github/workflows/validate-auxiliar-administrativo.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout branch
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Strict editorial audit
+        run: |
+          node content/tools/audit-auxiliar-administrativo-editorial.mjs | tee /tmp/aux-editorial.json
+          mkdir -p docs
+          cp /tmp/aux-editorial.json docs/auxiliar-administrativo-trindade-2026-retificacao-editorial-2026-10-01.json
+
+      - name: Versioned baseline audit
+        run: |
+          node content/tools/audit-auxiliar-administrativo-global.mjs | tee /tmp/aux-global.json
+          cp /tmp/aux-global.json docs/auxiliar-administrativo-trindade-2026-retificacao-global-2026-10-01.json
+          jq -e '.status == "PASS"' /tmp/aux-global.json >/dev/null
+
+      - name: Build candidate manifest
+        run: node content/tools/build-auxiliar-administrativo-manifest.mjs
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.25.x'
+          cache-dependency-path: apps/api/go.sum
+
+      - name: Dry-run candidate import
+        working-directory: apps/api
+        run: go run ./cmd/content-import -file ../../content/auxiliar-administrativo-trindade-pe-2026-v3.candidate.json -dry-run
+
+      - name: Isolated PostgreSQL release rehearsal
+        run: bash content/tools/test-auxiliar-release-isolated.sh
+
+      - name: Upload validation reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: auxiliar-administrativo-validation-${{ github.run_id }}
+          path: |
+            docs/auxiliar-administrativo-trindade-2026-retificacao-editorial-2026-10-01.json
+            docs/auxiliar-administrativo-trindade-2026-retificacao-global-2026-10-01.json
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Persist passing audit reports
+        if: success()
+        shell: bash
+        run: |
+          if [ -n "$(git status --porcelain -- docs/auxiliar-administrativo-trindade-2026-retificacao-editorial-2026-10-01.json docs/auxiliar-administrativo-trindade-2026-retificacao-global-2026-10-01.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs/auxiliar-administrativo-trindade-2026-retificacao-editorial-2026-10-01.json docs/auxiliar-administrativo-trindade-2026-retificacao-global-2026-10-01.json
+            git commit -m "content: persist Auxiliar Administrativo validation reports"
+            git push origin HEAD:content/auxiliar-administrativo-trindade-2026
+          fi
