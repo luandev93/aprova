@@ -1,6 +1,6 @@
 {
   "snapshot_commit": "2375b9217c7b001a550419472f3081b76f057d47",
-  "changes": "Retificação INF-14, INF-15 e POR-01–08",
+  "changes": "Retificação INF-14, INF-15 e POR-01–09; primeira passagem das 1200 tópicas concluída",
   "baseline_mode": "Projeção fiel de IDs/enunciados dos 14 blobs versionados; não é baseline PostgreSQL",
   "status": "REVIEW",
   "topic_files": 59,
@@ -154,35 +154,10 @@
         }
       },
       "correct_length": {
-        "mean_ratio": 1.026,
-        "over_125_count": 6,
-        "over_150_count": 2,
-        "flagged_items": [
-          {
-            "id": "APROVA-AUX-POR-PONT-005",
-            "ratio": 1.851
-          },
-          {
-            "id": "APROVA-AUX-POR-PONT-006",
-            "ratio": 1.486
-          },
-          {
-            "id": "APROVA-AUX-POR-PONT-007",
-            "ratio": 1.768
-          },
-          {
-            "id": "APROVA-AUX-POR-PONT-013",
-            "ratio": 1.333
-          },
-          {
-            "id": "APROVA-AUX-POR-PONT-015",
-            "ratio": 1.456
-          },
-          {
-            "id": "APROVA-AUX-POR-PONT-020",
-            "ratio": 1.3
-          }
-        ]
+        "mean_ratio": 1.014,
+        "over_125_count": 0,
+        "over_150_count": 0,
+        "flagged_items": []
       }
     }
   },
