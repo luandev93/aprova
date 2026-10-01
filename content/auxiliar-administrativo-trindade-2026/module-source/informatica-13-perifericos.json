@@ -71,7 +71,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q17/Q34/Q60 — impressoras e periféricos"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/install-and-use-a-scanner-in-windows",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/view-a-printer-s-print-queue-in-windows"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-PER-002",
@@ -119,7 +123,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 — periféricos"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/install-and-use-a-scanner-in-windows",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/view-a-printer-s-print-queue-in-windows"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-PER-003",
@@ -167,7 +175,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q34 — conectividade de impressoras"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/install-and-use-a-scanner-in-windows",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/view-a-printer-s-print-queue-in-windows"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-PER-004",
@@ -215,7 +227,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 — uso administrativo de impressoras"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/install-and-use-a-scanner-in-windows",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/view-a-printer-s-print-queue-in-windows"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-PER-005",
@@ -263,7 +279,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 — periféricos"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/install-and-use-a-scanner-in-windows",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/view-a-printer-s-print-queue-in-windows"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-PER-006",
@@ -311,7 +331,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 — scanner/periféricos"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/install-and-use-a-scanner-in-windows",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/view-a-printer-s-print-queue-in-windows"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-PER-007",
@@ -359,7 +383,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q17/Q60 — tipos de impressora"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/install-and-use-a-scanner-in-windows",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/view-a-printer-s-print-queue-in-windows"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-PER-008",
@@ -407,7 +435,28 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q17/Q34/Q60 — periféricos"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/install-and-use-a-scanner-in-windows",
+          "https://support.microsoft.com/pt-br/windows/hardware/printer/view-a-printer-s-print-queue-in-windows"
+        ]
+      }
+    ],
+    "primary_sources": [
+      {
+        "provider": "IBM",
+        "url": "https://www.ibm.com/br-pt/think/topics/hardware",
+        "scope": "Periféricos de entrada e saída, incluindo teclado, mouse, scanner, monitor e impressora"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/windows/hardware/printer/install-and-use-a-scanner-in-windows",
+        "scope": "Instalação e uso de scanner no Windows"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/windows/hardware/printer/view-a-printer-s-print-queue-in-windows",
+        "scope": "Fila de impressão e gerenciamento de trabalhos"
       }
     ]
   }
