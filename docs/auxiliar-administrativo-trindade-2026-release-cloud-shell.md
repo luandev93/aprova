@@ -1,12 +1,16 @@
 # Auxiliar Administrativo — handoff de release no Cloud Shell
 
-Atualizado: 2026-09-23.  
+Atualizado: 2026-10-01.  
 Branch: `content/auxiliar-administrativo-trindade-2026`.  
 Curso: `auxiliar-administrativo-trindade-pe-2026`.  
 Módulo: `auxiliar-administrativo`.
 
 
 > **BLOQUEIO DE RETIFICAÇÃO (29/09/2026):** a migration `000026_medico_plantonista_exu_module` já ocupa a versão 26 em produção. A branch agora contém a 000026 de Médico Plantonista e a 000027 de Auxiliar. Não executar os Blocos F–I antes de concluir auditoria editorial, baseline real, ensaio isolado e obter autorização expressa para migration, importação e publicação. Confirmar em leitura que o histórico real permanece em `26|f`; se houver avanço, reconciliar novamente. O Bloco B é somente leitura, mas depende antes da auditoria local completa e da revisão editorial.
+
+## Gate local concluído em 01/10/2026
+
+O conteúdo versionado já passou no workflow `Validate Auxiliar Administrativo` (run **36926461808**, conclusão **success**): auditoria editorial estrita, auditoria global contra 8.869 questões versionadas, build do manifesto candidato, dry-run do importador e ensaio PostgreSQL isolado. O único gate ainda não executado é o **Bloco B — baseline real de produção somente leitura**. Não repetir reautoria nem reabrir Fase 4 salvo se o baseline real produzir REVIEW/FAIL.
 
 ## Estado entregue
 
