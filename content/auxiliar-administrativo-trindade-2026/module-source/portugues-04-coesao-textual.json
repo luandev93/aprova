@@ -68,6 +68,9 @@
         ],
         "inspiration_refs": [
           "Parnamirim 2025 — retomada pronominal"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -114,6 +117,9 @@
         ],
         "inspiration_refs": [
           "Abreu e Lima 2024 — relação semântica por conectivo"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -160,6 +166,9 @@
         ],
         "inspiration_refs": [
           "Tuparetama/PE 2024 — referenciação anafórica"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -206,6 +215,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — conectivo e relação lógica"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -252,6 +264,9 @@
         ],
         "inspiration_refs": [
           "Parnamirim 2025 — coesão por pronome"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -298,6 +313,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — ambiguidade referencial"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -344,6 +362,9 @@
         ],
         "inspiration_refs": [
           "Belo Jardim 2023 — relação causal em item curto"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -390,6 +411,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — coesão lexical"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -436,6 +460,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — reescrita para clareza"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -482,6 +509,9 @@
         ],
         "inspiration_refs": [
           "Craíbas/AL 2025 — sequência procedimental"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -528,6 +558,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — referenciação com demonstrativos"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -574,6 +607,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — correlação coesiva"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -620,6 +656,9 @@
         ],
         "inspiration_refs": [
           "Abreu e Lima 2024 — relação causal"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -632,27 +671,32 @@
           {
             "position": 1,
             "body": "A servidora recebeu o processo. O setor técnico o conferiu e o encaminhou.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "A servidora recebeu o processo, conferiu-o e o encaminhou ao setor técnico.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "A servidora recebeu o processo e encaminhou o setor técnico para conferi-lo.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "O setor técnico recebeu a servidora, conferiu o processo e o encaminhou.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "A servidora recebeu o setor técnico, conferiu-o e encaminhou o processo.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Os pronomes retomam “o processo” e o sujeito “a servidora” permanece responsável pelas três ações. As demais versões mudam o agente ou o objeto de pelo menos uma ação, alterando o texto de origem.",
@@ -661,6 +705,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — coesão por substituição"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -707,6 +754,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — retomada por numeral ordinal"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -753,6 +803,9 @@
         ],
         "inspiration_refs": [
           "Parnamirim 2025 — oposição por conectivo"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -799,6 +852,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — anáfora pronominal"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -811,27 +867,32 @@
           {
             "position": 1,
             "body": "“Como” e “depois”: a ausência torna-se causa afirmada, seguida da comunicação.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "“Se” e “por isso”: a ausência permanece condição, e a comunicação vira consequência.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "“Embora” e “depois”: a ausência torna-se concessão, seguida da comunicação.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "“Se” e “antes disso”: a ausência permanece condição, mas a ordem é invertida.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "“Se” e “depois”: a ausência permanece condição, seguida da comunicação.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "E"
           }
         ],
         "explanation": "“Se” conserva o valor condicional de “caso”; “depois” mantém a comunicação posterior ao registro. “Como” em leitura causal afirma a causa em vez de pôr a ausência como hipótese, “embora” introduz concessão, “por isso” explicita consequência e “antes disso” inverte a sequência. A troca do conectivo exige ajustar “esteja” para “estiver” ao empregar “se”.",
@@ -840,6 +901,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — condição em contexto funcional"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -886,6 +950,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — demonstrativos na retomada"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -932,6 +999,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — adequação semântica do conectivo"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -944,27 +1014,32 @@
           {
             "position": 1,
             "body": "O protocolo registrou a data de recebimento.",
-            "is_correct": true
+            "is_correct": true,
+            "label": "A"
           },
           {
             "position": 2,
             "body": "O arquivo registrou a data de recebimento.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "B"
           },
           {
             "position": 3,
             "body": "Ele próprio registrou a data de recebimento.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "C"
           },
           {
             "position": 4,
             "body": "O setor consultado registrou a data de recebimento.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "D"
           },
           {
             "position": 5,
             "body": "Esse último registrou a data de recebimento.",
-            "is_correct": false
+            "is_correct": false,
+            "label": "E"
           }
         ],
         "explanation": "Repetir “o protocolo” explicita o agente, pois “ele” poderia retomar protocolo ou arquivo. “Ele próprio” mantém a dúvida, enquanto “o arquivo”, “o setor consultado” e “esse último” selecionam o participante consultado.",
@@ -973,6 +1048,9 @@
         ],
         "inspiration_refs": [
           "IGEDUC — clareza referencial"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -1019,6 +1097,9 @@
         ],
         "inspiration_refs": [
           "Craíbas/AL 2025 — encadeamento de etapas"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -1065,6 +1146,9 @@
         ],
         "inspiration_refs": [
           "Abreu e Lima 2024 — substituição de conectivo preservando sentido"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
       },
       {
@@ -1111,7 +1195,17 @@
         ],
         "inspiration_refs": [
           "Parnamirim 2025 — referenciação pronominal"
+        ],
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
         ]
+      }
+    ],
+    "primary_sources": [
+      {
+        "provider": "Câmara dos Deputados",
+        "url": "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+        "scope": "Manual de Redação — coesão, referenciação e articulação textual"
       }
     ]
   }
