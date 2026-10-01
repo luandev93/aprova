@@ -556,3 +556,10 @@ Atualização 2026-09-23:
 - compara as 1.200 tópicas contra os manifestos v3 versionados e `desafio-simulado`, com colisão exata e Jaccard >= 0,55;
 - o script **não substitui** o baseline real read-only do PostgreSQL de produção;
 - o próximo bloqueio real continua sendo executar `export-production-content-baseline.sh` no ambiente com acesso ao banco, sem escrita.
+
+
+### Retomada e fechamento da primeira passagem de Informática — 01/10/2026
+
+INF-14 (14/14) e INF-15 (12/12) lidos e retificados. INF-14: alternativas 001–002 e 004–014 revistas; 003 preservado; cenários difíceis 011–014 reforçados. Razão média 1,908 → 0,989; >1,25: 12 → 0; <0,80: 0. INF-15: alternativas 001–010 e 012 revistas; 011 teve assertivas/comentário reforçados; 008–012 ganharam distinções de verificação, propagação, contenção e recuperação. Razão média 2,016 → 1,074; >1,25: 11 → 1 (004: nomes técnicos curtos, sem alongamento artificial); <0,80: 0. IDs, posições dos gabaritos e dificuldades preservados. Microsoft/NIST/CISA conferidos. **CP 480 + DA 300 + INF 180 = 960/1.200 itens na primeira passagem**, todos PENDENTE, gate 0/1.000. Restam Português (240), calibração/fundamentos, decisões de reuso, revisão final, baseline real e ensaio isolado.
+
+Auditoria global executada em Node 24.19.0: 59 arquivos / 1.200 tópicas / 50 calibração; baseline de 8 manifestos e 6 bancos de desafio, total 8.869; zero colisões exatas, 127 pares lexicais >=0,55, status REVIEW. Baseline local reconstruído dos blobs do commit 2375b9217c7b001a550419472f3081b76f057d47 por projeção fiel de IDs/enunciados (campos usados pelo comparador); não é exportação PostgreSQL nem revisão dos distratores legados. CP: média 1,054, zero >1,25; DA: 1,094, zero >1,25; INF: 1,057, dois sinais (referência literal INF-06-003 e nomes em INF-15-004); POR: 1,170, 52 sinais. Nenhuma migration, importação, publicação ou deploy desta frente.

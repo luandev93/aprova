@@ -277,3 +277,10 @@ Teclas de atalho (12/12): 006–008 e 010–012 reautorados para atalhos diferen
 ### Revisão AUX-INF-13 — 29/09/2026
 
 Periféricos (8/8): alternativas 002–007 revistas; scanner/OCR e fila de impressão conferidos em fontes Microsoft/HP. Razão média 1,906 → 1,109; >1,25: 6 → 0; <0,80: 0; estrutura 8/8. CP 480 + DA 300 + INF-01–13 154 = 934 itens revisados por tópico, todos PENDENTE, gate 0/1.000. Próximo INF-14. Sem ações em produção.
+
+
+### Retomada e fechamento da primeira passagem de Informática — 01/10/2026
+
+INF-14 (14/14) e INF-15 (12/12) lidos e retificados. INF-14: alternativas 001–002 e 004–014 revistas; 003 preservado; cenários difíceis 011–014 reforçados. Razão média 1,908 → 0,989; >1,25: 12 → 0; <0,80: 0. INF-15: alternativas 001–010 e 012 revistas; 011 teve assertivas/comentário reforçados; 008–012 ganharam distinções de verificação, propagação, contenção e recuperação. Razão média 2,016 → 1,074; >1,25: 11 → 1 (004: nomes técnicos curtos, sem alongamento artificial); <0,80: 0. IDs, posições dos gabaritos e dificuldades preservados. Microsoft/NIST/CISA conferidos. **CP 480 + DA 300 + INF 180 = 960/1.200 itens na primeira passagem**, todos PENDENTE, gate 0/1.000. Restam Português (240), calibração/fundamentos, decisões de reuso, revisão final, baseline real e ensaio isolado.
+
+Auditoria global executada em Node 24.19.0: 59 arquivos / 1.200 tópicas / 50 calibração; baseline de 8 manifestos e 6 bancos de desafio, total 8.869; zero colisões exatas, 127 pares lexicais >=0,55, status REVIEW. Baseline local reconstruído dos blobs do commit 2375b9217c7b001a550419472f3081b76f057d47 por projeção fiel de IDs/enunciados (campos usados pelo comparador); não é exportação PostgreSQL nem revisão dos distratores legados. CP: média 1,054, zero >1,25; DA: 1,094, zero >1,25; INF: 1,057, dois sinais (referência literal INF-06-003 e nomes em INF-15-004); POR: 1,170, 52 sinais. Nenhuma migration, importação, publicação ou deploy desta frente.

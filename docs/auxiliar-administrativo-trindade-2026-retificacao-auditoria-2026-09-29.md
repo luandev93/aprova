@@ -732,3 +732,36 @@ Os oito itens foram lidos; alternativas 002–007 revistas. Scanner/OCR e fila d
 | Cinco opções distintas e uma correta | 8/8 | 8/8 |
 
 CP 480 + DA 300 + INF-01–13 154 = **934 itens revisados por tópico**, todos PENDENTE, gate 0/1.000.
+
+
+## Retomada — fechamento de Informática (01/10/2026)
+
+Primeira passagem dos 26 itens restantes de Informática concluída. Em INF-14, o item 003 foi preservado; os demais ganharam distratores próximos de recursos reais. 011–014 passaram a exigir distinção entre propriedades, hierarquia, proteção e sequência sob restrições. Em INF-15, as alternativas genéricas/caricaturais foram substituídas por confusões entre categorias e procedimentos; 011 ganhou análise de efeitos e recuperação; 012 foi reautorado para restauração em ambiente saneado, evitando repetir a lista genérica de defesa em camadas.
+
+| Tópico | Itens | Razão antes | Razão depois | >1,25 antes/depois | <0,80 depois |
+|---|---:|---:|---:|---:|---:|
+| INF-14 | 14 | 1,908 | 0,989 | 12 / 0 | 0 |
+| INF-15 | 12 | 2,016 | 1,074 | 11 / 1 | 0 |
+
+Em MAL-004, o sinal restante decorre dos nomes técnicos de diferentes comprimentos (ransomware/worm/adware/spyware/rootkit); não se adicionou texto decorativo para igualar palavras. A distinção factual é a criptografia acompanhada de cobrança. Todas as 26 questões mantêm IDs, posições de gabarito, dificuldade e PENDENTE; estrutura 5 opções distintas / uma correta em 26/26.
+
+Fontes consultadas em 01/10/2026:
+- https://support.microsoft.com/en-gb/windows/experience/fileexplorer/file-explorer-in-windows
+- https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows
+- https://support.microsoft.com/en-gb/windows/experience/storage-filemanagement/zip-and-unzip-files
+- https://csrc.nist.gov/glossary/term/malware
+- https://csrc.nist.gov/glossary/term/virus
+- https://csrc.nist.gov/glossary/term/spyware
+- https://csrc.nist.gov/glossary/term/worm
+- https://csrc.nist.gov/glossary/term/trojan_horse
+- https://www.cisa.gov/stopransomware/ransomware-guide (conferido via recuperação de busca oficial; abertura direta retornou 403)
+
+**960/1.200 tópicas na primeira passagem; 240 ainda não passaram por ela.** Nenhuma promoção global.
+
+### Execução local da auditoria global
+
+Node 24.19.0; os 59 module-source e quatro lotes de calibração foram recuperados integralmente do commit 2375b9217c7b001a550419472f3081b76f057d47. Para o baseline, o conteúdo dos 14 blobs foi recuperado e projetado localmente em IDs/enunciados, preservando todos os 8.869 registros usados pelo comparador. Essa projeção não inspeciona alternativas/fontes de cursos antigos; não é um snapshot de produção. Ferramenta sem alteração.
+
+Resultado: **REVIEW**, 59 tópicos, 1.200 tópicas, 50 calibração, 0 colisões exatas contra o acervo versionado, 127 pares lexicais >=0,55. Métricas de comprimento: CP 1,054 e 0 sinais >1,25; DA 1,094 e 0; INF 1,057 e 2; POR 1,170 e 52. A saída completa será preservada com o checkpoint da revisão global; os 127 pares ainda exigem decisão semântica. O status REVIEW não autoriza o manifesto VALIDADA ou a produção.
+
+Próximo: AUX-POR-01 em diante, depois triagem global, calibração/fundamentos, baseline real e ensaio isolado. Nenhuma migration/importação/publicação/deploy executada.
