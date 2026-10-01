@@ -628,3 +628,19 @@ Auditoria global local reexecutada com sucesso: 59 tópicos, 1.200 tópicas, 50 
 Conferidos enunciados, alternativas e comentários de oito blobs integrais (hashes e evidência por par em docs/auxiliar-administrativo-trindade-2026-retificacao-triagem-2026-10-01.json; síntese no .md correspondente). Os 44 pares envolvem 15 IDs: 42 mantidos com regra/operação distinta; dois ligados a CV-012 motivaram reautoria para intervenção mínima em locução temporal e preservação da oração seguinte. A comparação deixa de ser apenas reconhecimento de frase com prazo diferente. COER-022 também reautorado na triagem interna para hierarquia textual de critérios, afastando contagem/taxa já exigida por INTERP-034. IDs, dificuldades e posições dos gabaritos preservados.
 
 Auditoria reexecutada: zero colisões exatas e 42 pares lexicais >=0,55; estrutura 1.200 tópicas + 50 calibração íntegra. Gate continua REVIEW, sem regra de exclusão automática de candidatos mantidos. A decisão documentada dos pares não certifica a ausência de reuso fora desse conjunto. Primeira passagem editorial 1.250/1.250; aprovação global 0/1.000, todos PENDENTE. Continuam pendentes revisão transversal independente, baseline PostgreSQL real somente-leitura e ensaio isolado. Nenhuma migration, importação, publicação ou deploy.
+
+
+### Marco F5 local final — 01/10/2026
+
+- revisão editorial tópica: **1.200/1.200**;
+- calibração revisada: **50/50**;
+- auditoria editorial estrita: **PASS**;
+- auditoria global contra acervo versionado (8.869 questões): **PASS**;
+- colisões exatas: **0**;
+- candidatos lexicais >=0,55: **0**;
+- dry-run do importador: **PASS**;
+- ensaio PostgreSQL isolado: **PASS**;
+- CI: workflow `Validate Auxiliar Administrativo` run **36926461808** = **SUCCESS**;
+- migration de Auxiliar reservada como **000027**;
+- produção: **sem escrita**;
+- gate pendente único da Fase 5: baseline PostgreSQL real, somente leitura, via IAP, conforme Bloco B do runbook.
