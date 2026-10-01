@@ -640,7 +640,25 @@ func TestValidateAcceptsCompleteExamWeights(t *testing.T) {
 	payload := validPayload()
 	payload.Subjects = []Subject{
 		payload.Subjects[0],
-		{Title: "Disciplina 2", Position: 2, Topics: []Topic{{Key: "t2", Title: "T2", Position: 1}}, Lessons: []Lesson{{Title: "Aula 2", Position: 1, ContentMarkdown: "Teoria", TopicKeys: []string{"t2"}, Questions: []Question{func() Question { q := validQuestion(); q.Source = &Source{SourceType: "INEDITA_APROVA_VALIDADA"}; q.Difficulty = "MEDIO"; q.ReviewStatus = "VALIDADA"; q.TopicKeys = []string{"t2"}; return q }()}}},
+		{
+			Title:    "Disciplina 2",
+			Position: 2,
+			Topics:   []Topic{{Key: "t2", Title: "T2", Position: 1}},
+			Lessons: []Lesson{{
+				Title:           "Aula 2",
+				Position:        1,
+				ContentMarkdown: "Teoria",
+				TopicKeys:       []string{"t2"},
+				Questions: []Question{func() Question {
+					q := validQuestion()
+					q.Source = &Source{SourceType: "INEDITA_APROVA_VALIDADA"}
+					q.Difficulty = "MEDIO"
+					q.ReviewStatus = "VALIDADA"
+					q.TopicKeys = []string{"t2"}
+					return q
+				}()},
+			}},
+		},
 	}
 	w1, w2 := 40.0, 60.0
 	payload.Subjects[0].ExamWeightPercent = &w1
