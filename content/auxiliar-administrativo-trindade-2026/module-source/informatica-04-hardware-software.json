@@ -17,9 +17,19 @@
     "content_markdown": "# Aula 04 — Conceitos básicos de hardware e software\n\n## 1. Hardware\nHardware é a parte física do sistema:\n- processador;\n- memória RAM;\n- SSD/HDD;\n- placa-mãe;\n- teclado, mouse, monitor e impressora.\n\n## 2. Software\nSoftware corresponde a programas, instruções e dados executáveis pelo computador.\n\nDuas categorias úteis:\n- **software de sistema:** sistema operacional, drivers e utilitários;\n- **software aplicativo:** Word, Excel, navegadores, sistemas administrativos etc.\n\n## 3. CPU\nA unidade central de processamento executa instruções e operações lógicas/aritméticas.\n\n## 4. Memória RAM\nÉ memória de trabalho:\n- rápida;\n- usada por programas em execução;\n- volátil: seu conteúdo não é preservado após desligamento.\n\n## 5. Armazenamento\nSSD e HDD guardam sistema operacional, aplicativos e arquivos de forma não volátil.\n\n## 6. Sistema operacional\nGerencia recursos de hardware e oferece serviços para aplicativos e usuário.\n\n## 7. Driver\nÉ software que possibilita a comunicação adequada entre sistema operacional e determinados dispositivos.\n\n## 8. Firmware\nÉ software de baixo nível associado ao controle do dispositivo, normalmente armazenado em memória não volátil.\n\n## 9. Armadilhas de prova\n- RAM não é sinônimo de espaço em disco;\n- SSD/HDD não executam instruções como a CPU;\n- sistema operacional não é hardware;\n- periférico externo não é necessariamente entrada;\n- falha de aplicativo não prova, sozinha, defeito físico.",
     "primary_sources": [
       {
+        "provider": "IBM",
+        "url": "https://www.ibm.com/br-pt/think/topics/hardware",
+        "scope": "Conceitos de hardware, software, CPU, RAM, armazenamento e periféricos"
+      },
+      {
         "provider": "Microsoft Support",
-        "url": "https://support.microsoft.com/pt-br/windows/experience/compatibility/windows-11-system-requirements",
-        "scope": "CPU e RAM como requisitos de hardware do Windows 11"
+        "url": "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-computer-memory",
+        "scope": "Memória RAM e distinção entre memória volátil e armazenamento"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-processors-cpus",
+        "scope": "Função da CPU e processamento"
       }
     ],
     "question_pool_policy": {
@@ -78,7 +88,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q89/Q100 — armazenamento e processador"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-computer-memory",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-processors-cpus"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-HWSW-002",
@@ -126,7 +140,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q100 — função do processador"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-computer-memory",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-processors-cpus"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-HWSW-003",
@@ -174,7 +192,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q89 — HDD"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-computer-memory",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-processors-cpus"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-HWSW-004",
@@ -222,7 +244,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 — hardware e software"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-computer-memory",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-processors-cpus"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-HWSW-005",
@@ -270,7 +296,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 — hardware e software"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-computer-memory",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-processors-cpus"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-HWSW-006",
@@ -318,7 +348,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 — hardware e software"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-computer-memory",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-processors-cpus"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-HWSW-007",
@@ -366,7 +400,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 — hardware e software"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-computer-memory",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-processors-cpus"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-HWSW-008",
@@ -414,7 +452,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 — hardware e software"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-computer-memory",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-processors-cpus"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-HWSW-009",
@@ -462,7 +504,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 — hardware e software"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-computer-memory",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-processors-cpus"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-HWSW-010",
@@ -510,7 +556,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q89/Q100 — armazenamento e processador"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.ibm.com/br-pt/think/topics/hardware",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-computer-memory",
+          "https://support.microsoft.com/pt-br/windows/experience/compatibility/all-about-processors-cpus"
+        ]
       }
     ]
   }
