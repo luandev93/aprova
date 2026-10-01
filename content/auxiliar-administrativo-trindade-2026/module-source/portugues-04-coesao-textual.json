@@ -167,40 +167,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Qual alternativa usa um conectivo de conclusão de forma adequada?",
+        "statement": "O texto deve apresentar o encaminhamento como conclusão decorrente do preenchimento dos campos. Qual redação explicita essa relação?",
         "options": [
           {
             "position": 1,
-            "body": "Os campos obrigatórios foram preenchidos; portanto, o formulário pôde seguir para a etapa seguinte.",
+            "body": "Os campos foram preenchidos; portanto, o formulário seguiu para a próxima etapa.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O sistema falhou; entretanto, por causa disso necessariamente foi atualizado.",
+            "body": "Os campos foram preenchidos; entretanto, o formulário seguiu para a próxima etapa.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "A equipe conferiu os dados; porém, portanto a solicitação foi recebida.",
+            "body": "Os campos foram preenchidos; além disso, o formulário seguiu para a próxima etapa.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "O prazo terminou; embora o processo foi arquivado.",
+            "body": "Os campos foram preenchidos; em seguida, o formulário seguiu para a próxima etapa.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "O usuário anexou o documento; porque, a pendência foi resolvida.",
+            "body": "Os campos foram preenchidos; mesmo assim, o formulário seguiu para a próxima etapa.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Portanto” introduz conclusão decorrente da condição apresentada na primeira oração.",
+        "explanation": "“Portanto” apresenta o encaminhamento como conclusão. “Em seguida” apenas ordena os eventos; “além disso” acrescenta informação. “Entretanto” e “mesmo assim” marcam contraste, não a relação solicitada.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -213,40 +213,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Leia: “O auxiliar conferiu os anexos antes de enviá-los ao arquivo.” O pronome “los” em “enviá-los” substitui:",
+        "statement": "Leia: “O auxiliar recebeu os formulários e os anexos, conferiu estes últimos e os separou antes de enviá-los ao arquivo.” Nesse encadeamento, “-los” em “enviá-los” retoma:",
         "options": [
           {
             "position": 1,
-            "body": "o auxiliar.",
+            "body": "os formulários recebidos.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "o envio.",
+            "body": "os formulários e os anexos.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "o arquivo.",
+            "body": "os documentos do arquivo.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "a conferência.",
+            "body": "os formulários conferidos.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "os anexos.",
+            "body": "os anexos conferidos.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "O pronome oblíquo “-los” retoma “os anexos”, evitando repetição lexical.",
+        "explanation": "“Estes últimos” seleciona os anexos entre os dois grupos. As ações de separar e enviar mantêm esse objeto; a concordância masculina plural, sozinha, não distinguiria formulários de anexos.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -259,40 +259,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “O diretor informou ao chefe do protocolo que seu relatório precisava de correção.” O trecho pode gerar ambiguidade porque “seu” pode retomar:",
+        "statement": "Leia: “A diretora informou ao chefe do protocolo que seu relatório precisava de correção.” Analise: I. A forma masculina de “seu” determina que o possuidor seja o chefe. II. O possessivo pode designar o relatório da diretora ou o do chefe. III. Trocar “seu” por “o relatório da diretora” esclarece a autoria, mas seleciona uma das leituras possíveis. Está correto apenas o que se afirma em:",
         "options": [
           {
             "position": 1,
-            "body": "apenas “diretor”, obrigatoriamente.",
+            "body": "I e II: a concordância identifica o chefe, mas também admite a diretora.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "o diretor ou o chefe do protocolo, conforme o contexto.",
+            "body": "II e III: há duas leituras; a reescrita explicita uma delas como pretendida.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "nenhum termo anterior.",
+            "body": "I e III: o original identifica o chefe, e a reescrita mantém esse possuidor.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "somente “correção”.",
+            "body": "II: há duas leituras, e a reescrita mantém as duas possibilidades originais.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "apenas “protocolo”, obrigatoriamente.",
+            "body": "III: a reescrita explicita a diretora, embora o original já a identifique.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O possessivo “seu” pode referir-se a mais de um participante masculino, causando ambiguidade referencial. Uma reescrita deve explicitar de quem é o relatório.",
+        "explanation": "II e III são verdadeiras. O possessivo concorda com a coisa possuída (“relatório”), não com o gênero do possuidor; por isso, I é falsa. A expressão “da diretora” elimina a ambiguidade escolhendo essa leitura, sem preservar a possibilidade de o relatório ser do chefe.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -305,40 +305,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
-        "statement": "Assinale a alternativa em que “por isso” estabelece adequadamente relação de consequência.",
+        "statement": "O documento foi devolvido devido à falta de assinatura. Qual redação apresenta a devolução como consequência, usando “por isso”?",
         "options": [
           {
             "position": 1,
-            "body": "O documento estava sem assinatura; por isso, antes de não existir.",
+            "body": "O documento foi devolvido; por isso, estava sem assinatura.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O documento estava sem assinatura; por isso, a ausência de assinatura deixou de ser ausência.",
+            "body": "O documento estava sem assinatura; apesar disso, foi devolvido.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "O documento estava sem assinatura; por isso, mas foi porque entretanto.",
+            "body": "O documento estava sem assinatura; além disso, foi devolvido.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "O documento estava sem assinatura; por isso, foi devolvido para regularização.",
+            "body": "O documento estava sem assinatura; por isso, foi devolvido.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "O documento estava sem assinatura; por isso, embora estivesse assinado.",
+            "body": "O documento foi devolvido; antes disso, estava sem assinatura.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A falta de assinatura pode motivar devolução para regularização; “por isso” expressa consequência.",
+        "explanation": "“Por isso”, após a informação sobre a assinatura, introduz a devolução como consequência. Colocá-lo após a devolução inverte a relação causal apresentada. Os demais conectivos exprimem contraste, acréscimo ou anterioridade.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -355,36 +355,36 @@
         "options": [
           {
             "position": 1,
-            "body": "negar a existência do sistema.",
+            "body": "antecipar um referente que só será apresentado na oração seguinte.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "marcar oposição entre duas ideias.",
+            "body": "retomar o sistema por um pronome que concorda com esse antecedente.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "introduzir tema sem relação com a frase anterior.",
+            "body": "omitir o nome do sistema, deixando seu referente apenas subentendido.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "retomar “um novo sistema” por substituição lexical relacionada.",
+            "body": "retomar o sistema por outra expressão nominal no mesmo contexto.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "eliminar qualquer referente anterior.",
+            "body": "acrescentar outro equipamento, independente do sistema mencionado.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“O software” retoma semanticamente o “novo sistema”, produzindo continuidade sem repetir a mesma expressão.",
+        "explanation": "“O software” é uma expressão nominal que, nesse contexto, retoma o sistema implantado: há coesão lexical. Não se trata de pronome, de omissão do nome nem de antecipação de referente ainda não mencionado.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -397,11 +397,11 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Assinale a reescrita que elimina a ambiguidade de “A servidora avisou à coordenadora que seu acesso seria bloqueado”, deixando claro que o acesso é da coordenadora.",
+        "statement": "A frase “A servidora avisou à coordenadora que seu acesso seria bloqueado” admite dúvida sobre o titular do acesso. Qual reescrita preserva quem avisa e quem recebe o aviso e identifica expressamente a coordenadora como titular?",
         "options": [
           {
             "position": 1,
-            "body": "A servidora avisou que seu acesso da coordenadora seria bloqueado.",
+            "body": "A servidora avisou à coordenadora sobre o bloqueio do acesso da servidora.",
             "is_correct": false,
             "label": "A"
           },
@@ -413,24 +413,24 @@
           },
           {
             "position": 3,
-            "body": "A servidora avisou à coordenadora que seu acesso dela seria bloqueado.",
+            "body": "A servidora avisou à coordenadora que o acesso dela seria bloqueado.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "A servidora avisou à coordenadora que o acesso seria bloqueado, sem indicar de quem.",
+            "body": "A coordenadora avisou à servidora sobre o bloqueio do acesso da coordenadora.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "A servidora avisou à coordenadora, seu acesso seria bloqueado.",
+            "body": "A servidora avisou à coordenadora que o acesso seria bloqueado em breve.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A repetição controlada de “da coordenadora” remove a ambiguidade. Em textos administrativos, clareza referencial é preferível a um pronome ambíguo.",
+        "explanation": "A expressão “da coordenadora” identifica o titular e a estrutura mantém a servidora como emissora do aviso. “Da servidora” muda o titular; trocar os sujeitos muda quem avisa. “Dela” ainda admite as duas mulheres como referentes, e omitir o titular não resolve a dúvida.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -447,7 +447,7 @@
         "options": [
           {
             "position": 1,
-            "body": "Embora",
+            "body": "Além disso",
             "is_correct": false,
             "label": "A"
           },
@@ -459,7 +459,7 @@
           },
           {
             "position": 3,
-            "body": "Caso contrário",
+            "body": "Por exemplo",
             "is_correct": false,
             "label": "C"
           },
@@ -471,12 +471,12 @@
           },
           {
             "position": 5,
-            "body": "Porque",
+            "body": "Por isso",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Em seguida” marca progressão temporal entre o protocolo e o encaminhamento.",
+        "explanation": "“Em seguida” marca a ordem temporal entre protocolo e encaminhamento. “Por isso” indica consequência, “além disso” acréscimo, “por exemplo” exemplificação e “apesar disso” contraste.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -535,40 +535,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “O setor não apenas reduziu o tempo de cadastro, ______ também diminuiu o número de erros.” A expressão que completa corretamente a correlação é:",
+        "statement": "Leia: “O setor não apenas reduziu o tempo de cadastro, mas também diminuiu o número de erros.” Analise: I. A correlação acrescenta um segundo resultado e lhe dá destaque. II. O trecho afirma que a redução do tempo causou a diminuição dos erros. III. Apesar da palavra “mas”, a correlação não apresenta a diminuição dos erros como oposição à redução do tempo. Está correto apenas o que se afirma em:",
         "options": [
           {
             "position": 1,
-            "body": "porque",
+            "body": "I e II: os resultados se somam, e o primeiro é apresentado como causa do segundo.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "caso",
+            "body": "II e III: há causalidade entre os resultados, sem oposição entre as duas ações.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "mas",
+            "body": "I e III: os resultados se somam, sem causalidade ou contraste afirmados no trecho.",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "portanto",
+            "body": "I: os resultados se somam, mas a diminuição dos erros é apresentada como oposição.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "embora",
+            "body": "III: não há oposição, e o trecho deixa sem afirmar a redução do tempo de cadastro.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A construção correlativa padrão é “não apenas... mas também...”.",
+        "explanation": "I e III são verdadeiras. A correlação “não apenas... mas também...” tem valor aditivo e destaca o segundo resultado. Ela não estabelece causalidade entre eles, tornando II falsa; o “mas” da correlação não tem aqui o valor adversativo isolado.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -585,31 +585,31 @@
         "options": [
           {
             "position": 1,
-            "body": "condição.",
+            "body": "uma hipótese a cumprir.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "comparação.",
+            "body": "uma comparação de fatos.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "oposição.",
+            "body": "um contraste entre fatos.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "causa.",
+            "body": "uma causa da prorrogação.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "conclusão.",
+            "body": "uma conclusão do texto.",
             "is_correct": false,
             "label": "E"
           }
@@ -627,35 +627,35 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Qual alternativa evita repetição excessiva sem perder clareza?",
+        "statement": "Reescreva “A servidora recebeu o processo. A servidora conferiu o processo. A servidora encaminhou o processo ao setor técnico”, reduzindo repetições e mantendo o agente e o objeto das três ações. Qual opção atende ao comando?",
         "options": [
           {
             "position": 1,
-            "body": "O protocolo recebeu o processo. O protocolo conferiu o processo. O protocolo encaminhou o processo.",
+            "body": "A servidora recebeu o processo. O setor técnico o conferiu e o encaminhou.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "O protocolo recebeu o processo. A unidade o conferiu e, depois, o encaminhou ao setor responsável.",
+            "body": "A servidora recebeu o processo, conferiu-o e o encaminhou ao setor técnico.",
             "is_correct": true
           },
           {
             "position": 3,
-            "body": "O protocolo recebeu. Ele conferiu. Ele encaminhou. Tudo isso sem qualquer referente claro.",
+            "body": "A servidora recebeu o processo e encaminhou o setor técnico para conferi-lo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "O processo recebeu o protocolo e encaminhou o protocolo.",
+            "body": "O setor técnico recebeu a servidora, conferiu o processo e o encaminhou.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "O protocolo, protocolo, processo, processo, encaminhou.",
+            "body": "A servidora recebeu o setor técnico, conferiu-o e encaminhou o processo.",
             "is_correct": false
           }
         ],
-        "explanation": "A opção correta evita repetição excessiva por substituição lexical e pronominal com referentes claros, preservando a continuidade textual.",
+        "explanation": "Os pronomes retomam “o processo” e o sujeito “a servidora” permanece responsável pelas três ações. As demais versões mudam o agente ou o objeto de pelo menos uma ação, alterando o texto de origem.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -668,40 +668,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “A chefia solicitou dois levantamentos: um sobre prazos e outro sobre custos. O primeiro será apresentado hoje; o segundo, amanhã.” A expressão “o segundo” retoma:",
+        "statement": "Leia: “A chefia solicitou dois levantamentos: um sobre prazos e outro sobre custos. O primeiro será apresentado hoje; o segundo, amanhã.” Na última oração, identifique o referente de “o segundo” e a expressão verbal omitida:",
         "options": [
           {
             "position": 1,
-            "body": "o levantamento sobre custos.",
+            "body": "O levantamento sobre custos; a expressão verbal “será apresentado”.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "a solicitação inteira.",
+            "body": "O levantamento sobre prazos; a expressão verbal “será apresentado”.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "hoje.",
+            "body": "O levantamento sobre custos; a expressão verbal “solicitou dois levantamentos”.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "a chefia.",
+            "body": "O levantamento sobre prazos; a expressão verbal “solicitou dois levantamentos”.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "prazos.",
+            "body": "O levantamento sobre custos; a expressão verbal “foi apresentado hoje”.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A sequência “um... outro” é retomada por “o primeiro” e “o segundo”; o segundo corresponde ao levantamento sobre custos.",
+        "explanation": "“O segundo” retoma o levantamento sobre custos, segundo na enumeração. A vírgula marca a elipse de “será apresentado”: “o segundo será apresentado amanhã”. O texto não omite “solicitou” nem transforma a apresentação futura em fato passado.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -714,7 +714,7 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Complete de modo coesivo: “Os documentos estavam corretos. ______, faltava a assinatura do requerente, motivo pelo qual o protocolo não foi finalizado.”",
+        "statement": "Complete com um conectivo de oposição: “Os dados conferidos estavam corretos. ______, faltava a assinatura do requerente, motivo pelo qual o protocolo não foi finalizado.”",
         "options": [
           {
             "position": 1,
@@ -747,7 +747,7 @@
             "label": "E"
           }
         ],
-        "explanation": "“Entretanto” marca contraste entre a correção dos documentos e a pendência de assinatura.",
+        "explanation": "“Entretanto” contrapõe a correção dos dados à pendência da assinatura. Os outros conectivos apresentam conclusão ou consequência; o comando pede oposição. Dados corretos não significam que todas as exigências do documento estejam cumpridas.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -806,35 +806,35 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Qual alternativa apresenta encadeamento adequado entre condição e consequência?",
+        "statement": "Leia: “Caso o anexo esteja ausente, o setor registrará a pendência. Em seguida, comunicará a ocorrência à chefia.” Com os ajustes de flexão verbal necessários, qual par pode substituir, respectivamente, “Caso” e “Em seguida”, preservando a condição e a sequência temporal?",
         "options": [
           {
             "position": 1,
-            "body": "Se o anexo estiver ausente, embora o formulário estará completo.",
+            "body": "“Como” e “depois”: a ausência torna-se causa afirmada, seguida da comunicação.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Se o anexo estiver ausente, portanto porque nenhuma verificação será necessária.",
+            "body": "“Se” e “por isso”: a ausência permanece condição, e a comunicação vira consequência.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "Se o anexo estiver ausente, a ausência comprova que ele está presente.",
+            "body": "“Embora” e “depois”: a ausência torna-se concessão, seguida da comunicação.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Se o anexo estiver ausente, contudo, logo, porque.",
+            "body": "“Se” e “antes disso”: a ausência permanece condição, mas a ordem é invertida.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "Se o anexo estiver ausente, o setor registrará a pendência antes do encaminhamento.",
+            "body": "“Se” e “depois”: a ausência permanece condição, seguida da comunicação.",
             "is_correct": true
           }
         ],
-        "explanation": "A opção correta estabelece condição por meio de “se” e apresenta consequência administrativa compatível, com encadeamento sintático claro.",
+        "explanation": "“Se” conserva o valor condicional de “caso”; “depois” mantém a comunicação posterior ao registro. “Como” em leitura causal afirma a causa em vez de pôr a ausência como hipótese, “embora” introduz concessão, “por isso” explicita consequência e “antes disso” inverte a sequência. A troca do conectivo exige ajustar “esteja” para “estiver” ao empregar “se”.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -893,40 +893,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Assinale a alternativa em que o conectivo está semanticamente inadequado.",
+        "statement": "Leia: “O sistema foi atualizado; contudo, a versão antiga foi substituída pela nova, exatamente como planejado.” O texto pretendia apresentar a substituição como resultado esperado da atualização. Analise: I. “Contudo” marca contraste, em desacordo com a relação pretendida. II. Substituir “contudo” por “em seguida” explicita a mesma relação de conclusão que “portanto”. III. “Portanto” apresenta a substituição como conclusão, enquanto “em seguida” apenas situa os acontecimentos no tempo. Está correto apenas o que se afirma em:",
         "options": [
           {
             "position": 1,
-            "body": "Embora o atendimento tivesse terminado, a equipe permaneceu no setor para concluir tarefas internas.",
+            "body": "I e II: há contraste, e a sucessão temporal equivale a uma conclusão.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O formulário estava incompleto; portanto, foi solicitada complementação.",
+            "body": "II e III: a sucessão equivale à conclusão, e os conectivos têm funções distintas.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "O sistema foi atualizado; contudo, a versão antiga foi substituída pela nova, exatamente como planejado.",
+            "body": "I e III: há contraste, e conclusão não se confunde com sucessão temporal.",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "Se houver pendência, o usuário será orientado sobre a regularização.",
+            "body": "I: há contraste, mas os conectivos de conclusão e sequência são equivalentes.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "O prazo terminou; por isso, o sistema bloqueou novos envios.",
+            "body": "III: os conectivos têm funções distintas, e “contudo” já exprime o resultado esperado.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Contudo” sugere oposição, mas a substituição da versão antiga pela nova é apresentada como resultado esperado da atualização, sem contraste. Outro conectivo ou simples justaposição seria mais adequado.",
+        "explanation": "I e III são verdadeiras. “Contudo” apresenta contraste; “portanto” explicita conclusão. “Em seguida” ordena temporalmente os eventos, sem por si só afirmar que o segundo decorre do primeiro, tornando II falsa. A avaliação se refere à relação pretendida, explicitamente delimitada no comando.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -939,35 +939,35 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
-        "statement": "Em qual alternativa a repetição lexical ajuda, em vez de prejudicar, a clareza?",
+        "statement": "Leia: “O protocolo consultou o arquivo. Ele registrou a data de recebimento.” Para deixar explícito que foi o protocolo quem registrou a data, qual substituição da segunda frase usa repetição lexical com essa finalidade?",
         "options": [
           {
             "position": 1,
-            "body": "O protocolo deve registrar o pedido. O protocolo também deve registrar a data de recebimento, quando a repetição evita dúvida sobre o sujeito.",
+            "body": "O protocolo registrou a data de recebimento.",
             "is_correct": true
           },
           {
             "position": 2,
-            "body": "O protocolo protocolo registra registra pedido pedido.",
+            "body": "O arquivo registrou a data de recebimento.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "O pedido registra o protocolo e o protocolo pede o pedido sem referente claro.",
+            "body": "Ele próprio registrou a data de recebimento.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "Ele registra ele porque ele fez isso nele.",
+            "body": "O setor consultado registrou a data de recebimento.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "O processo é processo porque processo.",
+            "body": "Esse último registrou a data de recebimento.",
             "is_correct": false
           }
         ],
-        "explanation": "Repetir “o protocolo” pode ser adequado quando evita ambiguidade sobre quem pratica a segunda ação. Coesão não exige eliminar toda repetição.",
+        "explanation": "Repetir “o protocolo” explicita o agente, pois “ele” poderia retomar protocolo ou arquivo. “Ele próprio” mantém a dúvida, enquanto “o arquivo”, “o setor consultado” e “esse último” selecionam o participante consultado.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -980,40 +980,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Leia: “A equipe revisou os modelos, atualizou os campos e testou o preenchimento. Depois disso, publicou as novas versões.” A expressão “Depois disso” retoma:",
+        "statement": "Leia: “A equipe revisou os modelos, atualizou os campos e testou o preenchimento. Concluída essa sequência, publicou as novas versões.” A expressão “essa sequência” retoma:",
         "options": [
           {
             "position": 1,
-            "body": "apenas a revisão dos modelos, excluindo as demais ações.",
+            "body": "somente a revisão dos modelos, primeira ação mencionada.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "o conjunto de ações anteriores.",
+            "body": "a revisão, a atualização e o teste, como conjunto de ações.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "somente a publicação.",
+            "body": "a publicação das versões, ação descrita na oração seguinte.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "um fato futuro não mencionado.",
+            "body": "apenas o teste de preenchimento, último ato mencionado.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a equipe como pessoa.",
+            "body": "a equipe responsável, sujeito comum das ações descritas.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Depois disso” resume a sequência anterior de revisão, atualização e teste, marcando avanço temporal.",
+        "explanation": "“Essa sequência” reúne os três atos enumerados: revisão, atualização e teste. O texto situa a publicação depois da conclusão do conjunto; a expressão não designa apenas um ato nem a equipe que o executou.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -1026,40 +1026,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “O sistema recusou o envio, visto que faltava um campo obrigatório.” Sem alterar o sentido básico, “visto que” pode ser substituído por:",
+        "statement": "Leia: “O sistema recusou o envio, visto que faltava um campo obrigatório. Embora o prazo ainda estivesse aberto, o usuário interrompeu o preenchimento.” Qual reescrita preserva tanto a causa da recusa quanto a concessão relativa à interrupção?",
         "options": [
           {
             "position": 1,
-            "body": "porque",
+            "body": "O sistema recusou o envio porque faltava um campo obrigatório. Ainda que o prazo estivesse aberto, o usuário interrompeu o preenchimento.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "contudo",
+            "body": "O sistema recusou o envio se faltasse um campo obrigatório. Ainda que o prazo estivesse aberto, o usuário interrompeu o preenchimento.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "se",
+            "body": "O sistema recusou o envio porque faltava um campo obrigatório. Como o prazo estava aberto, o usuário interrompeu o preenchimento.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "ainda que",
+            "body": "O sistema recusou o envio apesar de faltar um campo obrigatório. Ainda que o prazo estivesse aberto, o usuário interrompeu o preenchimento.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "portanto",
+            "body": "O sistema recusou o envio porque faltava um campo obrigatório. Quando o prazo estava aberto, o usuário interrompeu o preenchimento.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Visto que” tem valor causal no contexto e pode ser substituído por “porque”.",
+        "explanation": "“Porque” mantém a ausência do campo como causa efetiva da recusa; “ainda que” mantém a concessão: o preenchimento foi interrompido apesar de ainda haver prazo. “Se” transforma a causa afirmada em condição; “apesar de” a transforma em concessão; “como” causal e “quando” mudam a relação da segunda frase.",
         "topic_tags": [
           "Coesão textual"
         ],
@@ -1082,30 +1082,30 @@
           },
           {
             "position": 2,
-            "body": "Carlos informou a Paulo que seu acesso expirou.",
+            "body": "Carlos informou a Paulo que seu acesso ao sistema expirou naquela manhã.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "João entregou a Pedro seu documento e saiu.",
+            "body": "João entregou a Pedro seu documento de identificação e saiu da repartição.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "A analista falou com a gerente sobre sua senha, sem indicar de quem era a senha.",
+            "body": "A analista falou com a gerente sobre a atualização de sua senha no sistema.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "A diretora avisou à coordenadora que seu relatório seria revisto.",
+            "body": "A diretora avisou à coordenadora que seu relatório seria revisto pela equipe.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "Em C, “ela” retoma de forma clara “a comissão”, único referente feminino singular compatível. Nas demais, o possessivo pode referir-se a mais de uma pessoa.",
+        "explanation": "“Ela” retoma a comissão, único referente feminino singular compatível na frase. Nos demais casos, “seu” ou “sua” pode indicar a posse por um ou outro participante. A ausência de contexto que identifique o possuidor mantém a ambiguidade.",
         "topic_tags": [
           "Coesão textual"
         ],
