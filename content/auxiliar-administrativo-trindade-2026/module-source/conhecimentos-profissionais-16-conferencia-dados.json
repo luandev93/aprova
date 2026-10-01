@@ -15,7 +15,18 @@
     "objective": "Conferir dados críticos, anexos, referências, cálculos, versões e assinaturas de documentos administrativos, identificando inconsistências sem inventar ou alterar informações arbitrariamente.",
     "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
     "content_markdown": "# Aula 16 — Conferência de dados e informações\n\n## 1. O que conferir\n- nomes;\n- identificadores;\n- datas;\n- números de processo;\n- destinatários;\n- assinaturas;\n- anexos;\n- valores e cálculos;\n- referências internas;\n- versão.\n\n## 2. Conferência cruzada\nCompare formulário, anexos, sistema e fonte oficial quando necessário.\n\n## 3. Divergência\nNão escolha um valor por conveniência. Registre a inconsistência e confirme a informação correta.\n\n## 4. Legibilidade\nInformação ilegível não deve ser estimada.\n\n## 5. Cálculos\nVerifique somas, quantidades e coerência matemática quando forem relevantes para o procedimento.\n\n## 6. Escopo\nUm relatório pode estar matematicamente correto e ainda estar errado para a demanda se usar período ou filtro inadequado.\n\n## 7. Versão\nMinuta, cópia e documento emitido podem conter diferenças. Identifique a versão válida.\n\n## 8. Autenticidade\nQuando houver mecanismo oficial de verificação, aparência visual não substitui a validação.\n\n## 9. Propagação de erros\nUm erro de origem pode contaminar cadastro, ofício, relatório e indicadores. Corrija de forma coordenada.\n\n## 10. Perfil IGEDUC\nPão de Açúcar/AL 2026 fornece evidência de conferência de destinatário e dados de entrada; CRMV-BA 2025 reforça conferência antes do registro.",
-    "primary_sources": [],
+    "primary_sources": [
+      {
+        "provider": "CONARQ",
+        "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "scope": "e-ARQ Brasil v2 — integridade, metadados e rastreabilidade"
+      },
+      {
+        "provider": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+        "scope": "Lei 13.709/2018 — qualidade, segurança e tratamento adequado de dados"
+      }
+    ],
     "question_pool_policy": {
       "target": 24,
       "current_batch": 24,
@@ -73,7 +84,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-002",
@@ -122,7 +136,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-003",
@@ -171,7 +188,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-004",
@@ -220,7 +240,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-005",
@@ -269,7 +292,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-006",
@@ -318,7 +344,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-007",
@@ -367,7 +396,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-008",
@@ -416,7 +448,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-009",
@@ -465,7 +500,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-010",
@@ -514,7 +552,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-011",
@@ -563,7 +604,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-012",
@@ -612,7 +656,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-013",
@@ -661,7 +708,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-014",
@@ -710,7 +760,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-015",
@@ -759,7 +812,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-016",
@@ -808,7 +864,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-017",
@@ -857,7 +916,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-018",
@@ -906,7 +968,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-019",
@@ -955,7 +1020,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-020",
@@ -1004,7 +1072,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-021",
@@ -1053,7 +1124,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-022",
@@ -1102,7 +1176,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-023",
@@ -1151,7 +1228,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-CONF-024",
@@ -1200,7 +1280,10 @@
           "Pão de Açúcar/AL 2026 Q25 — conferência de destinatário e dados de entrada",
           "CRMV-BA 2025 Q22 — conferência antes do registro"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+          "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        ]
       }
     ]
   }
