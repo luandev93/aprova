@@ -28,31 +28,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "encaminhar o usuário diretamente à chefia sem identificar o serviço, o protocolo ou a dúvida apresentada.",
+          "body": "encaminhar a dúvida à chefia com o relato do usuário, sem conferir a orientação atual.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "informar que orientações anteriores não são responsabilidade do atendimento atual e encerrar a conversa.",
+          "body": "repetir a orientação do primeiro atendimento e solicitar retorno com os documentos citados.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "indicar um documento qualquer como obrigatório para que o usuário tente novamente em outra ocasião.",
+          "body": "seguir a orientação mais recente relatada pelo usuário, sem consultar o fluxo aplicável.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "confirmar a demanda e o protocolo, consultar a orientação institucional aplicável e explicar de forma clara o próximo passo ou o encaminhamento necessário.",
+          "body": "identificar a demanda, consultar a orientação institucional e esclarecer o próximo passo.",
           "is_correct": true
         },
         {
           "position": 5,
           "label": "E",
-          "body": "pedir que o usuário escolha qual das orientações anteriores prefere seguir e registrar essa escolha como regra.",
+          "body": "enviar as duas listas de documentos ao usuário, deixando a escolha para o próximo setor.",
           "is_correct": false
         }
       ],
@@ -79,31 +79,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "descartar cópias consideradas repetitivas sempre que o servidor entender que não serão necessárias.",
+          "body": "protocolar apenas o requerimento e entregar os anexos ao interessado sem conferir o conjunto.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "separar requerimento e anexos e enviá-los a destinos diferentes sem registrar a movimentação.",
+          "body": "enviar o conjunto para análise e deixar a identificação de documentos faltantes para depois.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "conferir identificação, integridade e documentos exigidos, registrando eventual pendência conforme o fluxo.",
+          "body": "conferir identificação, integridade e documentos exigidos, registrando pendências pelo fluxo.",
           "is_correct": true
         },
         {
           "position": 4,
           "label": "D",
-          "body": "adiar todo registro do recebimento até o fim do expediente, ainda que o documento já tenha sido entregue.",
+          "body": "registrar o recebimento como completo com base na quantidade de folhas, sem conferir o conteúdo.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "alterar dados do interessado para padronizar o requerimento antes de qualquer conferência.",
+          "body": "encaminhar pelo assunto da capa, deixando de registrar a pendência já observada nos anexos.",
           "is_correct": false
         }
       ],
@@ -130,31 +130,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "anotar somente o nome do destinatário na capa, sem data ou identificação do remetente.",
+          "body": "anotar o destino na capa e aguardar o retorno para registrar quando houve a saída.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "retirar documentos internos para reduzir o volume antes da remessa.",
+          "body": "informar o setor de origem e manter no controle a localização anterior após a entrega.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "digitalizar a capa e eliminar o processo físico antes de confirmar a política de guarda.",
+          "body": "registrar o recebimento inicial e usar essa data também como data das futuras remessas.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "registrar a movimentação, a data e o destino no mecanismo de controle adotado e efetivar o encaminhamento.",
+          "body": "registrar a movimentação, a data e o destino no controle adotado antes de efetivar a remessa.",
           "is_correct": true
         },
         {
           "position": 5,
           "label": "E",
-          "body": "entregar o processo diretamente a qualquer servidor do setor, sem registro, desde que no mesmo prédio.",
+          "body": "comunicar a remessa por telefone e atualizar a localização somente se houver consulta.",
           "is_correct": false
         }
       ],
@@ -179,31 +179,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "transcrever os dados de forma fiel, conferir os campos obrigatórios e sinalizar inconsistências sem inventar informações.",
+          "body": "transcrever dados comprovados, conferir campos e sinalizar divergências pelo fluxo autorizado.",
           "is_correct": true
         },
         {
           "position": 2,
           "label": "B",
-          "body": "alterar datas incompatíveis sem consultar o interessado ou a unidade responsável.",
+          "body": "copiar os dados do cadastro anterior e usar os documentos somente para preencher lacunas.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "deixar campos obrigatórios em branco sempre que o sistema permitir salvar.",
+          "body": "completar campos não comprovados com estimativas usuais para evitar devolução do formulário.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "substituir o nome civil por abreviação própria sempre que o campo for estreito.",
+          "body": "abreviar o nome por iniciativa própria, ainda que o modelo exija correspondência com o documento.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "completar por estimativa qualquer campo não comprovado para evitar pendências.",
+          "body": "ajustar a data divergente ao padrão mais provável e encaminhar sem registrar a inconsistência.",
           "is_correct": false
         }
       ],
@@ -230,31 +230,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "permitir retirada sem registro quando o solicitante pertencer ao mesmo órgão.",
+          "body": "organizar por data de consulta e deslocar os documentos a cada retirada, mantendo só a capa.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "adotar critérios padronizados de classificação, identificação e controle de acesso ou retirada.",
+          "body": "padronizar classificação e identificação, controlando acesso e retirada conforme a política.",
           "is_correct": true
         },
         {
           "position": 3,
           "label": "C",
-          "body": "guardar os documentos sem classificação para evitar alterar a ordem de chegada.",
+          "body": "separar por solicitante, com classificação definida a cada pedido de consulta recebido.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "misturar documentos correntes e permanentes em uma única sequência sem índice.",
+          "body": "manter a identificação externa e registrar retiradas somente quando houver atraso na devolução.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "renomear arquivos digitais livremente a cada consulta, conforme preferência do usuário.",
+          "body": "renomear os arquivos a cada consulta, preservando apenas o nome informado pelo solicitante.",
           "is_correct": false
         }
       ],
@@ -276,7 +276,7 @@
         "Parnamirim 2025 — assertivas aplicadas",
         "Tuparetama/PE 2024 — blocos de julgamento"
       ],
-      "statement": "Analise as práticas de controle de processos:\nI. Registrar data de entrada e setor responsável ajuda a acompanhar prazo e localização.\nII. Uma demanda vencida deve permanecer sem registro de ocorrência para não alterar os indicadores do setor.\nIII. Mudanças de responsável ou de destino devem ser registradas quando o sistema de controle exigir rastreabilidade.\nAssinale a alternativa correta.",
+      "statement": "Um processo entrou na unidade A, foi transferido à unidade B e passou do prazo. O controle precisa permitir reconstruir esse percurso. Analise: I. Datas e responsáveis de cada movimentação permitem acompanhar localização e duração. II. Substituir todos os eventos anteriores pelo último destino preserva, por si só, o percurso completo. III. O prazo vencido deve constar do acompanhamento, sem ser registrado como conclusão apenas para encerrar a pendência. Assinale a alternativa correta.",
       "options": [
         {
           "position": 1,
@@ -309,7 +309,7 @@
           "is_correct": true
         }
       ],
-      "explanation": "I e III são práticas compatíveis com rastreabilidade. O vencimento não deve ser ocultado; deve ser tratado e registrado segundo o fluxo do órgão."
+      "explanation": "I e III são verdadeiras. O destino atual não substitui a sequência histórica de movimentações: apagar os eventos anteriores perde a possibilidade de reconstruir o percurso, tornando II falsa. Vencimento e conclusão são situações distintas e devem continuar distinguíveis."
     },
     {
       "id": "AUX-CAL-CP-007",
@@ -330,31 +330,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "informar objetivamente que a solicitação aguarda decisão e indicar o canal ou prazo de acompanhamento, quando houver.",
+          "body": "informar que aguarda decisão e indicar o canal ou prazo de acompanhamento, se existente.",
           "is_correct": true
         },
         {
           "position": 2,
           "label": "B",
-          "body": "aguardar a decisão definitiva sem responder, mesmo que o fluxo institucional preveja retorno intermediário.",
+          "body": "confirmar o recebimento e prometer deferimento com base na expectativa de decisão da chefia.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "responder com abreviações pessoais e linguagem informal, pois o e-mail não integra a comunicação institucional.",
+          "body": "responder com prazo escolhido pelo atendente, embora o fluxo não preveja esse compromisso.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "informar que o pedido foi aprovado para encerrar a cobrança, ainda que a chefia não tenha decidido.",
+          "body": "informar a decisão habitual em casos semelhantes como se fosse o resultado do pedido atual.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "encaminhar documentos internos restritos para demonstrar ao solicitante que o setor já iniciou a análise.",
+          "body": "enviar a minuta interna restrita como comprovação de que a decisão já está em preparação.",
           "is_correct": false
         }
       ],
@@ -380,31 +380,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "confirmar horário, participantes, pauta e recursos necessários, comunicando alterações em tempo hábil.",
+          "body": "confirmar horário, pauta, participantes e recursos, comunicando eventuais alterações.",
           "is_correct": true
         },
         {
           "position": 2,
           "label": "B",
-          "body": "omitir a duração prevista para evitar que os participantes se preparem.",
+          "body": "confirmar os participantes e definir horário e local apenas quando todos chegarem ao órgão.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "alterar o local minutos antes sem comunicar os convidados.",
+          "body": "reservar a sala e dispensar a conferência de recursos porque o espaço foi usado anteriormente.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "iniciar a reunião sem pauta para que os assuntos surjam espontaneamente.",
+          "body": "enviar somente o horário, deixando a pauta para ser definida individualmente pelos convidados.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "marcar dois compromissos para o mesmo responsável no mesmo horário e decidir depois qual manter.",
+          "body": "manter convites com locais diferentes e explicar a mudança no início do encontro.",
           "is_correct": false
         }
       ],
@@ -431,31 +431,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "registrar somente as entradas, pois as saídas podem ser deduzidas no fim do mês.",
+          "body": "registrar entradas no dia da compra e calcular todas as saídas por estimativa mensal.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "usar valores estimados quando não houver comprovante, sem sinalizar a estimativa.",
+          "body": "atualizar o saldo sem registrar a origem das alterações, desde que a quantidade final coincida.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "registrar as movimentações de forma tempestiva e conferir periodicamente o saldo registrado com a situação observada.",
+          "body": "registrar movimentações prontamente e confrontar periodicamente o saldo com a contagem.",
           "is_correct": true
         },
         {
           "position": 4,
           "label": "D",
-          "body": "apagar os registros antigos sempre que o saldo mudar.",
+          "body": "conferir o estoque físico no fechamento e substituir o saldo sem identificar as divergências.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "permitir que qualquer pessoa altere fórmulas e cabeçalhos sem regra de acesso.",
+          "body": "manter a planilha anterior e registrar novas movimentações só quando houver falta de material.",
           "is_correct": false
         }
       ],
@@ -477,40 +477,40 @@
         "Craíbas/AL 2025 — planejamento e controle de rotinas",
         "Garanhuns 2025 — situação administrativa com decisão aplicada"
       ],
-      "statement": "No início do expediente, o setor possui cinco demandas com prazos e impactos diferentes. Duas vencem no mesmo dia, mas uma delas depende de informação de outro setor. Qual conduta é administrativamente mais adequada?",
+      "statement": "Restam duas horas de expediente. Duas demandas vencem hoje e exigem 30 minutos de trabalho cada. A depende de informação externa, com previsão de chegar em uma hora; B está pronta para execução. Qual plano aproveita o período disponível sem tratar a previsão como garantia?",
       "options": [
         {
           "position": 1,
           "label": "A",
-          "body": "interromper todas as demais atividades do setor até que a informação externa necessária seja recebida.",
+          "body": "esperar o retorno externo sem iniciar B e só depois avaliar se resta tempo para ambas.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "deixar a demanda dependente sem qualquer ação até que o outro setor se manifeste espontaneamente.",
+          "body": "concluir B e deixar de acompanhar A, pois a informação externa foi prevista para chegar.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "seguir apenas a ordem de chegada, sem considerar prazo, impacto ou dependências entre as demandas.",
+          "body": "iniciar A com dados provisórios e solicitar confirmação somente após marcar sua conclusão.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "mapear prazos e dependências, solicitar a informação externa necessária e avançar nas demais demandas acompanhando a pendência.",
+          "body": "confirmar a solicitação externa, executar B enquanto aguarda e acompanhar o retorno para A.",
           "is_correct": true
         },
         {
           "position": 5,
           "label": "E",
-          "body": "marcar a demanda dependente como concluída e retomar o assunto somente se houver nova cobrança do interessado.",
+          "body": "reservar as duas horas exclusivamente para A e adiar B apesar de ela já estar executável.",
           "is_correct": false
         }
       ],
-      "explanation": "Controle de demandas exige considerar prazo, impacto e dependências. Acionar o responsável pela informação e continuar as atividades independentes reduz risco de atraso sem mascarar o status real."
+      "explanation": "Executar B durante a espera usa o período em que A está bloqueada e preserva tempo para A se a previsão se confirmar. É necessário acompanhar a dependência externa; a previsão não garante o retorno nem autoriza concluir com dados provisórios. Se houver risco de atraso, ele deve ser comunicado pelo fluxo."
     },
     {
       "id": "AUX-CAL-CP-011",
@@ -531,31 +531,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "converter o documento em imagem antes de conferir a legibilidade.",
+          "body": "converter o arquivo para PDF e enviar sem conferir se as diferenças de layout persistem.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "padronizar títulos, margens e espaçamentos segundo o modelo institucional, preservando o conteúdo.",
+          "body": "aplicar o modelo institucional a títulos, margens e espaçamentos, preservando o conteúdo.",
           "is_correct": true
         },
         {
           "position": 3,
           "label": "C",
-          "body": "remover cabeçalhos e identificação do órgão para simplificar o arquivo.",
+          "body": "copiar a formatação de um documento antigo sem confirmar se o modelo continua vigente.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "aplicar fontes aleatórias para destacar cada parágrafo.",
+          "body": "uniformizar apenas a primeira página e manter as demais para não alterar a distribuição do texto.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "substituir trechos do texto por abreviações pessoais para reduzir o número de páginas.",
+          "body": "reduzir a fonte até caber em menos páginas, deixando de conferir o padrão de legibilidade.",
           "is_correct": false
         }
       ],
@@ -581,31 +581,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "aguardar contato informal do outro setor para evitar registro.",
+          "body": "enviar o pedido por canal pessoal, utilizando assunto genérico e sem identificação da unidade.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "usar o instrumento institucional de comunicação interna, com assunto e pedido objetivo.",
+          "body": "usar o modelo institucional de comunicação interna, identificando assunto e pedido.",
           "is_correct": true
         },
         {
           "position": 3,
           "label": "C",
-          "body": "preencher um requerimento como se a solicitação fosse feita por usuário externo.",
+          "body": "preencher o modelo destinado ao cidadão externo, omitindo a unidade que solicita os dados.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "enviar mensagem por conta pessoal sem identificação do processo.",
+          "body": "emitir declaração de recebimento dos dados antes de formalizar a solicitação ao outro setor.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "emitir uma declaração em nome do destinatário.",
+          "body": "usar o modelo institucional, mas substituir o pedido por breve menção ao levantamento.",
           "is_correct": false
         }
       ],
@@ -631,31 +631,31 @@
         {
           "position": 1,
           "label": "A",
-          "body": "manter obrigatoriamente o dado antigo porque sistemas nunca contêm erro.",
+          "body": "preservar o cadastro antigo como referência única, sem confrontá-lo com o documento apresentado.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "apagar todo o histórico do cadastro antes de inserir o novo dado.",
+          "body": "corrigir o valor e remover os registros anteriores para que a divergência deixe de aparecer.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "conferir o documento e seguir o procedimento autorizado de correção, mantendo a rastreabilidade.",
+          "body": "conferir o documento e usar o procedimento autorizado de correção, mantendo o histórico.",
           "is_correct": true
         },
         {
           "position": 4,
           "label": "D",
-          "body": "alterar o registro para qualquer valor que permita concluir o atendimento.",
+          "body": "registrar o valor mais frequente em outros cadastros para resolver a diferença durante o atendimento.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "criar um segundo cadastro para o mesmo usuário sem verificar duplicidade.",
+          "body": "abrir outro cadastro para receber o dado novo, sem antes consultar a regra sobre duplicidade.",
           "is_correct": false
         }
       ],
@@ -677,40 +677,40 @@
         "Craíbas/AL 2025 — relatório e controle de rotinas",
         "Parnamirim 2025 — situação administrativa aplicada"
       ],
-      "statement": "Um setor recebe solicitações por diferentes canais e precisa apresentar à chefia um levantamento semanal. Qual conjunto de práticas produz informação mais confiável?",
+      "statement": "Na semana, 12 mensagens de três canais se referem a nove solicitações, identificadas por IDs únicos. Mensagens repetidas com o mesmo ID não criam nova solicitação. No fechamento, seis IDs estão concluídos e três pendentes. Qual consolidação respeita a regra e preserva a possibilidade de conferir os dados?",
       "options": [
         {
           "position": 1,
           "label": "A",
-          "body": "preencher o relatório por estimativa quando o setor estiver com grande volume de trabalho.",
+          "body": "relatar 12 solicitações e nove IDs, tratando as três repetições como novos pedidos recebidos.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "somar todas as mensagens recebidas, ainda que sejam duplicadas, para demonstrar maior volume.",
+          "body": "relatar nove solicitações concluídas, distribuindo as três pendentes pelos canais de origem.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "registrar somente pedidos recebidos por e-mail, pois os demais canais não precisam de controle.",
+          "body": "relatar seis solicitações recebidas e separar as pendentes do universo consolidado da semana.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "contar apenas as solicitações concluídas e ignorar as pendentes.",
+          "body": "relatar 12 recebidas e três pendentes, usando a quantidade de mensagens como total de pedidos.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "registrar identificador, origem, data, situação e encaminhamento; tratar duplicidades por regra definida e consolidar os dados.",
+          "body": "relatar nove solicitações, seis concluídas e três pendentes, mantendo vínculos com os registros.",
           "is_correct": true
         }
       ],
-      "explanation": "Um levantamento confiável depende de registros estruturados e critérios consistentes. Duplicidades, pendências e canais distintos precisam ser tratados de modo rastreável."
+      "explanation": "O total de solicitações é nove, não 12: a regra distingue mensagens de pedidos por ID. As situações de fechamento somam seis mais três, sem apagar as pendências. Preservar os registros vinculados permite conferir a consolidação e a origem das repetições."
     },
     {
       "id": "AUX-CAL-CP-015",
@@ -727,40 +727,40 @@
       "inspiration_refs": [
         "Craíbas/AL 2025 — relatório administrativo e controle de atividades"
       ],
-      "statement": "Um relatório mensal mostra 120 solicitações recebidas, 100 concluídas e 20 ainda em andamento na data de fechamento. Qual apresentação preserva melhor a informação?",
+      "statement": "O relatório trata do mesmo lote de 120 solicitações recebidas. No fechamento, as situações são exclusivas e abrangem todo o lote: 100 concluídas e 20 em andamento. Qual apresentação preserva essa informação?",
       "options": [
         {
           "position": 1,
           "label": "A",
-          "body": "omitir o total recebido e apresentar somente o percentual de conclusão, sem base de cálculo.",
+          "body": "apresentar 100 recebidas e 20 em andamento, sem esclarecer que as 100 são somente as concluídas.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "informar apenas as 100 concluídas e declarar que o setor recebeu 100 solicitações.",
+          "body": "apresentar 120 concluídas, incluindo as 20 em andamento no total para não deixar saldo pendente.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "informar 140 solicitações para somar recebidas e pendentes como grupos independentes.",
+          "body": "apresentar 140 recebidas, somando as 20 em andamento ao total de 120 que já as inclui.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "classificar as 20 em andamento como concluídas para fechar o relatório sem pendências.",
+          "body": "apresentar 120 recebidas e 100 concluídas, classificando o restante como fora do lote analisado.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "apresentar 120 recebidas, 100 concluídas e 20 em andamento, esclarecendo que as situações compõem o total recebido na data de fechamento.",
+          "body": "apresentar 120 recebidas, 100 concluídas e 20 em andamento, como situações do mesmo lote.",
           "is_correct": true
         }
       ],
-      "explanation": "A resposta correta reúne uma sequência coerente de atendimento: compreender a demanda, registrar/orientar adequadamente e encaminhar ao setor competente, mantendo clareza e rastreabilidade."
+      "explanation": "As duas situações compõem o mesmo universo: 100 + 20 = 120. Não se soma o subconjunto de 20 ao total recebido nem se o transforma em conclusão. A apresentação mantém o recorte e a data de fechamento; percentual, se usado, deve informar sua base."
     }
   ]
 }

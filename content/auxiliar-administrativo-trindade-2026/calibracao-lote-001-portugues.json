@@ -122,40 +122,40 @@
         "Belo Jardim 2023 — proposição curta com inversão lógica como distrator",
         "Garanhuns 2025 — alternativa conceitual"
       ],
-      "statement": "Considere a frase inicial: “O relatório apresentou divergências entre os valores registrados e os comprovantes anexados.” Qual continuação preserva melhor a coerência do período?",
+      "statement": "Considere: “O relatório apresentou divergências entre os valores registrados e os comprovantes anexados.” O texto deve continuar com uma providência destinada a apurar essas divergências antes da validação. Qual alternativa atende a essa finalidade e explicita a relação de causa?",
       "options": [
         {
           "position": 1,
           "label": "A",
-          "body": "Ainda assim, concluiu-se que não havia qualquer dado a verificar.",
+          "body": "Ainda assim, o setor validou o relatório antes de conferir os valores apontados como divergentes.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Por esse motivo, o setor refez a conferência antes de validar o relatório.",
+          "body": "Por esse motivo, o setor refez a conferência dos valores e comprovantes antes de validar o relatório.",
           "is_correct": true
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Logo, a divergência demonstrou que todos os valores eram necessariamente idênticos.",
+          "body": "Logo, o setor tomou a existência de divergências como prova suficiente de que os valores coincidiam.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Por isso, os comprovantes foram descartados antes de qualquer conferência.",
+          "body": "Por isso, o setor arquivou os comprovantes sem comparar seus valores com os lançados no relatório.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "Embora houvesse divergências, decidiu-se ignorar os documentos que permitiriam esclarecê-las.",
+          "body": "Embora houvesse divergências, o setor adiou sua apuração e validou o relatório com os dados existentes.",
           "is_correct": false
         }
       ],
-      "explanation": "A opção correta mantém a relação de causa expressa no trecho e preserva o sentido global. Os distratores introduzem conclusões não autorizadas ou contradizem informações explícitas."
+      "explanation": "“Por esse motivo” apresenta a divergência como causa da nova conferência, que ocorre antes da validação e permite apurá-la. As outras continuações não atendem à finalidade expressamente pedida. Uma decisão inadequada pode ser narrada em texto coerente; aqui o critério não é considerar toda má decisão um erro de coerência."
     },
     {
       "id": "AUX-CAL-POR-004",
@@ -232,29 +232,29 @@
         {
           "position": 2,
           "label": "B",
-          "body": "É necessário a autorização e os documentos originais para concluir o cadastro.",
+          "body": "Seguem anexas as cópias solicitadas, e as servidoras permaneceram meias preocupadas com o prazo.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Foram encaminhado ao arquivo as declarações e os formulários preenchidos.",
+          "body": "Seguem anexos as cópias solicitadas, e as servidoras permaneceram meio preocupadas com o prazo.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "As servidoras permaneceram meia preocupadas com o prazo.",
+          "body": "Seguem anexas as cópias solicitadas, e as servidoras permaneceram meia preocupadas com o prazo.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "Seguem anexo as cópias solicitadas pelo setor.",
+          "body": "Seguem anexo as cópias solicitadas, e as servidoras permaneceram meios preocupadas com o prazo.",
           "is_correct": false
         }
       ],
-      "explanation": "Em D, “anexas” concorda com “cópias”, e “meio”, com valor de advérbio, permanece invariável em “meio preocupadas”. As demais apresentam desvio de concordância."
+      "explanation": "“Anexas” concorda com o substantivo feminino plural “cópias”; “meio”, advérbio que modifica “preocupadas”, é invariável. As formas “meia”, “meias” e “meios” flexionam indevidamente esse advérbio; “anexos” erra o gênero, e “anexo” erra o número nessa construção."
     },
     {
       "id": "AUX-CAL-POR-006",
@@ -470,7 +470,7 @@
         "Parnamirim 2025 — sequência V/F apresentada como alternativa",
         "Belo Jardim 2023 — julgamento de proposições"
       ],
-      "statement": "Leia: “O setor implantou um formulário eletrônico para reduzir erros de preenchimento. No primeiro mês, as devoluções diminuíram, mas ainda ocorreram falhas em campos obrigatórios.” Julgue as proposições.\n(__) A implantação eliminou completamente os erros de preenchimento.\n(__) Houve redução das devoluções no primeiro mês.\n(__) O texto admite que persistiram falhas após a implantação.\nAssinale a sequência correta.",
+      "statement": "Leia: “O setor implantou um formulário eletrônico para reduzir erros de preenchimento. No primeiro mês, as devoluções diminuíram, mas ainda ocorreram falhas em campos obrigatórios.” Julgue as proposições.\n(__) A redução das devoluções demonstra que todos os erros de preenchimento foram eliminados.\n(__) O texto permite afirmar que houve menos devoluções, sem equiparar essa redução à ausência de falhas.\n(__) O texto informa a finalidade do formulário e um resultado posterior, mas não prova que o formulário tenha sido a única causa da redução.\nAssinale a sequência correta.",
       "options": [
         {
           "position": 1,
@@ -503,7 +503,7 @@
           "is_correct": true
         }
       ],
-      "explanation": "A primeira proposição é falsa, pois ainda ocorreram falhas. A segunda e a terceira reproduzem informações expressas no trecho."
+      "explanation": "A sequência é F, V, V. A persistência de falhas impede concluir que todos os erros desapareceram. A redução de devoluções é explícita, mas não equivale à eliminação de erros. “Para reduzir” indica finalidade; o resultado posterior não demonstra, por si só, causalidade exclusiva."
     }
   ]
 }

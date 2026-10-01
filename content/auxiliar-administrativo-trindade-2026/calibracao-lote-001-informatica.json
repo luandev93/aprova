@@ -77,42 +77,43 @@
       "inspiration_refs": [
         "Parnamirim 2025 — recurso do Word aplicado à revisão de documento"
       ],
-      "statement": "Dois servidores revisam uma minuta no Word. Eles querem que inserções e exclusões feitas no texto fiquem identificáveis e, em pontos específicos, desejam acrescentar justificativas sem incorporá-las ao corpo do documento. Qual combinação atende às duas necessidades?",
+      "statement": "Dois servidores revisam uma minuta no Word. Querem marcar automaticamente as inserções e exclusões enquanto editam e acrescentar justificativas ligadas a trechos, sem incorporá-las ao corpo do documento. Qual combinação atende às duas necessidades?",
       "options": [
         {
           "position": 1,
           "label": "A",
-          "body": "Controlar Alterações para rastrear edições e Comentários para registrar justificativas.",
+          "body": "Controlar Alterações para marcar edições e Comentários para registrar justificativas.",
           "is_correct": true
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Contagem de Palavras para rastrear edições e Cabeçalho para registrar justificativas.",
+          "body": "Comparar documentos, sem arquivo de referência, e Notas de Rodapé para registrar justificativas.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Modo de Leitura para rastrear edições e Rodapé para registrar justificativas.",
+          "body": "Comentários para marcar automaticamente cada edição e Controlar Alterações para inserir justificativas.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Localizar e Substituir para registrar mudanças e Marca d’água para justificar trechos.",
+          "body": "Realce de texto, aplicado manualmente, e Notas de Rodapé incorporadas ao documento revisado.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "Mala Direta para registrar mudanças e Quebra de Página para justificar trechos.",
+          "body": "Controlar Alterações para marcar edições e texto entre parênteses no corpo para justificar trechos.",
           "is_correct": false
         }
       ],
       "explanation": "O Controle de Alterações registra edições feitas no documento; Comentários permitem acrescentar observações associadas a trechos sem inserir a justificativa no corpo do texto.",
       "source_basis": [
-        "https://support.microsoft.com/pt-br/word/add-or-view-comments-in-a-document"
+        "https://support.microsoft.com/pt-br/word/training/track-changes-in-word",
+        "https://support.microsoft.com/pt-br/word/insert-delete-or-change-a-comment"
       ]
     },
     {
@@ -129,40 +130,40 @@
       "inspiration_refs": [
         "Parnamirim 2025 — assertivas sobre classificação no Excel"
       ],
-      "statement": "Uma planilha contém as colunas Setor, Número do Protocolo e Data de Entrada. O usuário precisa agrupar os registros por Setor e, dentro de cada setor, ordenar as datas da mais antiga para a mais recente. Qual procedimento é adequado no Excel?",
+      "statement": "Uma tabela do Excel contém Setor, Número do Protocolo e Data de Entrada, com datas válidas. É preciso agrupar por Setor e, dentro de cada setor, ordenar da data mais antiga à mais recente, mantendo os dados de cada registro na mesma linha. Qual procedimento atende ao pedido?",
       "options": [
         {
           "position": 1,
           "label": "A",
-          "body": "Aplicar apenas um filtro de texto na coluna Setor, pois filtros definem automaticamente a ordem das demais colunas.",
+          "body": "Classificar toda a tabela somente por Data de Entrada, da mais antiga à mais recente, sem nível por Setor.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "Congelar a primeira linha e ordenar somente a coluna Número do Protocolo.",
+          "body": "Classificar toda a tabela por Setor e, no segundo nível, pelo Número do Protocolo em ordem crescente.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "Converter os dados em gráfico, pois o gráfico reorganiza permanentemente as linhas da tabela.",
+          "body": "Classificar isoladamente a coluna Data de Entrada, sem incluir as demais colunas no intervalo ordenado.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "Usar a classificação personalizada, definindo Setor como primeiro nível e Data de Entrada como segundo nível.",
+          "body": "Classificar toda a tabela por Setor e, no segundo nível, por Data de Entrada, da mais antiga à mais recente.",
           "is_correct": true
         },
         {
           "position": 5,
           "label": "E",
-          "body": "Ocultar a coluna Data de Entrada e aplicar classificação alfabética ao Número do Protocolo.",
+          "body": "Classificar toda a tabela primeiro por Data de Entrada e depois por Setor, usando ambos como níveis.",
           "is_correct": false
         }
       ],
-      "explanation": "A classificação personalizada permite ordenar um intervalo ou tabela por mais de uma coluna, em níveis sucessivos; nesse caso, primeiro Setor e depois Data de Entrada.",
+      "explanation": "A classificação deve abranger os registros completos, com Setor como primeiro nível e Data de Entrada crescente como segundo. Inverter a prioridade não garante agrupamento por setor; ordenar apenas a coluna de datas desfaz a correspondência com os protocolos.",
       "source_basis": [
         "https://support.microsoft.com/pt-br/excel/sort-data-in-a-range-or-table-in-excel"
       ]
@@ -214,7 +215,10 @@
           "is_correct": false
         }
       ],
-      "explanation": "Em uma cadeia incremental, cada incremental guarda mudanças desde o backup anterior. Para reconstruir o estado de terça-feira, é necessário o backup completo de base e todos os incrementais posteriores da cadeia."
+      "explanation": "Em uma cadeia incremental, cada incremental guarda mudanças desde o backup anterior. Para reconstruir o estado de terça-feira, é necessário o backup completo de base e todos os incrementais posteriores da cadeia.",
+      "source_basis": [
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-209.pdf"
+      ]
     },
     {
       "id": "AUX-CAL-INF-005",
@@ -236,35 +240,38 @@
         {
           "position": 1,
           "label": "A",
-          "body": "não informar credenciais, verificar o endereço por canal oficial e comunicar a tentativa suspeita.",
+          "body": "não informar credenciais, verificar a solicitação por canal oficial conhecido e comunicar a suspeita.",
           "is_correct": true
         },
         {
           "position": 2,
           "label": "B",
-          "body": "desativar temporariamente o antivírus para evitar bloqueio do formulário.",
+          "body": "conferir se há HTTPS e informar credenciais se o cadeado aparecer, tomando isso como prova da origem.",
           "is_correct": false
         },
         {
           "position": 3,
           "label": "C",
-          "body": "acessar o link e alterar a senha apenas se a página exibir o logotipo do órgão.",
+          "body": "responder ao remetente pedindo confirmação e acessar o formulário caso ele confirme o recadastramento.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "digitar uma senha antiga para confirmar se o site reconhece a conta.",
+          "body": "digitar uma senha antiga na página indicada e usar a resposta obtida para avaliar se o portal é legítimo.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "encaminhar a mensagem a todos os colegas para que testem se o link funciona.",
+          "body": "encaminhar o link aos colegas sem aviso de suspeita e aguardar que alguém confirme o funcionamento.",
           "is_correct": false
         }
       ],
-      "explanation": "A mensagem apresenta sinais típicos de phishing. Credenciais não devem ser inseridas em link suspeito; a verificação deve ocorrer por canal oficial e o evento deve ser reportado."
+      "explanation": "A mensagem apresenta sinais típicos de phishing. Credenciais não devem ser inseridas em link suspeito; a verificação deve ocorrer por canal oficial e o evento deve ser reportado.",
+      "source_basis": [
+        "https://www.cisa.gov/sites/default/files/2024-02/Update%20to%20Phishing%20General%20Security%20Postcard_01.01.2024.pdf"
+      ]
     },
     {
       "id": "AUX-CAL-INF-006",
@@ -281,7 +288,7 @@
       "inspiration_refs": [
         "Parnamirim 2025 — conceito objetivo aplicado ao ambiente de trabalho"
       ],
-      "statement": "Sobre armazenamento em nuvem e cópia de segurança, analise:\nI. Sincronização e backup podem ter finalidades relacionadas, mas não são conceitos necessariamente idênticos.\nII. O OneDrive permite configurar backup de pastas importantes do Windows, como Área de Trabalho e Documentos.\nIII. Manter uma única cópia de um arquivo em um único local elimina a necessidade de política de backup.\nAssinale a alternativa correta.",
+      "statement": "Sobre armazenamento em nuvem e cópia de segurança, analise:\nI. Sincronização e backup podem ter finalidades relacionadas, mas não são conceitos necessariamente idênticos.\nII. O OneDrive permite configurar backup de pastas importantes do Windows, como Área de Trabalho e Documentos.\nIII. Com a sincronização ativa e concluída, excluir um arquivo da pasta sincronizada no computador não afeta sua presença na pasta correspondente do OneDrive na nuvem.\nAssinale a alternativa correta.",
       "options": [
         {
           "position": 1,
@@ -314,9 +321,10 @@
           "is_correct": true
         }
       ],
-      "explanation": "I e II estão corretas. A Microsoft disponibiliza backup de pastas conhecidas pelo OneDrive. Uma única cópia, mesmo armazenada na nuvem, não substitui por si só uma política de continuidade e recuperação.",
+      "explanation": "I e II são verdadeiras. O OneDrive oferece backup de pastas conhecidas, mas a sincronização também propaga exclusões entre os locais sincronizados, tornando III falsa. Recursos de lixeira ou histórico podem permitir recuperação, conforme as condições do serviço; não significam que a exclusão deixe de se propagar.",
       "source_basis": [
-        "https://support.microsoft.com/pt-BR/onedrive/back-up-your-folders-with-onedrive"
+        "https://support.microsoft.com/pt-br/onedrive/back-up-your-folders-with-onedrive",
+        "https://support.microsoft.com/pt-BR/onedrive/sync-your-computer-s-files-and-folders-with-onedrive"
       ]
     },
     {
@@ -417,7 +425,10 @@
           "is_correct": true
         }
       ],
-      "explanation": "O campo Cco/Bcc envia cópia oculta e evita expor a lista de destinatários entre si."
+      "explanation": "O campo Cco/Bcc envia cópia oculta e evita expor a lista de destinatários entre si.",
+      "source_basis": [
+        "https://support.microsoft.com/pt-br/outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows"
+      ]
     },
     {
       "id": "AUX-CAL-INF-009",
@@ -433,40 +444,43 @@
       "inspiration_refs": [
         "Parnamirim 2025 — conceito de segurança em cenário curto"
       ],
-      "statement": "Após abrir um anexo malicioso, os arquivos de uma estação foram criptografados e apareceu uma mensagem exigindo pagamento para liberá-los. Esse comportamento é característico de:",
+      "statement": "Após abrir um anexo malicioso, os arquivos de uma estação foram criptografados e apareceu uma exigência de pagamento para liberá-los. Considerando o mecanismo de extorsão descrito, e não o meio de entrada do programa, a classificação mais específica é:",
       "options": [
         {
           "position": 1,
           "label": "A",
-          "body": "adware, voltado principalmente à exibição de publicidade no sistema.",
+          "body": "adware, cuja característica central é exibir publicidade indesejada durante o uso do sistema.",
           "is_correct": false
         },
         {
           "position": 2,
           "label": "B",
-          "body": "ransomware, malware que pode bloquear ou criptografar dados para exigir resgate.",
+          "body": "ransomware, cuja característica inclui bloquear ou criptografar dados para exigir um resgate.",
           "is_correct": true
         },
         {
           "position": 3,
           "label": "C",
-          "body": "driver de dispositivo, responsável por intermediar o sistema e um componente de hardware.",
+          "body": "spyware, cuja característica central é coletar informações do usuário de forma clandestina.",
           "is_correct": false
         },
         {
           "position": 4,
           "label": "D",
-          "body": "cookie de sessão, usado por sites para manter informações temporárias de navegação.",
+          "body": "worm, cuja característica central é se replicar e se disseminar sem depender de arquivo hospedeiro.",
           "is_correct": false
         },
         {
           "position": 5,
           "label": "E",
-          "body": "compactador de arquivos, destinado a reduzir ou organizar o tamanho de dados.",
+          "body": "keylogger, cuja característica central é registrar teclas digitadas para obter informações.",
           "is_correct": false
         }
       ],
-      "explanation": "Ransomware é malware que pode bloquear ou criptografar dados e exigir pagamento como condição para suposta recuperação."
+      "explanation": "A criptografia acompanhada de exigência de resgate caracteriza ransomware. A questão identifica o mecanismo de extorsão; um malware pode acumular funções e usar diferentes meios de entrada, por isso não se afirma que essas classificações sejam sempre mutuamente exclusivas.",
+      "source_basis": [
+        "https://www.cisa.gov/stopransomware/ransomware-guide"
+      ]
     },
     {
       "id": "AUX-CAL-INF-010",
