@@ -33,36 +33,36 @@
         "options": [
           {
             "position": 1,
-            "body": "o atendimento presencial foi encerrado.",
+            "body": "a manutenção do balcão impediu a adoção de recebimento por meio digital.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "a digitalização ampliou o canal de recebimento sem eliminar o apoio presencial.",
+            "body": "o recebimento digital foi acrescentado, preservando o apoio no balcão.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "o balcão passou a atender apenas servidores.",
+            "body": "a redução das filas decorreu do encerramento da recepção de requerimentos.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "todos os usuários passaram a usar exclusivamente o meio digital.",
+            "body": "o balcão passou a ser a única via disponível para entregar requerimentos.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "o meio digital aumentou as filas.",
+            "body": "o meio digital ficou restrito a usuários que já dispensavam qualquer apoio.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O trecho destaca a ampliação dos canais: houve redução de filas com o meio digital, mas o atendimento presencial foi preservado.",
+        "explanation": "O núcleo é a ampliação de canais acompanhada da preservação do apoio presencial. O texto relaciona o meio digital à redução das filas, mas não informa exclusividade, restrição a um grupo ou encerramento do balcão.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -79,36 +79,36 @@
         "options": [
           {
             "position": 1,
-            "body": "o relatório não permite qualquer relação entre o aviso e o resultado observado.",
+            "body": "a queda permite tratar a falta de assinatura como um erro já eliminado.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "o aviso eliminou todos os erros de preenchimento.",
+            "body": "o aviso demonstrou reduzir todos os tipos de devolução de documentos.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "as devoluções aumentaram depois da mudança.",
+            "body": "a redução permite dispensar a assinatura nos requerimentos seguintes.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "o formulário deixou de exigir assinatura.",
+            "body": "o aviso foi adotado em resposta a um aumento posterior das devoluções.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "o aviso pode ter contribuído para reduzir devoluções relacionadas à falta de assinatura.",
+            "body": "o aviso pode ter contribuído para a queda específica, sem comprovar causa única.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "A redução ocorreu após a inclusão do aviso, o que permite inferir contribuição provável, sem afirmar causalidade absoluta ou eliminação total dos erros.",
+        "explanation": "A sequência registrada permite formular a hipótese de contribuição do aviso para a queda das devoluções por assinatura. Ela não demonstra causalidade exclusiva, eliminação do erro ou redução de outras causas. O conteúdo do relatório também não dispensa a exigência de assinatura.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -171,36 +171,36 @@
         "options": [
           {
             "position": 1,
-            "body": "Quarta-feira teve o maior volume dos três dias.",
+            "body": "A quarta-feira teve pelo menos 80 solicitações, acompanhando a segunda.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "Na quarta-feira, foram recebidas exatamente 70 solicitações.",
+            "body": "A quarta-feira teve 70 solicitações, valor médio dos dois dias anteriores.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "Não é possível afirmar que quarta-feira superou terça-feira.",
+            "body": "A diferença entre quarta e terça foi igual à diferença entre segunda e quarta.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "A soma de terça e quarta foi menor que 100.",
+            "body": "A soma das solicitações de terça e quarta ficou entre 100 e 120.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "Na quarta-feira, o setor recebeu entre 61 e 79 solicitações, se os números forem inteiros.",
+            "body": "A quarta-feira teve de 61 a 79 solicitações, por se tratar de contagem inteira.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "Se a quantidade é inteira e ficou acima de 60 e abaixo de 80, ela necessariamente está entre 61 e 79. O valor exato não é informado.",
+        "explanation": "As comparações estritas impõem 60 < quantidade de quarta < 80; contagens inteiras vão de 61 a 79. Não se pode escolher a média 70 nem presumir intervalos iguais. A soma com as 60 de terça fica de 121 a 139, não entre 100 e 120.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -217,36 +217,36 @@
         "options": [
           {
             "position": 1,
-            "body": "a recomendação de arquivar o processo.",
+            "body": "a elaboração do manual antes de iniciar o protocolo.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "o manual.",
+            "body": "a formalização do protocolo após enviar os anexos.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "o envio do processo incompleto.",
+            "body": "a circulação do processo enquanto os anexos faltam.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "a conferência dos anexos antes do protocolo.",
+            "body": "a conferência dos anexos realizada antes do protocolo.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "o processo.",
+            "body": "a devolução do processo para completar os documentos.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O demonstrativo “Essa” retoma a ação mencionada imediatamente antes: conferir os anexos antes do protocolo.",
+        "explanation": "Essa etapa retoma a ação de conferir os anexos antes do protocolo. A frase anterior não determina elaboração do manual, circulação de processo incompleto ou devolução; introduzir essas ações modifica o referente.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -263,36 +263,36 @@
         "options": [
           {
             "position": 1,
-            "body": "informar mudança temporária no horário de atendimento.",
+            "body": "informar a alteração de horário na sexta-feira e seu motivo.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "convencer o público a não utilizar o serviço.",
+            "body": "solicitar aos usuários que executem a manutenção na unidade.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "avaliar a qualidade da manutenção elétrica.",
+            "body": "justificar o encerramento definitivo do atendimento presencial.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "descrever a rotina semanal completa do setor.",
+            "body": "avaliar os resultados da manutenção já realizada no setor.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "criticar a empresa responsável pela energia.",
+            "body": "estabelecer um novo horário permanente para toda a semana.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O trecho tem finalidade informativa: comunica uma alteração temporária no horário e apresenta seu motivo.",
+        "explanation": "O comunicado informa o encerramento às 16h naquela sexta-feira e a causa indicada. Não solicita execução da manutenção pelos usuários, avalia resultados concluídos ou anuncia mudança permanente da semana.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -309,36 +309,36 @@
         "options": [
           {
             "position": 1,
-            "body": "80% dos processos foram concluídos sem pendência.",
+            "body": "Quatro quintos dos processos analisados foram concluídos sem pendência.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "havia processos dependentes de manifestação de outro setor.",
+            "body": "Parte dos pendentes dependia de manifestação de outro setor.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "todos os 40 processos pendentes aguardavam exclusivamente documento do interessado.",
+            "body": "Os pendentes foram divididos em dois grupos de exatamente 20 processos.",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "havia processos dependentes de documento do interessado.",
+            "body": "Parte dos pendentes aguardava documento a ser apresentado pelo interessado.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "40 processos não foram concluídos sem pendência.",
+            "body": "Um quinto dos processos não integra o grupo concluído sem pendência.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O texto divide os 40 restantes em pelo menos dois grupos. Não permite afirmar que todos aguardavam exclusivamente documento do interessado.",
+        "explanation": "160 de 200 equivalem a quatro quintos; os 40 restantes correspondem a um quinto. O texto indica dois tipos de pendência, mas não informa o tamanho de cada grupo: repartir 20/20 seria acrescentar dado inexistente. A divisão não decorre da simples menção de duas categorias.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -355,36 +355,36 @@
         "options": [
           {
             "position": 1,
-            "body": "a consulta aos documentos digitais só ocorrerá após a eliminação de todos os físicos.",
+            "body": "a busca digital vira referência principal apenas ao terminar todos os lotes.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "a digitalização impede qualquer consulta durante o processo.",
+            "body": "cada lote digital assume prioridade antes de passar pela conferência.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "há uma transição em etapas, com conferência antes de priorizar a busca digital.",
+            "body": "a prioridade da busca muda por lote, depois da respectiva conferência.",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "o texto determina que documentos físicos e digitais nunca coexistam.",
+            "body": "a referência digital depende de interromper primeiro toda consulta física.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "o arquivo físico foi descartado antes da conferência.",
+            "body": "o arquivo físico permanece como referência principal mesmo após cada conferência.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O trecho descreve coexistência temporária e mudança gradual: consulta física durante a digitalização e prioridade digital após conferência de cada lote.",
+        "explanation": "A mudança ocorre depois da conferência de cada lote, não somente ao fim da digitalização integral. O arquivo físico continua consultável durante a transição. Transformar prioridade em exclusividade ou inverter conferência e priorização altera o procedimento descrito.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -401,36 +401,36 @@
         "options": [
           {
             "position": 1,
-            "body": "o sigilo de todos os procedimentos administrativos.",
+            "body": "o atendimento transfere ao usuário a definição das etapas do procedimento.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "a eliminação de etapas do procedimento.",
+            "body": "a orientação permite concluir que etapas foram dispensadas durante o atendimento.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "a redução do número de servidores.",
+            "body": "a explicação substitui a conferência de entendimento por uma exposição mais longa.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "a clareza e a verificação da compreensão na comunicação.",
+            "body": "o atendimento combina explicação cuidadosa e confirmação de entendimento.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a substituição do atendimento presencial por mensagens automáticas.",
+            "body": "a confirmação demonstra que o usuário já conhecia o procedimento antes da conversa.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O foco está em explicar com clareza e confirmar a compreensão do usuário; o texto não trata de redução de pessoal ou eliminação de etapas.",
+        "explanation": "Explicar com calma e confirmar a compreensão combinam exposição cuidadosa e verificação de entendimento. Não há evidência de etapas dispensadas, definição do procedimento pelo usuário ou conhecimento anterior dele. Uma confirmação posterior não informa o estado anterior.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -443,40 +443,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “O setor pretende reduzir o tempo médio de resposta sem diminuir a conferência dos documentos.” A partir dessa frase, é correto afirmar que o objetivo é:",
+        "statement": "Leia: “O setor pretende reduzir o tempo médio de resposta sem diminuir a conferência documental. Para isso, redistribuirá tarefas entre equipes; se a conferência apontar divergência, o pedido seguirá para complementação, mesmo quando a resposta estiver próxima do prazo.” Qual leitura preserva o objetivo e a ressalva?",
         "options": [
           {
             "position": 1,
-            "body": "ganhar agilidade preservando uma etapa de controle.",
+            "body": "A meta de agilidade mantém a conferência e admite complementação quando houver divergência.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "substituir todos os documentos por declarações verbais.",
+            "body": "A redução do tempo implica dispensar a complementação dos pedidos próximos do prazo.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "eliminar a conferência para acelerar o fluxo.",
+            "body": "A conferência só será mantida quando a redistribuição não reduzir a espera entre equipes.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "reduzir o número de solicitações recebidas.",
+            "body": "A meta de agilidade permite concluir que todo pedido terá resposta sem complementação.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "aumentar o tempo gasto em cada resposta.",
+            "body": "A redistribuição elimina o exame de divergências e transfere a conferência ao interessado.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O texto apresenta dois objetivos simultâneos: diminuir o tempo de resposta e preservar a conferência documental.",
+        "explanation": "O objetivo combina agilidade com preservação do controle. A regra de complementação continua aplicável quando há divergência, inclusive perto do prazo. Redistribuir espera não elimina conferência, garante ausência de pendência ou cria exceção para pedidos próximos do vencimento.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -493,36 +493,36 @@
         "options": [
           {
             "position": 1,
-            "body": "o excesso de participantes.",
+            "body": "a falta de conclusão de toda a pauta prevista para terça-feira.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "a ausência de espaço físico.",
+            "body": "a confirmação de participantes para a reunião de terça-feira.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "uma falha no sistema de e-mail.",
+            "body": "a realização de manutenção que impediu a conclusão da pauta.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "a falta de conclusão de dois relatórios.",
+            "body": "a falta de conclusão de dois relatórios previstos para a reunião.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a mudança definitiva do calendário.",
+            "body": "a decisão de transferir permanentemente as reuniões para terça-feira.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A causa aparece expressamente após “porque”: dois relatórios ainda não estavam concluídos.",
+        "explanation": "Porque introduz o motivo declarado: dois relatórios ainda não estavam concluídos. Não se informa que toda a pauta estivesse incompleta, que houvesse manutenção ou que a mudança fosse permanente.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -539,36 +539,36 @@
         "options": [
           {
             "position": 1,
-            "body": "O portal não recebe anexos.",
+            "body": "O telefone basta para formalizar pedidos com anexos, desde que também dê orientações.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O telefone atende orientações gerais, mas algumas demandas exigem outro canal.",
+            "body": "O telefone orienta; pedidos com assinatura ou anexos seguem o canal indicado no portal.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "Assinaturas são proibidas nos procedimentos do órgão.",
+            "body": "O portal é mencionado como canal obrigatório para qualquer orientação geral por telefone.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "Toda solicitação deve ser resolvida por telefone.",
+            "body": "O telefone admite formalização com assinatura, ficando os anexos para apresentação posterior.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "O atendimento telefônico foi substituído integralmente pelo portal.",
+            "body": "O portal indica o canal de orientação geral, ficando o telefone para os pedidos documentados.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O texto diferencia finalidades dos canais: telefone para orientações gerais e canal específico para solicitações que exigem assinatura ou anexos.",
+        "explanation": "O trecho diferencia orientação geral por telefone de solicitações com assinatura ou anexos, que devem seguir o canal indicado. Não afirma que esse canal seja necessariamente o próprio portal: ele pode apenas indicar o meio correto. As outras opções invertem finalidades ou dispensam o requisito.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -581,40 +581,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “A redução das pendências coincidiu com a adoção de uma lista de conferência. O relatório, porém, não avaliou outros fatores que também poderiam ter influenciado o resultado.” Qual conclusão é mais adequada?",
+        "statement": "Leia: “O relatório recomenda ampliar o atendimento digital nos bairros com acesso estável à internet. Onde a conexão é precária, propõe manter postos de apoio presencial. A proposta ainda será avaliada pela gestão.” Qual leitura distingue recomendação, condição e decisão?",
         "options": [
           {
             "position": 1,
-            "body": "A lista foi certamente a única causa da redução.",
+            "body": "A recomendação já determina a substituição dos postos presenciais em todos os bairros.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "A lista pode estar associada à redução, mas o texto não prova que foi a única causa.",
+            "body": "A proposta diferencia as condições locais e ainda depende de avaliação pela gestão.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "Não houve redução de pendências.",
+            "body": "A avaliação pendente impede reconhecer qualquer preferência por atendimento digital.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "O relatório comprova que fatores externos não tiveram influência.",
+            "body": "A ampliação digital foi aprovada para os bairros onde a conexão é mais precária.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "A redução ocorreu antes da adoção da lista.",
+            "body": "A manutenção de postos é a única medida proposta, independentemente da conexão.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O texto registra coincidência temporal e admite fatores não avaliados. A inferência prudente é de associação possível, não causalidade exclusiva.",
+        "explanation": "Há recomendação condicionada ao acesso estável, com apoio presencial onde a conexão é precária. Ainda não há decisão de implantação: a gestão avaliará a proposta. Reconhecer que a decisão está pendente não apaga o conteúdo da recomendação. O item foi reautorado para não repetir a inferência causal de outros itens.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -627,40 +627,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Leia: “O aviso foi publicado no site e afixado na recepção, de modo que usuários presenciais e remotos tivessem acesso à mesma informação.” A expressão “de modo que” introduz ideia de:",
+        "statement": "Leia: “O aviso foi publicado no site e afixado na recepção para que usuários presenciais e remotos tivessem acesso à mesma informação.” A locução “para que” introduz:",
         "options": [
           {
             "position": 1,
-            "body": "finalidade/resultado pretendido.",
+            "body": "a finalidade da divulgação feita nos dois canais.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "oposição.",
+            "body": "a causa que já havia produzido a divulgação.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "condição impossível.",
+            "body": "a condição que autoriza divulgar somente no site.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "causa anterior.",
+            "body": "a oposição à manutenção do aviso na recepção.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "comparação.",
+            "body": "a comparação entre o número de usuários de cada canal.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "No contexto, a publicação em dois canais foi feita com a finalidade de alcançar usuários presenciais e remotos.",
+        "explanation": "Para que introduz o objetivo de disponibilizar a mesma informação aos dois públicos. O trecho não comprova que todos efetivamente acessaram o aviso: finalidade expressa não equivale à constatação de um resultado universal.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -677,36 +677,36 @@
         "options": [
           {
             "position": 1,
-            "body": "a conferência dos campos obrigatórios deve ocorrer antes do encaminhamento.",
+            "body": "A conferência é requisito anterior ao encaminhamento dos documentos.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "apenas documentos incompletos são conferidos.",
+            "body": "O encaminhamento é requisito anterior à conferência dos documentos.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "todos os documentos são encaminhados sem conferência.",
+            "body": "A conferência é requisito apenas para os documentos devolvidos ao setor.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "a conferência ocorre depois do encaminhamento.",
+            "body": "O encaminhamento dispensa conferência quando os campos parecem completos.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a conferência é opcional.",
+            "body": "A conferência pode ser concluída durante o envio dos documentos ao destino.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A ordem é explícita: primeiro conferem-se os campos obrigatórios; depois o documento pode ser encaminhado.",
+        "explanation": "Nenhum documento será encaminhado antes da conferência estabelece precedência e requisito. Parecer completo não substitui a verificação, e o texto não limita a regra aos documentos devolvidos ou admite conferência simultânea ao envio.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -723,36 +723,36 @@
         "options": [
           {
             "position": 1,
-            "body": "O texto informa que o total geral necessariamente cresceu 25%.",
+            "body": "A participação do canal digital no total era de 25% antes do aumento.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "Houve crescimento no canal digital e ausência de variação informada no presencial.",
+            "body": "O digital cresceu 25%, mas a variação percentual do total não foi informada.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "O atendimento presencial caiu 25%.",
+            "body": "A estabilidade presencial significa que sua participação percentual ficou igual.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "Os dois canais cresceram exatamente 25%.",
+            "body": "O total cresceu 25%, pois o aumento ocorreu em um dos canais de recebimento.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "O canal digital permaneceu estável.",
+            "body": "O digital cresceu 25 pedidos, enquanto o presencial manteve seu volume anterior.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O único crescimento quantificado é no canal digital. O presencial permaneceu estável; o texto não permite concluir a variação exata do total geral.",
+        "explanation": "O trecho quantifica a variação relativa do canal digital, não seu volume absoluto ou participação inicial. Somar um canal estável ao digital altera a base de cálculo do percentual geral. Volume estável também não implica participação percentual estável no total.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -765,40 +765,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “A chefia pediu que os relatórios fossem enviados até quinta-feira. Os documentos recebidos depois desse prazo seriam analisados apenas no ciclo seguinte, salvo situação excepcional devidamente justificada.” Um relatório entregue na sexta-feira:",
+        "statement": "Leia: “Relatórios enviados até quinta-feira entram no ciclo atual. Os recebidos depois seguem para o ciclo seguinte, salvo situação excepcional justificada e autorizada pela chefia. A apresentação de justificativa, por si só, não assegura a autorização.” Um relatório recebido na sexta-feira, com justificativa ainda não apreciada:",
         "options": [
           {
             "position": 1,
-            "body": "será analisado antes de todos os demais.",
+            "body": "entra no ciclo atual, pois a justificativa torna a exceção automaticamente aplicável.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "em regra, seguirá para o ciclo seguinte, mas o texto admite exceção justificada.",
+            "body": "segue a regra do ciclo seguinte, podendo haver exceção se a chefia a autorizar.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "não poderá ser recebido pelo setor.",
+            "body": "entra no ciclo atual quando a justificativa é apresentada, mesmo sem autorização.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "será considerado automaticamente entregue no prazo.",
+            "body": "tem análise suspensa em definitivo, porque a recepção ocorreu depois de quinta-feira.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "será necessariamente descartado.",
+            "body": "dispensa autorização da chefia se o interessado indicar que considera o caso excepcional.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A regra é encaminhar ao ciclo seguinte; há, contudo, exceção expressa para situação excepcional devidamente justificada.",
+        "explanation": "A entrega na sexta-feira está fora da regra do ciclo atual. A exceção exige justificativa e autorização, não somente um dos requisitos. Enquanto não apreciada, a justificativa não assegura mudança de ciclo; tampouco há exclusão definitiva da análise.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -815,36 +815,36 @@
         "options": [
           {
             "position": 1,
-            "body": "o registro da movimentação.",
+            "body": "o registro da movimentação no sistema do setor.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "a conferência do número do processo.",
+            "body": "a conferência do número que identifica o processo.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "a assinatura da chefia.",
+            "body": "a confirmação de recebimento do processo no destino.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "o arquivamento definitivo.",
+            "body": "a atualização da situação após registrar a movimentação.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a digitalização dos anexos.",
+            "body": "a conferência do destino após concluir a movimentação.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A locução “antes de” estabelece explicitamente a ordem: conferência primeiro, registro depois.",
+        "explanation": "Antes de estabelece a ordem entre as duas ações: conferência do número do processo antes do registro. A conferência de destino, confirmação de recebimento e atualização posterior não aparecem como eventos do trecho.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -861,36 +861,36 @@
         "options": [
           {
             "position": 1,
-            "body": "a ajuda foi proibida após a simplificação.",
+            "body": "a orientação passou a ser destinada a todos os usuários após a simplificação.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "nenhum usuário precisou de ajuda.",
+            "body": "a simplificação deixou de existir quando foi solicitado apoio ao preenchimento.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "o formulário deixou de ser utilizado.",
+            "body": "a necessidade de ajuda foi a razão declarada para abandonar o novo formulário.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "a simplificação não eliminou totalmente a necessidade de orientação.",
+            "body": "a mudança simplificou o formulário, mas não dispensou ajuda para todos.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a simplificação tornou o formulário mais complexo para todos.",
+            "body": "o formulário anterior exigia menos orientação que o atual entre os mesmos usuários.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Apesar de” introduz contraste: houve simplificação, mas a necessidade de ajuda permaneceu para alguns usuários.",
+        "explanation": "O contraste mostra que a simplificação coexistiu com pedidos de ajuda de alguns usuários. Não há comparação quantitativa com o formulário anterior, abandono da mudança ou necessidade de apoio de todos. Alguns não pode ser ampliado para todo o público.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -907,36 +907,36 @@
         "options": [
           {
             "position": 1,
-            "body": "O total concluído ficou 20 abaixo da meta, e parte desse total veio do estoque anterior.",
+            "body": "Foram concluídas 480 solicitações, 20 abaixo da meta; 30 dessas conclusões eram do estoque anterior.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "As 480 conclusões referem-se exclusivamente a solicitações recebidas no próprio mês.",
+            "body": "Foram concluídas 510 solicitações, pois as 30 anteriores devem ser somadas às 480 registradas.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "A meta mensal foi superada em 10 solicitações.",
+            "body": "Foram concluídas 450 solicitações no total, pois as 30 anteriores não integram as conclusões do mês.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "Foram concluídas 500 solicitações do mês corrente.",
+            "body": "Foram concluídas 480 solicitações recebidas no mês, além das 30 referentes ao estoque anterior.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "O texto informa que apenas 450 solicitações foram concluídas no total.",
+            "body": "Foram concluídas 500 solicitações, das quais 20 permaneceram pendentes para o ciclo seguinte.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O total concluído foi 480, portanto 20 abaixo da meta de 500. Dessas 480, 30 eram do estoque anterior.",
+        "explanation": "O total 480 já inclui as 30 do estoque anterior, como indica das quais. A diferença para 500 é 20. Somar novamente 30 duplica um subconjunto; subtraí-lo e chamar 450 de total exclui conclusões efetivamente registradas. Concluídas no mês e recebidas no mês não são expressões equivalentes.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -999,36 +999,36 @@
         "options": [
           {
             "position": 1,
-            "body": "A exclusão do registro anterior.",
+            "body": "A devolução e a impressão de nova via, mantendo os campos obrigatórios como estavam.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O arquivamento definitivo do cadastro.",
+            "body": "A devolução e a validação pelo setor receptor, deixando a correção para momento posterior.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "A impressão de uma nova via, ainda que os dados permaneçam incompletos.",
+            "body": "A validação do cadastro incompleto, seguida da correção pelo setor que o recebeu.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "A troca do setor responsável.",
+            "body": "A correção dos campos opcionais, sem precisar completar os campos obrigatórios.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "A correção dos campos obrigatórios.",
+            "body": "A correção dos campos obrigatórios, que condiciona o avanço para validação.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "O texto condiciona o avanço para validação à correção dos campos obrigatórios.",
+        "explanation": "A validação depende da correção dos campos obrigatórios. Devolver ao setor de origem ou imprimir outra via não substitui a correção. O texto tampouco autoriza validar primeiro e corrigir depois ou trocar campos obrigatórios por opcionais.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1045,36 +1045,36 @@
         "options": [
           {
             "position": 1,
-            "body": "Redução do número de documentos produzidos.",
+            "body": "Digitalização integral dos documentos guardados em pastas emprestadas.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "Fim do arquivo físico no setor público.",
+            "body": "Aumento da produção documental após a adoção de etiquetas nas pastas.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "Rastreabilidade e agilidade no controle de pastas.",
+            "body": "Maior agilidade e rastreabilidade no controle de empréstimos de pastas.",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "Obrigatoriedade de eliminar documentos emprestados.",
+            "body": "Redução dos responsáveis autorizados a consultar os documentos do setor.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "Substituição da equipe por leitores de código de barras.",
+            "body": "Padronização do conteúdo dos documentos por meio de códigos de barras.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O núcleo do trecho é a melhoria de rapidez e rastreabilidade no empréstimo/localização de pastas.",
+        "explanation": "O título deve abranger os dois ganhos descritos: rapidez no registro de empréstimos e identificação do responsável. Etiquetas não são apresentadas como digitalização do conteúdo, aumento da produção ou limitação de pessoas autorizadas. Um título que acrescente tais efeitos extrapola.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1091,36 +1091,36 @@
         "options": [
           {
             "position": 1,
-            "body": "O tempo de espera foi reduzido.",
+            "body": "A rotina alterou o tempo de espera e a quantidade de conferências.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O texto apresenta um efeito positivo e outro que aumentou uma etapa de controle.",
+            "body": "O menor tempo de espera coexistiu com mais verificações antes do encerramento.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "A rotina nova alterou mais de um aspecto do atendimento.",
+            "body": "A mudança não é descrita como redução uniforme de todas as etapas.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "A mudança não é descrita como eliminação de conferências.",
+            "body": "O aumento das conferências não impede a redução de espera descrita.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "A quantidade de conferências diminuiu depois da nova rotina.",
+            "body": "A nova rotina reduziu tanto a espera quanto a quantidade de conferências.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "O texto afirma aumento, não diminuição, do número de conferências.",
+        "explanation": "A contradição é afirmar que também diminuiu o número de conferências, pois o texto relata aumento. Redução de espera pode coexistir com mais verificações: são indicadores diferentes. As demais opções preservam essa combinação sem criar uniformidade.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1133,40 +1133,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “Depois da atualização, o sistema voltou a emitir o comprovante automaticamente.” O emprego de “voltou a” pressupõe que:",
+        "statement": "Leia: “Depois da atualização, o sistema voltou a emitir o comprovante automaticamente. A nota técnica não informa a causa da interrupção nem sua duração.” Qual conclusão distingue o pressuposto daquilo que permanece desconhecido?",
         "options": [
           {
             "position": 1,
-            "body": "o comprovante passou a ser emitido apenas manualmente.",
+            "body": "A atualização criou pela primeira vez a emissão automática, encerrando a emissão manual.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "o sistema foi substituído por outro sem emissão de comprovante.",
+            "body": "O sistema foi substituído, pois a retomada demonstra uma troca completa de tecnologia.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "a emissão automática ocorria antes e, em algum momento, deixou de ocorrer.",
+            "body": "Havia emissão automática antes da interrupção, mas não se informa quanto ela durou nem sua causa.",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "o comprovante nunca havia sido emitido automaticamente.",
+            "body": "A interrupção foi causada pela atualização, pois os eventos são mencionados na mesma nota.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a emissão automática começou pela primeira vez após a atualização.",
+            "body": "A emissão automática foi contínua, já que a nota não quantifica o tempo de interrupção.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A expressão “voltou a” pressupõe uma situação anterior existente, interrompida e posteriormente retomada.",
+        "explanation": "Voltou a pressupõe que a emissão automática existia, foi interrompida e foi retomada. A ausência de duração não elimina a interrupção pressuposta. A nota não permite atribuir causa à atualização ou concluir substituição do sistema; retomada e primeira implantação são diferentes.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1183,36 +1183,36 @@
         "options": [
           {
             "position": 1,
-            "body": "nenhum requerimento estava completo.",
+            "body": "A frase informa que os requerimentos completos eram menos numerosos que os incompletos.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "a maioria obrigatoriamente estava incompleta.",
+            "body": "A frase estabelece que os requerimentos incompletos eram maioria dos recebidos ontem.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "todos os requerimentos precisaram de complementação.",
+            "body": "A frase informa que os requerimentos recebidos ontem precisaram todos de complementação.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "exatamente metade dos requerimentos tinha pendência.",
+            "body": "A frase permite calcular que metade dos requerimentos recebidos ontem estava incompleta.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "pelo menos parte dos requerimentos precisou de complementação, sem informação suficiente sobre os demais.",
+            "body": "A frase indica ocorrências de complementação, sem quantificar a proporção entre os recebidos.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "“Alguns” indica parte do conjunto. O texto não permite transformar essa parte em todos, maioria ou metade.",
+        "explanation": "Alguns indica ocorrência em parte do conjunto, sem informar proporção que permita concluir maioria, metade ou comparação de tamanhos. Em leitura lógica, a frase tampouco quantifica os demais: a inferência segura é a existência de requerimentos que precisaram de complementação.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1229,36 +1229,36 @@
         "options": [
           {
             "position": 1,
-            "body": "encaminhada sem registro.",
+            "body": "registrada no próprio dia, com encaminhamento deixado para o próximo dia útil.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "automaticamente cancelada.",
+            "body": "registrada às 17h do próprio dia, para conservar a data de chegada da solicitação.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "registrada retroativamente antes das 17h.",
+            "body": "registrada no dia seguinte do calendário, mesmo quando esse dia não for útil.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "considerada recebida no dia anterior.",
+            "body": "registrada antes das solicitações recebidas até as 17h, por ter chegado mais tarde.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "registrada no próximo dia útil.",
+            "body": "registrada no próximo dia útil, pois chegou após o limite indicado no texto.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "A condição “se chegar após as 17h” aplica-se ao caso das 18h; o efeito previsto é o registro no próximo dia útil.",
+        "explanation": "O texto condiciona o registro ao horário de chegada e indica próximo dia útil, não o dia imediatamente seguinte do calendário. Chegada e registro são eventos diferentes. Não há regra de registro retroativo, registro no próprio dia ou prioridade por atraso.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1271,40 +1271,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “A adoção do novo fluxo pode reduzir retrabalho quando os dados forem conferidos na entrada.” O verbo “pode” indica que o texto apresenta:",
+        "statement": "Leia: “O novo fluxo pode reduzir retrabalho quando os dados são conferidos na entrada. A equipe ressalta que a conferência, isoladamente, não impede falhas posteriores e que ainda não há avaliação de todos os setores.” Qual síntese mantém as restrições do trecho?",
         "options": [
           {
             "position": 1,
-            "body": "uma ordem para eliminar a conferência.",
+            "body": "O novo fluxo reduz retrabalho em todos os setores, mesmo sem avaliação abrangente.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "uma proibição de conferir os dados.",
+            "body": "A conferência garante ausência de falhas posteriores nos setores que adotam o fluxo.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "uma certeza absoluta de que nunca haverá retrabalho.",
+            "body": "A falta de avaliação abrangente prova que o novo fluxo não pode reduzir retrabalho.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "uma previsão impossível de ser avaliada.",
+            "body": "A conferência pode ser dispensada, pois o texto reconhece a existência de falhas posteriores.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "uma possibilidade condicionada, e não garantia absoluta de resultado.",
+            "body": "Há possibilidade de redução com conferência, sem garantia total nem avaliação de todos os setores.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "“Pode” modaliza a afirmação como possibilidade. Além disso, a redução é relacionada à condição de conferência na entrada.",
+        "explanation": "Pode expressa possibilidade; quando os dados são conferidos associa o resultado ao procedimento. A ressalva limita a garantia e o alcance da avaliação. Admitir falhas posteriores não torna a conferência dispensável nem comprova ausência de benefício. É preciso preservar as três restrições, e não apenas identificar o verbo modal.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1321,36 +1321,36 @@
         "options": [
           {
             "position": 1,
-            "body": "o pagamento de taxa.",
+            "body": "O registro do pedido, sem etapa intermediária de verificação dos anexos.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "a publicação do resultado.",
+            "body": "A distribuição ao setor, seguida da conferência dos anexos recebidos.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "o arquivamento permanente.",
+            "body": "O recebimento da decisão, que confirma a regularidade antes da distribuição.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "a conferência dos anexos.",
+            "body": "A conferência dos anexos, cujo resultado regular permite a distribuição.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "o recebimento da decisão final.",
+            "body": "O registro do pedido e sua decisão, ambos concluídos antes da conferência.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A sequência textual coloca a conferência dos anexos imediatamente antes da distribuição, condicionada à regularidade.",
+        "explanation": "A sequência é registrar, conferir e, se regular, distribuir. O registro não é a etapa imediatamente anterior à distribuição: há conferência intermediária. O trecho não informa decisão anterior nem confere os anexos somente depois do encaminhamento.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1367,36 +1367,36 @@
         "options": [
           {
             "position": 1,
-            "body": "janeiro teve exatamente 12 pedidos a menos que fevereiro.",
+            "body": "A diferença de 12 pontos percentuais corresponde a 12 pedidos adicionais respondidos.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "o percentual de respostas em até dois dias foi maior em fevereiro.",
+            "body": "O percentual de respostas em até dois dias subiu, sem informar os totais de pedidos.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "todos os pedidos de fevereiro foram respondidos em dois dias.",
+            "body": "O número absoluto de respostas rápidas aumentou, pois o percentual ficou maior.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "o número absoluto de respostas rápidas cresceu necessariamente 12 unidades.",
+            "body": "A participação das respostas rápidas cresceu exatamente 12% em relação a janeiro.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "fevereiro teve menos pedidos em números absolutos.",
+            "body": "O aumento permite concluir que o total de pedidos recebidos também cresceu.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O dado seguro é a comparação percentual: 82% é maior que 70%. Sem os totais de pedidos, não se pode concluir sobre quantidades absolutas.",
+        "explanation": "Há aumento de 70% para 82%, ou 12 pontos percentuais. Isso não equivale a 12 pedidos nem a crescimento relativo de 12%. Sem os totais dos meses, a quantidade absoluta de respostas rápidas pode variar em sentido diferente do percentual; também não se informa variação da demanda total.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1409,40 +1409,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “O setor passou a enviar lembretes três dias antes do vencimento, a fim de reduzir atrasos evitáveis.” A relação entre as duas partes do período é de:",
+        "statement": "Leia: “Como se observaram atrasos por esquecimento, o setor passou a enviar lembretes três dias antes do vencimento, a fim de reduzir essas ocorrências. O relatório ainda não mediu o efeito da medida.” Qual análise distingue motivo, finalidade e resultado?",
         "options": [
           {
             "position": 1,
-            "body": "finalidade.",
+            "body": "Os atrasos motivaram os lembretes; reduzi-los é a finalidade, e o efeito ainda não foi medido.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "oposição.",
+            "body": "Os lembretes causaram os atrasos, enquanto o envio com antecedência comprova sua redução.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "condição.",
+            "body": "Os atrasos são uma hipótese futura, e sua redução já foi comprovada pelo relatório.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "comparação.",
+            "body": "A falta de medição demonstra que os lembretes não têm finalidade definida no texto.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "concessão.",
+            "body": "A antecedência dos lembretes é o resultado medido, e os atrasos são o objetivo do envio.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A expressão “a fim de” introduz a finalidade da ação de enviar lembretes.",
+        "explanation": "Como apresenta o motivo relatado; a fim de introduz a finalidade. O efeito da intervenção não foi medido, portanto finalidade não deve ser transformada em resultado comprovado. Antecedência de três dias descreve o procedimento, não uma medição de sua eficácia.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1459,19 +1459,19 @@
         "options": [
           {
             "position": 1,
-            "body": "Os dois trimestres tiveram o mesmo volume.",
+            "body": "O volume de pedidos se manteve igual nos dois trimestres.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O segundo trimestre teve o dobro de pedidos.",
+            "body": "O segundo trimestre teve 18 pedidos a mais que o primeiro.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "O ano terminou com 48 pedidos.",
+            "body": "O total do ano foi de 48 pedidos de segunda via registrados.",
             "is_correct": false,
             "label": "C"
           },
@@ -1483,12 +1483,12 @@
           },
           {
             "position": 5,
-            "body": "A queda ocorreu necessariamente por digitalização.",
+            "body": "A redução decorreu da digitalização implantada no primeiro trimestre.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A diferença entre 30 e 18 é 12. O texto não informa causa nem permite concluir sobre o restante do ano.",
+        "explanation": "A diferença entre 30 e 18 é 12. Somar os dois trimestres não informa o total do ano; o trecho não apresenta causa da redução. A conclusão deve respeitar o período e os números efetivamente fornecidos.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1505,36 +1505,36 @@
         "options": [
           {
             "position": 1,
-            "body": "à apresentação do comprovante fora do prazo.",
+            "body": "ao fato de o usuário ter apresentado o comprovante fora do prazo.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "ao prazo futuro de atendimento.",
+            "body": "à análise da situação que já havia sido concluída antes da entrega.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "à existência do usuário.",
+            "body": "ao fato de ter sido fixado um novo prazo após a apresentação do comprovante.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "ao desaparecimento do comprovante.",
+            "body": "à necessidade de apresentar outro comprovante dentro de prazo ainda aberto.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "à nova análise já concluída.",
+            "body": "à presença do usuário no setor, independentemente do momento da entrega.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Isso” retoma o fato imediatamente anterior: a apresentação do comprovante fora do prazo.",
+        "explanation": "Isso retoma a proposição anterior, especialmente a entrega fora do prazo, e não somente o substantivo usuário ou comprovante. A nova análise é consequência desse fato. As alternativas que indicam prazo novo, outro documento ou análise já concluída acrescentam informação inexistente.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1547,40 +1547,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “Após a publicação do guia, as dúvidas registradas no balcão diminuíram. O levantamento não investigou se, no mesmo período, houve redução do número de usuários atendidos.” Qual leitura é mais cuidadosa?",
+        "statement": "Leia: “Após a publicação do guia, caíram de 100 para 60 as dúvidas registradas no balcão. No mesmo período, os atendimentos diminuíram de 200 para 100. O levantamento não avaliou outras mudanças.” Qual conclusão distingue contagem, proporção e causalidade?",
         "options": [
           {
             "position": 1,
-            "body": "A redução das dúvidas prova que o número de usuários aumentou.",
+            "body": "As dúvidas diminuíram em número e proporção, comprovando o efeito isolado do guia.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O guia comprovadamente causou sozinho a redução das dúvidas.",
+            "body": "A proporção de dúvidas caiu 40%, porque a contagem passou de 100 para 60.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "O levantamento demonstra que todos os usuários leram o guia.",
+            "body": "O guia fez a demanda de atendimento cair, pois foi publicado antes dos dois resultados.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "Não houve qualquer mudança no balcão.",
+            "body": "A proporção ficou estável, porque dúvidas e atendimentos diminuíram no mesmo período.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "O guia e a queda das dúvidas ocorreram em sequência, mas falta controlar outro fator relevante antes de afirmar causalidade exclusiva.",
+            "body": "A contagem de dúvidas caiu, mas a razão dúvidas/atendimentos subiu; não se prova causa única.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "O texto associa temporalmente os eventos, mas reconhece uma variável não examinada. Isso impede afirmar causa exclusiva.",
+        "explanation": "A contagem caiu de 100 para 60. A razão dúvidas/atendimentos passou de 100/200 = 50% para 60/100 = 60%, portanto aumentou. Coincidência temporal não demonstra efeito exclusivo do guia sobre nenhum indicador. O item pede separar três conclusões; queda de contagem não implica queda proporcional.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1597,31 +1597,31 @@
         "options": [
           {
             "position": 1,
-            "body": "Todo documento pendente é recusado sem registro.",
+            "body": "Documentos pendentes só recebem registro após a complementação integral.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "Pendências são ignoradas para evitar retrabalho.",
+            "body": "A pendência deixa de existir quando o protocolo registra o recebimento.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "O recebimento com pendência pode ser registrado, acompanhado de orientação para correção.",
+            "body": "O protocolo registra a pendência e orienta a complementação, sem recusa automática.",
             "is_correct": true
           },
           {
             "position": 4,
-            "body": "A complementação é proibida depois do protocolo.",
+            "body": "A orientação substitui o registro sempre que o documento tiver pendência.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "O registro elimina a necessidade de qualquer documento.",
+            "body": "O protocolo orienta complementação depois de rejeitar automaticamente o documento.",
             "is_correct": false
           }
         ],
-        "explanation": "A opção correta mantém os dois elementos centrais do trecho: o registro da ocorrência e a orientação para complementação, sem transformar a regra em rejeição automática.",
+        "explanation": "A paráfrase preserva registro da ocorrência, orientação e ausência de rejeição automática. Registrar não sana a pendência; orientar não substitui o registro. Condicionar qualquer registro à correção ou afirmar rejeição automática modifica o sentido.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1638,36 +1638,36 @@
         "options": [
           {
             "position": 1,
-            "body": "Os pedidos digitais não dependem de autorização normativa.",
+            "body": "O atendimento pelo portal é admitido sempre que o usuário preferir esse canal.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "Todo atendimento é obrigatoriamente digital.",
+            "body": "O regulamento exige portal para todos os pedidos, inclusive os presenciais.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "Nenhum pedido pode ser enviado pelo portal.",
+            "body": "O envio pelo portal depende de extinguir o atendimento presencial da unidade.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "Há uma regra de atendimento presencial com exceção prevista para determinados pedidos digitais.",
+            "body": "O presencial é a regra, com envio pelo portal para pedidos autorizados no regulamento.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "O regulamento foi revogado.",
+            "body": "O atendimento presencial depende de autorização prevista para pedidos digitais.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Exceto” introduz a exceção à regra geral de atendimento presencial.",
+        "explanation": "A exceção está delimitada pelos pedidos autorizados no regulamento. Não é preferência irrestrita do usuário, exclusividade digital nem encerramento do presencial. A existência da exceção também não inverte qual modalidade constitui a regra.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1684,36 +1684,36 @@
         "options": [
           {
             "position": 1,
-            "body": "exclusivamente o responsável pelo arquivo morto.",
+            "body": "o servidor que define os documentos exigidos para cada serviço no portal.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "apenas servidores em férias.",
+            "body": "o usuário que já compareceu e aguarda publicação da decisão sobre seu pedido.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "somente a equipe de desenvolvimento do portal.",
+            "body": "a equipe que deve modificar o portal para implantar agendamento de todos os serviços.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "o usuário que pretende buscar atendimento na unidade.",
+            "body": "a pessoa que pretende comparecer à unidade e precisa consultar os requisitos do serviço.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "um fornecedor em processo de licitação, necessariamente.",
+            "body": "o responsável por anunciar que todos os atendimentos dispensam agendamento prévio.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O texto orienta quem pretende comparecer à unidade a consultar previamente requisitos e agendamento.",
+        "explanation": "Os comandos antes de comparecer e verifique orientam quem pretende buscar atendimento. Consultar se há agendamento não afirma que todos os serviços o exigem ou dispensam. Definir requisitos e desenvolver o portal são atividades diferentes da ação solicitada ao destinatário.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1726,40 +1726,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “Segundo o levantamento interno, 92% dos atendimentos avaliados receberam classificação ‘satisfatória’ ou ‘muito satisfatória’.” Qual reescrita é compatível com o grau de certeza do texto?",
+        "statement": "Leia: “Segundo o levantamento interno, 92% dos atendimentos avaliados receberam classificação satisfatória ou muito satisfatória. Foram avaliados apenas atendimentos encerrados; os demais ficaram fora da coleta.” Qual reescrita conserva universo, categorias e alcance?",
         "options": [
           {
             "position": 1,
-            "body": "A pesquisa prova que não existiu qualquer reclamação.",
+            "body": "A aprovação de 92% demonstra que a mesma proporção dos atendimentos ainda abertos é positiva.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O serviço é perfeito e não precisa de melhoria.",
+            "body": "A avaliação positiva implica que nenhum dos atendimentos encerrados recebeu reclamação.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "É indiscutível que todo usuário está plenamente satisfeito.",
+            "body": "Os 8% restantes foram classificados como insatisfatórios, sem possibilidade de outra categoria.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "O levantamento indica avaliação positiva na maior parte dos atendimentos avaliados, sem autorizar conclusão sobre todos os usuários.",
+            "body": "Predominaram as duas classificações positivas nos encerrados avaliados, sem conclusão sobre os excluídos.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "Os 8% restantes foram necessariamente classificados como péssimos.",
+            "body": "O resultado indica que 92% de todos os usuários da unidade consideram o serviço muito satisfatório.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O texto descreve o conjunto avaliado e um percentual alto de avaliações positivas, mas não sustenta generalizações absolutas sobre todos os usuários ou sobre as categorias restantes.",
+        "explanation": "O universo é o dos atendimentos encerrados efetivamente avaliados. As duas categorias positivas são agrupadas em 92%; não se sabe como se distribuem entre si nem quais categorias compõem os 8% restantes. Também não se pode extrapolar para atendimentos excluídos, todos os usuários ou ausência de reclamações.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1776,36 +1776,36 @@
         "options": [
           {
             "position": 1,
-            "body": "O atendimento passou a funcionar vinte e quatro horas por dia.",
+            "body": "A unidade também ampliou em duas horas o horário dos demais dias úteis.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "Houve ampliação de horário às quartas-feiras.",
+            "body": "A ampliação descrita corresponde a duas horas no atendimento das quartas-feiras.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "O horário de quarta-feira ficou maior que antes.",
+            "body": "O horário de atendimento das quartas-feiras foi ampliado em relação ao anterior.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "O texto não informa mudança nos demais dias.",
+            "body": "O trecho não informa alteração no horário dos outros dias da semana.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "A ampliação foi de duas horas.",
+            "body": "A mudança indicada diz respeito à duração do atendimento em um dia específico.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "Nada no trecho indica funcionamento por 24 horas. Essa alternativa amplia indevidamente a informação.",
+        "explanation": "O trecho delimita a ampliação às quartas-feiras. Afirmar mudança nos demais dias acrescenta informação sem apoio. Não é necessário supor funcionamento de 24 horas para identificar extrapolação: basta ultrapassar o alcance temporal efetivamente informado.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],
@@ -1864,40 +1864,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “As demandas urgentes serão analisadas prioritariamente, conforme os critérios definidos no regulamento.” O termo “prioritariamente” permite concluir que:",
+        "statement": "Leia: “Demandas urgentes terão prioridade na análise conforme o regulamento. Pedidos não urgentes continuarão na fila comum. Mesmo uma demanda urgente poderá ser indeferida se não atender aos requisitos.” Qual leitura preserva as três regras?",
         "options": [
           {
             "position": 1,
-            "body": "as demandas não urgentes foram canceladas.",
+            "body": "A urgência altera a ordem de análise e dispensa requisitos de mérito para acelerar a decisão.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "toda demanda urgente será automaticamente deferida.",
+            "body": "A permanência de fila comum impede conferir prioridade às demandas urgentes na análise.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "as urgentes devem receber precedência de análise conforme os critérios, sem que isso signifique aprovação automática ou exclusividade.",
+            "body": "A prioridade altera a precedência, mantendo requisitos de mérito e a análise dos não urgentes.",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "os critérios do regulamento deixam de ser aplicáveis às urgentes.",
+            "body": "A possibilidade de indeferimento elimina a prioridade prevista para as demandas urgentes.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "somente demandas urgentes podem ser analisadas.",
+            "body": "A prioridade torna exclusiva a análise das urgentes e transfere os demais pedidos para cancelamento.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "Prioridade diz respeito à precedência no processamento, não ao mérito da decisão nem à exclusão das demais demandas.",
+        "explanation": "Prioridade trata de precedência, não de deferimento automático. O texto conserva os requisitos e mantém a fila comum. A possibilidade de negar um pedido urgente não anula sua prioridade, assim como prioridade não significa exclusividade ou cancelamento dos demais.",
         "topic_tags": [
           "Análise e interpretação de textos"
         ],

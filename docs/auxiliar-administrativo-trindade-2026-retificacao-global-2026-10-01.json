@@ -1,6 +1,6 @@
 {
   "snapshot_commit": "2375b9217c7b001a550419472f3081b76f057d47",
-  "changes": "Retificação INF-14, INF-15 e POR-01 desta rodada",
+  "changes": "Retificação INF-14, INF-15, POR-01 e POR-02",
   "baseline_mode": "Projeção fiel de IDs/enunciados dos 14 blobs versionados; não é baseline PostgreSQL",
   "status": "REVIEW",
   "topic_files": 59,
@@ -154,110 +154,10 @@
         }
       },
       "correct_length": {
-        "mean_ratio": 1.173,
-        "over_125_count": 51,
-        "over_150_count": 36,
+        "mean_ratio": 1.085,
+        "over_125_count": 26,
+        "over_150_count": 16,
         "flagged_items": [
-          {
-            "id": "APROVA-AUX-POR-INTERP-001",
-            "ratio": 1.756
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-002",
-            "ratio": 1.66
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-004",
-            "ratio": 1.714
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-005",
-            "ratio": 1.978
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-007",
-            "ratio": 1.566
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-011",
-            "ratio": 1.322
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-012",
-            "ratio": 1.592
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-013",
-            "ratio": 1.787
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-014",
-            "ratio": 2.327
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-015",
-            "ratio": 1.775
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-016",
-            "ratio": 1.918
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-017",
-            "ratio": 2.025
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-018",
-            "ratio": 1.398
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-019",
-            "ratio": 1.572
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-020",
-            "ratio": 1.408
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-026",
-            "ratio": 2.27
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-028",
-            "ratio": 1.673
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-032",
-            "ratio": 1.422
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-033",
-            "ratio": 1.504
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-034",
-            "ratio": 2.447
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-035",
-            "ratio": 1.789
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-036",
-            "ratio": 2.209
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-038",
-            "ratio": 2.347
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-039",
-            "ratio": 1.485
-          },
-          {
-            "id": "APROVA-AUX-POR-INTERP-041",
-            "ratio": 2.615
-          },
           {
             "id": "APROVA-AUX-POR-COER-004",
             "ratio": 2.213
