@@ -349,3 +349,16 @@ Auditoria global local reexecutada com sucesso: 59 tópicos, 1.200 tópicas, 50 
 Conferidos enunciados, alternativas e comentários de oito blobs integrais (hashes e evidência por par em docs/auxiliar-administrativo-trindade-2026-retificacao-triagem-2026-10-01.json; síntese no .md correspondente). Os 44 pares envolvem 15 IDs: 42 mantidos com regra/operação distinta; dois ligados a CV-012 motivaram reautoria para intervenção mínima em locução temporal e preservação da oração seguinte. A comparação deixa de ser apenas reconhecimento de frase com prazo diferente. COER-022 também reautorado na triagem interna para hierarquia textual de critérios, afastando contagem/taxa já exigida por INTERP-034. IDs, dificuldades e posições dos gabaritos preservados.
 
 Auditoria reexecutada: zero colisões exatas e 42 pares lexicais >=0,55; estrutura 1.200 tópicas + 50 calibração íntegra. Gate continua REVIEW, sem regra de exclusão automática de candidatos mantidos. A decisão documentada dos pares não certifica a ausência de reuso fora desse conjunto. Primeira passagem editorial 1.250/1.250; aprovação global 0/1.000, todos PENDENTE. Continuam pendentes revisão transversal independente, baseline PostgreSQL real somente-leitura e ensaio isolado. Nenhuma migration, importação, publicação ou deploy.
+
+
+## Marco de fechamento local da retificação — 01/10/2026
+
+- HEAD validado nesta etapa: `99677b83fcc8e9a385d7785f22509afdc05f4232`.
+- Primeira passagem editorial concluída: **1.250/1.250** itens (1.200 tópicos + 50 calibração).
+- Auditoria editorial estrita: **PASS** — 59 arquivos, 1.200 tópicas, 50 calibração, 1.250 IDs únicos, zero aula sem fonte primária, zero questão sem `source_basis`, zero label inválido, zero blocker e zero warning.
+- Auditoria global/versionada: **PASS** — zero colisões exatas e zero candidatos lexicais >=0,55 contra **8.869** questões versionadas; controle de comprimento, distribuição de gabarito e padrões de sequência dentro dos limites definidos.
+- Workflow `Validate Auxiliar Administrativo`, run **36926461808**, concluído com **success** no commit `ccf0586b91fc4c756a5e4172b19791d42787ae7f`: auditoria editorial, auditoria global, build do manifesto candidato, dry-run do importador e ensaio PostgreSQL isolado passaram.
+- Migration reconciliada: Médico Plantonista permanece em 000026; Auxiliar reservado em **000027**.
+- Produção permanece intocada por esta frente: nenhuma migration, importação ou publicação executada.
+- **Único gate restante antes de congelar o manifesto validado:** executar o baseline real do PostgreSQL de produção em modo somente leitura (Bloco B do runbook) e exigir `status=PASS`. Este passo depende de acesso GCP/IAP ao host `aprova-db` e não deve ser simulado nem substituído pelo baseline versionado.
+- Após PASS do baseline real: gerar manifesto com `--validated`, dry-run final e somente então seguir para backup/migration/importação/publicação mediante autorização expressa já exigida pelo runbook.
