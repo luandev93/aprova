@@ -19,12 +19,17 @@
       {
         "provider": "Microsoft Support",
         "url": "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
-        "scope": "Atalhos padrão do Windows"
+        "scope": "Atalhos padrão e navegação no Windows"
       },
       {
         "provider": "Microsoft Support",
-        "url": "https://support.microsoft.com/pt-br/windows/experience/compatibility/windows-11-system-requirements",
-        "scope": "Windows 11 e requisitos de hardware"
+        "url": "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/find-the-recycle-bin-in-windows",
+        "scope": "Lixeira e recuperação de itens no Windows"
+      },
+      {
+        "provider": "Microsoft Support",
+        "url": "https://support.microsoft.com/pt-br/windows/",
+        "scope": "Ajuda oficial do Windows — arquivos, armazenamento, configurações, hardware e tarefas diárias"
       }
     ],
     "question_pool_policy": {
@@ -183,7 +188,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q84 — Windows"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+          "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/find-the-recycle-bin-in-windows",
+          "https://support.microsoft.com/pt-br/windows/"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-WIN-004",
@@ -331,7 +340,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q84 — Windows"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+          "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/find-the-recycle-bin-in-windows",
+          "https://support.microsoft.com/pt-br/windows/"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-WIN-007",
@@ -629,7 +642,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q84 — Windows"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+          "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/find-the-recycle-bin-in-windows",
+          "https://support.microsoft.com/pt-br/windows/"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-WIN-013",
@@ -677,7 +694,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q84 — Windows"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+          "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/find-the-recycle-bin-in-windows",
+          "https://support.microsoft.com/pt-br/windows/"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-WIN-014",
@@ -775,7 +796,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q84 — Windows"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+          "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/find-the-recycle-bin-in-windows",
+          "https://support.microsoft.com/pt-br/windows/"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-WIN-016",
@@ -823,7 +848,11 @@
         "inspiration_refs": [
           "Belo Jardim/PE 2023 Q84 — Windows"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+          "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/find-the-recycle-bin-in-windows",
+          "https://support.microsoft.com/pt-br/windows/"
+        ]
       },
       {
         "id": "APROVA-AUX-INF-WIN-017",
