@@ -1,6 +1,6 @@
 {
   "snapshot_commit": "2375b9217c7b001a550419472f3081b76f057d47",
-  "changes": "Retificação INF-14 e INF-15 desta rodada",
+  "changes": "Retificação INF-14, INF-15 e POR-01 desta rodada",
   "baseline_mode": "Projeção fiel de IDs/enunciados dos 14 blobs versionados; não é baseline PostgreSQL",
   "status": "REVIEW",
   "topic_files": 59,
@@ -154,14 +154,10 @@
         }
       },
       "correct_length": {
-        "mean_ratio": 1.17,
-        "over_125_count": 52,
+        "mean_ratio": 1.173,
+        "over_125_count": 51,
         "over_150_count": 36,
         "flagged_items": [
-          {
-            "id": "APROVA-AUX-POR-ACENT-003",
-            "ratio": 1.425
-          },
           {
             "id": "APROVA-AUX-POR-INTERP-001",
             "ratio": 1.756

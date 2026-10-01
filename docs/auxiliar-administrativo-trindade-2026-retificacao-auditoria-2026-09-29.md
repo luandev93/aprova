@@ -765,3 +765,10 @@ Node 24.19.0; os 59 module-source e quatro lotes de calibração foram recuperad
 Resultado: **REVIEW**, 59 tópicos, 1.200 tópicas, 50 calibração, 0 colisões exatas contra o acervo versionado, 127 pares lexicais >=0,55. Métricas de comprimento: CP 1,054 e 0 sinais >1,25; DA 1,094 e 0; INF 1,057 e 2; POR 1,170 e 52. A saída completa será preservada com o checkpoint da revisão global; os 127 pares ainda exigem decisão semântica. O status REVIEW não autoriza o manifesto VALIDADA ou a produção.
 
 Próximo: AUX-POR-01 em diante, depois triagem global, calibração/fundamentos, baseline real e ensaio isolado. Nenhuma migration/importação/publicação/deploy executada.
+
+
+### Revisão AUX-POR-01 — 01/10/2026
+
+Acentuação gráfica (18/18) lida. Retificados 001–003, 006–007, 010–012, 014–015 e 017–018; preservados 004–005, 008–009, 013 e 016. 001 explicita o tempo verbal para evitar ambiguidade temporal; 007 elimina grafia caricatural e referência incorreta/fixa de gabarito no comentário; 012 deixa de fornecer no enunciado a alternativa a ser copiada. 006 combina hífen/hifens, Piauí e feiura; 010 distingue hiato após ditongo em oxítona/paroxítona; 015 foi reautorado para juiz/juízes; 017 combina duas justificativas e 018 trata derivação em -mente/-zinho. Acordo Ortográfico conferido na norma atualizada da Câmara (Decreto 6.583/2008, bases VIII–XIII): https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html . Razão média 1,027 → 1,067; >1,25: 1 → 0; <0,80: 2 → 0. IDs, dificuldades e posições de resposta preservados; estrutura íntegra, todos PENDENTE. **978/1.200 itens na primeira passagem; restam 222.** Próximo AUX-POR-02. Verificar sobreposição cognitiva de regras de hiato em 010/011 na triagem final; zero promoção global. Nenhuma ação em produção.
+
+Auditoria global reexecutada após POR-01: REVIEW; 0 colisões exatas e 127 pares lexicais >=0,55; saída completa em docs/auxiliar-administrativo-trindade-2026-retificacao-global-2026-10-01.json. A aprovação semântica e contra produção permanece pendente.

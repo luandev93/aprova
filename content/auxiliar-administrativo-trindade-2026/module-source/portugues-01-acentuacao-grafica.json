@@ -27,23 +27,23 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
-        "statement": "Em um memorando, foi necessário distinguir o presente do pretérito do verbo poder. Assinale a frase corretamente grafada.",
+        "statement": "Assinale a frase em que a forma verbal expressa corretamente o pretérito perfeito do indicativo, com a acentuação exigida pela norma.",
         "options": [
           {
             "position": 1,
-            "body": "Hoje, a chefia pôde concluir a análise se receber os anexos.",
+            "body": "Ontem, a chefia pode concluir a análise antes do prazo.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "A chefia não pôde analisar o processo neste momento, pois ainda aguarda os documentos de hoje.",
+            "body": "Ontem, a chefia podê concluir a análise antes do prazo.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "Ontem, a chefia pode concluir a análise antes do prazo.",
+            "body": "Ontem, a chefia poderá concluir a análise antes do prazo.",
             "is_correct": false,
             "label": "C"
           },
@@ -55,17 +55,20 @@
           },
           {
             "position": 5,
-            "body": "A equipe sempre pôde acessar o sistema quando ele está disponível.",
+            "body": "Ontem, a chefia podia concluir a análise antes do prazo.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Pôde” é a forma do pretérito perfeito e recebe acento diferencial para se distinguir de “pode”, forma do presente. Na frase correta, o marcador “ontem” exige o passado.",
+        "explanation": "O pretérito perfeito é pôde, com acento diferencial em relação a pode, presente. Podia é pretérito imperfeito, e poderá é futuro; ambos deixam de atender ao tempo expressamente solicitado. A forma podê não corresponde à flexão normativa. A indicação do tempo verbal evita depender somente de marcadores temporais, que podem ocorrer em narrativas.",
         "topic_tags": [
           "Acentuação gráfica"
         ],
         "inspiration_refs": [
           "Belo Jardim 2023 — acento diferencial em proposição curta"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -77,7 +80,7 @@
         "options": [
           {
             "position": 1,
-            "body": "heroi — idéia",
+            "body": "heroi — ideia",
             "is_correct": false,
             "label": "A"
           },
@@ -95,24 +98,27 @@
           },
           {
             "position": 4,
-            "body": "heroi — ideia",
+            "body": "heroi — idéia",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "heróí — idéia",
+            "body": "herói — assembléia",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Herói” é oxítona com ditongo aberto tônico e mantém o acento. “Ideia” é paroxítona com ditongo aberto e perdeu o acento com o Acordo Ortográfico.",
+        "explanation": "Herói mantém acento no ditongo aberto da oxítona. Ideia e assembleia são paroxítonas com ditongos abertos que não recebem esse acento. É preciso combinar tonicidade e regra: não se remove o acento de todos os ditongos abertos.",
         "topic_tags": [
           "Acentuação gráfica"
         ],
         "inspiration_refs": [
           "Tuparetama/PE 2024 — ortografia e acentuação em julgamento",
           "Belo Jardim 2023 — regra de acentuação"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -124,41 +130,44 @@
         "options": [
           {
             "position": 1,
-            "body": "O acento decorre de regra aplicável a toda palavra terminada em “a”.",
+            "body": "A sílaba tônica é a última, e a terminação em a exige acento.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "A palavra é oxítona terminada em ditongo aberto.",
+            "body": "O encontro vocálico é ditongo aberto em palavra paroxítona.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "O “i” tônico forma hiato, fica sozinho na sílaba e recebe acento nas condições da regra.",
+            "body": "O i tônico forma hiato e constitui sozinho a sílaba acentuada.",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "O acento ocorre porque a palavra é proparoxítona.",
+            "body": "A sílaba tônica é a antepenúltima, como em palavras proparoxítonas.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "O acento é diferencial e serve para distinguir “saída” de outra palavra homógrafa.",
+            "body": "O sinal distingue a forma nominal de um verbo com a mesma grafia.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "Em “saída” (sa-í-da), o “i” é tônico e forma hiato, ficando sozinho na sílaba. A regra do hiato justifica o acento.",
+        "explanation": "A divisão sa-í-da evidencia i tônico separado da vogal anterior e sozinho na sílaba. A palavra é paroxítona, mas o fundamento específico é a regra do hiato, não a terminação a. O sinal não é acento diferencial.",
         "topic_tags": [
           "Acentuação gráfica"
         ],
         "inspiration_refs": [
           "Belo Jardim 2023 — hiato e acentuação"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -205,6 +214,9 @@
         ],
         "inspiration_refs": [
           "Garanhuns 2025 — classificação e regra em alternativa objetiva"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -251,6 +263,9 @@
         ],
         "inspiration_refs": [
           "Belo Jardim 2023 — regra de oxítonas"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -258,7 +273,7 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Analise as afirmativas.\nI. Todas as proparoxítonas são acentuadas.\nII. Oxítonas terminadas em “a”, “e”, “o”, “em” e “ens” podem receber acento conforme a regra geral.\nIII. Toda paroxítona terminada em “a” deve receber acento.\nAssinale a alternativa correta.",
+        "statement": "Analise as afirmativas sobre a acentuação vigente.\nI. Hífen recebe acento, mas hifens, mantendo-se paroxítona, não conserva o acento do singular.\nII. Piauí mantém o acento no i final tônico, apesar do ditongo precedente.\nIII. Feiura deve receber acento no u, pois toda vogal tônica em hiato após ditongo segue a mesma regra das oxítonas.\nAssinale a alternativa correta.",
         "options": [
           {
             "position": 1,
@@ -291,12 +306,15 @@
             "label": "E"
           }
         ],
-        "explanation": "I e II estão corretas. A afirmativa III é falsa: a terminação “a” é comum em paroxítonas não acentuadas, como “casa”.",
+        "explanation": "I e II são corretas: a terminação n justifica hífen, mas a terminação ens não exige acento em hifens. Piauí é oxítona e se enquadra na manutenção do acento final após ditongo. III generaliza indevidamente: feiura é paroxítona e não recebe o acento no u após ditongo. O item exige distinguir número, terminação e posição tônica.",
         "topic_tags": [
           "Acentuação gráfica"
         ],
         "inspiration_refs": [
           "AESGA/Garanhuns 2025 — assertivas combinadas"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -308,19 +326,19 @@
         "options": [
           {
             "position": 1,
-            "body": "O setor deve pôrque a data no cabeçalho.",
+            "body": "A equipe decidiu por os documentos na pasta correta.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O servidor saiu cedo pôr causa da reunião.",
+            "body": "A equipe enviou os documentos pôr meio do sistema.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "É necessário por o número do processo no campo indicado.",
+            "body": "A equipe passou pôr uma conferência antes do envio.",
             "is_correct": false,
             "label": "C"
           },
@@ -332,17 +350,20 @@
           },
           {
             "position": 5,
-            "body": "O formulário foi enviado pôr e-mail.",
+            "body": "A equipe optou pôr conferir os documentos antes do envio.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Pôr”, verbo, recebe acento diferencial; a preposição “por” não recebe. A frase C usa o verbo no sentido de colocar.",
+        "explanation": "Pôr, verbo no sentido de colocar, recebe acento diferencial. Por, preposição, não recebe: ocorre em por meio de, passar por e optar por. A frase em que se decidiu pôr os documentos emprega o verbo corretamente.",
         "topic_tags": [
           "Acentuação gráfica"
         ],
         "inspiration_refs": [
           "Belo Jardim 2023 — acento diferencial"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -389,6 +410,9 @@
         ],
         "inspiration_refs": [
           "Parnamirim 2025 — regra gramatical aplicada a frase funcional"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -435,6 +459,9 @@
         ],
         "inspiration_refs": [
           "Tuparetama/PE 2024 — cobrança de forma atual da ortografia"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -442,45 +469,48 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Assinale a alternativa em que a ausência de acento está correta segundo a regra dos hiatos após ditongo em palavras paroxítonas.",
+        "statement": "Qual análise aplica corretamente as regras de hiato após ditongo na ortografia vigente?",
         "options": [
           {
             "position": 1,
-            "body": "feiura",
+            "body": "Feiura dispensa acento no u tônico após ditongo por ser paroxítona.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "bocaiúva",
+            "body": "Bocaiuva exige acento no u tônico após ditongo por ser paroxítona.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "feiúra",
+            "body": "Piauí dispensa acento no i final porque há ditongo na sílaba anterior.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "baú",
+            "body": "Baú dispensa acento no u porque o hiato se encontra no final da palavra.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "saída",
+            "body": "Saída dispensa acento no i porque palavras paroxítonas não o recebem.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Feiura” perdeu o acento no “u” porque, em palavra paroxítona, o “i” ou “u” tônico após ditongo não recebe acento nessa configuração. “Baú” e “saída” seguem outras condições e mantêm o acento.",
+        "explanation": "Feiura não recebe acento no u tônico após ditongo por ser paroxítona; bocaiuva segue a mesma configuração. Piauí, oxítona com i tônico final após ditongo, mantém o sinal. Baú e saída são exemplos da regra geral de i/u tônico em hiato, sem essa sequência de ditongo precedente.",
         "topic_tags": [
           "Acentuação gráfica"
         ],
         "inspiration_refs": [
           "Belo Jardim 2023 — atualização ortográfica por regra específica"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -488,45 +518,48 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Assinale a alternativa em que a palavra deve permanecer acentuada.",
+        "statement": "Qual associação entre palavra e regra de acentuação está correta?",
         "options": [
           {
             "position": 1,
-            "body": "heroico",
+            "body": "heroico — acento obrigatório no ditongo aberto de paroxítona.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "jiboia",
+            "body": "jiboia — acento obrigatório no ditongo aberto de paroxítona.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "Piauí",
+            "body": "Piauí — acento mantido no i tônico final de oxítona após ditongo.",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "ideia",
+            "body": "ideia — acento obrigatório no ditongo aberto de paroxítona.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "assembleia",
+            "body": "assembleia — acento obrigatório no ditongo aberto de paroxítona.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Piauí” mantém o acento no “i” tônico em hiato. “Ideia”, “assembleia”, “heroico” e “jiboia” são exemplos de formas que perderam o acento dos ditongos abertos em paroxítonas.",
+        "explanation": "Piauí mantém o acento na vogal tônica final de oxítona após ditongo. Heroico, jiboia, ideia e assembleia dispensam acento nos ditongos abertos das paroxítonas. A palavra corretamente grafada não torna correta uma justificativa normativa trocada.",
         "topic_tags": [
           "Acentuação gráfica"
         ],
         "inspiration_refs": [
           "AESGA/Garanhuns 2025 — ortografia/acordo ortográfico"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -534,45 +567,48 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Durante a revisão de um documento, três palavras foram destacadas: “fácil”, “júri” e “tórax”. Qual alternativa reproduz corretamente as três formas?",
+        "statement": "Um revisor comparou a tonicidade e a terminação de fácil, júri e tórax. Qual análise justifica corretamente os acentos?",
         "options": [
           {
             "position": 1,
-            "body": "fácil — júri — tórax",
+            "body": "São paroxítonas terminadas em l, i e x, respectivamente.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "fácil — júri — torax",
+            "body": "São oxítonas terminadas em l, i e x, respectivamente.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "fácil — juri — toráx",
+            "body": "São proparoxítonas, com acento obrigatório em todas.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "fácíl — júri — tórax",
+            "body": "São paroxítonas acentuadas por apresentarem hiatos.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "facil — júri — tórax",
+            "body": "São oxítonas acentuadas por apresentarem ditongos.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Fácil”, “júri” e “tórax” são paroxítonas que recebem acento em razão de suas terminações.",
+        "explanation": "Fácil, júri e tórax têm tonicidade na penúltima sílaba e terminações previstas nas regras das paroxítonas. Não são oxítonas ou proparoxítonas; os acentos tampouco decorrem de hiatos. O enunciado pede a análise, sem entregar a grafia correta a ser apenas copiada.",
         "topic_tags": [
           "Acentuação gráfica"
         ],
         "inspiration_refs": [
           "Belo Jardim 2023 — lista de palavras para julgamento"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -619,6 +655,9 @@
         ],
         "inspiration_refs": [
           "Parnamirim 2025 — concordância verbal e forma gráfica em alternativa"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -630,41 +669,44 @@
         "options": [
           {
             "position": 1,
-            "body": "paroxítona terminada em “r”.",
+            "body": "paroxítona, com tonicidade na penúltima sílaba.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "monossílabo tônico.",
+            "body": "oxítona, com tonicidade na última sílaba.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "oxítona terminada em “a”.",
+            "body": "monossílabo tônico, terminado na vogal a.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "proparoxítona.",
+            "body": "proparoxítona, com tonicidade na antepenúltima sílaba.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "paroxítona terminada em ditongo.",
+            "body": "paroxítona, cuja vogal tônica forma um hiato.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Lâmpada” é proparoxítona, pois a sílaba tônica é a antepenúltima. Toda proparoxítona é acentuada.",
+        "explanation": "A divisão lâm-pa-da mostra tonicidade na antepenúltima sílaba. Trata-se de proparoxítona, categoria cujas palavras são acentuadas. Terminação e hiato não são o fundamento desse acento.",
         "topic_tags": [
           "Acentuação gráfica"
         ],
         "inspiration_refs": [
           "Tuparetama/PE 2024 — regra direta em item curto"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -672,45 +714,48 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Em um documento, foi digitada a forma “gratuíto”. Segundo a norma-padrão brasileira, a correção adequada é:",
+        "statement": "Ao revisar juiz e juízes, qual observação aplica corretamente a regra de acentuação do i tônico em hiato?",
         "options": [
           {
             "position": 1,
-            "body": "substituir por “gratuito”, sem acento.",
+            "body": "Juiz dispensa acento; juízes recebe, pois o i fica sozinho na sílaba.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "as duas formas, “gratuito” e “gratuíto”, são equivalentes na escrita formal.",
+            "body": "Juiz recebe acento; juízes dispensa, pois o plural elimina o hiato.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "substituir por “gratuîtó”.",
+            "body": "Ambas recebem acento, porque todo i tônico exige o sinal gráfico.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "manter “gratuíto”, pois todo “i” tônico recebe acento.",
+            "body": "Ambas dispensam acento, porque a letra z aparece depois do i.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "substituir por “gratúito”.",
+            "body": "Juiz recebe acento; juízes recebe por ser palavra proparoxítona.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A grafia padrão é “gratuito”, sem acento gráfico. A sequência “ui” funciona como ditongo na pronúncia-padrão indicada para a forma escrita.",
+        "explanation": "Em ju-iz, i forma sílaba com z, o que impede o acento nessa configuração; em ju-í-zes, i tônico fica sozinho na sílaba e recebe acento. A presença gráfica de z depois do i não basta: é necessário observar a divisão silábica. O plural não elimina o hiato e juízes não é proparoxítona.",
         "topic_tags": [
           "Acentuação gráfica"
         ],
         "inspiration_refs": [
           "AESGA/Garanhuns 2025 — identificação de grafia correta"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -758,6 +803,9 @@
         "inspiration_refs": [
           "Tuparetama/PE 2024 — sequência V/F",
           "Belo Jardim 2023 — acento diferencial"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -765,45 +813,48 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Um revisor anotou cinco justificativas para acentos encontrados em palavras do documento. Qual anotação está tecnicamente correta?",
+        "statement": "Qual anotação combina corretamente as justificativas de acentuação de duas palavras?",
         "options": [
           {
             "position": 1,
-            "body": "“Tórax” recebe acento porque é oxítona terminada em “x”.",
+            "body": "Tórax é oxítona terminada em x; saúde tem u tônico em hiato.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "“Saúde” recebe acento no “u” por regra de hiato.",
+            "body": "Saúde tem u tônico em hiato; você é oxítona terminada em e.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "“Público” recebe acento por ser paroxítona terminada em “o”.",
+            "body": "Público é paroxítona terminada em o; baú tem u tônico em hiato.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "“Você” recebe acento porque é paroxítona terminada em “e”.",
+            "body": "Você é paroxítona terminada em e; público é proparoxítona.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "“Baú” recebe acento porque é proparoxítona.",
+            "body": "Baú é proparoxítona; tórax é paroxítona terminada em x.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "Em “saúde”, o “u” tônico forma hiato e recebe acento nas condições da regra. As classificações apresentadas nos demais itens estão erradas.",
+        "explanation": "Saúde tem u tônico sozinho na sílaba em hiato; você é oxítona terminada em e. Nas outras anotações, há uma justificativa correta combinada com outra falsa: tórax é paroxítona, público é proparoxítona, você é oxítona e baú é oxítona. É preciso verificar as duas partes de cada associação.",
         "topic_tags": [
           "Acentuação gráfica"
         ],
         "inspiration_refs": [
           "Belo Jardim 2023 — justificativa de regra"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       },
       {
@@ -811,45 +862,48 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Assinale a alternativa em que nenhuma palavra deve receber acento gráfico.",
+        "statement": "O revisor formou um advérbio a partir de fácil e um diminutivo a partir de café. Qual par aplica corretamente a supressão do acento nas derivações?",
         "options": [
           {
             "position": 1,
-            "body": "idéia — jibóia — heróico",
+            "body": "fácilmente — cafezinho",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "facil — torax — juri",
+            "body": "facilmente — cafézinho",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "voce — tambem — parabens",
+            "body": "fácilmente — cafézinho",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "saude — bau — saida",
+            "body": "facilmente — cafezínho",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "ideia — jiboia — heroico",
+            "body": "facilmente — cafezinho",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "Na ortografia atual, “ideia”, “jiboia” e “heroico” são escritas sem acento. As demais alternativas contêm palavras que exigem acento ou grafias antigas.",
+        "explanation": "Na formação em -mente e na derivação por sufixo iniciado por z, suprimem-se os acentos das bases: fácil → facilmente; café → cafezinho. O acento gráfico da palavra primitiva não é simplesmente transportado para a derivada. A nova tonicidade não exige acento em nenhuma dessas formas.",
         "topic_tags": [
           "Acentuação gráfica"
         ],
         "inspiration_refs": [
           "AESGA/Garanhuns 2025 — ortografia após o Acordo Ortográfico"
+        ],
+        "source_basis": [
+          "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.html"
         ]
       }
     ]
