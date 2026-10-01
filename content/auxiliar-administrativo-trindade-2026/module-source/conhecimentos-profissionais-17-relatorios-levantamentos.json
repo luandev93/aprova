@@ -15,7 +15,18 @@
     "objective": "Apoiar relatórios e levantamentos com dados confiáveis, período, fonte, critérios, cálculos, versões e apresentação adequados à finalidade.",
     "status": "RASCUNHO_COMPLETO_PENDENTE_AUDITORIA",
     "content_markdown": "# Aula 17 — Relatórios e levantamentos administrativos\n\n## 1. Escopo\nDefina o que será medido, para qual período, unidade e finalidade.\n\n## 2. Fonte\nRegistre a origem dos dados e preserve referência ao conjunto consultado.\n\n## 3. Qualidade dos dados\nVerifique ausências, duplicidades, divergências e filtros.\n\n## 4. Cálculos\nConfira totais, percentuais, denominadores e fórmulas.\n\n## 5. Comparabilidade\nCompare períodos e unidades apenas quando critérios forem compatíveis.\n\n## 6. Fato x análise\nDiferencie números observados, estimativas e interpretações.\n\n## 7. Tabelas e gráficos\nDevem representar fielmente a base de dados.\n\n## 8. Metodologia\nQuando necessário, registre filtros, critérios e regra de cálculo.\n\n## 9. Versão\nRelatórios retificados precisam ser identificados e vinculados à versão anterior.\n\n## 10. Perfil IGEDUC\nCraíbas/AL 2025 apresenta evidência direta de relatório no bloco profissional. O APROVA amplia para qualidade, comparabilidade e rastreabilidade.",
-    "primary_sources": [],
+    "primary_sources": [
+      {
+        "provider": "Câmara dos Deputados",
+        "url": "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+        "scope": "Manual de Redação — clareza, precisão e organização da informação"
+      },
+      {
+        "provider": "CONARQ",
+        "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf",
+        "scope": "e-ARQ Brasil v2 — confiabilidade, metadados e recuperação da informação"
+      }
+    ],
     "question_pool_policy": {
       "target": 24,
       "current_batch": 24,
@@ -72,7 +83,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-002",
@@ -120,7 +134,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-003",
@@ -168,7 +185,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-004",
@@ -216,7 +236,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-005",
@@ -264,7 +287,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-006",
@@ -312,7 +338,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-007",
@@ -360,7 +389,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-008",
@@ -408,7 +440,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-009",
@@ -456,7 +491,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-010",
@@ -504,7 +542,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-011",
@@ -552,7 +593,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-012",
@@ -600,7 +644,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-013",
@@ -648,7 +695,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-014",
@@ -696,7 +746,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-015",
@@ -744,7 +797,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-016",
@@ -792,7 +848,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-017",
@@ -840,7 +899,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-018",
@@ -888,7 +950,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-019",
@@ -936,7 +1001,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-020",
@@ -984,7 +1052,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-021",
@@ -1032,7 +1103,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-022",
@@ -1073,14 +1147,17 @@
             "is_correct": false
           }
         ],
-        "explanation": "I e III estão corretas. II é falsa.",
+        "explanation": "I e III estão corretas: período e fonte dão contexto ao levantamento, e duplicidades podem alterar totais e indicadores. II é falsa porque estimativas devem ser identificadas como tais, sem serem apresentadas como dados efetivamente realizados.",
         "topic_tags": [
           "Apoio na elaboração de relatórios e levantamentos administrativos"
         ],
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-023",
@@ -1128,7 +1205,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       },
       {
         "id": "APROVA-AUX-CP-REL-024",
@@ -1176,7 +1256,10 @@
         "inspiration_refs": [
           "Craíbas/AL 2025 Q27 — relatório administrativo"
         ],
-        "source_basis": []
+        "source_basis": [
+          "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf",
+          "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/EARQV205MAI2022.pdf"
+        ]
       }
     ]
   }
