@@ -9,6 +9,8 @@ on:
       - 'content/tools/audit-auxiliar-administrativo-*.mjs'
       - 'content/tools/build-auxiliar-administrativo-manifest.mjs'
       - 'content/tools/test-auxiliar-release-isolated.sh'
+      - 'apps/api/internal/contentimport/**'
+      - 'apps/api/db/migrations/**'
       - '.github/workflows/validate-auxiliar-administrativo.yml'
   workflow_dispatch:
 
