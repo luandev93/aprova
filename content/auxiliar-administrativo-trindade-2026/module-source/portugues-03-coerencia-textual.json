@@ -29,35 +29,35 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
-        "statement": "Qual sequência forma um texto coerente sobre o recebimento de documentos?",
+        "statement": "O texto descreve um único requerimento, cujos anexos só ficaram disponíveis no momento da entrega. Qual sequência mantém compatibilidade temporal entre recebimento, conferência dos anexos e registro?",
         "options": [
           {
             "position": 1,
-            "body": "O requerimento foi recebido; em seguida, os anexos foram conferidos; depois, o protocolo foi registrado.",
+            "body": "O requerimento foi recebido; os anexos foram conferidos; a conferência foi registrada.",
             "is_correct": true
           },
           {
             "position": 2,
-            "body": "O processo foi arquivado definitivamente antes de ser criado e, depois disso, começou a existir.",
+            "body": "A conferência dos anexos foi registrada; depois eles foram disponibilizados pela primeira vez.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "O documento foi enviado ao setor responsável antes de ter sido recebido pelo órgão.",
+            "body": "Os anexos foram conferidos; depois chegaram ao setor, sem terem sido acessíveis antes.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "A conferência confirmou que faltavam anexos e, por isso, declarou que nenhum anexo faltava.",
+            "body": "O resultado da conferência foi registrado; depois ocorreu a primeira conferência dos anexos.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "O sistema permaneceu indisponível durante todo o dia e, ao mesmo tempo, funcionou normalmente durante todo o expediente.",
+            "body": "Os anexos foram conferidos antes da entrega; nessa entrega, tornaram-se acessíveis pela primeira vez.",
             "is_correct": false
           }
         ],
-        "explanation": "A opção correta apresenta sequência temporal e lógica compatível com o recebimento documental. As demais contêm contradições ou inversões incompatíveis com o fluxo descrito.",
+        "explanation": "Na situação delimitada, o acesso aos anexos começa com a entrega; a conferência depende desse acesso, e seu registro pressupõe a ação realizada. O comando não declara um fluxo administrativo universal: impede somente antecipar atos que, nesse cenário, dependem dos eventos posteriores.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -70,11 +70,11 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Leia: “O setor adotou uma lista de conferência para reduzir devoluções. ______, os servidores passaram a verificar os campos obrigatórios antes do encaminhamento.” Qual expressão completa o período de modo coerente?",
+        "statement": "Leia: “O setor adotou uma lista de conferência para reduzir devoluções. ______, os servidores passaram a verificar os campos obrigatórios antes do encaminhamento.” Qual expressão explicita a finalidade comum entre medida e procedimento?",
         "options": [
           {
             "position": 1,
-            "body": "Sem qualquer relação",
+            "body": "Em vez desse objetivo",
             "is_correct": false,
             "label": "A"
           },
@@ -86,24 +86,24 @@
           },
           {
             "position": 3,
-            "body": "Apesar disso",
+            "body": "Apesar desse objetivo",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "Por acaso, embora o procedimento não tivesse finalidade",
+            "body": "Sem esse objetivo",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "Em sentido contrário",
+            "body": "Contra esse objetivo",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Com esse objetivo” conecta a medida adotada à ação usada para alcançar a redução de devoluções.",
+        "explanation": "A lista e a verificação são apresentadas como ações orientadas à redução de devoluções. Com esse objetivo explicita essa finalidade compartilhada; as demais expressões a substituem, negam ou contrapõem. Pedir a finalidade comum evita tratar como impossíveis todas as continuações concessivas em contextos imagináveis.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -120,12 +120,12 @@
         "options": [
           {
             "position": 1,
-            "body": "A reunião foi adiada, embora o relatório já estivesse completo e sua conclusão fosse o único motivo do adiamento.",
+            "body": "O relatório ficou incompleto porque a reunião havia sido remarcada.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "O relatório foi concluído depois da reunião, que ocorreu antes de ser adiada.",
+            "body": "A reunião foi remarcada para que o relatório permanecesse incompleto.",
             "is_correct": false
           },
           {
@@ -135,16 +135,16 @@
           },
           {
             "position": 4,
-            "body": "O relatório não tinha qualquer relação com a reunião, razão pela qual foi a única causa do adiamento.",
+            "body": "Embora o relatório estivesse incompleto, manteve-se a reunião prevista.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "A reunião ocorreu no horário original e, por isso, foi adiada para o mesmo horário já realizado.",
+            "body": "A reunião foi realizada; por isso, o relatório ainda precisava ser concluído.",
             "is_correct": false
           }
         ],
-        "explanation": "A opção correta preserva a relação causal apresentada: a incompletude do relatório motivou a remarcação.",
+        "explanation": "A causa é a incompletude do relatório e a consequência é a remarcação. Inverter a direção causal, atribuir finalidade de manter o relatório incompleto ou afirmar que a reunião foi mantida modifica a relação apresentada.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -157,40 +157,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “Foram recebidos 120 pedidos. O relatório informa que 90 foram concluídos e 40 permaneceram pendentes, sem mencionar cancelamentos ou duplicidades.” O problema de coerência decorre de:",
+        "statement": "Leia: “No fechamento do período, o setor classificou cada um dos 120 pedidos em uma única situação: concluído ou pendente. Registrou 90 concluídos e 40 pendentes, afirmando que as categorias eram exclusivas e abrangiam todos os pedidos.” O problema de coerência decorre de:",
         "options": [
           {
             "position": 1,
-            "body": "emprego de números absolutos.",
+            "body": "a contagem de concluídos ser inferior à contagem total de pedidos.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "excesso de conectivos.",
+            "body": "a utilização de duas categorias para representar todos os pedidos.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "ausência de título.",
+            "body": "a categoria pendente admitir pedidos que ainda não foram concluídos.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "uso de linguagem formal.",
+            "body": "a diferença entre os totais de pedidos concluídos e de pedidos pendentes.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a soma das categorias ultrapassar o total informado.",
+            "body": "a soma das categorias exclusivas ser maior que o total a que se referem.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "Se as categorias forem exaustivas e sem duplicidade, 90 + 40 = 130, valor maior que os 120 pedidos recebidos. Há inconsistência quantitativa.",
+        "explanation": "Categorias exclusivas e exaustivas precisam somar o total: 90 + 40 = 130, mas foram informados 120 pedidos. A inconsistência depende desses critérios expressos; a mera existência de duas categorias ou de um subtotal menor que o total não é erro. Não se presume que relatórios com categorias sobrepostas sejam incoerentes.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -203,40 +203,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Qual frase é mais coerente com um relatório que afirma ter havido “redução gradual das pendências ao longo de três meses”?",
+        "statement": "Qual sequência de totais mensais é coerente com a afirmação “O total de pendências diminuiu a cada passagem entre os três meses observados”?",
         "options": [
           {
             "position": 1,
-            "body": "As pendências foram eliminadas antes do período analisado, mas cresceram durante os três meses.",
+            "body": "80 → 90 → 50.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "As pendências aumentaram todos os meses e, por isso, houve redução gradual.",
+            "body": "80 → 80 → 50.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "Os totais caíram de 80 para 65 e depois para 50.",
+            "body": "80 → 65 → 50.",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "O relatório não possui dados de pendências, embora conclua que elas diminuíram.",
+            "body": "50 → 65 → 80.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "Não houve qualquer variação, o que comprova redução contínua.",
+            "body": "80 → 65 → 80.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A sequência 80 → 65 → 50 corresponde a uma redução gradual ao longo dos três meses.",
+        "explanation": "80 → 65 → 50 apresenta queda a cada passagem. 80 → 90 → 50 cai no saldo final, mas aumenta na primeira passagem; 80 → 80 → 50 contém estabilidade. A exigência de queda a cada passagem é mais específica que uma redução apenas entre início e fim.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -249,7 +249,7 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
-        "statement": "Em qual alternativa não há contradição interna?",
+        "statement": "As afirmações referem-se ao mesmo setor, ao mesmo dia e ao mesmo horário. Em qual alternativa não há contradição interna?",
         "options": [
           {
             "position": 1,
@@ -258,26 +258,26 @@
           },
           {
             "position": 2,
-            "body": "Nenhum documento foi recebido, mas todos os documentos recebidos foram protocolados naquele dia.",
+            "body": "Nenhum documento foi recebido, mas três documentos foram recebidos naquele dia.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "O sistema nunca ficou disponível e permaneceu disponível durante todo o expediente.",
+            "body": "O sistema ficou indisponível das 9h às 10h e funcionou sem interrupção nesse intervalo.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "A reunião não ocorreu, mas foi concluída normalmente com todos presentes.",
+            "body": "A reunião foi cancelada e ocorreu no horário previsto, sem mudança da decisão.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "O setor não possui arquivo físico e guarda todos os seus documentos exclusivamente em pastas físicas.",
+            "body": "O setor não mantinha documentos físicos e guardava cópias físicas no mesmo dia.",
             "is_correct": false
           }
         ],
-        "explanation": "A opção correta é internamente compatível: encerrar às 17h e não atender depois disso não gera contradição; as demais combinam afirmações incompatíveis.",
+        "explanation": "Encerrar às 17h é compatível com ausência de atendimento posterior. As demais opções afirmam e negam fatos no mesmo setor, dia e intervalo. Na segunda opção, a existência de três recebimentos contradiz a afirmação de que não houve nenhum.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -290,40 +290,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “A unidade quer reduzir o tempo de resposta sem eliminar a conferência documental.” Qual medida é mais coerente com esse objetivo?",
+        "statement": "Leia: “O setor quer reduzir o tempo médio de resposta, preservando a conferência obrigatória de todos os documentos e sem reduzir o conjunto de solicitações atendidas.” Qual proposta respeita simultaneamente as três condições?",
         "options": [
           {
             "position": 1,
-            "body": "padronizar a conferência e eliminar retrabalho desnecessário, preservando o controle.",
+            "body": "Padronizar a conferência e reduzir retrabalho, mantendo controle e abrangência do atendimento.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "suspender o recebimento de novas solicitações.",
+            "body": "Reduzir o tempo calculado considerando somente respostas de pedidos que já estavam completos.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "arquivar pedidos ainda não analisados como se estivessem concluídos.",
+            "body": "Limitar a conferência a uma amostra de documentos e manter o recebimento de solicitações.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "aumentar etapas sem revisar o fluxo.",
+            "body": "Excluir da apuração e do atendimento os pedidos cuja análise levaria mais tempo.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "dispensar toda conferência para ganhar velocidade.",
+            "body": "Adiar a conferência dos documentos para depois de enviar a resposta aos interessados.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A medida compatível é tornar a conferência mais eficiente, não eliminá-la nem mascarar pendências.",
+        "explanation": "A proposta correta busca eficiência no procedimento preservado, sem excluir demandas ou substituir conferência de todos por amostragem. Reduzir a base de atendimento ou somente mudar o indicador não satisfaz as três condições. Conferir após responder altera a função do controle obrigatório.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -336,40 +336,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Leia: “O sistema ficou indisponível pela manhã. ______, o atendimento presencial continuou com formulários de contingência.” Qual conectivo mantém a coerência?",
+        "statement": "Leia: “O sistema ficou indisponível pela manhã. ______, o atendimento presencial continuou com formulários de contingência.” Qual expressão explicita o contraste entre a dificuldade e a continuidade do atendimento?",
         "options": [
           {
             "position": 1,
-            "body": "Antes disso, a indisponibilidade aconteceu depois",
+            "body": "Portanto",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "Logo, os formulários deixaram de existir",
+            "body": "Por isso",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "No entanto",
+            "body": "Contudo",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "Por isso, obrigatoriamente foi encerrado",
+            "body": "Desse modo",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "Da mesma forma, nenhum atendimento ocorreu",
+            "body": "Assim",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“No entanto” introduz contraste entre a indisponibilidade do sistema e a continuidade do atendimento por contingência.",
+        "explanation": "Contudo marca oposição entre o obstáculo e a continuidade. As outras expressões apresentam a continuidade como consequência da falha. O comando pede o contraste: uma relação causal poderia ser construída em outro contexto, mas não expressaria essa relação discursiva solicitada.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -382,35 +382,35 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
-        "statement": "Qual alternativa apresenta progressão lógica adequada?",
+        "statement": "Uma rotina prevê: registrar a entrada; conferir os anexos; pedir complementação se houver falta; encaminhar para análise após a regularização. Qual sequência para um pedido inicialmente incompleto preserva essas condições?",
         "options": [
           {
             "position": 1,
-            "body": "Primeiro, o processo foi encerrado; depois, foi aberto; por fim, ainda não existia.",
+            "body": "Registrar → encaminhar para análise → conferir → pedir complementação.",
             "is_correct": false
           },
           {
             "position": 2,
-            "body": "O usuário entregou os documentos; o setor conferiu os anexos; o pedido seguiu para análise.",
+            "body": "Registrar → conferir → pedir complementação → regularizar → encaminhar.",
             "is_correct": true
           },
           {
             "position": 3,
-            "body": "A resposta foi enviada antes da elaboração e antes do pedido existir.",
+            "body": "Registrar → regularizar sem conferência → encaminhar → pedir complementação.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "A reunião terminou; depois disso, começou no dia anterior e ainda não havia sido marcada.",
+            "body": "Conferir → encaminhar para análise → registrar → regularizar.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "O relatório foi aprovado porque foi rejeitado pelo mesmo motivo e no mesmo ato.",
+            "body": "Registrar → conferir → encaminhar sem regularizar → pedir complementação.",
             "is_correct": false
           }
         ],
-        "explanation": "A opção correta apresenta uma sequência administrativa temporalmente possível e logicamente encadeada.",
+        "explanation": "A sequência precisa incluir a conferência que identifica a falta e a complementação/regularização anterior ao encaminhamento. O pedido é inicialmente incompleto, portanto não pode seguir pela sequência abreviada de um pedido já regular. As alternativas erradas deslocam justamente essas dependências.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -427,36 +427,36 @@
         "options": [
           {
             "position": 1,
-            "body": "perfeitamente equivalente.",
+            "body": "equivalente, pois prioridade e ordem de chegada sem exceções estabelecem a mesma sequência.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "incoerente, porque a segunda elimina exceções previstas na primeira.",
+            "body": "incompatível, pois a ordem sem exceções suprime as prioridades previstas na norma.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "de complementaridade sem conflito.",
+            "body": "complementar, pois a ausência de exceções incorpora implicitamente as situações prioritárias.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "de causa e consequência.",
+            "body": "causal, pois a existência de prioridades obriga a atender sem considerar essas situações.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "de exemplificação.",
+            "body": "exemplificativa, pois atender sem exceções concretiza as hipóteses de prioridade da norma.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "Se a norma prevê prioridades, um manual não pode afirmar ordem de chegada sem qualquer exceção. A segunda afirmação contradiz a primeira.",
+        "explanation": "A norma admite situações que alteram a ordem comum. O manual, ao negar qualquer exceção, elimina essas situações e conflita com a premissa normativa. Prioridade não é sinônimo de atendimento indistinto pela chegada.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -469,40 +469,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Qual frase completa coerentemente o trecho? “A conferência identificou divergência entre o cadastro e o documento apresentado. ______.”",
+        "statement": "Complete o trecho preservando a divergência detectada e sem presumir qual dos registros está errado: “A conferência identificou divergência entre o cadastro e o documento apresentado. ______.”",
         "options": [
           {
             "position": 1,
-            "body": "Por isso, o dado foi submetido ao procedimento de correção previsto.",
+            "body": "Por isso, o caso foi encaminhado para verificação e eventual correção pelo procedimento previsto.",
             "is_correct": true,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "Em consequência, o documento foi considerado igual ao cadastro sem qualquer verificação.",
+            "body": "Por isso, o documento foi substituído pelo cadastro, sem precisar verificar qual dado estava correto.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "Logo, a divergência deixou de existir antes de ser analisada.",
+            "body": "Por isso, o cadastro foi corrigido conforme o documento, dispensando avaliar a origem da diferença.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "Assim, concluiu-se que os dados eram necessariamente idênticos.",
+            "body": "Por isso, o registro foi validado como coincidente, tomando a divergência como diferença irrelevante.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "Portanto, a conferência comprovou que nunca houve divergência.",
+            "body": "Por isso, concluiu-se que o documento era inválido, pois toda diferença se origina nele.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "Identificada divergência, encaminhar o dado ao fluxo de correção é consequência coerente. As demais negam a própria premissa.",
+        "explanation": "Detectar divergência não basta para saber qual fonte está errada nem se é preciso corrigir uma delas. Verificar e, se cabível, corrigir preserva essa incerteza. Alterar automaticamente cadastro ou documento, ou tratar os dados como coincidentes, acrescenta conclusão não demonstrada.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -515,40 +515,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Leia: “O setor pretende ampliar o atendimento digital, mas manterá apoio presencial para usuários com dificuldade de acesso.” Qual alternativa preserva o sentido sem criar incoerência?",
+        "statement": "Leia: “A orientação presencial será mantida durante a adaptação ao formulário digital. Ao fim da avaliação, decidir-se-á se o apoio precisa continuar. O cronograma não fixa uma data para seu encerramento.” Qual continuação é coerente com esse planejamento?",
         "options": [
           {
             "position": 1,
-            "body": "O setor deixará de atender usuários com dificuldade de acesso.",
+            "body": "A orientação já tem encerramento automático no último dia da adaptação.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "O apoio presencial será eliminado para garantir que todos usem o canal digital.",
+            "body": "A inexistência de data significa que o apoio está garantido por prazo permanente.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "O atendimento digital será encerrado assim que for ampliado.",
+            "body": "A avaliação foi dispensada, pois o cronograma não definiu data de encerramento.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "A ampliação do canal digital coexistirá com suporte presencial para parte do público.",
+            "body": "A continuidade futura dependerá da avaliação, sem término previamente fixado.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "A ampliação digital não ocorrerá porque já ocorreu integralmente no passado.",
+            "body": "O apoio poderá ser retirado durante a adaptação sem modificar a orientação descrita.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "O texto prevê coexistência entre expansão digital e manutenção de apoio presencial.",
+        "explanation": "Mantém-se apoio durante a adaptação; depois a avaliação subsidiará uma decisão. Ausência de data não equivale a permanência garantida, encerramento automático ou dispensa de avaliação. O novo cenário evita repetir a simples coexistência presencial/digital de outros itens.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -561,40 +561,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "DIFICIL",
-        "statement": "Leia: “A equipe afirmou que nenhum pedido foi recebido na sexta-feira. No parágrafo seguinte, registrou que três pedidos recebidos na sexta foram analisados no mesmo dia.” A falha principal é de:",
+        "statement": "Leia três trechos do mesmo relatório:\nI. “Nenhum pedido novo foi recebido na sexta-feira.”\nII. “Três pedidos recebidos na quinta-feira foram analisados na sexta-feira.”\nIII. “Assim, nenhum pedido foi analisado na sexta-feira.”\nQual ajuste elimina a contradição sem alterar os fatos dos dois primeiros trechos?",
         "options": [
           {
             "position": 1,
-            "body": "ortografia.",
+            "body": "Informar em I que três pedidos novos foram recebidos na sexta-feira.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "regência.",
+            "body": "Informar em II que os pedidos da quinta foram recebidos na sexta-feira.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "pontuação.",
+            "body": "Concluir em III que os pedidos da quinta ficaram sem análise na sexta-feira.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "acentuação.",
+            "body": "Manter III, pois ausência de recebimento implica ausência de análise no dia.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "coerência por contradição factual interna.",
+            "body": "Corrigir III, diferenciando novos recebimentos de análise de pedidos anteriores.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "As duas afirmações são incompatíveis quanto à existência de pedidos recebidos na sexta-feira.",
+        "explanation": "I e II são compatíveis: é possível analisar na sexta pedidos recebidos na quinta sem receber novos pedidos. III contradiz II ao negar qualquer análise. Alterar datas dos trechos factuais não é necessário; deve-se corrigir a conclusão e distinguir os eventos de recebimento e análise.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -607,40 +607,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
-        "statement": "Qual informação é irrelevante para um parágrafo cujo objetivo exclusivo é explicar como protocolar um requerimento?",
+        "statement": "Um parágrafo deve explicar exclusivamente como protocolar um requerimento. Qual informação tem menor pertinência para esse objetivo?",
         "options": [
           {
             "position": 1,
-            "body": "a forma de registrar a entrada.",
+            "body": "o procedimento usado para registrar a entrada do requerimento.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "os documentos obrigatórios.",
+            "body": "a relação de documentos exigidos para instruir o requerimento.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "o canal de recebimento aceito pelo órgão.",
+            "body": "os canais em que o órgão admite o recebimento do requerimento.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "a cor preferida do servidor que trabalha no setor.",
+            "body": "o calendário de capacitação interna da equipe responsável pelo protocolo.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "o setor responsável pelo encaminhamento.",
+            "body": "o setor ao qual o requerimento será encaminhado após o registro.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A preferência pessoal de um servidor não contribui para explicar o procedimento de protocolo e quebra a pertinência temática.",
+        "explanation": "Entrada, documentos, canais e encaminhamento integram a explicação do procedimento ao usuário. O calendário interno de capacitação pode ser pertinente a outro texto administrativo, mas não contribui diretamente para esse objetivo delimitado. O distrator temático deixou de ser uma preferência pessoal evidentemente alheia ao assunto.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -657,36 +657,36 @@
         "options": [
           {
             "position": 1,
-            "body": "a revisão ocorre depois do prazo.",
+            "body": "a revisão posterior ao prazo permite decidir o que ainda será entregue tempestivamente.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "quinta-feira vem depois de sexta-feira.",
+            "body": "a revisão na quinta torna automaticamente cumprido o prazo de sexta para todos os pedidos.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "a revisão prova que nenhuma pendência existe.",
+            "body": "a revisão prévia demonstra que não restará qualquer pendência até o fim do prazo.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "o prazo deixa de existir quando há revisão.",
+            "body": "a revisão muda o vencimento dos pedidos, transferindo-o de sexta-feira para quinta-feira.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a revisão antes do término pode ajudar a identificar pendências ainda solucionáveis.",
+            "body": "a revisão antes do vencimento pode revelar pendências para tratamento em tempo hábil.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "Revisar na quinta, antes do prazo de sexta, é uma estratégia temporalmente coerente para tratar pendências.",
+        "explanation": "A revisão ocorre antes do vencimento e pode identificar o que ainda precisa ser resolvido. Ela não garante que todos cumprirão o prazo, altera o vencimento ou prova ausência de pendências. A possibilidade de ajuda é diferente de resultado assegurado.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -703,36 +703,36 @@
         "options": [
           {
             "position": 1,
-            "body": "Alguns pedidos atrasaram. Logo, todos os pedidos atrasarão sempre.",
+            "body": "Somente usuários autorizados retiram pastas. Lia é autorizada. Logo, Lia retirou uma pasta.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "Um documento veio incompleto. Logo, todos os documentos do setor são inválidos.",
+            "body": "Todos os pedidos protocolados têm assinatura. X tem assinatura. Logo, X foi protocolado.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "Dois usuários pediram orientação. Logo, nenhum usuário entende o procedimento.",
+            "body": "Alguns pedidos devolvidos estão sem assinatura. X foi devolvido. Logo, X está sem assinatura.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "O sistema apresentou uma falha. Logo, ele nunca funciona.",
+            "body": "Todos os pedidos pendentes aguardam anexos. X não está pendente. Logo, X não aguarda anexos.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "Todos os processos deste lote foram conferidos. O processo X pertence ao lote. Logo, o processo X foi conferido.",
+            "body": "Todos os processos deste lote foram conferidos. X pertence ao lote. Logo, X foi conferido.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "Se todos os elementos do lote foram conferidos e X pertence ao lote, então X foi conferido. As demais conclusões generalizam indevidamente casos particulares.",
+        "explanation": "A conclusão sobre X decorre da regra universal aplicada a um integrante do lote. As demais trocam condição necessária por suficiente, afirmam o antecedente a partir do consequente, universalizam alguns ou negam uma conclusão pela negação do antecedente. Ter autorização não prova retirada; ter assinatura não prova protocolo; uma propriedade de alguns devolvidos não vale para todo devolvido.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -749,36 +749,36 @@
         "options": [
           {
             "position": 1,
-            "body": "conferir e digitalizar são exatamente a mesma ação.",
+            "body": "a conferência concluída demonstra que todos os documentos já foram digitalizados.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "nenhum documento havia sido digitalizado.",
+            "body": "a digitalização incompleta impede conferir qualquer documento do conjunto.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "concluir a conferência de parte do material não exige que toda a digitalização esteja concluída.",
+            "body": "a parte já digitalizada pode ter sua conferência concluída antes do conjunto integral.",
             "is_correct": true,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "o texto afirma que todas as tarefas foram encerradas.",
+            "body": "a conferência concluída dispensa terminar a digitalização dos demais documentos.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a digitalização foi concluída, embora o texto diga o contrário.",
+            "body": "a falta de conclusão hoje significa que nenhum documento foi digitalizado antes.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "É possível não finalizar toda a digitalização e, ainda assim, conferir os documentos que já foram digitalizados.",
+        "explanation": "As ações têm escopos distintos: a digitalização total pode estar incompleta e a conferência da parte já digitalizada pode ter terminado. Não se conclui que todos ou nenhum foram digitalizados nem que o restante dispensa a digitalização. Distinguir parte e total elimina a contradição aparente.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -791,35 +791,35 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
-        "statement": "Qual alternativa mantém unidade temática em um parágrafo sobre organização de arquivos?",
+        "statement": "Um parágrafo explica a localização e o empréstimo de pastas arquivadas. Qual conjunto de informações mantém melhor a unidade temática desse parágrafo?",
         "options": [
           {
             "position": 1,
-            "body": "classificação, identificação, localização e controle de retirada de documentos.",
+            "body": "identificação das pastas, localização nas estantes e registro de retirada e devolução.",
             "is_correct": true
           },
           {
             "position": 2,
-            "body": "classificação de documentos, resultado de futebol, receita culinária e previsão do tempo.",
+            "body": "identificação das pastas, escala de férias dos servidores e fornecimento de uniformes.",
             "is_correct": false
           },
           {
             "position": 3,
-            "body": "arquivo físico, decoração de festas, turismo e manutenção de veículos.",
+            "body": "localização das pastas, orçamento de obras externas e planejamento de deslocamentos.",
             "is_correct": false
           },
           {
             "position": 4,
-            "body": "pastas, jogos eletrônicos, jardinagem e cinema.",
+            "body": "registro de empréstimos, aquisição de veículos e cálculo de diárias de viagem.",
             "is_correct": false
           },
           {
             "position": 5,
-            "body": "localização de documentos, moda, música e esportes.",
+            "body": "controle de devoluções, manutenção elétrica geral e regras de reembolso de transporte.",
             "is_correct": false
           }
         ],
-        "explanation": "A opção correta mantém unidade temática ao reunir apenas informações pertinentes à organização de arquivos.",
+        "explanation": "Identificação, localização e retirada/devolução integram o foco delimitado de acesso às pastas. Os demais conjuntos misturam informações administrativas que poderiam ser relevantes em outros textos, mas não desenvolvem esse objetivo. Unidade temática é relação com o assunto, não apenas pertencer à mesma instituição.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -836,36 +836,36 @@
         "options": [
           {
             "position": 1,
-            "body": "impossível de interpretar temporalmente.",
+            "body": "incoerente, pois o comunicado precisaria ser publicado depois da entrada em vigor.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "incoerente, porque sexta sempre ocorre depois de segunda no mesmo contexto.",
+            "body": "incoerente, pois sexta-feira anterior e segunda-feira seguinte são o mesmo dia do calendário.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "incoerente, pois uma publicação nunca pode ocorrer antes da vigência.",
+            "body": "coerente porque a divulgação posterior à vigência demonstra que houve preparação prévia.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "coerente, porque a divulgação antecede a entrada em vigor e permite preparação.",
+            "body": "coerente porque a divulgação anterior à vigência oferece tempo para preparação.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "coerente apenas se o procedimento já estiver revogado.",
+            "body": "coerente somente se a preparação tiver terminado antes da publicação do comunicado.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "Publicar antes da entrada em vigor é temporalmente coerente e corresponde à finalidade informada de preparar a equipe.",
+        "explanation": "Sexta-feira anterior precede a segunda-feira de vigência; a antecedência combina com a finalidade de preparação. O trecho não exige preparação concluída antes do próprio aviso, e não se deve trocar divulgação anterior por posterior.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -882,36 +882,36 @@
         "options": [
           {
             "position": 1,
-            "body": "Ana não apresentou qualquer documento.",
+            "body": "O pedido de Ana está incompleto porque não apresentou nenhum documento.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "A regra permite concluir que o pedido de Ana não atende à condição para seguir diretamente à análise.",
+            "body": "O pedido de Ana não satisfaz a condição necessária para encaminhamento direto.",
             "is_correct": true,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "O pedido de Ana necessariamente seguiu diretamente para análise.",
+            "body": "O pedido de Ana será encaminhado diretamente assim que for registrado.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "O pedido de Ana foi automaticamente aprovado.",
+            "body": "O pedido de Ana foi indeferido, pois incompletude equivale a decisão final.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "O pedido de Ana nunca poderá ser corrigido.",
+            "body": "O pedido de Ana está impedido de receber qualquer complementação posterior.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A condição para seguir diretamente é estar completo. Como o pedido está incompleto, ele não atende a essa condição. O texto não permite inferir impossibilidade de correção ou ausência total de documentos.",
+        "explanation": "Estar completo é condição necessária para seguir diretamente à análise. A incompletude exclui esse encaminhamento direto nas condições descritas; não informa ausência de todos os documentos, indeferimento ou proibição de corrigir. A regra também não torna o simples registro suficiente.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -924,40 +924,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "FACIL",
-        "statement": "Assinale a continuação mais coerente: “O formulário foi atualizado para incluir um campo obrigatório de contato. Assim, ...”",
+        "statement": "O texto informa: “O formulário foi atualizado para incluir um campo obrigatório de contato.” Qual continuação preserva a finalidade dessa alteração sem contrariar o caráter obrigatório?",
         "options": [
           {
             "position": 1,
-            "body": "nenhum usuário poderia preencher o novo campo.",
+            "body": "Assim, o campo foi acrescentado apenas para os usuários que desejarem informar contato.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "a informação de contato tornou-se proibida pelo próprio formulário.",
+            "body": "Assim, o contato passou a ser solicitado somente depois do envio do formulário completo.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "o campo deixou de existir imediatamente após ser criado.",
+            "body": "Assim, o setor deixou de exigir o dado sempre que o usuário preencher os outros campos.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "o setor passou a solicitar essa informação no preenchimento.",
+            "body": "Assim, o setor passou a exigir o dado de contato no preenchimento do formulário.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a atualização eliminou o formulário.",
+            "body": "Assim, a informação passou a depender da escolha de preenchimento de um campo opcional.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "A criação de campo obrigatório é coerente com a solicitação daquela informação durante o preenchimento.",
+        "explanation": "Incluir campo obrigatório é compatível com exigir seu preenchimento. Torná-lo facultativo, dispensá-lo porque os demais campos estão preenchidos ou solicitá-lo só depois do formulário completo contraria a obrigatoriedade informada.",
         "topic_tags": [
           "Coerência textual"
         ],
@@ -974,36 +974,36 @@
         "options": [
           {
             "position": 1,
-            "body": "a taxa é desnecessária quando há qualquer redução absoluta.",
+            "body": "a redução absoluta demonstra melhora proporcional, mesmo sem considerar a demanda.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "o número absoluto de reclamações nunca importa.",
+            "body": "a menor quantidade de atendimentos demonstra piora, independentemente das reclamações.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "o relatório já provou que o atendimento piorou.",
+            "body": "a variação de demanda permite comparar somente as contagens absolutas de reclamações.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "menos usuários atendidos sempre significam serviço melhor.",
+            "body": "o volume menor de usuários elimina a utilidade de calcular reclamações por atendimento.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a queda absoluta de reclamações pode ser influenciada pela redução do volume de atendimentos.",
+            "body": "a redução de atendimentos pode explicar menos reclamações sem queda da taxa correspondente.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "Se o volume de atendimentos caiu, o número absoluto de reclamações pode cair sem melhora proporcional. A taxa por atendimento ajuda a comparar contextos.",
+        "explanation": "Se o número de atendimentos cai, a contagem de reclamações pode cair mesmo com taxa estável ou maior. A recomendação de analisar a taxa controla essa diferença de base; não despreza a contagem nem demonstra previamente melhora ou piora.",
         "topic_tags": [
           "Coerência textual"
         ],

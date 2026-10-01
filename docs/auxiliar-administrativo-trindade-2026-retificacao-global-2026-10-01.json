@@ -1,6 +1,6 @@
 {
   "snapshot_commit": "2375b9217c7b001a550419472f3081b76f057d47",
-  "changes": "Retificação INF-14, INF-15, POR-01 e POR-02",
+  "changes": "Retificação INF-14, INF-15, POR-01, POR-02 e POR-03",
   "baseline_mode": "Projeção fiel de IDs/enunciados dos 14 blobs versionados; não é baseline PostgreSQL",
   "status": "REVIEW",
   "topic_files": 59,
@@ -154,54 +154,10 @@
         }
       },
       "correct_length": {
-        "mean_ratio": 1.085,
-        "over_125_count": 26,
-        "over_150_count": 16,
+        "mean_ratio": 1.04,
+        "over_125_count": 15,
+        "over_150_count": 7,
         "flagged_items": [
-          {
-            "id": "APROVA-AUX-POR-COER-004",
-            "ratio": 2.213
-          },
-          {
-            "id": "APROVA-AUX-POR-COER-007",
-            "ratio": 1.7
-          },
-          {
-            "id": "APROVA-AUX-POR-COER-010",
-            "ratio": 2.667
-          },
-          {
-            "id": "APROVA-AUX-POR-COER-013",
-            "ratio": 4.098
-          },
-          {
-            "id": "APROVA-AUX-POR-COER-014",
-            "ratio": 1.439
-          },
-          {
-            "id": "APROVA-AUX-POR-COER-015",
-            "ratio": 2.1
-          },
-          {
-            "id": "APROVA-AUX-POR-COER-016",
-            "ratio": 1.6
-          },
-          {
-            "id": "APROVA-AUX-POR-COER-017",
-            "ratio": 1.846
-          },
-          {
-            "id": "APROVA-AUX-POR-COER-019",
-            "ratio": 1.328
-          },
-          {
-            "id": "APROVA-AUX-POR-COER-020",
-            "ratio": 2.126
-          },
-          {
-            "id": "APROVA-AUX-POR-COER-022",
-            "ratio": 1.763
-          },
           {
             "id": "APROVA-AUX-POR-COES-004",
             "ratio": 1.511
